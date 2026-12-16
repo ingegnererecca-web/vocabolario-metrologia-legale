@@ -51,7 +51,11 @@ def impronta(contenuto: bytes) -> str:
 
 
 def carica_fonti() -> dict[str, dict]:
-    return {f["id"]: f for f in leggi_json(FONTI_FILE, {"fonti": []})["fonti"]}
+    """Registro a mano (dati/fonti.json) più fonti scoperte dal programma (dati/fonti_scoperte.json)."""
+    fonti = {f["id"]: f for f in leggi_json(FONTI_FILE, {"fonti": []})["fonti"]}
+    for f in leggi_json(DATI / "fonti_scoperte.json", {"fonti": []})["fonti"]:
+        fonti.setdefault(f["id"], f)
+    return fonti
 
 
 def file_cache(id_fonte: str, formato: str) -> Path:

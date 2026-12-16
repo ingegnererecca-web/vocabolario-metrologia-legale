@@ -121,8 +121,8 @@
       "colonne": 2,
       "controllo_contenuto": "19 maggio 2016, n. 84",
       "ritaglio": {
-        "da": "DECRETO LEGISLATIVO 19 maggio 2016, n\\. 84",
-        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO|LEGGE|DECRETO DEL PRESIDENTE)\\s+\\d{1,2} \\w+ 2016, n\\. (?!84\\b)\\d+"
+        "da": "DECRETO LEGISLATIVO\\s+19\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*84\\b",
+        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!84\\b)\\d+"
       },
       "nota": "Gli indirizzi della Gazzetta Ufficiale sono candidati (il numero del supplemento non è certo): il programma accetta solo il documento che contiene davvero il decreto."
     },
@@ -148,8 +148,8 @@
       "colonne": 2,
       "controllo_contenuto": "21 aprile 2017, n. 93",
       "ritaglio": {
-        "da": "DECRETO 21 aprile 2017, n\\. 93",
-        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO|LEGGE|DECRETO DEL PRESIDENTE)\\s+\\d{1,2} \\w+ 2017, n\\. (?!93\\b)\\d+"
+        "da": "DECRETO\\s+21\\s+aprile\\s+2017\\s*,?\\s*n\\.\\s*93\\b",
+        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*)\\s+\\d{1,2}\\s+\\w+\\s+2017\\s*,?\\s*n\\.\\s*(?!93\\b)\\d+"
       }
     },
     {
@@ -171,10 +171,231 @@
       "estrattore": "atto_it_definizioni",
       "controllo_contenuto": "19 maggio 2016, n. 83",
       "ritaglio": {
-        "da": "DECRETO LEGISLATIVO 19 maggio 2016, n\\. 83",
-        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO|LEGGE|DECRETO DEL PRESIDENTE)\\s+\\d{1,2} \\w+ 2016, n\\. (?!83\\b)\\d+"
+        "da": "DECRETO LEGISLATIVO\\s+19\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*83\\b",
+        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!83\\b)\\d+"
       },
       "diritti": "libero: atto ufficiale (art. 5 legge 633/1941)",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    {
+      "id": "ue-2008-765",
+      "ente": "Unione europea",
+      "titolo": "Regolamento (CE) n. 765/2008 - accreditamento e vigilanza del mercato",
+      "edizione": "9 luglio 2008, GU UE L 218 del 13.8.2008",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32008R0765",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32008R0765"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    {
+      "id": "ue-2008-768",
+      "ente": "Unione europea",
+      "titolo": "Decisione n. 768/2008/CE - quadro comune per la commercializzazione dei prodotti",
+      "edizione": "9 luglio 2008, GU UE L 218 del 13.8.2008",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32008D0768",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32008D0768"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    {
+      "id": "ue-2019-1020",
+      "ente": "Unione europea",
+      "titolo": "Regolamento (UE) 2019/1020 - vigilanza del mercato e conformità dei prodotti",
+      "edizione": "20 giugno 2019, GU UE L 169 del 25.6.2019",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32019R1020",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32019R1020"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    {
+      "id": "ue-2009-34",
+      "ente": "Unione europea",
+      "titolo": "Direttiva 2009/34/CE - disposizioni comuni agli strumenti di misura e ai metodi di controllo metrologico (rifusione)",
+      "edizione": "23 aprile 2009, GU UE L 106 del 28.4.2009",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32009L0034",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32009L0034"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    {
+      "id": "ue-1976-211",
+      "ente": "Unione europea",
+      "titolo": "Direttiva 76/211/CEE - precondizionamento in massa o in volume di alcuni prodotti in imballaggi preconfezionati",
+      "edizione": "20 gennaio 1976, GU CE L 46 del 21.2.1976",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/31976L0211",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:31976L0211"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    {
+      "id": "ue-2007-45",
+      "ente": "Unione europea",
+      "titolo": "Direttiva 2007/45/CE - quantità nominali dei prodotti preconfezionati",
+      "edizione": "5 settembre 2007, GU UE L 247 del 21.9.2007",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32007L0045",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32007L0045"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    {
+      "id": "ue-2015-13",
+      "ente": "Unione europea",
+      "titolo": "Direttiva delegata (UE) 2015/13 - modifica dell'allegato III della direttiva 2014/32/UE (campo di portata dei contatori d'acqua)",
+      "edizione": "31 ottobre 2014, GU UE L 3 del 7.1.2015",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32015L0013",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32015L0013"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    {
+      "id": "ch-ostrm-941-210",
+      "ente": "Confederazione Svizzera (Consiglio federale) - testo ufficiale in italiano",
+      "titolo": "Ordinanza sugli strumenti di misurazione (OStrM), RS 941.210",
+      "edizione": "15 febbraio 2006, stato vigente su Fedlex",
+      "categoria": "estero",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://www.fedlex.admin.ch/eli/cc/2006/245/it",
+      "url_alternativi": [
+        "https://fedlex.data.admin.ch/eli/cc/2006/245/it"
+      ],
+      "formato": "html",
+      "estrattore": null,
+      "controllo_contenuto": "strumenti di misurazione",
+      "diritti": "libero: atto ufficiale svizzero",
+      "in_vigore": true,
+      "url_verificato": false,
+      "nota": "La Svizzera pubblica le leggi anche in italiano: definizioni ufficiali in italiano di un altro ordinamento. Estrattore da scrivere (formato 'a.')."
+    },
+    {
+      "id": "ch-lmetr-941-20",
+      "ente": "Confederazione Svizzera (Assemblea federale) - testo ufficiale in italiano",
+      "titolo": "Legge federale sulla metrologia (LMetr), RS 941.20",
+      "edizione": "17 giugno 2011, stato vigente su Fedlex",
+      "categoria": "estero",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://www.fedlex.admin.ch/eli/cc/2012/750/it",
+      "url_alternativi": [
+        "https://fedlex.data.admin.ch/eli/cc/2012/750/it"
+      ],
+      "formato": "html",
+      "estrattore": null,
+      "controllo_contenuto": "metrologia",
+      "diritti": "libero: atto ufficiale svizzero",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    {
+      "id": "de-messeg",
+      "ente": "Repubblica federale di Germania (Bundesministerium der Justiz, gesetze-im-internet.de)",
+      "titolo": "Mess- und Eichgesetz (MessEG) - § 3 Begriffsbestimmungen",
+      "edizione": "25 luglio 2013, testo vigente",
+      "categoria": "estero",
+      "lingua_originale": "de",
+      "testo_ufficiale_italiano": false,
+      "url": "https://www.gesetze-im-internet.de/messeg/MessEG.pdf",
+      "url_alternativi": [
+        "https://www.gesetze-im-internet.de/messeg/__3.html"
+      ],
+      "formato": "pdf",
+      "estrattore": null,
+      "controllo_contenuto": "Begriffsbestimmungen",
+      "diritti": "libero: atto ufficiale tedesco (§ 5 UrhG)",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    {
+      "id": "us-nist-hb44",
+      "ente": "Stati Uniti - NIST (National Institute of Standards and Technology)",
+      "titolo": "NIST Handbook 44 - Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices, Appendix D Definitions",
+      "edizione": "edizione corrente (verificare l'anno nel documento)",
+      "categoria": "estero",
+      "lingua_originale": "en",
+      "testo_ufficiale_italiano": false,
+      "url": "https://www.nist.gov/pml/owm/publications/nist-handbooks/other-nist-handbooks/nist-handbook-44-current-edition",
+      "url_alternativi": [],
+      "formato": "html",
+      "estrattore": null,
+      "controllo_contenuto": "Handbook 44",
+      "diritti": "libero: opera del governo federale USA",
+      "in_vigore": true,
+      "url_verificato": false,
+      "nota": "Pagina indice: il programma di scoperta deve trovare il PDF dell'Appendix D."
+    },
+    {
+      "id": "uk-wma-1985",
+      "ente": "Regno Unito (legislation.gov.uk)",
+      "titolo": "Weights and Measures Act 1985 - section 94 Interpretation",
+      "edizione": "testo vigente",
+      "categoria": "estero",
+      "lingua_originale": "en",
+      "testo_ufficiale_italiano": false,
+      "url": "https://www.legislation.gov.uk/ukpga/1985/72/section/94",
+      "url_alternativi": [
+        "https://www.legislation.gov.uk/ukpga/1985/72/section/94/data.htm"
+      ],
+      "formato": "html",
+      "estrattore": null,
+      "controllo_contenuto": "Weights and Measures Act 1985",
+      "diritti": "libero: Open Government Licence",
       "in_vigore": true,
       "url_verificato": false
     }

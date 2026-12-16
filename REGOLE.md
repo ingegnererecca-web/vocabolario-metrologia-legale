@@ -155,3 +155,8 @@ Un'incongruenza non è un errore del vocabolario: è un fatto da far vedere, per
 **Regola 22. Dalla pagina si collabora con GitHub.**
 Ogni scheda ha i pulsanti: segnala un errore, proponi un'altra fonte, modifica la scheda, vedi il file, storia delle modifiche. In testa alla pagina: proponi un termine nuovo.
 Ogni segnalazione diventa una "issue" su GitHub e ogni modifica una proposta da approvare (regola 18). Nulla cambia nel vocabolario senza passare da lì.
+
+**Regola 23. Il programma cerca da solo nuove fonti.**
+A ogni giro legge i cataloghi degli enti (Raccomandazioni e Documenti OIML, guide WELMEC, e via via altri) e registra ogni pubblicazione trovata con titolo e indirizzo letti nel catalogo.
+Ogni fonte scoperta viene scaricata, controllata e letta come le altre. Quelle per cui non c'è ancora un modo di lettura restano registrate con il collegamento verificato, in attesa.
+Una persona può sempre escludere una fonte scoperta, scrivendone il motivo nel registro.

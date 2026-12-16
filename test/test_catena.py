@@ -175,3 +175,40 @@ def test_atto_italiano_con_punto_dopo_il_numero():
     assert [v["termine"] for v in voci] == ["strumento finto", "organismo finto"]
     assert voci[0]["testo_verbatim"] == "a) «strumento finto»: apparecchio immaginario usato nelle prove;"
     assert voci[0]["riferimento"] == "Art. 2, lettera a)"
+
+
+def test_ritaglio_prende_il_testo_dell_atto_e_non_l_indice():
+    gu = ("INDICE\nDECRETO 21 aprile 2017, n. 93.\nRegolamento ... Pag. 19\n"
+          "DECRETO LEGISLATIVO 25 maggio 2017, n. 92.\nArt. 1.\nDefinizioni\na) «cliente»: finto;\n"
+          "DECRETO 21 aprile 2017 , n. 93 .\nRegolamento\nArt. 1.\nDefinizioni\na) «organismo»: finto;\n"
+          "DECRETO 22 maggio 2017, n. 94.\nAltro atto\n")
+    rit = {"da": r"DECRETO\s+21\s+aprile\s+2017\s*,?\s*n\.\s*93\b",
+           "a": r"(?m)^\s*(DECRETO LEGISLATIVO|DECRETO|LEGGE)\s+\d{1,2}\s+\w+\s+2017\s*,?\s*n\.\s*(?!93\b)\d+"}
+    pezzo = estrai.ritaglia(gu, rit)
+    assert "organismo" in pezzo and "cliente" not in pezzo and "Altro atto" not in pezzo
+    assert estrai.ritaglia("niente", rit) is None
+
+
+RACCOMANDAZIONE_FINTA = """
+1 Scope
+This Recommendation is fake.
+2 Terminology
+T.1
+fake instrument
+instrument that exists only in this test and
+measures nothing
+T.1.1
+fake error
+difference between two imaginary values
+Note 1 Imaginary note.
+3 Metrological requirements
+3.1
+Something that is not a definition at all.
+"""
+
+
+def test_terminologia_oiml_legge_solo_la_sezione_di_terminologia():
+    voci = estrai.terminologia_oiml(RACCOMANDAZIONE_FINTA, {})
+    assert [v["numero"] for v in voci] == ["T.1", "T.1.1"]
+    assert voci[0]["termine"] == "fake instrument"
+    assert voci[1]["testo_verbatim"] == "T.1.1 fake error difference between two imaginary values"

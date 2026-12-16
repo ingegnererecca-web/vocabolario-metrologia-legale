@@ -119,11 +119,59 @@ def vocabolario_numerato(testo: str, fonte: dict) -> list[dict]:
     return risultati
 
 
+def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
+    """Raccomandazioni, Documenti OIML e guide WELMEC: sezione 'Terminology' con voci numerate.
+
+    Le voci sono del tipo 'T.1.2' oppure '2.1.3': riga con il numero, riga del termine, definizione.
+    Si legge solo la sezione di terminologia (da 'Terminology'/'Terms and definitions' al
+    successivo titolo di capitolo) e solo la prima colonna nei documenti bilingui.
+    Ogni voce va controllata a vista prima dell'approvazione.
+    """
+    testo = testo.split("[[COLONNA DESTRA]]")[0]
+    m = re.search(r"(?im)^\s*(?:[A-Z]?\d{0,2}\.?\s*)?(Terminology|Terms and definitions|Definitions)\s*(\(.*\))?\s*$", testo)
+    if not m:
+        return []
+    sezione = testo[m.end():]
+    # fine della sezione: prossimo titolo di capitolo ("3 Metrological requirements", "Part 2", "Annex A")
+    m2 = re.search(r"(?m)^\s*(\d{1,2}\s+[A-Z][A-Za-z ,\-]{6,}|Part \d|Annex [A-Z]|Bibliography)\s*$", sezione)
+    if m2:
+        sezione = sezione[:m2.start()]
+    risultati = []
+    voci = list(re.finditer(r"(?m)^\s*(T\.\d+(?:\.\d+){0,3}|\d{1,2}\.\d{1,2}(?:\.\d{1,2}){0,2})\.?\s*$\n^(?!\[\[)(.+)$", sezione))
+    for j, v in enumerate(voci):
+        fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(sezione)
+        corpo = sezione[v.start():fine_voce]
+        corpo = re.split(r"(?m)^\s*(NOTE|Note|EXAMPLE|Example|\[OIML|\[VIM|\[JCGM|\[ISO|\[IEC)\b", corpo)[0]
+        definizione = _pulisci(corpo)
+        if len(definizione) < 20 or len(definizione) > 1500:
+            continue
+        risultati.append({
+            "numero": v.group(1), "termine": _pulisci(v.group(2)), "testo_verbatim": definizione,
+            "riferimento": f"Terminology, voce {v.group(1)}", "pagina": _pagina_di(testo, m.end() + v.start()),
+            "estratto_fonte": _estratto(sezione, v.start(), fine_voce), "da_controllare_a_vista": True,
+        })
+    return risultati
+
+
 ESTRATTORI = {
+    "terminologia_oiml": terminologia_oiml,
     "atto_ue_definizioni": atto_ue_definizioni,
     "atto_it_definizioni": atto_it_definizioni,
     "vocabolario_numerato": vocabolario_numerato,
 }
+
+
+def ritaglia(testo: str, rit: dict) -> str | None:
+    """Restituisce il solo testo dell'atto, dall'ultima occorrenza del titolo fino al titolo dell'atto successivo."""
+    inizi = list(re.finditer(rit["da"], testo))
+    if not inizi:
+        return None
+    m = inizi[-1]  # l'ultima: l'indice della Gazzetta cita l'atto prima del suo testo
+    resto = testo[m.end():]
+    m2 = re.search(rit["a"], resto)
+    if not m2:
+        return None
+    return testo[m.start():m.end() + m2.start()]
 
 
 def estrai_tutto() -> None:
@@ -133,21 +181,21 @@ def estrai_tutto() -> None:
         if not f.exists():
             print(f"--   {id_fonte}: testo non scaricato, salto")
             continue
-        estrattore = ESTRATTORI.get(fonte.get("estrattore", ""))
+        estrattore = ESTRATTORI.get(fonte.get("estrattore") or "")
         if not estrattore:
-            print(f"--   {id_fonte}: nessun estrattore indicato")
+            print(f"--   {id_fonte}: nessun estrattore indicato (fonte scaricata e collegamento verificato, lettura da scrivere)")
             continue
         testo = f.read_text(encoding="utf-8")
         rit = fonte.get("ritaglio")
         if rit:
-            # Una Gazzetta Ufficiale contiene più atti: si tiene solo quello della fonte
-            inizi = list(re.finditer(rit["da"], testo))
-            m = inizi[-1] if inizi else None  # l'ultima: l'indice della Gazzetta cita l'atto prima del suo testo
-            if m:
-                testo = testo[m.start():]
-                m2 = re.search(rit["a"], testo[len(m.group(0)):])
-                if m2:
-                    testo = testo[:len(m.group(0)) + m2.start()]
+            # Una Gazzetta Ufficiale contiene più atti: si tiene solo quello della fonte.
+            # Se non si trovano con certezza inizio e fine dell'atto, NON si estrae nulla:
+            # meglio zero definizioni che definizioni attribuite all'atto sbagliato.
+            testo = ritaglia(testo, rit)
+            if testo is None:
+                print(f"!!   {id_fonte}: inizio o fine dell'atto non trovati nel documento, nessuna estrazione")
+                scrivi_json(CANDIDATI / f"{id_fonte}.json", {"fonte": id_fonte, "estratto_il": adesso(), "voci": [], "errore": "ritaglio dell'atto non riuscito"})
+                continue
         candidati = estrattore(testo, fonte)
         scrivi_json(CANDIDATI / f"{id_fonte}.json", {"fonte": id_fonte, "estratto_il": adesso(), "voci": candidati})
         print(f"OK   {id_fonte}: {len(candidati)} definizioni candidate")
