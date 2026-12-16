@@ -60,6 +60,36 @@ def _divisione_colonne(pagina) -> float:
     return migliore
 
 
+def _testo_due_colonne_stessa_lingua(pagina) -> str:
+    """Pagina a due colonne nella stessa lingua (Gazzetta Ufficiale).
+
+    Le righe che attraversano lo spazio tra le colonne (titoli degli atti, intestazioni)
+    si tengono intere e vengono messe prima; poi tutta la colonna sinistra, poi la destra.
+    """
+    parole = pagina.extract_words(keep_blank_chars=False, use_text_flow=False) or []
+    if not parole:
+        return ""
+    meta = _divisione_colonne(pagina)
+    righe: dict[int, list] = {}
+    for w in parole:
+        righe.setdefault(round(w["top"] / 3), []).append(w)
+    intere, sx, dx = [], [], []
+    for chiave in sorted(righe):
+        ws = sorted(righe[chiave], key=lambda w: w["x0"])
+        testo = " ".join(w["text"] for w in ws)
+        a_sinistra = [w for w in ws if w["x1"] <= meta]
+        a_destra = [w for w in ws if w["x0"] >= meta]
+        a_cavallo = [w for w in ws if w["x0"] < meta < w["x1"]]
+        if a_cavallo or (a_sinistra and a_destra and min(w["x0"] for w in a_destra) - max(w["x1"] for w in a_sinistra) < 12):
+            intere.append((chiave, testo))
+        else:
+            if a_sinistra:
+                sx.append(" ".join(w["text"] for w in a_sinistra))
+            if a_destra:
+                dx.append(" ".join(w["text"] for w in a_destra))
+    return "\n".join([r for _, r in intere] + sx + dx)
+
+
 def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
     """Estrae il testo del PDF pagina per pagina.
 
@@ -74,7 +104,7 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
     sinistra, destra = [], []
     with pdfplumber.open(io.BytesIO(contenuto)) as pdf:
         for n, pagina in enumerate(pdf.pages, start=1):
-            if colonne == 2:
+            if colonne == 2 and fonte.get("lingue_colonne"):
                 meta = _divisione_colonne(pagina)
                 # within_bbox tiene solo le parole interamente dentro la metà: nessuna lettera
                 # della colonna accanto finisce nella colonna sbagliata
@@ -82,6 +112,8 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
                 d = pagina.within_bbox((meta, 0, pagina.width, pagina.height)).extract_text() or ""
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + s)
                 destra.append(f"\n[[PAGINA {n}]]\n" + d)
+            elif colonne == 2:
+                sinistra.append(f"\n[[PAGINA {n}]]\n" + _testo_due_colonne_stessa_lingua(pagina))
             else:
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + (pagina.extract_text() or ""))
     if colonne == 2 and fonte.get("lingue_colonne"):

@@ -38,7 +38,13 @@ def testo_italiano(d: dict) -> str | None:
     return t.get("testo")
 
 
+RIMANDO = re.compile(r"(quale|come) definit[oa] (al|all'|nell'|dall')|di cui all'articolo|ai sensi dell'articolo|as defined in|au sens de l'article", re.I)
+
+
 def confronta(a: str, b: str) -> dict:
+    if RIMANDO.search(a) or RIMANDO.search(b):
+        # Una delle due non definisce: rimanda alla definizione dell'altra fonte. Non è un'incongruenza.
+        return {"somiglianza": None, "esito": "rimando", "solo_nella_prima": [], "solo_nella_seconda": []}
     pa, pb = parole(a), parole(b)
     sa, sb = set(pa), set(pb)
     comuni = len(sa & sb)

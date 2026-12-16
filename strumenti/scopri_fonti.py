@@ -52,6 +52,15 @@ def _testo_pulito(s: str) -> str:
     return re.sub(r"\s+", " ", s or "").strip()
 
 
+def _pdf_nella_pagina(z: BeautifulSoup, base: str) -> dict:
+    pdf = {}
+    for a in z.find_all("a", href=True):
+        h = urljoin(base, a["href"])
+        if h.lower().endswith(".pdf") and "/files/pdf_" in h:
+            pdf.setdefault(h, _testo_pulito(a.get_text()))
+    return pdf
+
+
 def scopri_oiml() -> list[dict]:
     trovate = []
     for tipo, indice, schema in CATALOGHI_OIML:
@@ -69,12 +78,23 @@ def scopri_oiml() -> list[dict]:
             zp = pagina(url_pub)
             if zp is None:
                 continue
-            titolo = _testo_pulito((zp.find("h1") or zp.find("title")).get_text()) if (zp.find("h1") or zp.find("title")) else nome
-            pdf = {}
-            for a in zp.find_all("a", href=True):
-                h = urljoin(url_pub, a["href"])
-                if h.lower().endswith(".pdf") and "/files/pdf_" in h:
-                    pdf[h] = _testo_pulito(a.get_text())
+            titolo = _testo_pulito((zp.find("title") or zp.find("h1")).get_text()) if (zp.find("title") or zp.find("h1")) else nome
+            titolo = re.sub(r"\s*[—-]\s*International Organization of Legal Metrology\s*$", "", titolo)
+            pdf = _pdf_nella_pagina(zp, url_pub)
+            if not pdf:
+                # i file stanno nelle pagine delle edizioni (es. /recommendations/76/2006/): la prima è quella in vigore
+                edizioni = []
+                for a in zp.find_all("a", href=True):
+                    h = urljoin(url_pub, a["href"])
+                    if re.search(re.escape(url_pub.rstrip("/")) + r"/\d{4}/?$", h) and h not in edizioni:
+                        edizioni.append(h)
+                if edizioni:
+                    ze = pagina(edizioni[0])
+                    if ze is not None:
+                        pdf = _pdf_nella_pagina(ze, edizioni[0])
+                        te = ze.find("title")
+                        if te:
+                            titolo = re.sub(r"\s*[—-]\s*International Organization of Legal Metrology\s*$", "", _testo_pulito(te.get_text()))
             if not pdf:
                 continue
             # Preferenza: inglese ("-e") o bilingue inglese/francese ("-ef"); si evita il solo francese ("-f")
@@ -88,7 +108,7 @@ def scopri_oiml() -> list[dict]:
             trovate.append({
                 "id": f"oiml-{tipo.lower()}{int(num):03d}",
                 "ente": "OIML - Organizzazione Internazionale di Metrologia Legale",
-                "titolo": f"OIML {tipo} {num} - {titolo}",
+                "titolo": titolo if titolo.startswith("OIML") else f"OIML {tipo} {num} - {titolo}",
                 "edizione": f"file {nome_file} (edizione indicata nel documento)",
                 "categoria": "oiml", "lingua_originale": "en", "testo_ufficiale_italiano": False,
                 "url": scelto, "url_alternativi": [u for u in pdf if u != scelto][:3], "url_pagina": url_pub,

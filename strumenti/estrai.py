@@ -42,7 +42,7 @@ def _pulisci(s: str) -> str:
 
 def _sezioni_definizioni(testo: str):
     """Restituisce (articolo, inizio, fine) per ogni articolo intitolato 'Definizioni'."""
-    titoli = list(re.finditer(r"(?m)^\s*(Articolo|Art\.)\s*(\d+(?:-?(?:bis|ter|quater))?)\.?\s*$", testo))
+    titoli = list(re.finditer(r"(?m)^\s*(Articolo|Art\.)\s*([A-Z]?\d+(?:-?(?:bis|ter|quater))?)\.?\s*$", testo))
     for i, m in enumerate(titoli):
         fine = titoli[i + 1].start() if i + 1 < len(titoli) else len(testo)
         corpo = testo[m.end():fine]
@@ -55,7 +55,9 @@ def atto_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
     risultati = []
     for articolo, inizio, fine in _sezioni_definizioni(testo):
         blocco = testo[inizio:fine]
-        voci = list(re.finditer(r"(?m)^\s*(\d+)\)\s*«([^»]+)»\s*:?", blocco))
+        voci = list(re.finditer(r"(?m)^\s*(\d+)\)\s*\n?\s*«([^»]+)»\s*:?", blocco))
+        if not voci:  # atti più vecchi: lettere a), b) ... con o senza virgolette
+            voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2})\)\s*\n?\s*[«\"“]?([^«»\"“”:;\n]{2,120}?)[»\"”]?\s*:", blocco))
         for j, v in enumerate(voci):
             fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(blocco)
             risultati.append({
@@ -74,7 +76,7 @@ def atto_it_definizioni(testo: str, fonte: dict) -> list[dict]:
     risultati = []
     for articolo, inizio, fine in _sezioni_definizioni(testo):
         blocco = testo[inizio:fine]
-        voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2}(?:-bis|-ter)?)\)\s*[«\"“]?([^«»\"“”:]{2,120}?)[»\"”]?\s*:", blocco))
+        voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2}(?:-bis|-ter)?)\)\s*\n?\s*[«\"“]?([^«»\"“”:;\n]{2,120}?)[»\"”]?\s*:", blocco))
         for j, v in enumerate(voci):
             fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(blocco)
             risultati.append({

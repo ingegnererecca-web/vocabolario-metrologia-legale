@@ -239,10 +239,10 @@
     if (s.differenze_tra_fonti) h += blocco("Differenze tra le fonti", spiegazione(s.differenze_tra_fonti.testo ? s.differenze_tra_fonti : { testo: s.differenze_tra_fonti }));
     var inc = s.incongruenze_rilevate && s.incongruenze_rilevate.confronti;
     if (inc && inc.length) {
-      var ETI = { uguale: ["ok", "uguali"], parziale: ["no", "in parte diverse"], diversa: ["no", "diverse"] };
+      var ETI = { uguale: ["ok", "uguali"], parziale: ["no", "in parte diverse"], diversa: ["no", "diverse"], rimando: ["neutro", "una rimanda all'altra"] };
       h += blocco("Incongruenze tra le fonti (confronto automatico)", '<div class="box">' + inc.map(function (c) {
         var e = ETI[c.esito] || ["neutro", c.esito];
-        return '<div style="margin-bottom:8px"><span class="etichetta ' + e[0] + '">' + e[1] + ' (' + Math.round(c.somiglianza * 100) + '% simili)</span> ' +
+        return '<div style="margin-bottom:8px"><span class="etichetta ' + e[0] + '">' + e[1] + (c.somiglianza == null ? '' : ' (' + Math.round(c.somiglianza * 100) + '% simili)') + '</span> ' +
           esc(c.fonte_1) + ' (' + esc(c.riferimento_1) + ') ↔ ' + esc(c.fonte_2) + ' (' + esc(c.riferimento_2) + ')' +
           (c.solo_nella_prima && c.solo_nella_prima.length ? '<br><small>Solo nella prima: <i>' + esc(c.solo_nella_prima.join(", ")) + '</i></small>' : '') +
           (c.solo_nella_seconda && c.solo_nella_seconda.length ? '<br><small>Solo nella seconda: <i>' + esc(c.solo_nella_seconda.join(", ")) + '</i></small>' : '') + '</div>';

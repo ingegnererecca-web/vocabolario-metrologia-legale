@@ -212,3 +212,17 @@ def test_terminologia_oiml_legge_solo_la_sezione_di_terminologia():
     assert [v["numero"] for v in voci] == ["T.1", "T.1.1"]
     assert voci[0]["termine"] == "fake instrument"
     assert voci[1]["testo_verbatim"] == "T.1.1 fake error difference between two imaginary values"
+
+
+def test_atto_ue_con_numero_a_capo_e_articolo_r1():
+    testo = "Articolo R1\nDefinizioni\nAi fini del presente atto si intende per:\n1)\n«messa a disposizione»: fornitura finta;\n2)\n«fabbricante»: persona finta;\nArticolo R2\nAltro\n"
+    voci = estrai.atto_ue_definizioni(testo, {})
+    assert [v["termine"] for v in voci] == ["messa a disposizione", "fabbricante"]
+    assert voci[0]["riferimento"] == "Articolo R1, punto 1"
+
+
+def test_incongruenze_riconosce_il_rimando():
+    import incongruenze
+    a = "15) «accreditamento»: accreditamento quale definito all'articolo 2, punto 10, del regolamento (CE) n. 765/2008;"
+    b = "10) «accreditamento»: attestazione da parte di un organismo nazionale di accreditamento che certifica che un determinato organismo soddisfa i criteri"
+    assert incongruenze.confronta(a, b)["esito"] == "rimando"
