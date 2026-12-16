@@ -6,6 +6,10 @@ on:
       fonte:
         description: "id della fonte da provare (es. it-dlgs-84-2016)"
         required: true
+      cerca:
+        description: "espressione da cercare nel testo scaricato (facoltativa)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -23,6 +27,11 @@ jobs:
         run: python strumenti/scarica_fonti.py --solo "${{ github.event.inputs.fonte }}"
       - name: Trova le definizioni
         run: python strumenti/estrai.py | grep -F "${{ github.event.inputs.fonte }}" || true
+      - name: Cerca nel testo
+        if: ${{ github.event.inputs.cerca != '' }}
+        run: |
+          echo "=====RICERCA====="
+          grep -n -i -E -B2 -A6 "${{ github.event.inputs.cerca }}" "dati/cache/${{ github.event.inputs.fonte }}.txt" | head -300 || true
       - name: Diagnostica
         run: |
           python strumenti/diagnostica.py > /dev/null
