@@ -147,14 +147,27 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
     Solo la prima colonna nei documenti bilingui. Ogni voce va controllata a vista prima dell'approvazione.
     """
     testo = testo.split("[[COLONNA DESTRA]]")[0]
-    titolo = re.search(r"(?im)^\s*(?:T|\d{1,2})?\s*\.?\s*(Terminology|Terms and definitions|Definitions)\s*(\([^)\n]*\))?\s*$", testo)
-    if not titolo:
-        return []
-    sezione = testo[titolo.end():]
-    # fine della sezione: il prossimo titolo di capitolo ("1 Scope", "3 Classification and description")
-    fine_sez = re.search(r"(?m)^\s*\d{1,2}\s+[A-Z][A-Za-z,\- ]{2,60}$", sezione)
-    if fine_sez and fine_sez.start() > 200:
-        sezione = sezione[:fine_sez.start()]
+    # Capitoli del documento: "T Terminology", "2 TERMINOLOGY", "3 Terms relating to quantity", "1 Scope"...
+    # (senza i puntini dell'indice). Si leggono i capitoli il cui titolo parla di terminologia o definizioni.
+    capitoli = [m for m in re.finditer(r"(?m)^\s*(T|\d{1,2})\s*\.?[ \t]+([A-Z][^\n]{2,80}?)\s*$", testo) if not re.search(r"\.{4,}", m.group(0))]
+    spezzoni = []
+    for i, m in enumerate(capitoli):
+        if re.search(r"(?i)terminolog|\bterms\b|definition", m.group(2)):
+            fine = capitoli[i + 1].start() if i + 1 < len(capitoli) else len(testo)
+            spezzoni.append((m.end(), fine))
+    if not spezzoni:
+        titolo = re.search(r"(?im)^\s*(Terminology|Terms and definitions|Definitions)\s*(\([^)\n]*\))?\s*$", testo)
+        if not titolo:
+            return []
+        spezzoni = [(titolo.end(), len(testo))]
+    risultati = []
+    for inizio_sez, fine_sez in spezzoni:
+        risultati.extend(_voci_sezione(testo, inizio_sez, fine_sez))
+    return risultati
+
+
+def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
+    sezione = testo[inizio_sez:fine_sez]
     voce = re.compile(r"(?m)^\s*((?:T|[A-Z]?\d{1,2})(?:\.\d{1,3})+)\.?[ \t]+([A-Za-z(][^\n]{1,120}?)\s*$|^\s*((?:T|[A-Z]?\d{1,2})(?:\.\d{1,3})+)\.?\s*$\n^(?!\[\[)([A-Za-z(][^\n]{1,120}?)\s*$")
     voci = [v for v in voce.finditer(sezione) if not re.search(r"\.{4,}", v.group(0))]
     risultati = []
@@ -173,7 +186,7 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
             "testo_verbatim": _pulisci(f"{numero} {termine} {definizione}"),
             "riferimento": f"voce {numero}",
             "pagina": None,
-            "estratto_fonte": _estratto(testo, titolo.end() + v.start(), titolo.end() + fine_voce),
+            "estratto_fonte": _estratto(testo, inizio_sez + v.start(), inizio_sez + fine_voce),
         })
     return risultati
 

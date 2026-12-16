@@ -68,7 +68,7 @@ jobs:
               r = requests.get(u, headers={"User-Agent": "VocabolarioMetrologiaLegale/1.0"}, timeout=60)
           print("HTTP", r.status_code, r.headers.get("Content-Type"), len(r.content))
           z = BeautifulSoup(r.content, "html.parser")
-          for a in z.find_all("a", href=True)[:400]:
+          for a in z.find_all("a", href=True)[:3000]:
               print(a["href"], "|", re.sub(r"\s+", " ", a.get_text()).strip()[:80])
           EOF2
       - name: Prendi i documenti scaricati dall'ultimo giro

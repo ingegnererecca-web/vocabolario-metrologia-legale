@@ -53,3 +53,37 @@ def test_r80_capitolo_numerato_in_maiuscolo():
     voci = terminologia_oiml(R80, {})
     assert [v["termine"] for v in voci] == ["Transportable measuring tank", "Measuring compartment"]
     assert voci[0]["testo_verbatim"].endswith("several measuring compartments.")
+
+
+W61 = """Contents
+2 Terms relating to prepackages ................................................ 7
+2.1 Prepackage........................................................................ 7
+[[PAGINA 7]]
+WELMEC 6.1, Issue 2: Definitions of terms
+2 Terms relating to prepackages
+This paragraph gives three basic definitions: prepackage, packing material and medium
+and three definitions that derive from that: product, container and content.
+2.1 Prepackage
+Prepackage – combination of a product and the packing material in which it was put,
+- without the purchaser present at the time of packing when the actual quantity of
+product was determined, and
+- the quantity cannot be altered without opening the packing material.
+Note 1: a prepackage is also called a prepacked product.
+2.2 Packing material
+Packing material – everything of the prepackage that is intended to be left over after use
+of the product, except for items naturally in the product.
+3 Terms relating to quantity
+3.1 Nominal quantity of product
+Nominal quantity of product – the quantity of product in a prepackage declared on the
+label by the packer.
+5 Bibliography
+5.1 Directive 76/211/EEC
+Council Directive of 20 January 1976.
+"""
+
+
+def test_welmec_capitoli_di_termini():
+    voci = terminologia_oiml(W61, {})
+    assert [(v["numero"], v["termine"]) for v in voci] == [("2.1", "Prepackage"), ("2.2", "Packing material"), ("3.1", "Nominal quantity of product")]
+    assert voci[0]["testo_verbatim"].endswith("without opening the packing material.")
+    assert "Bibliography" not in " ".join(v["testo_verbatim"] for v in voci)
