@@ -7,7 +7,7 @@ Serve solo a chi sviluppa il programma; non è parte del vocabolario.
 import re
 from comune import DATI, carica_fonti, file_testo
 
-CHIAVI = ["0.05", "2.01", "2.09", "Articolo 4", "Art. 4", "Art. 2", "Definizioni", "2.39", "2.26"]
+CHIAVI = ["0.05", "2.01", "2.09", "Articolo 4", "Art. 4", "Art. 2", "Art. 2.", "Definizioni", "2.39", "2.26", "DECRETO 21 aprile 2017", "DECRETO LEGISLATIVO 19 maggio 2016"]
 
 
 def main():

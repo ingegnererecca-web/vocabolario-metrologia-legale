@@ -118,3 +118,38 @@ def test_incongruenze_distingue_uguale_parziale_diversa():
     assert incongruenze.confronta(a, b)["esito"] in ("diversa", "parziale")
     c = "attività di controllo metrologico legale per verificare il rispetto delle leggi"
     assert incongruenze.confronta(a, c)["esito"] == "diversa"
+
+
+VOCABOLARIO_FINTO = """
+[[PAGINA 10]]
+0.05
+maximum permissible measurement error
+maximum permissible error
+limit of error
+extreme value of measurement error, with
+respect to a known reference quantity value
+Note 1 Usually the term is used in plural.
+0.06
+intrinsic error
+error of indication, determined under reference
+conditions
+2.39 (6.11)
+calibration
+operation that, under specified conditions, in a first
+step, establishes a relation
+NOTE 1 A calibration may be expressed.
+[[COLONNA DESTRA]]
+0.05
+erreur maximale tolérée
+valeur extrême de l'erreur de mesure
+"""
+
+
+def test_vocabolario_numerato_legge_solo_la_prima_colonna():
+    voci = estrai.vocabolario_numerato(VOCABOLARIO_FINTO, {})
+    assert [v["numero"] for v in voci] == ["0.05", "0.06", "2.39"]
+    assert voci[0]["termine"] == "maximum permissible measurement error"
+    assert voci[0]["testo_verbatim"].startswith("0.05 maximum permissible measurement error maximum permissible error limit of error extreme value")
+    assert "Note 1" not in voci[0]["testo_verbatim"]
+    assert voci[0]["pagina"] == 10
+    assert voci[2]["termine"] == "calibration" and "NOTE" not in voci[2]["testo_verbatim"]

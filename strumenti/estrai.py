@@ -95,13 +95,17 @@ def vocabolario_numerato(testo: str, fonte: dict) -> list[dict]:
     ogni voce estratta va guardata da una persona prima di essere approvata.
     """
     risultati = []
-    voci = list(re.finditer(r"(?m)^\s*([A-Z]?\d{1,2}\.\d{1,3})\s*$\n^(.+)$", testo))
+    # Documenti bilingui: si legge solo la prima colonna (prima lingua), vedi scarica_fonti.py
+    testo = testo.split("[[COLONNA DESTRA]]")[0]
+    # Voce: riga con il solo numero ("0.05", "A.1", oppure "2.39 (6.11)" nel VIM), poi la riga del termine
+    voci = list(re.finditer(r"(?m)^\s*([A-Z]?\d{1,2}\.\d{1,3})(?:\s*\([\d.]+\))?\s*$\n^(?!\[\[)(.+)$", testo))
     for j, v in enumerate(voci):
         fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(testo)
-        corpo = testo[v.end():fine_voce]
-        corpo = re.split(r"(?m)^\s*(NOTE|Note|NOTA)\b", corpo)[0]  # le note sono a parte
+        corpo = testo[v.start():fine_voce]
+        # La voce finisce dove cominciano note, esempi o rimandi: quelli restano nell'estratto
+        corpo = re.split(r"(?m)^\s*(NOTE|Note|NOTA|EXAMPLE|Example|ESEMPIO|Esempio|\[OIML|\[JCGM|\[ISO|\[IEC)\b", corpo)[0]
         definizione = _pulisci(corpo)
-        if not definizione:
+        if len(definizione) < 15:
             continue
         risultati.append({
             "numero": v.group(1),
@@ -133,20 +137,49 @@ def estrai_tutto() -> None:
         if not estrattore:
             print(f"--   {id_fonte}: nessun estrattore indicato")
             continue
-        candidati = estrattore(f.read_text(encoding="utf-8"), fonte)
+        testo = f.read_text(encoding="utf-8")
+        rit = fonte.get("ritaglio")
+        if rit:
+            # Una Gazzetta Ufficiale contiene più atti: si tiene solo quello della fonte
+            m = re.search(rit["da"], testo)
+            if m:
+                testo = testo[m.start():]
+                m2 = re.search(rit["a"], testo[len(m.group(0)):])
+                if m2:
+                    testo = testo[:len(m.group(0)) + m2.start()]
+        candidati = estrattore(testo, fonte)
         scrivi_json(CANDIDATI / f"{id_fonte}.json", {"fonte": id_fonte, "estratto_il": adesso(), "voci": candidati})
         print(f"OK   {id_fonte}: {len(candidati)} definizioni candidate")
 
 
+def _indice_termini_stranieri() -> dict[tuple[str, str], str]:
+    """(lingua, termine normalizzato) -> id della scheda, per agganciare le fonti straniere alle schede italiane."""
+    indice = {}
+    for percorso in TERMINI.glob("*.json"):
+        s = leggi_json(percorso)
+        for lingua, termine in (s.get("termini_altre_lingue") or {}).items():
+            indice[(lingua, slug(termine))] = s["id"]
+    return indice
+
+
 def unisci_candidati() -> None:
-    """Aggiunge ogni candidato alla scheda del suo termine, senza toccare le parti redazionali."""
+    """Aggiunge ogni candidato alla scheda del suo termine, senza toccare le parti redazionali.
+
+    Una fonte straniera (per esempio il VIML in inglese) finisce nella scheda italiana che
+    dichiara quel termine in 'termini_altre_lingue'; se non c'è, nasce una scheda nuova
+    con il termine straniero, da tradurre e rinominare a mano.
+    """
     fonti = carica_fonti()
+    indice = _indice_termini_stranieri()
     for file_c in sorted(CANDIDATI.glob("*.json")):
         dati = leggi_json(file_c)
         fonte = fonti.get(dati["fonte"], {})
         italiano_ufficiale = fonte.get("testo_ufficiale_italiano", False)
+        lingua = fonte.get("lingua_originale", "xx")
         for voce in dati["voci"]:
             chiave = slug(voce["termine"])
+            if not italiano_ufficiale:
+                chiave = indice.get((lingua, chiave), chiave)
             percorso = TERMINI / f"{chiave}.json"
             scheda = leggi_json(percorso) or nuova_scheda(voce["termine"], italiano_ufficiale, fonte)
             gia = any(d["fonte_id"] == dati["fonte"] and d["riferimento"] == voce["riferimento"]

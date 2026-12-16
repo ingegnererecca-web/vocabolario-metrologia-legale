@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import io
+import re
 import sys
 
 import requests
@@ -28,13 +29,49 @@ INTESTAZIONI = {
 MINIMO_BYTE = 20000  # sotto questa misura non è il documento, ma una pagina di errore o di attesa
 
 
-def testo_da_pdf(contenuto: bytes) -> str:
+def _togli_righe_di_servizio(testo: str, schemi: list[str]) -> str:
+    """Toglie intestazioni e piè di pagina ripetuti (titolo del documento, numero di pagina).
+
+    Sono righe di impaginazione, non di contenuto: lasciarle spezzerebbe le definizioni
+    a cavallo di due pagine. Gli schemi sono dichiarati nel registro delle fonti.
+    """
+    if not schemi:
+        return testo
+    regex = [re.compile(s) for s in schemi]
+    return "\n".join(r for r in testo.split("\n") if not any(x.match(r.strip()) for x in regex))
+
+
+def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
+    """Estrae il testo del PDF pagina per pagina.
+
+    Se la fonte ha 'colonne: 2' (documenti bilingui come VIML e VIM, inglese a sinistra
+    e francese a destra) ogni pagina viene letta mezza alla volta, così le due lingue
+    non si mescolano riga per riga. Il testo esce con tutta la colonna sinistra
+    (prima lingua) e poi, dopo il segno [[COLONNA DESTRA]], tutta la colonna destra.
+    """
     import pdfplumber
-    pagine = []
+    fonte = fonte or {}
+    colonne = int(fonte.get("colonne", 1))
+    sinistra, destra = [], []
     with pdfplumber.open(io.BytesIO(contenuto)) as pdf:
         for n, pagina in enumerate(pdf.pages, start=1):
-            pagine.append(f"\n[[PAGINA {n}]]\n" + (pagina.extract_text() or ""))
-    return "".join(pagine)
+            if colonne == 2:
+                meta = pagina.width / 2
+                s = pagina.crop((0, 0, meta, pagina.height)).extract_text() or ""
+                d = pagina.crop((meta, 0, pagina.width, pagina.height)).extract_text() or ""
+                sinistra.append(f"\n[[PAGINA {n}]]\n" + s)
+                destra.append(f"\n[[PAGINA {n}]]\n" + d)
+            else:
+                sinistra.append(f"\n[[PAGINA {n}]]\n" + (pagina.extract_text() or ""))
+    if colonne == 2 and fonte.get("lingue_colonne"):
+        # bilingue: tutta la colonna sinistra (prima lingua), poi tutta la destra
+        testo = "".join(sinistra) + "\n[[COLONNA DESTRA]]\n" + "".join(destra)
+    elif colonne == 2:
+        # stessa lingua su due colonne (Gazzetta Ufficiale): pagina per pagina, prima sinistra poi destra
+        testo = "".join(s + "\n" + d.split("\n", 2)[-1] for s, d in zip(sinistra, destra))
+    else:
+        testo = "".join(sinistra)
+    return _togli_righe_di_servizio(testo, fonte.get("righe_di_servizio", []))
 
 
 def testo_da_html(contenuto: bytes) -> str:
@@ -63,9 +100,15 @@ def scarica(fonte: dict) -> dict:
     if not indirizzi:
         esito.update(ok=False, errore="indirizzo mancante nel registro")
         return esito
-    r, errore, tentativi = None, None, []
+    r, errore, tentativi, testo, formato = None, None, [], "", fonte.get("formato", "html")
+    atteso = fonte.get("controllo_contenuto")
     for url in indirizzi:
         r, errore = _prova(url)
+        if not errore:
+            formato = "pdf" if ("pdf" in r.headers.get("Content-Type", "") or r.content[:5] == b"%PDF-") else fonte.get("formato", "html")
+            testo = testo_da_pdf(r.content, fonte) if formato == "pdf" else testo_da_html(r.content)
+            if atteso and " ".join(atteso.split()) not in " ".join(testo.split()):
+                errore = f"il documento non contiene il testo atteso «{atteso}»"
         tentativi.append(f"{url} -> {errore or 'ok'}")
         if not errore:
             esito["url_usato"] = url
@@ -75,12 +118,8 @@ def scarica(fonte: dict) -> dict:
         esito.update(ok=False, errore=errore, http=getattr(r, "status_code", None))
         return esito
     esito["http"] = r.status_code
-    formato = fonte.get("formato", "html")
-    if "pdf" in r.headers.get("Content-Type", "") or r.content[:5] == b"%PDF-":
-        formato = "pdf"
     contenuto = r.content
     file_cache(fonte["id"], formato).write_bytes(contenuto)
-    testo = testo_da_pdf(contenuto) if formato == "pdf" else testo_da_html(contenuto)
     file_testo(fonte["id"]).write_text(testo, encoding="utf-8")
     esito.update(ok=True, sha256=impronta(contenuto), byte=len(contenuto), url_finale=r.url)
     return esito

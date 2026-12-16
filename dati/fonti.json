@@ -59,7 +59,16 @@
       "estrattore": "vocabolario_numerato",
       "diritti": "da chiarire: documento OIML protetto da diritto d'autore; pubblicare come breve citazione con fonte o chiedere permesso all'OIML",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "colonne": 2,
+      "lingue_colonne": [
+        "en",
+        "fr"
+      ],
+      "righe_di_servizio": [
+        "^OIML V 1:2022 \\(E/F\\)$",
+        "^\\d{1,3}$"
+      ]
     },
     {
       "id": "jcgm-200-2012",
@@ -77,6 +86,17 @@
       "url_verificato": false,
       "url_alternativi": [
         "https://www.bipm.org/en/doi/10.59161/jcgm200-2012"
+      ],
+      "colonne": 2,
+      "lingue_colonne": [
+        "en",
+        "fr"
+      ],
+      "righe_di_servizio": [
+        "^JCGM 200:2012\\(E/F\\)$",
+        "^\\d{1,3}\\s*© JCGM 2012.*$",
+        "^© JCGM 2012.*$",
+        "^\\d{1,3}$"
       ]
     },
     {
@@ -87,12 +107,23 @@
       "categoria": "legge_it",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": null,
-      "formato": "html",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2016/05/30/125/sg/pdf",
+      "formato": "pdf",
       "estrattore": "atto_it_definizioni",
       "diritti": "libero: atto ufficiale (art. 5 legge 633/1941)",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "url_alternativi": [
+        "https://www.gazzettaufficiale.it/eli/gu/2016/07/08/158/sg/pdf",
+        "https://www.gazzettaufficiale.it/eli/gu/2016/05/16/113/sg/pdf"
+      ],
+      "colonne": 2,
+      "controllo_contenuto": "19 maggio 2016, n. 84",
+      "ritaglio": {
+        "da": "DECRETO LEGISLATIVO 19 maggio 2016, n\\. 84",
+        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO|LEGGE|DECRETO DEL PRESIDENTE)\\s+\\d{1,2} \\w+ 2016, n\\. (?!84\\b)\\d+"
+      },
+      "nota": "Gli indirizzi della Gazzetta Ufficiale sono candidati: il programma accetta solo il documento che contiene davvero il decreto (controllo_contenuto)."
     },
     {
       "id": "it-dm-93-2017",
@@ -102,15 +133,23 @@
       "categoria": "legge_it",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": "https://www.normattiva.it/eli/id/2017/06/20/17G00102/CONSOLIDATED",
-      "formato": "html",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2017/06/20/141/sg/pdf",
+      "formato": "pdf",
       "estrattore": "atto_it_definizioni",
       "diritti": "libero: atto ufficiale (art. 5 legge 633/1941)",
       "in_vigore": true,
       "url_verificato": false,
       "url_alternativi": [
-        "https://www.gazzettaufficiale.it/eli/gu/2017/06/20/141/sg/pdf"
-      ]
+        "https://www.normattiva.it/eli/id/2017/06/20/17G00102/CONSOLIDATED"
+      ],
+      "url_riferimento": "https://www.normattiva.it/eli/id/2017/06/20/17G00102/CONSOLIDATED",
+      "nota": "La pagina Normattiva carica gli articoli con JavaScript e non contiene il testo: si scarica la Gazzetta Ufficiale (PDF) e si cita Normattiva come riferimento.",
+      "colonne": 2,
+      "controllo_contenuto": "21 aprile 2017, n. 93",
+      "ritaglio": {
+        "da": "DECRETO 21 aprile 2017, n\\. 93",
+        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO|LEGGE|DECRETO DEL PRESIDENTE)\\s+\\d{1,2} \\w+ 2017, n\\. (?!93\\b)\\d+"
+      }
     }
   ]
 }
