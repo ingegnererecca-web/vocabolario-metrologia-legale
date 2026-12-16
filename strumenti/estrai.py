@@ -42,7 +42,7 @@ def _pulisci(s: str) -> str:
 
 def _sezioni_definizioni(testo: str):
     """Restituisce (articolo, inizio, fine) per ogni articolo intitolato 'Definizioni'."""
-    titoli = list(re.finditer(r"(?m)^\s*(Articolo|Art\.)\s*(\d+[a-z\-]*)\s*$", testo))
+    titoli = list(re.finditer(r"(?m)^\s*(Articolo|Art\.)\s*(\d+(?:-?(?:bis|ter|quater))?)\.?\s*$", testo))
     for i, m in enumerate(titoli):
         fine = titoli[i + 1].start() if i + 1 < len(titoli) else len(testo)
         corpo = testo[m.end():fine]
@@ -141,7 +141,8 @@ def estrai_tutto() -> None:
         rit = fonte.get("ritaglio")
         if rit:
             # Una Gazzetta Ufficiale contiene più atti: si tiene solo quello della fonte
-            m = re.search(rit["da"], testo)
+            inizi = list(re.finditer(rit["da"], testo))
+            m = inizi[-1] if inizi else None  # l'ultima: l'indice della Gazzetta cita l'atto prima del suo testo
             if m:
                 testo = testo[m.start():]
                 m2 = re.search(rit["a"], testo[len(m.group(0)):])

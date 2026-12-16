@@ -153,3 +153,25 @@ def test_vocabolario_numerato_legge_solo_la_prima_colonna():
     assert "Note 1" not in voci[0]["testo_verbatim"]
     assert voci[0]["pagina"] == 10
     assert voci[2]["termine"] == "calibration" and "NOTE" not in voci[2]["testo_verbatim"]
+
+
+GAZZETTA_FINTA = """
+Art. 1.
+Oggetto
+1. Testo finto.
+Art. 2.
+Definizioni
+1. Ai fini del presente decreto si intende per:
+a) «strumento finto»: apparecchio
+immaginario usato nelle prove;
+b) «organismo finto»: ente immaginario;
+Art. 3.
+Altro
+"""
+
+
+def test_atto_italiano_con_punto_dopo_il_numero():
+    voci = estrai.atto_it_definizioni(GAZZETTA_FINTA, {})
+    assert [v["termine"] for v in voci] == ["strumento finto", "organismo finto"]
+    assert voci[0]["testo_verbatim"] == "a) «strumento finto»: apparecchio immaginario usato nelle prove;"
+    assert voci[0]["riferimento"] == "Art. 2, lettera a)"

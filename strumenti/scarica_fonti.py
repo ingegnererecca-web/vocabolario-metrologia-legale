@@ -41,6 +41,25 @@ def _togli_righe_di_servizio(testo: str, schemi: list[str]) -> str:
     return "\n".join(r for r in testo.split("\n") if not any(x.match(r.strip()) for x in regex))
 
 
+def _divisione_colonne(pagina) -> float:
+    """Trova la linea verticale che separa le due colonne.
+
+    Prova le posizioni tra il 40 % e il 60 % della larghezza e sceglie quella
+    attraversata dal minor numero di parole (lo spazio bianco tra le colonne).
+    """
+    larghezza = pagina.width
+    parole = pagina.extract_words() or []
+    migliore, minimo = larghezza / 2, None
+    passo = larghezza / 200
+    x = larghezza * 0.40
+    while x <= larghezza * 0.60:
+        attraversate = sum(1 for w in parole if w["x0"] < x < w["x1"])
+        if minimo is None or attraversate < minimo or (attraversate == minimo and abs(x - larghezza / 2) < abs(migliore - larghezza / 2)):
+            migliore, minimo = x, attraversate
+        x += passo
+    return migliore
+
+
 def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
     """Estrae il testo del PDF pagina per pagina.
 
@@ -56,9 +75,11 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
     with pdfplumber.open(io.BytesIO(contenuto)) as pdf:
         for n, pagina in enumerate(pdf.pages, start=1):
             if colonne == 2:
-                meta = pagina.width / 2
-                s = pagina.crop((0, 0, meta, pagina.height)).extract_text() or ""
-                d = pagina.crop((meta, 0, pagina.width, pagina.height)).extract_text() or ""
+                meta = _divisione_colonne(pagina)
+                # within_bbox tiene solo le parole interamente dentro la metà: nessuna lettera
+                # della colonna accanto finisce nella colonna sbagliata
+                s = pagina.within_bbox((0, 0, meta, pagina.height)).extract_text() or ""
+                d = pagina.within_bbox((meta, 0, pagina.width, pagina.height)).extract_text() or ""
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + s)
                 destra.append(f"\n[[PAGINA {n}]]\n" + d)
             else:
