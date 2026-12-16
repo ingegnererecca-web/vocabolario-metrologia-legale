@@ -119,10 +119,8 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
     if colonne == 2 and fonte.get("lingue_colonne"):
         # bilingue: tutta la colonna sinistra (prima lingua), poi tutta la destra
         testo = "".join(sinistra) + "\n[[COLONNA DESTRA]]\n" + "".join(destra)
-    elif colonne == 2:
-        # stessa lingua su due colonne (Gazzetta Ufficiale): pagina per pagina, prima sinistra poi destra
-        testo = "".join(s + "\n" + d.split("\n", 2)[-1] for s, d in zip(sinistra, destra))
     else:
+        # una colonna, oppure due colonne nella stessa lingua già messe in ordine pagina per pagina
         testo = "".join(sinistra)
     return _togli_righe_di_servizio(testo, fonte.get("righe_di_servizio", []))
 
