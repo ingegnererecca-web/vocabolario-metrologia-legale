@@ -65,14 +65,32 @@ def _sezioni_definizioni(testo: str):
             yield f"{tipo} {numero}", m.end(), fine
 
 
+_INTENDE_PER = re.compile(r"(?i)(?:s[’']\s*intende|si intende|si intendono|valgono le seguenti definizioni)[^\n]{0,40}:")
+_PROSSIMO_ARTICOLO = re.compile(r"(?m)^\s*Articolo\s+\d+")
+
+
+def _sezioni_ue(testo: str):
+    """Gli articoli 'Definizioni' e, se non ce ne sono, i paragrafi 'Ai fini della presente direttiva s'intende per:'
+    (direttive più vecchie, come la 2009/23/CE, dove le definizioni stanno nell'articolo 2 senza titolo)."""
+    trovate = list(_sezioni_definizioni(testo))
+    if trovate:
+        yield from trovate
+        return
+    for m in _INTENDE_PER.finditer(testo):
+        prima = testo[:m.start()]
+        art = re.findall(r"(?m)^\s*Articolo\s+(\d+)", prima)
+        m2 = _PROSSIMO_ARTICOLO.search(testo, m.end())
+        yield f"Articolo {art[-1] if art else '?'}", m.end(), (m2.start() if m2 else len(testo))
+
+
 def atto_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
     """Atti UE in italiano: '1) «termine»: definizione;'"""
     risultati = []
-    for articolo, inizio, fine in _sezioni_definizioni(testo):
+    for articolo, inizio, fine in _sezioni_ue(testo):
         blocco = testo[inizio:fine]
-        voci = list(re.finditer(r"(?m)^\s*(\d+)\)\s*\n?\s*«([^»]+)»\s*:?", blocco))
+        voci = list(re.finditer(r"(?m)^\s*(\d+)\)\s*«([^»]+)»\s*:?", blocco))
         if not voci:  # atti più vecchi: lettere a), b) ... con o senza virgolette
-            voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2})\)\s*\n?\s*[«\"“]?([^«»\"“”:;\n]{2,120}?)[»\"”]?\s*:", blocco))
+            voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2})\)\s*[«\"“]?([^«»\"“”:;\n]{2,120}?)[»\"”]?\s*:", blocco))
         for j, v in enumerate(voci):
             fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(blocco)
             risultati.append({
@@ -265,23 +283,24 @@ _TITOLI_DEFINIZIONI = re.compile(
 _TITOLO_QUALSIASI = re.compile(r"(?m)^\s*(?:Art(?:icolo|icle|ikel|[ií]culo|igo)?\.?|§|Section|Regulation|Hoofdstuk|Chapter|Capo|Titolo|Kapitel)\s*\d+[a-z]?\b")
 
 
-def _sezione_definizioni_generica(testo: str, fonte: dict) -> tuple[str, int]:
-    """Il pezzo di testo in cui cercare le voci: tutto il documento se la fonte dice sezione_intera,
-    altrimenti dal primo titolo che parla di definizioni fino al titolo successivo."""
+def _sezioni_definizioni_generiche(testo: str, fonte: dict) -> list[tuple[str, int]]:
+    """I pezzi di testo in cui cercare le voci: tutto il documento se la fonte dice sezione_intera,
+    altrimenti ogni titolo che parla di definizioni (anche nell'indice: lì il blocco sarà vuoto e non conta)
+    fino al titolo successivo."""
     if fonte.get("sezione_intera"):
-        return testo, 0
-    m = _TITOLI_DEFINIZIONI.search(testo)
-    if not m:
-        return "", 0
-    resto = testo[m.end():]
-    m2 = _TITOLO_QUALSIASI.search(resto, 1)
-    fine = m.end() + (m2.start() if m2 else len(resto))
-    return testo[m.end():fine], m.end()
+        return [(testo, 0)]
+    blocchi = []
+    for m in _TITOLI_DEFINIZIONI.finditer(testo):
+        resto = testo[m.end():]
+        m2 = _TITOLO_QUALSIASI.search(resto, 1)
+        fine = m.end() + (m2.start() if m2 else len(resto))
+        blocchi.append((testo[m.end():fine], m.end()))
+    return blocchi
 
 
 # Stile «"termine" means ...» delle leggi di lingua inglese (Regno Unito, Canada, India, Sudafrica, Australia)
 _VOCE_VIRGOLETTE = re.compile(
-    r"(?m)^\s*(?:\(?[a-z]{1,3}\)|\(\d{1,3}\))?\s*[“\"‘]([^”\"’\n]{2,100})[”\"’]\s*(?=,|\s+(?:means|includes|has|in relation|shall|is|are|refers|does not)\b)"
+    r"(?m)^\s*(?:\(?[a-z]{1,3}\)|\(\d{1,3}\))?\s*(?:[“\"]|‘‘|‘)([^”\"’\n]{2,100}?)(?:[”\"]|’’|’)\s*(?=,|\s*(?:means|includes|has|in relation|shall|is|are|refers|does not)\b)"
     r"|^\s*([a-z][\w\s()/,'’-]{1,60}?)\s*\n\s*(?=(?:means|includes|has the (?:same )?meaning)\b)"
 )
 # Stile «1. Termine: definizione» / «a. termine: definizione» / «1° terme : définition» (tedesco, olandese, svizzero, spagnolo, francese)
@@ -297,35 +316,42 @@ _STILI = {"virgolette": _VOCE_VIRGOLETTE, "elenco": _VOCE_ELENCO, "numero_tratti
 def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
     """Lettore generale per leggi e manuali in varie lingue. La fonte può indicare lo stile
     (virgolette, elenco, numero_trattino); se non lo indica si prova ogni stile e si tiene quello che trova più voci.
-    Le voci vengono prese solo dentro la sezione delle definizioni (o in tutto il documento se sezione_intera)."""
-    blocco, base = _sezione_definizioni_generica(testo, fonte)
-    if not blocco.strip():
-        return []
+    Le voci vengono prese dentro le sezioni di definizioni (o in tutto il documento se sezione_intera)."""
     stili = [fonte["stile"]] if fonte.get("stile") in _STILI else list(_STILI)
-    migliori: list = []
-    for nome in stili:
-        voci = [v for v in _STILI[nome].finditer(blocco)]
-        if len(voci) > len(migliori):
-            migliori = voci
     risultati = []
-    for j, v in enumerate(migliori):
-        fine = migliori[j + 1].start() if j + 1 < len(migliori) else len(blocco)
-        gruppi = [g for g in v.groups() if g]
-        termine = _pulisci(gruppi[-1]) if gruppi else ""
-        termine = termine.strip(" ,;.")
-        corpo = _pulisci(blocco[v.start():fine])
-        if len(termine) < 2 or len(corpo) < len(termine) + 10 or len(termine) > 100 or len(termine.split()) > 12 or sembra_un_requisito(corpo[len(termine):].lstrip(" :\"”»")):
+    for blocco, base in _sezioni_definizioni_generiche(testo, fonte):
+        if not blocco.strip():
             continue
-        risultati.append({
-            "numero": None,
-            "termine": termine,
-            "testo_verbatim": corpo,
-            "riferimento": f"{fonte.get('sezione', 'definizioni')}, voce \"{termine}\"",
-            "pagina": _pagina_di(testo, base + v.start()),
-            "estratto_fonte": _estratto(testo, base + v.start(), base + fine),
-        })
-    return risultati
-
+        migliori: list = []
+        for nome in stili:
+            voci = list(_STILI[nome].finditer(blocco))
+            if len(voci) > len(migliori):
+                migliori = voci
+        if len(migliori) < 2 and not fonte.get("sezione_intera"):
+            continue  # una voce sola: quasi sempre è l'indice o una citazione, non l'elenco delle definizioni
+        for j, v in enumerate(migliori):
+            fine = migliori[j + 1].start() if j + 1 < len(migliori) else len(blocco)
+            gruppi = [g for g in v.groups() if g]
+            termine = _pulisci(gruppi[-1]) if gruppi else ""
+            termine = termine.strip(" ,;.")
+            corpo = _pulisci(blocco[v.start():fine])
+            if len(termine) < 2 or len(corpo) < len(termine) + 10 or len(termine) > 100 or len(termine.split()) > 12 or sembra_un_requisito(corpo[len(termine):].lstrip(" :\"”»")):
+                continue
+            risultati.append({
+                "numero": None,
+                "termine": termine,
+                "testo_verbatim": corpo,
+                "riferimento": f"{fonte.get('sezione', 'definizioni')}, voce \"{termine}\"",
+                "pagina": _pagina_di(testo, base + v.start()),
+                "estratto_fonte": _estratto(testo, base + v.start(), base + fine),
+            })
+    # stesso termine ripetuto (indice + testo): si tiene la voce più lunga
+    per_termine: dict = {}
+    for r in risultati:
+        k = r["termine"].lower()
+        if k not in per_termine or len(r["testo_verbatim"]) > len(per_termine[k]["testo_verbatim"]):
+            per_termine[k] = r
+    return list(per_termine.values())
 
 ESTRATTORI = {
     "definizioni_generiche": definizioni_generiche,

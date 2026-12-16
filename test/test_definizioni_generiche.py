@@ -74,3 +74,15 @@ def test_stile_numero_trattino_nist_su_tutto_il_documento():
 
 def test_senza_sezione_di_definizioni_non_estrae_nulla():
     assert definizioni_generiche("Art. 1 Oggetto\n a) le unità di misura: cose;\n", {}) == []
+
+
+def test_indice_prima_del_testo_non_blocca_la_lettura():
+    testo = "§ 2 Allgemeine Begriffsbestimmungen\n§ 3 Messgerätespezifische Begriffsbestimmungen\n§ 4 Ermächtigungen\n" + DE
+    voci = definizioni_generiche(testo, {"stile": "elenco"})
+    assert [v["termine"] for v in voci] == ["ist anerkennende Stelle", "Bauart", "Eichung"]
+
+
+def test_virgolette_doppie_singole_sudafrica():
+    t = "1. Definitions\n‘‘correct’’, in relation to any measuring instrument, means compliance with any prescribed accuracy requirements;\n‘‘item’’means an individual article or unit;\n2. Application\n"
+    voci = definizioni_generiche(t, {"stile": "virgolette"})
+    assert [v["termine"] for v in voci] == ["correct", "item"]

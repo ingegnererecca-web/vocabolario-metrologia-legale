@@ -321,11 +321,13 @@
         "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32015L0013"
       ],
       "formato": "html",
-      "estrattore": null,
+      "estrattore": "atto_ue_definizioni",
       "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
       "in_vigore": true,
       "url_verificato": false,
-      "nota": "Direttiva delegata che modifica l'allegato III della MID (campo di portata dei contatori dell'acqua): non contiene definizioni; si registra per completezza."
+      "nota": "Direttiva delegata che modifica l'allegato III della MID (campo di portata dei contatori dell'acqua): non contiene definizioni; si registra per completezza.",
+      "minimo_byte": 8000,
+      "controllo_contenuto": "strumenti per pesare"
     },
     {
       "id": "ch-ostrm-941-210",
@@ -335,18 +337,17 @@
       "categoria": "estero",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": "https://www.lexfind.ch/tolv/167548/it",
+      "url": "https://res.cloudinary.com/adminch/image/private/s--419VDTYN--/v1719842682/Bundespublikationen/941-210-1i.pdf",
       "url_alternativi": [
-        "https://res.cloudinary.com/adminch/image/private/s--419VDTYN--/v1719842682/Bundespublikationen/941-210-1i.pdf",
         "https://www.fedlex.admin.ch/eli/cc/2006/245/it"
       ],
       "formato": "html",
       "estrattore": "definizioni_generiche",
-      "controllo_contenuto": "strumenti di misurazione",
+      "controllo_contenuto": "941.210",
       "diritti": "libero: atto ufficiale svizzero",
       "in_vigore": true,
       "url_verificato": false,
-      "nota": "Fedlex costruisce la pagina nel navigatore: si legge la copia di lexfind.ch (banca dati delle leggi svizzere) e, in ripiego, il PDF delle Pubblicazioni federali.",
+      "nota": "Fedlex costruisce la pagina nel navigatore: si legge il PDF delle Pubblicazioni federali (stesso testo ufficiale). lexfind tolv/167548 era un'altra ordinanza (941.210.5).",
       "stile": "elenco",
       "sezione": "Art. 4"
     },
@@ -378,11 +379,11 @@
       "categoria": "estero",
       "lingua_originale": "de",
       "testo_ufficiale_italiano": false,
-      "url": "https://www.gesetze-im-internet.de/messeg/__3.html",
+      "url": "https://www.gesetze-im-internet.de/messeg/MessEG.pdf",
       "url_alternativi": [
-        "https://www.gesetze-im-internet.de/messeg/MessEG.pdf"
+        "https://www.gesetze-im-internet.de/messeg/__3.html"
       ],
-      "formato": "html",
+      "formato": "pdf",
       "estrattore": "definizioni_generiche",
       "controllo_contenuto": "Begriffsbestimmungen",
       "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
@@ -499,11 +500,13 @@
       "lingua_originale": "en",
       "url": "https://laws-lois.justice.gc.ca/eng/acts/W-6/section-2.html",
       "url_alternativi": [
+        "https://laws-lois.justice.gc.ca/PDF/W-6.pdf",
         "https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html"
       ],
       "stile": "virgolette",
       "sezione": "section 2",
-      "controllo_contenuto": "measuring machine"
+      "controllo_contenuto": "measuring machine",
+      "nota": "Il sito canadese ha risposto 403 al programma il 16/12/2026; si provano il PDF ufficiale e il testo completo."
     },
     {
       "categoria": "estero",
@@ -541,7 +544,9 @@
       "lingua_originale": "en",
       "url": "https://www.indiacode.nic.in/bitstream/123456789/6927/1/legal_metrology_act_2009.pdf",
       "url_alternativi": [
-        "https://www.indiacode.nic.in/bitstream/123456789/2102/1/2009l.pdf"
+        "https://www.indiacode.nic.in/bitstream/123456789/2102/1/2009l.pdf",
+        "https://faolex.fao.org/docs/pdf/IND219897.pdf",
+        "https://prsindia.org/files/bills_acts/acts_parliament/2009/the-legal-metrology-act,-2009.pdf"
       ],
       "stile": "virgolette",
       "sezione": "section 2",
@@ -560,9 +565,9 @@
       "titolo": "Legal Metrology Act, 2014 (Act No. 9 of 2014), section 1 (Definitions)",
       "edizione": "Government Gazette n. 37661 del 19 maggio 2014",
       "lingua_originale": "en",
-      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/37661gon385.pdf",
+      "url": "https://www.parliament.gov.za/storage/app/media/Acts/2014/Act_9_of_2014_Legal_Metrology_Act.pdf",
       "url_alternativi": [
-        "https://www.parliament.gov.za/storage/app/media/Acts/2014/Act_9_of_2014_Legal_Metrology_Act.pdf"
+        "https://www.gov.za/sites/default/files/gcis_document/201409/37661gon385.pdf"
       ],
       "stile": "virgolette",
       "sezione": "section 1",
@@ -591,7 +596,7 @@
     {
       "categoria": "estero",
       "testo_ufficiale_italiano": false,
-      "formato": "html",
+      "formato": "pdf",
       "estrattore": "definizioni_generiche",
       "in_vigore": true,
       "url_verificato": false,
@@ -601,13 +606,10 @@
       "titolo": "Mess- und Eichverordnung (MessEV), Begriffsbestimmungen",
       "edizione": "testo vigente su gesetze-im-internet.de",
       "lingua_originale": "de",
-      "url": "https://www.gesetze-im-internet.de/messev/__3.html",
-      "url_alternativi": [
-        "https://www.gesetze-im-internet.de/messev/__6.html",
-        "https://www.gesetze-im-internet.de/messev/MessEV.pdf"
-      ],
+      "url": "https://www.gesetze-im-internet.de/messev/MessEV.pdf",
+      "url_alternativi": [],
       "stile": "elenco",
-      "sezione": "MessEV",
+      "sezione": "§ 6",
       "controllo_contenuto": "Begriffsbestimmungen"
     },
     {
@@ -692,7 +694,8 @@
       ],
       "stile": "elenco",
       "sezione": "Décret 2001-387",
-      "controllo_contenuto": "instruments de mesure"
+      "controllo_contenuto": "instruments de mesure",
+      "nota": "Il sito del Ministero ha risposto 403 al programma il 16/12/2026 (e l'arrêté non era un PDF): fonti registrate, testo da recuperare."
     },
     {
       "categoria": "estero",
@@ -826,7 +829,8 @@
       "url": "https://publications.europa.eu/resource/celex/32009L0023",
       "url_alternativi": [
         "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32009L0023"
-      ]
+      ],
+      "nota": "Le definizioni stanno nell'articolo 2 senza titolo ('s'intende per:'): lette dal ripiego di atto_ue_definizioni."
     },
     {
       "categoria": "ue",
@@ -844,7 +848,9 @@
       "url": "https://publications.europa.eu/resource/celex/31975L0107",
       "url_alternativi": [
         "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:31975L0107"
-      ]
+      ],
+      "minimo_byte": 8000,
+      "controllo_contenuto": "recipienti-misura"
     },
     {
       "categoria": "ue",

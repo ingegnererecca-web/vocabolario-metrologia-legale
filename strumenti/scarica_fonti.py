@@ -176,7 +176,7 @@ def testo_da_html(contenuto: bytes) -> str:
     return zuppa.get_text("\n")
 
 
-def _prova(url: str) -> tuple[requests.Response | None, str | None]:
+def _prova(url: str, minimo: int = MINIMO_BYTE) -> tuple[requests.Response | None, str | None]:
     r = None
     for tentativo in range(3):  # alcuni siti (Gazzetta Ufficiale) rispondono male se interrogati di seguito
         try:
@@ -186,7 +186,7 @@ def _prova(url: str) -> tuple[requests.Response | None, str | None]:
                 return None, f"rete: {e}"
             time.sleep(5 * (tentativo + 1))
             continue
-        if r.status_code == 200 and len(r.content) >= MINIMO_BYTE and not (r.content[:5] != b"%PDF-" and "pdf" in r.headers.get("Content-Type", "")):
+        if r.status_code == 200 and len(r.content) >= minimo and not (r.content[:5] != b"%PDF-" and "pdf" in r.headers.get("Content-Type", "")):
             break
         if r.status_code in (401, 403, 404, 410):  # il documento non c'è: inutile riprovare
             break
@@ -195,7 +195,7 @@ def _prova(url: str) -> tuple[requests.Response | None, str | None]:
         return None, "rete: nessuna risposta"
     if r.status_code != 200:
         return r, f"risposta HTTP {r.status_code}"
-    if len(r.content) < MINIMO_BYTE:
+    if len(r.content) < minimo:
         return r, f"risposta troppo corta ({len(r.content)} byte): pagina di attesa o di errore"
     return r, None
 
@@ -211,7 +211,7 @@ def scarica(fonte: dict) -> dict:
     atteso = fonte.get("controllo_contenuto")
     ripiego = None  # ultimo documento leggibile ma senza il testo atteso: si tiene per la diagnostica
     for url in indirizzi:
-        r, errore = _prova(url)
+        r, errore = _prova(url, int(fonte.get("minimo_byte") or MINIMO_BYTE))
         if not errore:
             formato = "pdf" if ("pdf" in r.headers.get("Content-Type", "") or r.content[:5] == b"%PDF-") else fonte.get("formato", "html")
             try:
