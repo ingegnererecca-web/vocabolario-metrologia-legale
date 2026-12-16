@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-16T10:44:34+00:00",
+  "generato_il": "2026-12-16T14:21:45+00:00",
   "fonti": {
     "ue-2014-32": {
       "id": "ue-2014-32",
@@ -112,16 +112,17 @@
       "colonne": 2,
       "controllo_contenuto": "19 maggio 2016, n. 84",
       "ritaglio": {
-        "da": "DECRETO LEGISLATIVO\\s+19\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*84\\b",
-        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!84\\b)\\d+"
+        "da": "DECRETO LEGISLATIVO\\s+19\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*8\\s*4(?!\\s*\\d)",
+        "a": "(?m)^\\s*(?:(?:DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*|DELIBERA|ORDINANZA|DETERMINA|PROVVEDIMENTO)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!8\\s*4(?!\\s*\\d))\\d(?:\\s*\\d)*|(?:ESTRATTI, SUNTI E COMUNICATI|CIRCOLARI|CONCORSI ED ESAMI|ATTI DEGLI ORGANI COSTITUZIONALI|DECRETI E DELIBERE DI ALTRE AUTORIT)\\b)"
       },
-      "nota": "Gli indirizzi della Gazzetta Ufficiale sono candidati (il numero del supplemento non è certo): il programma accetta solo il documento che contiene davvero il decreto.",
+      "nota": "Il decreto sostituisce gli articoli del decreto legislativo 2 febbraio 2007, n. 22: le definizioni dell'articolo 2 sono quelle del d.lgs. 22/2007 nel testo vigente.",
       "righe_di_servizio": [
         "^—\\s*\\d+\\s*—?$",
         "^\\d{1,2}-\\d{1,2}-\\d{4}\\s+GAZZETTA UFFICIALE.*$",
         "^.*REPUBBLICA ITALIANA\\s+Serie generale\\s*-\\s*n\\.\\s*\\d+$",
         "^\\d{1,3}$"
-      ]
+      ],
+      "legature": true
     },
     "it-dm-93-2017": {
       "id": "it-dm-93-2017",
@@ -145,15 +146,16 @@
       "colonne": 2,
       "controllo_contenuto": "21 aprile 2017, n. 93",
       "ritaglio": {
-        "da": "DECRETO\\s+21\\s+aprile\\s+2017\\s*,?\\s*n\\.\\s*93\\b",
-        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*)\\s+\\d{1,2}\\s+\\w+\\s+2017\\s*,?\\s*n\\.\\s*(?!93\\b)\\d+"
+        "da": "DECRETO\\s+21\\s+aprile\\s+2017\\s*,?\\s*n\\.\\s*9\\s*3(?!\\s*\\d)",
+        "a": "(?m)^\\s*(?:(?:DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*|DELIBERA|ORDINANZA|DETERMINA|PROVVEDIMENTO)\\s+\\d{1,2}\\s+\\w+\\s+2017\\s*,?\\s*n\\.\\s*(?!9\\s*3(?!\\s*\\d))\\d(?:\\s*\\d)*|(?:ESTRATTI, SUNTI E COMUNICATI|CIRCOLARI|CONCORSI ED ESAMI|ATTI DEGLI ORGANI COSTITUZIONALI|DECRETI E DELIBERE DI ALTRE AUTORIT)\\b)"
       },
       "righe_di_servizio": [
         "^—\\s*\\d+\\s*—?$",
         "^\\d{1,2}-\\d{1,2}-\\d{4}\\s+GAZZETTA UFFICIALE.*$",
         "^.*REPUBBLICA ITALIANA\\s+Serie generale\\s*-\\s*n\\.\\s*\\d+$",
         "^\\d{1,3}$"
-      ]
+      ],
+      "legature": true
     },
     "it-dlgs-83-2016": {
       "id": "it-dlgs-83-2016",
@@ -174,8 +176,8 @@
       "estrattore": "atto_it_definizioni",
       "controllo_contenuto": "19 maggio 2016, n. 83",
       "ritaglio": {
-        "da": "DECRETO LEGISLATIVO\\s+19\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*83\\b",
-        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!83\\b)\\d+"
+        "da": "DECRETO LEGISLATIVO\\s+19\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*8\\s*3(?!\\s*\\d)",
+        "a": "(?m)^\\s*(?:(?:DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*|DELIBERA|ORDINANZA|DETERMINA|PROVVEDIMENTO)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!8\\s*3(?!\\s*\\d))\\d(?:\\s*\\d)*|(?:ESTRATTI, SUNTI E COMUNICATI|CIRCOLARI|CONCORSI ED ESAMI|ATTI DEGLI ORGANI COSTITUZIONALI|DECRETI E DELIBERE DI ALTRE AUTORIT)\\b)"
       },
       "diritti": "libero: atto ufficiale (art. 5 legge 633/1941)",
       "in_vigore": true,
@@ -185,7 +187,9 @@
         "^\\d{1,2}-\\d{1,2}-\\d{4}\\s+GAZZETTA UFFICIALE.*$",
         "^.*REPUBBLICA ITALIANA\\s+Serie generale\\s*-\\s*n\\.\\s*\\d+$",
         "^\\d{1,3}$"
-      ]
+      ],
+      "legature": true,
+      "nota": "Il decreto sostituisce gli articoli del decreto legislativo 29 dicembre 1992, n. 517: le definizioni dell'articolo 2 sono quelle del d.lgs. 517/1992 nel testo vigente."
     },
     "ue-2008-765": {
       "id": "ue-2008-765",
@@ -308,10 +312,11 @@
         "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32015L0013"
       ],
       "formato": "html",
-      "estrattore": "atto_ue_definizioni",
+      "estrattore": null,
       "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "nota": "Direttiva delegata che modifica l'allegato III della MID (campo di portata dei contatori dell'acqua): non contiene definizioni; si registra per completezza."
     },
     "ch-ostrm-941-210": {
       "id": "ch-ostrm-941-210",
@@ -331,7 +336,7 @@
       "diritti": "libero: atto ufficiale svizzero",
       "in_vigore": true,
       "url_verificato": false,
-      "nota": "Fedlex carica il testo con JavaScript: serve l'indirizzo del file HTML/PDF statico (fedlex.data.admin.ch). Da trovare."
+      "nota": "Fedlex non consegna il testo ai programmi (pagina costruita dal navigatore); indirizzo statico ancora da trovare."
     },
     "ch-lmetr-941-20": {
       "id": "ch-lmetr-941-20",
@@ -341,15 +346,17 @@
       "categoria": "estero",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": null,
-      "url_alternativi": [],
+      "url": "https://www.lexfind.ch/tolv/146068/it",
+      "url_alternativi": [
+        "https://www.fedlex.admin.ch/eli/cc/1977/2394_2394_2394/it"
+      ],
       "formato": "html",
       "estrattore": null,
-      "controllo_contenuto": "metrologia",
+      "controllo_contenuto": "strumenti di misurazione",
       "diritti": "libero: atto ufficiale svizzero",
       "in_vigore": true,
       "url_verificato": false,
-      "nota": "Indirizzo Fedlex da trovare (il sito carica il testo con JavaScript)."
+      "nota": "Testo preso da lexfind.ch (banca dati dei Cantoni e della Confederazione); la raccolta ufficiale è Fedlex, che non consegna il testo ai programmi."
     },
     "de-messeg": {
       "id": "de-messeg",
@@ -373,20 +380,31 @@
     "us-nist-hb44": {
       "id": "us-nist-hb44",
       "ente": "Stati Uniti - NIST (National Institute of Standards and Technology)",
-      "titolo": "NIST Handbook 44 - Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices, Appendix D Definitions",
-      "edizione": "edizione corrente (verificare l'anno nel documento)",
+      "titolo": "NIST Handbook 44 (2026) - Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices - Appendix D. Definitions",
+      "edizione": "2026",
       "categoria": "estero",
       "lingua_originale": "en",
       "testo_ufficiale_italiano": false,
-      "url": "https://www.nist.gov/pml/owm/publications/nist-handbooks/other-nist-handbooks/nist-handbook-44-current-edition",
-      "url_alternativi": [],
-      "formato": "html",
-      "estrattore": null,
-      "controllo_contenuto": "Handbook 44",
+      "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+      "url_alternativi": [
+        "https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.44-2026.pdf"
+      ],
+      "formato": "pdf",
+      "estrattore": "glossario_alfabetico",
+      "controllo_contenuto": "Definitions",
       "diritti": "libero: opera del governo federale USA",
-      "in_vigore": true,
       "url_verificato": false,
-      "nota": "Pagina indice: il programma di scoperta deve trovare il PDF dell'Appendix D."
+      "nota": "Il file è il solo Appendix D (Definitions); l'edizione completa è nell'indirizzo alternativo.",
+      "url_pagina": "https://www.nist.gov/pml/owm/nist-handbook-44-current-edition",
+      "colonne": 1,
+      "sezione": "Appendix D. Definitions",
+      "righe_di_servizio": [
+        "^Handbook 44\\s*[–-]\\s*20\\d\\d.*$",
+        "^Appendix D\\.?\\s*[–-]?\\s*Definitions.*$",
+        "^D-\\d+$",
+        "^\\d{1,3}$"
+      ],
+      "in_vigore": true
     },
     "uk-wma-1985": {
       "id": "uk-wma-1985",
@@ -409,6 +427,33 @@
     }
   },
   "schede": [
+    {
+      "id": "accreditamento",
+      "termine": "accreditamento",
+      "termini_altre_lingue": {
+        "en": "accreditation"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il riconoscimento ufficiale, dato da un ente nazionale apposito, che un laboratorio o un organismo è competente a fare certe prove o certificazioni.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a fidarsi dei certificati: chi li rilascia è stato controllato da un ente pubblico indipendente.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
     {
       "id": "accuratezza-di-misura",
       "termine": "accuratezza di misura",
@@ -629,6 +674,87 @@
       "approvata_da": null
     },
     {
+      "id": "autorita-di-vigilanza-del-mercato",
+      "termine": "autorità di vigilanza del mercato",
+      "termini_altre_lingue": {
+        "en": "market surveillance authority"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'ufficio pubblico di uno Stato che controlla i prodotti già in vendita per verificare che rispettino le regole.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere chi può fare controlli, chiedere documenti e ordinare il ritiro di un prodotto.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "autorita-doganali",
+      "termine": "autorità doganali",
+      "termini_altre_lingue": {
+        "en": "customs authorities"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "Sono gli uffici della dogana che controllano le merci che entrano nell'Unione europea.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a chiarire chi ferma alla frontiera i prodotti che non sono in regola.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "autorita-interpellata",
+      "termine": "autorità interpellata",
+      "termini_altre_lingue": {
+        "en": "requested authority"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'autorità di vigilanza di un Paese che riceve da un altro Paese una richiesta di aiuto per un controllo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a far collaborare le autorità di Paesi diversi quando un prodotto circola in tutta Europa.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "autorita-metrologica",
       "termine": "autorità metrologica",
       "termini_altre_lingue": {
@@ -647,6 +773,33 @@
       },
       "scopo": {
         "testo": "Serve a sapere chi può controllare e chi può sanzionare: in Italia le Camere di commercio e il Ministero.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "autorita-richiedente",
+      "termine": "autorità richiedente",
+      "termini_altre_lingue": {
+        "en": "applicant authority"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'autorità di vigilanza di un Paese che chiede aiuto all'autorità di un altro Paese.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere chi chiede e chi risponde in una collaborazione tra autorità europee.",
         "etichetta": "spiegazione della redazione",
         "autore": "Claude (bozza da approvare)",
         "data": "2026-12-16"
@@ -1481,6 +1634,89 @@
       "approvata_da": null
     },
     {
+      "id": "contrassegno",
+      "termine": "contrassegno",
+      "termini_altre_lingue": {
+        "en": "seal label"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'etichetta che si rompe se viene staccata, applicata sullo strumento per attestare che il controllo è stato fatto.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a far vedere a tutti, anche al cliente, che lo strumento è stato verificato e quando.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "controlli-metrologici-legali",
+      "termine": "controlli metrologici legali",
+      "termini_altre_lingue": {
+        "en": "legal metrological controls"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza",
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "Sono i controlli fatti dallo Stato sugli strumenti di misura usati nel commercio, nella sanità, nella sicurezza o nell'ambiente.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a stabilire quali strumenti devono essere controllati per legge e perché.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "controllo-casuale-o-a-richiesta",
+      "termine": "controllo casuale o a richiesta",
+      "termini_altre_lingue": {
+        "en": "random or on-request inspection"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza",
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un controllo su uno strumento in uso fatto a sorpresa, oppure chiesto da chi ha dubbi sulla misura (per esempio il cliente).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a permettere verifiche fuori dalle scadenze periodiche, quando c'è un sospetto o un reclamo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "controllo-legale-degli-strumenti-di-misura",
       "termine": "controllo legale degli strumenti di misura",
       "termini_altre_lingue": {
@@ -1861,6 +2097,33 @@
       "approvata_da": null
     },
     {
+      "id": "distributore",
+      "termine": "distributore",
+      "termini_altre_lingue": {
+        "en": "distributor"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È chi vende o fornisce uno strumento senza averlo fabbricato né importato: per esempio un negozio o un grossista.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dare obblighi precisi a chi vende: controllare che ci siano marcature, istruzioni e dichiarazione di conformità.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "disturbo",
       "termine": "disturbo",
       "termini_altre_lingue": {
@@ -1935,6 +2198,34 @@
       },
       "scopo": {
         "testo": "Serve a fissare gli errori massimi tollerati delle bilance: si esprimono in multipli di «e».",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "documento-normativo",
+      "termine": "documento normativo",
+      "termini_altre_lingue": {
+        "en": "normative document"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità",
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un documento tecnico dell'OIML (Organizzazione internazionale di metrologia legale) che contiene le specifiche tecniche riconosciute dall'Unione europea.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dire quali documenti tecnici, oltre alle norme armonizzate, possono essere usati per dimostrare la conformità.",
         "etichetta": "spiegazione della redazione",
         "autore": "Claude (bozza da approvare)",
         "data": "2026-12-16"
@@ -2732,6 +3023,61 @@
       "approvata_da": null
     },
     {
+      "id": "fornitore-di-servizi-di-logistica",
+      "termine": "fornitore di servizi di logistica",
+      "termini_altre_lingue": {
+        "en": "fulfilment service provider"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È chi immagazzina, imballa e spedisce prodotti per conto di altri, senza esserne proprietario, come i magazzini della vendita online.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a rendere responsabile anche chi gestisce i magazzini quando il fabbricante sta fuori dall'Unione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "funzione-di-misura-legale",
+      "termine": "funzione di misura legale",
+      "termini_altre_lingue": {
+        "en": "legal measuring function"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Strumenti di misura",
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la parte di uno strumento che fa la misura importante per legge, per esempio il peso che determina il prezzo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere, in uno strumento complesso, cosa è soggetto ai controlli di legge e cosa no.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "funzione-di-misura",
       "termine": "funzione di misura",
       "termini_altre_lingue": {
@@ -3110,6 +3456,33 @@
       "approvata_da": null
     },
     {
+      "id": "immissione-in-libera-pratica",
+      "termine": "immissione in libera pratica",
+      "termini_altre_lingue": {
+        "en": "release for free circulation"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la procedura doganale con cui una merce che arriva da fuori può circolare liberamente nell'Unione europea.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a fissare il momento in cui un prodotto importato entra davvero nel mercato europeo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "immissione-sul-mercato",
       "termine": "immissione sul mercato",
       "termini_altre_lingue": {
@@ -3156,6 +3529,33 @@
         "messa-in-servizio",
         "fabbricante"
       ],
+      "approvata_da": null
+    },
+    {
+      "id": "importatore",
+      "termine": "importatore",
+      "termini_altre_lingue": {
+        "en": "importer"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È chi, stando nell'Unione europea, mette in vendita per primo uno strumento fabbricato fuori dall'Unione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dare un responsabile europeo anche quando il fabbricante sta in un altro continente.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
       "approvata_da": null
     },
     {
@@ -3521,6 +3921,33 @@
       "approvata_da": null
     },
     {
+      "id": "interfaccia-online",
+      "termine": "interfaccia online",
+      "termini_altre_lingue": {
+        "en": "online interface"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un sito, una parte di sito o un'applicazione attraverso cui si offrono prodotti agli utenti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a far valere le regole anche sulla vendita via internet.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "interfaccia-software",
       "termine": "interfaccia software",
       "termini_altre_lingue": {
@@ -3839,6 +4266,33 @@
       "approvata_da": null
     },
     {
+      "id": "mandatario",
+      "termine": "mandatario",
+      "termini_altre_lingue": {
+        "en": "authorised representative"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È una persona o società in Europa che il fabbricante incarica per iscritto di agire a suo nome per certi obblighi.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dare alle autorità un interlocutore europeo quando il fabbricante sta fuori dall'Unione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "marcatura-ce",
       "termine": "marcatura CE",
       "termini_altre_lingue": {
@@ -4132,6 +4586,33 @@
       "approvata_da": null
     },
     {
+      "id": "messa-a-disposizione-sul-mercato",
+      "termine": "messa a disposizione sul mercato",
+      "termini_altre_lingue": {
+        "en": "making available on the market"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È ogni fornitura di uno strumento per essere venduto o usato nel mercato europeo, a pagamento o gratis.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a coprire ogni passaggio commerciale, non solo la prima vendita.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "messa-in-servizio",
       "termine": "messa in servizio",
       "termini_altre_lingue": {
@@ -4323,6 +4804,34 @@
       "approvata_da": null
     },
     {
+      "id": "misura-correttiva",
+      "termine": "misura correttiva",
+      "termini_altre_lingue": {
+        "en": "corrective action"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza",
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È qualsiasi azione con cui un'azienda rimedia a un prodotto non in regola: lo ripara, lo ritira o lo richiama.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a indicare cosa deve fare l'azienda quando scopre o le viene contestata una non conformità.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "misura-materializzata",
       "termine": "misura materializzata",
       "termini_altre_lingue": {
@@ -4341,6 +4850,34 @@
       },
       "scopo": {
         "testo": "Serve a capire che anche un semplice peso campione è uno strumento di misura soggetto a legge.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "misura-volontaria",
+      "termine": "misura volontaria",
+      "termini_altre_lingue": {
+        "en": "voluntary measure"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza",
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un rimedio che l'azienda adotta di sua iniziativa, senza che un'autorità glielo abbia chiesto.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere i rimedi spontanei da quelli imposti dalle autorità.",
         "etichetta": "spiegazione della redazione",
         "autore": "Claude (bozza da approvare)",
         "data": "2026-12-16"
@@ -4485,6 +5022,172 @@
       "approvata_da": null
     },
     {
+      "id": "non-conformita",
+      "termine": "non conformità",
+      "termini_altre_lingue": {
+        "en": "non-compliance"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza",
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È ogni caso in cui un prodotto non rispetta una regola della normativa europea che lo riguarda.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dare un nome unico a qualsiasi violazione, piccola o grave, delle regole sui prodotti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "norma-armonizzata",
+      "termine": "norma armonizzata",
+      "termini_altre_lingue": {
+        "en": "harmonised standard"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità",
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È una norma tecnica europea, pubblicata nella Gazzetta ufficiale dell'Unione, che se rispettata fa presumere che il prodotto sia conforme alla legge.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dare ai fabbricanti una strada sicura: seguire la norma vale come rispettare la legge.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "normativa-comunitaria-di-armonizzazione",
+      "termine": "normativa comunitaria di armonizzazione",
+      "termini_altre_lingue": {
+        "en": "Community harmonisation legislation"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità",
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'insieme delle leggi europee che fissano regole uguali per tutti i Paesi sui requisiti dei prodotti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a indicare con una sola espressione tutte le direttive e i regolamenti europei sui prodotti (nome usato prima del Trattato di Lisbona).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "normativa-di-armonizzazione-dell-unione",
+      "termine": "normativa di armonizzazione dell’Unione",
+      "termini_altre_lingue": {
+        "en": "Union harmonisation legislation"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità",
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'insieme delle leggi dell'Unione europea che fissano regole uguali per tutti i Paesi sui requisiti dei prodotti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a indicare con una sola espressione tutte le direttive e i regolamenti europei sui prodotti (nome attuale, dopo il Trattato di Lisbona).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "normativa-europea",
+      "termine": "normativa europea",
+      "termini_altre_lingue": {
+        "en": "European legislation"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "Nel decreto italiano sui controlli, sono le regole metrologiche dell'Unione europea (e prima della Comunità europea).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere, in Italia, gli strumenti regolati dall'Europa da quelli regolati solo da leggi nazionali.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "normativa-nazionale",
+      "termine": "normativa nazionale",
+      "termini_altre_lingue": {
+        "en": "national legislation"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "Sono le regole metrologiche solo italiane, che non derivano da leggi europee.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a individuare gli strumenti che l'Italia regola da sola, con proprie regole di controllo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "numero-di-divisioni-di-verifica",
       "termine": "numero di divisioni di verifica",
       "termini_altre_lingue": {
@@ -4505,6 +5208,114 @@
       },
       "scopo": {
         "testo": "Serve a classificare le bilance per precisione (classi I, II, III, IIII).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "operatore-economico",
+      "termine": "operatore economico",
+      "termini_altre_lingue": {
+        "en": "economic operator"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il nome generico per fabbricante, mandatario, importatore, distributore e altri soggetti che hanno obblighi sui prodotti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a scrivere una sola regola valida per tutti quelli che mettono in vendita un prodotto.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "operatori-economici",
+      "termine": "operatori economici",
+      "termini_altre_lingue": {
+        "en": "economic operators"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il nome generico per fabbricante, mandatario, importatore e distributore, cioè tutti quelli che mettono uno strumento sul mercato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a scrivere una sola regola valida per tutta la catena di vendita.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "organismo-di-valutazione-della-conformita",
+      "termine": "organismo di valutazione della conformità",
+      "termini_altre_lingue": {
+        "en": "conformity assessment body"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un ente che fa prove, tarature, certificazioni o ispezioni per verificare che un prodotto rispetti i requisiti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a indicare chi può rilasciare i certificati necessari per mettere in vendita uno strumento.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "organismo-nazionale-di-accreditamento",
+      "termine": "organismo nazionale di accreditamento",
+      "termini_altre_lingue": {
+        "en": "national accreditation body"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'unico ente di uno Stato autorizzato a dare l'accreditamento; in Italia è Accredia.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a garantire che in ogni Paese ci sia un solo ente pubblico che controlla i laboratori e i certificatori.",
         "etichetta": "spiegazione della redazione",
         "autore": "Claude (bozza da approvare)",
         "data": "2026-12-16"
@@ -4830,6 +5641,33 @@
       "approvata_da": null
     },
     {
+      "id": "prestatore-di-servizi-della-societa-dell-informazione",
+      "termine": "prestatore di servizi della società dell'informazione",
+      "termini_altre_lingue": {
+        "en": "information society service provider"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È chi offre un servizio a distanza via internet, per esempio una piattaforma di vendita online.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a far collaborare anche le piattaforme web ai controlli sui prodotti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "principio-di-misura",
       "termine": "principio di misura",
       "termini_altre_lingue": {
@@ -4961,6 +5799,88 @@
       },
       "scopo": {
         "testo": "Serve nei laboratori e nelle verificazioni: è il documento che dice come si fa la prova.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "prodotti-che-entrano-nel-mercato-dell-unione",
+      "termine": "prodotti che entrano nel mercato dell'Unione",
+      "termini_altre_lingue": {
+        "en": "products entering the Union market"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità",
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "Sono i prodotti che arrivano da Paesi fuori dall'Unione e sono destinati alla vendita o all'uso in Europa.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dire quali merci la dogana deve controllare all'ingresso.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "prodotto-che-presenta-un-rischio-grave",
+      "termine": "prodotto che presenta un rischio grave",
+      "termini_altre_lingue": {
+        "en": "product presenting a serious risk"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un prodotto così pericoloso che le autorità devono intervenire subito, anche se il danno non è immediato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a far scattare le misure urgenti e l'allerta tra tutti i Paesi europei.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "prodotto-che-presenta-un-rischio",
+      "termine": "prodotto che presenta un rischio",
+      "termini_altre_lingue": {
+        "en": "product presenting a risk"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un prodotto che può danneggiare la salute, la sicurezza, l'ambiente o altri interessi pubblici più di quanto sia accettabile.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a stabilire quando un'autorità può intervenire su un prodotto, anche se formalmente certificato.",
         "etichetta": "spiegazione della redazione",
         "autore": "Claude (bozza da approvare)",
         "data": "2026-12-16"
@@ -5132,6 +6052,61 @@
       "approvata_da": null
     },
     {
+      "id": "raccomandazione-oiml",
+      "termine": "raccomandazione OIML",
+      "termini_altre_lingue": {
+        "en": "OIML Recommendation"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali",
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un documento tecnico internazionale dell'OIML (Organizzazione internazionale di metrologia legale) che descrive requisiti e prove per un tipo di strumento.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dare un riferimento tecnico mondiale, usato anche dalle leggi italiane ed europee.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "rappresentante-autorizzato",
+      "termine": "rappresentante autorizzato",
+      "termini_altre_lingue": {
+        "en": "authorised representative"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È una persona o società in Europa che il fabbricante incarica per iscritto di agire a suo nome per certi obblighi (stesso ruolo del mandatario).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dare alle autorità un interlocutore europeo quando il fabbricante sta fuori dall'Unione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "registro-degli-eventi",
       "termine": "registro degli eventi",
       "termini_altre_lingue": {
@@ -5231,6 +6206,34 @@
       },
       "scopo": {
         "testo": "Serve quando si scopre che un modello non rispetta più i requisiti: gli esemplari nuovi non possono più essere messi in uso.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "richiamo",
+      "termine": "richiamo",
+      "termini_altre_lingue": {
+        "en": "recall"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza",
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'azione per farsi restituire uno strumento già arrivato all'utilizzatore finale.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere il richiamo (il prodotto è già dai clienti) dal ritiro (il prodotto è ancora nei negozi).",
         "etichetta": "spiegazione della redazione",
         "autore": "Claude (bozza da approvare)",
         "data": "2026-12-16"
@@ -5494,6 +6497,33 @@
       "approvata_da": null
     },
     {
+      "id": "rischio",
+      "termine": "rischio",
+      "termini_altre_lingue": {
+        "en": "risk"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la combinazione tra quanto è probabile che un pericolo causi un danno e quanto quel danno sarebbe grave.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a valutare i prodotti con un criterio unico: probabilità per gravità.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "risoluzione-di-un-dispositivo-visualizzatore",
       "termine": "risoluzione di un dispositivo visualizzatore",
       "termini_altre_lingue": {
@@ -5566,6 +6596,34 @@
       },
       "scopo": {
         "testo": "Serve a ricordare che un risultato completo non è solo un numero.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "ritiro",
+      "termine": "ritiro",
+      "termini_altre_lingue": {
+        "en": "withdrawal"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza",
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'azione per impedire che uno strumento ancora nei magazzini o nei negozi venga venduto.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere il ritiro (il prodotto è ancora nella catena di vendita) dal richiamo (è già dai clienti).",
         "etichetta": "spiegazione della redazione",
         "autore": "Claude (bozza da approvare)",
         "data": "2026-12-16"
@@ -5715,6 +6773,33 @@
       "approvata_da": null
     },
     {
+      "id": "scia",
+      "termine": "Scia",
+      "termini_altre_lingue": {
+        "en": "certified notice of commencement of activity"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la segnalazione certificata di inizio attività: la comunicazione con cui un laboratorio dichiara di iniziare l'attività di verifica degli strumenti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a far partire l'attività dei laboratori privati di verificazione senza attendere un'autorizzazione preventiva.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "selettivita-di-un-sistema-di-misura",
       "termine": "selettività di un sistema di misura",
       "termini_altre_lingue": {
@@ -5841,6 +6926,33 @@
       },
       "scopo": {
         "testo": "Serve a garantire che dopo la verificazione nessuno abbia toccato lo strumento: un sigillo rotto fa decadere la verificazione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "sigilli",
+      "termine": "sigilli",
+      "termini_altre_lingue": {
+        "en": "seals"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "Sono i sigilli, anche elettronici, messi sullo strumento perché nessuno possa modificarlo senza lasciare traccia.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a proteggere le parti dello strumento che influenzano la misura dopo il controllo.",
         "etichetta": "spiegazione della redazione",
         "autore": "Claude (bozza da approvare)",
         "data": "2026-12-16"
@@ -6115,6 +7227,90 @@
       },
       "scopo": {
         "testo": "Serve a scrivere valori piccoli in modo leggibile.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "sottounita",
+      "termine": "sottounità",
+      "termini_altre_lingue": {
+        "en": "sub-assembly"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Strumenti di misura",
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È una parte di uno strumento (per esempio il sensore o il calcolatore) che funziona da sola e che gli allegati della direttiva trattano a parte.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a permettere di certificare separatamente i pezzi che compongono uno strumento.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "specifica-tecnica",
+      "termine": "specifica tecnica",
+      "termini_altre_lingue": {
+        "en": "technical specification"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità",
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un documento che elenca i requisiti tecnici che lo strumento deve rispettare.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dare un nome ai documenti tecnici che fissano i requisiti, norme comprese.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "specificazione-tecnica",
+      "termine": "specificazione tecnica",
+      "termini_altre_lingue": {
+        "en": "technical specification"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità",
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un documento che elenca i requisiti tecnici che un prodotto, un processo o un servizio deve rispettare (stessa cosa di «specifica tecnica»).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dare un nome ai documenti tecnici che fissano i requisiti, norme comprese.",
         "etichetta": "spiegazione della redazione",
         "autore": "Claude (bozza da approvare)",
         "data": "2026-12-16"
@@ -6441,6 +7637,33 @@
       "approvata_da": null
     },
     {
+      "id": "strumento-per-pesare",
+      "termine": "strumento per pesare",
+      "termini_altre_lingue": {
+        "en": "weighing instrument"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Strumenti per pesare"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È uno strumento che determina la massa di un corpo sfruttando l'effetto della gravità: una bilancia.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dire a quali strumenti si applica la direttiva sulle bilance non automatiche.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "taratura",
       "termine": "taratura",
       "termini_altre_lingue": {
@@ -6681,6 +7904,33 @@
       "approvata_da": null
     },
     {
+      "id": "unioncamere",
+      "termine": "Unioncamere",
+      "termini_altre_lingue": {
+        "en": "Italian Union of Chambers of Commerce"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'Unione italiana delle Camere di commercio.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a indicare l'ente che in Italia tiene gli elenchi dei laboratori e coordina le Camere di commercio nei controlli metrologici.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "unita-derivata-coerente",
       "termine": "unità derivata coerente",
       "termini_altre_lingue": {
@@ -6834,6 +8084,33 @@
       },
       "scopo": {
         "testo": "Serve a dare significato al numero di una misura: 5 senza unità non dice nulla.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "utilizzatore-finale",
+      "termine": "utilizzatore finale",
+      "termini_altre_lingue": {
+        "en": "end user"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la persona o azienda in Europa che riceve il prodotto per usarlo, come consumatore o nel proprio lavoro.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a fissare l'ultimo anello della catena, quello che conta per il richiamo.",
         "etichetta": "spiegazione della redazione",
         "autore": "Claude (bozza da approvare)",
         "data": "2026-12-16"
@@ -7223,6 +8500,33 @@
       }
     },
     {
+      "id": "valutazione-inter-pares",
+      "termine": "valutazione inter pares",
+      "termini_altre_lingue": {
+        "en": "peer evaluation"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il controllo che gli enti di accreditamento europei fanno l'uno sull'altro per verificare di lavorare bene.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a far sì che i certificati accreditati valgano allo stesso modo in tutta Europa.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "variazione-dovuta-a-una-grandezza-d-influenza",
       "termine": "variazione dovuta a una grandezza d'influenza",
       "termini_altre_lingue": {
@@ -7591,6 +8895,61 @@
       ],
       "approvata_da": null,
       "incongruenze_rilevate": null
+    },
+    {
+      "id": "vigilanza-del-mercato",
+      "termine": "vigilanza del mercato",
+      "termini_altre_lingue": {
+        "en": "market surveillance"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "Sono le attività e i provvedimenti delle autorità pubbliche per garantire che i prodotti in vendita rispettino le regole e non siano pericolosi.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a definire il compito dello Stato dopo che un prodotto è stato messo in vendita.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "vigilanza-sugli-strumenti",
+      "termine": "vigilanza sugli strumenti",
+      "termini_altre_lingue": {
+        "en": "surveillance of instruments"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza",
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "Sono i controlli, in Italia, sugli strumenti in uso per accertare che siano conformi e che siano stati verificati nei tempi previsti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere la vigilanza (controlli a campione su strumenti in uso) dalla verificazione periodica.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
     }
   ]
 }

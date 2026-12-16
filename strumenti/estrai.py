@@ -86,6 +86,10 @@ def atto_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
     return risultati
 
 
+# Lettere che non introducono un termine ma una modifica normativa ("f) all'articolo 3, il comma 1 è sostituito")
+_NON_E_UN_TERMINE = re.compile(r"^(?:all[’']articolo|dopo (?:l[’']articolo|il comma)|l[’']articolo|il comma|la lettera|le parole|al comma|alla lettera)\b|\b(?:è|sono) (?:sostituit|inserit|abrogat|soppress|aggiunt)", re.I)
+
+
 def atto_it_definizioni(testo: str, fonte: dict) -> list[dict]:
     """Leggi italiane: 'a) «termine»: ...' oppure 'a) termine: ...'"""
     risultati = []
@@ -94,9 +98,12 @@ def atto_it_definizioni(testo: str, fonte: dict) -> list[dict]:
         voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2}(?:\s*-\s*(?:bis|ter))?)\s*\)\s*\n?\s*(?:«([^»\n]{2,120}?)»|[\"“]([^\"”\n]{2,120}?)[\"”]|([^«»\"“”:;,\n]{2,120}?))\s*[:,]", blocco))
         for j, v in enumerate(voci):
             fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(blocco)
+            termine = _pulisci(v.group(2) or v.group(3) or v.group(4))
+            if _NON_E_UN_TERMINE.search(termine):
+                continue  # lettera di un articolo che modifica un altro atto, non una definizione
             risultati.append({
                 "numero": re.sub(r"\s+", "", v.group(1)),
-                "termine": _pulisci(v.group(2) or v.group(3) or v.group(4)),
+                "termine": termine,
                 "testo_verbatim": _pulisci(blocco[v.start():fine_voce]),
                 "riferimento": f"{articolo}, lettera {re.sub(r'\\s+', '', v.group(1))})",
                 "pagina": None,
