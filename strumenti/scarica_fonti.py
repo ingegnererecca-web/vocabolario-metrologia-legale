@@ -64,31 +64,45 @@ def _divisione_colonne(pagina) -> float:
 def _testo_due_colonne_stessa_lingua(pagina) -> str:
     """Pagina a due colonne nella stessa lingua (Gazzetta Ufficiale).
 
-    Le righe che attraversano lo spazio tra le colonne (titoli degli atti, intestazioni)
+    Le righe che attraversano lo spazio bianco tra le colonne (titoli degli atti, intestazioni)
     si tengono intere e vengono messe prima; poi tutta la colonna sinistra, poi la destra.
+    Una riga è "intera" solo se una sua parola sta a cavallo della linea di mezzo o dentro
+    lo spazio bianco tra le colonne: due righe affiancate, una per colonna, restano separate
+    anche quando lo spazio tra le colonne è stretto.
     """
     parole = pagina.extract_words(keep_blank_chars=False, use_text_flow=False) or []
     if not parole:
         return ""
     meta = _divisione_colonne(pagina)
+    # Spazio bianco tra le colonne: dal bordo destro delle parole di sinistra al bordo sinistro di quelle di destra
+    sinistre = sorted(w["x1"] for w in parole if w["x1"] <= meta)
+    destre = sorted(w["x0"] for w in parole if w["x0"] >= meta)
+    if sinistre and destre:
+        # si scartano le poche parole più vicine al centro (numeri di pagina, lettere isolate)
+        bordo_sx = sinistre[max(0, int(len(sinistre) * 0.97) - 1)]
+        bordo_dx = destre[min(len(destre) - 1, int(len(destre) * 0.03))]
+        if bordo_dx - bordo_sx < 4:  # non c'è uno spazio bianco riconoscibile
+            bordo_sx, bordo_dx = meta - 2, meta + 2
+    else:
+        bordo_sx, bordo_dx = meta - 2, meta + 2
     righe: dict[int, list] = {}
     for w in parole:
         righe.setdefault(round(w["top"] / 3), []).append(w)
     intere, sx, dx = [], [], []
     for chiave in sorted(righe):
         ws = sorted(righe[chiave], key=lambda w: w["x0"])
-        testo = " ".join(w["text"] for w in ws)
         a_sinistra = [w for w in ws if w["x1"] <= meta]
         a_destra = [w for w in ws if w["x0"] >= meta]
         a_cavallo = [w for w in ws if w["x0"] < meta < w["x1"]]
-        if a_cavallo or (a_sinistra and a_destra and min(w["x0"] for w in a_destra) - max(w["x1"] for w in a_sinistra) < 12):
-            intere.append((chiave, testo))
+        nel_vuoto = [w for w in ws if (bordo_sx + 1 < w["x1"] < bordo_dx - 1) or (bordo_sx + 1 < w["x0"] < bordo_dx - 1)]
+        if a_cavallo or nel_vuoto:
+            intere.append(" ".join(w["text"] for w in ws))
         else:
             if a_sinistra:
                 sx.append(" ".join(w["text"] for w in a_sinistra))
             if a_destra:
                 dx.append(" ".join(w["text"] for w in a_destra))
-    return "\n".join([r for _, r in intere] + sx + dx)
+    return "\n".join(intere + sx + dx)
 
 
 def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:

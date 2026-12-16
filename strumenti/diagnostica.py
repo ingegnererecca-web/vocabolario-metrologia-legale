@@ -6,6 +6,7 @@ Serve solo a chi sviluppa il programma; non è parte del vocabolario.
 """
 import re
 from comune import DATI, carica_fonti, file_testo
+from estrai import ritaglia, _sezioni_definizioni
 
 CHIAVI = ["0.05", "2.01", "2.09", "Articolo 4", "Art. 4", "Art. 2", "Art. 2.", "Definizioni", "2.39", "2.26", "DECRETO 21 aprile 2017", "DECRETO LEGISLATIVO 19 maggio 2016"]
 
@@ -23,6 +24,18 @@ def main():
             m = re.search(r"(?m)^\s*" + re.escape(k) + r"\b", t)
             if m:
                 pezzi.append(f"\n### ATTORNO A '{k}' (pos {m.start()})\n{t[max(0, m.start()-300):m.start()+2700]}")
+        rit = carica_fonti()[idf].get("ritaglio")
+        if rit:
+            inizi = [(m.start(), t[m.start():m.start()+80].replace("\n", " | ")) for m in re.finditer(rit["da"], t)]
+            pezzi.append(f"\n### RITAGLIO: {len(inizi)} inizi trovati: {inizi[:12]}")
+            r = ritaglia(t, rit)
+            if r is None:
+                pezzi.append("### RITAGLIO: nessun risultato (manca l'inizio o la fine)")
+            else:
+                sez = [(a, r[i:i+1500]) for a, i, f in _sezioni_definizioni(r)]
+                pezzi.append(f"\n### RITAGLIO: {len(r)} caratteri, {len(sez)} articoli 'Definizioni'\n{r[:3000]}")
+                for a, s in sez[:3]:
+                    pezzi.append(f"\n### SEZIONE {a}\n{s}")
         for parola in ("terminolog", "terms and definitions", "n. 84", "n. 93"):
             m = re.search(parola, t, re.I)
             if m:

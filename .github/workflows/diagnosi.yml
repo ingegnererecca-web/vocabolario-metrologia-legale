@@ -1,0 +1,32 @@
+name: Diagnosi di una sola fonte
+
+on:
+  workflow_dispatch:
+    inputs:
+      fonte:
+        description: "id della fonte da provare (es. it-dlgs-84-2016)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  diagnosi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Scarica la fonte
+        run: python strumenti/scarica_fonti.py --solo "${{ github.event.inputs.fonte }}"
+      - name: Trova le definizioni
+        run: python strumenti/estrai.py | grep -F "${{ github.event.inputs.fonte }}" || true
+      - name: Diagnostica
+        run: |
+          python strumenti/diagnostica.py > /dev/null
+          echo "=====DIAGNOSTICA====="
+          cat "dati/diagnostica/${{ github.event.inputs.fonte }}.txt"
+          echo "=====CANDIDATI====="
+          head -c 6000 "dati/candidati/${{ github.event.inputs.fonte }}.json" || true
