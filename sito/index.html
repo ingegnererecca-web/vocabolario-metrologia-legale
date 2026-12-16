@@ -95,7 +95,7 @@
       <option value="da verificare">Solo da verificare</option>
     </select>
   </div>
-  <div class="conteggio"><span id="conteggio"></span> · <a id="proponi" href="#" target="_blank" rel="noopener">Proponi un termine nuovo su GitHub</a> · <a id="repo" href="#" target="_blank" rel="noopener">Archivio su GitHub</a> · <a href="#rete">Proposte della rete neurale</a> · <a id="gitApri" href="#">⚙ GitHub</a></div>
+  <div class="conteggio"><span id="conteggio"></span> · <a id="proponi" href="#" target="_blank" rel="noopener">Proponi un termine nuovo su GitHub</a> · <a id="repo" href="#" target="_blank" rel="noopener">Archivio su GitHub</a> · <a href="#rete">Proposte della rete neurale</a> · <a href="#novita">Novità</a> · <a id="gitApri" href="#">⚙ GitHub</a></div>
   <div class="git" id="gitPannello" hidden>
     <div id="gitStato">Leggo lo stato dell'ultimo giro…</div>
     <div class="riga"><button type="button" id="gitAvvia">▶ Avvia un giro di aggiornamento adesso</button>
@@ -361,6 +361,25 @@
     window.scrollTo(0, 0);
   }
 
+  function mostraNovita() {
+    var N = V.novita || [];
+    var h = '<h2>Novità: che cosa è cambiato a ogni giro</h2>';
+    h += '<div class="box redazione">A ogni giro automatico il programma confronta il vocabolario nuovo con quello del giro prima e scrive qui le differenze: schede entrate e uscite, definizioni nuove, fonti lette per la prima volta, spiegazioni aggiunte.</div>';
+    if (!N.length) h += '<p class="vuoto">Nessun confronto ancora: arriva con il prossimo giro.</p>';
+    h += N.map(function (g) {
+      var t = g.totali || {};
+      var lista = function (titolo, voci) { return voci && voci.length ? '<div><b>' + titolo + ':</b> ' + voci.map(function (x) { return '<a href="#termine/' + encodeURIComponent(x.id) + '">' + esc(x.nome) + '</a>'; }).join(", ") + (voci.length >= 40 ? " …" : "") + '</div>' : ''; };
+      return '<div class="box ufficiale" style="margin-bottom:12px"><b>' + esc((g.quando || "").slice(0, 16).replace("T", " ")) + ' UTC</b>' +
+        (g.primo_confronto ? ' <span class="etichetta neutro">primo confronto</span>' : '') +
+        '<div>Schede: ' + esc(t.schede) + ' (+' + esc(g.schede_nuove) + ' / −' + esc(g.schede_tolte) + ') · definizioni: ' + esc(t.definizioni) + ' (+' + esc(g.definizioni_nuove) + ' / −' + esc(g.definizioni_tolte) + ') · fonti con definizioni: ' + esc(t.fonti_con_definizioni) + ' · documenti archiviati: ' + esc(t.documenti_archiviati) + ' · spiegazioni nuove: ' + esc(g.spiegazioni_nuove) + '</div>' +
+        (g.fonti_nuove && g.fonti_nuove.length ? '<div><b>Fonti lette per la prima volta:</b> ' + g.fonti_nuove.map(function (f) { var ff = V.fonti[f] || {}; return esc(ff.titolo || f); }).join("; ") + '</div>' : '') +
+        (g.fonti_sparite && g.fonti_sparite.length ? '<div><b>Fonti senza più definizioni:</b> ' + g.fonti_sparite.map(esc).join(", ") + '</div>' : '') +
+        lista("Schede nuove", g.esempi_schede_nuove) + lista("Schede tolte", g.esempi_schede_tolte) + lista("Spiegazioni nuove", g.esempi_spiegazioni_nuove) + '</div>';
+    }).join("");
+    $("scheda").innerHTML = h;
+    window.scrollTo(0, 0);
+  }
+
   function mostra(id) {
     var s = V.schede.filter(function (x) { return x.id === id; })[0];
     if (!s) return;
@@ -421,7 +440,7 @@
     Array.prototype.forEach.call(document.querySelectorAll(".elenco a"), function (a) {
       a.classList.toggle("attivo", a.getAttribute("data-id") === id); });
   }
-  function daIndirizzo() { if (location.hash === "#rete") { mostraRete(); return; } var m = location.hash.match(/^#termine\/(.+)$/); if (m) mostra(decodeURIComponent(m[1])); }
+  function daIndirizzo() { if (location.hash === "#rete") { mostraRete(); return; } if (location.hash === "#novita") { mostraNovita(); return; } var m = location.hash.match(/^#termine\/(.+)$/); if (m) mostra(decodeURIComponent(m[1])); }
 
   ["q", "fAmbito", "fFonte", "fLingua", "fStato"].forEach(function (id) { $(id).addEventListener("input", cerca); });
   function nuovaRicerca() {

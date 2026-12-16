@@ -184,3 +184,8 @@ Il passo di archiviazione (regola 25) carica nella release GitHub ogni documento
 da cui non si è ancora estratta nessuna definizione (per esempio leggi senza articolo di definizioni): la prova serve lo stesso.
 Il lettore generale `definizioni_generiche` legge le leggi in inglese ("term" means), tedesco, olandese, svizzero, spagnolo e francese
 (elenchi "1. termine: definizione") e i manuali NIST ("1.1. Term. – definition").
+
+## Regola 29 - Pagina Novità (16/12/2026)
+A ogni giro `strumenti/novita.py` confronta il vocabolario nuovo con quello del giro precedente (copia del ramo) e scrive in
+`dati/novita.json` (ultimi 30 giri): schede entrate/uscite, definizioni nuove/tolte, fonti lette per la prima volta,
+spiegazioni aggiunte. La pagina le mostra nella vista "Novità". Così chi consulta vede che cosa è cambiato e quando.

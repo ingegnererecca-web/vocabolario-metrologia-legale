@@ -27,6 +27,8 @@ jobs:
         run: |
           git fetch --depth 1 origin aggiornamento-automatico || true
           git checkout origin/aggiornamento-automatico -- dati/traduzioni.json 2>/dev/null || echo "nessuna memoria delle traduzioni ancora"
+          git checkout origin/aggiornamento-automatico -- dati/novita.json 2>/dev/null || echo "nessuno storico delle novità ancora"
+          git show origin/aggiornamento-automatico:sito/vocabolario.json > /tmp/vocabolario_precedente.json 2>/dev/null || echo "nessun vocabolario precedente"
       - name: Scopri nuove fonti nei cataloghi (OIML, WELMEC)
         run: python strumenti/scopri_fonti.py || echo "scoperta non riuscita, si continua con le fonti registrate"
       - name: Ricorda i documenti scaricati l'ultima volta
@@ -70,6 +72,8 @@ jobs:
         run: python strumenti/incongruenze.py
       - name: Prepara la pagina web (tutte le schede, con lo stato di ciascuna)
         run: python strumenti/costruisci_sito.py
+      - name: Che cosa è cambiato rispetto al giro precedente (pagina Novità)
+        run: python strumenti/novita.py --precedente /tmp/vocabolario_precedente.json
       - name: Assaggi dei testi per la messa a punto degli estrattori
         run: python strumenti/diagnostica.py
       - name: Prove automatiche
@@ -78,7 +82,7 @@ jobs:
         run: |
           git config user.name "vocabolario-bot"
           git config user.email "vocabolario-bot@users.noreply.github.com"
-          git add dati/termini dati/candidati dati/diagnostica dati/rete dati/traduzioni.json dati/archivio.json dati/fonti_scoperte.json dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
+          git add dati/termini dati/candidati dati/diagnostica dati/rete dati/traduzioni.json dati/novita.json dati/archivio.json dati/fonti_scoperte.json dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
           if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
           git commit -m "Aggiornamento automatico: fonti, candidati, verifica, incongruenze"
           if ! git push --force origin HEAD:aggiornamento-automatico; then
