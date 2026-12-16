@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-16T08:59:48+00:00",
+  "generato_il": "2026-12-16T10:17:17+00:00",
   "fonti": {
     "ue-2014-32": {
       "id": "ue-2014-32",
@@ -9,12 +9,15 @@
       "categoria": "ue",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32014L0032",
+      "url": "https://publications.europa.eu/resource/celex/32014L0032",
       "formato": "html",
       "estrattore": "atto_ue_definizioni",
       "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32014L0032"
+      ]
     },
     "ue-2014-31": {
       "id": "ue-2014-31",
@@ -24,12 +27,15 @@
       "categoria": "ue",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32014L0031",
+      "url": "https://publications.europa.eu/resource/celex/32014L0031",
       "formato": "html",
       "estrattore": "atto_ue_definizioni",
       "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32014L0031"
+      ]
     },
     "oiml-v1-2022": {
       "id": "oiml-v1-2022",
@@ -44,55 +50,475 @@
       "estrattore": "vocabolario_numerato",
       "diritti": "da chiarire: documento OIML protetto da diritto d'autore; pubblicare come breve citazione con fonte o chiedere permesso all'OIML",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "colonne": 2,
+      "lingue_colonne": [
+        "en",
+        "fr"
+      ],
+      "righe_di_servizio": [
+        "^OIML V 1:2022 \\(E/F\\)$",
+        "^\\d{1,3}$"
+      ]
     },
     "jcgm-200-2012": {
       "id": "jcgm-200-2012",
       "ente": "BIPM - JCGM (Comitato congiunto per le guide in metrologia)",
-      "titolo": "JCGM 200 - International vocabulary of metrology, basic and general concepts and associated terms (VIM)",
-      "edizione": "3a edizione, 2012 (verificare se esiste edizione più recente)",
+      "titolo": "JCGM 200:2012 - International vocabulary of metrology (VIM), 3a edizione (edizione OIML V 2-200:2012, testo identico)",
+      "edizione": "3a edizione 2012 (OIML V 2-200 e12)",
       "categoria": "jcgm",
       "lingua_originale": "en",
       "testo_ufficiale_italiano": false,
-      "url": null,
+      "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
       "formato": "pdf",
       "estrattore": "vocabolario_numerato",
       "diritti": "da chiarire: leggere l'avviso di copyright JCGM nel documento",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "url_alternativi": [
+        "https://www.bipm.org/en/doi/10.59161/jcgm200-2012"
+      ],
+      "colonne": 2,
+      "lingue_colonne": [
+        "en",
+        "fr"
+      ],
+      "righe_di_servizio": [
+        "^JCGM 200:2012\\(E/F\\)$",
+        "^\\d{1,3}\\s*© JCGM 2012.*$",
+        "^© JCGM 2012.*$",
+        "^\\d{1,3}$"
+      ]
     },
     "it-dlgs-84-2016": {
       "id": "it-dlgs-84-2016",
       "ente": "Repubblica Italiana",
       "titolo": "Decreto legislativo 19 maggio 2016, n. 84 - Attuazione della direttiva 2014/32/UE (strumenti di misura)",
-      "edizione": "testo vigente su Normattiva",
+      "edizione": "GU Serie Generale n. 121 del 25.5.2016, Supplemento Ordinario",
       "categoria": "legge_it",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": null,
-      "formato": "html",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2016/05/25/121/so/16/sg/pdf",
+      "formato": "pdf",
       "estrattore": "atto_it_definizioni",
       "diritti": "libero: atto ufficiale (art. 5 legge 633/1941)",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "url_alternativi": [
+        "https://www.gazzettaufficiale.it/eli/gu/2016/05/25/121/so/15/sg/pdf",
+        "https://www.gazzettaufficiale.it/eli/gu/2016/05/25/121/so/17/sg/pdf",
+        "https://www.gazzettaufficiale.it/eli/gu/2016/05/25/121/sg/pdf"
+      ],
+      "colonne": 2,
+      "controllo_contenuto": "19 maggio 2016, n. 84",
+      "ritaglio": {
+        "da": "DECRETO LEGISLATIVO\\s+19\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*84\\b",
+        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!84\\b)\\d+"
+      },
+      "nota": "Gli indirizzi della Gazzetta Ufficiale sono candidati (il numero del supplemento non è certo): il programma accetta solo il documento che contiene davvero il decreto.",
+      "righe_di_servizio": [
+        "^—\\s*\\d+\\s*—?$",
+        "^\\d{1,2}-\\d{1,2}-\\d{4}\\s+GAZZETTA UFFICIALE.*$",
+        "^.*REPUBBLICA ITALIANA\\s+Serie generale\\s*-\\s*n\\.\\s*\\d+$",
+        "^\\d{1,3}$"
+      ]
     },
     "it-dm-93-2017": {
       "id": "it-dm-93-2017",
       "ente": "Ministero dello Sviluppo Economico (oggi Ministero delle Imprese e del Made in Italy)",
       "titolo": "Decreto 21 aprile 2017, n. 93 - Regolamento sui controlli degli strumenti di misura in servizio (verificazione periodica)",
-      "edizione": "testo vigente",
+      "edizione": "GU n. 141 del 20.6.2017, testo consolidato Normattiva",
       "categoria": "legge_it",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": null,
-      "formato": "html",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2017/06/20/141/sg/pdf",
+      "formato": "pdf",
       "estrattore": "atto_it_definizioni",
       "diritti": "libero: atto ufficiale (art. 5 legge 633/1941)",
+      "in_vigore": true,
+      "url_verificato": false,
+      "url_alternativi": [
+        "https://www.normattiva.it/eli/id/2017/06/20/17G00102/CONSOLIDATED"
+      ],
+      "url_riferimento": "https://www.normattiva.it/eli/id/2017/06/20/17G00102/CONSOLIDATED",
+      "nota": "La pagina Normattiva carica gli articoli con JavaScript e non contiene il testo: si scarica la Gazzetta Ufficiale (PDF) e si cita Normattiva come riferimento.",
+      "colonne": 2,
+      "controllo_contenuto": "21 aprile 2017, n. 93",
+      "ritaglio": {
+        "da": "DECRETO\\s+21\\s+aprile\\s+2017\\s*,?\\s*n\\.\\s*93\\b",
+        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*)\\s+\\d{1,2}\\s+\\w+\\s+2017\\s*,?\\s*n\\.\\s*(?!93\\b)\\d+"
+      },
+      "righe_di_servizio": [
+        "^—\\s*\\d+\\s*—?$",
+        "^\\d{1,2}-\\d{1,2}-\\d{4}\\s+GAZZETTA UFFICIALE.*$",
+        "^.*REPUBBLICA ITALIANA\\s+Serie generale\\s*-\\s*n\\.\\s*\\d+$",
+        "^\\d{1,3}$"
+      ]
+    },
+    "it-dlgs-83-2016": {
+      "id": "it-dlgs-83-2016",
+      "ente": "Repubblica Italiana",
+      "titolo": "Decreto legislativo 19 maggio 2016, n. 83 - Attuazione della direttiva 2014/31/UE (strumenti per pesare a funzionamento non automatico)",
+      "edizione": "GU Serie Generale n. 121 del 25.5.2016, Supplemento Ordinario",
+      "categoria": "legge_it",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2016/05/25/121/so/16/sg/pdf",
+      "url_alternativi": [
+        "https://www.gazzettaufficiale.it/eli/gu/2016/05/25/121/so/15/sg/pdf",
+        "https://www.gazzettaufficiale.it/eli/gu/2016/05/25/121/so/17/sg/pdf",
+        "https://www.gazzettaufficiale.it/eli/gu/2016/05/25/121/sg/pdf"
+      ],
+      "formato": "pdf",
+      "colonne": 2,
+      "estrattore": "atto_it_definizioni",
+      "controllo_contenuto": "19 maggio 2016, n. 83",
+      "ritaglio": {
+        "da": "DECRETO LEGISLATIVO\\s+19\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*83\\b",
+        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!83\\b)\\d+"
+      },
+      "diritti": "libero: atto ufficiale (art. 5 legge 633/1941)",
+      "in_vigore": true,
+      "url_verificato": false,
+      "righe_di_servizio": [
+        "^—\\s*\\d+\\s*—?$",
+        "^\\d{1,2}-\\d{1,2}-\\d{4}\\s+GAZZETTA UFFICIALE.*$",
+        "^.*REPUBBLICA ITALIANA\\s+Serie generale\\s*-\\s*n\\.\\s*\\d+$",
+        "^\\d{1,3}$"
+      ]
+    },
+    "ue-2008-765": {
+      "id": "ue-2008-765",
+      "ente": "Unione europea",
+      "titolo": "Regolamento (CE) n. 765/2008 - accreditamento e vigilanza del mercato",
+      "edizione": "9 luglio 2008, GU UE L 218 del 13.8.2008",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32008R0765",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32008R0765"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    "ue-2008-768": {
+      "id": "ue-2008-768",
+      "ente": "Unione europea",
+      "titolo": "Decisione n. 768/2008/CE - quadro comune per la commercializzazione dei prodotti",
+      "edizione": "9 luglio 2008, GU UE L 218 del 13.8.2008",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32008D0768",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32008D0768"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    "ue-2019-1020": {
+      "id": "ue-2019-1020",
+      "ente": "Unione europea",
+      "titolo": "Regolamento (UE) 2019/1020 - vigilanza del mercato e conformità dei prodotti",
+      "edizione": "20 giugno 2019, GU UE L 169 del 25.6.2019",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32019R1020",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32019R1020"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    "ue-2009-34": {
+      "id": "ue-2009-34",
+      "ente": "Unione europea",
+      "titolo": "Direttiva 2009/34/CE - disposizioni comuni agli strumenti di misura e ai metodi di controllo metrologico (rifusione)",
+      "edizione": "23 aprile 2009, GU UE L 106 del 28.4.2009",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32009L0034",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32009L0034"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    "ue-1976-211": {
+      "id": "ue-1976-211",
+      "ente": "Unione europea",
+      "titolo": "Direttiva 76/211/CEE - precondizionamento in massa o in volume di alcuni prodotti in imballaggi preconfezionati",
+      "edizione": "20 gennaio 1976, GU CE L 46 del 21.2.1976",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/31976L0211",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:31976L0211"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    "ue-2007-45": {
+      "id": "ue-2007-45",
+      "ente": "Unione europea",
+      "titolo": "Direttiva 2007/45/CE - quantità nominali dei prodotti preconfezionati",
+      "edizione": "5 settembre 2007, GU UE L 247 del 21.9.2007",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32007L0045",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32007L0045"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    "ue-2015-13": {
+      "id": "ue-2015-13",
+      "ente": "Unione europea",
+      "titolo": "Direttiva delegata (UE) 2015/13 - modifica dell'allegato III della direttiva 2014/32/UE (campo di portata dei contatori d'acqua)",
+      "edizione": "31 ottobre 2014, GU UE L 3 del 7.1.2015",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32015L0013",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32015L0013"
+      ],
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    "ch-ostrm-941-210": {
+      "id": "ch-ostrm-941-210",
+      "ente": "Confederazione Svizzera (Consiglio federale) - testo ufficiale in italiano",
+      "titolo": "Ordinanza sugli strumenti di misurazione (OStrM), RS 941.210",
+      "edizione": "15 febbraio 2006, stato vigente su Fedlex",
+      "categoria": "estero",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://www.fedlex.admin.ch/eli/cc/2006/245/it",
+      "url_alternativi": [
+        "https://fedlex.data.admin.ch/eli/cc/2006/245/it"
+      ],
+      "formato": "html",
+      "estrattore": null,
+      "controllo_contenuto": "strumenti di misurazione",
+      "diritti": "libero: atto ufficiale svizzero",
+      "in_vigore": true,
+      "url_verificato": false,
+      "nota": "Fedlex carica il testo con JavaScript: serve l'indirizzo del file HTML/PDF statico (fedlex.data.admin.ch). Da trovare."
+    },
+    "ch-lmetr-941-20": {
+      "id": "ch-lmetr-941-20",
+      "ente": "Confederazione Svizzera (Assemblea federale) - testo ufficiale in italiano",
+      "titolo": "Legge federale sulla metrologia (LMetr), RS 941.20",
+      "edizione": "17 giugno 2011, stato vigente su Fedlex",
+      "categoria": "estero",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": null,
+      "url_alternativi": [],
+      "formato": "html",
+      "estrattore": null,
+      "controllo_contenuto": "metrologia",
+      "diritti": "libero: atto ufficiale svizzero",
+      "in_vigore": true,
+      "url_verificato": false,
+      "nota": "Indirizzo Fedlex da trovare (il sito carica il testo con JavaScript)."
+    },
+    "de-messeg": {
+      "id": "de-messeg",
+      "ente": "Repubblica federale di Germania (Bundesministerium der Justiz, gesetze-im-internet.de)",
+      "titolo": "Mess- und Eichgesetz (MessEG) - § 3 Begriffsbestimmungen",
+      "edizione": "25 luglio 2013, testo vigente",
+      "categoria": "estero",
+      "lingua_originale": "de",
+      "testo_ufficiale_italiano": false,
+      "url": "https://www.gesetze-im-internet.de/messeg/MessEG.pdf",
+      "url_alternativi": [
+        "https://www.gesetze-im-internet.de/messeg/__3.html"
+      ],
+      "formato": "pdf",
+      "estrattore": null,
+      "controllo_contenuto": "Begriffsbestimmungen",
+      "diritti": "libero: atto ufficiale tedesco (§ 5 UrhG)",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    "us-nist-hb44": {
+      "id": "us-nist-hb44",
+      "ente": "Stati Uniti - NIST (National Institute of Standards and Technology)",
+      "titolo": "NIST Handbook 44 - Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices, Appendix D Definitions",
+      "edizione": "edizione corrente (verificare l'anno nel documento)",
+      "categoria": "estero",
+      "lingua_originale": "en",
+      "testo_ufficiale_italiano": false,
+      "url": "https://www.nist.gov/pml/owm/publications/nist-handbooks/other-nist-handbooks/nist-handbook-44-current-edition",
+      "url_alternativi": [],
+      "formato": "html",
+      "estrattore": null,
+      "controllo_contenuto": "Handbook 44",
+      "diritti": "libero: opera del governo federale USA",
+      "in_vigore": true,
+      "url_verificato": false,
+      "nota": "Pagina indice: il programma di scoperta deve trovare il PDF dell'Appendix D."
+    },
+    "uk-wma-1985": {
+      "id": "uk-wma-1985",
+      "ente": "Regno Unito (legislation.gov.uk)",
+      "titolo": "Weights and Measures Act 1985 - section 94 Interpretation",
+      "edizione": "testo vigente",
+      "categoria": "estero",
+      "lingua_originale": "en",
+      "testo_ufficiale_italiano": false,
+      "url": "https://www.legislation.gov.uk/ukpga/1985/72/section/94",
+      "url_alternativi": [
+        "https://www.legislation.gov.uk/ukpga/1985/72/section/94/data.htm"
+      ],
+      "formato": "html",
+      "estrattore": null,
+      "controllo_contenuto": "Weights and Measures Act 1985",
+      "diritti": "libero: Open Government Licence",
       "in_vigore": true,
       "url_verificato": false
     }
   },
   "schede": [
+    {
+      "id": "annullamento-del-marchio-di-verificazione",
+      "termine": "annullamento del marchio di verificazione",
+      "termini_altre_lingue": {
+        "en": "obliteration of a verification mark"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la cancellazione del marchio di verificazione quando si è accertato che lo strumento non rispetta più i requisiti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a evitare che uno strumento fuori norma continui a sembrare verificato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "apparecchiatura-di-verificazione",
+      "termine": "apparecchiatura di verificazione",
+      "termini_altre_lingue": {
+        "en": "verification equipment"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'apparecchiatura che rispetta i requisiti di legge ed è usata per fare le verificazioni (campioni, masse, banchi prova).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a capire che anche chi controlla deve avere strumenti tarati e riferibili.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "apparecchiatura-in-prova",
+      "termine": "apparecchiatura in prova",
+      "termini_altre_lingue": {
+        "en": "equipment under test"
+      },
+      "sigle": [
+        "EUT"
+      ],
+      "ambiti": [
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'insieme, il sottoinsieme o lo strumento completo sottoposto a una prova.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve nei rapporti di prova: EUT è la sigla con cui si indica lo strumento provato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "approvazione-del-tipo-con-effetto-limitato",
+      "termine": "approvazione del tipo con effetto limitato",
+      "termini_altre_lingue": {
+        "en": "type approval with limited effect"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un'approvazione del tipo legata a restrizioni: durata limitata, numero limitato di esemplari, uso solo in certi ambiti, obbligo di informare l'autorità.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a permettere l'uso di strumenti nuovi o particolari sotto condizioni, senza un'approvazione piena.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
     {
       "id": "approvazione-del-tipo",
       "termine": "approvazione del tipo",
@@ -120,7 +546,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:46+00:00",
+            "quando": "2026-12-16T10:17:14+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -146,6 +572,222 @@
         "verificazione-di-uno-strumento-di-misura",
         "valutazione-della-conformita"
       ],
+      "approvata_da": null
+    },
+    {
+      "id": "autorita-metrologica",
+      "termine": "autorità metrologica",
+      "termini_altre_lingue": {
+        "en": "metrological authority"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'ente designato dalla legge o dal governo come responsabile di specifiche attività di metrologia legale (controlli, sanzioni, ecc.).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere chi può controllare e chi può sanzionare: in Italia le Camere di commercio e il Ministero.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "avviso-di-rifiuto",
+      "termine": "avviso di rifiuto",
+      "termini_altre_lingue": {
+        "en": "rejection notice"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il documento che dichiara che lo strumento non rispetta, o non rispetta più, i requisiti e non può essere usato per gli scopi legali.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a comunicare formalmente l'esito negativo e a far partire gli obblighi del titolare.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "categoria-di-strumenti",
+      "termine": "categoria di strumenti",
+      "termini_altre_lingue": {
+        "en": "category of instruments"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un insieme di strumenti individuabile per caratteristiche metrologiche e tecniche proprie (per esempio i contatori di energia elettrica).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a organizzare le regole: ogni categoria ha la sua Raccomandazione OIML e il suo allegato della direttiva.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "certificato-di-approvazione-del-tipo",
+      "termine": "certificato di approvazione del tipo",
+      "termini_altre_lingue": {
+        "en": "type approval certificate"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il documento che attesta che l'approvazione del tipo è stata concessa.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a identificare il modello approvato: numero, titolare, descrizione, condizioni.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "certificato-di-verificazione",
+      "termine": "certificato di verificazione",
+      "termini_altre_lingue": {
+        "en": "verification certificate"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il documento che attesta che la verificazione è stata fatta e con quale esito.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve come prova scritta del controllo, oltre al marchio sullo strumento.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "condizione-di-riferimento-di-funzionamento",
+      "termine": "condizione di riferimento di funzionamento",
+      "termini_altre_lingue": {
+        "en": "reference operating condition"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la condizione prescritta per valutare le prestazioni dello strumento o per confrontare risultati di misura: un insieme fisso di valori di temperatura, umidità, alimentazione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a rendere confrontabili le prove fatte da laboratori diversi.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "condizione-nominale-di-funzionamento",
+      "termine": "condizione nominale di funzionamento",
+      "termini_altre_lingue": {
+        "en": "rated operating condition"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la condizione (per esempio un intervallo di temperatura) in cui lo strumento deve essere usato perché le sue caratteristiche dichiarate restino valide.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere entro quali condizioni d'uso il fabbricante garantisce le prestazioni e la legge le pretende.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "controllo-legale-degli-strumenti-di-misura",
+      "termine": "controllo legale degli strumenti di misura",
+      "termini_altre_lingue": {
+        "en": "legal control of measuring instruments"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il termine generale che raccoglie tutte le operazioni di legge a cui uno strumento può essere sottoposto: approvazione del tipo, verificazione, ispezione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a tenere separato il controllo sugli strumenti dalla sorveglianza sul loro uso.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
       "approvata_da": null
     },
     {
@@ -175,7 +817,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:46+00:00",
+            "quando": "2026-12-16T10:17:14+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -205,6 +847,305 @@
       "approvata_da": null
     },
     {
+      "id": "dispositivo-ausiliario",
+      "termine": "dispositivo ausiliario",
+      "termini_altre_lingue": {
+        "en": "ancillary device"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un dispositivo che svolge una funzione particolare e partecipa direttamente a elaborare, trasmettere o mostrare i risultati di misura (stampante, display ripetitore, calcolatore).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a decidere se un accessorio è soggetto a controllo legale oppure no.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "dispositivo-di-controllo-interno",
+      "termine": "dispositivo di controllo interno",
+      "termini_altre_lingue": {
+        "en": "checking facility"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È una funzione incorporata nello strumento che permette di rilevare e segnalare guasti significativi.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a capire perché gli strumenti elettronici si bloccano o segnalano errori: è la legge a chiederlo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "dispositivo-di-memorizzazione",
+      "termine": "dispositivo di memorizzazione",
+      "termini_altre_lingue": {
+        "en": "storage device"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il dispositivo che conserva i dati di misura dopo la misura, per un uso successivo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a stabilire i requisiti di integrità dei dati conservati, per esempio le letture dei contatori.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "dispositivo-indicatore",
+      "termine": "dispositivo indicatore",
+      "termini_altre_lingue": {
+        "en": "indicating device"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la parte dello strumento che mostra il risultato della misura, in modo continuo o a richiesta.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a indicare dove si legge il risultato legale e quale display conta.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "disturbo",
+      "termine": "disturbo",
+      "termini_altre_lingue": {
+        "en": "disturbance"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È una grandezza d'influenza con valore entro i limiti fissati dalla Raccomandazione ma fuori dalle condizioni nominali di funzionamento (per esempio una scarica elettrostatica).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a capire le prove di compatibilità elettromagnetica: sotto disturbo lo strumento può sbagliare, ma deve accorgersene.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "divisione-della-scala",
+      "termine": "divisione della scala",
+      "termini_altre_lingue": {
+        "en": "scale interval"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il valore, nell'unità della grandezza misurata, della differenza tra due tacche consecutive o tra due indicazioni digitali consecutive.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a capire la risoluzione di lettura dello strumento, da cui dipendono gli errori ammessi.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "divisione-di-verifica",
+      "termine": "divisione di verifica",
+      "termini_altre_lingue": {
+        "en": "verification scale interval"
+      },
+      "sigle": [
+        "e"
+      ],
+      "ambiti": [
+        "Strumenti per pesare"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il valore, espresso nell'unità adatta, usato per classificare e verificare uno strumento per pesare.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a fissare gli errori massimi tollerati delle bilance: si esprimono in multipli di «e».",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "durabilita",
+      "termine": "durabilità",
+      "termini_altre_lingue": {
+        "en": "durability"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la capacità dello strumento di mantenere le sue prestazioni per un certo periodo d'uso.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a garantire che uno strumento resti preciso tra una verificazione e l'altra.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "errore-di-durabilita-significativo",
+      "termine": "errore di durabilità significativo",
+      "termini_altre_lingue": {
+        "en": "significant durability error"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Errori e tolleranze"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un errore di durabilità che supera il valore fissato dalla Raccomandazione applicabile.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a bocciare un tipo di strumento che si degrada troppo in fretta.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "errore-di-durabilita",
+      "termine": "errore di durabilità",
+      "termini_altre_lingue": {
+        "en": "durability error"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Errori e tolleranze"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la differenza tra l'errore intrinseco dopo un periodo d'uso e l'errore intrinseco iniziale.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a misurare quanto lo strumento è peggiorato con l'uso.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "errore-di-indicazione",
+      "termine": "errore di indicazione",
+      "termini_altre_lingue": {
+        "en": "error of indication"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Errori e tolleranze"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la differenza tra ciò che lo strumento indica e un valore di riferimento noto.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a quantificare lo sbaglio dello strumento in un controllo: è il numero che si confronta con l'errore massimo tollerato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "errore-di-misura",
       "termine": "errore di misura",
       "termini_altre_lingue": {
@@ -231,7 +1172,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:46+00:00",
+            "quando": "2026-12-16T10:17:14+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -257,6 +1198,60 @@
         "errore-massimo-tollerato",
         "incertezza-di-misura"
       ],
+      "approvata_da": null
+    },
+    {
+      "id": "errore-intrinseco-iniziale",
+      "termine": "errore intrinseco iniziale",
+      "termini_altre_lingue": {
+        "en": "initial intrinsic error"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Errori e tolleranze"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'errore intrinseco misurato prima delle prove di prestazione e durabilità.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve come punto di partenza per valutare quanto lo strumento peggiora durante le prove.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "errore-intrinseco",
+      "termine": "errore intrinseco",
+      "termini_altre_lingue": {
+        "en": "intrinsic error"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Errori e tolleranze"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'errore di indicazione misurato nelle condizioni di riferimento, cioè nelle condizioni ideali previste per le prove (temperatura, alimentazione, ecc. fissate).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a conoscere l'errore proprio dello strumento, separato dagli effetti dell'ambiente.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
       "approvata_da": null
     },
     {
@@ -289,7 +1284,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:46+00:00",
+            "quando": "2026-12-16T10:17:14+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -318,6 +1313,87 @@
       "approvata_da": null
     },
     {
+      "id": "esame-preliminare",
+      "termine": "esame preliminare",
+      "termini_altre_lingue": {
+        "en": "preliminary examination"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'esame di uno strumento rispetto a una parte dei requisiti, oppure fatto prima che alcune parti dello strumento siano installate nel luogo d'uso.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve per gli strumenti grandi (per esempio pese a ponte) che si possono provare del tutto solo dopo l'installazione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "esemplare-di-un-tipo-approvato",
+      "termine": "esemplare di un tipo approvato",
+      "termini_altre_lingue": {
+        "en": "specimen of an approved type"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È uno strumento di un tipo approvato che, da solo o con la documentazione, serve da riferimento per confrontare gli strumenti prodotti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a verificare che la produzione resti uguale al modello approvato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "evento",
+      "termine": "evento",
+      "termini_altre_lingue": {
+        "en": "event"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un'azione con cui viene modificato un parametro, un fattore di regolazione o un aggiornamento del software dello strumento.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a definire che cosa deve finire nel registro degli eventi.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "fabbricante",
       "termine": "fabbricante",
       "termini_altre_lingue": {
@@ -339,7 +1415,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:46+00:00",
+            "quando": "2026-12-16T10:17:14+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -367,6 +1443,195 @@
       "approvata_da": null
     },
     {
+      "id": "famiglia-di-moduli",
+      "termine": "famiglia di moduli",
+      "termini_altre_lingue": {
+        "en": "family of modules"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un gruppo di moduli dello stesso tipo, con la stessa progettazione, che differiscono per alcune caratteristiche.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a estendere un'approvazione a varianti di un modulo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "famiglia-di-strumenti-di-misura",
+      "termine": "famiglia di strumenti di misura",
+      "termini_altre_lingue": {
+        "en": "family of measuring instruments"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un gruppo di strumenti dello stesso fabbricante e dello stesso tipo, con la stessa progettazione, che differiscono solo per alcune caratteristiche (portata, dimensioni).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a coprire con un'unica approvazione del tipo molte varianti di un modello.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "fattore-d-influenza",
+      "termine": "fattore d'influenza",
+      "termini_altre_lingue": {
+        "en": "influence factor"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È una grandezza d'influenza il cui valore rientra nelle condizioni nominali di funzionamento dello strumento (per esempio una temperatura dentro l'intervallo d'uso).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere le condizioni normali (fattori) da quelle anomale (disturbi).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "grandezza-d-influenza",
+      "termine": "grandezza d'influenza",
+      "termini_altre_lingue": {
+        "en": "influence quantity"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È una grandezza che non è quella misurata, ma che può alterare il risultato: per esempio la temperatura ambiente per un contatore di gas.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a capire perché le prove si fanno a condizioni controllate e perché gli strumenti hanno limiti di temperatura e umidità.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "guasto-significativo",
+      "termine": "guasto significativo",
+      "termini_altre_lingue": {
+        "en": "significant fault"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Errori e tolleranze"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un guasto che supera il limite di guasto.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a far scattare l'obbligo di rilevazione e segnalazione da parte dello strumento.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "guasto",
+      "termine": "guasto",
+      "termini_altre_lingue": {
+        "en": "fault"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Errori e tolleranze"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la differenza tra l'errore di indicazione e l'errore intrinseco: la parte di errore dovuta a un malfunzionamento o a un disturbo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere lo sbaglio normale dello strumento dall'effetto di un guasto o di un disturbo esterno.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "identificazione-del-software",
+      "termine": "identificazione del software",
+      "termini_altre_lingue": {
+        "en": "software identification"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la sequenza di caratteri leggibili (numero di versione, checksum) legata in modo indissolubile al software dello strumento.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere quale software gira davvero sullo strumento e se è quello approvato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "immissione-sul-mercato",
       "termine": "immissione sul mercato",
       "termini_altre_lingue": {
@@ -388,7 +1653,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:46+00:00",
+            "quando": "2026-12-16T10:17:14+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -442,7 +1707,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:46+00:00",
+            "quando": "2026-12-16T10:17:15+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -471,6 +1736,195 @@
       "approvata_da": null
     },
     {
+      "id": "indicazione-primaria",
+      "termine": "indicazione primaria",
+      "termini_altre_lingue": {
+        "en": "primary indication"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'indicazione (visualizzata, stampata o memorizzata) soggetta a controllo metrologico legale.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a stabilire quale tra i vari numeri che uno strumento può mostrare è quello che fa fede, per esempio nelle bollette.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "indicazione",
+      "termine": "indicazione",
+      "termini_altre_lingue": {
+        "en": "indication"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il valore che lo strumento mostra o fornisce come risultato: il numero sul display del contatore o sulla bilancia.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere ciò che lo strumento dice dal valore vero della grandezza: l'errore si calcola proprio tra i due.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "interfaccia-software",
+      "termine": "interfaccia software",
+      "termini_altre_lingue": {
+        "en": "software interface"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il codice e l'area dati che ricevono, filtrano o trasmettono dati tra la parte legalmente rilevante del software e il resto.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a controllare che nulla di esterno possa alterare la parte protetta.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "interfaccia-utente",
+      "termine": "interfaccia utente",
+      "termini_altre_lingue": {
+        "en": "user interface"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'interfaccia che permette lo scambio di informazioni tra l'operatore e lo strumento.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a definire che cosa l'utente può o non può fare sullo strumento.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "ispezione-per-campionamento",
+      "termine": "ispezione per campionamento",
+      "termini_altre_lingue": {
+        "en": "inspection by sampling"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'ispezione di un lotto omogeneo di strumenti fatta valutando un campione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve nella sorveglianza sul mercato o in servizio per controllare molti strumenti con poche prove.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "legalmente-rilevante",
+      "termine": "legalmente rilevante",
+      "termini_altre_lingue": {
+        "en": "legally relevant"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la caratteristica di una parte, dispositivo o software soggetta a controllo legale perché influisce sulla misura o sulla sua presentazione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve, soprattutto nel software, a separare la parte protetta e sigillata da quella modificabile.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "legge-sulla-metrologia",
+      "termine": "legge sulla metrologia",
+      "termini_altre_lingue": {
+        "en": "law on metrology"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'insieme degli atti di legge e delle norme di attuazione che danno la struttura giuridica alla metrologia in un Paese.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a individuare la base di legge dei controlli: in Italia, per esempio, i decreti legislativi 83 e 84 del 2016 e il D.M. 93/2017.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "libretto-metrologico",
       "termine": "libretto metrologico",
       "termini_altre_lingue": {
@@ -491,7 +1945,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:46+00:00",
+            "quando": "2026-12-16T10:17:15+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -519,6 +1973,33 @@
       "approvata_da": null
     },
     {
+      "id": "limite-di-guasto",
+      "termine": "limite di guasto",
+      "termini_altre_lingue": {
+        "en": "fault limit"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Errori e tolleranze"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il valore fissato dalla Raccomandazione applicabile sotto il quale un guasto non è significativo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a decidere quando uno strumento deve accorgersi di un problema e segnalarlo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "marcatura-ce",
       "termine": "marcatura CE",
       "termini_altre_lingue": {
@@ -542,7 +2023,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:46+00:00",
+            "quando": "2026-12-16T10:17:15+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -591,7 +2072,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:46+00:00",
+            "quando": "2026-12-16T10:17:15+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -619,6 +2100,141 @@
       "approvata_da": null
     },
     {
+      "id": "marcatura",
+      "termine": "marcatura",
+      "termini_altre_lingue": {
+        "en": "marking"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'apposizione di uno o più marchi sullo strumento.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a lasciare sullo strumento il segno visibile di ciò che gli è stato fatto: verificazione, approvazione del tipo, rifiuto.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "marchio-di-approvazione-del-tipo",
+      "termine": "marchio di approvazione del tipo",
+      "termini_altre_lingue": {
+        "en": "type approval mark"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il marchio messo sullo strumento per attestare che è conforme al tipo approvato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a collegare ogni esemplare al suo certificato di approvazione del tipo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "marchio-di-rifiuto",
+      "termine": "marchio di rifiuto",
+      "termini_altre_lingue": {
+        "en": "rejection mark"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il marchio messo sullo strumento per indicare che non rispetta i requisiti e non può essere usato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a impedire l'uso di uno strumento bocciato (in Italia il bollo rosso).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "marchio-di-sigillatura",
+      "termine": "marchio di sigillatura",
+      "termini_altre_lingue": {
+        "en": "sealing mark"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il marchio che protegge lo strumento da modifiche non autorizzate e rivela se è stato aperto.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dimostrare l'integrità dello strumento nel tempo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "marchio-di-verificazione",
+      "termine": "marchio di verificazione",
+      "termini_altre_lingue": {
+        "en": "verification mark"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il marchio messo sullo strumento in modo ben visibile per attestare che la verificazione è stata fatta con esito positivo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a chiunque per riconoscere a colpo d'occhio uno strumento verificato (in Italia il bollo verde con la data).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "messa-in-servizio",
       "termine": "messa in servizio",
       "termini_altre_lingue": {
@@ -641,7 +2257,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:46+00:00",
+            "quando": "2026-12-16T10:17:15+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -695,7 +2311,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:15+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -724,6 +2340,143 @@
       "approvata_da": null
     },
     {
+      "id": "metrologia",
+      "termine": "metrologia",
+      "termini_altre_lingue": {
+        "en": "metrology"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la scienza delle misure e delle loro applicazioni: come si misura, con quale precisione, con quali riferimenti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dare il nome al campo in cui si collocano tutti gli altri termini del vocabolario.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "metrologicamente-rilevante",
+      "termine": "metrologicamente rilevante",
+      "termini_altre_lingue": {
+        "en": "metrologically relevant"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la caratteristica di un dispositivo, funzione o software che influisce sul risultato della misura.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a separare, dentro uno strumento, ciò che va controllato da ciò che non conta per la misura.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "modulo",
+      "termine": "modulo",
+      "termini_altre_lingue": {
+        "en": "module"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È una parte individuabile di uno strumento di misura che svolge una funzione specifica e può essere valutata separatamente.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a provare e approvare separatamente le parti (per esempio un indicatore e una cella di carico) e poi combinarle.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "numero-di-divisioni-di-verifica",
+      "termine": "numero di divisioni di verifica",
+      "termini_altre_lingue": {
+        "en": "number of verification scale intervals"
+      },
+      "sigle": [
+        "n"
+      ],
+      "ambiti": [
+        "Strumenti per pesare"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il rapporto tra la portata massima di una bilancia (Max) e la divisione di verifica (e).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a classificare le bilance per precisione (classi I, II, III, IIII).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "organismo-nazionale-responsabile",
+      "termine": "organismo nazionale responsabile",
+      "termini_altre_lingue": {
+        "en": "national responsible body"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'organizzazione o l'agenzia che, in un Paese, è responsabile di sviluppare e mantenere il sistema di metrologia legale.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere chi detta le regole: in Italia il Ministero delle Imprese e del Made in Italy.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "organismo-notificato",
       "termine": "organismo notificato",
       "termini_altre_lingue": {
@@ -745,7 +2498,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:15+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -795,7 +2548,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:15+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -820,6 +2573,87 @@
         "verificazione-periodica",
         "organismo-notificato"
       ],
+      "approvata_da": null
+    },
+    {
+      "id": "parametro-legalmente-rilevante",
+      "termine": "parametro legalmente rilevante",
+      "termini_altre_lingue": {
+        "en": "legally relevant parameter"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un parametro di uno strumento, dispositivo o software soggetto a controllo legale.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a elencare i valori (coefficienti, costanti) che non si possono cambiare senza rompere il sigillo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "parametro-specifico-del-dispositivo",
+      "termine": "parametro specifico del dispositivo",
+      "termini_altre_lingue": {
+        "en": "device-specific parameter"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un parametro legalmente rilevante il cui valore dipende dal singolo strumento (per esempio i coefficienti di regolazione).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere quali parametri vengono fissati in verificazione e protetti dal sigillo del singolo strumento.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "parametro-specifico-del-tipo",
+      "termine": "parametro specifico del tipo",
+      "termini_altre_lingue": {
+        "en": "type-specific parameter"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È un parametro legalmente rilevante il cui valore dipende solo dal tipo di strumento, uguale per tutti gli esemplari.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere quali parametri sono fissati nell'approvazione del tipo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
       "approvata_da": null
     },
     {
@@ -850,7 +2684,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:15+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -875,6 +2709,303 @@
       "termini_collegati": [
         "sorveglianza-metrologica"
       ],
+      "approvata_da": null
+    },
+    {
+      "id": "programma-di-prova",
+      "termine": "programma di prova",
+      "termini_altre_lingue": {
+        "en": "test program"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la descrizione di una serie di prove per certi tipi di apparecchiature.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a rendere ripetibili e confrontabili le prove dei laboratori.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "protezione-da-accessi-non-autorizzati",
+      "termine": "protezione da accessi non autorizzati",
+      "termini_altre_lingue": {
+        "en": "securing"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il mezzo che impedisce l'accesso non autorizzato a parti dell'apparecchio o del software.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve soprattutto per gli strumenti elettronici, dove la \"sigillatura\" è fatta anche con password e registri.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "protezione-del-software",
+      "termine": "protezione del software",
+      "termini_altre_lingue": {
+        "en": "software protection"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la protezione del software o dei dati dello strumento con mezzi hardware o software contro modifiche non autorizzate.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a fare per il software quello che il sigillo fa per la meccanica.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "prova-di-durabilita",
+      "termine": "prova di durabilità",
+      "termini_altre_lingue": {
+        "en": "durability test"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la prova che verifica se l'apparecchiatura in prova mantiene le prestazioni per un periodo d'uso.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a simulare l'invecchiamento prima di approvare un tipo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "prova-di-funzionamento",
+      "termine": "prova di funzionamento",
+      "termini_altre_lingue": {
+        "en": "performance test"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Prove e requisiti tecnici"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la prova che verifica se l'apparecchiatura in prova svolge le funzioni previste.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a controllare che lo strumento funzioni, non solo che misuri bene.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "registro-degli-eventi",
+      "termine": "registro degli eventi",
+      "termini_altre_lingue": {
+        "en": "audit trail"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il file che registra, con data e ora, gli eventi significativi: modifiche di parametri, aggiornamenti, ecc.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a ricostruire che cosa è stato cambiato in uno strumento e quando: prova essenziale in una contestazione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "regolamento-di-metrologia-legale",
+      "termine": "regolamento di metrologia legale",
+      "termini_altre_lingue": {
+        "en": "legal metrology regulation"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È una regola tecnica, con forza di legge, nel campo della metrologia legale.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere le regole obbligatorie dalle norme tecniche volontarie.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "regolazione-di-un-sistema-di-misura",
+      "termine": "regolazione di un sistema di misura",
+      "termini_altre_lingue": {
+        "en": "adjustment of a measuring system"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'insieme delle operazioni fatte sullo strumento perché fornisca le indicazioni previste per i valori da misurare: si agisce sullo strumento per correggerlo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguerla dalla taratura, che misura l'errore senza toccare lo strumento, e a capire perché dopo una regolazione di solito serve una nuova verificazione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "revoca-dell-approvazione-del-tipo",
+      "termine": "revoca dell'approvazione del tipo",
+      "termini_altre_lingue": {
+        "en": "withdrawal of a type approval"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la decisione di legge che cancella un'approvazione del tipo già concessa.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve quando si scopre che un modello non rispetta più i requisiti: gli esemplari nuovi non possono più essere messi in uso.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "riconoscimento-dell-approvazione-del-tipo",
+      "termine": "riconoscimento dell'approvazione del tipo",
+      "termini_altre_lingue": {
+        "en": "recognition of type approval"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la decisione con cui un Paese accetta l'approvazione del tipo rilasciata da un altro Paese, in base a un accordo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a evitare di ripetere le prove in ogni Paese: alla base del sistema OIML-CS e del mercato unico europeo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "riconoscimento-della-verificazione",
+      "termine": "riconoscimento della verificazione",
+      "termini_altre_lingue": {
+        "en": "recognition of verification"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la decisione con cui un Paese accetta la verificazione fatta in un altro Paese, in base a un accordo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a far circolare strumenti già verificati senza ripetere le prove.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
       "approvata_da": null
     },
     {
@@ -904,7 +3035,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:16+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -930,6 +3061,197 @@
         "taratura",
         "incertezza-di-misura"
       ],
+      "approvata_da": null
+    },
+    {
+      "id": "rifiuto-di-uno-strumento-di-misura",
+      "termine": "rifiuto di uno strumento di misura",
+      "termini_altre_lingue": {
+        "en": "rejection of a measuring instrument"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la decisione di legge che lo strumento non rispetta i requisiti e non può essere usato per gli scopi legali.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a capire che cosa succede quando una verificazione va male: lo strumento viene squalificato e marcato come rifiutato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "riqualificazione-di-uno-strumento-di-misura",
+      "termine": "riqualificazione di uno strumento di misura",
+      "termini_altre_lingue": {
+        "en": "requalification of a measuring instrument"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la decisione di legge che uno strumento, dopo essere stato rifiutato, è stato rimesso a posto e può di nuovo essere usato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve dopo una riparazione: lo strumento torna legale solo con una nuova verificazione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "scala-di-uno-strumento-di-misura-visualizzatore",
+      "termine": "scala di uno strumento di misura visualizzatore",
+      "termini_altre_lingue": {
+        "en": "scale of a displaying measuring instrument"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la parte dello strumento con le tacche ordinate e i numeri che permettono di leggere il valore (come il quadrante di un manometro).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a definire concetti come la divisione della scala, da cui dipendono la precisione di lettura e gli errori ammessi.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "separazione-del-software",
+      "termine": "separazione del software",
+      "termini_altre_lingue": {
+        "en": "software separation"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la divisione del software dello strumento in una parte legalmente rilevante e una parte non rilevante.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a permettere aggiornamenti della parte non rilevante senza una nuova approvazione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "sigillatura",
+      "termine": "sigillatura",
+      "termini_altre_lingue": {
+        "en": "sealing"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il mezzo (piombo, etichetta, sigillo elettronico) che protegge lo strumento da modifiche, regolazioni o rimozioni di parti non autorizzate.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a garantire che dopo la verificazione nessuno abbia toccato lo strumento: un sigillo rotto fa decadere la verificazione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "sistema-di-misura",
+      "termine": "sistema di misura",
+      "termini_altre_lingue": {
+        "en": "measuring system"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'insieme di uno o più strumenti di misura e spesso di altri dispositivi, montati insieme per fare misure di una certa grandezza.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve quando la misura non la fa un solo apparecchio ma un impianto, per esempio un sistema di misura di carburante con contatore, pompa e calcolatore.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "sistema-internazionale-di-unita",
+      "termine": "Sistema internazionale di unità",
+      "termini_altre_lingue": {
+        "en": "International System of Units"
+      },
+      "sigle": [
+        "SI"
+      ],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È l'insieme delle unità di misura adottate in tutto il mondo (metro, chilogrammo, secondo, ampere, kelvin, mole, candela) con i loro multipli e sottomultipli.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a far sì che una misura fatta in un Paese valga ovunque: le leggi sulle unità legali rimandano al SI.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
       "approvata_da": null
     },
     {
@@ -959,7 +3281,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:16+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -987,6 +3309,114 @@
       "approvata_da": null
     },
     {
+      "id": "strumento-di-controllo",
+      "termine": "strumento di controllo",
+      "termini_altre_lingue": {
+        "en": "control instrument"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Strumenti per pesare"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È uno strumento per pesare usato per determinare il valore convenzionale della massa dei carichi di prova.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve nelle prove delle bilance automatiche, dove serve un riferimento più preciso dello strumento in prova.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "strumento-di-misura-ammissibile-alla-verificazione",
+      "termine": "strumento di misura ammissibile alla verificazione",
+      "termini_altre_lingue": {
+        "en": "measuring instrument acceptable for"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È uno strumento di un tipo approvato, o che rispetta i requisiti di legge, e che quindi può essere presentato alla verificazione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere che la verificazione non si fa su strumenti qualsiasi, ma solo su quelli già ammessi. (Nel VIML la voce è «measuring instrument acceptable for verification».)",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "strumento-di-misura-associato",
+      "termine": "strumento di misura associato",
+      "termini_altre_lingue": {
+        "en": "associated measuring instrument"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È uno strumento che misura una grandezza diversa da quella principale (per esempio la temperatura del carburante) il cui valore serve a correggere o convertire il risultato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a capire perché anche termometri e densimetri di un sistema di misura sono soggetti a controllo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "strumento-di-misura-soggetto-a-controllo-legale",
+      "termine": "strumento di misura soggetto a controllo legale",
+      "termini_altre_lingue": {
+        "en": "legally controlled measuring instrument"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È uno strumento che deve rispettare requisiti prescritti, in particolare metrologici, e che è sottoposto ai controlli di legge.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere gli strumenti che la legge controlla (bilance per il commercio, contatori) da quelli liberi (una bilancia da cucina).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "strumento-di-misura",
       "termine": "strumento di misura",
       "termini_altre_lingue": {
@@ -1008,7 +3438,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:16+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -1030,7 +3460,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:16+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -1088,7 +3518,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:16+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -1142,7 +3572,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:16+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -1171,6 +3601,87 @@
       "approvata_da": null
     },
     {
+      "id": "terminale",
+      "termine": "terminale",
+      "termini_altre_lingue": {
+        "en": "terminal"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Software degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il dispositivo digitale con tasti, mouse o schermo tattile che serve a far funzionare lo strumento e ne mostra i risultati.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere la parte di comando dallo strumento vero e proprio.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "tipo-approvato",
+      "termine": "tipo approvato",
+      "termini_altre_lingue": {
+        "en": "approved type"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il modello (o la famiglia) di strumenti ammesso all'uso legale con una decisione presa in base al rapporto di valutazione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a indicare che un modello ha passato l'esame e può essere prodotto e messo in uso.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "tipo-di-uno-strumento-di-misura-o-modulo",
+      "termine": "tipo di uno strumento di misura o modulo",
+      "termini_altre_lingue": {
+        "en": "type of a measuring instrument or module"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il modello definitivo di uno strumento o modulo (anche una famiglia), con tutte le caratteristiche che ne determinano la conformità.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a fissare che cosa esattamente viene approvato con l'approvazione del tipo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "titolare-dello-strumento",
       "termine": "titolare dello strumento",
       "termini_altre_lingue": {
@@ -1192,7 +3703,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:16+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -1220,6 +3731,87 @@
       "approvata_da": null
     },
     {
+      "id": "trasduttore-di-misura",
+      "termine": "trasduttore di misura",
+      "termini_altre_lingue": {
+        "en": "measuring transducer"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È il dispositivo che trasforma la grandezza da misurare in un'altra grandezza legata alla prima da una relazione nota: per esempio la cella di carico di una bilancia, che trasforma un peso in un segnale elettrico.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a riconoscere le parti di uno strumento che contano per la misura e sono soggette a controllo.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "unita-di-misura-legali",
+      "termine": "unità di misura legali",
+      "termini_altre_lingue": {
+        "en": "legal units of measurement"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "Sono le unità di misura richieste o permesse dalla legge per le misure che hanno effetti legali.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a capire perché in una transazione commerciale non si possono usare unità a piacere, ma solo quelle legali (in Italia quelle del SI, D.P.R. 802/1982).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "valutazione-del-tipo",
+      "termine": "valutazione del tipo",
+      "termini_altre_lingue": {
+        "en": "type (pattern) evaluation"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la procedura di valutazione della conformità fatta su uno o più esemplari di un modello, per accertare che il modello rispetti i requisiti e stabilire se può essere approvato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a preparare l'approvazione del tipo: prima si prova il modello, poi si decide.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "valutazione-della-conformita",
       "termine": "valutazione della conformità",
       "termini_altre_lingue": {
@@ -1241,7 +3833,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:16+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -1263,7 +3855,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:16+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -1319,7 +3911,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:17+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -1349,6 +3941,60 @@
       "approvata_da": null
     },
     {
+      "id": "verificazione-per-campionamento",
+      "termine": "verificazione per campionamento",
+      "termini_altre_lingue": {
+        "en": "verification by sampling"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la verificazione di un lotto omogeneo di strumenti fatta provando solo un campione scelto con criteri statistici.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a controllare grandi quantità di strumenti uguali (per esempio contatori nuovi) senza provarli tutti uno per uno.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
+      "id": "verificazione-periodica-obbligatoria",
+      "termine": "verificazione periodica obbligatoria",
+      "termini_altre_lingue": {
+        "en": "mandatory periodic verification"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la verificazione successiva fatta a intervalli fissati dalla legge.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere che lo strumento in uso va ricontrollato a scadenza: in Italia il D.M. 93/2017 fissa la periodicità per ogni tipo di strumento.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
+      "approvata_da": null
+    },
+    {
       "id": "verificazione-periodica",
       "termine": "verificazione periodica",
       "termini_altre_lingue": {
@@ -1371,7 +4017,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:17+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -1397,6 +4043,33 @@
         "titolare-dello-strumento",
         "organismo"
       ],
+      "approvata_da": null
+    },
+    {
+      "id": "verificazione-prima-con-il-sistema-qualita-del-fabbricante",
+      "termine": "verificazione prima con il sistema qualità del fabbricante",
+      "termini_altre_lingue": {
+        "en": "initial verification of measuring instruments"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [],
+      "significato_semplice": {
+        "testo": "È la verificazione prima fatta sulla base della dichiarazione di conformità del fabbricante, che usa un proprio sistema di gestione della qualità approvato e sorvegliato dall'autorità.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a capire come, con la direttiva MID, il fabbricante stesso possa fare la prima verificazione (moduli D, F, ecc.).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [],
       "approvata_da": null
     },
     {
@@ -1426,7 +4099,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:17+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -1476,7 +4149,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:17+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -1498,7 +4171,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:59:47+00:00",
+            "quando": "2026-12-16T10:17:17+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
