@@ -53,6 +53,12 @@
   .github { margin-top:18px; padding-top:12px; border-top:1px solid var(--bordo); font-size:.9rem; }
   .github a { display:inline-block; margin:4px 8px 4px 0; padding:6px 12px; border:1px solid var(--bordo); border-radius:6px; color:var(--blu2); text-decoration:none; background:#fff; }
   .github a:hover { background:#e9f0fa; }
+  .git { border:1px solid var(--bordo); border-radius:8px; padding:10px 14px; margin-bottom:12px; background:#fff; font-size:.9rem; }
+  .git .riga { margin:8px 0; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .git input { flex:1 1 260px; padding:6px 8px; border:1px solid var(--bordo); border-radius:6px; }
+  .git button { padding:6px 12px; border-radius:6px; border:1px solid var(--blu2); background:#fff; color:var(--blu2); cursor:pointer; }
+  .git button:hover { background:#e9f0fa; }
+  .esito.ok { color:var(--verde); } .esito.no { color:#b00020; }
   .giudizio { margin-top:8px; font-size:.85rem; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
   .giudizio a { padding:4px 10px; border-radius:6px; border:1px solid var(--bordo); text-decoration:none; color:var(--blu2); background:#fff; }
   .giudizio a:hover { background:#e9f0fa; }
@@ -80,7 +86,18 @@
       <option value="da verificare">Solo da verificare</option>
     </select>
   </div>
-  <div class="conteggio" id="conteggio"> · <a id="proponi" href="#" target="_blank" rel="noopener">Proponi un termine nuovo su GitHub</a> · <a id="repo" href="#" target="_blank" rel="noopener">Archivio su GitHub</a> · <a href="#rete">Proposte della rete neurale</a></div>
+  <div class="conteggio"><span id="conteggio"></span> · <a id="proponi" href="#" target="_blank" rel="noopener">Proponi un termine nuovo su GitHub</a> · <a id="repo" href="#" target="_blank" rel="noopener">Archivio su GitHub</a> · <a href="#rete">Proposte della rete neurale</a> · <a id="gitApri" href="#">⚙ GitHub</a></div>
+  <div class="git" id="gitPannello" hidden>
+    <div id="gitStato">Leggo lo stato dell'ultimo giro…</div>
+    <div class="riga"><button type="button" id="gitAvvia">▶ Avvia un giro di aggiornamento adesso</button>
+      <span class="vuoto">Scarica le fonti, rilegge le definizioni, riaddestra la rete. Serve la chiave.</span></div>
+    <div class="riga"><label for="gitToken">Chiave personale GitHub (facoltativa):</label>
+      <input id="gitToken" type="password" placeholder="github_pat_… (permessi: Actions e Issues in scrittura su questo repository)" autocomplete="off">
+      <button type="button" id="gitSalva">Salva</button></div>
+    <div class="vuoto">Con la chiave i pulsanti Giusta/Sbagliata inviano subito la correzione e si può avviare un giro. La chiave resta solo nel suo navigatore. Senza chiave tutto funziona lo stesso: si apre GitHub e si preme Submit.
+      Chiave: <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com → Settings → Developer settings → Fine-grained tokens</a>.</div>
+    <div id="gitEsito" class="esito"></div>
+  </div>
   <div class="griglia">
     <nav class="elenco" id="elenco" aria-label="Elenco dei termini"></nav>
     <article class="scheda" id="scheda"><p class="vuoto">Scelga un termine dall'elenco o scriva nella casella di ricerca.</p></article>
@@ -88,16 +105,21 @@
 </main>
 <footer>
   "Definizione ufficiale" = testo copiato dalla fonte, senza modifiche. "Spiegazione della redazione" = testo scritto per aiutare a capire, non ha valore di legge.<br>
-  <span id="generato"></span>
+  <span id="generato"></span> · <span id="origine"></span>
 </footer>
 <script src="vocabolario.js"></script>
 <script>
 (function () {
   "use strict";
-  var V = window.VOCABOLARIO || { fonti: {}, schede: [] };
-  var REPO = "https:" + "//github.com/ingegnererecca-web/vocabolario-metrologia-legale";
-  var NOMI_LINGUA = { it:"italiano", en:"inglese", fr:"francese", de:"tedesco", es:"spagnolo", pt:"portoghese", ru:"russo", zh:"cinese", ja:"giapponese", nl:"olandese" };
+  var PROPRIETARIO = "ingegnererecca-web", NOME_REPO = "vocabolario-metrologia-legale", RAMO_DATI = "aggiornamento-automatico";
+  var REPO = "https:" + "//github.com/" + PROPRIETARIO + "/" + NOME_REPO;
+  var API = "https:" + "//api.github.com/repos/" + PROPRIETARIO + "/" + NOME_REPO;
+  var DATI_VIVI = "https:" + "//raw.githubusercontent.com/" + PROPRIETARIO + "/" + NOME_REPO + "/" + RAMO_DATI + "/sito/vocabolario.json";
   var $ = function (id) { return document.getElementById(id); };
+  var G = { token: localStorage.getItem("vocabolario_token") || "" };
+
+  function avvia(V, origine) {
+  var NOMI_LINGUA = { it:"italiano", en:"inglese", fr:"francese", de:"tedesco", es:"spagnolo", pt:"portoghese", ru:"russo", zh:"cinese", ja:"giapponese", nl:"olandese" };
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
     return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]; }); }
@@ -252,8 +274,8 @@
     if (d.proposta_dalla_rete) h += '<span class="etichetta neutro">trovata dalla rete</span>';
     if (d.testo_verbatim) {
       h += '<span>È una definizione?</span>' +
-        '<a href="' + correzione("giusta", s.id, d.fonte_id, d.riferimento, nomeTermine(s), d.testo_verbatim, f.titolo) + '" target="_blank" rel="noopener">👍 Giusta</a>' +
-        '<a href="' + correzione("sbagliata", s.id, d.fonte_id, d.riferimento, nomeTermine(s), d.testo_verbatim, f.titolo) + '" target="_blank" rel="noopener">👎 Sbagliata</a>' +
+        '<a href="' + correzione("giusta", s.id, d.fonte_id, d.riferimento, nomeTermine(s), d.testo_verbatim, f.titolo) + '" data-correzione="1" target="_blank" rel="noopener">👍 Giusta</a>' +
+        '<a href="' + correzione("sbagliata", s.id, d.fonte_id, d.riferimento, nomeTermine(s), d.testo_verbatim, f.titolo) + '" data-correzione="1" target="_blank" rel="noopener">👎 Sbagliata</a>' +
         '<small class="vuoto">(si apre GitHub; la rete impara dalla risposta)</small>';
     }
     return h + '</div>';
@@ -276,8 +298,8 @@
         '<div class="fonte">' + esc(f.ente || p.fonte_id) + ' – ' + esc(f.titolo || "") + ' – voce ' + esc(p.numero) +
         (f.url ? ' · <a href="' + esc(f.url) + '" target="_blank" rel="noopener">fonte</a>' : '') + '</div>' +
         '<div class="giudizio"><span>È una definizione?</span>' +
-        '<a href="' + correzione("giusta", null, p.fonte_id, "voce " + p.numero, p.termine, p.testo, f.titolo) + '" target="_blank" rel="noopener">👍 Giusta</a>' +
-        '<a href="' + correzione("sbagliata", null, p.fonte_id, "voce " + p.numero, p.termine, p.testo, f.titolo) + '" target="_blank" rel="noopener">👎 Sbagliata</a></div></div>';
+        '<a href="' + correzione("giusta", null, p.fonte_id, "voce " + p.numero, p.termine, p.testo, f.titolo) + '" data-correzione="1" target="_blank" rel="noopener">👍 Giusta</a>' +
+        '<a href="' + correzione("sbagliata", null, p.fonte_id, "voce " + p.numero, p.termine, p.testo, f.titolo) + '" data-correzione="1" target="_blank" rel="noopener">👎 Sbagliata</a></div></div>';
     }).join("") + '</div>';
     $("scheda").innerHTML = h;
     window.scrollTo(0, 0);
@@ -343,7 +365,76 @@
   if (V.generato_il) $("generato").textContent = "Dati aggiornati al " + V.generato_il.slice(0, 10);
   $("repo").href = REPO;
   $("proponi").href = REPO + "/issues/new?title=" + encodeURIComponent("[nuovo termine] ") + "&body=" + encodeURIComponent("Termine:\nFonte esatta (ente, documento, edizione, articolo/paragrafo, collegamento):\nAmbito di applicazione:\n") + "&labels=nuovo-termine";
-  cerca(); daIndirizzo();
+  $("origine").textContent = origine;
+  cerca();
+  daIndirizzo();
+  }  // fine di avvia()
+
+  // ---- Interazione con GitHub -------------------------------------------------------
+  // Senza chiave: la pagina legge i dati pubblici (ultimo giro, dati vivi) e apre GitHub per le correzioni.
+  // Con una chiave personale (fine-grained token con permessi Actions: write e Issues: write su questo repository),
+  // salvata solo nel navigatore, la pagina avvia un giro e manda le correzioni senza uscire.
+  function chiama(percorso, metodo, corpo) {
+    var opz = { method: metodo || "GET", headers: { "Accept": "application/vnd.github+json" } };
+    if (G.token) opz.headers["Authorization"] = "Bearer " + G.token;
+    if (corpo) { opz.headers["Content-Type"] = "application/json"; opz.body = JSON.stringify(corpo); }
+    return fetch(API + percorso, opz).then(function (r) {
+      if (r.status === 204) return {};
+      return r.json().then(function (j) { if (!r.ok) throw new Error(j.message || ("HTTP " + r.status)); return j; });
+    });
+  }
+  function dici(msg, ok) { var e = $("gitEsito"); e.textContent = msg; e.className = "esito " + (ok ? "ok" : "no"); }
+  function statoGiro() {
+    chiama("/actions/workflows/aggiorna.yml/runs?per_page=1").then(function (j) {
+      var r = (j.workflow_runs || [])[0];
+      if (!r) { $("gitStato").textContent = "Nessun giro ancora eseguito."; return; }
+      var STATI = { success: "riuscito ✔", failure: "fallito ✖", cancelled: "annullato", in_progress: "in corso…", queued: "in coda…" };
+      var st = STATI[r.conclusion || r.status] || (r.conclusion || r.status);
+      $("gitStato").innerHTML = "Ultimo giro automatico: <b>" + esc(st) + "</b> (" + esc(r.created_at.slice(0, 16).replace("T", " ")) + " UTC) · " +
+        '<a href="' + esc(r.html_url) + '" target="_blank" rel="noopener">dettagli</a>';
+      if (r.status !== "completed") setTimeout(statoGiro, 30000);
+    }).catch(function (e) { $("gitStato").textContent = "Stato del giro non leggibile: " + e.message; });
+  }
+  function avviaGiro() {
+    if (!G.token) { dici("Serve la chiave personale (campo qui sopra) per avviare un giro.", false); return; }
+    dici("Avvio in corso…", true);
+    chiama("/actions/workflows/aggiorna.yml/dispatches", "POST", { ref: "main" }).then(function () {
+      dici("Giro avviato: tra 15-40 minuti i dati nuovi saranno sul ramo " + RAMO_DATI + ". Ricarichi la pagina.", true);
+      setTimeout(statoGiro, 5000);
+    }).catch(function (e) { dici("Non riuscito: " + e.message, false); });
+  }
+  // Correzione: con la chiave si manda subito; senza, si apre GitHub già compilato (comportamento dei collegamenti)
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest("a[data-correzione]");
+    if (!a || !G.token) return;
+    ev.preventDefault();
+    var u = new URL(a.href);
+    a.textContent = "invio…";
+    chiama("/issues", "POST", { title: u.searchParams.get("title"), body: u.searchParams.get("body"), labels: ["correzione"] }).then(function (j) {
+      a.textContent = "✔ registrata (#" + j.number + ")"; a.href = j.html_url;
+    }).catch(function (e) { a.textContent = "✖ " + e.message; });
+  });
+  function pannelloGit() {
+    $("gitToken").value = G.token;
+    $("gitSalva").onclick = function () {
+      G.token = $("gitToken").value.trim();
+      if (G.token) localStorage.setItem("vocabolario_token", G.token); else localStorage.removeItem("vocabolario_token");
+      dici(G.token ? "Chiave salvata solo in questo navigatore." : "Chiave tolta.", true);
+    };
+    $("gitAvvia").onclick = avviaGiro;
+    $("gitApri").onclick = function () { $("gitPannello").hidden = !$("gitPannello").hidden; return false; };
+    statoGiro();
+  }
+
+  // ---- Caricamento: prima i dati vivi da GitHub, altrimenti il file accanto alla pagina ----
+  pannelloGit();
+  var locali = window.VOCABOLARIO || { fonti: {}, schede: [] };
+  fetch(DATI_VIVI, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (vivi) {
+      if (vivi && vivi.schede && (!locali.generato_il || vivi.generato_il >= locali.generato_il)) avvia(vivi, "dati letti ora da GitHub (ramo " + RAMO_DATI + ")");
+      else avvia(locali, "dati del file accanto alla pagina");
+    })
+    .catch(function () { avvia(locali, "dati del file accanto alla pagina (GitHub non raggiungibile)"); });
 })();
 </script>
 </body>

@@ -1,0 +1,57 @@
+name: Pubblica la pagina (GitHub Pages)
+
+# Pubblica la cartella sito/ del ramo aggiornamento-automatico (dati più recenti) su GitHub Pages:
+# https://ingegnererecca-web.github.io/vocabolario-metrologia-legale/
+# Parte dopo ogni giro riuscito, a ogni modifica della pagina su main, e a mano.
+
+on:
+  workflow_run:
+    workflows: ["Aggiorna e verifica il vocabolario"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["sito/index.html", ".github/workflows/pagina.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pagina
+  cancel-in-progress: true
+
+jobs:
+  pubblica:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Prendi la pagina da main e i dati dal ramo aggiornamento-automatico
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          git fetch --depth 1 origin aggiornamento-automatico || true
+          mkdir -p /tmp/pagina
+          cp sito/index.html /tmp/pagina/
+          if git cat-file -e origin/aggiornamento-automatico:sito/vocabolario.js 2>/dev/null; then
+            git show origin/aggiornamento-automatico:sito/vocabolario.js > /tmp/pagina/vocabolario.js
+            git show origin/aggiornamento-automatico:sito/vocabolario.json > /tmp/pagina/vocabolario.json
+            git show origin/aggiornamento-automatico:sito/index.html > /tmp/pagina/index_ramo.html || true
+          else
+            cp sito/vocabolario.js sito/vocabolario.json /tmp/pagina/
+          fi
+          printf 'User-agent: *\nDisallow: /\n' > /tmp/pagina/robots.txt
+          ls -la /tmp/pagina
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/pagina
+      - id: deploy
+        uses: actions/deploy-pages@v4
