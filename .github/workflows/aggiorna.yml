@@ -19,8 +19,14 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Scopri nuove fonti nei cataloghi (OIML, WELMEC)
         run: python strumenti/scopri_fonti.py || echo "scoperta non riuscita, si continua con le fonti registrate"
-      - name: Scarica le fonti
-        run: python strumenti/scarica_fonti.py
+      - name: Ricorda i documenti scaricati l'ultima volta
+        uses: actions/cache@v4
+        with:
+          path: dati/cache
+          key: documenti-${{ github.run_id }}
+          restore-keys: documenti-
+      - name: Scarica le fonti (il lunedì tutto da capo; a mano si riusano i documenti scaricati da meno di un giorno)
+        run: python strumenti/scarica_fonti.py --riusa-ore ${{ github.event_name == 'schedule' && '0' || '24' }}
       - name: Trova le definizioni
         run: |
           python strumenti/estrai.py

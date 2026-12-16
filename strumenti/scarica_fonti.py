@@ -292,9 +292,25 @@ def parti_oiml(contenuto: bytes, testo: str, fonte: dict) -> list[dict]:
     return nuove
 
 
+def _ore_da(quando: str | None) -> float:
+    """Ore passate da un istante scritto come nel registro (ISO 8601); infinito se manca o non si legge."""
+    from datetime import datetime, timezone
+    if not quando:
+        return float("inf")
+    try:
+        t0 = datetime.fromisoformat(quando.replace("Z", "+00:00"))
+        if t0.tzinfo is None:
+            t0 = t0.replace(tzinfo=timezone.utc)
+        return (datetime.now(timezone.utc) - t0).total_seconds() / 3600
+    except ValueError:
+        return float("inf")
+
+
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--solo", help="scarica solo questa fonte")
+    p.add_argument("--riusa-ore", type=float, default=0,
+                   help="se una fonte è stata scaricata bene da meno di queste ore e il testo è in cache, non la riscarica (0 = riscarica sempre)")
     a = p.parse_args()
     CACHE.mkdir(parents=True, exist_ok=True)
     registro = leggi_json(REGISTRO_SCARICAMENTI, {})
@@ -308,7 +324,13 @@ def main() -> int:
         id_fonte, fonte = coda.pop(0)
         if a.solo and id_fonte != a.solo:
             continue
-        esito = scarica(fonte)
+        prima = registro.get(id_fonte) or {}
+        if a.riusa_ore and prima.get("ok") and prima.get("url") == fonte.get("url") and file_testo(id_fonte).exists() \
+                and _ore_da(prima.get("quando")) < a.riusa_ore:
+            esito = dict(prima, riusato=True)
+            print(f"=    {id_fonte}: riusato dalla cache (scaricato {prima.get('quando', '')[:16]})")
+        else:
+            esito = scarica(fonte)
         if esito.get("ok"):
             try:
                 nuove = parti_oiml(file_cache(id_fonte, "pdf").read_bytes() if file_cache(id_fonte, "pdf").exists() else b"",
