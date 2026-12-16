@@ -160,3 +160,9 @@ Ogni segnalazione diventa una "issue" su GitHub e ogni modifica una proposta da 
 A ogni giro legge i cataloghi degli enti (Raccomandazioni e Documenti OIML, guide WELMEC, e via via altri) e registra ogni pubblicazione trovata con titolo e indirizzo letti nel catalogo.
 Ogni fonte scoperta viene scaricata, controllata e letta come le altre. Quelle per cui non c'è ancora un modo di lettura restano registrate con il collegamento verificato, in attesa.
 Una persona può sempre escludere una fonte scoperta, scrivendone il motivo nel registro.
+
+## 22. La rete neurale (dal 16/12/2026)
+- La rete (strumenti/rete.py) impara da due cose: le definizioni trovate dai lettori a regole e le correzioni delle persone (pulsanti Giusta/Sbagliata nella pagina, raccolte in dati/correzioni.jsonl). Una correzione di una persona vale otto volte un esempio automatico e ha sempre l'ultima parola.
+- La rete NON scrive mai una definizione (regola 10 resta intera): dice solo quali pezzi di documento, copiati tali e quali, sono definizioni. Dà un voto da 0 a 100 % a ogni definizione (la pagina mostra "la rete dubita" sotto il 50 %) e propone i pezzi sfuggiti ai lettori a regole (pagina "Proposte della rete neurale").
+- Una proposta entra nel vocabolario solo dopo che una persona la segna "Giusta"; una definizione segnata "Sbagliata" viene tolta al giro successivo. Le correzioni non si cancellano mai: vince la più recente sulla stessa definizione.
+- Ogni giro settimanale riaddestra la rete e salva in dati/rete/rete.json come è andata la lezione (esempi, accuratezza sulla prova).

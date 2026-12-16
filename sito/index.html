@@ -53,6 +53,12 @@
   .github { margin-top:18px; padding-top:12px; border-top:1px solid var(--bordo); font-size:.9rem; }
   .github a { display:inline-block; margin:4px 8px 4px 0; padding:6px 12px; border:1px solid var(--bordo); border-radius:6px; color:var(--blu2); text-decoration:none; background:#fff; }
   .github a:hover { background:#e9f0fa; }
+  .giudizio { margin-top:8px; font-size:.85rem; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .giudizio a { padding:4px 10px; border-radius:6px; border:1px solid var(--bordo); text-decoration:none; color:var(--blu2); background:#fff; }
+  .giudizio a:hover { background:#e9f0fa; }
+  .rete { margin-top:18px; }
+  .rete .prop { border:1px dashed var(--bordo); border-radius:8px; padding:10px; margin-bottom:10px; background:#fffdf5; }
+  .rete .prop .verbatim { font-size:.92rem; }
   button.copia { font-size:.8rem; padding:4px 10px; border-radius:6px; border:1px solid var(--bordo); background:#fff; cursor:pointer; }
 </style>
 </head>
@@ -74,7 +80,7 @@
       <option value="da verificare">Solo da verificare</option>
     </select>
   </div>
-  <div class="conteggio" id="conteggio"> · <a id="proponi" href="#" target="_blank" rel="noopener">Proponi un termine nuovo su GitHub</a> · <a id="repo" href="#" target="_blank" rel="noopener">Archivio su GitHub</a></div>
+  <div class="conteggio" id="conteggio"> · <a id="proponi" href="#" target="_blank" rel="noopener">Proponi un termine nuovo su GitHub</a> · <a id="repo" href="#" target="_blank" rel="noopener">Archivio su GitHub</a> · <a href="#rete">Proposte della rete neurale</a></div>
   <div class="griglia">
     <nav class="elenco" id="elenco" aria-label="Elenco dei termini"></nav>
     <article class="scheda" id="scheda"><p class="vuoto">Scelga un termine dall'elenco o scriva nella casella di ricerca.</p></article>
@@ -188,7 +194,7 @@
       '<div>' + esc(p.testo) + '</div></div>';
   }
 
-  function definizione(d, q) {
+  function definizione(d, q, s) {
     var f = V.fonti[d.fonte_id] || {};
     var ok = d.stato === "verificato";
     var h = '<div class="box ufficiale" style="margin-bottom:12px">';
@@ -221,8 +227,60 @@
     } else {
       h += '<div class="fonte vuoto">Estratto della fonte non ancora disponibile: compare dopo che il programma ha scaricato il documento.</div>';
     }
+    h += giudizio(s, d);
     h += '</div>';
     return h;
+  }
+
+  // Correzione con un clic: apre una segnalazione GitHub già compilata (titolo fisso che il programma sa leggere).
+  function correzione(esito, scheda, fonteId, riferimento, termine, testo, nomeFonte) {
+    var titolo = "correzione | " + esito + " | " + (scheda || "proposta") + " | " + fonteId + " | " + riferimento;
+    var corpo = "Pagina: " + location.href + "\nFonte: " + (nomeFonte || fonteId) + "\n\n[TERMINE]" + (termine || "") + "[/TERMINE]\n[TESTO]" + (testo || "") + "[/TESTO]\n[NOTA]\n(se vuole, scriva qui perché)\n[/NOTA]\n";
+    return REPO + "/issues/new?title=" + encodeURIComponent(titolo) + "&body=" + encodeURIComponent(corpo) + "&labels=correzione";
+  }
+
+  function giudizio(s, d) {
+    var f = V.fonti[d.fonte_id] || {};
+    var g = d.giudizio_rete;
+    var h = '<div class="giudizio">';
+    if (g && g.fiducia != null) {
+      var pct = Math.round(g.fiducia * 100);
+      h += '<span class="etichetta ' + (g.dubbio ? "no" : "neutro") + '" title="Voto della rete neurale: quanto è probabile che questo testo sia davvero una definizione">' +
+           (g.dubbio ? "🤔 la rete dubita: " : "🧠 rete: ") + pct + '%</span>';
+    }
+    if (d.confermata_da && d.confermata_da.autore) h += '<span class="etichetta ok">✔ confermata da ' + esc(d.confermata_da.autore) + '</span>';
+    if (d.proposta_dalla_rete) h += '<span class="etichetta neutro">trovata dalla rete</span>';
+    if (d.testo_verbatim) {
+      h += '<span>È una definizione?</span>' +
+        '<a href="' + correzione("giusta", s.id, d.fonte_id, d.riferimento, nomeTermine(s), d.testo_verbatim, f.titolo) + '" target="_blank" rel="noopener">👍 Giusta</a>' +
+        '<a href="' + correzione("sbagliata", s.id, d.fonte_id, d.riferimento, nomeTermine(s), d.testo_verbatim, f.titolo) + '" target="_blank" rel="noopener">👎 Sbagliata</a>' +
+        '<small class="vuoto">(si apre GitHub; la rete impara dalla risposta)</small>';
+    }
+    return h + '</div>';
+  }
+
+  function mostraRete() {
+    var R = V.rete || {};
+    var P = (V.proposte || {}).proposte || [];
+    var h = '<h2>Proposte della rete neurale</h2>';
+    h += '<div class="box redazione">La rete neurale impara dalle definizioni già trovate e dalle correzioni delle persone (pulsanti Giusta/Sbagliata). ' +
+         'Qui sotto ci sono pezzi di documento che i lettori a regole non avevano preso e che la rete ritiene definizioni. ' +
+         'Il testo è copiato parola per parola dal documento; entra nel vocabolario solo se una persona lo segna Giusta.' +
+         (R.addestrata_il ? '<br><small>Ultima lezione: ' + esc(R.addestrata_il.slice(0, 16).replace("T", " ")) + ' · esempi: ' + esc(R.esempi_lezione) +
+          ' · correzioni di persone: ' + esc(R.correzioni_persone) + (R.accuratezza_prova != null ? ' · risposte giuste sulla prova: ' + Math.round(R.accuratezza_prova * 100) + '%' : '') + '</small>' : '<br><small>La rete non è ancora stata addestrata.</small>') + '</div>';
+    if (!P.length) h += '<p class="vuoto">Nessuna proposta al momento.</p>';
+    h += '<div class="rete">' + P.map(function (p) {
+      var f = V.fonti[p.fonte_id] || {};
+      return '<div class="prop"><span class="etichetta neutro">🧠 ' + Math.round(p.fiducia * 100) + '%</span><b>' + esc(p.termine) + '</b>' +
+        '<div class="verbatim">' + esc(p.testo) + '</div>' +
+        '<div class="fonte">' + esc(f.ente || p.fonte_id) + ' – ' + esc(f.titolo || "") + ' – voce ' + esc(p.numero) +
+        (f.url ? ' · <a href="' + esc(f.url) + '" target="_blank" rel="noopener">fonte</a>' : '') + '</div>' +
+        '<div class="giudizio"><span>È una definizione?</span>' +
+        '<a href="' + correzione("giusta", null, p.fonte_id, "voce " + p.numero, p.termine, p.testo, f.titolo) + '" target="_blank" rel="noopener">👍 Giusta</a>' +
+        '<a href="' + correzione("sbagliata", null, p.fonte_id, "voce " + p.numero, p.termine, p.testo, f.titolo) + '" target="_blank" rel="noopener">👎 Sbagliata</a></div></div>';
+    }).join("") + '</div>';
+    $("scheda").innerHTML = h;
+    window.scrollTo(0, 0);
   }
 
   function mostra(id) {
@@ -235,7 +293,7 @@
     h += '<div class="lingue">' + (altre || "") + ((s.sigle || []).length ? " · sigle: " + esc(s.sigle.join(", ")) : "") +
          ((s.ambiti || []).length ? ' · ambito: ' + esc(s.ambiti.join(', ')) : '') + ' <button class="copia" id="copia">Copia indirizzo della scheda</button></div>';
     h += blocco("a1) Definizione ufficiale (parola per parola)" + ((s.definizioni || []).length > 1 ? " – " + s.definizioni.length + " fonti" : ""),
-      (s.definizioni || []).map(function (d) { return definizione(d, q); }).join("") || '<div class="box"><span class="vuoto">Nessuna definizione ancora verificata.</span></div>');
+      (s.definizioni || []).map(function (d) { return definizione(d, q, s); }).join("") || '<div class="box"><span class="vuoto">Nessuna definizione ancora verificata.</span></div>');
     if (s.differenze_tra_fonti) h += blocco("Differenze tra le fonti", spiegazione(s.differenze_tra_fonti.testo ? s.differenze_tra_fonti : { testo: s.differenze_tra_fonti }));
     var inc = s.incongruenze_rilevate && s.incongruenze_rilevate.confronti;
     if (inc && inc.length) {
@@ -274,7 +332,7 @@
     Array.prototype.forEach.call(document.querySelectorAll(".elenco a"), function (a) {
       a.classList.toggle("attivo", a.getAttribute("data-id") === id); });
   }
-  function daIndirizzo() { var m = location.hash.match(/^#termine\/(.+)$/); if (m) mostra(decodeURIComponent(m[1])); }
+  function daIndirizzo() { if (location.hash === "#rete") { mostraRete(); return; } var m = location.hash.match(/^#termine\/(.+)$/); if (m) mostra(decodeURIComponent(m[1])); }
 
   ["q", "fAmbito", "fFonte", "fLingua", "fStato"].forEach(function (id) { $(id).addEventListener("input", cerca); });
   window.addEventListener("hashchange", daIndirizzo);

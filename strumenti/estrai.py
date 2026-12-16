@@ -307,12 +307,19 @@ def unisci_candidati() -> None:
     """
     fonti = carica_fonti()
     indice = _indice_termini_stranieri()
+    try:
+        from correzioni import leggi_tutte
+        sbagliate = {(c.get("fonte_id"), c.get("riferimento")) for c in leggi_tutte() if c.get("esito") == "sbagliata"}
+    except ImportError:
+        sbagliate = set()
     for file_c in sorted(CANDIDATI.glob("*.json")):
         dati = leggi_json(file_c)
         fonte = fonti.get(dati["fonte"], {})
         italiano_ufficiale = fonte.get("testo_ufficiale_italiano", False)
         lingua = fonte.get("lingua_originale", "xx")
         for voce in dati["voci"]:
+            if (dati["fonte"], voce["riferimento"]) in sbagliate:
+                continue  # una persona ha detto che non è una definizione (dati/correzioni.jsonl)
             chiave = slug(voce["termine"])
             if not italiano_ufficiale:
                 chiave = indice.get((lingua, chiave), chiave)
@@ -340,6 +347,7 @@ def unisci_candidati() -> None:
                 "verifica": None,
                 "estratto_automaticamente": True,
                 "da_controllare_a_vista": voce.get("da_controllare_a_vista", False),
+                **({"proposta_dalla_rete": True, "confermata_da": {"autore": voce.get("confermata_da")}} if voce.get("proposta_dalla_rete") else {}),
             })
             scheda["storico"].append({"quando": adesso(), "cosa": f"aggiunta definizione da {dati['fonte']} ({voce['riferimento']})"})
             scrivi_json(percorso, scheda)

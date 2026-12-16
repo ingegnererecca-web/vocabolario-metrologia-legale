@@ -31,6 +31,13 @@ jobs:
         run: |
           python strumenti/estrai.py
           python strumenti/estrai.py --unisci
+      - name: "Rete neurale: impara dagli esempi e dalle correzioni, vota le definizioni, propone quelle sfuggite"
+        run: |
+          python strumenti/rete.py --addestra
+          python strumenti/rete.py --proponi
+          python strumenti/estrai.py --unisci
+          python strumenti/correzioni.py --applica
+          python strumenti/rete.py --giudica
       - name: Verifica ogni definizione
         run: python strumenti/verifica.py || echo "Schede con errori di struttura, vedi il rapporto"
       - name: Confronta le fonti dello stesso termine
@@ -45,7 +52,7 @@ jobs:
         run: |
           git config user.name "vocabolario-bot"
           git config user.email "vocabolario-bot@users.noreply.github.com"
-          git add dati/termini dati/candidati dati/diagnostica dati/fonti_scoperte.json dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
+          git add dati/termini dati/candidati dati/diagnostica dati/rete dati/fonti_scoperte.json dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
           if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
           git commit -m "Aggiornamento automatico: fonti, candidati, verifica, incongruenze"
           if ! git push --force origin HEAD:aggiornamento-automatico; then
@@ -65,5 +72,7 @@ jobs:
           path: |
             dati/rapporto_verifica.json
             dati/incongruenze.json
+            dati/rete/rete.json
+            dati/rete/proposte.json
             dati/cache/registro_scaricamenti.json
             dati/cache/*.txt

@@ -13,7 +13,7 @@ import argparse
 import json
 import sys
 
-from comune import FONTI_FILE, SITO, TERMINI, adesso, leggi_json, scrivi_json
+from comune import DATI, FONTI_FILE, SITO, TERMINI, adesso, carica_fonti, leggi_json, scrivi_json
 
 
 def testo_pubblicabile(fonte: dict) -> bool:
@@ -26,7 +26,7 @@ def main() -> int:
     a = p.parse_args()
 
     registro = leggi_json(FONTI_FILE)
-    fonti = {f["id"]: f for f in registro["fonti"]}
+    fonti = carica_fonti()
     ordine = {c: i for i, c in enumerate(registro.get("ordine_precedenza", []))}
 
     schede = []
@@ -47,7 +47,10 @@ def main() -> int:
         s.pop("storico", None)
         schede.append(s)
 
-    uscita = {"generato_il": adesso(), "fonti": fonti, "schede": schede}
+    rete = leggi_json(DATI / "rete" / "rete.json", {})
+    proposte = leggi_json(DATI / "rete" / "proposte.json", {"proposte": []})
+    proposte["proposte"] = [p for p in proposte.get("proposte", []) if testo_pubblicabile(fonti.get(p.get("fonte_id"), {}))][:200]
+    uscita = {"generato_il": adesso(), "fonti": fonti, "schede": schede, "rete": rete, "proposte": proposte}
     scrivi_json(SITO / "vocabolario.json", uscita)
     (SITO / "vocabolario.js").write_text(
         "window.VOCABOLARIO = " + json.dumps(uscita, ensure_ascii=False) + ";\n", encoding="utf-8")
