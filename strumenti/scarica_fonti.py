@@ -240,7 +240,7 @@ def scarica(fonte: dict) -> dict:
     contenuto = r.content
     file_cache(fonte["id"], formato).write_bytes(contenuto)
     file_testo(fonte["id"]).write_text(testo, encoding="utf-8")
-    esito.update(ok=True, sha256=impronta(contenuto), byte=len(contenuto), url_finale=r.url)
+    esito.update(ok=True, sha256=impronta(contenuto), byte=len(contenuto), url_finale=r.url, formato=formato)
     return esito
 
 

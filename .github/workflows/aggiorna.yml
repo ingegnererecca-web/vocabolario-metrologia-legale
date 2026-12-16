@@ -37,6 +37,20 @@ jobs:
           restore-keys: documenti-
       - name: Scarica le fonti (il lunedì tutto da capo; a mano si riusano i documenti scaricati da meno di un giorno)
         run: python strumenti/scarica_fonti.py --riusa-ore ${{ github.event_name == 'schedule' && '0' || '24' }}
+      - name: "Archivia le fonti originali come prova (release GitHub con impronta SHA-256, regola 25)"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git checkout origin/aggiornamento-automatico -- dati/archivio.json 2>/dev/null || echo "primo archivio"
+          TAG="archivio-$(date -u +%Y%m%d-%H%M)"
+          python strumenti/archivia.py --prepara "$TAG" > /tmp/da_caricare.txt
+          N=$(grep -c . /tmp/da_caricare.txt || true)
+          echo "Documenti nuovi o cambiati da archiviare: $N"
+          if [ "$N" -gt 0 ]; then
+            gh release create "$TAG" --title "Archivio delle fonti $TAG" --notes "Copie dei documenti originali scaricati dal programma in questo giro, con impronta SHA-256 in dati/archivio.json. Servono come prova di che cosa diceva ogni fonte il giorno della lettura." || echo "release già esistente"
+            xargs -a /tmp/da_caricare.txt -n 25 gh release upload "$TAG" --clobber
+            python strumenti/archivia.py --conferma "$TAG"
+          fi
       - name: Trova le definizioni
         run: |
           python strumenti/estrai.py
@@ -64,7 +78,7 @@ jobs:
         run: |
           git config user.name "vocabolario-bot"
           git config user.email "vocabolario-bot@users.noreply.github.com"
-          git add dati/termini dati/candidati dati/diagnostica dati/rete dati/traduzioni.json dati/fonti_scoperte.json dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
+          git add dati/termini dati/candidati dati/diagnostica dati/rete dati/traduzioni.json dati/archivio.json dati/fonti_scoperte.json dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
           if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
           git commit -m "Aggiornamento automatico: fonti, candidati, verifica, incongruenze"
           if ! git push --force origin HEAD:aggiornamento-automatico; then

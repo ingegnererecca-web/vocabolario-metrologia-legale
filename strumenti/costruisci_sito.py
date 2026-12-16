@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 
 from comune import DATI, FONTI_FILE, SITO, TERMINI, adesso, carica_fonti, leggi_json, scrivi_json
@@ -29,6 +30,29 @@ def avviso_citazione(fonte: dict) -> str | None:
         return None
     return (f"Breve citazione a scopo di documentazione e studio, con indicazione della fonte (art. 70 legge 633/1941). "
             f"Il testo appartiene a {fonte.get('ente', 'l\'ente che lo ha pubblicato')}: per l'uso integrale si consulti il documento originale al collegamento.")
+
+
+def _chiave_testo(testo: str) -> str:
+    return re.sub(r"[^a-z0-9àèéìòù]+", "", (testo or "").lower())
+
+
+def raggruppa_identiche(definizioni: list[dict]) -> list[dict]:
+    """Più fonti con lo stesso testo parola per parola (per esempio OIML R 51 e R 107, che si copiano
+    le definizioni a vicenda) si mostrano una volta sola, con l'elenco delle altre fonti identiche:
+    ogni fonte resta citata e verificabile, ma la scheda non sembra avere doppioni."""
+    viste: dict[str, dict] = {}
+    uscita = []
+    for d in definizioni:
+        k = _chiave_testo(d.get("testo_verbatim"))
+        if k and len(k) > 20 and k in viste:
+            viste[k].setdefault("fonti_identiche", []).append({
+                "fonte_id": d.get("fonte_id"), "riferimento": d.get("riferimento"), "pagina": d.get("pagina"),
+                "stato": d.get("stato"), "verifica": d.get("verifica"), "estratto_fonte": d.get("estratto_fonte")})
+            continue
+        if k:
+            viste[k] = d
+        uscita.append(d)
+    return uscita
 
 
 def main() -> int:
@@ -58,6 +82,7 @@ def main() -> int:
                     d["traduzione_italiana"] = dict(d["traduzione_italiana"], testo=None)
             definizioni.append(d)
         definizioni.sort(key=lambda d: ordine.get(fonti.get(d.get("fonte_id"), {}).get("categoria"), 99))
+        definizioni = raggruppa_identiche(definizioni)
         s = dict(s, definizioni=definizioni)
         s.pop("storico", None)
         schede.append(s)
@@ -65,7 +90,9 @@ def main() -> int:
     rete = leggi_json(DATI / "rete" / "rete.json", {})
     proposte = leggi_json(DATI / "rete" / "proposte.json", {"proposte": []})
     proposte["proposte"] = [p for p in proposte.get("proposte", []) if testo_pubblicabile(fonti.get(p.get("fonte_id"), {}))][:200]
-    uscita = {"generato_il": adesso(), "fonti": fonti, "schede": schede, "rete": rete, "proposte": proposte}
+    archivio = leggi_json(DATI / "archivio.json", {})
+    uscita = {"generato_il": adesso(), "fonti": fonti, "schede": schede, "rete": rete, "proposte": proposte,
+              "archivio": {k: {x: v.get(x) for x in ("sha256", "quando", "url_prova", "formato", "byte", "caricato")} for k, v in archivio.items() if v.get("caricato")}}
     scrivi_json(SITO / "vocabolario.json", uscita)
     (SITO / "vocabolario.js").write_text(
         "window.VOCABOLARIO = " + json.dumps(uscita, ensure_ascii=False) + ";\n", encoding="utf-8")

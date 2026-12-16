@@ -168,3 +168,8 @@ Una persona può sempre escludere una fonte scoperta, scrivendone il motivo nel 
 - Ogni giro settimanale riaddestra la rete e salva in dati/rete/rete.json come è andata la lezione (esempi, accuratezza sulla prova).
 
 **Aggiornamento alla regola 13 (16/12/2026, su richiesta di Maurizio).** Le definizioni delle fonti non libere (OIML, JCGM, WELMEC) si mostrano come breve citazione a scopo di documentazione e studio, con la fonte sempre indicata e il collegamento al documento integrale (art. 70 della legge 22 aprile 1941, n. 633; direttiva 2001/29/CE, art. 5, par. 3, lett. d). La pagina lo scrive accanto a ogni testo. Se un ente chiede di togliere i suoi testi, si scrive "vietato" nel campo diritti della fonte e il programma li nasconde al giro successivo.
+
+**Regola 25. Ogni fonte citata è archiviata come prova (16/12/2026, richiesta di Maurizio).**
+Il documento originale scaricato (PDF o pagina) si conserva tale e quale in una release del repository GitHub, con la sua impronta SHA-256 e la data dello scaricamento (dati/archivio.json). Da ogni definizione la pagina rimanda al file archiviato ("Prova archiviata"). Se la fonte cambia, si archivia la versione nuova e si ricorda la precedente: nessuna prova viene cancellata.
+
+**Regola 26. Testi identici in più fonti.** Quando più fonti riportano la stessa definizione parola per parola (per esempio OIML R 51 e R 107), la scheda la mostra una volta e sotto elenca tutte le altre fonti identiche, ciascuna con riferimento, collegamento e prova: nessuna fonte sparisce, ma la scheda non ha doppioni.
