@@ -151,3 +151,7 @@ Quando lo stesso termine ha più definizioni ufficiali, il programma le confront
 Il risultato compare nella scheda, nella sezione "Incongruenze tra le fonti", e in un elenco generale (dati/incongruenze.json).
 Il programma segnala; una persona spiega la differenza in parole semplici (regola 12).
 Un'incongruenza non è un errore del vocabolario: è un fatto da far vedere, perché in una contestazione conta quale fonte si applica.
+
+**Regola 22. Dalla pagina si collabora con GitHub.**
+Ogni scheda ha i pulsanti: segnala un errore, proponi un'altra fonte, modifica la scheda, vedi il file, storia delle modifiche. In testa alla pagina: proponi un termine nuovo.
+Ogni segnalazione diventa una "issue" su GitHub e ogni modifica una proposta da approvare (regola 18). Nulla cambia nel vocabolario senza passare da lì.

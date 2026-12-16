@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vocabolario mondiale di metrologia legale</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
 <style>
   :root { --blu:#1d3d6b; --blu2:#2f5d9a; --grigio:#5b6573; --chiaro:#f4f6f9; --bordo:#d9dee6;
           --verde:#1f7a3d; --arancio:#a85b00; --ufficiale:#fffdf3; --redaz:#f3f7fd; }
@@ -49,6 +50,9 @@
   .estratto .intest { font-family: system-ui, sans-serif; font-size:.8rem; color:var(--grigio); margin-bottom:8px; }
   button.estr { font-size:.85rem; padding:6px 12px; border-radius:6px; border:1px solid var(--blu2); background:#fff; color:var(--blu2); cursor:pointer; margin-top:8px; }
   button.estr:hover { background:#e9f0fa; }
+  .github { margin-top:18px; padding-top:12px; border-top:1px solid var(--bordo); font-size:.9rem; }
+  .github a { display:inline-block; margin:4px 8px 4px 0; padding:6px 12px; border:1px solid var(--bordo); border-radius:6px; color:var(--blu2); text-decoration:none; background:#fff; }
+  .github a:hover { background:#e9f0fa; }
   button.copia { font-size:.8rem; padding:4px 10px; border-radius:6px; border:1px solid var(--bordo); background:#fff; cursor:pointer; }
 </style>
 </head>
@@ -70,7 +74,7 @@
       <option value="da verificare">Solo da verificare</option>
     </select>
   </div>
-  <div class="conteggio" id="conteggio"></div>
+  <div class="conteggio" id="conteggio"> · <a id="proponi" href="#" target="_blank" rel="noopener">Proponi un termine nuovo su GitHub</a> · <a id="repo" href="#" target="_blank" rel="noopener">Archivio su GitHub</a></div>
   <div class="griglia">
     <nav class="elenco" id="elenco" aria-label="Elenco dei termini"></nav>
     <article class="scheda" id="scheda"><p class="vuoto">Scelga un termine dall'elenco o scriva nella casella di ricerca.</p></article>
@@ -85,6 +89,7 @@
 (function () {
   "use strict";
   var V = window.VOCABOLARIO || { fonti: {}, schede: [] };
+  var REPO = "https:" + "//github.com/ingegnererecca-web/vocabolario-metrologia-legale";
   var NOMI_LINGUA = { it:"italiano", en:"inglese", fr:"francese", de:"tedesco", es:"spagnolo", pt:"portoghese", ru:"russo", zh:"cinese", ja:"giapponese", nl:"olandese" };
   var $ = function (id) { return document.getElementById(id); };
 
@@ -247,6 +252,14 @@
     h += blocco("c) Scopo: a che cosa serve", spiegazione(s.scopo));
     if ((s.termini_collegati || []).length) h += blocco("Termini collegati", '<div>' + s.termini_collegati.map(function (t) {
       return '<a href="#termine/' + encodeURIComponent(t) + '">' + esc(t) + '</a>'; }).join(" · ") + '</div>');
+    var titolo = encodeURIComponent("[" + nomeTermine(s) + "] ");
+    var corpo = encodeURIComponent("Scheda: " + location.href + "\nFile: dati/termini/" + s.id + ".json\n\nChe cosa non va o che cosa propone (con la fonte esatta):\n");
+    h += '<div class="github"><b>Collabora su GitHub:</b> ' +
+      '<a href="' + REPO + '/issues/new?title=' + titolo + encodeURIComponent("segnalazione") + '&body=' + corpo + '&labels=segnalazione" target="_blank" rel="noopener">Segnala un errore</a>' +
+      '<a href="' + REPO + '/issues/new?title=' + titolo + encodeURIComponent("nuova fonte") + '&body=' + corpo + '&labels=fonte" target="_blank" rel="noopener">Proponi un\'altra fonte</a>' +
+      '<a href="' + REPO + '/edit/main/dati/termini/' + encodeURIComponent(s.id) + '.json" target="_blank" rel="noopener">Modifica la scheda</a>' +
+      '<a href="' + REPO + '/blob/main/dati/termini/' + encodeURIComponent(s.id) + '.json" target="_blank" rel="noopener">Vedi il file della scheda</a>' +
+      '<a href="' + REPO + '/commits/main/dati/termini/' + encodeURIComponent(s.id) + '.json" target="_blank" rel="noopener">Storia delle modifiche</a></div>';
     $("scheda").innerHTML = h;
     Array.prototype.forEach.call(document.querySelectorAll("button.estr"), function (b) {
       b.onclick = function () { var pan = $(b.getAttribute("data-apre")); pan.classList.toggle("aperto");
@@ -270,6 +283,8 @@
   if (!V.schede.length) { $("avviso").hidden = false; $("avviso").textContent = "Il vocabolario è in costruzione: nessuna scheda ancora pubblicata."; }
   else if (daVerif) { $("avviso").hidden = false; $("avviso").textContent = daVerif + " schede su " + V.schede.length + " sono ancora da verificare: il loro testo non va usato come riferimento finché non compare il segno ✔."; }
   if (V.generato_il) $("generato").textContent = "Dati aggiornati al " + V.generato_il.slice(0, 10);
+  $("repo").href = REPO;
+  $("proponi").href = REPO + "/issues/new?title=" + encodeURIComponent("[nuovo termine] ") + "&body=" + encodeURIComponent("Termine:\nFonte esatta (ente, documento, edizione, articolo/paragrafo, collegamento):\nAmbito di applicazione:\n") + "&labels=nuovo-termine";
   cerca(); daIndirizzo();
 })();
 </script>
