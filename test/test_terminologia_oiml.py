@@ -99,3 +99,18 @@ def test_le_frasi_dei_requisiti_non_sono_termini():
     assert not sembra_un_termine("A clinical electrical thermometer, as covered by this Recommendation, is a contact")
     assert not sembra_un_termine("A drawing shall indicate the volume taken up by heaters and/or drainage sumps, for vessels havi")
     assert not sembra_un_termine("the maximum temperature of")
+
+
+def test_titoli_e_paragrafi_di_requisiti_non_sono_termini():
+    from estrai import sembra_un_termine, sembra_un_requisito
+    assert not sembra_un_termine("General")
+    assert not sembra_un_termine("Scope")
+    assert not sembra_un_termine("Abbreviations and symbols")
+    assert sembra_un_termine("Load receptor")
+    assert sembra_un_requisito("The metrological controls of instruments shall, in agreement with national regulation, consist of type approval")
+    assert not sembra_un_requisito("part of the instrument intended to sense the load on the belt")
+    testo = ("T Terminology\nT.2.1 Load receptor\nPart of the instrument intended to receive the load.\n"
+             "5 Metrological controls and definitions\n5.1 General\nThe metrological controls of instruments shall consist of type approval and initial verification.\n")
+    from estrai import terminologia_oiml
+    voci = terminologia_oiml(testo, {})
+    assert [v["termine"] for v in voci] == ["Load receptor"]

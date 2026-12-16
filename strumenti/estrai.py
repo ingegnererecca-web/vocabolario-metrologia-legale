@@ -173,6 +173,15 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
     return risultati
 
 
+# Titoli di capitolo e paragrafi di requisiti che hanno la forma di un termine ma non lo sono
+_TITOLI_NON_TERMINI = {
+    "general", "scope", "application", "terminology", "tests", "test", "documentation", "examination", "controls",
+    "mounting", "position", "software", "accuracy", "type", "device", "interface", "abbreviations", "symbols",
+    "abbreviations and symbols", "abbreviations and acronyms", "references", "introduction", "units of measurement",
+    "general requirements", "performance tests", "requirements", "scope and application", "definitions", "terms and definitions",
+    "foreword", "contents", "annex", "bibliography", "markings", "sealing", "verification", "installation", "maintenance",
+    "metrological requirements", "technical requirements", "metrological controls", "presentation", "tests and requirements",
+}
 _FRASE = re.compile(r"\b(shall|should|must|may|is|are|be|has|have|was|were|the following|in particular|if the|when the|at least|not subject)\b|[.;:,]$|\b(the|of|a|an|and|or|to|by|for|with|in|on)$", re.I)
 
 
@@ -181,7 +190,17 @@ def sembra_un_termine(termine: str) -> bool:
     niente verbi come 'shall'/'is', niente righe spezzate che finiscono con 'the', 'of', una virgola."""
     if not termine or len(termine) > 70 or len(termine.split()) > 8:
         return False
+    if re.sub(r"[^a-z ]", "", termine.lower()).strip() in _TITOLI_NON_TERMINI:
+        return False
     return not _FRASE.search(termine)
+
+
+_REQUISITO = re.compile(r"\b(shall|must|should)\b|\b(deve|devono|dovrà|dovranno)\b", re.I)
+
+
+def sembra_un_requisito(definizione: str) -> bool:
+    """Un paragrafo che prescrive ("the instrument shall…") non è una definizione, anche se ha un titolo corto."""
+    return bool(_REQUISITO.search(definizione[:220]))
 
 
 def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
@@ -200,6 +219,8 @@ def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
         definizione = _pulisci(corpo)
         if len(definizione) < 15:  # sottotitoli come "T.1 General definitions"
             continue
+        if sembra_un_requisito(definizione):
+            continue  # paragrafo di requisiti ("5.1 General The metrological controls shall…"), non una definizione
         risultati.append({
             "numero": numero,
             "termine": termine,
