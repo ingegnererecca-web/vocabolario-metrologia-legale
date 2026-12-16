@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-16T08:41:41+00:00",
+  "generato_il": "2026-12-16T08:59:48+00:00",
   "fonti": {
     "ue-2014-32": {
       "id": "ue-2014-32",
@@ -120,7 +120,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:46+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -175,7 +175,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:46+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -201,6 +201,61 @@
         "metrologia-legale",
         "sorveglianza-metrologica",
         "verificazione-di-uno-strumento-di-misura"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "errore-di-misura",
+      "termine": "errore di misura",
+      "termini_altre_lingue": {
+        "en": "measurement error",
+        "fr": "erreur de mesure"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Errori e tolleranze"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "jcgm-200-2012",
+          "riferimento": "voce 2.16 (da confermare)",
+          "pagina": null,
+          "lingua": "en",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": false,
+          "traduzione_italiana": {
+            "testo": null,
+            "etichetta": "traduzione di servizio, non ufficiale",
+            "autore": null,
+            "data": null
+          },
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:46+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10).",
+          "testo_nascosto_motivo": "Testo protetto da diritto d'autore: consultare la fonte al collegamento indicato."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È la differenza tra il valore misurato e un valore di riferimento. Può essere in più o in meno.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a distinguere lo sbaglio effettivo dello strumento (errore) dal dubbio sulla misura (incertezza) e dal limite di legge (errore massimo tollerato).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "errore-massimo-tollerato",
+        "incertezza-di-misura"
       ],
       "approvata_da": null
     },
@@ -234,7 +289,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:46+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -259,6 +314,357 @@
       "termini_collegati": [
         "strumento-di-misura",
         "verificazione-di-uno-strumento-di-misura"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "fabbricante",
+      "termine": "fabbricante",
+      "termini_altre_lingue": {
+        "en": "manufacturer",
+        "fr": "fabricant"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "ue-2014-32",
+          "riferimento": "Articolo 4, punto 6 (da confermare)",
+          "pagina": null,
+          "lingua": "it",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": true,
+          "traduzione_italiana": null,
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:46+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10)."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È chi produce lo strumento, o lo fa produrre, e lo vende con il proprio nome o marchio. Risponde della conformità.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere chi deve fare la valutazione della conformità e chi risponde se lo strumento nuovo non è a norma.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "valutazione-della-conformita",
+        "immissione-sul-mercato"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "immissione-sul-mercato",
+      "termine": "immissione sul mercato",
+      "termini_altre_lingue": {
+        "en": "placing on the market",
+        "fr": "mise sur le marché"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "ue-2014-32",
+          "riferimento": "Articolo 4, punto 3 (da confermare)",
+          "pagina": null,
+          "lingua": "it",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": true,
+          "traduzione_italiana": null,
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:46+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10)."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È la prima volta che uno strumento viene reso disponibile sul mercato dell'Unione europea.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a fissare il momento in cui scattano gli obblighi: le regole valide a quella data sono quelle che lo strumento deve rispettare.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "messa-in-servizio",
+        "fabbricante"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "incertezza-di-misura",
+      "termine": "incertezza di misura",
+      "termini_altre_lingue": {
+        "en": "measurement uncertainty",
+        "fr": "incertitude de mesure"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Errori e tolleranze"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "jcgm-200-2012",
+          "riferimento": "voce 2.26 (da confermare)",
+          "pagina": null,
+          "lingua": "en",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": false,
+          "traduzione_italiana": {
+            "testo": null,
+            "etichetta": "traduzione di servizio, non ufficiale",
+            "autore": null,
+            "data": null
+          },
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:46+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10).",
+          "testo_nascosto_motivo": "Testo protetto da diritto d'autore: consultare la fonte al collegamento indicato."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È il numero che dice quanto è largo l'intervallo di dubbio attorno al risultato di una misura. Nessuna misura è esatta: l'incertezza dice di quanto.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a decidere se un risultato è davvero fuori tolleranza oppure se la differenza sta dentro il dubbio della misura stessa.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "errore-massimo-tollerato",
+        "errore-di-misura"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "libretto-metrologico",
+      "termine": "libretto metrologico",
+      "termini_altre_lingue": {
+        "en": "metrological logbook"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "it-dm-93-2017",
+          "riferimento": "articolo delle definizioni (da individuare)",
+          "pagina": null,
+          "lingua": "it",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": true,
+          "traduzione_italiana": null,
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:46+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10)."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È il documento (anche digitale) che accompagna lo strumento e in cui si scrivono verificazioni, riparazioni e controlli. Lo tiene il titolare.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a ricostruire la storia dello strumento: chi lo ha controllato, quando, con quale esito.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "titolare-dello-strumento",
+        "verificazione-periodica"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "marcatura-ce",
+      "termine": "marcatura CE",
+      "termini_altre_lingue": {
+        "en": "CE marking",
+        "fr": "marquage CE"
+      },
+      "sigle": [
+        "CE"
+      ],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "ue-2014-32",
+          "riferimento": "Articolo 4, punto 22 (da confermare)",
+          "pagina": null,
+          "lingua": "it",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": true,
+          "traduzione_italiana": null,
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:46+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10)."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È il marchio con cui il fabbricante dichiara che il prodotto rispetta tutte le regole europee che lo riguardano. Per gli strumenti di misura è accompagnato dalla marcatura metrologica supplementare.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a far circolare lo strumento in tutta l'Unione europea senza altri controlli preventivi.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "marcatura-metrologica-supplementare",
+        "organismo-notificato"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "marcatura-metrologica-supplementare",
+      "termine": "marcatura metrologica supplementare",
+      "termini_altre_lingue": {
+        "en": "supplementary metrology marking",
+        "fr": "marquage métrologique supplémentaire"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "ue-2014-32",
+          "riferimento": "Articolo 21 (da confermare)",
+          "pagina": null,
+          "lingua": "it",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": true,
+          "traduzione_italiana": null,
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:46+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10)."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È la lettera M maiuscola seguita dalle ultime due cifre dell'anno, dentro un rettangolo, messa accanto alla marcatura CE. Dice che lo strumento è stato valutato secondo la direttiva sugli strumenti di misura.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a riconoscere a colpo d'occhio uno strumento legale per uso commerciale: senza la M non può essere usato per vendere.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "marcatura-ce",
+        "strumento-di-misura"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "messa-in-servizio",
+      "termine": "messa in servizio",
+      "termini_altre_lingue": {
+        "en": "putting into use",
+        "fr": "mise en service"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità",
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "ue-2014-32",
+          "riferimento": "Articolo 4, punto 4 (da confermare)",
+          "pagina": null,
+          "lingua": "it",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": true,
+          "traduzione_italiana": null,
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:46+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10)."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È il primo uso dello strumento da parte dell'utilizzatore finale per lo scopo a cui è destinato.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere da quando contano i termini per la verificazione periodica e da quando lo strumento è sotto controllo in servizio.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "immissione-sul-mercato",
+        "verificazione-periodica"
       ],
       "approvata_da": null
     },
@@ -289,7 +695,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:47+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -314,6 +720,215 @@
       "termini_collegati": [
         "controllo-metrologico-legale",
         "strumento-di-misura"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "organismo-notificato",
+      "termine": "organismo notificato",
+      "termini_altre_lingue": {
+        "en": "notified body",
+        "fr": "organisme notifié"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "ue-2014-32",
+          "riferimento": "Capo 4 (articoli sugli organismi di valutazione della conformità, da individuare)",
+          "pagina": null,
+          "lingua": "it",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": true,
+          "traduzione_italiana": null,
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:47+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10)."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È l'ente che uno Stato dell'UE ha comunicato alla Commissione europea come capace di fare le prove e rilasciare i certificati previsti dalle direttive, prima che lo strumento sia venduto.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a capire chi ha certificato un contatore o una bilancia nuova: il suo numero compare accanto alla marcatura CE.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "valutazione-della-conformita",
+        "marcatura-ce"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "organismo",
+      "termine": "organismo",
+      "termini_altre_lingue": {
+        "en": "body (verification body)",
+        "fr": "organisme"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti",
+        "Immissione sul mercato e conformità"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "it-dm-93-2017",
+          "riferimento": "articolo delle definizioni (da individuare)",
+          "pagina": null,
+          "lingua": "it",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": true,
+          "traduzione_italiana": null,
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:47+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10)."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È l'ente, pubblico o privato, autorizzato a fare la verificazione periodica degli strumenti, dopo aver ottenuto l'accreditamento e l'abilitazione.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere chi può controllare legalmente uno strumento in uso: non chiunque, solo gli organismi abilitati e iscritti nell'elenco pubblico.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "verificazione-periodica",
+        "organismo-notificato"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "preimballaggio",
+      "termine": "preimballaggio",
+      "termini_altre_lingue": {
+        "en": "prepackage",
+        "fr": "préemballage"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Preimballaggi",
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "oiml-v1-2022",
+          "riferimento": "voce da individuare nel VIML",
+          "pagina": null,
+          "lingua": "en",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": false,
+          "traduzione_italiana": {
+            "testo": null,
+            "etichetta": "traduzione di servizio, non ufficiale",
+            "autore": null,
+            "data": null
+          },
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:47+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10).",
+          "testo_nascosto_motivo": "Testo protetto da diritto d'autore: consultare la fonte al collegamento indicato."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È un prodotto chiuso in una confezione senza che il compratore sia presente, con una quantità già stabilita e scritta sopra (per esempio un pacco di pasta da 500 g).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a capire perché sulle confezioni c'è il controllo del peso: il compratore non può pesare, quindi lo Stato controlla il confezionatore.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "sorveglianza-metrologica"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "riferibilita-metrologica",
+      "termine": "riferibilità metrologica",
+      "termini_altre_lingue": {
+        "en": "metrological traceability",
+        "fr": "traçabilité métrologique"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "jcgm-200-2012",
+          "riferimento": "voce 2.41 (da confermare)",
+          "pagina": null,
+          "lingua": "en",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": false,
+          "traduzione_italiana": {
+            "testo": null,
+            "etichetta": "traduzione di servizio, non ufficiale",
+            "autore": null,
+            "data": null
+          },
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:47+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10).",
+          "testo_nascosto_motivo": "Testo protetto da diritto d'autore: consultare la fonte al collegamento indicato."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È la catena ininterrotta di tarature, ognuna con la sua incertezza, che collega il risultato di una misura a un riferimento riconosciuto (di solito le unità del Sistema Internazionale).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a dimostrare che una misura fatta a Palermo e una fatta a Berlino parlano della stessa grandezza. Senza riferibilità una misura non è confrontabile con nulla.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "taratura",
+        "incertezza-di-misura"
       ],
       "approvata_da": null
     },
@@ -344,7 +959,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:47+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -393,7 +1008,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:47+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -415,7 +1030,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:47+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -450,6 +1065,161 @@
       "incongruenze_rilevate": null
     },
     {
+      "id": "strumento-per-pesare-a-funzionamento-non-automatico",
+      "termine": "strumento per pesare a funzionamento non automatico",
+      "termini_altre_lingue": {
+        "en": "non-automatic weighing instrument",
+        "fr": "instrument de pesage à fonctionnement non automatique"
+      },
+      "sigle": [
+        "NAWI"
+      ],
+      "ambiti": [
+        "Strumenti per pesare"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "ue-2014-31",
+          "riferimento": "Articolo 2 (definizioni, da confermare)",
+          "pagina": null,
+          "lingua": "it",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": true,
+          "traduzione_italiana": null,
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:47+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10)."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È una bilancia che ha bisogno di una persona durante la pesata, per esempio per mettere e togliere la merce e leggere il peso. È la bilancia del negozio o della farmacia.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere quale direttiva si applica: le bilance \"non automatiche\" hanno una direttiva propria (2014/31/UE), diversa da quella degli altri strumenti (2014/32/UE).",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "strumento-di-misura"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "taratura",
+      "termine": "taratura",
+      "termini_altre_lingue": {
+        "en": "calibration",
+        "fr": "étalonnage"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Principi generali",
+        "Verificazione degli strumenti"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "jcgm-200-2012",
+          "riferimento": "voce 2.39 (da confermare)",
+          "pagina": null,
+          "lingua": "en",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": false,
+          "traduzione_italiana": {
+            "testo": null,
+            "etichetta": "traduzione di servizio, non ufficiale",
+            "autore": null,
+            "data": null
+          },
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:47+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10).",
+          "testo_nascosto_motivo": "Testo protetto da diritto d'autore: consultare la fonte al collegamento indicato."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È l'operazione con cui si confronta ciò che indica uno strumento con un campione di riferimento, in condizioni note, e si scrive la relazione tra i due. La taratura non regola lo strumento: lo misura.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere quanto ci si può fidare di uno strumento. Non va confusa con la verificazione, che è un controllo di legge con esito sì/no.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "verificazione-di-uno-strumento-di-misura",
+        "riferibilita-metrologica"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "titolare-dello-strumento",
+      "termine": "titolare dello strumento",
+      "termini_altre_lingue": {
+        "en": "instrument holder (user responsible for the instrument)"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti",
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "it-dm-93-2017",
+          "riferimento": "articolo delle definizioni (da individuare)",
+          "pagina": null,
+          "lingua": "it",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": true,
+          "traduzione_italiana": null,
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:47+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10)."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È chi ha la responsabilità dello strumento in uso, di solito chi lo usa per vendere o per fatturare. Deve chiedere la verificazione periodica, tenere il libretto metrologico e conservare i documenti.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a sapere chi risponde se uno strumento è fuori legge: non il fabbricante, ma chi lo usa.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "verificazione-periodica",
+        "libretto-metrologico"
+      ],
+      "approvata_da": null
+    },
+    {
       "id": "valutazione-della-conformita",
       "termine": "valutazione della conformità",
       "termini_altre_lingue": {
@@ -471,7 +1241,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:47+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -493,7 +1263,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:47+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -549,7 +1319,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:47+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -575,6 +1345,57 @@
         "verificazione-prima",
         "verificazione-successiva",
         "approvazione-del-tipo"
+      ],
+      "approvata_da": null
+    },
+    {
+      "id": "verificazione-periodica",
+      "termine": "verificazione periodica",
+      "termini_altre_lingue": {
+        "en": "periodic verification",
+        "fr": "vérification périodique"
+      },
+      "sigle": [],
+      "ambiti": [
+        "Verificazione degli strumenti",
+        "Controlli e vigilanza"
+      ],
+      "definizioni": [
+        {
+          "fonte_id": "it-dm-93-2017",
+          "riferimento": "articolo delle definizioni (da individuare)",
+          "pagina": null,
+          "lingua": "it",
+          "testo_verbatim": null,
+          "testo_ufficiale_italiano": true,
+          "traduzione_italiana": null,
+          "stato": "da verificare",
+          "verifica": {
+            "quando": "2026-12-16T08:59:47+00:00",
+            "esito": "non superata",
+            "motivo": "fonte non scaricata (mai scaricata)"
+          },
+          "estratto_automaticamente": false,
+          "nota": "Riferimento da confermare dal programma sul documento scaricato; testo verbatim copiato solo dal programma (regola 10)."
+        }
+      ],
+      "significato_semplice": {
+        "testo": "È il controllo, a scadenza fissa, che uno strumento già in uso continui a misurare entro gli errori ammessi e che i sigilli siano integri. In Italia la fanno organismi accreditati, su richiesta del titolare.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "scopo": {
+        "testo": "Serve a chi usa uno strumento per vendere (negoziante, distributore di carburante, gestore di contatori) per restare in regola, e a chi paga per avere la prova che lo strumento è stato controllato di recente.",
+        "etichetta": "spiegazione della redazione",
+        "autore": "Claude (bozza da approvare)",
+        "data": "2026-12-16"
+      },
+      "differenze_tra_fonti": null,
+      "termini_collegati": [
+        "verificazione-successiva",
+        "titolare-dello-strumento",
+        "organismo"
       ],
       "approvata_da": null
     },
@@ -605,7 +1426,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:47+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -655,7 +1476,7 @@
           "traduzione_italiana": null,
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:47+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
@@ -677,7 +1498,7 @@
           },
           "stato": "da verificare",
           "verifica": {
-            "quando": "2026-12-16T08:32:02+00:00",
+            "quando": "2026-12-16T08:59:47+00:00",
             "esito": "non superata",
             "motivo": "fonte non scaricata (mai scaricata)"
           },
