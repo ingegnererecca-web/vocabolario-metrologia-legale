@@ -137,35 +137,43 @@ def vocabolario_numerato(testo: str, fonte: dict) -> list[dict]:
 
 
 def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
-    """Raccomandazioni, Documenti OIML e guide WELMEC: sezione 'Terminology' con voci numerate.
+    """Raccomandazioni e Documenti OIML, guide WELMEC: sezione 'Terminology' con voci numerate.
 
-    Le voci sono del tipo 'T.1.2' oppure '2.1.3': riga con il numero, riga del termine, definizione.
-    Si legge solo la sezione di terminologia (da 'Terminology'/'Terms and definitions' al
-    successivo titolo di capitolo) e solo la prima colonna nei documenti bilingui.
-    Ogni voce va controllata a vista prima dell'approvazione.
+    Voci del tipo 'T.1.1 Weighing instrument' oppure '2.1 Transportable measuring tank' (numero e
+    termine sulla stessa riga, definizione nelle righe seguenti) oppure, nei documenti più vecchi,
+    numero su una riga e termine su quella dopo. Si legge solo la sezione di terminologia: dal titolo
+    'Terminology' / 'Terms and definitions' / 'Definitions' nel corpo (non nell'indice, che ha i puntini)
+    fino al successivo titolo di capitolo. Note ed esempi restano nell'estratto ma non nella definizione.
+    Solo la prima colonna nei documenti bilingui. Ogni voce va controllata a vista prima dell'approvazione.
     """
     testo = testo.split("[[COLONNA DESTRA]]")[0]
-    m = re.search(r"(?im)^\s*(?:[A-Z]?\d{0,2}\.?\s*)?(Terminology|Terms and definitions|Definitions)\s*(\(.*\))?\s*$", testo)
-    if not m:
+    titolo = re.search(r"(?im)^\s*(?:T|\d{1,2})?\s*\.?\s*(Terminology|Terms and definitions|Definitions)\s*(\([^)\n]*\))?\s*$", testo)
+    if not titolo:
         return []
-    sezione = testo[m.end():]
-    # fine della sezione: prossimo titolo di capitolo ("3 Metrological requirements", "Part 2", "Annex A")
-    m2 = re.search(r"(?m)^\s*(\d{1,2}\s+[A-Z][A-Za-z ,\-]{6,}|Part \d|Annex [A-Z]|Bibliography)\s*$", sezione)
-    if m2:
-        sezione = sezione[:m2.start()]
+    sezione = testo[titolo.end():]
+    # fine della sezione: il prossimo titolo di capitolo ("1 Scope", "3 Classification and description")
+    fine_sez = re.search(r"(?m)^\s*\d{1,2}\s+[A-Z][A-Za-z,\- ]{2,60}$", sezione)
+    if fine_sez and fine_sez.start() > 200:
+        sezione = sezione[:fine_sez.start()]
+    voce = re.compile(r"(?m)^\s*((?:T|[A-Z]?\d{1,2})(?:\.\d{1,3})+)\.?[ \t]+([A-Za-z(][^\n]{1,120}?)\s*$|^\s*((?:T|[A-Z]?\d{1,2})(?:\.\d{1,3})+)\.?\s*$\n^(?!\[\[)([A-Za-z(][^\n]{1,120}?)\s*$")
+    voci = [v for v in voce.finditer(sezione) if not re.search(r"\.{4,}", v.group(0))]
     risultati = []
-    voci = list(re.finditer(r"(?m)^\s*(T\.\d+(?:\.\d+){0,3}|\d{1,2}\.\d{1,2}(?:\.\d{1,2}){0,2})\.?\s*$\n^(?!\[\[)(.+)$", sezione))
     for j, v in enumerate(voci):
+        numero = v.group(1) or v.group(3)
+        termine = _pulisci(v.group(2) or v.group(4))
         fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(sezione)
-        corpo = sezione[v.start():fine_voce]
-        corpo = re.split(r"(?m)^\s*(NOTE|Note|EXAMPLE|Example|\[OIML|\[VIM|\[JCGM|\[ISO|\[IEC)\b", corpo)[0]
+        corpo = sezione[v.end():fine_voce]
+        corpo = re.split(r"(?m)^\s*(NOTE|Note|NOTA|EXAMPLE|Example|Examples|ESEMPIO|Esempio|\[OIML|\[JCGM|\[ISO|\[IEC)\b", corpo)[0]
         definizione = _pulisci(corpo)
-        if len(definizione) < 20 or len(definizione) > 1500:
+        if len(definizione) < 15:  # sottotitoli come "T.1 General definitions"
             continue
         risultati.append({
-            "numero": v.group(1), "termine": _pulisci(v.group(2)), "testo_verbatim": definizione,
-            "riferimento": f"Terminology, voce {v.group(1)}", "pagina": _pagina_di(testo, m.end() + v.start()),
-            "estratto_fonte": _estratto(sezione, v.start(), fine_voce), "da_controllare_a_vista": True,
+            "numero": numero,
+            "termine": termine,
+            "testo_verbatim": _pulisci(f"{numero} {termine} {definizione}"),
+            "riferimento": f"voce {numero}",
+            "pagina": None,
+            "estratto_fonte": _estratto(testo, titolo.end() + v.start(), titolo.end() + fine_voce),
         })
     return risultati
 
