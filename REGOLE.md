@@ -1,0 +1,153 @@
+# Regole del Vocabolario mondiale di metrologia legale
+
+Autore del progetto: Ing. Maurizio Recca.
+Queste regole valgono per chi scrive le schede: persone, Claude e programmi automatici.
+Lo scopo è uno solo: un vocabolario di cui ci si possa fidare sempre, riga per riga.
+
+---
+
+## Parte 1. Che cosa entra nel vocabolario
+
+**Regola 1. Entra solo un termine che ha una definizione scritta da una fonte.**
+Una fonte è un testo ufficiale: una legge, un regolamento, una norma tecnica, un vocabolario internazionale, una guida di un ente metrologico.
+Un termine usato ma mai definito non entra.
+
+**Regola 2. Nessuna fonte è esclusa.**
+Si cercano tutte le fonti del mondo, in ogni lingua. Esempi:
+- organismi internazionali: OIML (vocabolario VIML, documenti D, raccomandazioni R), BIPM e JCGM (vocabolario VIM, guida GUM), ILAC, IAF, ISO, IEC;
+- Europa: direttive e regolamenti UE (per esempio MID 2014/32/UE e NAWI 2014/31/UE), guide WELMEC, EURAMET, CEN e CENELEC;
+- Italia: leggi, decreti, regolamenti, circolari del Ministero, norme UNI e CEI, Accredia;
+- altri Paesi: leggi e vocabolari degli enti nazionali (PTB, NIST, METAS, LNE, NPL e tutti gli altri).
+
+**Regola 3. Si usa solo il testo in vigore.**
+Bozze, consultazioni e testi abrogati non valgono come definizione in vigore.
+Possono comparire solo con un'etichetta chiara: "bozza", "abrogato" o "storico", con la data.
+
+---
+
+## Parte 2. Come è fatta ogni scheda
+
+Ogni termine ha una scheda. Le parti della scheda sono sempre separate e non si mescolano mai.
+
+| Parte | Che cosa contiene | Chi la scrive |
+|---|---|---|
+| a) Termine | il termine in italiano, e i nomi nelle altre lingue | dalla fonte |
+| a1) Definizione ufficiale | il testo della fonte, parola per parola (verbatim) | copiato dalla fonte, mai scritto a mano |
+| b) Significato semplice | che cosa vuol dire, in italiano semplice | redazione (persona o Claude), dichiarato come spiegazione |
+| b1) Fonte straniera | testo originale verbatim + traduzione italiana dichiarata "traduzione" | originale copiato; traduzione dichiarata |
+| c) Scopo | a che cosa serve il termine nella pratica | redazione, dichiarato come spiegazione |
+| d) Fonte esatta | ente, documento, edizione, articolo o paragrafo, pagina, collegamento | dalla fonte |
+
+**Regola 4. La definizione ufficiale è sacra.**
+Non si cambia nemmeno una virgola. Non si riassume. Non si corregge un errore di battitura della fonte.
+Se la fonte ha un errore evidente, lo si segnala in una nota a parte, e il testo resta com'è.
+
+**Regola 5. Il significato semplice e lo scopo sono sempre in più, mai al posto della definizione.**
+Sono scritti in parole di tutti i giorni, con un esempio pratico quando aiuta.
+Sono sempre segnati come "spiegazione della redazione", così nessuno li scambia per testo di legge.
+
+**Regola 6. Le traduzioni si dichiarano sempre.**
+- Se esiste un testo ufficiale in italiano (per esempio una direttiva UE pubblicata in italiano), si usa quello e si scrive "testo ufficiale italiano".
+- Se il testo italiano ufficiale non esiste, si scrive la traduzione con l'etichetta "traduzione di servizio, non ufficiale", con chi l'ha fatta e la data.
+- Il testo originale e la sua fonte sono sempre riportati accanto alla traduzione.
+
+**Regola 7. La fonte deve permettere a chiunque di ritrovare il testo in un minuto.**
+Si scrivono: ente, titolo del documento, numero, edizione o data, articolo o paragrafo, pagina, collegamento.
+Il collegamento porta al documento ufficiale dell'ente (per l'Italia Normattiva o Gazzetta Ufficiale; per l'UE EUR-Lex), non a copie su siti privati, salvo che l'originale non sia in rete: allora lo si dice.
+
+---
+
+## Parte 3. Come si verifica
+
+**Regola 8. "Verificato" vuol dire tre cose insieme.**
+1. il documento è stato scaricato davvero dall'indirizzo indicato;
+2. il programma ha trovato nel documento il testo della definizione, identico;
+3. il collegamento funziona il giorno del controllo (la data è scritta nella scheda).
+
+Se manca anche una sola delle tre cose, la scheda resta **"da verificare"** e la pagina web lo mostra in modo evidente.
+
+**Regola 9. Il controllo è automatico e si ripete.**
+Ogni settimana il programma riscarica le fonti e ricontrolla ogni definizione.
+Se una fonte cambia o sparisce, la scheda torna "da verificare" e viene segnalata.
+Ogni documento scaricato ha la sua "impronta" (codice SHA-256): se l'impronta cambia, il documento è cambiato.
+
+**Regola 10. Mai inventare.**
+Né persone né Claude né programmi possono scrivere a memoria una definizione, un numero di articolo o un collegamento.
+Un'intelligenza artificiale che legge una pagina può riassumere senza dirlo: per questo il testo verbatim si prende solo con la copia diretta del programma, mai da un riassunto.
+
+---
+
+## Parte 4. Più fonti per lo stesso termine
+
+**Regola 11. Tutte le fonti affiancate.**
+Se più fonti definiscono lo stesso termine, si riportano tutte, una sotto l'altra, in quest'ordine:
+1. legge italiana in vigore;
+2. diritto dell'Unione europea;
+3. OIML;
+4. BIPM/JCGM (VIM);
+5. norme tecniche (ISO, IEC, EN, UNI, CEI);
+6. guide (WELMEC, EURAMET, altre);
+7. fonti di altri Paesi.
+
+L'ordine aiuta a capire quale testo vale per legge in Italia. Non vuol dire che le altre fonti siano sbagliate.
+
+**Regola 12. Le differenze si spiegano.**
+Se le definizioni non dicono la stessa cosa, una nota breve spiega la differenza in parole semplici.
+Esempio di nota: "Per la fonte A il termine vale solo per gli strumenti nuovi; per la fonte B anche per quelli già in uso."
+
+---
+
+## Parte 5. Diritti sui testi
+
+**Regola 13. Si controlla se il testo si può pubblicare.**
+- Leggi e atti ufficiali italiani e dell'UE si possono riprodurre liberamente.
+- Norme e documenti di enti privati o internazionali (ISO, IEC, UNI, CEI, e in parte OIML e JCGM) hanno diritti d'autore.
+  Per questi si pubblica la definizione come breve citazione, sempre con fonte, oppure si chiede il permesso all'ente.
+  Ogni fonte nell'archivio ha il campo "diritti", che dice che cosa si può fare.
+- Se il diritto di pubblicare non è chiaro, la scheda mostra il riferimento esatto e il collegamento, senza il testo, finché non è chiarito.
+
+---
+
+## Parte 6. Il motore di ricerca
+
+**Regola 14. Si deve trovare un termine in ogni modo ragionevole.**
+Si cerca per: termine italiano, termine in altre lingue, sigla (per esempio MPE, EMT), parola dentro la definizione, fonte, lingua, stato (verificato o da verificare).
+La ricerca ignora maiuscole e accenti.
+
+**Regola 15. Ogni scheda ha un indirizzo suo,** che si può copiare e mandare a un collega.
+
+---
+
+## Parte 7. Linguaggio
+
+**Regola 16. Italiano semplice.**
+Frasi brevi. Una parola tecnica si usa solo se serve, e la prima volta si spiega.
+Il significato semplice deve essere comprensibile da chi non è del mestiere.
+
+---
+
+## Parte 8. Storico e trasparenza
+
+**Regola 17. Ogni modifica lascia traccia.**
+Ogni scheda ha la data dell'ultimo controllo e l'elenco delle modifiche.
+Il lavoro sta su GitHub: ogni cambiamento si può vedere e, se serve, annullare.
+
+**Regola 18. Una persona approva prima della pubblicazione.**
+Il programma propone le nuove schede e i cambiamenti. L'Ing. Recca, o chi lui indica, li approva prima che vadano su recca.info.
+
+**Regola 19. Ogni termine ha uno o più ambiti di applicazione.**
+L'ambito dice in quale campo della metrologia legale il termine si usa (per esempio: principi generali; controlli e vigilanza; immissione sul mercato e conformità; verificazione degli strumenti; errori e tolleranze; contatori di energia; strumenti per pesare; preimballaggi).
+Nel motore di ricerca l'ambito è un filtro: si sceglie l'ambito e si vedono solo i termini di quel campo.
+L'elenco degli ambiti cresce con il vocabolario; un ambito nuovo si aggiunge solo quando ha almeno un termine.
+
+**Regola 20. Ogni definizione ha, a un clic, l'estratto della fonte originale.**
+Accanto alla definizione c'è il pulsante "Mostra l'estratto della fonte originale".
+Si apre il pezzo del documento ufficiale (circa 700 caratteri prima e dopo), copiato dal file scaricato, con la definizione evidenziata, la pagina, il collegamento e l'impronta del documento.
+Così chi legge vede con i propri occhi il contesto in cui l'ente ha scritto la definizione, senza doversi fidare.
+L'estratto è copiato dal programma, mai scritto a mano.
+
+**Regola 21. Le incongruenze tra fonti ufficiali si cercano e si mostrano.**
+Quando lo stesso termine ha più definizioni ufficiali, il programma le confronta e dice se sono uguali, in parte diverse o diverse, elencando le parole che compaiono solo in una.
+Il risultato compare nella scheda, nella sezione "Incongruenze tra le fonti", e in un elenco generale (dati/incongruenze.json).
+Il programma segnala; una persona spiega la differenza in parole semplici (regola 12).
+Un'incongruenza non è un errore del vocabolario: è un fatto da far vedere, perché in una contestazione conta quale fonte si applica.

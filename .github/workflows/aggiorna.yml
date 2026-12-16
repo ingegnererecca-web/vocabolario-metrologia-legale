@@ -1,0 +1,52 @@
+name: Aggiorna e verifica il vocabolario
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"      # ogni lunedì alle 5:00 UTC (regola 9)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Scarica le fonti
+        run: python strumenti/scarica_fonti.py
+      - name: Trova le definizioni
+        run: |
+          python strumenti/estrai.py
+          python strumenti/estrai.py --unisci
+      - name: Verifica ogni definizione
+        run: python strumenti/verifica.py
+      - name: Confronta le fonti dello stesso termine
+        run: python strumenti/incongruenze.py
+      - name: Prepara la pagina web (solo schede approvate)
+        run: python strumenti/costruisci_sito.py --solo-approvate
+      - name: Prove automatiche
+        run: python -m pytest -q test
+      - name: Proponi le modifiche in una pull request (regola 18, approva una persona)
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: aggiornamento-automatico
+          title: "Aggiornamento automatico del vocabolario"
+          body: |
+            Il programma ha riscaricato le fonti e ricontrollato le schede.
+            Il rapporto è in dati/rapporto_verifica.json.
+            Una persona deve leggere le schede nuove o cambiate prima di unire.
+          commit-message: "Aggiornamento automatico: fonti, candidati, verifica"
+          add-paths: |
+            dati/termini
+            dati/candidati
+            dati/rapporto_verifica.json
+            dati/incongruenze.json
+            dati/cache/registro_scaricamenti.json
+            sito/vocabolario.js
+            sito/vocabolario.json

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vocabolario mondiale di metrologia legale</title>
+<style>
+  :root { --blu:#1d3d6b; --blu2:#2f5d9a; --grigio:#5b6573; --chiaro:#f4f6f9; --bordo:#d9dee6;
+          --verde:#1f7a3d; --arancio:#a85b00; --ufficiale:#fffdf3; --redaz:#f3f7fd; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+         color:#1a1f27; background:var(--chiaro); line-height:1.55; }
+  header { background:var(--blu); color:#fff; padding:22px 20px 18px; }
+  header h1 { margin:0; font-size:1.55rem; }
+  header p { margin:6px 0 0; opacity:.85; font-size:.95rem; }
+  main { max-width:1100px; margin:0 auto; padding:18px 16px 60px; }
+  .ricerca { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+  .ricerca input { flex:1 1 320px; font-size:1.1rem; padding:12px 14px; border:2px solid var(--bordo); border-radius:8px; }
+  .ricerca input:focus { outline:none; border-color:var(--blu2); }
+  .ricerca select { padding:10px; border:1px solid var(--bordo); border-radius:8px; background:#fff; font-size:.95rem; }
+  .conteggio { color:var(--grigio); font-size:.9rem; margin:4px 0 12px; }
+  .griglia { display:grid; grid-template-columns: 320px 1fr; gap:16px; }
+  @media (max-width: 820px) { .griglia { grid-template-columns: 1fr; } }
+  .elenco { background:#fff; border:1px solid var(--bordo); border-radius:10px; max-height:72vh; overflow:auto; }
+  .elenco a { display:block; padding:10px 14px; border-bottom:1px solid var(--bordo); color:inherit; text-decoration:none; }
+  .elenco a:hover, .elenco a.attivo { background:#e9f0fa; }
+  .elenco .t { font-weight:600; }
+  .elenco .s { font-size:.8rem; color:var(--grigio); }
+  .scheda { background:#fff; border:1px solid var(--bordo); border-radius:10px; padding:20px 22px; min-height:300px; }
+  .scheda h2 { margin:0 0 4px; color:var(--blu); font-size:1.5rem; }
+  .lingue { color:var(--grigio); font-size:.92rem; margin-bottom:12px; }
+  .sez { margin:18px 0 0; }
+  .sez h3 { font-size:.82rem; text-transform:uppercase; letter-spacing:.05em; color:var(--grigio); margin:0 0 6px; }
+  .box { border:1px solid var(--bordo); border-radius:8px; padding:12px 14px; }
+  .ufficiale { background:var(--ufficiale); border-left:5px solid #c9a227; }
+  .redazione { background:var(--redaz); border-left:5px solid var(--blu2); }
+  .etichetta { display:inline-block; font-size:.75rem; padding:2px 8px; border-radius:20px; margin:0 6px 6px 0; border:1px solid currentColor; }
+  .ok { color:var(--verde); } .no { color:var(--arancio); } .neutro { color:var(--grigio); }
+  .verbatim { font-family: Georgia, "Times New Roman", serif; font-size:1.05rem; white-space:pre-wrap; }
+  .fonte { font-size:.88rem; color:#333; margin-top:8px; }
+  .fonte a { color:var(--blu2); word-break:break-all; }
+  .vuoto { color:var(--grigio); font-style:italic; }
+  mark { background:#ffe58a; padding:0 1px; }
+  .avviso { background:#fff4e5; border:1px solid #f0c27a; border-radius:8px; padding:10px 14px; font-size:.92rem; margin-bottom:14px; }
+  footer { text-align:center; color:var(--grigio); font-size:.82rem; padding:20px; }
+  .estratto { display:none; margin-top:10px; background:#fafafa; border:1px dashed #b9c2cf; border-radius:8px; padding:12px 14px; font-family: Georgia, serif; font-size:.95rem; color:#444; max-height:340px; overflow:auto; white-space:pre-wrap; }
+  .estratto.aperto { display:block; }
+  .estratto .def { background:#fff3b0; border-bottom:2px solid #c9a227; color:#000; }
+  .estratto .intest { font-family: system-ui, sans-serif; font-size:.8rem; color:var(--grigio); margin-bottom:8px; }
+  button.estr { font-size:.85rem; padding:6px 12px; border-radius:6px; border:1px solid var(--blu2); background:#fff; color:var(--blu2); cursor:pointer; margin-top:8px; }
+  button.estr:hover { background:#e9f0fa; }
+  button.copia { font-size:.8rem; padding:4px 10px; border-radius:6px; border:1px solid var(--bordo); background:#fff; cursor:pointer; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Vocabolario mondiale di metrologia legale</h1>
+  <p>Definizioni ufficiali parola per parola, con fonte esatta, significato in italiano semplice e scopo di ogni termine. A cura dell'Ing. Maurizio Recca.</p>
+</header>
+<main>
+  <div class="avviso" id="avviso" hidden></div>
+  <div class="ricerca">
+    <input id="q" type="search" placeholder="Cerca un termine, una sigla o una parola della definizione…" autocomplete="off" autofocus>
+    <select id="fAmbito"><option value="">Tutti gli ambiti di applicazione</option></select>
+    <select id="fFonte"><option value="">Tutte le fonti</option></select>
+    <select id="fLingua"><option value="">Tutte le lingue</option></select>
+    <select id="fStato">
+      <option value="">Tutti gli stati</option>
+      <option value="verificato">Solo verificati</option>
+      <option value="da verificare">Solo da verificare</option>
+    </select>
+  </div>
+  <div class="conteggio" id="conteggio"></div>
+  <div class="griglia">
+    <nav class="elenco" id="elenco" aria-label="Elenco dei termini"></nav>
+    <article class="scheda" id="scheda"><p class="vuoto">Scelga un termine dall'elenco o scriva nella casella di ricerca.</p></article>
+  </div>
+</main>
+<footer>
+  "Definizione ufficiale" = testo copiato dalla fonte, senza modifiche. "Spiegazione della redazione" = testo scritto per aiutare a capire, non ha valore di legge.<br>
+  <span id="generato"></span>
+</footer>
+<script src="vocabolario.js"></script>
+<script>
+(function () {
+  "use strict";
+  var V = window.VOCABOLARIO || { fonti: {}, schede: [] };
+  var NOMI_LINGUA = { it:"italiano", en:"inglese", fr:"francese", de:"tedesco", es:"spagnolo", pt:"portoghese", ru:"russo", zh:"cinese", ja:"giapponese", nl:"olandese" };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+    return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]; }); }
+  function piano(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+  function nomeTermine(s) {
+    if (s.termine) return s.termine;
+    var l = s.termini_altre_lingue || {}; var k = Object.keys(l)[0];
+    return k ? l[k] : s.id;
+  }
+  function statoScheda(s) {
+    var d = s.definizioni || [];
+    return d.length && d.every(function (x) { return x.stato === "verificato"; }) ? "verificato" : "da verificare";
+  }
+
+  // Indice di ricerca: termine, altre lingue, sigle, testo delle definizioni, traduzioni, spiegazioni, fonti
+  var indice = V.schede.map(function (s) {
+    var parti = [nomeTermine(s)];
+    Object.keys(s.termini_altre_lingue || {}).forEach(function (k) { parti.push(s.termini_altre_lingue[k]); });
+    (s.sigle || []).forEach(function (x) { parti.push(x); });
+    (s.ambiti || []).forEach(function (x) { parti.push(x); });
+    var testi = [];
+    (s.definizioni || []).forEach(function (d) {
+      testi.push(d.testo_verbatim || "");
+      if (d.traduzione_italiana) testi.push(d.traduzione_italiana.testo || "");
+      var f = V.fonti[d.fonte_id] || {}; testi.push(f.ente || "", f.titolo || "", d.fonte_id || "");
+    });
+    testi.push((s.significato_semplice || {}).testo || "", (s.scopo || {}).testo || "");
+    return { s: s, titolo: piano(parti.join(" | ")), testo: piano(testi.join(" | ")) };
+  });
+
+  // Filtri
+  var ambitiUsati = {}; V.schede.forEach(function (s) { (s.ambiti || []).forEach(function (a) { ambitiUsati[a] = 1; }); });
+  Object.keys(ambitiUsati).sort().forEach(function (a) { var o = document.createElement("option"); o.value = a; o.textContent = a; $("fAmbito").appendChild(o); });
+  var fontiUsate = {}, lingueUsate = {};
+  V.schede.forEach(function (s) { (s.definizioni || []).forEach(function (d) {
+    fontiUsate[d.fonte_id] = 1; if (d.lingua) lingueUsate[d.lingua] = 1; }); });
+  Object.keys(fontiUsate).sort().forEach(function (id) {
+    var f = V.fonti[id] || {}; var o = document.createElement("option");
+    o.value = id; o.textContent = (f.ente ? f.ente.split(" (")[0].split(" - ")[0] + " – " : "") + id; $("fFonte").appendChild(o); });
+  Object.keys(lingueUsate).sort().forEach(function (l) {
+    var o = document.createElement("option"); o.value = l; o.textContent = NOMI_LINGUA[l] || l; $("fLingua").appendChild(o); });
+
+  function evidenzia(testo, q) {
+    var t = esc(testo); if (!q) return t;
+    var parole = q.split(/\s+/).filter(function (p) { return p.length > 1; });
+    if (!parole.length) return t;
+    var pt = piano(t), out = "", i = 0;
+    // evidenzia confrontando senza accenti, mantenendo il testo originale
+    var re = new RegExp(parole.map(function (p) { return p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }).join("|"), "g");
+    var m; while ((m = re.exec(pt)) !== null) {
+      if (m[0].length === 0) { re.lastIndex++; continue; }
+      out += t.slice(i, m.index) + "<mark>" + t.slice(m.index, m.index + m[0].length) + "</mark>"; i = m.index + m[0].length; }
+    return out + t.slice(i);
+  }
+
+  var risultati = [];
+  function cerca() {
+    var q = piano($("q").value.trim()), fa = $("fAmbito").value, ff = $("fFonte").value, fl = $("fLingua").value, fs = $("fStato").value;
+    var parole = q.split(/\s+/).filter(Boolean);
+    risultati = indice.filter(function (x) {
+      var s = x.s, defs = s.definizioni || [];
+      if (fa && (s.ambiti || []).indexOf(fa) < 0) return false;
+      if (ff && !defs.some(function (d) { return d.fonte_id === ff; })) return false;
+      if (fl && !defs.some(function (d) { return d.lingua === fl; })) return false;
+      if (fs && statoScheda(s) !== fs) return false;
+      return parole.every(function (p) { return x.titolo.indexOf(p) >= 0 || x.testo.indexOf(p) >= 0; });
+    }).map(function (x) {
+      var punti = 0; parole.forEach(function (p) {
+        if (x.titolo.indexOf(p) === 0) punti += 5; else if (x.titolo.indexOf(p) >= 0) punti += 3; else punti += 1; });
+      return { s: x.s, punti: punti };
+    }).sort(function (a, b) { return b.punti - a.punti || piano(nomeTermine(a.s)).localeCompare(piano(nomeTermine(b.s))); });
+    disegnaElenco($("q").value.trim());
+  }
+
+  function disegnaElenco(q) {
+    var n = risultati.length;
+    $("conteggio").textContent = n + (n === 1 ? " termine trovato" : " termini trovati") + " su " + V.schede.length;
+    $("elenco").innerHTML = risultati.map(function (r) {
+      var s = r.s, st = statoScheda(s);
+      var sotto = (s.definizioni || []).map(function (d) { return d.fonte_id; }).join(", ");
+      return '<a href="#termine/' + encodeURIComponent(s.id) + '" data-id="' + esc(s.id) + '">' +
+        '<div class="t">' + evidenzia(nomeTermine(s), q) + '</div>' +
+        '<div class="s"><span class="' + (st === "verificato" ? "ok" : "no") + '">●</span> ' + esc(sotto || "nessuna definizione") + '</div></a>';
+    }).join("") || '<p class="vuoto" style="padding:12px">Nessun termine trovato.</p>';
+    segnaAttivo();
+  }
+
+  function blocco(titolo, html) { return '<section class="sez"><h3>' + titolo + '</h3>' + html + '</section>'; }
+
+  function spiegazione(p) {
+    if (!p || !p.testo) return '<div class="box redazione"><span class="vuoto">Ancora da scrivere.</span></div>';
+    return '<div class="box redazione"><span class="etichetta neutro">' + esc(p.etichetta || "spiegazione della redazione") + '</span>' +
+      (p.autore ? '<span class="etichetta neutro">' + esc(p.autore) + (p.data ? ", " + esc(p.data) : "") + '</span>' : "") +
+      '<div>' + esc(p.testo) + '</div></div>';
+  }
+
+  function definizione(d, q) {
+    var f = V.fonti[d.fonte_id] || {};
+    var ok = d.stato === "verificato";
+    var h = '<div class="box ufficiale" style="margin-bottom:12px">';
+    h += '<span class="etichetta ' + (ok ? "ok" : "no") + '">' + (ok ? "✔ verificato" : "⚠ da verificare") + '</span>';
+    h += d.testo_ufficiale_italiano ? '<span class="etichetta neutro">testo ufficiale italiano</span>'
+                                    : '<span class="etichetta neutro">testo originale in ' + esc(NOMI_LINGUA[d.lingua] || d.lingua || "?") + '</span>';
+    if (f.in_vigore === false) h += '<span class="etichetta no">non in vigore</span>';
+    if (d.testo_verbatim) h += '<div class="verbatim">' + evidenzia(d.testo_verbatim, q) + '</div>';
+    else h += '<div class="vuoto">' + esc(d.testo_nascosto_motivo || "Testo non disponibile.") + '</div>';
+    if (!d.testo_ufficiale_italiano) {
+      var t = d.traduzione_italiana || {};
+      h += '<div style="margin-top:10px"><span class="etichetta neutro">' + esc(t.etichetta || "traduzione di servizio, non ufficiale") + '</span>' +
+           (t.testo ? '<div class="verbatim">' + evidenzia(t.testo, q) + '</div>' : '<span class="vuoto">Traduzione ancora da scrivere.</span>') + '</div>';
+    }
+    h += '<div class="fonte"><b>Fonte:</b> ' + esc(f.ente || d.fonte_id) + ' – ' + esc(f.titolo || "") +
+         (f.edizione ? ', ' + esc(f.edizione) : "") + ' – <b>' + esc(d.riferimento || "") + '</b>' +
+         (d.pagina ? ', pag. ' + esc(d.pagina) : "") +
+         (f.url ? '<br><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.url) + '</a>' : '<br><span class="vuoto">collegamento da trovare</span>');
+    if (d.verifica && d.verifica.quando) h += '<br>Ultimo controllo: ' + esc(d.verifica.quando.slice(0, 10)) +
+         (d.verifica.motivo ? ' – ' + esc(d.verifica.motivo) : "");
+    h += '</div>';
+    var e = d.estratto_fonte;
+    if (e && e.definizione) {
+      var k = "estr-" + Math.random().toString(36).slice(2, 9);
+      h += '<button class="estr" type="button" data-apre="' + k + '">📄 Mostra l\'estratto della fonte originale</button>';
+      h += '<div class="estratto" id="' + k + '"><div class="intest">Estratto copiato dal documento scaricato' +
+           (d.pagina ? ', pag. ' + esc(d.pagina) : '') + (d.verifica && d.verifica.sha256_documento ? ' · impronta SHA-256 ' + esc(d.verifica.sha256_documento.slice(0, 12)) + '…' : '') +
+           '. La parte evidenziata è la definizione; prima e dopo c\'è il testo che la circonda nel documento.</div>' +
+           (e.prima ? '…' + esc(e.prima) + ' ' : '') + '<span class="def">' + esc(e.definizione) + '</span>' + (e.dopo ? ' ' + esc(e.dopo) + '…' : '') + '</div>';
+    } else {
+      h += '<div class="fonte vuoto">Estratto della fonte non ancora disponibile: compare dopo che il programma ha scaricato il documento.</div>';
+    }
+    h += '</div>';
+    return h;
+  }
+
+  function mostra(id) {
+    var s = V.schede.filter(function (x) { return x.id === id; })[0];
+    if (!s) return;
+    var q = $("q").value.trim();
+    var altre = Object.keys(s.termini_altre_lingue || {}).map(function (k) {
+      return esc(NOMI_LINGUA[k] || k) + ": <i>" + esc(s.termini_altre_lingue[k]) + "</i>"; }).join(" · ");
+    var h = '<h2>' + esc(nomeTermine(s)) + '</h2>';
+    h += '<div class="lingue">' + (altre || "") + ((s.sigle || []).length ? " · sigle: " + esc(s.sigle.join(", ")) : "") +
+         ((s.ambiti || []).length ? ' · ambito: ' + esc(s.ambiti.join(', ')) : '') + ' <button class="copia" id="copia">Copia indirizzo della scheda</button></div>';
+    h += blocco("a1) Definizione ufficiale (parola per parola)" + ((s.definizioni || []).length > 1 ? " – " + s.definizioni.length + " fonti" : ""),
+      (s.definizioni || []).map(function (d) { return definizione(d, q); }).join("") || '<div class="box"><span class="vuoto">Nessuna definizione ancora verificata.</span></div>');
+    if (s.differenze_tra_fonti) h += blocco("Differenze tra le fonti", spiegazione(s.differenze_tra_fonti.testo ? s.differenze_tra_fonti : { testo: s.differenze_tra_fonti }));
+    var inc = s.incongruenze_rilevate && s.incongruenze_rilevate.confronti;
+    if (inc && inc.length) {
+      var ETI = { uguale: ["ok", "uguali"], parziale: ["no", "in parte diverse"], diversa: ["no", "diverse"] };
+      h += blocco("Incongruenze tra le fonti (confronto automatico)", '<div class="box">' + inc.map(function (c) {
+        var e = ETI[c.esito] || ["neutro", c.esito];
+        return '<div style="margin-bottom:8px"><span class="etichetta ' + e[0] + '">' + e[1] + ' (' + Math.round(c.somiglianza * 100) + '% simili)</span> ' +
+          esc(c.fonte_1) + ' (' + esc(c.riferimento_1) + ') ↔ ' + esc(c.fonte_2) + ' (' + esc(c.riferimento_2) + ')' +
+          (c.solo_nella_prima && c.solo_nella_prima.length ? '<br><small>Solo nella prima: <i>' + esc(c.solo_nella_prima.join(", ")) + '</i></small>' : '') +
+          (c.solo_nella_seconda && c.solo_nella_seconda.length ? '<br><small>Solo nella seconda: <i>' + esc(c.solo_nella_seconda.join(", ")) + '</i></small>' : '') + '</div>';
+      }).join("") + '</div>');
+    }
+    h += blocco("b) Significato in italiano semplice", spiegazione(s.significato_semplice));
+    h += blocco("c) Scopo: a che cosa serve", spiegazione(s.scopo));
+    if ((s.termini_collegati || []).length) h += blocco("Termini collegati", '<div>' + s.termini_collegati.map(function (t) {
+      return '<a href="#termine/' + encodeURIComponent(t) + '">' + esc(t) + '</a>'; }).join(" · ") + '</div>');
+    $("scheda").innerHTML = h;
+    Array.prototype.forEach.call(document.querySelectorAll("button.estr"), function (b) {
+      b.onclick = function () { var pan = $(b.getAttribute("data-apre")); pan.classList.toggle("aperto");
+        b.textContent = pan.classList.contains("aperto") ? "Nascondi l'estratto della fonte" : "📄 Mostra l'estratto della fonte originale"; };
+    });
+    $("copia").onclick = function () { if (navigator.clipboard) navigator.clipboard.writeText(location.href); this.textContent = "Copiato"; };
+    segnaAttivo();
+  }
+
+  function segnaAttivo() {
+    var id = decodeURIComponent((location.hash.match(/^#termine\/(.+)$/) || [])[1] || "");
+    Array.prototype.forEach.call(document.querySelectorAll(".elenco a"), function (a) {
+      a.classList.toggle("attivo", a.getAttribute("data-id") === id); });
+  }
+  function daIndirizzo() { var m = location.hash.match(/^#termine\/(.+)$/); if (m) mostra(decodeURIComponent(m[1])); }
+
+  ["q", "fAmbito", "fFonte", "fLingua", "fStato"].forEach(function (id) { $(id).addEventListener("input", cerca); });
+  window.addEventListener("hashchange", daIndirizzo);
+
+  var daVerif = V.schede.filter(function (s) { return statoScheda(s) !== "verificato"; }).length;
+  if (!V.schede.length) { $("avviso").hidden = false; $("avviso").textContent = "Il vocabolario è in costruzione: nessuna scheda ancora pubblicata."; }
+  else if (daVerif) { $("avviso").hidden = false; $("avviso").textContent = daVerif + " schede su " + V.schede.length + " sono ancora da verificare: il loro testo non va usato come riferimento finché non compare il segno ✔."; }
+  if (V.generato_il) $("generato").textContent = "Dati aggiornati al " + V.generato_il.slice(0, 10);
+  cerca(); daIndirizzo();
+})();
+</script>
+</body>
+</html>

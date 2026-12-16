@@ -1,0 +1,59 @@
+"""Prepara i dati per la pagina web (sito/vocabolario.js e sito/vocabolario.json).
+
+Uso:  python strumenti/costruisci_sito.py [--solo-approvate]
+
+- Ordina le definizioni di ogni termine secondo la precedenza delle fonti (regola 11).
+- Rispetta i diritti (regola 13): se il campo 'diritti' della fonte non inizia con
+  'libero' o 'permesso', la pagina mostra riferimento e collegamento ma non il testo.
+- Con --solo-approvate pubblica solo le schede approvate da una persona (regola 18).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+
+from comune import FONTI_FILE, SITO, TERMINI, adesso, leggi_json, scrivi_json
+
+
+def testo_pubblicabile(fonte: dict) -> bool:
+    return str(fonte.get("diritti", "")).lower().startswith(("libero", "permesso"))
+
+
+def main() -> int:
+    p = argparse.ArgumentParser()
+    p.add_argument("--solo-approvate", action="store_true")
+    a = p.parse_args()
+
+    registro = leggi_json(FONTI_FILE)
+    fonti = {f["id"]: f for f in registro["fonti"]}
+    ordine = {c: i for i, c in enumerate(registro.get("ordine_precedenza", []))}
+
+    schede = []
+    for percorso in sorted(TERMINI.glob("*.json")):
+        s = leggi_json(percorso)
+        if a.solo_approvate and not s.get("approvata_da"):
+            continue
+        definizioni = []
+        for d in s.get("definizioni", []):
+            f = fonti.get(d.get("fonte_id"), {})
+            d = dict(d)
+            if not testo_pubblicabile(f):
+                d["testo_verbatim"] = None
+                d["testo_nascosto_motivo"] = "Testo protetto da diritto d'autore: consultare la fonte al collegamento indicato."
+            definizioni.append(d)
+        definizioni.sort(key=lambda d: ordine.get(fonti.get(d.get("fonte_id"), {}).get("categoria"), 99))
+        s = dict(s, definizioni=definizioni)
+        s.pop("storico", None)
+        schede.append(s)
+
+    uscita = {"generato_il": adesso(), "fonti": fonti, "schede": schede}
+    scrivi_json(SITO / "vocabolario.json", uscita)
+    (SITO / "vocabolario.js").write_text(
+        "window.VOCABOLARIO = " + json.dumps(uscita, ensure_ascii=False) + ";\n", encoding="utf-8")
+    print(f"Pagina aggiornata: {len(schede)} schede, {len(fonti)} fonti")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
