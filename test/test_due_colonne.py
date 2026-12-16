@@ -66,3 +66,33 @@ def test_pagina_a_tutta_larghezza_resta_intera():
     righe = testo.splitlines()
     assert "a) «strumento di misura»: qualsiasi dispositivo o sistema con una funzione di misura regolato dal presente decreto;" in righe
     assert "D EFINIZIONI" in righe or "DEFINIZIONI" in righe
+
+
+def _pdf_colonne_sfalsate():
+    buf = io.BytesIO()
+    c = canvas.Canvas(buf, pagesize=A4)
+    larg, alt = A4
+    c.setFont("Helvetica", 9)
+    sx = ["Art. 2.", "Defi nizioni", "1. Ai fini del presente decreto si intende per:", "a) «strumento di misura»: qualsiasi dispositivo", "o sistema con una funzione di misura;", "b) «sottoinsieme»: un dispositivo hardware;"]
+    dx = ["p) «Scia», segnalazione certificata d’inizio", "attività di cui all’articolo 19 della legge;", "q) «organismo», l’organismo che effettua", "la verificazione periodica;", "Art. 3.", "Ambito"]
+    for i, riga in enumerate(sx):
+        c.drawString(40, alt - 90 - 12 * i, riga)
+    for i, riga in enumerate(dx):  # colonna destra spostata di 5 punti: alcune righe coincidono quasi, altre no
+        c.drawString(305, alt - 95 - 12 * i, riga)
+    c.showPage(); c.save()
+    return buf.getvalue()
+
+
+def test_colonne_sfalsate_non_si_mescolano():
+    testo = leggi_pdf(_pdf_colonne_sfalsate(), {"colonne": 2})
+    righe = testo.splitlines()
+    assert "1. Ai fini del presente decreto si intende per:" in righe
+    assert "p) «Scia», segnalazione certificata d’inizio" in righe
+    assert not any("per: p)" in r for r in righe)
+
+
+def test_defi_nizioni_con_legatura():
+    from estrai import atto_it_definizioni
+    testo = leggi_pdf(_pdf_colonne_sfalsate(), {"colonne": 2})
+    voci = atto_it_definizioni(testo, {})
+    assert [v["termine"] for v in voci] == ["strumento di misura", "sottoinsieme", "Scia", "organismo"]

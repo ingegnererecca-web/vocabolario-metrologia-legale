@@ -76,35 +76,36 @@ def _righe_per_linea_di_base(parole):
 def _testo_due_colonne_stessa_lingua(pagina) -> str:
     """Pagina a due colonne nella stessa lingua (Gazzetta Ufficiale).
 
-    Prima si decide se la pagina è davvero a due colonne: lo è se almeno un terzo delle
-    righe ha parole da entrambe le parti della linea di mezzo, senza parole a cavallo e con
-    uno spazio bianco in mezzo. Se non lo è (pagina a tutta larghezza) le righe si tengono intere.
-    In una pagina a due colonne le righe che attraversano lo spazio bianco (titoli, intestazioni)
-    si tengono intere e vengono messe prima; poi tutta la colonna sinistra, poi la destra.
+    Prima si decide se la pagina è davvero a due colonne: lo è se tra le parole di sinistra
+    e quelle di destra resta una striscia bianca verticale larga almeno 6 punti (lo spazio
+    tra le colonne). Se non c'è (pagina a tutta larghezza) le righe si tengono intere.
+    In una pagina a due colonne le righe con una parola a cavallo della striscia bianca
+    (titoli, intestazioni) si tengono intere e vengono messe prima; poi tutta la colonna
+    sinistra, poi la destra. Le righe sono raggruppate per linea di base.
     """
     parole = pagina.extract_words(keep_blank_chars=False, use_text_flow=False) or []
     if not parole:
         return ""
     meta = _divisione_colonne(pagina)
     righe = _righe_per_linea_di_base(parole)
-
-    def analizza(ws):
+    sinistre = sorted(w["x1"] for w in parole if w["x1"] <= meta)
+    destre = sorted(w["x0"] for w in parole if w["x0"] >= meta)
+    if len(sinistre) < 10 or len(destre) < 10:
+        return "\n".join(" ".join(w["text"] for w in ws) for ws in righe)
+    bordo_sx = sinistre[int(len(sinistre) * 0.98) - 1]
+    bordo_dx = destre[int(len(destre) * 0.02)]
+    striscia = bordo_dx - bordo_sx
+    if striscia < 6:  # nessuna striscia bianca: pagina a tutta larghezza
+        return "\n".join(" ".join(w["text"] for w in ws) for ws in righe)
+    # una parola "entra" nella striscia solo se la occupa per più di un quarto
+    dentro_sx, dentro_dx = bordo_sx + striscia * 0.25, bordo_dx - striscia * 0.25
+    intere, sx, dx = [], [], []
+    for ws in righe:
         a_sinistra = [w for w in ws if w["x1"] <= meta]
         a_destra = [w for w in ws if w["x0"] >= meta]
         a_cavallo = [w for w in ws if w["x0"] < meta < w["x1"]]
-        vuoto = (min(w["x0"] for w in a_destra) - max(w["x1"] for w in a_sinistra)) if (a_sinistra and a_destra) else None
-        return a_sinistra, a_destra, a_cavallo, vuoto
-
-    analisi = [analizza(ws) for ws in righe]
-    doppie = [v for s, d, c, v in analisi if s and d and not c and v is not None and v >= 6]
-    if len(doppie) < max(3, len(righe) / 3):
-        return "\n".join(" ".join(w["text"] for w in ws) for ws in righe)
-    # larghezza tipica dello spazio bianco tra le colonne (mediana delle righe doppie)
-    doppie.sort()
-    vuoto_tipico = doppie[len(doppie) // 2]
-    intere, sx, dx = [], [], []
-    for ws, (a_sinistra, a_destra, a_cavallo, vuoto) in zip(righe, analisi):
-        if a_cavallo or (vuoto is not None and vuoto < vuoto_tipico * 0.6):
+        nella_striscia = [w for w in ws if (dentro_sx < w["x1"] < bordo_dx) or (bordo_sx < w["x0"] < dentro_dx)]
+        if a_cavallo or nella_striscia:
             intere.append(" ".join(w["text"] for w in ws))
         else:
             if a_sinistra:

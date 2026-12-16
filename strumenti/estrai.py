@@ -60,7 +60,8 @@ def _sezioni_definizioni(testo: str):
         numero = re.sub(r"\s+", "", m.group(2))
         intestazione = m.group(0)
         corpo = testo[m.end():fine]
-        if re.search(r"\(\s*Definizion", intestazione) or re.match(r"\s*(\(?\s*)?Definizion", corpo):
+        # "Defi nizioni": nei PDF della Gazzetta la legatura "fi" esce seguita da uno spazio
+        if re.search(r"\(\s*Defi\s?nizion", intestazione) or re.match(r"\s*(\(?\s*)?Defi\s?nizion", corpo):
             yield f"{tipo} {numero}", m.end(), fine
 
 
