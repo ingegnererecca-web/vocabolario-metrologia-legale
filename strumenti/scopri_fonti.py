@@ -163,7 +163,11 @@ def scopri_welmec() -> list[dict]:
                 "titolo": f"WELMEC Guide {numero} ({anno})",
                 "edizione": str(anno), "categoria": "guida", "lingua_originale": "en",
                 "testo_ufficiale_italiano": False, "url": h, "url_alternativi": [], "url_pagina": indice,
-                "formato": "pdf", "colonne": 1, "estrattore": "terminologia_oiml",
+                "formato": "pdf", "colonne": 1,
+                # La guida 8.1 è una tabella a cinque colonne che confronta i termini della MID con VIM, VIML e OIML:
+                # il programma non la legge riga per riga (le colonne si mescolano); resta come fonte da consultare a vista
+                "estrattore": None if numero == "8.1" else "terminologia_oiml",
+                "nota": "Tabella di confronto tra i termini della MID e quelli di VIM, VIML, OIML: da consultare a vista, non letta dal programma." if numero == "8.1" else None,
                 "diritti": "da chiarire: guida WELMEC; breve citazione con fonte", "in_vigore": True,
                 "url_verificato": False, "scoperta_il": adesso(), "scoperta_da": indice,
             })
