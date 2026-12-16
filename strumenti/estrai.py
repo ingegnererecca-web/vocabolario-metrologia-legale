@@ -40,14 +40,28 @@ def _pulisci(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+_NUM_ART = r"([A-Z]?\d+(?:\s*-?\s*(?:bis|ter|quater|quinquies))?)"
+_TIT_PAR = r"\s*\.?\s*\(\s*[^)\n]{2,80}\)\s*\.?\s*(?:—|-|–)?"
+ART_TITOLO = re.compile(
+    r"(?m)^\s*[«\"“]?\s*(Articolo|Art\.)\s*" + _NUM_ART + r"(?:" + _TIT_PAR + r"\s*$|\s*\.?\s*$|" + _TIT_PAR[:-1] + r")"
+)
+
+
 def _sezioni_definizioni(testo: str):
-    """Restituisce (articolo, inizio, fine) per ogni articolo intitolato 'Definizioni'."""
-    titoli = list(re.finditer(r"(?m)^\s*(Articolo|Art\.)\s*([A-Z]?\d+(?:-?(?:bis|ter|quater))?)\.?\s*$", testo))
+    """Restituisce (articolo, inizio, fine) per ogni articolo intitolato 'Definizioni'.
+
+    Riconosce sia il titolo su due righe ("Art. 2." / "Definizioni") sia quello in riga,
+    tipico delle leggi che sostituiscono articoli di altre leggi: "«Art. 2 (Definizioni). — 1. ...".
+    """
+    titoli = list(ART_TITOLO.finditer(testo))
     for i, m in enumerate(titoli):
         fine = titoli[i + 1].start() if i + 1 < len(titoli) else len(testo)
+        tipo = m.group(1)
+        numero = re.sub(r"\s+", "", m.group(2))
+        intestazione = m.group(0)
         corpo = testo[m.end():fine]
-        if re.match(r"\s*(\(?\s*)?Definizion", corpo):
-            yield f"{m.group(1)} {m.group(2)}", m.end(), fine
+        if re.search(r"\(\s*Definizion", intestazione) or re.match(r"\s*(\(?\s*)?Definizion", corpo):
+            yield f"{tipo} {numero}", m.end(), fine
 
 
 def atto_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
@@ -76,14 +90,14 @@ def atto_it_definizioni(testo: str, fonte: dict) -> list[dict]:
     risultati = []
     for articolo, inizio, fine in _sezioni_definizioni(testo):
         blocco = testo[inizio:fine]
-        voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2}(?:-bis|-ter)?)\)\s*\n?\s*[«\"“]?([^«»\"“”:;\n]{2,120}?)[»\"”]?\s*:", blocco))
+        voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2}(?:\s*-\s*(?:bis|ter))?)\s*\)\s*\n?\s*(?:«([^»\n]{2,120}?)»|[\"“]([^\"”\n]{2,120}?)[\"”]|([^«»\"“”:;,\n]{2,120}?))\s*[:,]", blocco))
         for j, v in enumerate(voci):
             fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(blocco)
             risultati.append({
-                "numero": v.group(1),
-                "termine": _pulisci(v.group(2)),
+                "numero": re.sub(r"\s+", "", v.group(1)),
+                "termine": _pulisci(v.group(2) or v.group(3) or v.group(4)),
                 "testo_verbatim": _pulisci(blocco[v.start():fine_voce]),
-                "riferimento": f"{articolo}, lettera {v.group(1)})",
+                "riferimento": f"{articolo}, lettera {re.sub(r'\\s+', '', v.group(1))})",
                 "pagina": None,
                 "estratto_fonte": _estratto(testo, inizio + v.start(), inizio + fine_voce),
             })
