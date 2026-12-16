@@ -48,7 +48,14 @@ jobs:
           git add dati/termini dati/candidati dati/diagnostica dati/fonti_scoperte.json dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
           if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
           git commit -m "Aggiornamento automatico: fonti, candidati, verifica, incongruenze"
-          git push --force origin HEAD:aggiornamento-automatico
+          if ! git push --force origin HEAD:aggiornamento-automatico; then
+            # Il permesso del lavoro automatico non copre le modifiche ai file dei flussi di lavoro:
+            # si riprova con la cartella .github uguale a quella già presente sul ramo
+            git fetch origin aggiornamento-automatico --depth 1
+            git checkout origin/aggiornamento-automatico -- .github
+            git commit -qam "Aggiornamento automatico (cartella .github lasciata com'era sul ramo)"
+            git push --force origin HEAD:aggiornamento-automatico
+          fi
           echo "Risultati sul ramo aggiornamento-automatico: aprire la pull request verso main per approvarli."
       - name: Conserva i rapporti
         if: always()
