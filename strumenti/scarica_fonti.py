@@ -188,6 +188,8 @@ def _prova(url: str) -> tuple[requests.Response | None, str | None]:
             continue
         if r.status_code == 200 and len(r.content) >= MINIMO_BYTE and not (r.content[:5] != b"%PDF-" and "pdf" in r.headers.get("Content-Type", "")):
             break
+        if r.status_code in (401, 403, 404, 410):  # il documento non c'è: inutile riprovare
+            break
         time.sleep(5 * (tentativo + 1))
     if r is None:
         return None, "rete: nessuna risposta"
