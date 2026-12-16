@@ -340,6 +340,7 @@ def comando_addestra() -> int:
     fattore = {1.0: max(1.0, neg / pos), 0.0: max(1.0, pos / neg)}
     esempi = [(t, d, a, p * (fattore[a] if p == 1.0 else 1.0)) for t, d, a, p in esempi]
     rete, esito = addestra(esempi)
+    esito["correzioni_persone"] = sum(1 for c in leggi_correzioni() if c.get("testo"))  # non il bilanciamento
     rete.salva()
     scrivi_json(SCHEDA_RETE, esito)
     print(f"Lezione finita: {esito['esempi_lezione']} esempi, accuratezza sulla prova {esito['accuratezza_prova']}, "

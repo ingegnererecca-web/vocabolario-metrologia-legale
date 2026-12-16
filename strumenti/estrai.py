@@ -95,7 +95,7 @@ def atto_it_definizioni(testo: str, fonte: dict) -> list[dict]:
     risultati = []
     for articolo, inizio, fine in _sezioni_definizioni(testo):
         blocco = testo[inizio:fine]
-        voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2}(?:\s*-\s*(?:bis|ter))?)\s*\)\s*\n?\s*(?:«([^»\n]{2,120}?)»|[\"“]([^\"”\n]{2,120}?)[\"”]|([^«»\"“”:;,\n]{2,120}?))\s*[:,]", blocco))
+        voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2}(?:\s*-\s*(?:bis|ter|quater|quinquies|sexies|septies|octies))?)\s*\)\s*\n?\s*(?:«([^»\n]{2,120}?)»|[\"“]([^\"”\n]{2,120}?)[\"”]|([^«»\"“”:;,\n]{2,120}?))\s*[:,]", blocco))
         for j, v in enumerate(voci):
             fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(blocco)
             termine = _pulisci(v.group(2) or v.group(3) or v.group(4))
