@@ -154,7 +154,7 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
 
 
 # Parole italiane che finiscono davvero in -fi/-ffi: dopo di loro lo spazio è vero e non va tolto
-_PAROLE_IN_FI = {"baffi", "graffi", "tuffi", "soffi", "sbuffi", "ciuffi", "tartufi", "scafi", "sofi", "tifi", "orafi", "fotografi", "geografi", "paragrafi", "sottoparagrafi", "telegrafi", "autografi", "calligrafi", "cinematografi", "nefi", "profi", "graf", "strofi", "catastrofi", "apostrofi", "filosofi", "epistrofi"}
+_PAROLE_IN_FI = {"baffi", "graffi", "tuffi", "soffi", "sbuffi", "ciuffi", "tartufi", "scafi", "orafi", "fotografi", "geografi", "paragrafi", "sottoparagrafi", "telegrafi", "autografi", "calligrafi", "cinematografi", "catastrofi", "apostrofi", "filosofi"}
 
 
 def ripara_legature(testo: str) -> str:
