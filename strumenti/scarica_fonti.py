@@ -14,6 +14,7 @@ import argparse
 import io
 import re
 import sys
+import time
 
 import requests
 from bs4 import BeautifulSoup
@@ -133,10 +134,20 @@ def testo_da_html(contenuto: bytes) -> str:
 
 
 def _prova(url: str) -> tuple[requests.Response | None, str | None]:
-    try:
-        r = requests.get(url, headers=INTESTAZIONI, timeout=90, allow_redirects=True)
-    except requests.RequestException as e:
-        return None, f"rete: {e}"
+    r = None
+    for tentativo in range(3):  # alcuni siti (Gazzetta Ufficiale) rispondono male se interrogati di seguito
+        try:
+            r = requests.get(url, headers=INTESTAZIONI, timeout=90, allow_redirects=True)
+        except requests.RequestException as e:
+            if tentativo == 2:
+                return None, f"rete: {e}"
+            time.sleep(5 * (tentativo + 1))
+            continue
+        if r.status_code == 200 and len(r.content) >= MINIMO_BYTE and not (r.content[:5] != b"%PDF-" and "pdf" in r.headers.get("Content-Type", "")):
+            break
+        time.sleep(5 * (tentativo + 1))
+    if r is None:
+        return None, "rete: nessuna risposta"
     if r.status_code != 200:
         return r, f"risposta HTTP {r.status_code}"
     if len(r.content) < MINIMO_BYTE:
