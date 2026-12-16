@@ -114,7 +114,7 @@ def test_incongruenze_distingue_uguale_parziale_diversa():
     import incongruenze
     a = "dispositivo utilizzato per fare misurazioni, da solo o insieme a dispositivi supplementari"
     assert incongruenze.confronta(a, a)["esito"] == "uguale"
-    b = "dispositivo o sistema con una funzione di misura di cui all'articolo 2, paragrafo 1"
+    b = "dispositivo o sistema con una funzione di misura regolato dalla presente direttiva"
     assert incongruenze.confronta(a, b)["esito"] in ("diversa", "parziale")
     c = "attività di controllo metrologico legale per verificare il rispetto delle leggi"
     assert incongruenze.confronta(a, c)["esito"] == "diversa"
