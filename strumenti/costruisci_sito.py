@@ -41,6 +41,8 @@ def main() -> int:
             if not testo_pubblicabile(f):
                 d["testo_verbatim"] = None
                 d["testo_nascosto_motivo"] = "Testo protetto da diritto d'autore: consultare la fonte al collegamento indicato."
+                if d.get("traduzione_italiana"):  # anche la traduzione deriva dal testo protetto
+                    d["traduzione_italiana"] = dict(d["traduzione_italiana"], testo=None)
             definizioni.append(d)
         definizioni.sort(key=lambda d: ordine.get(fonti.get(d.get("fonte_id"), {}).get("categoria"), 99))
         s = dict(s, definizioni=definizioni)

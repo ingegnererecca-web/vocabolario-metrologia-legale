@@ -17,6 +17,16 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - name: Traduttore automatico (Argos Translate) e suoi modelli
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/share/argos-translate
+          key: argos-modelli-v1
+      - run: pip install argostranslate || echo "traduttore non installabile, il giro continua senza traduzioni"
+      - name: Riprendi dal ramo la memoria delle traduzioni e le correzioni già fatte
+        run: |
+          git fetch --depth 1 origin aggiornamento-automatico || true
+          git checkout origin/aggiornamento-automatico -- dati/traduzioni.json 2>/dev/null || echo "nessuna memoria delle traduzioni ancora"
       - name: Scopri nuove fonti nei cataloghi (OIML, WELMEC)
         run: python strumenti/scopri_fonti.py || echo "scoperta non riuscita, si continua con le fonti registrate"
       - name: Ricorda i documenti scaricati l'ultima volta
@@ -38,6 +48,8 @@ jobs:
           python strumenti/estrai.py --unisci
           python strumenti/correzioni.py --applica
           python strumenti/rete.py --giudica
+      - name: Traduzione automatica di servizio (termini e definizioni straniere)
+        run: python strumenti/traduci.py || echo "traduzione non riuscita, il giro continua"
       - name: Verifica ogni definizione
         run: python strumenti/verifica.py || echo "Schede con errori di struttura, vedi il rapporto"
       - name: Confronta le fonti dello stesso termine
@@ -52,7 +64,7 @@ jobs:
         run: |
           git config user.name "vocabolario-bot"
           git config user.email "vocabolario-bot@users.noreply.github.com"
-          git add dati/termini dati/candidati dati/diagnostica dati/rete dati/fonti_scoperte.json dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
+          git add dati/termini dati/candidati dati/diagnostica dati/rete dati/traduzioni.json dati/fonti_scoperte.json dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
           if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
           git commit -m "Aggiornamento automatico: fonti, candidati, verifica, incongruenze"
           if ! git push --force origin HEAD:aggiornamento-automatico; then

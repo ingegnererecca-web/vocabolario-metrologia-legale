@@ -53,6 +53,7 @@
   .github { margin-top:18px; padding-top:12px; border-top:1px solid var(--bordo); font-size:.9rem; }
   .github a { display:inline-block; margin:4px 8px 4px 0; padding:6px 12px; border:1px solid var(--bordo); border-radius:6px; color:var(--blu2); text-decoration:none; background:#fff; }
   .github a:hover { background:#e9f0fa; }
+  .elenco .orig { color:var(--grigio); font-weight:normal; font-size:.85em; }
   .git { border:1px solid var(--bordo); border-radius:8px; padding:10px 14px; margin-bottom:12px; background:#fff; font-size:.9rem; }
   .git .riga { margin:8px 0; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
   .git input { flex:1 1 260px; padding:6px 8px; border:1px solid var(--bordo); border-radius:6px; }
@@ -124,10 +125,14 @@
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
     return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]; }); }
   function piano(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
-  function nomeTermine(s) {
-    if (s.termine) return s.termine;
+  function nomeOriginale(s) {
     var l = s.termini_altre_lingue || {}; var k = Object.keys(l)[0];
     return k ? l[k] : s.id;
+  }
+  function nomeTermine(s) {
+    if (s.termine) return s.termine;
+    if (s.termine_tradotto && s.termine_tradotto.testo) return s.termine_tradotto.testo;
+    return nomeOriginale(s);
   }
   function statoScheda(s) {
     var d = s.definizioni || [];
@@ -138,6 +143,7 @@
   var indice = V.schede.map(function (s) {
     var parti = [nomeTermine(s)];
     Object.keys(s.termini_altre_lingue || {}).forEach(function (k) { parti.push(s.termini_altre_lingue[k]); });
+    if (s.termine_tradotto && s.termine_tradotto.testo) parti.push(s.termine_tradotto.testo);
     (s.sigle || []).forEach(function (x) { parti.push(x); });
     (s.ambiti || []).forEach(function (x) { parti.push(x); });
     var testi = [];
@@ -201,7 +207,7 @@
       var s = r.s, st = statoScheda(s);
       var sotto = (s.definizioni || []).map(function (d) { return d.fonte_id; }).join(", ");
       return '<a href="#termine/' + encodeURIComponent(s.id) + '" data-id="' + esc(s.id) + '">' +
-        '<div class="t">' + evidenzia(nomeTermine(s), q) + '</div>' +
+        '<div class="t">' + evidenzia(nomeTermine(s), q) + ((s.termine || !(s.termine_tradotto && s.termine_tradotto.testo)) ? '' : ' <i class="orig">' + evidenzia(nomeOriginale(s), q) + '</i>') + '</div>' +
         '<div class="s"><span class="' + (st === "verificato" ? "ok" : "no") + '">●</span> ' + esc(sotto || "nessuna definizione") + '</div></a>';
     }).join("") || '<p class="vuoto" style="padding:12px">Nessun termine trovato.</p>';
     segnaAttivo();
@@ -224,12 +230,20 @@
     h += d.testo_ufficiale_italiano ? '<span class="etichetta neutro">testo ufficiale italiano</span>'
                                     : '<span class="etichetta neutro">testo originale in ' + esc(NOMI_LINGUA[d.lingua] || d.lingua || "?") + '</span>';
     if (f.in_vigore === false) h += '<span class="etichetta no">non in vigore</span>';
-    if (d.testo_verbatim) h += '<div class="verbatim">' + evidenzia(d.testo_verbatim, q) + '</div>';
-    else h += '<div class="vuoto">' + esc(d.testo_nascosto_motivo || "Testo non disponibile.") + '</div>';
-    if (!d.testo_ufficiale_italiano) {
+    if (d.testo_ufficiale_italiano) {
+      if (d.testo_verbatim) h += '<div class="verbatim">' + evidenzia(d.testo_verbatim, q) + '</div>';
+      else h += '<div class="vuoto">' + esc(d.testo_nascosto_motivo || "Testo non disponibile.") + '</div>';
+    } else {
       var t = d.traduzione_italiana || {};
-      h += '<div style="margin-top:10px"><span class="etichetta neutro">' + esc(t.etichetta || "traduzione di servizio, non ufficiale") + '</span>' +
-           (t.testo ? '<div class="verbatim">' + evidenzia(t.testo, q) + '</div>' : '<span class="vuoto">Traduzione ancora da scrivere.</span>') + '</div>';
+      h += '<div><span class="etichetta neutro">' + esc(t.etichetta || "traduzione di servizio, non ufficiale") + '</span>' +
+           (t.testo ? '<div class="verbatim">' + evidenzia(t.testo, q) + '</div>' : '<span class="vuoto">Traduzione in italiano non ancora disponibile: arriva con il prossimo giro automatico.</span>') + '</div>';
+      if (d.testo_verbatim) {
+        var ko = "orig-" + Math.random().toString(36).slice(2, 9);
+        h += '<button class="estr" type="button" data-apre="' + ko + '" data-chiuso="📜 Mostra il testo originale (parola per parola, in ' + esc(NOMI_LINGUA[d.lingua] || d.lingua || "lingua originale") + ')" data-aperto="Nascondi il testo originale">📜 Mostra il testo originale (parola per parola, in ' + esc(NOMI_LINGUA[d.lingua] || d.lingua || "lingua originale") + ')</button>';
+        h += '<div class="estratto" id="' + ko + '"><div class="intest">Testo originale copiato dalla fonte, senza modifiche: è questo il testo che fa fede, non la traduzione.</div><div class="verbatim">' + evidenzia(d.testo_verbatim, q) + '</div></div>';
+      } else {
+        h += '<div class="vuoto">' + esc(d.testo_nascosto_motivo || "Testo originale non disponibile.") + '</div>';
+      }
     }
     h += '<div class="fonte"><b>Fonte:</b> ' + esc(f.ente || d.fonte_id) + ' – ' + esc(f.titolo || "") +
          (f.edizione ? ', ' + esc(f.edizione) : "") + ' – <b>' + esc(d.riferimento || "") + '</b>' +
@@ -312,6 +326,11 @@
     var altre = Object.keys(s.termini_altre_lingue || {}).map(function (k) {
       return esc(NOMI_LINGUA[k] || k) + ": <i>" + esc(s.termini_altre_lingue[k]) + "</i>"; }).join(" · ");
     var h = '<h2>' + esc(nomeTermine(s)) + '</h2>';
+    if (!s.termine) {
+      var tt = s.termine_tradotto || {};
+      h += '<div class="lingue">' + (tt.testo ? '<span class="etichetta neutro">' + esc(tt.etichetta || "traduzione automatica, non ufficiale") + '</span> termine originale: <b>' + esc(nomeOriginale(s)) + '</b>'
+                                              : '<span class="etichetta no">termine non ancora tradotto</span>') + '</div>';
+    }
     h += '<div class="lingue">' + (altre || "") + ((s.sigle || []).length ? " · sigle: " + esc(s.sigle.join(", ")) : "") +
          ((s.ambiti || []).length ? ' · ambito: ' + esc(s.ambiti.join(', ')) : '') + ' <button class="copia" id="copia">Copia indirizzo della scheda</button></div>';
     h += blocco("a1) Definizione ufficiale (parola per parola)" + ((s.definizioni || []).length > 1 ? " – " + s.definizioni.length + " fonti" : ""),
@@ -343,7 +362,7 @@
     $("scheda").innerHTML = h;
     Array.prototype.forEach.call(document.querySelectorAll("button.estr"), function (b) {
       b.onclick = function () { var pan = $(b.getAttribute("data-apre")); pan.classList.toggle("aperto");
-        b.textContent = pan.classList.contains("aperto") ? "Nascondi l'estratto della fonte" : "📄 Mostra l'estratto della fonte originale"; };
+        b.textContent = pan.classList.contains("aperto") ? (b.getAttribute("data-aperto") || "Nascondi l'estratto della fonte") : (b.getAttribute("data-chiuso") || "📄 Mostra l'estratto della fonte originale"); };
     });
     $("copia").onclick = function () { if (navigator.clipboard) navigator.clipboard.writeText(location.href); this.textContent = "Copiato"; };
     segnaAttivo();
