@@ -41,3 +41,28 @@ def test_colonne_separate_e_titolo_intero():
     assert not any("dispositivo b)" in r or "misura; che" in r for r in righe)
     # l'ordine: prima tutta la sinistra, poi la destra
     assert righe.index("o sistema con una funzione di misura;") < righe.index("b) «sottoinsieme»: un dispositivo hardware")
+
+
+def _pdf_tutta_larghezza():
+    buf = io.BytesIO()
+    c = canvas.Canvas(buf, pagesize=A4)
+    larg, alt = A4
+    righe = ["Art. 2.", "Definizioni", "1. Ai fini del presente decreto si intende per:",
+             "a) «strumento di misura»: qualsiasi dispositivo o sistema con una funzione di misura regolato dal presente decreto;",
+             "b) «sottoinsieme»: un dispositivo hardware che funziona in modo indipendente e costituisce uno strumento di misura;",
+             "c) «controllo metrologico legale»: il controllo delle funzioni di misura cui è destinato uno strumento di misura;"]
+    c.setFont("Helvetica", 9)
+    for i, r in enumerate(righe):
+        c.drawString(40, alt - 90 - 12 * i, r)
+    # titolo in maiuscoletto: lettera grande e resto piccolo sulla stessa linea di base
+    c.setFont("Helvetica", 11); c.drawString(40, alt - 60, "D")
+    c.setFont("Helvetica", 8); c.drawString(48, alt - 60, "EFINIZIONI")
+    c.showPage(); c.save()
+    return buf.getvalue()
+
+
+def test_pagina_a_tutta_larghezza_resta_intera():
+    testo = leggi_pdf(_pdf_tutta_larghezza(), {"colonne": 2})
+    righe = testo.splitlines()
+    assert "a) «strumento di misura»: qualsiasi dispositivo o sistema con una funzione di misura regolato dal presente decreto;" in righe
+    assert "D EFINIZIONI" in righe or "DEFINIZIONI" in righe

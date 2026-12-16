@@ -61,41 +61,50 @@ def _divisione_colonne(pagina) -> float:
     return migliore
 
 
+def _righe_per_linea_di_base(parole):
+    """Raggruppa le parole in righe secondo la linea di base (il bordo inferiore):
+    così maiuscole grandi e maiuscoletto della stessa riga restano insieme."""
+    righe = []
+    for w in sorted(parole, key=lambda w: (w["bottom"], w["x0"])):
+        if righe and abs(w["bottom"] - righe[-1][0]["bottom"]) <= 2.5:
+            righe[-1].append(w)
+        else:
+            righe.append([w])
+    return [sorted(r, key=lambda w: w["x0"]) for r in righe]
+
+
 def _testo_due_colonne_stessa_lingua(pagina) -> str:
     """Pagina a due colonne nella stessa lingua (Gazzetta Ufficiale).
 
-    Le righe che attraversano lo spazio bianco tra le colonne (titoli degli atti, intestazioni)
+    Prima si decide se la pagina è davvero a due colonne: lo è se almeno un terzo delle
+    righe ha parole da entrambe le parti della linea di mezzo, senza parole a cavallo e con
+    uno spazio bianco in mezzo. Se non lo è (pagina a tutta larghezza) le righe si tengono intere.
+    In una pagina a due colonne le righe che attraversano lo spazio bianco (titoli, intestazioni)
     si tengono intere e vengono messe prima; poi tutta la colonna sinistra, poi la destra.
-    Una riga è "intera" solo se una sua parola sta a cavallo della linea di mezzo o dentro
-    lo spazio bianco tra le colonne: due righe affiancate, una per colonna, restano separate
-    anche quando lo spazio tra le colonne è stretto.
     """
     parole = pagina.extract_words(keep_blank_chars=False, use_text_flow=False) or []
     if not parole:
         return ""
     meta = _divisione_colonne(pagina)
-    # Spazio bianco tra le colonne: dal bordo destro delle parole di sinistra al bordo sinistro di quelle di destra
-    sinistre = sorted(w["x1"] for w in parole if w["x1"] <= meta)
-    destre = sorted(w["x0"] for w in parole if w["x0"] >= meta)
-    if sinistre and destre:
-        # si scartano le poche parole più vicine al centro (numeri di pagina, lettere isolate)
-        bordo_sx = sinistre[max(0, int(len(sinistre) * 0.97) - 1)]
-        bordo_dx = destre[min(len(destre) - 1, int(len(destre) * 0.03))]
-        if bordo_dx - bordo_sx < 4:  # non c'è uno spazio bianco riconoscibile
-            bordo_sx, bordo_dx = meta - 2, meta + 2
-    else:
-        bordo_sx, bordo_dx = meta - 2, meta + 2
-    righe: dict[int, list] = {}
-    for w in parole:
-        righe.setdefault(round(w["top"] / 3), []).append(w)
-    intere, sx, dx = [], [], []
-    for chiave in sorted(righe):
-        ws = sorted(righe[chiave], key=lambda w: w["x0"])
+    righe = _righe_per_linea_di_base(parole)
+
+    def analizza(ws):
         a_sinistra = [w for w in ws if w["x1"] <= meta]
         a_destra = [w for w in ws if w["x0"] >= meta]
         a_cavallo = [w for w in ws if w["x0"] < meta < w["x1"]]
-        nel_vuoto = [w for w in ws if (bordo_sx + 1 < w["x1"] < bordo_dx - 1) or (bordo_sx + 1 < w["x0"] < bordo_dx - 1)]
-        if a_cavallo or nel_vuoto:
+        vuoto = (min(w["x0"] for w in a_destra) - max(w["x1"] for w in a_sinistra)) if (a_sinistra and a_destra) else None
+        return a_sinistra, a_destra, a_cavallo, vuoto
+
+    analisi = [analizza(ws) for ws in righe]
+    doppie = [v for s, d, c, v in analisi if s and d and not c and v is not None and v >= 6]
+    if len(doppie) < max(3, len(righe) / 3):
+        return "\n".join(" ".join(w["text"] for w in ws) for ws in righe)
+    # larghezza tipica dello spazio bianco tra le colonne (mediana delle righe doppie)
+    doppie.sort()
+    vuoto_tipico = doppie[len(doppie) // 2]
+    intere, sx, dx = [], [], []
+    for ws, (a_sinistra, a_destra, a_cavallo, vuoto) in zip(righe, analisi):
+        if a_cavallo or (vuoto is not None and vuoto < vuoto_tipico * 0.6):
             intere.append(" ".join(w["text"] for w in ws))
         else:
             if a_sinistra:
