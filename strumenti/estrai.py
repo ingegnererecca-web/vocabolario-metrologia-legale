@@ -210,6 +210,9 @@ def _indice_termini_stranieri() -> dict[tuple[str, str], str]:
         s = leggi_json(percorso)
         for lingua, termine in (s.get("termini_altre_lingue") or {}).items():
             indice[(lingua, slug(termine))] = s["id"]
+        for lingua, lista in (s.get("alias_altre_lingue") or {}).items():
+            for termine in lista:
+                indice.setdefault((lingua, slug(termine)), s["id"])
     return indice
 
 
