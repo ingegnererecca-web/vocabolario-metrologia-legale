@@ -173,3 +173,14 @@ Una persona può sempre escludere una fonte scoperta, scrivendone il motivo nel 
 Il documento originale scaricato (PDF o pagina) si conserva tale e quale in una release del repository GitHub, con la sua impronta SHA-256 e la data dello scaricamento (dati/archivio.json). Da ogni definizione la pagina rimanda al file archiviato ("Prova archiviata"). Se la fonte cambia, si archivia la versione nuova e si ricorda la precedente: nessuna prova viene cancellata.
 
 **Regola 26. Testi identici in più fonti.** Quando più fonti riportano la stessa definizione parola per parola (per esempio OIML R 51 e R 107), la scheda la mostra una volta e sotto elenca tutte le altre fonti identiche, ciascuna con riferimento, collegamento e prova: nessuna fonte sparisce, ma la scheda non ha doppioni.
+
+## Regola 27 - Le spiegazioni dicono da quali fonti nascono (16/12/2026, richiesta di Maurizio: "cita sempre le fonti da dove li hai prese")
+Significato semplice, scopo e importanza sono testi della redazione. Sotto ognuno la pagina elenca le definizioni ufficiali
+della scheda da cui il testo è stato ricavato (fonte e riferimento, con collegamento). Se una scheda non ha ancora
+definizioni ufficiali collegate, la pagina lo dice e la spiegazione resta "da confermare".
+
+## Regola 28 - Ogni fonte scaricata finisce nell'archivio delle prove (16/12/2026, "ogni fonte deve essere archiviata")
+Il passo di archiviazione (regola 25) carica nella release GitHub ogni documento scaricato dal programma, anche quelli
+da cui non si è ancora estratta nessuna definizione (per esempio leggi senza articolo di definizioni): la prova serve lo stesso.
+Il lettore generale `definizioni_generiche` legge le leggi in inglese ("term" means), tedesco, olandese, svizzero, spagnolo e francese
+(elenchi "1. termine: definizione") e i manuali NIST ("1.1. Term. – definition").

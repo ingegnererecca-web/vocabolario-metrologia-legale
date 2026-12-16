@@ -335,17 +335,20 @@
       "categoria": "estero",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": "https://www.fedlex.admin.ch/eli/cc/2006/245/it",
+      "url": "https://www.lexfind.ch/tolv/167548/it",
       "url_alternativi": [
-        "https://fedlex.data.admin.ch/eli/cc/2006/245/it"
+        "https://res.cloudinary.com/adminch/image/private/s--419VDTYN--/v1719842682/Bundespublikationen/941-210-1i.pdf",
+        "https://www.fedlex.admin.ch/eli/cc/2006/245/it"
       ],
       "formato": "html",
-      "estrattore": null,
+      "estrattore": "definizioni_generiche",
       "controllo_contenuto": "strumenti di misurazione",
       "diritti": "libero: atto ufficiale svizzero",
       "in_vigore": true,
       "url_verificato": false,
-      "nota": "Fedlex non consegna il testo ai programmi (pagina costruita dal navigatore); indirizzo statico ancora da trovare."
+      "nota": "Fedlex costruisce la pagina nel navigatore: si legge la copia di lexfind.ch (banca dati delle leggi svizzere) e, in ripiego, il PDF delle Pubblicazioni federali.",
+      "stile": "elenco",
+      "sezione": "Art. 4"
     },
     {
       "id": "ch-lmetr-941-20",
@@ -365,26 +368,28 @@
       "diritti": "libero: atto ufficiale svizzero",
       "in_vigore": true,
       "url_verificato": false,
-      "nota": "Testo preso da lexfind.ch (banca dati dei Cantoni e della Confederazione); la raccolta ufficiale è Fedlex, che non consegna il testo ai programmi."
+      "nota": "Testo presente su lexfind.ch; la legge non ha un articolo di definizioni (controllato il 16/12/2026): si archivia come prova e si cita."
     },
     {
       "id": "de-messeg",
-      "ente": "Repubblica federale di Germania (Bundesministerium der Justiz, gesetze-im-internet.de)",
-      "titolo": "Mess- und Eichgesetz (MessEG) - § 3 Begriffsbestimmungen",
-      "edizione": "25 luglio 2013, testo vigente",
+      "ente": "Germania (Bundestag) - testo ufficiale in tedesco",
+      "titolo": "Mess- und Eichgesetz (MessEG), § 3 Begriffsbestimmungen",
+      "edizione": "testo vigente su gesetze-im-internet.de",
       "categoria": "estero",
       "lingua_originale": "de",
       "testo_ufficiale_italiano": false,
-      "url": "https://www.gesetze-im-internet.de/messeg/MessEG.pdf",
+      "url": "https://www.gesetze-im-internet.de/messeg/__3.html",
       "url_alternativi": [
-        "https://www.gesetze-im-internet.de/messeg/__3.html"
+        "https://www.gesetze-im-internet.de/messeg/MessEG.pdf"
       ],
-      "formato": "pdf",
-      "estrattore": null,
+      "formato": "html",
+      "estrattore": "definizioni_generiche",
       "controllo_contenuto": "Begriffsbestimmungen",
-      "diritti": "libero: atto ufficiale tedesco (§ 5 UrhG)",
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "stile": "elenco",
+      "sezione": "§ 3"
     },
     {
       "id": "us-nist-hb44",
@@ -417,22 +422,466 @@
     },
     {
       "id": "uk-wma-1985",
-      "ente": "Regno Unito (legislation.gov.uk)",
-      "titolo": "Weights and Measures Act 1985 - section 94 Interpretation",
-      "edizione": "testo vigente",
+      "ente": "Regno Unito (Parlamento)",
+      "titolo": "Weights and Measures Act 1985, section 94 (Interpretation)",
+      "edizione": "testo vigente su legislation.gov.uk",
       "categoria": "estero",
       "lingua_originale": "en",
       "testo_ufficiale_italiano": false,
-      "url": "https://www.legislation.gov.uk/ukpga/1985/72/section/94",
+      "url": "https://www.legislation.gov.uk/ukpga/1985/72/section/94/data.htm",
       "url_alternativi": [
-        "https://www.legislation.gov.uk/ukpga/1985/72/section/94/data.htm"
+        "https://www.legislation.gov.uk/ukpga/1985/72/section/94/data.html",
+        "https://www.legislation.gov.uk/ukpga/1985/72/section/94/data.pdf"
       ],
       "formato": "html",
-      "estrattore": null,
-      "controllo_contenuto": "Weights and Measures Act 1985",
-      "diritti": "libero: Open Government Licence",
+      "estrattore": "definizioni_generiche",
+      "controllo_contenuto": "capacity measurement",
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "stile": "virgolette",
+      "sezione": "section 94(1)"
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "html",
+      "estrattore": "definizioni_generiche",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+      "id": "uk-mir-2016",
+      "ente": "Regno Unito",
+      "titolo": "The Measuring Instruments Regulations 2016 (S.I. 2016/1153), regulation 2 (Interpretation)",
+      "edizione": "testo vigente su legislation.gov.uk",
+      "lingua_originale": "en",
+      "url": "https://www.legislation.gov.uk/uksi/2016/1153/regulation/2/data.htm",
+      "url_alternativi": [
+        "https://www.legislation.gov.uk/uksi/2016/1153/regulation/2/data.pdf"
+      ],
+      "stile": "virgolette",
+      "sezione": "regulation 2",
+      "controllo_contenuto": "measuring instrument"
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "html",
+      "estrattore": "definizioni_generiche",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+      "id": "uk-nawir-2016",
+      "ente": "Regno Unito",
+      "titolo": "The Non-automatic Weighing Instruments Regulations 2016 (S.I. 2016/1152), regulation 2 (Interpretation)",
+      "edizione": "testo vigente su legislation.gov.uk",
+      "lingua_originale": "en",
+      "url": "https://www.legislation.gov.uk/uksi/2016/1152/regulation/2/data.htm",
+      "url_alternativi": [
+        "https://www.legislation.gov.uk/uksi/2016/1152/regulation/2/data.pdf"
+      ],
+      "stile": "virgolette",
+      "sezione": "regulation 2",
+      "controllo_contenuto": "weighing instrument"
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "html",
+      "estrattore": "definizioni_generiche",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+      "id": "ca-wma",
+      "ente": "Canada (Parlamento)",
+      "titolo": "Weights and Measures Act (R.S.C., 1985, c. W-6), section 2 (Definitions)",
+      "edizione": "testo vigente su laws-lois.justice.gc.ca",
+      "lingua_originale": "en",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/W-6/section-2.html",
+      "url_alternativi": [
+        "https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html"
+      ],
+      "stile": "virgolette",
+      "sezione": "section 2",
+      "controllo_contenuto": "measuring machine"
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "html",
+      "estrattore": "definizioni_generiche",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+      "id": "au-nma-1960",
+      "ente": "Australia (Commonwealth)",
+      "titolo": "National Measurement Act 1960, section 3 (Interpretation)",
+      "edizione": "compilazione del 14 ottobre 2024 su legislation.gov.au",
+      "lingua_originale": "en",
+      "url": "https://www.legislation.gov.au/C1960A00064/2024-10-14/2024-10-14/text/original/epub/OEBPS/document_1/document_1.html",
+      "url_alternativi": [
+        "https://www.legislation.gov.au/C1960A00064/latest/text"
+      ],
+      "stile": "virgolette",
+      "sezione": "section 3",
+      "controllo_contenuto": "National Measurement"
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "pdf",
+      "estrattore": "definizioni_generiche",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+      "id": "in-lma-2009",
+      "ente": "India (Parlamento)",
+      "titolo": "The Legal Metrology Act, 2009 (No. 1 of 2010), section 2 (Definitions)",
+      "edizione": "testo su indiacode.nic.in",
+      "lingua_originale": "en",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/6927/1/legal_metrology_act_2009.pdf",
+      "url_alternativi": [
+        "https://www.indiacode.nic.in/bitstream/123456789/2102/1/2009l.pdf"
+      ],
+      "stile": "virgolette",
+      "sezione": "section 2",
+      "controllo_contenuto": "Legal Metrology"
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "pdf",
+      "estrattore": "definizioni_generiche",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+      "id": "za-lma-2014",
+      "ente": "Sudafrica (Parlamento)",
+      "titolo": "Legal Metrology Act, 2014 (Act No. 9 of 2014), section 1 (Definitions)",
+      "edizione": "Government Gazette n. 37661 del 19 maggio 2014",
+      "lingua_originale": "en",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/37661gon385.pdf",
+      "url_alternativi": [
+        "https://www.parliament.gov.za/storage/app/media/Acts/2014/Act_9_of_2014_Legal_Metrology_Act.pdf"
+      ],
+      "stile": "virgolette",
+      "sezione": "section 1",
+      "controllo_contenuto": "Legal Metrology"
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "pdf",
+      "estrattore": "definizioni_generiche",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: pubblicazione del governo federale USA, di pubblico dominio",
+      "id": "us-nist-hb130",
+      "ente": "Stati Uniti (NIST, National Conference on Weights and Measures)",
+      "titolo": "NIST Handbook 130 - Uniform Laws and Regulations in the Areas of Legal Metrology and Fuel Quality",
+      "edizione": "HB 130-2027 (dicembre 2026)",
+      "lingua_originale": "en",
+      "url": "https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.130-2027.pdf",
+      "url_alternativi": [],
+      "stile": "numero_trattino",
+      "sezione_intera": true,
+      "sezione": "Definitions",
+      "controllo_contenuto": "Uniform Weights and Measures Law"
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "html",
+      "estrattore": "definizioni_generiche",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+      "id": "de-messev",
+      "ente": "Germania (Governo federale) - testo ufficiale in tedesco",
+      "titolo": "Mess- und Eichverordnung (MessEV), Begriffsbestimmungen",
+      "edizione": "testo vigente su gesetze-im-internet.de",
+      "lingua_originale": "de",
+      "url": "https://www.gesetze-im-internet.de/messev/__3.html",
+      "url_alternativi": [
+        "https://www.gesetze-im-internet.de/messev/__6.html",
+        "https://www.gesetze-im-internet.de/messev/MessEV.pdf"
+      ],
+      "stile": "elenco",
+      "sezione": "MessEV",
+      "controllo_contenuto": "Begriffsbestimmungen"
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "html",
+      "estrattore": "definizioni_generiche",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+      "id": "nl-metrologiewet",
+      "ente": "Paesi Bassi (Parlamento) - testo ufficiale in olandese",
+      "titolo": "Metrologiewet (BWBR0019517), artikel 1 (begripsbepalingen)",
+      "edizione": "testo vigente su wetten.overheid.nl",
+      "lingua_originale": "nl",
+      "url": "https://wetten.overheid.nl/BWBR0019517/",
+      "url_alternativi": [
+        "https://wetten.overheid.nl/jci1.3:c:BWBR0019517&z=2024-01-01&g=2024-01-01",
+        "https://wetten-overheid.nl/wet/BWBR0019517/artikel/1"
+      ],
+      "stile": "elenco",
+      "sezione": "artikel 1",
+      "controllo_contenuto": "Metrologiewet"
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "pdf",
+      "estrattore": "definizioni_generiche",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+      "id": "es-rd-244-2016",
+      "ente": "Spagna (Governo) - testo ufficiale in spagnolo",
+      "titolo": "Real Decreto 244/2016 por el que se desarrolla la Ley 32/2014 de Metrología (Reglamento)",
+      "edizione": "testo consolidato sul BOE",
+      "lingua_originale": "es",
+      "url": "https://www.boe.es/buscar/pdf/2016/BOE-A-2016-5530-consolidado.pdf",
+      "url_alternativi": [
+        "https://www.boe.es/eli/es/rd/2016/06/03/244/con"
+      ],
+      "stile": "elenco",
+      "sezione": "Definiciones",
+      "controllo_contenuto": "Metrología"
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "pdf",
+      "estrattore": null,
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+      "id": "es-ley-32-2014",
+      "ente": "Spagna (Cortes Generales) - testo ufficiale in spagnolo",
+      "titolo": "Ley 32/2014, de 22 de diciembre, de Metrología",
+      "edizione": "testo consolidato sul BOE",
+      "lingua_originale": "es",
+      "url": "https://www.boe.es/buscar/pdf/2014/BOE-A-2014-13359-consolidado.pdf",
+      "url_alternativi": [
+        "https://www.boe.es/eli/es/l/2014/12/22/32/con"
+      ],
+      "controllo_contenuto": "Metrología",
+      "nota": "La legge non ha un articolo di definizioni (controllato il 16/12/2026); si archivia come prova e si cita."
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "pdf",
+      "estrattore": "definizioni_generiche",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+      "id": "fr-decret-2001-387",
+      "ente": "Francia (Governo) - testo ufficiale in francese",
+      "titolo": "Décret n° 2001-387 du 3 mai 2001 relatif au contrôle des instruments de mesure",
+      "edizione": "testo consolidato 2015 del Ministero (metrologie.entreprises.gouv.fr)",
+      "lingua_originale": "fr",
+      "url": "https://metrologie.entreprises.gouv.fr/files_metrologie/files/reglemen/textes/decr-2001-387-cons2015.pdf",
+      "url_alternativi": [
+        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000422913"
+      ],
+      "stile": "elenco",
+      "sezione": "Décret 2001-387",
+      "controllo_contenuto": "instruments de mesure"
+    },
+    {
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "formato": "pdf",
+      "estrattore": "definizioni_generiche",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+      "id": "fr-arrete-2001-12-31",
+      "ente": "Francia (Ministero) - testo ufficiale in francese",
+      "titolo": "Arrêté du 31 décembre 2001 fixant les modalités d'application du décret 2001-387",
+      "edizione": "testo consolidato 2009 del Ministero",
+      "lingua_originale": "fr",
+      "url": "https://metrologie.entreprises.gouv.fr/files_metrologie/files/reglemen/textes/arr-20011231-cons2009.pdf",
+      "url_alternativi": [
+        "https://metrologie.entreprises.gouv.fr/files_metrologie/files/reglemen/textes/arr-31122001.pdf"
+      ],
+      "stile": "elenco",
+      "sezione": "Arrêté 31/12/2001",
+      "controllo_contenuto": "instruments de mesure"
+    },
+    {
+      "categoria": "oiml",
+      "testo_ufficiale_italiano": false,
+      "formato": "pdf",
+      "estrattore": "terminologia_oiml",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "OIML: documento pubblicato liberamente sul sito OIML; testo riportato come citazione con fonte",
+      "id": "oiml-d1",
+      "ente": "OIML",
+      "titolo": "OIML D 1 - Considerations for a Law on Metrology (National metrology legislation)",
+      "edizione": "2020 (ripiego: 2012)",
+      "lingua_originale": "en",
+      "url": "https://www.oiml.org/en/files/pdf_d/d001-e20.pdf",
+      "url_alternativi": [
+        "https://www.oiml.org/en/files/pdf_d/d001-e12.pdf"
+      ],
+      "controllo_contenuto": "metrology"
+    },
+    {
+      "categoria": "oiml",
+      "testo_ufficiale_italiano": false,
+      "formato": "pdf",
+      "estrattore": "terminologia_oiml",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "OIML: documento pubblicato liberamente sul sito OIML; testo riportato come citazione con fonte",
+      "id": "oiml-d31",
+      "ente": "OIML",
+      "titolo": "OIML D 31 - General requirements for software controlled measuring instruments",
+      "edizione": "2023",
+      "lingua_originale": "en",
+      "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+      "url_alternativi": [
+        "https://www.oiml.org/en/files/pdf_d/d031-e08.pdf"
+      ],
+      "controllo_contenuto": "software"
+    },
+    {
+      "categoria": "oiml",
+      "testo_ufficiale_italiano": false,
+      "formato": "pdf",
+      "estrattore": "terminologia_oiml",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "OIML: documento pubblicato liberamente sul sito OIML; testo riportato come citazione con fonte",
+      "id": "oiml-d11",
+      "ente": "OIML",
+      "titolo": "OIML D 11 - General requirements for measuring instruments - Environmental conditions",
+      "edizione": "2013",
+      "lingua_originale": "en",
+      "url": "https://www.oiml.org/en/files/pdf_d/d011-e13.pdf",
+      "url_alternativi": [
+        "https://www.oiml.org/en/files/pdf_d/d011-e04.pdf"
+      ],
+      "controllo_contenuto": "environmental"
+    },
+    {
+      "categoria": "jcgm",
+      "testo_ufficiale_italiano": false,
+      "formato": "pdf",
+      "estrattore": "vocabolario_numerato",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "JCGM/BIPM: documento liberamente scaricabile; testo riportato come citazione con fonte",
+      "id": "jcgm-100-2008",
+      "ente": "JCGM (BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP, OIML)",
+      "titolo": "JCGM 100:2008 - Evaluation of measurement data - Guide to the expression of uncertainty in measurement (GUM), Annex B definizioni",
+      "edizione": "2008 (con correzioni 2010)",
+      "lingua_originale": "en",
+      "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+      "url_alternativi": [
+        "https://www.bipm.org/documents/d/guest/jcgm100_2008-txt",
+        "https://www.bipm.org/en/doi/10.59161/jcgm100-2008e"
+      ],
+      "controllo_contenuto": "uncertainty"
+    },
+    {
+      "categoria": "ue",
+      "testo_ufficiale_italiano": true,
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "in_vigore": false,
+      "url_verificato": false,
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "id": "ue-2004-22",
+      "ente": "Unione europea (Parlamento europeo e Consiglio)",
+      "titolo": "Direttiva 2004/22/CE relativa agli strumenti di misura (MID originaria, abrogata dalla 2014/32/UE)",
+      "edizione": "31 marzo 2004, GU UE L 135 del 30.4.2004",
+      "lingua_originale": "it",
+      "url": "https://publications.europa.eu/resource/celex/32004L0022",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32004L0022"
+      ]
+    },
+    {
+      "categoria": "ue",
+      "testo_ufficiale_italiano": true,
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "in_vigore": false,
+      "url_verificato": false,
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "id": "ue-2009-23",
+      "ente": "Unione europea (Parlamento europeo e Consiglio)",
+      "titolo": "Direttiva 2009/23/CE relativa agli strumenti per pesare a funzionamento non automatico (abrogata dalla 2014/31/UE)",
+      "edizione": "23 aprile 2009, GU UE L 122 del 16.5.2009",
+      "lingua_originale": "it",
+      "url": "https://publications.europa.eu/resource/celex/32009L0023",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32009L0023"
+      ]
+    },
+    {
+      "categoria": "ue",
+      "testo_ufficiale_italiano": true,
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "id": "ue-1975-107",
+      "ente": "Unione europea (Consiglio)",
+      "titolo": "Direttiva 75/107/CEE relativa alle bottiglie impiegate come recipienti-misura",
+      "edizione": "19 dicembre 1974, GU CE L 42 del 15.2.1975",
+      "lingua_originale": "it",
+      "url": "https://publications.europa.eu/resource/celex/31975L0107",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:31975L0107"
+      ]
+    },
+    {
+      "categoria": "ue",
+      "testo_ufficiale_italiano": true,
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "id": "ue-1980-181",
+      "ente": "Unione europea (Consiglio)",
+      "titolo": "Direttiva 80/181/CEE relativa alle unità di misura",
+      "edizione": "20 dicembre 1979, GU CE L 39 del 15.2.1980, testo consolidato",
+      "lingua_originale": "it",
+      "url": "https://publications.europa.eu/resource/celex/31980L0181",
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:01980L0181-20200513"
+      ]
+    },
+    {
+      "categoria": "legge_it",
+      "testo_ufficiale_italiano": true,
+      "formato": "html",
+      "estrattore": "atto_it_definizioni",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: atto ufficiale (art. 5 legge 633/1941)",
+      "id": "it-dlgs-22-2007",
+      "ente": "Repubblica Italiana",
+      "titolo": "Decreto legislativo 2 febbraio 2007, n. 22 - Attuazione della direttiva 2004/22/CE (strumenti di misura), testo vigente",
+      "edizione": "testo consolidato su Normattiva",
+      "lingua_originale": "it",
+      "url": "https://www.normattiva.it/eli/id/2007/03/17/007G0036/CONSOLIDATED",
+      "url_alternativi": [
+        "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-02-02;22!vig="
+      ],
+      "controllo_contenuto": "Definizioni"
     }
   ]
 }

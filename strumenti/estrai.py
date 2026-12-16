@@ -175,11 +175,11 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
 
 # Titoli di capitolo e paragrafi di requisiti che hanno la forma di un termine ma non lo sono
 _TITOLI_NON_TERMINI = {
-    "general", "scope", "application", "terminology", "tests", "test", "documentation", "examination", "controls",
-    "mounting", "position", "software", "accuracy", "type", "device", "interface", "abbreviations", "symbols",
+    "general", "scope", "application", "terminology", "tests", "documentation", "examination", "controls",
+    "mounting", "abbreviations", "symbols",
     "abbreviations and symbols", "abbreviations and acronyms", "references", "introduction", "units of measurement",
     "general requirements", "performance tests", "requirements", "scope and application", "definitions", "terms and definitions",
-    "foreword", "contents", "annex", "bibliography", "markings", "sealing", "verification", "installation", "maintenance",
+    "foreword", "contents", "annex", "bibliography", "installation", "maintenance",
     "metrological requirements", "technical requirements", "metrological controls", "presentation", "tests and requirements",
 }
 _FRASE = re.compile(r"\b(shall|should|must|may|is|are|be|has|have|was|were|the following|in particular|if the|when the|at least|not subject)\b|[.;:,]$|\b(the|of|a|an|and|or|to|by|for|with|in|on)$", re.I)
@@ -257,7 +257,78 @@ def glossario_alfabetico(testo: str, fonte: dict) -> list[dict]:
     return risultati
 
 
+# Parole che, nel titolo di un articolo o paragrafo, annunciano un elenco di definizioni (una per lingua)
+_TITOLI_DEFINIZIONI = re.compile(
+    r"(?im)^[^\n]{0,60}\b(Definizioni|Definitions?|Interpretation|Begriffsbestimmungen|D[ée]finitions|Definiciones|Defini[çc][õo]es|Begripsbepalingen)\b[^\n]{0,40}$"
+)
+# Un titolo di articolo/paragrafo qualsiasi: chiude la sezione delle definizioni
+_TITOLO_QUALSIASI = re.compile(r"(?m)^\s*(?:Art(?:icolo|icle|ikel|[ií]culo|igo)?\.?|§|Section|Regulation|Hoofdstuk|Chapter|Capo|Titolo|Kapitel)\s*\d+[a-z]?\b")
+
+
+def _sezione_definizioni_generica(testo: str, fonte: dict) -> tuple[str, int]:
+    """Il pezzo di testo in cui cercare le voci: tutto il documento se la fonte dice sezione_intera,
+    altrimenti dal primo titolo che parla di definizioni fino al titolo successivo."""
+    if fonte.get("sezione_intera"):
+        return testo, 0
+    m = _TITOLI_DEFINIZIONI.search(testo)
+    if not m:
+        return "", 0
+    resto = testo[m.end():]
+    m2 = _TITOLO_QUALSIASI.search(resto, 1)
+    fine = m.end() + (m2.start() if m2 else len(resto))
+    return testo[m.end():fine], m.end()
+
+
+# Stile «"termine" means ...» delle leggi di lingua inglese (Regno Unito, Canada, India, Sudafrica, Australia)
+_VOCE_VIRGOLETTE = re.compile(
+    r"(?m)^\s*(?:\(?[a-z]{1,3}\)|\(\d{1,3}\))?\s*[“\"‘]([^”\"’\n]{2,100})[”\"’]\s*(?=,|\s+(?:means|includes|has|in relation|shall|is|are|refers|does not)\b)"
+    r"|^\s*([a-z][\w\s()/,'’-]{1,60}?)\s*\n\s*(?=(?:means|includes|has the (?:same )?meaning)\b)"
+)
+# Stile «1. Termine: definizione» / «a. termine: definizione» / «1° terme : définition» (tedesco, olandese, svizzero, spagnolo, francese)
+_VOCE_ELENCO = re.compile(
+    r"(?m)^\s*(\d{1,3}|[a-z]{1,2}|[ivx]{1,5})\s*[.)°]\s*\n?\s*[„«\"“‘]?([^:„“«»\"”\n]{2,100}?)[“»\"”’]?\s*:"
+)
+# Stile «III-A1.1. Termine. – definizione» / «1.1. Term. - definition» dei manuali NIST (Handbook 130)
+_VOCE_NUMERO_TRATTINO = re.compile(r"(?m)^\s*(?:[A-Z]{1,4}-)?[A-Z]?\d+(?:\.\d+)*\.?\s+([A-Z][^\n]{1,90}?)\.\s*[–—-]\s+(?=\S)")
+
+_STILI = {"virgolette": _VOCE_VIRGOLETTE, "elenco": _VOCE_ELENCO, "numero_trattino": _VOCE_NUMERO_TRATTINO}
+
+
+def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
+    """Lettore generale per leggi e manuali in varie lingue. La fonte può indicare lo stile
+    (virgolette, elenco, numero_trattino); se non lo indica si prova ogni stile e si tiene quello che trova più voci.
+    Le voci vengono prese solo dentro la sezione delle definizioni (o in tutto il documento se sezione_intera)."""
+    blocco, base = _sezione_definizioni_generica(testo, fonte)
+    if not blocco.strip():
+        return []
+    stili = [fonte["stile"]] if fonte.get("stile") in _STILI else list(_STILI)
+    migliori: list = []
+    for nome in stili:
+        voci = [v for v in _STILI[nome].finditer(blocco)]
+        if len(voci) > len(migliori):
+            migliori = voci
+    risultati = []
+    for j, v in enumerate(migliori):
+        fine = migliori[j + 1].start() if j + 1 < len(migliori) else len(blocco)
+        gruppi = [g for g in v.groups() if g]
+        termine = _pulisci(gruppi[-1]) if gruppi else ""
+        termine = termine.strip(" ,;.")
+        corpo = _pulisci(blocco[v.start():fine])
+        if len(termine) < 2 or len(corpo) < len(termine) + 10 or len(termine) > 100 or len(termine.split()) > 12 or sembra_un_requisito(corpo[len(termine):].lstrip(" :\"”»")):
+            continue
+        risultati.append({
+            "numero": None,
+            "termine": termine,
+            "testo_verbatim": corpo,
+            "riferimento": f"{fonte.get('sezione', 'definizioni')}, voce \"{termine}\"",
+            "pagina": _pagina_di(testo, base + v.start()),
+            "estratto_fonte": _estratto(testo, base + v.start(), base + fine),
+        })
+    return risultati
+
+
 ESTRATTORI = {
+    "definizioni_generiche": definizioni_generiche,
     "glossario_alfabetico": glossario_alfabetico,
     "terminologia_oiml": terminologia_oiml,
     "atto_ue_definizioni": atto_ue_definizioni,

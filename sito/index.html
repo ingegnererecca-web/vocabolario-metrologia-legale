@@ -223,11 +223,25 @@
 
   function blocco(titolo, html) { return '<section class="sez"><h3>' + titolo + '</h3>' + html + '</section>'; }
 
-  function spiegazione(p) {
+  function fontiDellaScheda(s) {
+    // Le spiegazioni della redazione sono scritte leggendo le definizioni ufficiali della scheda: si dice sempre quali.
+    var viste = {}, nomi = [];
+    (s && s.definizioni || []).forEach(function (d) {
+      var f = V.fonti[d.fonte_id] || {};
+      var nome = (f.titolo || d.fonte_id || "") + (d.riferimento ? ", " + d.riferimento : "");
+      if (nome && !viste[nome]) { viste[nome] = 1; nomi.push('<a href="' + esc(d.url_prova || f.url || "#") + '" target="_blank" rel="noopener">' + esc(nome) + '</a>'); }
+    });
+    return nomi;
+  }
+
+  function spiegazione(p, s) {
     if (!p || !p.testo) return '<div class="box redazione"><span class="vuoto">Ancora da scrivere.</span></div>';
+    var fonti = fontiDellaScheda(s);
     return '<div class="box redazione"><span class="etichetta neutro">' + esc(p.etichetta || "spiegazione della redazione") + '</span>' +
       (p.autore ? '<span class="etichetta neutro">' + esc(p.autore) + (p.data ? ", " + esc(p.data) : "") + '</span>' : "") +
-      '<div>' + esc(p.testo) + '</div></div>';
+      '<div>' + esc(p.testo) + '</div>' +
+      (fonti.length ? '<div class="piccolo" style="margin-top:6px">Scritta leggendo le definizioni ufficiali di: ' + fonti.join("; ") + '.</div>' : '<div class="piccolo" style="margin-top:6px">Nessuna definizione ufficiale ancora collegata: spiegazione da confermare.</div>') +
+      '</div>';
   }
 
   function definizione(d, q, s) {
@@ -374,9 +388,9 @@
           (c.solo_nella_seconda && c.solo_nella_seconda.length ? '<br><small>Solo nella seconda: <i>' + esc(c.solo_nella_seconda.join(", ")) + '</i></small>' : '') + '</div>';
       }).join("") + '</div>');
     }
-    h += blocco("b) Significato in italiano semplice", spiegazione(s.significato_semplice));
-    h += blocco("c) Scopo: a che cosa serve", spiegazione(s.scopo));
-    h += blocco("d) Perché è importante, per chi non è del mestiere", spiegazione(s.importanza));
+    h += blocco("b) Significato in italiano semplice", spiegazione(s.significato_semplice, s));
+    h += blocco("c) Scopo: a che cosa serve", spiegazione(s.scopo, s));
+    h += blocco("d) Perché è importante, per chi non è del mestiere", spiegazione(s.importanza, s));
     if ((s.termini_collegati || []).length) h += blocco("Termini collegati", '<div>' + s.termini_collegati.map(function (t) {
       return '<a href="#termine/' + encodeURIComponent(t) + '">' + esc(t) + '</a>'; }).join(" · ") + '</div>');
     var titolo = encodeURIComponent("[" + nomeTermine(s) + "] ");
