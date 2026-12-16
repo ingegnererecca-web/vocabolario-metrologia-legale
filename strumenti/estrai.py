@@ -170,7 +170,33 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
     return risultati
 
 
+def glossario_alfabetico(testo: str, fonte: dict) -> list[dict]:
+    """Glossari alfabetici come l'Appendix D del NIST Handbook 44:
+    'termine. – definizione [riferimenti]' con il termine a inizio riga; la voce dura fino alla voce dopo.
+    I titoli di lettera (una riga con la sola lettera) e le intestazioni di pagina non sono voci."""
+    testo = re.sub(r"(?m)^\s*[A-Z]\s*$\n?", "", testo)  # titoli di lettera (A, B, C...)
+    voce = re.compile(r"(?m)^([A-Za-z][^\n]{0,90}?)\.\s*[–—-]\s+(?=\S)")
+    voci = list(voce.finditer(testo))
+    risultati = []
+    for j, v in enumerate(voci):
+        fine = voci[j + 1].start() if j + 1 < len(voci) else len(testo)
+        corpo = testo[v.start():fine]
+        termine = _pulisci(v.group(1))
+        if len(termine) < 2 or len(_pulisci(corpo)) < 20:
+            continue
+        risultati.append({
+            "numero": None,
+            "termine": termine,
+            "testo_verbatim": _pulisci(corpo),
+            "riferimento": f"{fonte.get('sezione', 'Appendix D')}, voce \"{termine}\"",
+            "pagina": None,
+            "estratto_fonte": _estratto(testo, v.start(), fine),
+        })
+    return risultati
+
+
 ESTRATTORI = {
+    "glossario_alfabetico": glossario_alfabetico,
     "terminologia_oiml": terminologia_oiml,
     "atto_ue_definizioni": atto_ue_definizioni,
     "atto_it_definizioni": atto_it_definizioni,

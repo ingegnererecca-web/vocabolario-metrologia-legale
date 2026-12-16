@@ -5,7 +5,12 @@ on:
     inputs:
       fonte:
         description: "id della fonte da provare (es. it-dlgs-84-2016)"
-        required: true
+        required: false
+        default: ""
+      url:
+        description: "indirizzo di una pagina di cui elencare i collegamenti (facoltativo)"
+        required: false
+        default: ""
       cerca:
         description: "espressione da cercare nel testo scaricato (facoltativa)"
         required: false
@@ -23,16 +28,33 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - name: Collegamenti di una pagina
+        if: ${{ github.event.inputs.url != '' }}
+        run: |
+          echo "=====COLLEGAMENTI====="
+          python - <<'EOF2'
+          import requests, re
+          from bs4 import BeautifulSoup
+          u = "${{ github.event.inputs.url }}"
+          r = requests.get(u, headers={"User-Agent": "VocabolarioMetrologiaLegale/1.0"}, timeout=60)
+          print("HTTP", r.status_code, r.headers.get("Content-Type"), len(r.content))
+          z = BeautifulSoup(r.content, "html.parser")
+          for a in z.find_all("a", href=True)[:400]:
+              print(a["href"], "|", re.sub(r"\s+", " ", a.get_text()).strip()[:80])
+          EOF2
       - name: Scarica la fonte
+        if: ${{ github.event.inputs.fonte != '' }}
         run: python strumenti/scarica_fonti.py --solo "${{ github.event.inputs.fonte }}"
       - name: Trova le definizioni
+        if: ${{ github.event.inputs.fonte != '' }}
         run: python strumenti/estrai.py | grep -F "${{ github.event.inputs.fonte }}" || true
       - name: Cerca nel testo
-        if: ${{ github.event.inputs.cerca != '' }}
+        if: ${{ github.event.inputs.cerca != '' && github.event.inputs.fonte != '' }}
         run: |
           echo "=====RICERCA====="
           grep -n -i -E -B2 -A6 "${{ github.event.inputs.cerca }}" "dati/cache/${{ github.event.inputs.fonte }}.txt" | head -300 || true
       - name: Diagnostica
+        if: ${{ github.event.inputs.fonte != '' }}
         run: |
           python strumenti/diagnostica.py > /dev/null
           echo "=====DIAGNOSTICA====="

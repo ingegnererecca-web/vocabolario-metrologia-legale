@@ -28,9 +28,13 @@ USCITA = DATI / "fonti_scoperte.json"
 CATALOGHI_OIML = [
     ("R", "https://www.oiml.org/en/publications/recommendations", r"/en/publications/recommendations/\d+/?$"),
     ("D", "https://www.oiml.org/en/publications/documents", r"/en/publications/documents/\d+/?$"),
+    ("D", "https://www.oiml.org/en/publications/documents/", r"/en/publications/documents/\d+/?$"),
     ("G", "https://www.oiml.org/en/publications/guides", r"/en/publications/guides/\d+/?$"),
+    ("G", "https://www.oiml.org/en/publications/guides/", r"/en/publications/guides/\d+/?$"),
 ]
 CATALOGHI_WELMEC = [
+    "https://www.welmec.org/guides-and-publications/guides/",
+    "https://welmec-upgrade.bs.ptb.de/guides-and-publications/guides",
     "https://www.welmec.org/welmec/guides/",
     "https://www.welmec.org/guides/",
     "https://www.welmec.org/welmec/publications/",
@@ -127,9 +131,18 @@ def scopri_welmec() -> list[dict]:
         if z is None:
             continue
         trovate, visti = [], set()
-        for a in z.find_all("a", href=True):
-            h = urljoin(indice, a["href"])
-            testo = _testo_pulito(a.get_text())
+        collegamenti = [(urljoin(indice, a["href"]), _testo_pulito(a.get_text())) for a in z.find_all("a", href=True)]
+        # pagine di dettaglio delle guide (es. /guides-and-publications/guides/8-1): dentro c'è il PDF
+        for h, testo in list(collegamenti):
+            if re.search(r"/guides-and-publications/guides/[^/?#]+/?$", h) and h.rstrip("/") != indice.rstrip("/"):
+                zd = pagina(h)
+                if zd is None:
+                    continue
+                for a in zd.find_all("a", href=True):
+                    hd = urljoin(h, a["href"])
+                    if hd.lower().endswith(".pdf"):
+                        collegamenti.append((hd, _testo_pulito(a.get_text()) or testo))
+        for h, testo in collegamenti:
             if h.lower().endswith(".pdf") and h not in visti and re.search(r"guide|wg|welmec", (testo + h).lower()):
                 visti.add(h)
                 m = re.search(r"(\d{1,2}(?:\.\d{1,2})?)", testo)
