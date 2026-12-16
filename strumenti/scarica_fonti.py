@@ -159,8 +159,11 @@ def scarica(fonte: dict) -> dict:
         r, errore = _prova(url)
         if not errore:
             formato = "pdf" if ("pdf" in r.headers.get("Content-Type", "") or r.content[:5] == b"%PDF-") else fonte.get("formato", "html")
-            testo = testo_da_pdf(r.content, fonte) if formato == "pdf" else testo_da_html(r.content)
-            if atteso and " ".join(atteso.split()) not in " ".join(testo.split()):
+            try:
+                testo = testo_da_pdf(r.content, fonte) if formato == "pdf" else testo_da_html(r.content)
+            except Exception as e:  # file danneggiato, pagina di errore spacciata per PDF, ecc.
+                testo, errore = "", f"documento non leggibile ({type(e).__name__}: {str(e)[:80]})"
+            if not errore and atteso and " ".join(atteso.split()) not in " ".join(testo.split()):
                 errore = f"il documento non contiene il testo atteso «{atteso}»"
         tentativi.append(f"{url} -> {errore or 'ok'}")
         if not errore:
