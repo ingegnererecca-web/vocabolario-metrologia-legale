@@ -35,7 +35,9 @@ def prepara(tag: str, archivio_file=ARCHIVIO, registro_file=REGISTRO_SCARICAMENT
     for id_fonte, esito in registro.items():
         if not esito.get("ok") or not esito.get("sha256"):
             continue
-        formato = esito.get("formato") or "pdf"
+        formato = esito.get("formato")
+        if not formato:  # registri vecchi (prima del 16/12/2026) non dicevano il formato: si cerca il file che c'è
+            formato = next((fm for fm in ("pdf", "html") if (cache / f"{id_fonte}.{fm}").exists()), "pdf")
         f = cache / f"{id_fonte}.{formato}"
         if not f.exists():
             continue

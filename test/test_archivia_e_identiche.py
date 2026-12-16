@@ -34,3 +34,15 @@ def test_testi_identici_di_fonti_diverse_si_raggruppano():
     assert len(out) == 2
     assert [x["fonte_id"] for x in out[0]["fonti_identiche"]] == ["oiml-r107-1"]
     assert "fonti_identiche" not in out[1]
+
+
+def test_prepara_trova_il_file_html_anche_senza_formato_nel_registro(tmp_path):
+    import json
+    from archivia import prepara
+    cache = tmp_path / "cache"; cache.mkdir()
+    (cache / "ue-x.html").write_bytes(b"<html>atto</html>")
+    reg = tmp_path / "reg.json"; reg.write_text(json.dumps({"ue-x": {"ok": True, "sha256": "abc", "quando": "2026-12-16T10:00:00+00:00"}}))
+    arch = tmp_path / "arch.json"
+    da_caricare = prepara("archivio-test", archivio_file=arch, registro_file=reg, cache=cache)
+    assert da_caricare == [str(cache / "ue-x.html")]
+    assert json.loads(arch.read_text())["ue-x"]["formato"] == "html"
