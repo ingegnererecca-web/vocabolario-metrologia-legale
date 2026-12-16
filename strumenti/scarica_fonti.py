@@ -147,7 +147,26 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
     else:
         # una colonna, oppure due colonne nella stessa lingua già messe in ordine pagina per pagina
         testo = "".join(sinistra)
-    return _togli_righe_di_servizio(testo, fonte.get("righe_di_servizio", []))
+    testo = _togli_righe_di_servizio(testo, fonte.get("righe_di_servizio", []))
+    if fonte.get("legature"):
+        testo = ripara_legature(testo)
+    return testo
+
+
+# Parole italiane che finiscono davvero in -fi/-ffi: dopo di loro lo spazio è vero e non va tolto
+_PAROLE_IN_FI = {"baffi", "graffi", "tuffi", "soffi", "sbuffi", "ciuffi", "tartufi", "scafi", "sofi", "tifi", "orafi", "fotografi", "geografi", "paragrafi", "sottoparagrafi", "telegrafi", "autografi", "calligrafi", "cinematografi", "nefi", "profi", "graf", "strofi", "catastrofi", "apostrofi", "filosofi", "epistrofi"}
+
+
+def ripara_legature(testo: str) -> str:
+    """Nei PDF della Gazzetta Ufficiale le legature "fi", "fl", "ffi" escono seguite da uno spazio
+    ("Defi nizioni", "infl uenza", "Uffi ciale"). Si toglie quello spazio quando la lettera prima
+    è una lettera e quella dopo è minuscola, salvo le poche parole italiane che finiscono in -fi."""
+    def ricuci(m):
+        parola = m.group(1)
+        if parola.lower() in _PAROLE_IN_FI:
+            return m.group(0)
+        return parola + m.group(2)
+    return re.sub(r"(\w*(?:ffi|ffl|fi|fl)) ([a-zà-ÿ])", ricuci, testo)
 
 
 def testo_da_html(contenuto: bytes) -> str:
