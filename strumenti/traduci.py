@@ -100,6 +100,9 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
         if it:
             memoria[k] = {"lingua": lingua, "originale": testo[:200], "it": it, "motore": MOTORE, "quando": adesso()}
             conta["nuove"] += 1
+            if conta["nuove"] % 100 == 0:   # salvataggio a tappe: se il giro si interrompe, il lavoro fatto resta
+                scrivi_json(memoria_file, memoria)
+                print(f"  …{conta['nuove']} traduzioni nuove finora", flush=True)
         return it
 
     for percorso in sorted(TERMINI.glob("*.json")):
