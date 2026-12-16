@@ -280,7 +280,7 @@ _TITOLI_DEFINIZIONI = re.compile(
     r"(?im)^[^\n]{0,60}\b(Definizioni|Definitions?|Interpretation|Begriffsbestimmungen|D[ée]finitions|Definiciones|Defini[çc][õo]es|Begripsbepalingen)\b[^\n]{0,40}$"
 )
 # Un titolo di articolo/paragrafo qualsiasi: chiude la sezione delle definizioni
-_TITOLO_QUALSIASI = re.compile(r"(?m)^\s*(?:Art(?:icolo|icle|ikel|[ií]culo|igo)?\.?|§|Section|Regulation|Hoofdstuk|Chapter|Capo|Titolo|Kapitel)\s*\d+[a-z]?\b")
+_TITOLO_QUALSIASI = re.compile(r"(?m)^\s*(?:Art(?:icolo|icle|ikel|[ií]culo|igo)?\.?|§|Section|Regulation|Hoofdstuk|Chapter|Capo|Titolo|Kapitel)\s*(?:\d+[a-z]?|[IVX]+-[A-Z]\d*\.)\b")
 
 
 def _sezioni_definizioni_generiche(testo: str, fonte: dict) -> list[tuple[str, int]]:
@@ -300,7 +300,7 @@ def _sezioni_definizioni_generiche(testo: str, fonte: dict) -> list[tuple[str, i
 
 # Stile «"termine" means ...» delle leggi di lingua inglese (Regno Unito, Canada, India, Sudafrica, Australia)
 _VOCE_VIRGOLETTE = re.compile(
-    r"(?m)^\s*(?:\(?[a-z]{1,3}\)|\(\d{1,3}\))?\s*(?:[“\"]|‘‘|‘)([^”\"’\n]{2,100}?)(?:[”\"]|’’|’)\s*(?=,|\s*(?:means|includes|has|in relation|shall|is|are|refers|does not)\b)"
+    r"(?m)^\s*(?:\(?[a-z]{1,3}\)|\(\d{1,3}\))?\s*(?:[“\"]|‘‘|‘)\s*([^”\"’]{2,100}?)\s*(?:[”\"]|’’|’)\s*(?=,|\s*(?:means|includes|has|in relation|shall|is|are|refers|does not)\b)"
     r"|^\s*([a-z][\w\s()/,'’-]{1,60}?)\s*\n\s*(?=(?:means|includes|has the (?:same )?meaning)\b)"
 )
 # Stile «1. Termine: definizione» / «a. termine: definizione» / «1° terme : définition» (tedesco, olandese, svizzero, spagnolo, francese)
@@ -310,7 +310,13 @@ _VOCE_ELENCO = re.compile(
 # Stile «III-A1.1. Termine. – definizione» / «1.1. Term. - definition» dei manuali NIST (Handbook 130)
 _VOCE_NUMERO_TRATTINO = re.compile(r"(?m)^\s*(?:[A-Z]{1,4}-)?[A-Z]?\d+(?:\.\d+)*\.?\s+([A-Z][^\n]{1,90}?)\.\s*[–—-]\s+(?=\S)")
 
-_STILI = {"virgolette": _VOCE_VIRGOLETTE, "elenco": _VOCE_ELENCO, "numero_trattino": _VOCE_NUMERO_TRATTINO}
+# Stile «B.2.1⏎(measurable) quantity⏎attribute of…» (GUM, annesso B): numero solo sulla riga, termine sulla riga dopo
+_VOCE_NUMERO_A_CAPO = re.compile(r"(?m)^\s*[A-Z]?\.?\d+(?:\.\d+)+\s*\n\s*([a-z(][^\n]{1,90}?)\s*\n(?=\s*\S)")
+# Stile «III-A1.1. Weight(s) and (or) Measure(s).⏎The term “…” means…» (NIST Handbook 130)
+_VOCE_CODICE_PUNTO = re.compile(r"(?m)^\s*[IVX]+-[A-Z]\d*\.\d+(?:\.\d+)*\.\s+([A-Z][^\n]{1,90}?)\.?\s*\n(?=\s*\S)")
+
+_STILI = {"virgolette": _VOCE_VIRGOLETTE, "elenco": _VOCE_ELENCO, "numero_trattino": _VOCE_NUMERO_TRATTINO,
+          "numero_a_capo": _VOCE_NUMERO_A_CAPO, "codice_punto": _VOCE_CODICE_PUNTO}
 
 
 def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:

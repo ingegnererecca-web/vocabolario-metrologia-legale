@@ -86,3 +86,22 @@ def test_virgolette_doppie_singole_sudafrica():
     t = "1. Definitions\n‘‘correct’’, in relation to any measuring instrument, means compliance with any prescribed accuracy requirements;\n‘‘item’’means an individual article or unit;\n2. Application\n"
     voci = definizioni_generiche(t, {"stile": "virgolette"})
     assert [v["termine"] for v in voci] == ["correct", "item"]
+
+
+def test_virgolette_su_righe_separate_regno_unito():
+    t = "94 Interpretation\n(1) In this Act—\n“\ncapacity measurement\n” means measurement in terms of a unit;\n“\ncheck-weighed\n”, in relation to any vehicle, means weighed with its load;\n95 Crown\n"
+    voci = definizioni_generiche(t, {"stile": "virgolette"})
+    assert [v["termine"] for v in voci] == ["capacity measurement", "check-weighed"]
+    assert voci[0]["testo_verbatim"].startswith("“ capacity measurement ” means")
+
+
+def test_numero_a_capo_gum():
+    t = "B.2 Definitions\nB.2.1\n(measurable) quantity\nattribute of a phenomenon, body or substance\nNOTE 1 x\nB.2.2\nvalue (of a quantity)\nmagnitude of a particular quantity\n"
+    voci = definizioni_generiche(t, {"stile": "numero_a_capo", "sezione_intera": True})
+    assert [v["termine"] for v in voci] == ["(measurable) quantity", "value (of a quantity)"]
+
+
+def test_codice_punto_nist_hb130():
+    t = "Section III-A1. Definitions\nWhen used in this Act:\nIII-A1.1. Weight(s) and (or) Measure(s).\nThe term “weight(s) and (or) measure(s)” means all weights and measures of every kind.\nIII-A1.2. Weight.\nThe term “weight” means net weight.\nSection III-A2. Systems of Weights and Measures\nIII-A2.1. Something.\nThe system shall be.\n"
+    voci = definizioni_generiche(t, {"stile": "codice_punto"})
+    assert [v["termine"] for v in voci] == ["Weight(s) and (or) Measure(s)", "Weight"]

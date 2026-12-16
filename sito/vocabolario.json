@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-16T22:55:07+00:00",
+  "generato_il": "2026-12-16T23:38:23+00:00",
   "fonti": {
     "ue-2014-32": {
       "id": "ue-2014-32",
@@ -312,11 +312,13 @@
         "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32015L0013"
       ],
       "formato": "html",
-      "estrattore": null,
+      "estrattore": "atto_ue_definizioni",
       "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
       "in_vigore": true,
       "url_verificato": false,
-      "nota": "Direttiva delegata che modifica l'allegato III della MID (campo di portata dei contatori dell'acqua): non contiene definizioni; si registra per completezza."
+      "nota": "Direttiva delegata che modifica l'allegato III della MID (campo di portata dei contatori dell'acqua): non contiene definizioni; si registra per completezza.",
+      "minimo_byte": 8000,
+      "controllo_contenuto": "strumenti per pesare"
     },
     "ch-ostrm-941-210": {
       "id": "ch-ostrm-941-210",
@@ -326,18 +328,15 @@
       "categoria": "estero",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": "https://www.lexfind.ch/tolv/167548/it",
-      "url_alternativi": [
-        "https://res.cloudinary.com/adminch/image/private/s--419VDTYN--/v1719842682/Bundespublikationen/941-210-1i.pdf",
-        "https://www.fedlex.admin.ch/eli/cc/2006/245/it"
-      ],
+      "url": "https://www.fedlex.admin.ch/eli/cc/2006/245/it",
+      "url_alternativi": [],
       "formato": "html",
-      "estrattore": "definizioni_generiche",
-      "controllo_contenuto": "strumenti di misurazione",
+      "estrattore": null,
+      "controllo_contenuto": "941.210",
       "diritti": "libero: atto ufficiale svizzero",
       "in_vigore": true,
       "url_verificato": false,
-      "nota": "Fedlex costruisce la pagina nel navigatore: si legge la copia di lexfind.ch (banca dati delle leggi svizzere) e, in ripiego, il PDF delle Pubblicazioni federali.",
+      "nota": "Fedlex costruisce la pagina nel navigatore e non si è ancora trovata una copia statica dell'OStrM 941.210 (lexfind 167548 e il PDF 941-210-1i erano altre ordinanze). Fonte registrata, testo da recuperare.",
       "stile": "elenco",
       "sezione": "Art. 4"
     },
@@ -369,11 +368,11 @@
       "categoria": "estero",
       "lingua_originale": "de",
       "testo_ufficiale_italiano": false,
-      "url": "https://www.gesetze-im-internet.de/messeg/__3.html",
+      "url": "https://www.gesetze-im-internet.de/messeg/MessEG.pdf",
       "url_alternativi": [
-        "https://www.gesetze-im-internet.de/messeg/MessEG.pdf"
+        "https://www.gesetze-im-internet.de/messeg/__3.html"
       ],
-      "formato": "html",
+      "formato": "pdf",
       "estrattore": "definizioni_generiche",
       "controllo_contenuto": "Begriffsbestimmungen",
       "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
@@ -490,11 +489,13 @@
       "lingua_originale": "en",
       "url": "https://laws-lois.justice.gc.ca/eng/acts/W-6/section-2.html",
       "url_alternativi": [
+        "https://laws-lois.justice.gc.ca/PDF/W-6.pdf",
         "https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html"
       ],
       "stile": "virgolette",
       "sezione": "section 2",
-      "controllo_contenuto": "measuring machine"
+      "controllo_contenuto": "measuring machine",
+      "nota": "Il sito canadese ha risposto 403 al programma il 16/12/2026; si provano il PDF ufficiale e il testo completo."
     },
     "au-nma-1960": {
       "categoria": "estero",
@@ -532,7 +533,9 @@
       "lingua_originale": "en",
       "url": "https://www.indiacode.nic.in/bitstream/123456789/6927/1/legal_metrology_act_2009.pdf",
       "url_alternativi": [
-        "https://www.indiacode.nic.in/bitstream/123456789/2102/1/2009l.pdf"
+        "https://www.indiacode.nic.in/bitstream/123456789/2102/1/2009l.pdf",
+        "https://faolex.fao.org/docs/pdf/IND219897.pdf",
+        "https://prsindia.org/files/bills_acts/acts_parliament/2009/the-legal-metrology-act,-2009.pdf"
       ],
       "stile": "virgolette",
       "sezione": "section 2",
@@ -551,9 +554,9 @@
       "titolo": "Legal Metrology Act, 2014 (Act No. 9 of 2014), section 1 (Definitions)",
       "edizione": "Government Gazette n. 37661 del 19 maggio 2014",
       "lingua_originale": "en",
-      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/37661gon385.pdf",
+      "url": "https://www.parliament.gov.za/storage/app/media/Acts/2014/Act_9_of_2014_Legal_Metrology_Act.pdf",
       "url_alternativi": [
-        "https://www.parliament.gov.za/storage/app/media/Acts/2014/Act_9_of_2014_Legal_Metrology_Act.pdf"
+        "https://www.gov.za/sites/default/files/gcis_document/201409/37661gon385.pdf"
       ],
       "stile": "virgolette",
       "sezione": "section 1",
@@ -574,15 +577,14 @@
       "lingua_originale": "en",
       "url": "https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.130-2027.pdf",
       "url_alternativi": [],
-      "stile": "numero_trattino",
-      "sezione_intera": true,
+      "stile": "codice_punto",
       "sezione": "Definitions",
       "controllo_contenuto": "Uniform Weights and Measures Law"
     },
     "de-messev": {
       "categoria": "estero",
       "testo_ufficiale_italiano": false,
-      "formato": "html",
+      "formato": "pdf",
       "estrattore": "definizioni_generiche",
       "in_vigore": true,
       "url_verificato": false,
@@ -592,13 +594,10 @@
       "titolo": "Mess- und Eichverordnung (MessEV), Begriffsbestimmungen",
       "edizione": "testo vigente su gesetze-im-internet.de",
       "lingua_originale": "de",
-      "url": "https://www.gesetze-im-internet.de/messev/__3.html",
-      "url_alternativi": [
-        "https://www.gesetze-im-internet.de/messev/__6.html",
-        "https://www.gesetze-im-internet.de/messev/MessEV.pdf"
-      ],
+      "url": "https://www.gesetze-im-internet.de/messev/MessEV.pdf",
+      "url_alternativi": [],
       "stile": "elenco",
-      "sezione": "MessEV",
+      "sezione": "§ 6",
       "controllo_contenuto": "Begriffsbestimmungen"
     },
     "nl-metrologiewet": {
@@ -612,16 +611,17 @@
       "id": "nl-metrologiewet",
       "ente": "Paesi Bassi (Parlamento) - testo ufficiale in olandese",
       "titolo": "Metrologiewet (BWBR0019517), artikel 1 (begripsbepalingen)",
-      "edizione": "testo vigente su wetten.overheid.nl",
+      "edizione": "testo vigente dal 19 aprile 2023 (XML ufficiale del repository BWB)",
       "lingua_originale": "nl",
-      "url": "https://wetten.overheid.nl/BWBR0019517/",
+      "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0019517/BWBR0019517_2023-04-19_0.xml",
       "url_alternativi": [
-        "https://wetten.overheid.nl/jci1.3:c:BWBR0019517&z=2024-01-01&g=2024-01-01",
-        "https://wetten-overheid.nl/wet/BWBR0019517/artikel/1"
+        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0019517/",
+        "https://wetten.overheid.nl/BWBR0019517/"
       ],
       "stile": "elenco",
       "sezione": "artikel 1",
-      "controllo_contenuto": "Metrologiewet"
+      "controllo_contenuto": "Metrologiewet",
+      "nota": "wetten.overheid.nl ha un controllo di sicurezza che ferma i programmi: si legge l'XML ufficiale dello stesso testo nel repository delle pubblicazioni ufficiali."
     },
     "es-rd-244-2016": {
       "categoria": "estero",
@@ -683,7 +683,8 @@
       ],
       "stile": "elenco",
       "sezione": "Décret 2001-387",
-      "controllo_contenuto": "instruments de mesure"
+      "controllo_contenuto": "instruments de mesure",
+      "nota": "Il sito del Ministero ha risposto 403 al programma il 16/12/2026 (e l'arrêté non era un PDF): fonti registrate, testo da recuperare."
     },
     "fr-arrete-2001-12-31": {
       "categoria": "estero",
@@ -710,7 +711,7 @@
       "categoria": "oiml",
       "testo_ufficiale_italiano": false,
       "formato": "pdf",
-      "estrattore": "terminologia_oiml",
+      "estrattore": null,
       "in_vigore": true,
       "url_verificato": false,
       "diritti": "OIML: documento pubblicato liberamente sul sito OIML; testo riportato come citazione con fonte",
@@ -723,7 +724,8 @@
       "url_alternativi": [
         "https://www.oiml.org/en/files/pdf_d/d001-e12.pdf"
       ],
-      "controllo_contenuto": "metrology"
+      "controllo_contenuto": "metrology",
+      "nota": "Documento di indirizzo senza elenco di definizioni (rimanda a VIM e VIML, art. 2 della legge modello): si archivia e si cita."
     },
     "oiml-d31": {
       "categoria": "oiml",
@@ -767,7 +769,7 @@
       "categoria": "jcgm",
       "testo_ufficiale_italiano": false,
       "formato": "pdf",
-      "estrattore": "vocabolario_numerato",
+      "estrattore": "definizioni_generiche",
       "in_vigore": true,
       "url_verificato": false,
       "diritti": "JCGM/BIPM: documento liberamente scaricabile; testo riportato come citazione con fonte",
@@ -781,7 +783,14 @@
         "https://www.bipm.org/documents/d/guest/jcgm100_2008-txt",
         "https://www.bipm.org/en/doi/10.59161/jcgm100-2008e"
       ],
-      "controllo_contenuto": "uncertainty"
+      "controllo_contenuto": "uncertainty",
+      "stile": "numero_a_capo",
+      "sezione_intera": true,
+      "sezione": "Annex B",
+      "ritaglio": {
+        "da": "(?m)^B\\.2\\s+Definitions",
+        "a": "(?m)^\\s*Annex C\\b"
+      }
     },
     "ue-2004-22": {
       "categoria": "ue",
@@ -817,7 +826,8 @@
       "url": "https://publications.europa.eu/resource/celex/32009L0023",
       "url_alternativi": [
         "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32009L0023"
-      ]
+      ],
+      "nota": "Le definizioni stanno nell'articolo 2 senza titolo ('s'intende per:'): lette dal ripiego di atto_ue_definizioni."
     },
     "ue-1975-107": {
       "categoria": "ue",
@@ -835,7 +845,9 @@
       "url": "https://publications.europa.eu/resource/celex/31975L0107",
       "url_alternativi": [
         "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:31975L0107"
-      ]
+      ],
+      "minimo_byte": 8000,
+      "controllo_contenuto": "recipienti-misura"
     },
     "ue-1980-181": {
       "categoria": "ue",
@@ -873,6 +885,105 @@
         "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-02-02;22!vig="
       ],
       "controllo_contenuto": "Definizioni"
+    },
+    "ch-oiq-941-204": {
+      "id": "ch-oiq-941-204",
+      "ente": "Confederazione Svizzera (Consiglio federale / DFGP) - testo ufficiale in italiano",
+      "titolo": "Ordinanza sulle indicazioni di quantità nella vendita di merce sfusa e sugli imballaggi preconfezionati (OIQ), RS 941.204, art. 2 Definizioni",
+      "edizione": "testo vigente (copia lexfind.ch della Raccolta sistematica)",
+      "categoria": "estero",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://www.lexfind.ch/tolv/252036/it",
+      "url_alternativi": [
+        "https://www.lexfind.ch/tolv/194521/it",
+        "https://www.fedlex.admin.ch/eli/cc/2012/593/it"
+      ],
+      "formato": "html",
+      "estrattore": "definizioni_generiche",
+      "stile": "elenco",
+      "sezione": "Art. 2",
+      "controllo_contenuto": "indicazioni di quantità",
+      "diritti": "libero: atto ufficiale svizzero",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    "ch-otal-941-210-2": {
+      "id": "ch-otal-941-210-2",
+      "ente": "Confederazione Svizzera (Consiglio federale / DFGP) - testo ufficiale in italiano",
+      "titolo": "Ordinanza sulla determinazione del tenore alcolico (OTAl), RS 941.210.2, art. 3 Definizioni",
+      "edizione": "testo vigente (copia lexfind.ch della Raccolta sistematica)",
+      "categoria": "estero",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://www.lexfind.ch/tolv/165931/it",
+      "url_alternativi": [],
+      "formato": "html",
+      "estrattore": "definizioni_generiche",
+      "stile": "elenco",
+      "sezione": "Art. 3",
+      "controllo_contenuto": "tenore alcolico",
+      "diritti": "libero: atto ufficiale svizzero",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    "ch-velocita-941-261": {
+      "id": "ch-velocita-941-261",
+      "ente": "Confederazione Svizzera (Consiglio federale / DFGP) - testo ufficiale in italiano",
+      "titolo": "Ordinanza del DFGP sugli strumenti di misurazione della velocità, RS 941.261, art. 3 Definizioni",
+      "edizione": "testo vigente (copia lexfind.ch della Raccolta sistematica)",
+      "categoria": "estero",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://www.lexfind.ch/tolv/141866/it",
+      "url_alternativi": [],
+      "formato": "html",
+      "estrattore": "definizioni_generiche",
+      "stile": "elenco",
+      "sezione": "Art. 3",
+      "controllo_contenuto": "velocità",
+      "diritti": "libero: atto ufficiale svizzero",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    "ch-fonometri-941-210-1": {
+      "id": "ch-fonometri-941-210-1",
+      "ente": "Confederazione Svizzera (Consiglio federale / DFGP) - testo ufficiale in italiano",
+      "titolo": "Ordinanza del DFGP concernente gli strumenti di misurazione del livello sonoro, RS 941.210.1, art. 3 Definizione",
+      "edizione": "stato 1° gennaio 2022 (PDF delle Pubblicazioni federali)",
+      "categoria": "estero",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://res.cloudinary.com/adminch/image/private/s--419VDTYN--/v1719842682/Bundespublikationen/941-210-1i.pdf",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "estrattore": "definizioni_generiche",
+      "stile": "elenco",
+      "sezione": "Art. 3",
+      "controllo_contenuto": "livello sonoro",
+      "diritti": "libero: atto ufficiale svizzero",
+      "in_vigore": true,
+      "url_verificato": false
+    },
+    "ch-radiazioni-941-210-5": {
+      "id": "ch-radiazioni-941-210-5",
+      "ente": "Confederazione Svizzera (Consiglio federale / DFGP) - testo ufficiale in italiano",
+      "titolo": "Ordinanza del DFGP sugli strumenti di misurazione delle radiazioni ionizzanti, RS 941.210.5",
+      "edizione": "testo vigente (copia lexfind.ch della Raccolta sistematica)",
+      "categoria": "estero",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://www.lexfind.ch/tolv/167548/it",
+      "url_alternativi": [],
+      "formato": "html",
+      "estrattore": null,
+      "stile": "elenco",
+      "sezione": "allegato 1",
+      "controllo_contenuto": "radiazioni ionizzanti",
+      "diritti": "libero: atto ufficiale svizzero",
+      "in_vigore": true,
+      "url_verificato": false,
+      "nota": "Le definizioni sono nell'allegato 1 (formato da studiare); per ora si archivia e si cita."
     }
   },
   "schede": [
