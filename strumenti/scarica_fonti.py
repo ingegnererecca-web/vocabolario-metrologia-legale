@@ -199,6 +199,54 @@ def scarica(fonte: dict) -> dict:
     return esito
 
 
+def parti_oiml(contenuto: bytes, testo: str, fonte: dict) -> list[dict]:
+    """Molte pubblicazioni OIML in più parti hanno un PDF "copertina" di una pagina che
+    rimanda ai file delle parti (es. R 76-1:2006, R 76-2:2007). Qui si ricavano le parti:
+    1) dai collegamenti presenti nel PDF; 2) dai codici "R 76-1:2006" scritti nel testo,
+    tradotti nel nome del file secondo lo schema dell'OIML (r076-1-e06.pdf).
+    Le parti diventano fonti a sé, scaricate e lette come tutte le altre.
+    """
+    if fonte.get("categoria") != "oiml" or len(testo) > 3000 or fonte.get("parte_di"):
+        return []
+    import pdfplumber
+    indirizzi: list[str] = []
+    try:
+        with pdfplumber.open(io.BytesIO(contenuto)) as pdf:
+            for pagina in pdf.pages:
+                for h in (pagina.hyperlinks or []):
+                    u = h.get("uri") or ""
+                    if u.lower().endswith(".pdf") and u not in indirizzi:
+                        indirizzi.append(u)
+    except Exception:
+        pass
+    base = fonte["url"].rsplit("/", 1)[0]
+    m_num = re.search(r"/([rdg])(\d{3})", fonte["url"])
+    if m_num:
+        lettera, num = m_num.group(1), m_num.group(2)
+        for m in re.finditer(r"\b[RDG]\s*" + str(int(num)) + r"((?:-\d+(?:/-?\d+)*))\s*:\s*(\d{4})", testo):
+            parti = m.group(1).replace("/-", "-").replace("/", "-").strip("-").replace("--", "-")
+            anno = m.group(2)[2:]
+            for u in (f"{base}/{lettera}{num}-{parti}-e{anno}.pdf", f"{base}/{lettera}{num}-{parti}-ef{anno}.pdf"):
+                if u not in indirizzi:
+                    indirizzi.append(u)
+    nuove = []
+    for u in indirizzi:
+        nome = u.rsplit("/", 1)[-1]
+        m = re.search(r"^([rdg]\d{3})-((?:\d+-)*\d+)-(e|ef)(\d{2})\.pdf$", nome)
+        if not m:
+            continue
+        idp = f"oiml-{m.group(1)}-{m.group(2)}"
+        if any(n["id"] == idp for n in nuove):
+            continue
+        bilingue = m.group(3) == "ef"
+        nuove.append({**{k: v for k, v in fonte.items() if k not in ("url_alternativi", "scoperta_da")},
+                      "id": idp, "titolo": f"{fonte['titolo']} - parte {m.group(2).replace('-', '/')} (file {nome})",
+                      "url": u, "url_alternativi": [u.replace("-e", "-ef") if not bilingue else u.replace("-ef", "-e")],
+                      "colonne": 2 if bilingue else 1, "lingue_colonne": ["en", "fr"] if bilingue else None,
+                      "parte_di": fonte["id"], "scoperta_il": adesso(), "scoperta_da": "copertina " + fonte["url"]})
+    return nuove
+
+
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--solo", help="scarica solo questa fonte")
@@ -206,11 +254,32 @@ def main() -> int:
     CACHE.mkdir(parents=True, exist_ok=True)
     registro = leggi_json(REGISTRO_SCARICAMENTI, {})
     fonti = carica_fonti()
+    scoperte_file = CACHE.parent / "fonti_scoperte.json"
+    scoperte = leggi_json(scoperte_file, {"fonti": []})
+    ids_scoperte = {f["id"] for f in scoperte["fonti"]}
     cambiati, falliti = [], []
-    for id_fonte, fonte in fonti.items():
+    coda = list(fonti.items())
+    while coda:
+        id_fonte, fonte = coda.pop(0)
         if a.solo and id_fonte != a.solo:
             continue
         esito = scarica(fonte)
+        if esito.get("ok"):
+            try:
+                nuove = parti_oiml(file_cache(id_fonte, "pdf").read_bytes() if file_cache(id_fonte, "pdf").exists() else b"",
+                                   file_testo(id_fonte).read_text(encoding="utf-8"), fonte)
+            except Exception as e:
+                nuove = []
+                print(f"--   {id_fonte}: ricerca delle parti non riuscita ({e})")
+            for n in nuove:
+                if n["id"] in fonti or n["id"] in ids_scoperte:
+                    continue
+                fonti[n["id"]] = n
+                scoperte["fonti"].append(n); ids_scoperte.add(n["id"])
+                coda.append((n["id"], n))
+                print(f"+    {id_fonte}: trovata la parte {n['id']} -> {n['url']}")
+            if nuove:
+                esito["parti"] = [n["id"] for n in nuove]
         precedente = registro.get(id_fonte, {})
         if esito.get("ok") and precedente.get("sha256") and precedente["sha256"] != esito["sha256"]:
             esito["cambiato_dal"] = precedente.get("quando")
@@ -220,6 +289,8 @@ def main() -> int:
         registro[id_fonte] = esito
         print(("OK   " if esito.get("ok") else "ERR  ") + id_fonte, esito.get("errore", esito.get("sha256", "")))
     scrivi_json(REGISTRO_SCARICAMENTI, registro)
+    scoperte["aggiornato_il"] = adesso()
+    scrivi_json(scoperte_file, scoperte)
     if cambiati:
         print("\nATTENZIONE, documenti cambiati dall'ultimo scaricamento:", ", ".join(cambiati))
     if falliti:
