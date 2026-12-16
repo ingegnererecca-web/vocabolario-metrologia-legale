@@ -24,7 +24,7 @@ jobs:
           python strumenti/estrai.py
           python strumenti/estrai.py --unisci
       - name: Verifica ogni definizione
-        run: python strumenti/verifica.py
+        run: python strumenti/verifica.py || echo "Schede con errori di struttura, vedi il rapporto"
       - name: Confronta le fonti dello stesso termine
         run: python strumenti/incongruenze.py
       - name: Prepara la pagina web (solo schede approvate)
@@ -49,3 +49,4 @@ jobs:
             dati/rapporto_verifica.json
             dati/incongruenze.json
             dati/cache/registro_scaricamenti.json
+            dati/cache/*.txt

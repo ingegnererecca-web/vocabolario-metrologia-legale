@@ -1,6 +1,14 @@
 {
   "_nota": "Registro delle fonti. Ogni indirizzo resta 'da verificare' finché strumenti/scarica_fonti.py non lo scarica davvero e ne scrive l'impronta SHA-256 in dati/cache/registro_scaricamenti.json.",
-  "ordine_precedenza": ["legge_it", "ue", "oiml", "jcgm", "norma_tecnica", "guida", "estero"],
+  "ordine_precedenza": [
+    "legge_it",
+    "ue",
+    "oiml",
+    "jcgm",
+    "norma_tecnica",
+    "guida",
+    "estero"
+  ],
   "fonti": [
     {
       "id": "ue-2014-32",
@@ -10,12 +18,15 @@
       "categoria": "ue",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32014L0032",
+      "url": "https://publications.europa.eu/resource/celex/32014L0032",
       "formato": "html",
       "estrattore": "atto_ue_definizioni",
       "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32014L0032"
+      ]
     },
     {
       "id": "ue-2014-31",
@@ -25,12 +36,15 @@
       "categoria": "ue",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32014L0031",
+      "url": "https://publications.europa.eu/resource/celex/32014L0031",
       "formato": "html",
       "estrattore": "atto_ue_definizioni",
       "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32014L0031"
+      ]
     },
     {
       "id": "oiml-v1-2022",
@@ -50,17 +64,20 @@
     {
       "id": "jcgm-200-2012",
       "ente": "BIPM - JCGM (Comitato congiunto per le guide in metrologia)",
-      "titolo": "JCGM 200 - International vocabulary of metrology, basic and general concepts and associated terms (VIM)",
-      "edizione": "3a edizione, 2012 (verificare se esiste edizione più recente)",
+      "titolo": "JCGM 200:2012 - International vocabulary of metrology (VIM), 3a edizione (edizione OIML V 2-200:2012, testo identico)",
+      "edizione": "3a edizione 2012 (OIML V 2-200 e12)",
       "categoria": "jcgm",
       "lingua_originale": "en",
       "testo_ufficiale_italiano": false,
-      "url": null,
+      "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
       "formato": "pdf",
       "estrattore": "vocabolario_numerato",
       "diritti": "da chiarire: leggere l'avviso di copyright JCGM nel documento",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "url_alternativi": [
+        "https://www.bipm.org/en/doi/10.59161/jcgm200-2012"
+      ]
     },
     {
       "id": "it-dlgs-84-2016",
@@ -81,16 +98,19 @@
       "id": "it-dm-93-2017",
       "ente": "Ministero dello Sviluppo Economico (oggi Ministero delle Imprese e del Made in Italy)",
       "titolo": "Decreto 21 aprile 2017, n. 93 - Regolamento sui controlli degli strumenti di misura in servizio (verificazione periodica)",
-      "edizione": "testo vigente",
+      "edizione": "GU n. 141 del 20.6.2017, testo consolidato Normattiva",
       "categoria": "legge_it",
       "lingua_originale": "it",
       "testo_ufficiale_italiano": true,
-      "url": null,
+      "url": "https://www.normattiva.it/eli/id/2017/06/20/17G00102/CONSOLIDATED",
       "formato": "html",
       "estrattore": "atto_it_definizioni",
       "diritti": "libero: atto ufficiale (art. 5 legge 633/1941)",
       "in_vigore": true,
-      "url_verificato": false
+      "url_verificato": false,
+      "url_alternativi": [
+        "https://www.gazzettaufficiale.it/eli/gu/2017/06/20/141/sg/pdf"
+      ]
     }
   ]
 }

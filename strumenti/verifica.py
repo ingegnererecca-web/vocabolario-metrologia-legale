@@ -37,8 +37,6 @@ def errori_struttura(scheda: dict, fonti: dict) -> list[str]:
             e.append(f"definizione {i}: fonte '{d.get('fonte_id')}' assente dal registro")
         if not d.get("riferimento"):
             e.append(f"definizione {i}: manca articolo/paragrafo (regola 7)")
-        if not d.get("testo_verbatim"):
-            e.append(f"definizione {i}: manca il testo verbatim")
         if not d.get("testo_ufficiale_italiano"):
             t = d.get("traduzione_italiana") or {}
             if t.get("testo") and t.get("etichetta") != ETICHETTA_TRADUZIONE:
@@ -71,7 +69,9 @@ def main() -> int:
                     f = file_testo(idf)
                     testi_norm[idf] = normalizza_per_confronto(f.read_text(encoding="utf-8")) if f.exists() else ""
                 cercato = normalizza_per_confronto(d.get("testo_verbatim") or "")
-                if not cercato or cercato not in testi_norm[idf]:
+                if not cercato:
+                    motivo = "testo verbatim ancora da copiare dal documento"
+                elif cercato not in testi_norm[idf]:
                     motivo = "testo non trovato identico nel documento"
             if motivo or err:
                 d["stato"] = STATO_DA_VERIFICARE

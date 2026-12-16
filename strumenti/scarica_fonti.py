@@ -20,7 +20,12 @@ from bs4 import BeautifulSoup
 from comune import (CACHE, REGISTRO_SCARICAMENTI, adesso, carica_fonti, file_cache,
                     file_testo, impronta, leggi_json, scrivi_json)
 
-INTESTAZIONI = {"User-Agent": "VocabolarioMetrologiaLegale/1.0 (ricerca; verifica fonti)"}
+INTESTAZIONI = {
+    "User-Agent": "VocabolarioMetrologiaLegale/1.0 (programma di verifica delle fonti; https://github.com/ingegnererecca-web/vocabolario-metrologia-legale)",
+    "Accept": "text/html;q=0.9,application/xhtml+xml;q=0.9,application/pdf;q=0.8,*/*;q=0.5",
+    "Accept-Language": "it, en;q=0.5",
+}
+MINIMO_BYTE = 20000  # sotto questa misura non è il documento, ma una pagina di errore o di attesa
 
 
 def testo_da_pdf(contenuto: bytes) -> str:
@@ -39,21 +44,40 @@ def testo_da_html(contenuto: bytes) -> str:
     return zuppa.get_text("\n")
 
 
+def _prova(url: str) -> tuple[requests.Response | None, str | None]:
+    try:
+        r = requests.get(url, headers=INTESTAZIONI, timeout=90, allow_redirects=True)
+    except requests.RequestException as e:
+        return None, f"rete: {e}"
+    if r.status_code != 200:
+        return r, f"risposta HTTP {r.status_code}"
+    if len(r.content) < MINIMO_BYTE:
+        return r, f"risposta troppo corta ({len(r.content)} byte): pagina di attesa o di errore"
+    return r, None
+
+
 def scarica(fonte: dict) -> dict:
+    """Prova l'indirizzo principale e poi quelli alternativi; si ferma al primo documento valido."""
     esito = {"id": fonte["id"], "url": fonte.get("url"), "quando": adesso()}
-    if not fonte.get("url"):
+    indirizzi = [u for u in [fonte.get("url"), *fonte.get("url_alternativi", [])] if u]
+    if not indirizzi:
         esito.update(ok=False, errore="indirizzo mancante nel registro")
         return esito
-    try:
-        r = requests.get(fonte["url"], headers=INTESTAZIONI, timeout=60)
-    except requests.RequestException as e:
-        esito.update(ok=False, errore=f"rete: {e}")
+    r, errore, tentativi = None, None, []
+    for url in indirizzi:
+        r, errore = _prova(url)
+        tentativi.append(f"{url} -> {errore or 'ok'}")
+        if not errore:
+            esito["url_usato"] = url
+            break
+    esito["tentativi"] = tentativi
+    if errore or r is None:
+        esito.update(ok=False, errore=errore, http=getattr(r, "status_code", None))
         return esito
     esito["http"] = r.status_code
-    if r.status_code != 200 or not r.content:
-        esito.update(ok=False, errore=f"risposta HTTP {r.status_code}")
-        return esito
     formato = fonte.get("formato", "html")
+    if "pdf" in r.headers.get("Content-Type", "") or r.content[:5] == b"%PDF-":
+        formato = "pdf"
     contenuto = r.content
     file_cache(fonte["id"], formato).write_bytes(contenuto)
     testo = testo_da_pdf(contenuto) if formato == "pdf" else testo_da_html(contenuto)
