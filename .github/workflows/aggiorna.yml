@@ -31,7 +31,7 @@ jobs:
         run: python strumenti/costruisci_sito.py --solo-approvate
       - name: Prove automatiche
         run: python -m pytest -q test
-      - name: Salva i risultati sul ramo "aggiornamento-automatico" (regola 18: una persona approva prima di unire)
+      - name: "Salva i risultati sul ramo aggiornamento-automatico (regola 18, una persona approva prima di unire)"
         run: |
           git config user.name "vocabolario-bot"
           git config user.email "vocabolario-bot@users.noreply.github.com"
