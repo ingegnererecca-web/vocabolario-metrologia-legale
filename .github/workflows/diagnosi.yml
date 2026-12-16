@@ -11,6 +11,10 @@ on:
         description: "indirizzo di una pagina di cui elencare i collegamenti (facoltativo)"
         required: false
         default: ""
+      post:
+        description: "dati da inviare con POST alla pagina (es. p_type=2&p_status=1), facoltativo"
+        required: false
+        default: ""
       cerca:
         description: "espressione da cercare nel testo scaricato (facoltativa)"
         required: false
@@ -28,6 +32,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - name: Prendi l'elenco delle fonti scoperte dall'ultimo giro
+        run: |
+          git fetch origin aggiornamento-automatico --depth 1 || true
+          git checkout origin/aggiornamento-automatico -- dati/fonti_scoperte.json || echo "nessun elenco di fonti scoperte"
       - name: Collegamenti di una pagina
         if: ${{ github.event.inputs.url != '' }}
         run: |
@@ -36,7 +44,11 @@ jobs:
           import requests, re
           from bs4 import BeautifulSoup
           u = "${{ github.event.inputs.url }}"
-          r = requests.get(u, headers={"User-Agent": "VocabolarioMetrologiaLegale/1.0"}, timeout=60)
+          dati = "${{ github.event.inputs.post }}"
+          if dati:
+              r = requests.post(u, data=dict(p.split("=", 1) for p in dati.split("&")), headers={"User-Agent": "VocabolarioMetrologiaLegale/1.0"}, timeout=60)
+          else:
+              r = requests.get(u, headers={"User-Agent": "VocabolarioMetrologiaLegale/1.0"}, timeout=60)
           print("HTTP", r.status_code, r.headers.get("Content-Type"), len(r.content))
           z = BeautifulSoup(r.content, "html.parser")
           for a in z.find_all("a", href=True)[:400]:
