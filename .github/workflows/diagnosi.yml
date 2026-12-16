@@ -45,6 +45,23 @@ jobs:
           from bs4 import BeautifulSoup
           u = "${{ github.event.inputs.url }}"
           dati = "${{ github.event.inputs.post }}"
+          if u.lower().endswith(".pdf"):
+              import sys, re as _re
+              sys.path.insert(0, "strumenti")
+              from scarica_fonti import testo_da_pdf
+              r = requests.get(u, headers={"User-Agent": "VocabolarioMetrologiaLegale/1.0"}, timeout=120)
+              print("HTTP", r.status_code, r.headers.get("Content-Type"), len(r.content))
+              testo = testo_da_pdf(r.content, {"colonne": 1})
+              print("=====TESTO PDF (primi 8000 caratteri)=====")
+              print(testo[:8000])
+              cerca = r"""${{ github.event.inputs.cerca }}"""
+              if cerca:
+                  print("=====RIGHE CHE CORRISPONDONO=====")
+                  righe = testo.splitlines()
+                  for i, riga in enumerate(righe):
+                      if _re.search(cerca, riga):
+                          print(f"{i}: " + " | ".join(righe[i:i+4])[:400])
+              raise SystemExit(0)
           if dati:
               r = requests.post(u, data=dict(p.split("=", 1) for p in dati.split("&")), headers={"User-Agent": "VocabolarioMetrologiaLegale/1.0"}, timeout=60)
           else:
