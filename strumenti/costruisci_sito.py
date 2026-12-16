@@ -17,7 +17,18 @@ from comune import DATI, FONTI_FILE, SITO, TERMINI, adesso, carica_fonti, leggi_
 
 
 def testo_pubblicabile(fonte: dict) -> bool:
-    return str(fonte.get("diritti", "")).lower().startswith(("libero", "permesso"))
+    """Si pubblica il testo salvo divieto espresso. Per le fonti non libere (OIML, JCGM, WELMEC) la
+    definizione è una breve citazione a scopo di documentazione e studio, con la fonte indicata
+    (art. 70 della legge 22 aprile 1941, n. 633): la pagina lo dice accanto al testo."""
+    return not str(fonte.get("diritti", "")).lower().startswith(("vietato", "riservato", "non pubblicare"))
+
+
+def avviso_citazione(fonte: dict) -> str | None:
+    d = str(fonte.get("diritti", "")).lower()
+    if d.startswith(("libero", "permesso")):
+        return None
+    return (f"Breve citazione a scopo di documentazione e studio, con indicazione della fonte (art. 70 legge 633/1941). "
+            f"Il testo appartiene a {fonte.get('ente', 'l\'ente che lo ha pubblicato')}: per l'uso integrale si consulti il documento originale al collegamento.")
 
 
 def main() -> int:
@@ -38,6 +49,8 @@ def main() -> int:
         for d in s.get("definizioni", []):
             f = fonti.get(d.get("fonte_id"), {})
             d = dict(d)
+            if testo_pubblicabile(f) and avviso_citazione(f):
+                d["citazione"] = avviso_citazione(f)
             if not testo_pubblicabile(f):
                 d["testo_verbatim"] = None
                 d["testo_nascosto_motivo"] = "Testo protetto da diritto d'autore: consultare la fonte al collegamento indicato."
