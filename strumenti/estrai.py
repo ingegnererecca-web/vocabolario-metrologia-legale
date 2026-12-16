@@ -191,7 +191,7 @@ def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
     risultati = []
     for j, v in enumerate(voci):
         numero = v.group(1) or v.group(3)
-        termine = _pulisci(v.group(2) or v.group(4))
+        termine = _pulisci(v.group(2) or v.group(4)).rstrip(",")  # "multi-tariff meter," nelle liste
         if not sembra_un_termine(termine):
             continue  # riga di un requisito ("4.10 A calibration data plate shall be fixed..."), non un termine
         fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(sezione)
