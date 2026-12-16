@@ -23,6 +23,10 @@ def main():
             m = re.search(r"(?m)^\s*" + re.escape(k) + r"\b", t)
             if m:
                 pezzi.append(f"\n### ATTORNO A '{k}' (pos {m.start()})\n{t[max(0, m.start()-300):m.start()+2700]}")
+        for parola in ("terminolog", "terms and definitions", "n. 84", "n. 93"):
+            m = re.search(parola, t, re.I)
+            if m:
+                pezzi.append(f"\n### PRIMA OCCORRENZA DI '{parola}' (pos {m.start()})\n{t[max(0, m.start()-500):m.start()+4500]}")
         (out / f"{idf}.txt").write_text("\n".join(pezzi), encoding="utf-8")
         print("diagnostica", idf)
 

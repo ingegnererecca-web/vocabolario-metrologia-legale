@@ -155,6 +155,7 @@ def scarica(fonte: dict) -> dict:
         return esito
     r, errore, tentativi, testo, formato = None, None, [], "", fonte.get("formato", "html")
     atteso = fonte.get("controllo_contenuto")
+    ripiego = None  # ultimo documento leggibile ma senza il testo atteso: si tiene per la diagnostica
     for url in indirizzi:
         r, errore = _prova(url)
         if not errore:
@@ -165,11 +166,19 @@ def scarica(fonte: dict) -> dict:
                 testo, errore = "", f"documento non leggibile ({type(e).__name__}: {str(e)[:80]})"
             if not errore and atteso and " ".join(atteso.split()) not in " ".join(testo.split()):
                 errore = f"il documento non contiene il testo atteso «{atteso}»"
+                ripiego = (url, r, testo, formato)
         tentativi.append(f"{url} -> {errore or 'ok'}")
         if not errore:
             esito["url_usato"] = url
             break
     esito["tentativi"] = tentativi
+    if errore and ripiego:
+        # Nessun indirizzo ha superato il controllo: si salva comunque l'ultimo documento leggibile,
+        # segnato come "avviso", così la diagnostica può mostrare che cosa è stato letto davvero.
+        # L'estrazione è protetta dal ritaglio dell'atto, che senza l'atto giusto non produce nulla.
+        url, r, testo, formato = ripiego
+        esito.update(url_usato=url, avviso=errore)
+        errore = None
     if errore or r is None:
         esito.update(ok=False, errore=errore, http=getattr(r, "status_code", None))
         return esito
