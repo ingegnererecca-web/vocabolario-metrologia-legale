@@ -87,3 +87,15 @@ def test_welmec_capitoli_di_termini():
     assert [(v["numero"], v["termine"]) for v in voci] == [("2.1", "Prepackage"), ("2.2", "Packing material"), ("3.1", "Nominal quantity of product")]
     assert voci[0]["testo_verbatim"].endswith("without opening the packing material.")
     assert "Bibliography" not in " ".join(v["testo_verbatim"] for v in voci)
+
+
+def test_le_frasi_dei_requisiti_non_sono_termini():
+    from estrai import sembra_un_termine
+    assert sembra_un_termine("Weighing instrument")
+    assert sembra_un_termine("Verification scale interval (e)")
+    assert sembra_un_termine("Maximum permissible error (MPE)")
+    assert not sembra_un_termine("A calibration data plate shall be fixed on each tank near the gauge hatch")
+    assert not sembra_un_termine("A digital indication shall show at least one figure beginning at the extreme right.")
+    assert not sembra_un_termine("A clinical electrical thermometer, as covered by this Recommendation, is a contact")
+    assert not sembra_un_termine("A drawing shall indicate the volume taken up by heaters and/or drainage sumps, for vessels havi")
+    assert not sembra_un_termine("the maximum temperature of")

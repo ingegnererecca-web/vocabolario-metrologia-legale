@@ -173,6 +173,17 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
     return risultati
 
 
+_FRASE = re.compile(r"\b(shall|should|must|may|is|are|be|has|have|was|were|the following|in particular|if the|when the|at least|not subject)\b|[.;:,]$|\b(the|of|a|an|and|or|to|by|for|with|in|on)$", re.I)
+
+
+def sembra_un_termine(termine: str) -> bool:
+    """Un termine è corto (al massimo 70 caratteri e 8 parole) e non è una frase:
+    niente verbi come 'shall'/'is', niente righe spezzate che finiscono con 'the', 'of', una virgola."""
+    if not termine or len(termine) > 70 or len(termine.split()) > 8:
+        return False
+    return not _FRASE.search(termine)
+
+
 def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
     sezione = testo[inizio_sez:fine_sez]
     voce = re.compile(r"(?m)^\s*((?:T|[A-Z]?\d{1,2})(?:\.\d{1,3})+)\.?[ \t]+([A-Za-z(][^\n]{1,120}?)\s*$|^\s*((?:T|[A-Z]?\d{1,2})(?:\.\d{1,3})+)\.?\s*$\n^(?!\[\[)([A-Za-z(][^\n]{1,120}?)\s*$")
@@ -181,6 +192,8 @@ def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
     for j, v in enumerate(voci):
         numero = v.group(1) or v.group(3)
         termine = _pulisci(v.group(2) or v.group(4))
+        if not sembra_un_termine(termine):
+            continue  # riga di un requisito ("4.10 A calibration data plate shall be fixed..."), non un termine
         fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(sezione)
         corpo = sezione[v.end():fine_voce]
         corpo = re.split(r"(?m)^\s*(NOTE|Note|NOTA|EXAMPLE|Example|Examples|ESEMPIO|Esempio|\[OIML|\[JCGM|\[ISO|\[IEC)\b", corpo)[0]
