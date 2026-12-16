@@ -121,8 +121,8 @@
       "colonne": 2,
       "controllo_contenuto": "19 maggio 2016, n. 84",
       "ritaglio": {
-        "da": "DECRETO LEGISLATIVO\\s+19\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*84\\b",
-        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!84\\b)\\d+"
+        "da": "DECRETO LEGISLATIVO\\s+19\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*8\\s*4(?!\\s*\\d)",
+        "a": "(?m)^\\s*(?:(?:DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*|DELIBERA|ORDINANZA|DETERMINA|PROVVEDIMENTO)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!8\\s*4(?!\\s*\\d))\\d(?:\\s*\\d)*|(?:ESTRATTI, SUNTI E COMUNICATI|CIRCOLARI|CONCORSI ED ESAMI|ATTI DEGLI ORGANI COSTITUZIONALI|DECRETI E DELIBERE DI ALTRE AUTORIT)\\b)"
       },
       "nota": "Gli indirizzi della Gazzetta Ufficiale sono candidati (il numero del supplemento non è certo): il programma accetta solo il documento che contiene davvero il decreto.",
       "righe_di_servizio": [
@@ -154,8 +154,8 @@
       "colonne": 2,
       "controllo_contenuto": "21 aprile 2017, n. 93",
       "ritaglio": {
-        "da": "DECRETO\\s+21\\s+aprile\\s+2017\\s*,?\\s*n\\.\\s*93\\b",
-        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*)\\s+\\d{1,2}\\s+\\w+\\s+2017\\s*,?\\s*n\\.\\s*(?!93\\b)\\d+"
+        "da": "DECRETO\\s+21\\s+aprile\\s+2017\\s*,?\\s*n\\.\\s*9\\s*3(?!\\s*\\d)",
+        "a": "(?m)^\\s*(?:(?:DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*|DELIBERA|ORDINANZA|DETERMINA|PROVVEDIMENTO)\\s+\\d{1,2}\\s+\\w+\\s+2017\\s*,?\\s*n\\.\\s*(?!9\\s*3(?!\\s*\\d))\\d(?:\\s*\\d)*|(?:ESTRATTI, SUNTI E COMUNICATI|CIRCOLARI|CONCORSI ED ESAMI|ATTI DEGLI ORGANI COSTITUZIONALI|DECRETI E DELIBERE DI ALTRE AUTORIT)\\b)"
       },
       "righe_di_servizio": [
         "^—\\s*\\d+\\s*—?$",
@@ -183,8 +183,8 @@
       "estrattore": "atto_it_definizioni",
       "controllo_contenuto": "19 maggio 2016, n. 83",
       "ritaglio": {
-        "da": "DECRETO LEGISLATIVO\\s+19\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*83\\b",
-        "a": "(?m)^\\s*(DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!83\\b)\\d+"
+        "da": "DECRETO LEGISLATIVO\\s+19\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*8\\s*3(?!\\s*\\d)",
+        "a": "(?m)^\\s*(?:(?:DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*|DELIBERA|ORDINANZA|DETERMINA|PROVVEDIMENTO)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!8\\s*3(?!\\s*\\d))\\d(?:\\s*\\d)*|(?:ESTRATTI, SUNTI E COMUNICATI|CIRCOLARI|CONCORSI ED ESAMI|ATTI DEGLI ORGANI COSTITUZIONALI|DECRETI E DELIBERE DI ALTRE AUTORIT)\\b)"
       },
       "diritti": "libero: atto ufficiale (art. 5 legge 633/1941)",
       "in_vigore": true,
