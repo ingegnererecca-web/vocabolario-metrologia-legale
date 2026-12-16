@@ -27,15 +27,17 @@ jobs:
         run: python strumenti/verifica.py || echo "Schede con errori di struttura, vedi il rapporto"
       - name: Confronta le fonti dello stesso termine
         run: python strumenti/incongruenze.py
-      - name: Prepara la pagina web (solo schede approvate)
-        run: python strumenti/costruisci_sito.py --solo-approvate
+      - name: Prepara la pagina web (tutte le schede, con lo stato di ciascuna)
+        run: python strumenti/costruisci_sito.py
+      - name: Assaggi dei testi per la messa a punto degli estrattori
+        run: python strumenti/diagnostica.py
       - name: Prove automatiche
         run: python -m pytest -q test
       - name: "Salva i risultati sul ramo aggiornamento-automatico (regola 18, una persona approva prima di unire)"
         run: |
           git config user.name "vocabolario-bot"
           git config user.email "vocabolario-bot@users.noreply.github.com"
-          git add dati/termini dati/candidati dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
+          git add dati/termini dati/candidati dati/diagnostica dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
           if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
           git commit -m "Aggiornamento automatico: fonti, candidati, verifica, incongruenze"
           git push --force origin HEAD:aggiornamento-automatico
