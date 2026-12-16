@@ -142,21 +142,31 @@ def scopri_welmec() -> list[dict]:
                     hd = urljoin(h, a["href"])
                     if hd.lower().endswith(".pdf"):
                         collegamenti.append((hd, _testo_pulito(a.get_text()) or testo))
+        # Sulla pagina il testo del collegamento è "Guide No. 8.1, Version 2020 (English)":
+        # si tiene, per ogni numero di guida, solo l'edizione inglese più recente
+        migliori: dict[str, tuple[int, str, str]] = {}
         for h, testo in collegamenti:
-            if h.lower().endswith(".pdf") and h not in visti and re.search(r"guide|wg|welmec", (testo + h).lower()):
-                visti.add(h)
-                m = re.search(r"(\d{1,2}(?:\.\d{1,2})?)", testo)
-                codice = m.group(1).replace(".", "-") if m else str(len(trovate) + 1)
-                trovate.append({
-                    "id": f"welmec-guida-{codice}",
-                    "ente": "WELMEC - Cooperazione europea in metrologia legale",
-                    "titolo": f"WELMEC Guide {testo}" if testo else f"WELMEC Guide ({h.rsplit('/', 1)[-1]})",
-                    "edizione": "edizione indicata nel documento", "categoria": "guida", "lingua_originale": "en",
-                    "testo_ufficiale_italiano": False, "url": h, "url_alternativi": [], "url_pagina": indice,
-                    "formato": "pdf", "colonne": 1, "estrattore": "terminologia_oiml",
-                    "diritti": "da chiarire: guida WELMEC; breve citazione con fonte", "in_vigore": True,
-                    "url_verificato": False, "scoperta_il": adesso(), "scoperta_da": indice,
-                })
+            if not h.lower().endswith(".pdf") or "/welmec/documents/guides/" not in h:
+                continue
+            m = re.search(r"Guide\s*No\.?\s*(\d{1,2}(?:[.,]\d{1,2})?)\s*,?\s*Version\s*(\d{4})", testo, re.I)
+            if not m:
+                continue
+            if re.search(r"translation|french|german|serbian|spanish|russian|italian|\bFR\b|\bDE\b|\bRS\b|\bES\b", testo, re.I) and "english" not in testo.lower():
+                continue
+            numero, anno = m.group(1).replace(",", "."), int(m.group(2))
+            if numero not in migliori or anno > migliori[numero][0]:
+                migliori[numero] = (anno, h, testo)
+        for numero, (anno, h, testo) in sorted(migliori.items(), key=lambda kv: [int(x) for x in kv[0].split(".")]):
+            trovate.append({
+                "id": f"welmec-guida-{numero.replace('.', '-')}",
+                "ente": "WELMEC - Cooperazione europea in metrologia legale",
+                "titolo": f"WELMEC Guide {numero} ({anno})",
+                "edizione": str(anno), "categoria": "guida", "lingua_originale": "en",
+                "testo_ufficiale_italiano": False, "url": h, "url_alternativi": [], "url_pagina": indice,
+                "formato": "pdf", "colonne": 1, "estrattore": "terminologia_oiml",
+                "diritti": "da chiarire: guida WELMEC; breve citazione con fonte", "in_vigore": True,
+                "url_verificato": False, "scoperta_il": adesso(), "scoperta_da": indice,
+            })
         if trovate:
             print(f"OK   catalogo WELMEC {indice}: {len(trovate)} guide")
             return trovate
