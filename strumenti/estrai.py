@@ -441,22 +441,34 @@ _VOCE_CODICE_PUNTO = re.compile(r"(?m)^\s*[IVX]+-[A-Z]\d*\.\d+(?:\.\d+)*\.\s+([A
 
 _STILI = {"virgolette": _VOCE_VIRGOLETTE, "elenco": _VOCE_ELENCO, "numero_trattino": _VOCE_NUMERO_TRATTINO,
           "numero_a_capo": _VOCE_NUMERO_A_CAPO, "codice_punto": _VOCE_CODICE_PUNTO}
+# Stile «C.3.8 The t-distribution; Student's distribution⏎The t-distribution or Student's distribution is…» (GUM, annesso C.3):
+# numero e titolo sulla stessa riga. Si usa solo se la fonte lo chiede (non nel tentativo automatico, prenderebbe i titoli dei paragrafi).
+_VOCE_NUMERO_TITOLO_IN_RIGA = re.compile(r"(?m)^\s*[A-Z]\.\d+\.\d+\s+([A-Z][^\n]{1,90}?)\s*\n(?=\s*\S)")
+_STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA}
 
 
 def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
     """Lettore generale per leggi e manuali in varie lingue. La fonte può indicare lo stile
     (virgolette, elenco, numero_trattino); se non lo indica si prova ogni stile e si tiene quello che trova più voci.
     Le voci vengono prese dentro le sezioni di definizioni (o in tutto il documento se sezione_intera)."""
-    stili = [fonte["stile"]] if fonte.get("stile") in _STILI else list(_STILI)
+    tutti = {**_STILI, **_STILI_SU_RICHIESTA}
+    richiesti = fonte.get("stile")
+    if isinstance(richiesti, str):
+        richiesti = [richiesti]
+    richiesti = [n for n in (richiesti or []) if n in tutti]
     risultati = []
     for blocco, base in _sezioni_definizioni_generiche(testo, fonte):
         if not blocco.strip():
             continue
         migliori: list = []
-        for nome in stili:
-            voci = list(_STILI[nome].finditer(blocco))
-            if len(voci) > len(migliori):
-                migliori = voci
+        if len(richiesti) > 1:
+            # più stili dichiarati dalla fonte (es. GUM annesso C: C.2 con numero a capo, C.3 con numero e titolo in riga): si sommano
+            migliori = sorted((v for n in richiesti for v in tutti[n].finditer(blocco)), key=lambda v: v.start())
+        else:
+            for nome in (richiesti or list(_STILI)):
+                voci = list(tutti[nome].finditer(blocco))
+                if len(voci) > len(migliori):
+                    migliori = voci
         if len(migliori) < 2 and not fonte.get("sezione_intera"):
             continue  # una voce sola: quasi sempre è l'indice o una citazione, non l'elenco delle definizioni
         for j, v in enumerate(migliori):
