@@ -108,7 +108,7 @@ def atto_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
 # Definizioni negli allegati degli atti UE (es. direttiva 2014/32/UE: Allegato I e allegati MI-001…MI-010):
 # un titolo "DEFINIZIONI", poi coppie "riga breve del termine" + "paragrafo della definizione",
 # fino al prossimo titolo in maiuscolo (es. "REQUISITI SPECIFICI").
-_ALLEGATO_UE = re.compile(r"(?m)^[ \t]*ALLEGATO[ \t]+([IVXLC]+|\d+)[ \t]*$")
+_ALLEGATO_UE = re.compile(r"(?m)^[ \t]*ALLEGATO[ \t]+(MI-\d{3}|[IVXLC]+|[A-H]\d?|\d+)[ \t]*$")
 _TITOLO_DEFINIZIONI_ALLEGATO = re.compile(r"(?m)^[ \t]*DEFINIZIONI[ \t]*$")
 
 
@@ -131,6 +131,8 @@ def _righe_allegato(blocco: str):
 
 
 # "Un contatore di energia termica è uno strumento destinato a..." (MI-003, MI-004): il termine sta dentro la frase
+_TERMINE_E_DEFINIZIONE_IN_RIGA = re.compile(
+    r"^([A-ZÀ-Ü][\w’'/-]*(?:\s+[a-zà-ü][\w’'/-]*){0,7}(?:\s+\([A-Za-z]\w{0,4}\))?)\s+(?:[A-ZÀ-Ü][\w’'-]+|È)\s.{20,}$")
 _TERMINE_IN_FRASE = re.compile(r"^(?:Un|Una|Uno|Il|Lo|La|L[’'])\s+([^,;:()]{3,60}?)\s+(?:è|e')\s+(?:un|uno|una|lo|la|il|l[’'])\s+(?!o\b)")
 
 
@@ -170,7 +172,7 @@ def allegati_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
         corpo = testo[a.end():fine_allegato]
         titolo = re.search(r"\S[^\n]*", corpo)
         sigla = re.search(r"\((MI-\d{3})\)", titolo.group(0)) if titolo else None
-        nome = f"Allegato {a.group(1)}" + (f" ({sigla.group(1)})" if sigla else "")
+        nome = f"Allegato {a.group(1)}" + (f" ({sigla.group(1)})" if sigla and not a.group(1).startswith("MI-") else "")
         for d in _TITOLO_DEFINIZIONI_ALLEGATO.finditer(corpo):
             blocco = corpo[d.end():]
             righe = _righe_allegato(blocco)
@@ -194,6 +196,12 @@ def allegati_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
                 f = _TERMINE_IN_FRASE.match(r)
                 if f and len(f.group(1).split()) >= 2 and len(r) >= 40:
                     risultati.append(_voce_allegato(testo, a.end() + d.end(), righe[k][0], righe[k][2], _pulisci(f.group(1)), nome))
+                    k += 1
+                    continue
+                # direttiva 2004/22/CE: termine e definizione sulla stessa riga ("Portata minima (Q1) La portata d'acqua minima…")
+                u = _TERMINE_E_DEFINIZIONE_IN_RIGA.match(r)
+                if u and len(r) > 80:
+                    risultati.append(_voce_allegato(testo, a.end() + d.end(), righe[k][0], righe[k][2], _pulisci(u.group(1)), nome))
                 k += 1
     return risultati
 
