@@ -107,3 +107,33 @@ def test_verbatim_oiml_conserva_il_punto_dopo_il_numero():
     for t in v.values():
         assert normalizza_per_confronto(t) in normalizza_per_confronto(testo)
     assert normalizza_per_confronto("quale de- finito all’articolo") == normalizza_per_confronto("quale de-\nfinito all’articolo") == "quale definito all’articolo"
+
+
+def test_titoli_di_capitolo_non_sono_note_numerate():
+    """OIML R 140: la nota "3 The calorific value should be…" chiudeva la sezione di terminologia a T.1.15."""
+    from estrai import _sembra_titolo_di_capitolo
+    assert _sembra_titolo_di_capitolo("Terminology")
+    assert _sembra_titolo_di_capitolo("Definitions.")  # documenti vecchi: "2. Definitions."
+    assert _sembra_titolo_di_capitolo("Metrological requirements")
+    assert not _sembra_titolo_di_capitolo("The calorific value should be determined on a mass or volumetric basis.")
+    assert not _sembra_titolo_di_capitolo("CV = calorific value")
+    assert not _sembra_titolo_di_capitolo("N i")
+    assert not _sembra_titolo_di_capitolo("As a general rule, units other than SI units should be")
+
+
+def test_unita_oiml_d2():
+    """OIML D 2: termine = nome dell'unità, definizione = frase «The metre is…»; titolo anche su due righe."""
+    from estrai import unita_oiml_definizioni, definizione_chiara
+    testo = ("2.2.1 Length: metre (symbol: m)\nThe metre is the length of the path traveled by light in\n"
+             "vacuum during a time interval of 1/299 792 458 of a\nsecond (17thCGPM, 1983).\n"
+             "2.2.7 Frequency: hertz (symbol: Hz)\nThe hertz is the frequency of a periodic phenomenon,\nthe period of which is 1 second.\n1 Hz = 1 s-1\n"
+             "2.4.1 Thermodynamic temperature, interval of\ntemperature: kelvin (symbol: K)\nThe kelvin, unit of thermodynamic temperature, is the\n"
+             "fraction 1/273.16 of the thermodynamic temperature\nof the triple point of water (13thCGPM, 1967).\nNote: In addition\n"
+             "4.4.1 tonne (symbol: t)\nand the multiples of the tonne formed according to\nsubclause 3.2.\n1 t = 1 Mg = 103kg\n"
+             "4.4.2 unified atomic mass unit (symbol: u) is equal to\nthe fraction 1/12 of the mass of an atom of the nuclide\ncarbon 12.\n")
+    voci = unita_oiml_definizioni(testo, {})
+    termini = {v["termine"]: v for v in voci}
+    assert set(termini) == {"metre", "hertz", "kelvin", "unified atomic mass unit"}
+    assert termini["hertz"]["testo_verbatim"].endswith("the period of which is 1 second.")
+    assert "triple point of water (13thCGPM, 1967)." in termini["kelvin"]["testo_verbatim"]
+    assert all(definizione_chiara(v) for v in voci)

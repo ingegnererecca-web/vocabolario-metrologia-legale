@@ -263,6 +263,23 @@ def vocabolario_numerato(testo: str, fonte: dict) -> list[dict]:
     return risultati
 
 
+def _sembra_titolo_di_capitolo(titolo: str) -> bool:
+    """Un titolo di capitolo ("3 Terminology", "6 Metrological requirements") non è una frase.
+    Si scartano le note numerate ("3 The calorific value should be determined on a mass…"),
+    le righe di formula ("1 CV = calorific value", "1 N i") e le righe spezzate a metà frase:
+    prese per titoli, chiudevano la sezione di terminologia a metà (OIML R 140 si fermava a T.1.15)."""
+    t = titolo.strip()
+    # i documenti più vecchi chiudono il titolo con un punto ("2. Definitions."): un titolo di una o due parole resta tale
+    if t.endswith(".") and len(t.split()) <= 3 and re.fullmatch(r"[A-Za-z ,/-]+\.", t):
+        t = t[:-1]
+    if "=" in t or t.endswith((".", ";", ",")):
+        return False
+    if _FRASE.search(t):
+        return False
+    parole = re.findall(r"[^\W\d_]{4,}", t)
+    return len(parole) >= 1
+
+
 def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
     """Raccomandazioni e Documenti OIML, guide WELMEC: sezione 'Terminology' con voci numerate.
 
@@ -276,7 +293,8 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
     testo = testo.split("[[COLONNA DESTRA]]")[0]
     # Capitoli del documento: "T Terminology", "2 TERMINOLOGY", "3 Terms relating to quantity", "1 Scope"...
     # (senza i puntini dell'indice). Si leggono i capitoli il cui titolo parla di terminologia o definizioni.
-    capitoli = [m for m in re.finditer(r"(?m)^\s*(T|\d{1,2})\s*\.?[ \t]+([A-Z][^\n]{2,80}?)\s*$", testo) if not re.search(r"\.{4,}", m.group(0))]
+    capitoli = [m for m in re.finditer(r"(?m)^\s*(T|\d{1,2})\s*\.?[ \t]+([A-Z][^\n]{2,80}?)\s*$", testo)
+                if not re.search(r"\.{4,}", m.group(0)) and _sembra_titolo_di_capitolo(m.group(2))]
 
     def fine_sezione(da: int, fine_capitolo: int) -> int:
         # la sezione di terminologia finisce al capitolo successivo o, prima, a un annesso/appendice/bibliografia
@@ -600,7 +618,76 @@ def unita_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
     return risultati
 
 
+# OIML D 2 (unità legali): "2.2.1 Length: metre (symbol: m)" (anche su due righe) e sotto "The metre is the length…";
+# nel capitolo 4: "4.4.2 unified atomic mass unit (symbol: u) is equal to…" oppure "4.5.2 electronvolt (symbol: eV)⏎equal to…"
+_UNITA_OIML_SI = re.compile(r"(?m)^[ \t]*(2\.\d{1,2}\.\d{1,2})[ \t]+([A-Z][^:()]{1,70}?):[ \t\n]*([a-z][a-z \n]{1,45}?)[ \t\n]*\(symbol:?[ \t]*([^)\n]*\)?[^)\n]*)\)")
+_UNITA_OIML_ALTRE = re.compile(r"(?m)^[ \t]*(4\.\d{1,2}\.\d{1,2})[ \t]+([a-z][a-z \n]{1,45}?)[ \t\n]*\(symbol:?[ \t]*([^)\n]*)\)[ \t]*")
+_UNITA_OIML_GRANDEZZA = re.compile(r"(?m)^[ \t]*(2\.\d{1,2}\.\d{1,2})[ \t]+([A-Z][a-z][^:()\n]{1,60}?)[ \t]*\(symbol:?[ \t]*([^)\n]*)\)")
+_FINE_UNITA = re.compile(r"(?m)^[ \t]*(?:\d{1,2}(?:\.\d{1,2}){1,2}[ \t]+\S|1[ \t]+\S{1,12}[ \t]*(?:=|≈)|\d+[ \t]*$|Approximate value|Its use|\[\[PAGINA)")
+
+
+def unita_oiml_definizioni(testo: str, fonte: dict) -> list[dict]:
+    """OIML D 2 'Legal units of measurement': il termine è il nome dell'unità (metre, radian, kilogram per metre…),
+    la definizione è la frase "The metre is the length of the path…" che segue il titolo numerato, fino alla riga
+    di formula ("1 Hz = 1 s-1"), al titolo seguente o alla fine della frase. Nel capitolo 4 ("Other units") si tengono
+    solo le unità davvero definite ("is equal to…", "equal to…"); le righe "and the multiples of the tonne…" no."""
+    risultati = []
+    testo = testo.split("[[COLONNA DESTRA]]")[0]
+    for v in _UNITA_OIML_SI.finditer(testo):
+        unita = _pulisci(v.group(3))
+        m = _FINE_UNITA.search(testo, v.end())
+        fine = m.start() if m else min(len(testo), v.end() + 800)
+        corpo = testo[v.end():fine]
+        # la definizione è la prima frase che nomina l'unità ("The metre is…"); le frasi dopo il punto a fine riga restano nell'estratto
+        frase = re.search(r"(?s)\bThe " + re.escape(unita.split()[0]) + r"\b.*?[.)]\s*$", corpo, re.M)
+        definizione = _pulisci(frase.group(0)) if frase else _pulisci(corpo)
+        if not frase and len(re.findall(r"[^\W\d_]", corpo)) < 20:
+            continue
+        risultati.append({
+            "numero": v.group(1),
+            "termine": unita,
+            "testo_verbatim": _pulisci(v.group(0)) + " " + definizione,
+            "riferimento": f"punto {v.group(1)} ({_pulisci(v.group(2))}, simbolo {_pulisci(v.group(4))})",
+            "pagina": _pagina_di(testo, v.start()),
+            "estratto_fonte": _estratto(testo, v.start(), fine),
+        })
+    # grandezze definite senza nome dell'unità ("2.3.6 Moment of force (symbol: N ⋅m)" + "The moment of a force about a point is equal to…")
+    for v in _UNITA_OIML_GRANDEZZA.finditer(testo):
+        if _UNITA_OIML_SI.match(testo, v.start()):
+            continue
+        m = _FINE_UNITA.search(testo, v.end())
+        fine = m.start() if m else min(len(testo), v.end() + 800)
+        corpo = _pulisci(testo[v.end():fine])
+        if not re.match(r"The ", corpo):
+            continue
+        risultati.append({
+            "numero": v.group(1),
+            "termine": _pulisci(v.group(2)),
+            "testo_verbatim": _pulisci(v.group(0)) + " " + corpo,
+            "riferimento": f"punto {v.group(1)} (simbolo {_pulisci(v.group(3))})",
+            "pagina": _pagina_di(testo, v.start()),
+            "estratto_fonte": _estratto(testo, v.start(), fine),
+        })
+    for v in _UNITA_OIML_ALTRE.finditer(testo):
+        unita = _pulisci(v.group(2))
+        m = _FINE_UNITA.search(testo, v.end())
+        fine = m.start() if m else min(len(testo), v.end() + 800)
+        corpo = _pulisci(testo[v.end():fine])
+        if not re.match(r"(?i)(is |equal to|the )", corpo):
+            continue
+        risultati.append({
+            "numero": v.group(1),
+            "termine": unita,
+            "testo_verbatim": _pulisci(v.group(0)) + " " + corpo,
+            "riferimento": f"punto {v.group(1)} (simbolo {_pulisci(v.group(3))})",
+            "pagina": _pagina_di(testo, v.start()),
+            "estratto_fonte": _estratto(testo, v.start(), fine),
+        })
+    return risultati
+
+
 ESTRATTORI = {
+    "unita_oiml_definizioni": unita_oiml_definizioni,
     "unita_ue_definizioni": unita_ue_definizioni,
     "definizioni_generiche": definizioni_generiche,
     "glossario_alfabetico": glossario_alfabetico,
