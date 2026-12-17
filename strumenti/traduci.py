@@ -9,6 +9,9 @@ Che cosa fa:
   - per ogni definizione straniera con testo verbatim: riempie traduzione_italiana.testo;
   - per ogni scheda senza termine italiano ufficiale: scrive termine_tradotto {testo, etichetta, autore, data}
     (il campo 'termine' resta vuoto: lì va solo un termine italiano ufficiale o approvato da una persona);
+  - prima di tutto guarda dati/traduzioni_redazione.json (su main): traduzioni rilette e corrette a mano
+    sul testo originale, con i termini italiani usati nel VIM/VIML; se c'è una voce, vale quella, anche al
+    posto di una traduzione del programma già presente nella scheda (mai al posto di testi "redazione (bozza…)");
   - ricorda ogni traduzione in dati/traduzioni.json (impronta del testo -> traduzione) per non rifarla;
     una persona può correggere una traduzione in quel file (campo "corretta_da") e il programma la rispetta.
 
@@ -24,8 +27,11 @@ import sys
 from comune import DATI, TERMINI, adesso, carica_fonti, leggi_json, oggi, scrivi_json
 
 MEMORIA = DATI / "traduzioni.json"
+REVISIONATE = DATI / "traduzioni_redazione.json"   # traduzioni riviste a mano: valgono più del programma
 ETICHETTA = "traduzione automatica di servizio, non ufficiale"
+ETICHETTA_RIVISTA = "traduzione della redazione, non ufficiale"
 MOTORE = "Argos Translate (programma, senza revisione umana)"
+AUTORE_RIVISTA = "redazione (traduzione rivista sul testo originale)"
 LINGUE = ("en", "fr", "de", "es", "pt")   # lingue di partenza per cui si prova a installare il modello → it
 
 
@@ -95,10 +101,28 @@ def _pulisci_per_traduzione(testo: str) -> str:
     return re.sub(r"\s+", " ", testo).strip()
 
 
-def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = None, memoria_file=MEMORIA) -> dict:
+def _sostituibile(voce: dict | None) -> bool:
+    """Una traduzione già nella scheda si può sostituire con quella rivista solo se l'ha fatta il programma."""
+    if not voce or not voce.get("testo"):
+        return True
+    return voce.get("autore") in (MOTORE, AUTORE_RIVISTA)
+
+
+def _diversa(voce: dict | None, testo_rivisto: str) -> bool:
+    voce = voce or {}
+    return voce.get("testo") != testo_rivisto or voce.get("autore") != AUTORE_RIVISTA
+
+
+def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = None, memoria_file=MEMORIA,
+                  revisionate_file=REVISIONATE) -> dict:
     memoria = leggi_json(memoria_file, {})
+    riviste = leggi_json(revisionate_file, {})
     fonti = carica_fonti()
-    conta = {"termini": 0, "definizioni": 0, "dalla_memoria": 0, "nuove": 0, "schede_toccate": 0}
+    conta = {"termini": 0, "definizioni": 0, "dalla_memoria": 0, "nuove": 0, "schede_toccate": 0, "riviste": 0}
+
+    def rivista(testo: str, lingua: str) -> str | None:
+        voce = riviste.get(_impronta(lingua, testo))
+        return voce.get("it") if voce else None
 
     def tradotto(testo: str, lingua: str) -> str | None:
         k = _impronta(lingua, testo)
@@ -123,7 +147,14 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
         if not s.get("termine"):
             altre = s.get("termini_altre_lingue") or {}
             lingua = next((l for l in LINGUE if altre.get(l)), None)
-            if lingua and not (s.get("termine_tradotto") or {}).get("testo"):
+            rv = rivista(altre[lingua], lingua) if lingua else None
+            if rv and _sostituibile(s.get("termine_tradotto")) and _diversa(s.get("termine_tradotto"), rv):
+                s["termine_tradotto"] = {"testo": rv, "lingua_originale": lingua, "etichetta": ETICHETTA_RIVISTA,
+                                         "autore": AUTORE_RIVISTA, "data": oggi()}
+                conta["termini"] += 1
+                conta["riviste"] += 1
+                cambiata = True
+            elif lingua and not (s.get("termine_tradotto") or {}).get("testo"):
                 it = tradotto(altre[lingua], lingua)
                 if it:
                     s["termine_tradotto"] = {"testo": it, "lingua_originale": lingua, "etichetta": ETICHETTA, "autore": MOTORE, "data": oggi()}
@@ -135,9 +166,19 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
                     continue
                 lingua = d.get("lingua") or fonti.get(d.get("fonte_id"), {}).get("lingua_originale")
                 tr = d.get("traduzione_italiana") or {}
-                if tr.get("testo") or lingua not in LINGUE:
+                if lingua not in LINGUE:
                     continue
-                it = tradotto(_pulisci_per_traduzione(d["testo_verbatim"]), lingua)
+                pulito = _pulisci_per_traduzione(d["testo_verbatim"])
+                rv = rivista(pulito, lingua)
+                if rv and _sostituibile(tr) and _diversa(tr, rv):
+                    d["traduzione_italiana"] = {"testo": rv, "etichetta": ETICHETTA_RIVISTA, "autore": AUTORE_RIVISTA, "data": oggi()}
+                    conta["definizioni"] += 1
+                    conta["riviste"] += 1
+                    cambiata = True
+                    continue
+                if tr.get("testo"):
+                    continue
+                it = tradotto(pulito, lingua)
                 if it:
                     d["traduzione_italiana"] = {"testo": it, "etichetta": ETICHETTA, "autore": MOTORE, "data": oggi()}
                     conta["definizioni"] += 1
@@ -156,7 +197,7 @@ def main() -> int:
     a = p.parse_args()
     conta = traduci_tutto(Traduttore(), a.solo_termini, a.massimo)
     print(f"Traduzioni: termini {conta['termini']}, definizioni {conta['definizioni']} "
-          f"(nuove {conta['nuove']}, dalla memoria {conta['dalla_memoria']}); schede toccate {conta['schede_toccate']}")
+          f"(nuove {conta['nuove']}, dalla memoria {conta['dalla_memoria']}, riviste a mano {conta['riviste']}); schede toccate {conta['schede_toccate']}")
     return 0
 
 

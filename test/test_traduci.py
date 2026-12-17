@@ -32,3 +32,30 @@ def test_traduce_termini_e_definizioni_e_ricorda(tmp_path, monkeypatch):
     traduci.scrivi_json(tmp_path / "a.json", traduci.leggi_json(tmp_path / "a.json") | {"termine_tradotto": None})
     c2 = traduci.traduci_tutto(Finto(), memoria_file=mem)
     assert c2["nuove"] == 0 and c2["dalla_memoria"] == 1 and c2["termini"] == 1
+
+
+def test_traduzione_rivista_vale_piu_del_programma_ma_non_tocca_la_redazione(tmp_path, monkeypatch):
+    monkeypatch.setattr(traduci, "TERMINI", tmp_path)
+    monkeypatch.setattr(traduci, "carica_fonti", lambda: {"oiml-x": {"lingua_originale": "en"}})
+    auto = {"testo": "dispositivi di punta", "etichetta": traduci.ETICHETTA, "autore": traduci.MOTORE}
+    traduci.scrivi_json(tmp_path / "a.json", {"id": "a", "termine": None, "termini_altre_lingue": {"en": "Tare devices"},
+        "termine_tradotto": auto,
+        "definizioni": [{"fonte_id": "oiml-x", "lingua": "en", "testo_verbatim": "T.2 Tare devices devices for tare",
+                         "testo_ufficiale_italiano": False, "traduzione_italiana": dict(auto)}]})
+    traduci.scrivi_json(tmp_path / "b.json", {"id": "b", "termine": None, "termini_altre_lingue": {"en": "Tare devices"},
+        "termine_tradotto": {"testo": "scritto a mano", "etichetta": "traduzione della redazione, non ufficiale",
+                             "autore": "redazione (bozza da approvare)"}, "definizioni": []})
+    riv = tmp_path / "riv.json"
+    traduci.scrivi_json(riv, {traduci._impronta("en", "Tare devices"): {"it": "Dispositivi di tara"},
+                              traduci._impronta("en", "Tare devices devices for tare"): {"it": "Dispositivi di tara dispositivi per la tara"}})
+    c = traduci.traduci_tutto(Finto(), memoria_file=tmp_path / "mem.json", revisionate_file=riv)
+    a = traduci.leggi_json(tmp_path / "a.json")
+    assert a["termine_tradotto"]["testo"] == "Dispositivi di tara"
+    assert a["termine_tradotto"]["etichetta"] == traduci.ETICHETTA_RIVISTA
+    assert a["definizioni"][0]["traduzione_italiana"]["testo"] == "Dispositivi di tara dispositivi per la tara"
+    assert a["definizioni"][0]["testo_verbatim"].startswith("T.2 ")
+    b = traduci.leggi_json(tmp_path / "b.json")
+    assert b["termine_tradotto"]["testo"] == "scritto a mano"   # la bozza della redazione non si tocca
+    assert c["riviste"] == 2
+    # secondo giro: nulla da cambiare
+    assert traduci.traduci_tutto(Finto(), memoria_file=tmp_path / "mem.json", revisionate_file=riv)["riviste"] == 0
