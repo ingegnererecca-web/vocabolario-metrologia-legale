@@ -70,7 +70,7 @@
 
   D["misurazione"] = {
     svg: svg(peso(180, 112, "?", true) + bilancia(180, 112, disp(180, 157, ["0,000 kg", "0,000 kg", "1,000 kg", "1,000 kg", "1,000 kg"], 6)) +
-      t(20, 28, "si appoggia l'oggetto → si confronta → si legge", { f: 12 }), "Una bilancia misura la massa di un peso"),
+      t(20, 28, "si appoggia l'oggetto → si confronta → si legge", { f: 12 }) + t(268, 150, "y ± U", { f: 13, b: true }) + t(268, 168, "U = 0,001 kg", { f: 11 }), "Una bilancia misura la massa di un peso"),
     formula: "risultato = <i>x</i> ± <i>U</i> &nbsp; [unità]",
     spiega: "Misurare vuol dire ottenere sperimentalmente un valore, confrontando la grandezza con un riferimento (qui la bilancia, tarata con masse campione). Il risultato completo è sempre un numero, la sua incertezza <i>U</i> e l'unità di misura."
   };
@@ -277,7 +277,7 @@
   D["campione-di-misura"] = {
     svg: svg(peso(110, 150, "1 kg", false) + '<rect x="70" y="150" width="80" height="8" fill="#c9d3de" stroke="' + C.linea + '"/>' +
       '<circle cx="110" cy="130" r="40" fill="none" stroke="' + C.giallo + '" stroke-width="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>' +
-      t(180, 80, "valore noto: 1,000 0 kg", { f: 12, b: true }) + t(180, 100, "incertezza: ± 0,000 1 kg", { f: 12 }) + t(180, 128, "serve da riferimento", { f: 11 }) + t(180, 144, "per tarare gli strumenti", { f: 11 }), "Campione di misura: peso di valore noto"),
+      t(180, 80, "valore noto: 1,000 0 kg", { f: 12, b: true }) + t(180, 100, "incertezza U<tspan baseline-shift=\"sub\" font-size=\"8\">c</tspan>: ± 0,000 1 kg", { f: 11, b: true }) + t(180, 128, "serve da riferimento", { f: 11 }) + t(180, 144, "per tarare gli strumenti", { f: 11 }), "Campione di misura: peso di valore noto"),
     formula: "valore del campione: <i>x</i><sub>c</sub> ± <i>U</i><sub>c</sub>",
     spiega: "Un campione è un oggetto o uno strumento il cui valore è noto con una certa incertezza, usato come riferimento per confrontare e tarare altri strumenti."
   };
@@ -1109,6 +1109,8 @@
     "stabilita-di-uno-strumento-di-misura": { "indicazione allo stesso misurando nel tempo": "linearossa" },
     "tempo-di-risposta-al-gradino": { "tempo di risposta": "tickrosso", "indicazione finale stabile": "tratteggio", "scostamento ammesso": "fascia" },
     "risoluzione": { "risoluzione: il più piccolo passo leggibile": "tag:d:#0b6bcb" }, "risoluzione-di-un-dispositivo-visualizzatore": { "risoluzione: il più piccolo passo leggibile": "tag:d:#0b6bcb" },
+    "campione-di-misura": { "incertezza del campione": "tag:Uc:#1f3a5f" },
+    "misurazione": { "incertezza estesa": "tag:U:#1f3a5f", "grandezza misurata (misurando)": "peso" },
     "incertezza-tipo": { "scarto tipo sperimentale delle letture": "frecciablu", "singola lettura": "curva", "media": "tratteggio" },
     "incertezza-estesa": { "incertezza estesa": "bandaU", "fattore di copertura (di solito 2, circa 95 %)": "tag:k:#1f3a5f" }, "fattore-di-copertura": { "incertezza estesa": "bandaU", "fattore di copertura": "tag:k:#1f3a5f" },
     "intervallo-di-copertura": { "valore misurato": "tratteggio", "incertezza estesa": "bandau" }, "incertezza-di-misura": { "valore misurato": "tratteggio", "incertezza estesa": "bandau" },
