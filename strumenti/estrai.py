@@ -309,27 +309,76 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
     if not spezzoni:
         titolo = re.search(r"(?im)^\s*(Terminology|Terms and definitions|Definitions)\s*(\([^)\n]*\))?\s*$", testo)
         if not titolo:
-            return []
+            spezzoni = []
         # senza capitoli riconoscibili la sezione finisce al primo titolo di capitolo che segue (non a fine documento:
         # altrimenti entrerebbero i paragrafi di requisiti, che non sono definizioni)
-        dopo = [m for m in capitoli if m.start() > titolo.end()]
-        fine = dopo[0].start() if dopo else len(testo)
-        spezzoni = [(titolo.end(), fine_sezione(titolo.end(), fine))]
+        else:
+            dopo = [m for m in capitoli if m.start() > titolo.end()]
+            fine = dopo[0].start() if dopo else len(testo)
+            spezzoni = [(titolo.end(), fine_sezione(titolo.end(), fine))]
     risultati = []
+    if "[[VOCE]]" in testo:
+        # tabelle Term | Definition (guide WELMEC 7.x): le righe scritte dal lettore dei PDF
+        risultati.extend(definizioni_generiche(testo, {**fonte, "stile": "tabella", "sezione_intera": True,
+                                                       "sezione": fonte.get("sezione") or "Terminology"}))
+        gia_tabella = {_chiave_termine(v["termine"]) for v in risultati}
+    else:
+        gia_tabella = set()
     for inizio_sez, fine_sez in spezzoni:
-        numerate = _voci_sezione(testo, inizio_sez, fine_sez)
-        if len(numerate) < 3:
-            # Capitolo di definizioni senza numeri di voce (es. OIML D 31:2023): termine su una riga,
-            # definizione sotto. Nessun termine deve mancare: si prova l'altro modo di lettura e si tiene il più ricco.
-            blocco = testo[inizio_sez:fine_sez]
+        numerate = [v for v in _voci_sezione(testo, inizio_sez, fine_sez) if _chiave_termine(v["termine"]) not in gia_tabella]
+        blocco = testo[inizio_sez:fine_sez]
+        if len(numerate) < 3 or len(numerate) < len(blocco) / 400:
+            # Capitolo di definizioni senza numeri di voce (OIML D 31:2023, R 91-1:2025) o con voci numerate rade
+            # e, in mezzo, voci senza numero sotto titoli numerati (R 61-1:2017: "fill", "weight", "weighing"…).
+            # Nessun termine deve mancare: si legge anche nell'altro modo e si uniscono le voci
+            # (le numerate hanno la precedenza, una voce senza numero entra solo se il termine è nuovo).
             senza_numero = definizioni_generiche(blocco, {**fonte, "stile": "titolo_senza_numero", "sezione_intera": True,
                                                           "sezione": fonte.get("sezione") or "Terms and definitions"})
+            gia = {_chiave_termine(v["termine"]) for v in numerate}
             for v in senza_numero:
-                v["pagina"] = _pagina_di(testo, inizio_sez)
-            if len(senza_numero) > len(numerate):
-                numerate = senza_numero
+                dove = blocco.find("\n" + v["termine"] + "\n")
+                v["pagina"] = _pagina_di(testo, inizio_sez + max(dove, 0))
+                if not _voce_senza_numero_valida(v["termine"], v["testo_verbatim"], blocco, dove):
+                    continue
+                if _chiave_termine(v["termine"]) not in gia and not _termine_tronco(v["termine"]):
+                    numerate.append(v)
+                    gia.add(_chiave_termine(v["termine"]))
+            # un titolo numerato ("3.2 Mode of use") il cui testo comincia con una delle voci senza numero è un titolo, non un termine
+            aggiunte = [v["termine"] for v in numerate if v.get("numero") is None]
+            numerate = [v for v in numerate if v.get("numero") is None
+                        or not any(v["testo_verbatim"].startswith(f"{v['numero']} {v['termine']} {t}") for t in aggiunte)]
         risultati.extend(numerate)
     return risultati
+
+
+# Parole che in un "termine" senza numero rivelano un pezzo di frase ("box which fully encloses the object")
+_PAROLE_DI_FRASE = re.compile(r"\b(?:which|that|who|whose|starting|carried|having|provided|especially|not|from|than|as|at|under|with|all|any|such|into|about|between|during|when|where|while|also|either|neither)\b", re.I)
+
+
+def _voce_senza_numero_valida(termine: str, testo: str, blocco: str, dove: int) -> bool:
+    """Una voce senza numero, aggiunta a un capitolo con voci numerate, entra solo se è davvero una definizione:
+    non una riga della tabella dei simboli ("ind n maximum number of load cell verification intervals F.2, F.4"),
+    non una formula ("p, n-1", "max min"), non un pezzo di frase spezzata da una colonna all'altra
+    ("urement transducer (or transducers) which measures", "measure or a reference material, and the corres-"),
+    non un titolo di paragrafo."""
+    if len(termine) <= 3 or termine.endswith("-") or not re.search(r"[^\W\d_]{4,}", termine):
+        return False
+    if _PAROLE_DI_FRASE.search(termine) or len(termine.split()) > 7:
+        return False
+    if re.sub(r"[^a-z ]", "", termine.lower()).strip() in _TITOLI_NON_TERMINI | {"requirement", "instrument", "device", "reading"}:
+        return False
+    # elenco di rimandi a paragrafi ("F.3, F.4", "T.5.2.2, 4.6.5, 4.6.11"): riga della tabella dei simboli
+    if re.search(r"\b[A-Z]?\d+(?:\.\d+)+,\s*[A-Z]?\d+(?:\.\d+)+\b", testo) or len(re.findall(r"\b[A-Z]?\d+(?:\.\d+)+\b", testo)) >= 4:
+        return False
+    # la riga prima del termine finisce con un trattino: il "termine" è la coda di una parola spezzata
+    if dove > 0 and blocco[:dove].rstrip("\n").endswith("-"):
+        return False
+    return True
+
+
+def _chiave_termine(termine: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", termine.lower()).strip()
+
 
 
 # Titoli di capitolo e paragrafi di requisiti che hanno la forma di un termine ma non lo sono
@@ -342,6 +391,7 @@ _TITOLI_NON_TERMINI = {
     "general requirements", "performance tests", "requirements", "scope and application", "definitions", "terms and definitions",
     "foreword", "contents", "annex", "bibliography", "installation", "maintenance",
     "metrological requirements", "technical requirements", "metrological controls", "presentation", "tests and requirements",
+    "metrological characteristics",
 }
 _FRASE = re.compile(r"\b(shall|should|must|may|is|are|be|has|have|was|were|the following|in particular|if the|when the|at least|not subject)\b|[.;:,]$|\b(the|of|a|an|and|or|to|by|for|with|in|on)$", re.I)
 
@@ -492,8 +542,11 @@ _VOCE_NUMERO_A_CAPO = re.compile(r"(?m)^\s*[A-Z]?\.?\d+(?:\.\d+)+\s*\n\s*([a-z(]
 # Stile «III-A1.1. Weight(s) and (or) Measure(s).⏎The term “…” means…» (NIST Handbook 130)
 _VOCE_CODICE_PUNTO = re.compile(r"(?m)^\s*[IVX]+-[A-Z]\d*\.\d+(?:\.\d+)*\.\s+([A-Z][^\n]{1,90}?)\.?\s*\n(?=\s*\S)")
 
+# Stile tedesco «1. amtlicher Verkehr ist jede …», «2. Baumuster eines Messgeräts ist ein …» (MessEG § 3, MessEV § 6):
+# numero, termine, poi "ist"/"sind" e la definizione sulla stessa riga, senza due punti
+_VOCE_ELENCO_IST = re.compile(r"(?m)^\s*(\d{1,3})\.\s+([A-Za-zÄÖÜäöüß][^\n:]{2,80}?)\s+(?=(?:ist|sind)\b)")
 _STILI = {"virgolette": _VOCE_VIRGOLETTE, "elenco": _VOCE_ELENCO, "numero_trattino": _VOCE_NUMERO_TRATTINO,
-          "numero_a_capo": _VOCE_NUMERO_A_CAPO, "codice_punto": _VOCE_CODICE_PUNTO}
+          "numero_a_capo": _VOCE_NUMERO_A_CAPO, "codice_punto": _VOCE_CODICE_PUNTO, "elenco_ist": _VOCE_ELENCO_IST}
 # Stile «C.3.8 The t-distribution; Student's distribution⏎The t-distribution or Student's distribution is…» (GUM, annesso C.3):
 # numero e titolo sulla stessa riga. Si usa solo se la fonte lo chiede (non nel tentativo automatico, prenderebbe i titoli dei paragrafi).
 _VOCE_NUMERO_TITOLO_IN_RIGA = re.compile(r"(?m)^\s*[A-Z]\.\d+\.\d+\s+([A-Z][^\n]{1,90}?)\s*\n(?=\s*\S)")
@@ -502,8 +555,10 @@ _VOCE_TRATTINO = re.compile(r"(?m)^\s*[–—-]\s*([^:\n]{2,100}?)\s*:")
 # Stile «measurement data⏎data used during the measurement process⏎Note: …» (OIML D 31:2023, capitolo 3): voci senza numero,
 # termine su una riga corta che inizia in minuscolo, definizione sulla riga dopo (lunga, in minuscolo). Solo su richiesta della fonte.
 _VOCE_TITOLO_SENZA_NUMERO = re.compile(r"(?m)^[ \t]*([a-z][a-z0-9 ()/'’,-]{1,60}?)[ \t]*\n(?=[ \t]*[a-z(][^\n]{28,})")
+# Stile «[[VOCE]] termine⏎definizione»: righe delle tabelle Term | Definition scritte dal lettore dei PDF (guide WELMEC 7.x)
+_VOCE_TABELLA = re.compile(r"(?m)^\[\[VOCE\]\][ \t]*([^\n]{2,90})[ \t]*\n(?=\S)")
 _STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA, "trattino": _VOCE_TRATTINO,
-                       "titolo_senza_numero": _VOCE_TITOLO_SENZA_NUMERO}
+                       "titolo_senza_numero": _VOCE_TITOLO_SENZA_NUMERO, "tabella": _VOCE_TABELLA}
 _NOTA_O_RIMANDO = re.compile(r"(?m)^\s*(?:NOTE|Note|NOTA|EXAMPLE|Example|Examples|ESEMPIO|Esempio|adapted from|\[OIML|\[JCGM|\[ISO|\[IEC)\b")
 # Un "termine" che comincia con una preposizione o una congiunzione è un pezzo di frase, non un termine definito
 _TERMINE_PREPOSIZIONE = re.compile(r"^(?:per|con|senza|nel|nella|nei|nelle|dal|dalla|dai|dalle|se|quando|for|with|without|when|if|pour|avec|sans|für|mit|ohne|wenn|bei)\b", re.I)
@@ -574,7 +629,12 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
                 continue
             if _TERMINE_PREPOSIZIONE.match(termine):
                 continue  # "per gli strumenti che misurano il prodotto dose-superficie": è una frase, non un termine (regola 31)
-            corpo = _pulisci(blocco[v.start():fine])
+            if "tabella" in richiesti:
+                # ogni riga della tabella finisce alla voce seguente o alla prima riga vuota / segno di pagina
+                m_fine = re.compile(r"\n[ \t]*\n|\n\[\[").search(blocco, v.end(), fine)
+                if m_fine:
+                    fine = m_fine.start()
+            corpo = _pulisci(blocco[v.start():fine].replace("[[VOCE]]", ""))
             if len(termine) < 2 or len(corpo) < len(termine) + 10 or len(termine) > 100 or len(termine.split()) > 12 or sembra_un_requisito(corpo[len(termine):].lstrip(" :\"”»")):
                 continue
             risultati.append({

@@ -137,3 +137,46 @@ def test_unita_oiml_d2():
     assert termini["hertz"]["testo_verbatim"].endswith("the period of which is 1 second.")
     assert "triple point of water (13thCGPM, 1967)." in termini["kelvin"]["testo_verbatim"]
     assert all(definizione_chiara(v) for v in voci)
+
+
+def test_voci_senza_numero_unite_alle_numerate():
+    """OIML R 61-1 / R 91-1: sotto i titoli numerati ci sono voci senza numero; si uniscono, senza righe di simboli o pezzi di frase."""
+    from estrai import terminologia_oiml
+    testo = ("3 Terms and definitions\n3.1 General\n"
+             "speed meter\ninstrument that measures and displays the speed of a distant vehicle within specified error limits\n"
+             "evidence file\nelectronic file containing all relevant data related to a speed measurement and its context\n"
+             "box which fully encloses the object\nsomething long enough to look like a definition of a term here\n"
+             "ind\nn maximum number of load cell verification intervals F.2, F.4 LC N, NET, Net, net net value T.5.2.2\n"
+             "3.2 Mode of use\nego speed\nspeed (relative to the road surface) of the speed meter during a measurement of a target\n"
+             + "riga di riempimento per allungare la sezione senza voci numerate.\n" * 40 +
+             "4 Metrological requirements\n4.1 Something else entirely\n")
+    termini = {v["termine"] for v in terminologia_oiml(testo, {"id": "prova"})}
+    assert {"speed meter", "evidence file", "ego speed"} <= termini
+    assert "box which fully encloses the object" not in termini
+    assert "ind" not in termini
+
+
+def test_stile_tedesco_ist():
+    """MessEG § 3 / MessEV § 6: «1. Begriff ist …» senza due punti."""
+    from estrai import definizioni_generiche
+    testo = ("§ 6 Begriffsbestimmungen\nIm Sinne dieser Verordnung sind die folgenden Begriffsbestimmungen anzuwenden:\n"
+             "1. amtlicher Verkehr ist jede von einer Behörde oder in ihrem Auftrag zu öffentlichen Zwecken\nvorgenommene Handlung,\n"
+             "2. Baumuster eines Messgeräts ist ein für die geplante Produktion repräsentatives Muster des betreffenden\nMessgeräts,\n"
+             "3. Einflussgrößen sind Größen, die nicht die Messgröße sind, jedoch das Messergebnis beeinflussen.\n§ 7 Allgemeine Anforderungen\n")
+    voci = definizioni_generiche(testo, {"stile": "elenco_ist", "sezione": "§ 6"})
+    assert [v["termine"] for v in voci] == ["amtlicher Verkehr", "Baumuster eines Messgeräts", "Einflussgrößen"]
+    assert voci[1]["testo_verbatim"].startswith("2. Baumuster eines Messgeräts ist ein")
+
+
+def test_stile_tabella_welmec():
+    """Guide WELMEC 7.x: le voci stanno in una tabella Term | Definition; il lettore dei PDF le scrive come [[VOCE]] termine + definizione."""
+    from estrai import terminologia_oiml
+    from comune import normalizza_per_confronto
+    testo = ("\n[[PAGINA 5]]\n1 Terminology\nSource Term Definition\n"
+             "[[VOCE]] acceptable solution\nA design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement.\n"
+             "[[VOCE]] attack vector\nTechnical steps taken by an attacker to realize a threat.\n"
+             "\n[[PAGINA 6]]\n[[VOCE]] audit trail\nContinuous data containing a time stamped information record of events.\n\n2 Requirements\n")
+    voci = terminologia_oiml(testo, {"id": "prova"})
+    assert [v["termine"] for v in voci] == ["acceptable solution", "attack vector", "audit trail"]
+    assert voci[1]["testo_verbatim"] == "attack vector Technical steps taken by an attacker to realize a threat."
+    assert all(normalizza_per_confronto(v["testo_verbatim"]) in normalizza_per_confronto(testo) for v in voci)

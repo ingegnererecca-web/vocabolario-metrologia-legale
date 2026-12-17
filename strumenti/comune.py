@@ -79,7 +79,7 @@ def normalizza_per_confronto(testo: str) -> str:
     """
     t = unicodedata.normalize("NFKC", testo)
     t = t.replace(_TRATTINI, "")
-    t = re.sub(r"\[\[PAGINA \d+\]\]|\[\[COLONNA DESTRA\]\]", " ", t)  # segni di pagina e colonna del lettore, non parole del documento
+    t = re.sub(r"\[\[PAGINA \d+\]\]|\[\[COLONNA DESTRA\]\]|\[\[VOCE\]\]", " ", t)  # segni di pagina e colonna del lettore, non parole del documento
     t = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", t)
     t = re.sub(r"([a-zà-ÿ])- ([a-zà-ÿ])", r"\1\2", t)  # sillaba spezzata già portata su una riga ("de- finito")
     t = re.sub(r"\s+", " ", t)

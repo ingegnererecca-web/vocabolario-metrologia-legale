@@ -42,10 +42,10 @@ def _togli_righe_di_servizio(testo: str, schemi: list[str]) -> str:
     return "\n".join(r for r in testo.split("\n") if not any(x.match(r.strip()) for x in regex))
 
 
-_CAMPI_LETTURA = ("colonne", "lingue_colonne", "tolleranza_spazi", "scarta_testo_ruotato", "legature", "righe_di_servizio", "formato", "ricuci_sillabe")
+_CAMPI_LETTURA = ("colonne", "colonna_unica", "senza_tabelle", "lingue_colonne", "tolleranza_spazi", "scarta_testo_ruotato", "legature", "righe_di_servizio", "formato", "ricuci_sillabe")
 
 
-_VERSIONE_LETTURA = 3  # 2: scarto dei caratteri inclinati (filigrana diagonale della Gazzetta 2007); 3: sillabe ricucite in tutti i PDF
+_VERSIONE_LETTURA = 4  # 4: colonne riconosciute da sole in ogni PDF; 2: scarto dei caratteri inclinati (filigrana diagonale della Gazzetta 2007); 3: sillabe ricucite in tutti i PDF
 
 
 def impronta_lettura(fonte: dict) -> str:
@@ -129,6 +129,15 @@ def _testo_due_colonne_stessa_lingua(pagina, tolleranza_spazi: float = 3, scarta
     striscia = bordo_dx - bordo_sx
     if striscia < 6:  # nessuna striscia bianca: pagina a tutta larghezza
         return "\n".join(" ".join(w["text"] for w in ws) for ws in righe)
+    # Controprova: in una pagina davvero a due colonne quasi nessuna riga di testo attraversa la striscia;
+    # in una pagina a tutta larghezza la maggior parte delle righe la attraversa (anche se per caso uno spazio
+    # tra due parole cade lì). Senza questa prova le pagine a tutta larghezza con margini irregolari
+    # venivano spezzate in due (OIML R 91-1, premessa).
+    righe_di_testo = [ws for ws in righe if len(ws) >= 4]
+    if len(righe_di_testo) >= 6:
+        non_attraversano = sum(1 for ws in righe_di_testo if not any(w["x0"] < meta < w["x1"] for w in ws))
+        if non_attraversano < 0.9 * len(righe_di_testo):
+            return "\n".join(" ".join(w["text"] for w in ws) for ws in righe)
     # una parola "entra" nella striscia solo se la occupa per più di un quarto
     dentro_sx, dentro_dx = bordo_sx + striscia * 0.25, bordo_dx - striscia * 0.25
     intere, sx, dx = [], [], []
@@ -147,6 +156,35 @@ def _testo_due_colonne_stessa_lingua(pagina, tolleranza_spazi: float = 3, scarta
     return "\n".join(intere + sx + dx)
 
 
+def _righe_tabella_termini(pagina, attiva: bool) -> tuple[list[str], bool]:
+    """Tabelle «Source | Term | Definition» (guide WELMEC 7.x): le voci stanno in celle, non in righe di testo,
+    e il testo della pagina le mescola. Quando una pagina ha una tabella con intestazione "Term" e "Definition"
+    (e nelle pagine seguenti finché la tabella continua) ogni riga esce come "[[VOCE]] termine" e, sotto, la definizione:
+    il termine è la penultima cella piena, la definizione l'ultima. Restituisce le righe e se la tabella è ancora aperta."""
+    try:
+        tabelle = pagina.extract_tables() or []
+    except Exception:
+        return [], False
+    if not tabelle:
+        return [], False
+    righe = []
+    for tabella in tabelle:
+        for riga in tabella:
+            # dentro una cella le righe vanno a capo con le sillabe spezzate ("solu-⏎tion"): prima si ricuciono
+            celle = [re.sub(r"\s+", " ", ricuci_sillabe(c or "")).strip() for c in riga]
+            piene = [c for c in celle if c]
+            if any(c.lower().startswith("term") for c in piene) and any(c.lower().startswith("definition") for c in piene):
+                attiva = True
+                continue
+            if not attiva or len(piene) < 2:
+                continue
+            termine, definizione = piene[-2], piene[-1]
+            if len(termine) > 90 or len(definizione) < 25 or len(termine) >= len(definizione):
+                continue
+            righe.append(f"[[VOCE]] {termine}\n{definizione}")
+    return righe, attiva
+
+
 def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
     """Estrae il testo del PDF pagina per pagina.
 
@@ -159,8 +197,13 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
     fonte = fonte or {}
     colonne = int(fonte.get("colonne", 1))
     sinistra, destra = [], []
+    tabella_aperta = False
     with pdfplumber.open(io.BytesIO(contenuto)) as pdf:
         for n, pagina in enumerate(pdf.pages, start=1):
+            if not fonte.get("senza_tabelle"):
+                righe_tabella, tabella_aperta = _righe_tabella_termini(pagina, tabella_aperta)
+                if righe_tabella:
+                    sinistra.append(f"\n[[PAGINA {n}]]\n" + "\n".join(righe_tabella) + "\n")
             if colonne == 2 and fonte.get("lingue_colonne"):
                 meta = _divisione_colonne(pagina)
                 # within_bbox tiene solo le parole interamente dentro la metà: nessuna lettera
@@ -169,7 +212,10 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
                 d = pagina.within_bbox((meta, 0, pagina.width, pagina.height)).extract_text() or ""
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + s)
                 destra.append(f"\n[[PAGINA {n}]]\n" + d)
-            elif colonne == 2:
+            elif colonne == 2 or not fonte.get("colonna_unica"):
+                # due colonne nella stessa lingua dichiarate (Gazzetta Ufficiale) oppure riconoscimento automatico
+                # pagina per pagina (molti PDF OIML, es. D 2 e R 136-1, sono a due colonne senza che il registro lo dica);
+                # una pagina a tutta larghezza resta intera. "colonna_unica": true nel registro spegne il riconoscimento.
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + _testo_due_colonne_stessa_lingua(pagina, float(fonte.get("tolleranza_spazi", 3)), bool(fonte.get("scarta_testo_ruotato"))))
             else:
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + (pagina.extract_text() or ""))
