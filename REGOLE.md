@@ -220,3 +220,10 @@ Significato semplice, scopo, importanza e disegni restano, come blocchi separati
 - Esempi: «taratura» (VIM 2.39 calibration) e non «calibrazione»; «regolazione» (VIM 3.11 adjustment) e non «aggiustamento»; «riferibilità metrologica» (VIM 2.41) e non «tracciabilità»; «errore massimo tollerato» (VIM 4.26) e non «errore massimo ammesso»; «accuratezza» (VIM 2.13) quando si intende vicino al valore vero: la «precisione» (VIM 2.15) è solo l'accordo tra misure ripetute; «verificazione» (VIML 2.09) per il controllo legale; «approvazione del tipo» (VIML 2.05) e non «omologazione».
 - La tabella delle parole da evitare e del termine del vocabolario che le sostituisce è `dati/lessico_redazione.json` (con il riferimento che definisce il termine). `strumenti/lessico.py --controlla` segnala le schede che non la rispettano (test automatico in `test/test_lessico.py`); `--correggi` le corregge solo nei testi della redazione e lo scrive nello storico della scheda. Le definizioni ufficiali e le traduzioni delle fonti non vengono mai toccate (regole 10 e 31).
 - Chi scrive una spiegazione nuova controlla prima che ogni parola tecnica abbia la sua scheda; se non c'è, usa parole comuni e la spiega, oppure si aggiunge prima il termine con la sua fonte.
+
+## Aggiornamento 17/12/2026 sera – Giusta/Sbagliata senza GitHub
+I pulsanti Giusta/Sbagliata non aprono più GitHub: la pagina manda la correzione al ricevitore del sito
+(www.recca.info/vocabolario/correzione.php, registro in una cartella protetta accanto a vocabolario/, nessun dato
+personale). Ogni 10 minuti il flusso impara.yml copia le correzioni nuove in dati/correzioni.jsonl e fa partire il
+giro che riaddestra la rete riusando i documenti già scaricati. Le segnalazioni GitHub (correzioni.yml) restano valide.
+Nella vista #rete la riga dei collegamenti è sostituita dal titolo "Considerazioni della RETE NEURALE".

@@ -2,8 +2,12 @@
 
 Come funziona:
   - Nella pagina, sotto ogni definizione (e sotto ogni proposta della rete) ci sono i pulsanti
-    "Giusta" e "Sbagliata". Aprono una segnalazione (issue) su GitHub già compilata.
-  - Il flusso di lavoro .github/workflows/correzioni.yml legge la segnalazione e chiama:
+    "Giusta" e "Sbagliata". La pagina manda la correzione al ricevitore del sito
+    (www.recca.info/vocabolario/correzione.php), senza aprire GitHub.
+  - Ogni 10 minuti il flusso di lavoro .github/workflows/impara.yml chiama:
+        python strumenti/correzioni.py --dal-sito URL
+    che copia le correzioni nuove in dati/correzioni.jsonl e, se ce ne sono, fa partire la lezione della rete.
+  - Restano valide anche le segnalazioni GitHub (correzioni.yml), che chiamano:
         python strumenti/correzioni.py --da-segnalazione titolo.txt corpo.txt autore
     che aggiunge una riga a dati/correzioni.jsonl (una correzione per riga, mai cancellate).
   - Al giro successivo la rete impara dalle correzioni (peso 8) e:
@@ -20,11 +24,13 @@ import argparse
 import json
 import re
 import sys
+import urllib.request
 from pathlib import Path
 
 from comune import DATI, TERMINI, adesso, leggi_json, scrivi_json
 
 CORREZIONI = DATI / "correzioni.jsonl"
+SEGNALIBRO_SITO = DATI / "correzioni_sito.json"   # fino a quale riga del registro del sito si è già letto
 
 
 def leggi_tutte() -> list[dict]:
@@ -74,6 +80,62 @@ def registra(c: dict) -> bool:
     return True
 
 
+def _valida_dal_sito(r: dict) -> dict | None:
+    """Accetta solo correzioni ben formate dal registro del sito (stessa forma di quelle delle segnalazioni)."""
+    if not isinstance(r, dict) or r.get("esito") not in ("giusta", "sbagliata"):
+        return None
+    fonte = str(r.get("fonte_id") or "")
+    testo = re.sub(r"\s+", " ", str(r.get("testo") or "")).strip()
+    if not re.fullmatch(r"[A-Za-z0-9._-]{1,120}", fonte) or not testo:
+        return None
+    scheda = r.get("scheda") or None
+    if scheda is not None and not re.fullmatch(r"[A-Za-z0-9._-]{1,200}", str(scheda)):
+        return None
+    return {
+        "quando": str(r.get("quando") or adesso()), "autore": str(r.get("autore") or "pagina")[:80],
+        "segnalazione": None, "id_sito": str(r.get("id") or "")[:32] or None,
+        "esito": r["esito"], "scheda": scheda, "fonte_id": fonte,
+        "riferimento": re.sub(r"\s+", " ", str(r.get("riferimento") or "")).strip()[:200],
+        "termine": re.sub(r"\s+", " ", str(r.get("termine") or "")).strip()[:400] or None,
+        "testo": testo[:8000], "nota": None,
+    }
+
+
+def registra_dal_sito(righe: list[dict]) -> int:
+    """Registra le correzioni lette dal sito, nell'ordine in cui sono arrivate (vale l'ultima parola).
+    Salta solo quelle già registrate (stesso id del sito) e quelle mal formate."""
+    gia = {g.get("id_sito") for g in leggi_tutte() if g.get("id_sito")}
+    nuove = 0
+    CORREZIONI.parent.mkdir(parents=True, exist_ok=True)
+    with CORREZIONI.open("a", encoding="utf-8") as f:
+        for r in righe:
+            c = _valida_dal_sito(r)
+            if not c or not c["id_sito"] or c["id_sito"] in gia:
+                continue
+            f.write(json.dumps(c, ensure_ascii=False) + "\n")
+            if c["id_sito"]:
+                gia.add(c["id_sito"])
+            nuove += 1
+    return nuove
+
+
+def dal_sito(url: str) -> int:
+    """Legge dal ricevitore del sito le correzioni dopo l'ultima già letta. Restituisce quante sono nuove."""
+    segno = leggi_json(SEGNALIBRO_SITO) if SEGNALIBRO_SITO.exists() else {}
+    dopo = int((segno or {}).get("letti", 0))
+    def leggi(da: int) -> dict:
+        req = urllib.request.Request(f"{url}?dopo={da}", headers={"User-Agent": "vocabolario-metrologia-legale/1.0 (lavoro automatico)", "Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode("utf-8"))
+    j = leggi(dopo)
+    if int(j.get("totale", 0)) < dopo:      # registro del sito ricominciato da capo: si rilegge tutto (gli id evitano i doppioni)
+        dopo = 0
+        j = leggi(0)
+    nuove = registra_dal_sito(j.get("correzioni") or [])
+    scrivi_json(SEGNALIBRO_SITO, {"letti": int(j.get("totale", 0)), "ultimo_controllo": adesso(), "url": url})
+    return nuove
+
+
 def applica() -> dict:
     """Ultima parola delle persone sulle schede: 'sbagliata' toglie la definizione, 'giusta' la conferma."""
     ultime: dict[tuple[str, str], dict] = {}
@@ -107,7 +169,10 @@ def main() -> int:
     p.add_argument("--da-segnalazione", nargs=3, metavar=("FILE_TITOLO", "FILE_CORPO", "AUTORE"))
     p.add_argument("--numero", type=int, default=None)
     p.add_argument("--applica", action="store_true")
+    p.add_argument("--dal-sito", metavar="URL", help="legge le correzioni dal ricevitore del sito (correzione.php)")
     a = p.parse_args()
+    if a.dal_sito:
+        print(f"NUOVE={dal_sito(a.dal_sito)}")
     if a.da_segnalazione:
         titolo = Path(a.da_segnalazione[0]).read_text(encoding="utf-8").strip()
         corpo = Path(a.da_segnalazione[1]).read_text(encoding="utf-8")

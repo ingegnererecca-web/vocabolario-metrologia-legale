@@ -27,6 +27,10 @@
   .elenco .gen { font-size:.75rem; color:#555; border:1px solid #ccc; border-radius:10px; padding:0 6px; margin-left:4px; }
   .ricerca select { padding:10px; border:1px solid var(--bordo); border-radius:8px; background:#fff; font-size:.95rem; }
   .conteggio { color:var(--grigio); font-size:.9rem; margin:4px 0 12px; }
+  .titolo-rete { display:none; color:var(--blu); font-size:1.25rem; font-weight:700; margin:4px 0 12px; }
+  body.vista-rete .conteggio { display:none; }
+  body.vista-rete .titolo-rete { display:block; }
+  .giudizio a.fatto { background:#e7f4ea; border-color:#9ccfaa; color:var(--verde); }
   .griglia { display:grid; grid-template-columns: 320px 1fr; gap:16px; }
   @media (max-width: 820px) { .griglia { grid-template-columns: 1fr; } .elenco { max-height:46vh; } .scheda { scroll-margin-top:8px; } }
   .torna { display:inline-block; margin-bottom:10px; color:var(--blu2); text-decoration:none; font-size:.95rem; }
@@ -110,14 +114,15 @@
     </select>
   </div>
   <div class="conteggio"><span id="conteggio"></span> · <a id="proponi" href="#" target="_blank" rel="noopener">Proponi un termine nuovo su GitHub</a> · <a id="repo" href="#" target="_blank" rel="noopener">Archivio su GitHub</a> · <a href="#rete">Proposte della rete neurale</a> · <a href="#novita">Novità</a> · <a id="gitApri" href="#">⚙ GitHub</a></div>
+  <div class="titolo-rete">Considerazioni della RETE NEURALE</div>
   <div class="git" id="gitPannello" hidden>
     <div id="gitStato">Leggo lo stato dell'ultimo giro…</div>
     <div class="riga"><button type="button" id="gitAvvia">▶ Avvia un giro di aggiornamento adesso</button>
       <span class="vuoto">Scarica le fonti, rilegge le definizioni, riaddestra la rete. Serve la chiave.</span></div>
     <div class="riga"><label for="gitToken">Chiave personale GitHub (facoltativa):</label>
-      <input id="gitToken" type="password" placeholder="github_pat_… (permessi: Actions e Issues in scrittura su questo repository)" autocomplete="off">
+      <input id="gitToken" type="password" placeholder="github_pat_… (permesso: Actions in scrittura su questo repository)" autocomplete="off">
       <button type="button" id="gitSalva">Salva</button></div>
-    <div class="vuoto">Con la chiave i pulsanti Giusta/Sbagliata inviano subito la correzione e si può avviare un giro. La chiave resta solo nel suo navigatore. Senza chiave tutto funziona lo stesso: si apre GitHub e si preme Submit.
+    <div class="vuoto">I pulsanti Giusta/Sbagliata non hanno bisogno della chiave: la correzione parte da sola e la rete la impara alla lezione successiva. La chiave serve solo per avviare un giro completo a mano e resta solo nel suo navigatore.
       Chiave: <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com → Settings → Developer settings → Fine-grained tokens</a>.</div>
     <div id="gitEsito" class="esito"></div>
   </div>
@@ -393,11 +398,13 @@
     return h;
   }
 
-  // Correzione con un clic: apre una segnalazione GitHub già compilata (titolo fisso che il programma sa leggere).
+  // Correzione con un clic: la pagina la manda da sola al sito (correzione.php), senza aprire GitHub.
+  // Ogni 10 minuti GitHub la raccoglie, la scrive in dati/correzioni.jsonl e fa ripartire la lezione della rete.
   function correzione(esito, scheda, fonteId, riferimento, termine, testo, nomeFonte) {
-    var titolo = "correzione | " + esito + " | " + (scheda || "proposta") + " | " + fonteId + " | " + riferimento;
-    var corpo = "Pagina: " + location.href + "\nFonte: " + (nomeFonte || fonteId) + "\n\n[TERMINE]" + (termine || "") + "[/TERMINE]\n[TESTO]" + (testo || "") + "[/TESTO]\n[NOTA]\n(se vuole, scriva qui perché)\n[/NOTA]\n";
-    return REPO + "/issues/new?title=" + encodeURIComponent(titolo) + "&body=" + encodeURIComponent(corpo) + "&labels=correzione";
+    var c = { esito: esito, scheda: scheda || null, fonte_id: fonteId, riferimento: riferimento, termine: termine || "", testo: testo || "", fonte: nomeFonte || fonteId };
+    CORR.push(c);
+    var fatto = (statoCorrezioni()[chiaveCorr(c)] === esito);
+    return '<a href="#" class="' + (fatto ? "fatto" : "") + '" data-correzione="' + (CORR.length - 1) + '">' + (esito === "giusta" ? "👍 Giusta" : "👎 Sbagliata") + (fatto ? " ✔" : "") + '</a>';
   }
 
   // Prova archiviata: il documento originale conservato in una release GitHub con la sua impronta SHA-256
@@ -422,9 +429,9 @@
     if (d.proposta_dalla_rete) h += '<span class="etichetta neutro">trovata dalla rete</span>';
     if (d.testo_verbatim) {
       h += '<span>È una definizione?</span>' +
-        '<a href="' + correzione("giusta", s.id, d.fonte_id, d.riferimento, nomeTermine(s), d.testo_verbatim, f.titolo) + '" data-correzione="1" target="_blank" rel="noopener">👍 Giusta</a>' +
-        '<a href="' + correzione("sbagliata", s.id, d.fonte_id, d.riferimento, nomeTermine(s), d.testo_verbatim, f.titolo) + '" data-correzione="1" target="_blank" rel="noopener">👎 Sbagliata</a>' +
-        '<small class="vuoto">(si apre GitHub; la rete impara dalla risposta)</small>';
+        correzione("giusta", s.id, d.fonte_id, d.riferimento, nomeTermine(s), d.testo_verbatim, f.titolo) +
+        correzione("sbagliata", s.id, d.fonte_id, d.riferimento, nomeTermine(s), d.testo_verbatim, f.titolo) +
+        '<small class="vuoto">(la rete impara dalla risposta)</small>';
     }
     return h + '</div>';
   }
@@ -446,8 +453,8 @@
         '<div class="fonte">' + esc(f.ente || p.fonte_id) + ' – ' + esc(f.titolo || "") + ' – voce ' + esc(p.numero) +
         (f.url ? ' · <a href="' + esc(f.url) + '" target="_blank" rel="noopener">fonte</a>' : '') + '</div>' +
         '<div class="giudizio"><span>È una definizione?</span>' +
-        '<a href="' + correzione("giusta", null, p.fonte_id, "voce " + p.numero, p.termine, p.testo, f.titolo) + '" data-correzione="1" target="_blank" rel="noopener">👍 Giusta</a>' +
-        '<a href="' + correzione("sbagliata", null, p.fonte_id, "voce " + p.numero, p.termine, p.testo, f.titolo) + '" data-correzione="1" target="_blank" rel="noopener">👎 Sbagliata</a></div></div>';
+        correzione("giusta", null, p.fonte_id, "voce " + p.numero, p.termine, p.testo, f.titolo) +
+        correzione("sbagliata", null, p.fonte_id, "voce " + p.numero, p.termine, p.testo, f.titolo) + '</div></div>';
     }).join("") + '</div>';
     $("scheda").innerHTML = h;
     window.scrollTo(0, 0);
@@ -541,7 +548,7 @@
     Array.prototype.forEach.call(document.querySelectorAll(".elenco a"), function (a) {
       a.classList.toggle("attivo", a.getAttribute("data-id") === id); });
   }
-  function daIndirizzo() { if (location.hash === "#rete") { mostraRete(); return; } if (location.hash === "#novita") { mostraNovita(); return; } var m = location.hash.match(/^#termine\/(.+)$/); if (m) mostra(decodeURIComponent(m[1])); }
+  function daIndirizzo() { document.body.classList.toggle("vista-rete", location.hash === "#rete"); if (location.hash === "#rete") { mostraRete(); return; } if (location.hash === "#novita") { mostraNovita(); return; } var m = location.hash.match(/^#termine\/(.+)$/); if (m) mostra(decodeURIComponent(m[1])); }
 
   ["q", "fAmbito", "fFonte", "fLingua", "fStato", "fStrumento", "fGenerali"].forEach(function (id) { $(id).addEventListener("input", cerca); });
   $("fGenerali").addEventListener("change", cerca);
@@ -607,17 +614,48 @@
       setTimeout(statoGiro, 5000);
     }).catch(function (e) { dici("Non riuscito: " + e.message, false); });
   }
-  // Correzione: con la chiave si manda subito; senza, si apre GitHub già compilato (comportamento dei collegamenti)
+  // Correzione: si manda al ricevitore del sito, senza chiave e senza aprire GitHub.
+  // Se il sito non risponde, la correzione resta in coda in questo navigatore e riparte da sola.
+  var CORR = [];
+  var RICEVITORE = "https:" + "//www.recca.info/vocabolario/correzione.php";
+  function chiaveCorr(c) { return c.fonte_id + "|" + c.riferimento + "|" + (c.testo || "").slice(0, 80); }
+  function statoCorrezioni() { try { return JSON.parse(localStorage.getItem("vocabolario_corretti") || "{}"); } catch (e) { return {}; } }
+  function coda() { try { return JSON.parse(localStorage.getItem("vocabolario_in_attesa") || "[]"); } catch (e) { return []; } }
+  function manda(c) {
+    return fetch(RICEVITORE, { method: "POST", headers: { "Content-Type": "text/plain;charset=UTF-8" }, body: JSON.stringify(c), cache: "no-store" })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw new Error(j.errore || ("HTTP " + r.status)); return j; }); });
+  }
+  function svuotaCoda() {
+    var q = coda(); if (!q.length) return;
+    var c = q[0];
+    manda(c).then(function () { var r = coda(); r.shift(); localStorage.setItem("vocabolario_in_attesa", JSON.stringify(r)); svuotaCoda(); })
+      .catch(function () { setTimeout(svuotaCoda, 120000); });
+  }
   document.addEventListener("click", function (ev) {
     var a = ev.target.closest && ev.target.closest("a[data-correzione]");
-    if (!a || !G.token) return;
+    if (!a) return;
     ev.preventDefault();
-    var u = new URL(a.href);
-    a.textContent = "invio…";
-    chiama("/issues", "POST", { title: u.searchParams.get("title"), body: u.searchParams.get("body"), labels: ["correzione"] }).then(function (j) {
-      a.textContent = "✔ registrata (#" + j.number + ")"; a.href = j.html_url;
-    }).catch(function (e) { a.textContent = "✖ " + e.message; });
+    var c = CORR[+a.getAttribute("data-correzione")];
+    if (!c) return;
+    var st = statoCorrezioni(); st[chiaveCorr(c)] = c.esito; localStorage.setItem("vocabolario_corretti", JSON.stringify(st));
+    var fratelli = a.parentNode.querySelectorAll("a[data-correzione]");
+    for (var i = 0; i < fratelli.length; i++) { fratelli[i].classList.remove("fatto"); fratelli[i].textContent = fratelli[i].textContent.replace(" ✔", ""); }
+    a.classList.add("fatto");
+    var etichetta = c.esito === "giusta" ? "👍 Giusta" : "👎 Sbagliata";
+    a.textContent = etichetta + " · invio…";
+    var nota = a.parentNode.querySelector("small.vuoto") || a.parentNode.appendChild(document.createElement("small"));
+    nota.className = "vuoto";
+    manda(c).then(function () {
+      a.textContent = etichetta + " ✔";
+      nota.textContent = "Registrata. La rete la impara da sola alla prossima lezione (di solito entro mezz'ora).";
+    }).catch(function () {
+      var q = coda(); q.push(c); localStorage.setItem("vocabolario_in_attesa", JSON.stringify(q));
+      a.textContent = etichetta + " ✔";
+      nota.textContent = "Ricevuta. Il sito non risponde in questo momento: la pagina la rimanda da sola appena può.";
+      setTimeout(svuotaCoda, 120000);
+    });
   });
+  svuotaCoda();
   function pannelloGit() {
     $("gitToken").value = G.token;
     $("gitSalva").onclick = function () {

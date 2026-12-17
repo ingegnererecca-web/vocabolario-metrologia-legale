@@ -1,0 +1,51 @@
+name: Impara dalle correzioni della pagina (Giusta / Sbagliata)
+
+# Ogni 10 minuti legge le correzioni che le persone hanno dato con i pulsanti Giusta/Sbagliata
+# della pagina (ricevitore www.recca.info/vocabolario/correzione.php), le scrive in
+# dati/correzioni.jsonl su main e, se ce ne sono di nuove, fa partire il giro che riaddestra la rete
+# riusando i documenti già scaricati (niente nuovo scaricamento delle fonti).
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: impara
+  cancel-in-progress: false
+
+jobs:
+  raccogli:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Leggi le correzioni nuove dal sito
+        id: leggi
+        run: |
+          python strumenti/correzioni.py --dal-sito https://www.recca.info/vocabolario/correzione.php | tee /tmp/esito.txt || { echo "Sito non raggiungibile adesso: si riprova tra 10 minuti"; echo "nuove=0" >> "$GITHUB_OUTPUT"; exit 0; }
+          N=$(grep -o 'NUOVE=[0-9]*' /tmp/esito.txt | cut -d= -f2)
+          echo "nuove=${N:-0}" >> "$GITHUB_OUTPUT"
+      - name: Salva su main
+        if: steps.leggi.outputs.nuove != '0'
+        run: |
+          git config user.name "vocabolario-bot"
+          git config user.email "vocabolario-bot@users.noreply.github.com"
+          git add dati/correzioni.jsonl dati/correzioni_sito.json
+          git commit -m "Correzioni dalla pagina: ${{ steps.leggi.outputs.nuove }} nuove"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+      - name: "Fai partire la lezione della rete (giro con i documenti già scaricati)"
+        if: steps.leggi.outputs.nuove != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST repos/${{ github.repository }}/actions/workflows/aggiorna.yml/dispatches -f ref=main -f "inputs[riusa_ore]=720"
+          echo "Lezione avviata: tra 20-30 minuti le correzioni sono nella pagina."

@@ -31,3 +31,20 @@ def test_applica_toglie_le_sbagliate_e_conferma_le_giuste(tmp_path, monkeypatch)
     s = correzioni.leggi_json(tmp_path / "termini" / "distributore.json")
     assert [d["fonte_id"] for d in s["definizioni"]] == ["it-dlgs-84-2016"]
     assert s["definizioni"][0]["confermata_da"]["autore"] == "m"
+
+
+def test_correzioni_dal_sito(tmp_path, monkeypatch):
+    monkeypatch.setattr(correzioni, "CORREZIONI", tmp_path / "c.jsonl")
+    righe = [
+        {"id": "a1", "esito": "giusta", "fonte_id": "oiml-r076-1", "riferimento": "voce T.1.1", "termine": "bilancia", "testo": "strumento per pesare"},
+        {"id": "a1", "esito": "giusta", "fonte_id": "oiml-r076-1", "riferimento": "voce T.1.1", "termine": "bilancia", "testo": "strumento per pesare"},
+        {"id": "a2", "esito": "giusta", "fonte_id": "oiml-r076-1", "riferimento": "voce T.1.1", "termine": "bilancia", "testo": "strumento per pesare"},
+        {"id": "a3", "esito": "forse", "fonte_id": "x", "riferimento": "r", "testo": "t"},
+        {"id": "a4", "esito": "sbagliata", "fonte_id": "../male", "riferimento": "r", "testo": "t"},
+        {"id": "a5", "esito": "sbagliata", "fonte_id": "oiml-r076-1", "riferimento": "voce T.1.1", "termine": "bilancia", "testo": "strumento per pesare"},
+    ]
+    # a1 una volta sola, a2 registrata, a3/a4 scartate, a5 cambia idea: vale l'ultima parola
+    assert correzioni.registra_dal_sito(righe) == 3
+    tutte = correzioni.leggi_tutte()
+    assert [c["esito"] for c in tutte] == ["giusta", "giusta", "sbagliata"] and tutte[0]["autore"] == "pagina"
+    assert correzioni.registra_dal_sito(righe) == 0

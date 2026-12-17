@@ -4,9 +4,19 @@ on:
   schedule:
     - cron: "0 5 * * 1"      # ogni lunedì alle 5:00 UTC (regola 9)
   workflow_dispatch:
+    inputs:
+      riusa_ore:
+        description: "Riusa i documenti scaricati da meno di tante ore (720 = lezione della rete dopo le correzioni, senza riscaricare)"
+        required: false
+        default: "24"
 
 permissions:
   contents: write
+
+# Un giro alla volta: se ne arriva un altro mentre uno lavora, aspetta (e ne resta in attesa uno solo, il più recente)
+concurrency:
+  group: aggiorna
+  cancel-in-progress: false
 
 jobs:
   aggiorna:
@@ -38,7 +48,7 @@ jobs:
           key: documenti-${{ github.run_id }}
           restore-keys: documenti-
       - name: Scarica le fonti (il lunedì tutto da capo; a mano si riusano i documenti scaricati da meno di un giorno)
-        run: python strumenti/scarica_fonti.py --riusa-ore ${{ github.event_name == 'schedule' && '0' || '24' }}
+        run: python strumenti/scarica_fonti.py --riusa-ore ${{ github.event_name == 'schedule' && '0' || inputs.riusa_ore || '24' }}
       - name: "Archivia le fonti originali come prova (release GitHub con impronta SHA-256, regola 25)"
         env:
           GH_TOKEN: ${{ github.token }}
