@@ -194,3 +194,10 @@ spiegazioni aggiunte. La pagina le mostra nella vista "Novità". Così chi consu
 Se un sito ufficiale rifiuta i programmi, una persona può mettere la copia ufficiale in `dati/fonti_caricate/<id>.pdf`.
 Il programma la legge, la archivia e la verifica come le altre, ma il registro dice che è stata fornita a mano e il
 controllo del contenuto resta obbligatorio. La definizione resta copiata dal programma, mai scritta a mano (regola 10).
+
+## Regola 31 (17/12/2026, Maurizio): entrano solo termini definiti con chiarezza
+Un termine entra nel vocabolario solo se una fonte lo definisce in modo esplicito, in una sezione di definizioni o terminologia,
+con la forma «termine = che cosa è». Non entrano: titoli di paragrafo, paragrafi di requisiti («shall», «must»), paragrafi
+descrittivi o facoltativi («an instrument may be equipped with…»), proposte della rete neurale non confermate da una persona.
+La traduzione rende soltanto ciò che la fonte dice. Nulla del testo ufficiale viene scelto, completato o riassunto di nostra iniziativa.
+Significato semplice, scopo, importanza e disegni restano, come blocchi separati e dichiarati «spiegazione della redazione» (decisione di Maurizio, 17/12/2026).

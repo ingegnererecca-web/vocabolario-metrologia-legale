@@ -175,16 +175,26 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
     # Capitoli del documento: "T Terminology", "2 TERMINOLOGY", "3 Terms relating to quantity", "1 Scope"...
     # (senza i puntini dell'indice). Si leggono i capitoli il cui titolo parla di terminologia o definizioni.
     capitoli = [m for m in re.finditer(r"(?m)^\s*(T|\d{1,2})\s*\.?[ \t]+([A-Z][^\n]{2,80}?)\s*$", testo) if not re.search(r"\.{4,}", m.group(0))]
+
+    def fine_sezione(da: int, fine_capitolo: int) -> int:
+        # la sezione di terminologia finisce al capitolo successivo o, prima, a un annesso/appendice/bibliografia
+        m2 = _FINE_TERMINOLOGIA.search(testo, da, fine_capitolo)
+        return m2.start() if m2 else fine_capitolo
+
     spezzoni = []
     for i, m in enumerate(capitoli):
         if re.search(r"(?i)terminolog|\bterms\b|definition", m.group(2)):
             fine = capitoli[i + 1].start() if i + 1 < len(capitoli) else len(testo)
-            spezzoni.append((m.end(), fine))
+            spezzoni.append((m.end(), fine_sezione(m.end(), fine)))
     if not spezzoni:
         titolo = re.search(r"(?im)^\s*(Terminology|Terms and definitions|Definitions)\s*(\([^)\n]*\))?\s*$", testo)
         if not titolo:
             return []
-        spezzoni = [(titolo.end(), len(testo))]
+        # senza capitoli riconoscibili la sezione finisce al primo titolo di capitolo che segue (non a fine documento:
+        # altrimenti entrerebbero i paragrafi di requisiti, che non sono definizioni)
+        dopo = [m for m in capitoli if m.start() > titolo.end()]
+        fine = dopo[0].start() if dopo else len(testo)
+        spezzoni = [(titolo.end(), fine_sezione(titolo.end(), fine))]
     risultati = []
     for inizio_sez, fine_sez in spezzoni:
         risultati.extend(_voci_sezione(testo, inizio_sez, fine_sez))
@@ -214,11 +224,20 @@ def sembra_un_termine(termine: str) -> bool:
 
 
 _REQUISITO = re.compile(r"\b(shall|must|should)\b|\b(deve|devono|dovrà|dovranno)\b", re.I)
+_FINE_TERMINOLOGIA = re.compile(r"(?m)^\s*(?:Annex|Appendix|Bibliography|Allegato|Annexe|Anhang)\b")
+# Paragrafo descrittivo o facoltativo ("An instrument may be equipped with…", "If a respective OIML Certificate exists…"):
+# comincia con un articolo o una congiunzione e contiene un verbo di prescrizione o facoltà nelle prime parole
+_PRESCRIZIONE_DEBOLE = re.compile(
+    r"^(?:The|A|An|Each|Every|All|Any|If|When|Where|Whenever|For|In|On|This|These|It|They|Unless|Subject to)\b(?:[^.;:]|(?<=\d)\.(?=\d)){0,200}?\b(?:may|shall|must|should|need not|is permitted|are permitted|is required|are required|is not required)\b",
+    re.I,
+)
 
 
 def sembra_un_requisito(definizione: str) -> bool:
-    """Un paragrafo che prescrive ("the instrument shall…") non è una definizione, anche se ha un titolo corto."""
-    return bool(_REQUISITO.search(definizione[:220]))
+    """Un paragrafo che prescrive ("the instrument shall…") o concede ("an instrument may be equipped…")
+    non è una definizione, anche se ha un titolo corto. Una definizione nomina la cosa definita
+    ("instrument that…", "device for…", "quantity of…"), non dice che cosa si deve o si può fare."""
+    return bool(_REQUISITO.search(definizione[:220])) or bool(_PRESCRIZIONE_DEBOLE.match(definizione.strip()))
 
 
 def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
