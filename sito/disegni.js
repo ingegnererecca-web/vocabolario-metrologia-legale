@@ -1041,14 +1041,31 @@
     cerchio: '<circle cx="9" cy="8" r="6" fill="#d7ecd5" stroke="#1f4fd1" stroke-width="2"/>',
     display: '<rect x="1" y="2" width="16" height="12" rx="2" fill="#102030"/><text x="9" y="11.5" font-size="8" font-family="Arial" text-anchor="middle" fill="#3ee07a">8,8</text>',
     peso: '<path d="M3 14 L15 14 L12.5 5 L5.5 5 Z" fill="#8a96a3" stroke="#1f3a5f"/><rect x="7" y="2.5" width="4" height="2.5" fill="#8a96a3" stroke="#1f3a5f" stroke-width=".7"/>',
+    curva: '<path d="M1 14 Q5 14 7 7 Q9 1 11 7 Q13 14 17 14" fill="none" stroke="#0b6bcb" stroke-width="1.8"/>',
+    tratteggio: '<line x1="9" y1="1" x2="9" y2="15" stroke="#1f3a5f" stroke-width="1.6" stroke-dasharray="3 2"/>',
+    frecciablu: '<line x1="3" y1="8" x2="15" y2="8" stroke="#0b6bcb" stroke-width="1.6"/><path d="M1 8 L5 5 L5 11 Z M17 8 L13 5 L13 11 Z" fill="#0b6bcb"/>',
+    bandau: '<rect x="5" y="2" width="8" height="12" fill="#0b6bcb" fill-opacity=".3"/>',
+    bandaU: '<rect x="1" y="2" width="16" height="12" fill="#1b8a4b" fill-opacity=".3"/><rect x="5" y="2" width="8" height="12" fill="#0b6bcb" fill-opacity=".2"/>',
+    scatola: '<rect x="3" y="2" width="12" height="12" rx="1.5" fill="#e8c88a" stroke="#1f3a5f"/>',
     verde: '<circle cx="9" cy="8" r="5" fill="#1b8a4b"/>',
     fascia: '<rect x="1" y="3" width="16" height="10" fill="#1b8a4b" fill-opacity=".18"/><line x1="1" y1="3" x2="17" y2="3" stroke="#1b8a4b" stroke-width="1.6"/><line x1="1" y1="13" x2="17" y2="13" stroke="#1b8a4b" stroke-width="1.6"/>',
     erroreblu: '<rect x="1" y="3" width="16" height="10" rx="2" fill="#fff" stroke="#0b6bcb"/><text x="9" y="11.5" font-size="8.5" font-weight="bold" font-family="Arial" text-anchor="middle" fill="#0b6bcb">E</text>',
     errore: '<rect x="1" y="3" width="16" height="10" rx="2" fill="#fff" stroke="#c0392b"/><text x="9" y="11.5" font-size="8.5" font-weight="bold" font-family="Arial" text-anchor="middle" fill="#c0392b">E</text>'
   };
+  var MKO = {
+    "incertezza tipo della media": "",
+    "incertezza estesa": "", "incertezza tipo composta": "bandau",
+    "valore del campione": "peso", "quantità nominale": "scatola", "grandezza misurata (misurando)": "peso"
+  };
+  var MKO_ID = {
+    "incertezza-tipo": { "scarto tipo sperimentale delle letture": "frecciablu", "singola lettura": "curva" },
+    "incertezza-estesa": { "incertezza estesa": "bandaU" }, "fattore-di-copertura": { "incertezza estesa": "bandaU" },
+    "intervallo-di-copertura": { "valore misurato": "tratteggio" }, "incertezza-di-misura": { "valore misurato": "tratteggio" }
+  };
   function icona(k) { return MK[k] ? '<svg ' + NS + ' viewBox="0 0 18 16" width="18" height="16" class="mk" aria-hidden="true">' + MK[k] + '</svg>' : ''; }
   /* sceglie il pallino dal significato del simbolo e solo se quell'elemento c'è davvero nel disegno */
   function pallino(sig, dis, conBersaglio) {
+    if (/^numero/.test(sig)) return '';
     var m = sig.toLowerCase(), ins = dis.indexOf('fill="#102030"') >= 0, tgt = (conBersaglio && !ins) || dis.indexOf('r="44"') >= 0, pe = dis.indexOf('fill="#8a96a3"') >= 0;
     if (tgt) {
       if (/errore sistematico/.test(m)) return dis.indexOf('stroke="#c0392b" stroke-width="1.6"') >= 0 || conBersaglio ? 'freccia' : '';
@@ -1078,7 +1095,7 @@
     h += (d.svg || '');
     if (fo && fo.f) {
       h += '<div class="formula">' + fo.f + '</div>';
-      if (fo.simboli && fo.simboli.length) h += '<table class="simboli"><tbody>' + fo.simboli.map(function (r) { var k = r.length > 2 ? r[2] : pallino(r[1], d.svg || '', !!idB); return '<tr><td class="mkc">' + icona(k) + '</td><td class="simb">' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table>';
+      if (fo.simboli && fo.simboli.length) h += '<table class="simboli"><tbody>' + fo.simboli.map(function (r) { var ido = MKO_ID[s.id] || MKO_ID[d.collegato] || {}, k = r.length > 2 ? r[2] : (r[1] in ido ? ido[r[1]] : (r[1] in MKO ? MKO[r[1]] : pallino(r[1], d.svg || '', !!idB))); return '<tr><td class="mkc">' + icona(k) + '</td><td class="simb">' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table>';
       if (fo.fonte) h += '<div class="nota">Riferimento della formula: ' + fo.fonte + '.</div>';
     }
     if (d.collegato) h += '<div class="nota">Illustrazione del termine italiano con lo stesso significato: <a href="#termine/' + d.collegato + '">' + d.collegato.replace(/-/g, ' ') + '</a>.</div>';
