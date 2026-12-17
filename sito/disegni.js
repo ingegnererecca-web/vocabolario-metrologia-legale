@@ -831,23 +831,24 @@
      Distanza dal centro = ampiezza dell'errore. Cerchio blu = errore massimo tollerato (EMT) di esempio.
      Scala: raggio 46 = 0,020 kWh (5 % di 0,400 kWh), quindi 1 % = 9,2 unità. */
   function bersaglioRecca() {
-    var U = [[0.3, -0.5], [-0.8, 0.2], [0.6, 0.7], [-0.2, -1.0], [1.0, 0.1], [-0.6, -0.6], [0.1, 0.9], [-1.1, 0.5], [0.8, -0.9], [-0.3, 0.3]];
+    var U = [[0.3, -0.5], [-0.8, 0.2], [0.6, 0.7], [-0.2, -1.0], [1.0, 0.1], [-0.6, -0.6], [0.1, 0.9], [-1.1, 0.5], [0.2, -0.8], [-0.3, 0.3]];
     var casi = [
-      { l: "A", cx: 90, sp: 6, sh: [0, 0], righe: ["media valori misurati: 0,400 kWh", "errore sistematico ≈ 0", "s ≈ 0,003 kWh (dev. standard sper.)", "errori tutti entro l'EMT"], esito: ["giustezza alta", "precisione alta", "ACCURATEZZA ALTA"], col: C.ok },
-      { l: "B", cx: 270, sp: 18, sh: [0, 0], righe: ["media valori misurati: 0,400 kWh", "errore sistematico ≈ 0", "s ≈ 0,008 kWh (dev. standard sper.)", "errori entro l'EMT"], esito: ["giustezza alta", "precisione bassa", "ACCURATEZZA BASSA"], col: C.giallo },
-      { l: "C", cx: 450, sp: 6, sh: [20, -19], righe: ["media valori misurati: 0,412 kWh", "errore sistematico ≈ +0,012 kWh", "s ≈ 0,003 kWh (dev. standard sper.)", "entro l'EMT, ma sempre positivi"], esito: ["giustezza bassa", "precisione alta", "ACCURATEZZA BASSA"], col: C.giallo },
-      { l: "D", cx: 630, sp: 18, sh: [20, -19], righe: ["media valori misurati: 0,412 kWh", "errore sistematico ≈ +0,012 kWh", "s ≈ 0,008 kWh (dev. standard sper.)", "alcuni errori oltre l'EMT"], esito: ["giustezza bassa", "precisione bassa", "ACCURATEZZA BASSA"], col: C.no }
+      { l: "A", cx: 90, sp: 6, sh: [0, 0], righe: ["media valori misurati: 0,400 kWh", "errore sistematico ≈ 0", "s ≈ 0,002 kWh (dev. standard sper.)", "errori tutti entro l'EMT"], esito: ["giustezza alta", "precisione alta", "ACCURATEZZA ALTA"], col: C.ok },
+      { l: "B", cx: 270, sp: 20, sh: [0, 0], righe: ["media valori misurati: 0,400 kWh", "errore sistematico ≈ 0", "s ≈ 0,006 kWh (dev. standard sper.)", "errori entro l'EMT"], esito: ["giustezza alta", "precisione bassa", "ACCURATEZZA BASSA"], col: C.giallo },
+      { l: "C", cx: 450, sp: 6, sh: [0, -28], righe: ["media valori misurati: 0,412 kWh", "errore sistematico ≈ +0,012 kWh", "s ≈ 0,002 kWh (dev. standard sper.)", "entro l'EMT, ma sempre positivi"], esito: ["giustezza bassa", "precisione alta", "ACCURATEZZA BASSA"], col: C.giallo },
+      { l: "D", cx: 630, sp: 20, sh: [0, -28], righe: ["media valori misurati: 0,412 kWh", "errore sistematico ≈ +0,012 kWh", "s ≈ 0,006 kWh (dev. standard sper.)", "un errore oltre l'EMT"], esito: ["giustezza bassa", "precisione bassa", "ACCURATEZZA BASSA"], col: C.no }
     ];
     var cy = 200, DUR = 18, h = '';
     function kt(a) { return a.map(function (x) { return x.toFixed(3); }).join(';'); }
     h += '<rect x="0" y="0" width="720" height="500" rx="12" fill="' + C.fondo + '"/>';
     h += t(360, 16, "valore di riferimento (campione di misura): 0,400 kWh di energia attiva", { a: "middle", f: 11, b: true }) + t(360, 30, "cerchio blu: errore massimo tollerato (EMT), esempio ± 0,020 kWh", { a: "middle", f: 10 });
     h += '<path d="M14 62 q0 -10 10 -10 h322 q10 0 10 10" fill="none" stroke="' + C.linea + '"/>' + '<a href="#termine/giustezza-di-misura">' + t(180, 46, "errore sistematico ≈ 0: GIUSTEZZA ALTA", { a: "middle", f: 11, b: true, c: C.acc }) + '</a>';
-    h += '<path d="M374 62 q0 -10 10 -10 h322 q10 0 10 10" fill="none" stroke="' + C.linea + '"/>' + '<a href="#termine/giustezza-di-misura">' + t(540, 46, "errore sistematico grande: GIUSTEZZA BASSA", { a: "middle", f: 11, b: true, c: C.no }) + '</a>';
+    h += '<path d="M374 62 q0 -10 10 -10 h322 q10 0 10 10" fill="none" stroke="' + C.linea + '"/>' + '<a href="#termine/giustezza-di-misura"><g><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.66;0.67;0.96;1" dur="' + DUR + 's" repeatCount="indefinite" calcMode="discrete"/>' + t(540, 46, "errore sistematico grande: GIUSTEZZA BASSA", { a: "middle", f: 11, b: true, c: C.no }) + '</g>' +
+      '<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.67;0.96;1" dur="' + DUR + 's" repeatCount="indefinite" calcMode="discrete"/>' + t(540, 46, "dopo la regolazione: GIUSTEZZA ALTA", { a: "middle", f: 11, b: true, c: C.acc }) + '</g></a>';
     casi.forEach(function (c, i) {
       var piccola = c.sp < 10;
       h += t(c.cx, 74, piccola ? "errore casuale piccolo" : "errore casuale grande", { a: "middle", f: 10, b: true }) + t(c.cx, 86, piccola ? "precisione alta" : "precisione bassa", { a: "middle", f: 10 });
-      h += t(c.cx, 98, piccola ? "incertezza di misura piccola" : "incertezza di misura grande", { a: "middle", f: 10 });
+      h += t(c.cx, 98, piccola ? "contributo all'incertezza piccolo" : "contributo all'incertezza grande", { a: "middle", f: 10 });
       h += '<rect x="' + (c.cx - 80) + '" y="' + (cy - 82) + '" width="160" height="164" fill="#fff" stroke="' + C.linea + '"/>' + t(c.cx - 72, cy - 66, c.l, { f: 15, b: true, c: i < 2 ? C.linea : C.no });
       h += '<circle cx="' + c.cx + '" cy="' + cy + '" r="70" fill="#f3b6b6" stroke="' + C.linea + '"/>';
       h += '<circle cx="' + c.cx + '" cy="' + cy + '" r="58" fill="#f6c9c9" stroke="#888"/>';
@@ -862,7 +863,7 @@
         var x = c.cx + c.sh[0] + u[0] * c.sp, y = cy + c.sh[1] + u[1] * c.sp, a = 0.02 + k * 0.022;
         h += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="4" fill="#f2d21b" stroke="#6b5a00" stroke-width="0.8" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="' + kt([0, a, a + 0.01, 0.97, 1]) + '" dur="' + DUR + 's" repeatCount="indefinite"/></circle>';
       });
-      var mx = c.cx + c.sh[0] - 0.02 * c.sp, my = cy + c.sh[1] - 0.03 * c.sp;
+      var mx = c.cx + c.sh[0] - 0.08 * c.sp, my = cy + c.sh[1] - 0.02 * c.sp;
       h += '<circle cx="' + mx.toFixed(1) + '" cy="' + my.toFixed(1) + '" r="5" fill="#d9241b" stroke="#fff" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="' + kt([0, 0.26, 0.28, 0.97, 1]) + '" dur="' + DUR + 's" repeatCount="indefinite"/></circle>';
       h += '</g>';
       h += '<circle cx="' + c.cx + '" cy="' + cy + '" r="4.5" fill="#1f4fd1" stroke="#fff"/>';
@@ -877,17 +878,27 @@
           t(c.cx, 110, "NON LEGALE: favorisce sempre una parte", { a: "middle", f: 10, b: true, c: C.no }) + '</g>';
       }
       var ty = cy + 98;
-      c.righe.forEach(function (r, k) { h += t(c.cx, ty + k * 14, r, { a: "middle", f: 9.5 }); });
-      h += t(c.cx, ty + 62, c.esito[0] + " + " + c.esito[1], { a: "middle", f: 10, b: true });
-      h += t(c.cx, ty + 77, c.esito[2], { a: "middle", f: 11, b: true, c: c.col });
+      function blocco(righe, esito, col) {
+        var b = '';
+        righe.forEach(function (r, k) { b += t(c.cx, ty + k * 14, r, { a: "middle", f: 9.5 }); });
+        b += t(c.cx, ty + 62, esito[0] + " + " + esito[1], { a: "middle", f: 10, b: true });
+        return b + t(c.cx, ty + 77, esito[2], { a: "middle", f: 11, b: true, c: col });
+      }
+      if (c.sh[0] || c.sh[1]) { /* dopo la regolazione i numeri cambiano */
+        var dopo = piccola ? [["dopo la regolazione:", "media valori misurati: 0,400 kWh", "errore sistematico ≈ 0", "errori tutti entro l'EMT"], ["giustezza alta", "precisione alta", "ACCURATEZZA ALTA"], C.ok]
+          : [["dopo la regolazione:", "media valori misurati: 0,400 kWh", "errore sistematico ≈ 0", "errori entro l'EMT"], ["giustezza alta", "precisione bassa", "ACCURATEZZA BASSA"], C.giallo];
+        h += '<g><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="' + kt([0, 0.66, 0.67, 0.96, 1]) + '" dur="' + DUR + 's" repeatCount="indefinite" calcMode="discrete"/>' + blocco(c.righe, c.esito, c.col) + '</g>';
+        h += '<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="' + kt([0, 0.66, 0.67, 0.96, 1]) + '" dur="' + DUR + 's" repeatCount="indefinite" calcMode="discrete"/>' + blocco(dopo[0], dopo[1], dopo[2]) + '</g>';
+      } else h += blocco(c.righe, c.esito, c.col);
     });
     /* asse verticale: segno dell'errore */
+    h += t(360, 404, "Analogia: la grandezza misurata ha una sola dimensione. Conta solo lo spostamento in verticale (+ in alto, − in basso);", { a: "middle", f: 10, c: "#555" }) + t(360, 417, "lo spostamento in orizzontale serve solo a non sovrapporre i punti. Valori di esempio, coerenti con il disegno.", { a: "middle", f: 10, c: "#555" });
     h += t(8, 150, "+", { f: 16, b: true }) + t(8, 252, "−", { f: 16, b: true });
     /* didascalie che cambiano con le fasi */
     var fasi = [
-      [0, 0.26, "1) Ogni punto giallo è un valore misurato | il punto blu è il valore di riferimento del campione di misura"],
+      [0, 0.26, "1) Ogni punto giallo è un valore misurato in condizioni di ripetibilità | il punto blu è il valore di riferimento del campione di misura"],
       [0.26, 0.34, "2) Punto rosso = media dei valori misurati: distanza dal blu = errore sistematico | sparpagliamento dei gialli = errore casuale"],
-      [0.34, 0.58, "3) TARATURA: il confronto con il campione di misura stabilisce l'errore sistematico (freccia) | lo strumento di misura non viene toccato"],
+      [0.34, 0.58, "3) TARATURA: confronto con il campione di misura: si stima l'errore sistematico (freccia) con la sua incertezza | lo strumento di misura non viene toccato"],
       [0.58, 0.96, "4) REGOLAZIONE: operazioni sullo strumento di misura, la media torna sul valore di riferimento | C diventa come A; D come B: l'errore casuale resta"],
       [0.96, 1, " "]
     ];
@@ -906,15 +917,15 @@
   var MID_FRASE = '<div class="spiega-b"><b>Caso C, zona arancione: NON LEGALE.</b> Tutti gli errori stanno entro l\'errore massimo tollerato, ma sono sempre dalla stessa parte. Requisito della direttiva, parola per parola:</div><blockquote class="cit">«Il contatore non deve sfruttare gli errori massimi tollerati o favorire sistematicamente una parte.»</blockquote>' +
     '<div class="nota">Direttiva 2014/32/UE (MID), allegato V (MI-003, contatori di energia elettrica attiva), punto 3 «Errori massimi tollerati», testo italiano della Gazzetta ufficiale dell\'Unione europea L 96 del 29.3.2014: <a href="https://eur-lex.europa.eu/eli/dir/2014/32/oj" target="_blank" rel="noopener">EUR-Lex</a> · <a href="https://github.com/ingegnererecca-web/vocabolario-metrologia-legale/releases/download/archivio-20261216-2358/ue-2014-32.html" target="_blank" rel="noopener">copia archiviata</a>. La stessa frase compare negli allegati sui contatori dell\'acqua, del gas e di energia termica.</div>';
   var BERS = {
-    "accuratezza-di-misura": "L'accuratezza è la vicinanza di ogni valore misurato al valore vero: servono insieme <b>errore casuale piccolo</b> (precisione alta) ed <b>errore sistematico piccolo</b> (giustezza alta). Solo il caso A ha accuratezza alta. Nel caso B la giustezza è alta, ma i singoli valori misurati sono lontani dal centro: l'accuratezza è bassa.",
-    "precisione-di-misura": "La precisione riguarda solo quanto i valori misurati (punti gialli) sono vicini <b>tra loro</b>, non quanto sono vicini al valore di riferimento: precisione alta in A e C, bassa in B e D. C ha precisione alta ma errore sistematico grande: la precisione da sola non basta.",
-    "incertezza-di-misura": "L'incertezza di misura caratterizza la dispersione dei valori attribuiti al misurando: nuvola stretta (A, C) = incertezza piccola, nuvola larga (B, D) = incertezza grande. Non dice se la media è sul valore di riferimento: per questo serve la taratura con il campione di misura.",
-    "errore-di-misura": "Ogni punto giallo ha il suo errore di misura: valore misurato meno valore di riferimento, cioè la distanza dal punto blu, con il segno (sopra = positivo, sotto = negativo). Senza un valore di riferimento l'errore non si può conoscere.",
-    "errore-sistematico-di-misura": "L'errore sistematico è la componente dell'errore di misura che resta costante nelle misure ripetute: è lo spostamento del punto rosso (media dei valori misurati) dal punto blu (valore di riferimento). In C e D vale circa +0,012 kWh: errori sempre positivi. Nel caso C tutti gli errori stanno dentro l'errore massimo tollerato, ma sono sempre dalla stessa parte (zona arancione): il contatore indica sempre un po' più energia di quella che è davvero passata, e chi paga in base all'indicazione paga sempre di più. Un contatore così è NON LEGALE, anche se ogni singolo errore è entro il limite: viola il requisito della direttiva MID riportato qui sotto. La regolazione lo riduce.",
+    "accuratezza-di-misura": "L'accuratezza è la vicinanza tra un valore misurato e il valore vero del misurando. Il valore vero non si può conoscere: nello schema ne fa le veci il valore di riferimento del campione di misura (punto blu). Servono insieme <b>errore casuale piccolo</b> (precisione alta) ed <b>errore sistematico piccolo</b> (giustezza alta). Solo il caso A ha accuratezza alta. Nel caso B la giustezza è alta, ma i singoli valori misurati sono lontani dal centro: l'accuratezza è bassa.",
+    "precisione-di-misura": "La precisione riguarda solo quanto i valori misurati (punti gialli) sono vicini <b>tra loro</b>, non quanto sono vicini al valore di riferimento. Dipende dalle condizioni in cui si ripete la misurazione: qui condizioni di ripetibilità (stesso strumento, stesso operatore, stesso luogo, poco tempo). Precisione alta in A e C, bassa in B e D. C ha precisione alta ma errore sistematico grande: la precisione da sola non basta.",
+    "incertezza-di-misura": "L'incertezza di misura è un parametro non negativo che caratterizza la dispersione dei valori attribuiti al misurando. Non è un errore e non è un cerchio che contiene di sicuro il valore vero: si dichiara con un livello di fiducia. La dispersione dei punti gialli (deviazione standard sperimentale s) è solo uno dei suoi contributi (valutazione di tipo A della guida JCGM 100:2008): piccolo in A e C, grande in B e D. L'incertezza si valuta dopo aver corretto gli errori sistematici conosciuti, come chiede la stessa guida: per C e D l'errore sistematico va prima stimato con la taratura e corretto, e l'incertezza della taratura si aggiunge. Il cerchio blu NON è l'incertezza: è l'errore massimo tollerato.",
+    "errore-di-misura": "Ogni punto giallo ha il suo errore di misura: valore misurato meno valore di riferimento, cioè lo spostamento in verticale dal punto blu, con il segno (sopra = positivo, sotto = negativo). Senza un valore di riferimento l'errore non si può conoscere.",
+    "errore-sistematico-di-misura": "L'errore sistematico è la componente dell'errore di misura che, nelle misure ripetute, resta costante o varia in modo prevedibile: lo stima lo spostamento del punto rosso (media dei valori misurati) dal punto blu (valore di riferimento). In C e D vale circa +0,012 kWh: errori sempre positivi. Nel caso C tutti gli errori stanno dentro l'errore massimo tollerato, ma sono sempre dalla stessa parte (zona arancione): il contatore indica sempre un po' più energia di quella che è davvero passata, e chi paga in base all'indicazione paga sempre di più. Un contatore così è NON LEGALE, anche se ogni singolo errore è entro il limite: viola il requisito della direttiva MID riportato qui sotto. La regolazione lo riduce.",
     "errore-casuale-di-misura": "L'errore casuale è la componente dell'errore di misura che varia in modo imprevedibile nelle misure ripetute: è lo sparpagliamento dei punti gialli attorno al punto rosso, misurato dalla deviazione standard sperimentale s. Piccolo in A e C, grande in B e D. La regolazione non lo toglie: D diventa come B, non come A.",
-    "taratura": "La taratura stabilisce la relazione tra le indicazioni dello strumento di misura e i valori dati dal campione di misura (freccia blu, fase 3), senza toccare lo strumento. Uno strumento come C si può tarare benissimo: dopo la taratura si conosce il suo errore sistematico, circa +0,012 kWh.",
+    "taratura": "La taratura stabilisce la relazione tra le indicazioni dello strumento di misura e i valori dati dal campione di misura, ciascuno con la sua incertezza (freccia blu, fase 3), senza toccare lo strumento. Uno strumento come C si può tarare benissimo: dopo la taratura si conosce una stima del suo errore sistematico, circa +0,012 kWh, con la sua incertezza.",
     "regolazione-di-un-sistema-di-misura": "La regolazione è l'insieme di operazioni sullo strumento di misura perché dia le indicazioni prescritte (fase 4): la media dei valori misurati torna sul valore di riferimento. Riduce l'errore sistematico (C diventa come A) ma non l'errore casuale (D diventa come B). Nello schema originale questa operazione è chiamata \"calibrazione\".",
-    "errore-massimo-tollerato": "Il cerchio blu è l'errore massimo tollerato (qui un esempio di ± 0,020 kWh, non il limite di legge di un contatore di energia elettrica attiva): dentro, zona verde, l'errore di misura è ammesso; fuori, zona rossa, no. In D alcuni errori escono. C resta dentro, ma con errori sempre positivi, cioè sempre dalla stessa parte (zona arancione): stare entro l'errore massimo tollerato non basta, perché la direttiva MID chiede anche di non favorire sistematicamente una parte (testo qui sotto). Un contatore come C è NON LEGALE."
+    "errore-massimo-tollerato": "Il cerchio blu è l'errore massimo tollerato (qui un esempio di ± 0,020 kWh, non il limite di legge di un contatore di energia elettrica attiva): dentro, zona verde, l'errore di misura è ammesso; fuori, zona rossa, no. In D un errore esce. C resta dentro, ma con errori sempre positivi, cioè sempre dalla stessa parte (zona arancione): stare entro l'errore massimo tollerato non basta, perché la direttiva MID chiede anche di non favorire sistematicamente una parte (testo qui sotto). Un contatore come C è NON LEGALE."
   };
 
   /* Regola di Maurizio (17/12): ogni parola tecnica dei disegni deve essere un termine con scheda nel vocabolario.
