@@ -42,6 +42,17 @@ def _togli_righe_di_servizio(testo: str, schemi: list[str]) -> str:
     return "\n".join(r for r in testo.split("\n") if not any(x.match(r.strip()) for x in regex))
 
 
+_CAMPI_LETTURA = ("colonne", "lingue_colonne", "tolleranza_spazi", "scarta_testo_ruotato", "legature", "righe_di_servizio", "formato")
+
+
+def impronta_lettura(fonte: dict) -> str:
+    """Riassunto dei campi della fonte che cambiano il testo ricavato dal documento (non la definizione estratta)."""
+    import hashlib
+    import json as _json
+    base = {k: fonte.get(k) for k in _CAMPI_LETTURA if fonte.get(k) is not None}
+    return hashlib.sha256(_json.dumps(base, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
+
+
 def _divisione_colonne(pagina) -> float:
     """Trova la linea verticale che separa le due colonne.
 
@@ -364,12 +375,16 @@ def main() -> int:
         if a.solo and id_fonte != a.solo:
             continue
         prima = registro.get(id_fonte) or {}
+        # Il documento in cache si riusa solo se anche il modo di leggerlo è lo stesso: se cambiano colonne,
+        # tolleranza degli spazi, testo ruotato o ritaglio, il testo va rifatto dal documento originale.
+        impronta = impronta_lettura(fonte)
         if a.riusa_ore and prima.get("ok") and prima.get("url") == fonte.get("url") and file_testo(id_fonte).exists() \
-                and _ore_da(prima.get("quando")) < a.riusa_ore:
-            esito = dict(prima, riusato=True)
+                and _ore_da(prima.get("quando")) < a.riusa_ore and prima.get("impronta_lettura", impronta) == impronta:
+            esito = dict(prima, riusato=True, impronta_lettura=impronta)
             print(f"=    {id_fonte}: riusato dalla cache (scaricato {prima.get('quando', '')[:16]})")
         else:
             esito = scarica(fonte)
+            esito["impronta_lettura"] = impronta
         if esito.get("ok"):
             try:
                 nuove = parti_oiml(file_cache(id_fonte, "pdf").read_bytes() if file_cache(id_fonte, "pdf").exists() else b"",
