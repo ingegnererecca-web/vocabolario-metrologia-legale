@@ -11,12 +11,12 @@
    "id": "ie-metrology-act-1996",
    "ente": "Irlanda (Oireachtas)",
    "titolo": "Metrology Act, 1996 (No. 27 of 1996), section 2 (Interpretation)",
-   "edizione": "testo aggiornato (Revised Acts, Law Reform Commission)",
+   "edizione": "testo approvato (Irish Statute Book); le modifiche successive sono nel testo aggiornato della Law Reform Commission",
    "lingua_originale": "en",
    "formato": "html",
-   "url": "https://revisedacts.lawreform.ie/eli/1996/act/27/revised/en/html",
+   "url": "https://www.irishstatutebook.ie/eli/1996/act/27/enacted/en/print.html",
    "url_alternativi": [
-    "https://www.irishstatutebook.ie/eli/1996/act/27/enacted/en/print.html",
+    "https://revisedacts.lawreform.ie/eli/1996/act/27/revised/en/html",
     "https://www.irishstatutebook.ie/eli/1996/act/27/section/2"
    ],
    "stile": "virgolette",
@@ -115,7 +115,20 @@
     "https://www.gob.mx/cms/uploads/attachment/file/564728/Ley_de_Infraestructura_de_la_Calidad.pdf"
    ],
    "sezione": "Artículo 4",
-   "controllo_contenuto": "Infraestructura de la Calidad"
+   "controllo_contenuto": "Infraestructura de la Calidad",
+   "stile": "romano_due_punti",
+   "sezione_intera": true,
+   "ritaglio": {
+    "da": "Artículo 4\\. Para los efectos de la presente Ley se entiende por",
+    "a": "(?m)^Artículo 5\\."
+   },
+   "righe_di_servizio": [
+    "^LEY DE INFRAESTRUCTURA DE LA CALIDAD$",
+    "^CÁMARA DE DIPUTADOS DEL H\\. CONGRESO DE LA UNIÓN.*$",
+    "^Secretaría General$",
+    "^Secretaría de Servicios Parlamentarios$",
+    "^\\d{1,3} de \\d{1,3}$"
+   ]
   },
   {
    "categoria": "estero",
@@ -135,7 +148,18 @@
     "https://eli.gov.pl/eli/DU/2022/2063/ogl"
    ],
    "sezione": "Art. 4",
-   "controllo_contenuto": "miar"
+   "controllo_contenuto": "miar",
+   "stile": "parentesi_trattino",
+   "sezione_intera": true,
+   "ritaglio": {
+    "da": "Art\\. 4\\. Użyte w ustawie określenia oznaczają",
+    "a": "(?m)^Rozdział 2$"
+   },
+   "righe_di_servizio": [
+    "^Dziennik Ustaw\\s*–\\s*\\d+\\s*–\\s*Poz\\. 2063$",
+    "^\\d{1,3}[a-z]?\\)\\s*\\(uchylony\\)$"
+   ],
+   "nota": "Il punto 11 è abrogato («(uchylony)»): la riga non fa parte della definizione del punto 10."
   },
   {
    "categoria": "estero",
@@ -175,7 +199,13 @@
     "https://narodne-novine.nn.hr/eli/sluzbeni/2014/74/1391"
    ],
    "sezione": "Članak 3",
-   "controllo_contenuto": "mjeriteljstv"
+   "controllo_contenuto": "mjeriteljstv",
+   "stile": "elenco_je",
+   "sezione_intera": true,
+   "ritaglio": {
+    "da": "(?m)^Članak 3\\.",
+    "a": "(?m)^Članak 4\\."
+   }
   },
   {
    "categoria": "estero",
@@ -192,6 +222,47 @@
    "formato": "pdf",
    "url": "https://www.gov.br/inmetro/pt-br/acesso-a-informacao/perguntas-frequentes/metrologia-legal/vocabulario-internacional-de-termos-de-metrologia-legal-viml/vocabulario_dimel-1.pdf",
    "controllo_contenuto": "Metrologia Legal"
+  },
+  {
+   "categoria": "estero",
+   "testo_ufficiale_italiano": false,
+   "estrattore": "definizioni_generiche",
+   "in_vigore": true,
+   "url_verificato": false,
+   "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+   "id": "co-decreto-1595-2015",
+   "ente": "Colombia (Presidenza della Repubblica) - testo ufficiale in spagnolo",
+   "titolo": "Decreto 1595 de 2015 (Subsistema Nacional de la Calidad), artículo 2.2.1.7.2.1 (Definiciones)",
+   "edizione": "Gestor Normativo del Departamento Administrativo de la Función Pública",
+   "lingua_originale": "es",
+   "formato": "pdf",
+   "url": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=62889",
+   "url_alternativi": [
+    "https://normograma.icfes.gov.co/docs/pdf/decreto_1595_2015.pdf"
+   ],
+   "sezione": "Artículo 2.2.1.7.2.1",
+   "controllo_contenuto": "1595"
+  },
+  {
+   "categoria": "estero",
+   "testo_ufficiale_italiano": false,
+   "estrattore": "definizioni_generiche",
+   "in_vigore": true,
+   "url_verificato": false,
+   "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
+   "id": "ws-metrology-act-2015",
+   "ente": "Samoa (Parlamento) - versione ufficiale consolidata al 31 dicembre 2022",
+   "titolo": "Metrology Act 2015, section 2 (Interpretation)",
+   "edizione": "versione ufficiale al 31 dicembre 2022 (Legislative Drafting Division)",
+   "lingua_originale": "en",
+   "formato": "pdf",
+   "url": "https://rms.paclii.org/ws/legis/consol_act_2022/ma2015142.pdf",
+   "url_alternativi": [
+    "https://mcil.gov.ws/wp-content/uploads/2023/10/Metrology-Act-2015-Eng.pdf"
+   ],
+   "stile": "virgolette",
+   "sezione": "section 2",
+   "controllo_contenuto": "Metrology"
   }
  ]
 }

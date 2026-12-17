@@ -611,8 +611,16 @@ _VOCE_TRATTINO = re.compile(r"(?m)^\s*[–—-]\s*([^:\n]{2,100}?)\s*:")
 _VOCE_TITOLO_SENZA_NUMERO = re.compile(r"(?m)^[ \t]*([a-z][a-z0-9 ()/'’,-]{1,60}?(?:[ \t]*\((?:[^()\n]|\[[^\]\n]*\])*\))?)[ \t]*\n(?=[ \t]*[a-z(][^\n]{28,})")
 # Stile «[[VOCE]] termine⏎definizione»: righe delle tabelle Term | Definition scritte dal lettore dei PDF (guide WELMEC 7.x)
 _VOCE_TABELLA = re.compile(r"(?m)^\[\[VOCE\]\][ \t]*([^\n]{2,90})[ \t]*\n(?=\S)")
+# Stile polacco «1) legalna jednostka miary – jednostkę miary, …» (Prawo o miarach, art. 4): numero con parentesi, termine, lineetta
+_VOCE_PARENTESI_TRATTINO = re.compile(r"(?m)^\s*\d{1,3}[a-z]?\)\s*([^–—\n]{2,100}?)\s+[–—]\s+(?=\S)")
+# Stile messicano «I. Acreditación: al reconocimiento …» (Ley de Infraestructura de la Calidad, art. 4): numero romano maiuscolo
+_VOCE_ROMANO_DUE_PUNTI = re.compile(r"(?m)^\s*[IVXL]{1,7}\.\s*([^:\n]{2,100}?)\s*:\s")
+# Stile croato «1. Zakonsko mjeriteljstvo je dio mjeriteljstva …» (Zakon o mjeriteljstvu, čl. 3): numero, termine, poi "je"/"su"
+_VOCE_ELENCO_JE = re.compile(r"(?m)^\s*\d{1,3}\.\s+([A-ZČĆŠŽĐ][^\n:]{2,80}?)\s+(?=(?:je|su)\b)")
 _STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA, "trattino": _VOCE_TRATTINO,
-                       "titolo_senza_numero": _VOCE_TITOLO_SENZA_NUMERO, "tabella": _VOCE_TABELLA}
+                       "titolo_senza_numero": _VOCE_TITOLO_SENZA_NUMERO, "tabella": _VOCE_TABELLA,
+                       "parentesi_trattino": _VOCE_PARENTESI_TRATTINO, "romano_due_punti": _VOCE_ROMANO_DUE_PUNTI,
+                       "elenco_je": _VOCE_ELENCO_JE}
 _NOTA_O_RIMANDO = re.compile(r"(?m)^\s*(?:NOTE|Note|NOTA|EXAMPLE|Example|Examples|ESEMPIO|Esempio|adapted from|\[OIML|\[JCGM|\[ISO|\[IEC)\b")
 # Un "termine" che comincia con una preposizione o una congiunzione è un pezzo di frase, non un termine definito
 _TERMINE_PREPOSIZIONE = re.compile(r"^(?:per|con|senza|nel|nella|nei|nelle|dal|dalla|dai|dalle|se|quando|for|with|without|when|if|pour|avec|sans|für|mit|ohne|wenn|bei)\b", re.I)
