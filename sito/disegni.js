@@ -845,10 +845,11 @@
     var cy = 200, DUR = 18, h = '';
     function kt(a) { return a.map(function (x) { return x.toFixed(3); }).join(';'); }
     h += '<rect x="0" y="0" width="720" height="500" rx="12" fill="' + C.fondo + '"/>';
-    h += t(360, 16, "valore di riferimento (campione di misura): 0,400 kWh di energia attiva", { a: "middle", f: 11, b: true }) + t(360, 30, "cerchio blu: errore massimo tollerato (EMT), esempio ± 0,020 kWh", { a: "middle", f: 10 });
-    h += '<path d="M14 62 q0 -10 10 -10 h322 q10 0 10 10" fill="none" stroke="' + C.linea + '"/>' + '<a href="#termine/giustezza-di-misura">' + t(180, 46, "errore sistematico ≈ 0: GIUSTEZZA ALTA", { a: "middle", f: 11, b: true, c: C.acc }) + '</a>';
-    h += '<path d="M374 62 q0 -10 10 -10 h322 q10 0 10 10" fill="none" stroke="' + C.linea + '"/>' + '<a href="#termine/giustezza-di-misura"><g><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.66;0.67;0.96;1" dur="' + DUR + 's" repeatCount="indefinite" calcMode="discrete"/>' + t(540, 46, "errore sistematico grande: GIUSTEZZA BASSA", { a: "middle", f: 11, b: true, c: C.no }) + '</g>' +
-      '<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.67;0.96;1" dur="' + DUR + 's" repeatCount="indefinite" calcMode="discrete"/>' + t(540, 46, "dopo la regolazione: GIUSTEZZA ALTA", { a: "middle", f: 11, b: true, c: C.acc }) + '</g></a>';
+    h += t(360, 13, "valore di riferimento (campione di misura): 0,400 kWh di energia attiva", { a: "middle", f: 11, b: true }) + t(360, 25, "cerchio blu: errore massimo tollerato (EMT), esempio ± 0,020 kWh", { a: "middle", f: 10 }) +
+      t(360, 39, "+ (metà alta): errori a favore di chi vende  ·  − (metà bassa): errori a favore del cittadino", { a: "middle", f: 10.5, b: true, c: "#8a1040" });
+    h += '<path d="M14 66 q0 -10 10 -10 h322 q10 0 10 10" fill="none" stroke="' + C.linea + '"/>' + '<a href="#termine/giustezza-di-misura">' + t(180, 52, "errore sistematico ≈ 0: GIUSTEZZA ALTA", { a: "middle", f: 11, b: true, c: C.acc }) + '</a>';
+    h += '<path d="M374 66 q0 -10 10 -10 h322 q10 0 10 10" fill="none" stroke="' + C.linea + '"/>' + '<a href="#termine/giustezza-di-misura"><g><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.66;0.67;0.96;1" dur="' + DUR + 's" repeatCount="indefinite" calcMode="discrete"/>' + t(540, 52, "errore sistematico grande: GIUSTEZZA BASSA", { a: "middle", f: 11, b: true, c: C.no }) + '</g>' +
+      '<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.67;0.96;1" dur="' + DUR + 's" repeatCount="indefinite" calcMode="discrete"/>' + t(540, 52, "dopo la regolazione: GIUSTEZZA ALTA", { a: "middle", f: 11, b: true, c: C.acc }) + '</g></a>';
     casi.forEach(function (c, i) {
       var piccola = c.sp < 10;
       h += t(c.cx, 74, piccola ? "errore casuale piccolo" : "errore casuale grande", { a: "middle", f: 10, b: true }) + t(c.cx, 86, piccola ? "precisione alta" : "precisione bassa", { a: "middle", f: 10 });
@@ -859,6 +860,7 @@
       h += '<circle cx="' + c.cx + '" cy="' + cy + '" r="46" fill="#d7ecd5" stroke="#1f4fd1" stroke-width="2.5"/>';
       [12, 24, 36].forEach(function (r) { h += '<circle cx="' + c.cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="#6b7a6a"/>'; });
       h += t(c.cx, cy + 79, "zona rossa: oltre l'EMT, NON LEGALE", { a: "middle", f: 8, b: true, c: C.no });
+      h += t(c.cx - 74, cy - 8, "+", { f: 20, b: true, c: "#8a1040" }) + t(c.cx - 73, cy + 24, "−", { f: 20, b: true, c: "#8a1040" });
       h += '<line x1="' + (c.cx - 76) + '" y1="' + cy + '" x2="' + (c.cx + 76) + '" y2="' + cy + '" stroke="#333"/><line x1="' + c.cx + '" y1="' + (cy - 76) + '" x2="' + c.cx + '" y2="' + (cy + 76) + '" stroke="#333"/>';
       /* nuvola di misure: le C e D vengono regolate (riportate al centro) a metà ciclo */
       var g = '<g>';
@@ -879,11 +881,11 @@
       if (i === 2) { /* MID: entro l'EMT ma sempre dalla stessa parte */
         h += '<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="' + kt([0, 0.04, 0.05, 0.65, 0.66, 1]) + '" dur="' + DUR + 's" repeatCount="indefinite"/>' +
           '<rect x="' + (c.cx - 79) + '" y="' + (cy - 81) + '" width="158" height="81" fill="#f59e0b" fill-opacity="0.22" stroke="#d97706" stroke-dasharray="5 3"/>' +
-          t(c.cx + 76, cy - 69, "NON LEGALE", { a: "end", f: 11, b: true, c: C.no }) + t(c.cx + 76, cy - 59, "errori sempre +", { a: "end", f: 8.5, b: true, c: "#b45309" }) + t(c.cx - 76, cy - 4, "MID, all. V, MI-003, p. 3", { a: "start", f: 7.5, b: true, c: "#b45309" }) +
-          t(c.cx, 110, "NON LEGALE: favorisce sempre una parte", { a: "middle", f: 10, b: true, c: C.no }) + '</g>';
+          t(c.cx + 76, cy - 69, "NON LEGALE", { a: "end", f: 11, b: true, c: C.no }) + t(c.cx + 76, cy - 59, "errori sempre +", { a: "end", f: 8.5, b: true, c: "#b45309" }) + t(c.cx + 76, cy - 4, "MID, all. V, MI-003, p. 3", { a: "end", f: 7.5, b: true, c: "#b45309" }) +
+          t(c.cx, 110, "NON LEGALE (errori sempre +)", { a: "middle", f: 10, b: true, c: C.no }) + '</g>';
       }
       if (i === 3) h += '<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="' + kt([0, 0.04, 0.05, 0.65, 0.66, 1]) + '" dur="' + DUR + 's" repeatCount="indefinite"/>' +
-        t(c.cx, 110, "NON LEGALE: un errore oltre l'EMT", { a: "middle", f: 10, b: true, c: C.no }) + '</g>';
+        t(c.cx, 110, "NON LEGALE (errore oltre l'EMT)", { a: "middle", f: 10, b: true, c: C.no }) + '</g>';
       var ty = cy + 98;
       function blocco(righe, esito, col) {
         var b = '';
@@ -900,7 +902,7 @@
     });
     /* asse verticale: segno dell'errore */
     h += t(360, 404, "Analogia: la grandezza misurata ha una sola dimensione. Conta solo lo spostamento in verticale (+ in alto, − in basso);", { a: "middle", f: 10, c: "#555" }) + t(360, 417, "lo spostamento in orizzontale serve solo a non sovrapporre i punti. Valori di esempio, coerenti con il disegno.", { a: "middle", f: 10, c: "#555" });
-    h += t(8, 150, "+", { f: 16, b: true }) + t(8, 252, "−", { f: 16, b: true });
+    h += t(360, 433, "Errori entro l'EMT ma NON LEGALI se sistematicamente a favore di una parte (MID, all. V, MI-003, p. 3)", { a: "middle", f: 11.5, b: true, c: C.no });
     /* didascalie che cambiano con le fasi */
     var fasi = [
       [0, 0.26, "1) Ogni punto giallo è un valore misurato in condizioni di ripetibilità | il punto blu è il valore di riferimento del campione di misura"],
@@ -927,27 +929,27 @@
     function righe(k, quali) { return quali.map(function (i) { return bx(X[i] - 88, 298 + k * 14 - 10, 176, 13); }).join(''); }
     function nuvole(quali) { return quali.map(function (i) { var c = casi[i]; return an(X[i], Y + c.sh[1], c.sp * 1.25 + 8); }).join(''); }
     var OV = {
-      "valore-misurato": nuvole([0, 1, 2, 3]) + et(360, 437, "ogni punto giallo è un valore misurato"),
-      "valore-di-riferimento": X.map(function (x) { return an(x, Y, 9); }).join('') + bx(150, 5, 420, 18),
-      "valore-vero": X.map(function (x) { return an(x, Y, 9); }).join('') + bx(110, 394, 500, 28) + et(360, 437, "il valore vero non si conosce: ne fa le veci il punto blu"),
-      "misurando": bx(150, 5, 420, 18) + et(360, 437, "misurando: l'energia attiva che si vuole misurare"),
-      "energia-attiva": bx(150, 5, 420, 18) + et(360, 437, "la grandezza misurata è l'energia attiva, in kWh"),
-      "campione-di-misura": bx(150, 5, 420, 18) + X.map(function (x) { return an(x, Y, 9); }).join('') + et(360, 437, "il campione di misura dà il valore di riferimento"),
+      "valore-misurato": nuvole([0, 1, 2, 3]) + et(360, 449, "ogni punto giallo è un valore misurato"),
+      "valore-di-riferimento": X.map(function (x) { return an(x, Y, 9); }).join('') + bx(150, 2, 420, 15),
+      "valore-vero": X.map(function (x) { return an(x, Y, 9); }).join('') + bx(110, 394, 500, 28) + et(360, 449, "il valore vero non si conosce: ne fa le veci il punto blu"),
+      "misurando": bx(150, 2, 420, 15) + et(360, 449, "misurando: l'energia attiva che si vuole misurare"),
+      "energia-attiva": bx(150, 2, 420, 15) + et(360, 449, "la grandezza misurata è l'energia attiva, in kWh"),
+      "campione-di-misura": bx(150, 2, 420, 15) + X.map(function (x) { return an(x, Y, 9); }).join('') + et(360, 449, "il campione di misura dà il valore di riferimento"),
       "strumento-di-misura": bx(40, 448, 640, 34) + et(360, 438, "lo strumento di misura: qui il contatore sotto prova"),
-      "errore-di-misura": freccia(608, Y, 608, Y - 44, MG) + an(626, Y - 48, 7) + et(630, 437, "errore di un valore misurato"),
-      "errore-sistematico-di-misura": freccia(X[2] - 14, Y, X[2] - 14, Y - 28, MG) + freccia(X[3] - 14, Y, X[3] - 14, Y - 28, MG) + bx(376, 36, 328, 15) + righe(1, [2, 3]),
-      "errore-sistematico-stimato": righe(1, [0, 1, 2, 3]) + et(360, 437, "stima: media dei valori misurati − valore di riferimento"),
+      "errore-di-misura": freccia(608, Y, 608, Y - 44, MG) + an(626, Y - 48, 7) + et(630, 449, "errore di un valore misurato"),
+      "errore-sistematico-di-misura": freccia(X[2] - 14, Y, X[2] - 14, Y - 28, MG) + freccia(X[3] - 14, Y, X[3] - 14, Y - 28, MG) + bx(376, 42, 328, 14) + righe(1, [2, 3]),
+      "errore-sistematico-stimato": righe(1, [0, 1, 2, 3]) + et(360, 449, "stima: media dei valori misurati − valore di riferimento"),
       "errore-casuale-di-misura": nuvole([1, 3]) + bx(186, 66, 168, 13) + bx(546, 66, 168, 13),
-      "experimental-standard-deviation": righe(2, [0, 1, 2, 3]) + et(360, 437, "s: quanto i punti gialli sono sparpagliati"),
-      "ripetibilita-di-misura": righe(2, [0, 1, 2, 3]) + bx(40, 448, 640, 34) + et(360, 437, "stesso strumento, stesso operatore, stesso luogo, poco tempo"),
+      "experimental-standard-deviation": righe(2, [0, 1, 2, 3]) + et(360, 449, "s: quanto i punti gialli sono sparpagliati"),
+      "ripetibilita-di-misura": righe(2, [0, 1, 2, 3]) + bx(40, 448, 640, 34) + et(360, 449, "stesso strumento, stesso operatore, stesso luogo, poco tempo"),
       "precisione-di-misura": X.map(function (x) { return bx(x - 88, 79, 176, 12); }).join('') + nuvole([0, 1, 2, 3]),
-      "giustezza-di-misura": bx(16, 36, 328, 15) + bx(376, 36, 328, 15) + X.map(function (x) { return bx(x - 88, 363, 176, 14); }).join(''),
+      "giustezza-di-misura": bx(16, 42, 328, 14) + bx(376, 42, 328, 14) + X.map(function (x) { return bx(x - 88, 363, 176, 14); }).join(''),
       "accuratezza-di-misura": X.map(function (x) { return bx(x - 88, 365, 176, 15); }).join(''),
-      "incertezza-di-misura": X.map(function (x) { return bx(x - 88, 91, 176, 12); }).join('') + et(360, 437, "il cerchio blu NON è l'incertezza"),
+      "incertezza-di-misura": X.map(function (x) { return bx(x - 88, 91, 176, 12); }).join('') + et(360, 449, "il cerchio blu NON è l'incertezza"),
       "valutazione-di-tipo-a-dell-incertezza": righe(2, [0, 1, 2, 3]) + X.map(function (x) { return bx(x - 88, 91, 176, 12); }).join(''),
-      "errore-massimo-tollerato": X.map(function (x) { return an(x, Y, 46); }).join('') + bx(150, 22, 420, 12) + righe(3, [0, 1, 2, 3]),
-      "taratura": freccia(X[2] + 14, Y, X[2] + 14, Y - 28, "#1f4fd1") + freccia(X[3] + 14, Y, X[3] + 14, Y - 28, "#1f4fd1") + et(540, 437, "taratura: confronto con il campione, nulla si tocca"),
-      "regolazione-di-un-sistema-di-misura": freccia(X[2] + 22, Y - 28, X[2] + 22, Y - 2, MG) + freccia(X[3] + 22, Y - 28, X[3] + 22, Y - 2, MG) + et(540, 437, "regolazione: si interviene sullo strumento di misura")
+      "errore-massimo-tollerato": X.map(function (x) { return an(x, Y, 46); }).join('') + bx(150, 16, 420, 12) + righe(3, [0, 1, 2, 3]),
+      "taratura": freccia(X[2] + 14, Y, X[2] + 14, Y - 28, "#1f4fd1") + freccia(X[3] + 14, Y, X[3] + 14, Y - 28, "#1f4fd1") + et(540, 449, "taratura: confronto con il campione, nulla si tocca"),
+      "regolazione-di-un-sistema-di-misura": freccia(X[2] + 22, Y - 28, X[2] + 22, Y - 2, MG) + freccia(X[3] + 22, Y - 28, X[3] + 22, Y - 2, MG) + et(540, 449, "regolazione: si interviene sullo strumento di misura")
     };
     Object.keys(OV).forEach(function (k) { h += '<g class="ov ov-' + k + '">' + OV[k] + '</g>'; });
     return '<svg ' + NS + ' viewBox="0 0 720 500" role="img" aria-label="Schema a bersaglio: giustezza, precisione, accuratezza, taratura e regolazione" class="disegno-svg largo">' + h + '</svg>';
@@ -979,7 +981,7 @@
     "precisione-di-misura": "La precisione riguarda solo quanto i valori misurati (punti gialli) sono vicini <b>tra loro</b>, non quanto sono vicini al valore di riferimento. Dipende dalle condizioni in cui si ripete la misurazione: qui condizioni di ripetibilità (stesso strumento, stesso operatore, stesso luogo, poco tempo). Precisione alta in A e C, bassa in B e D. C ha precisione alta ma errore sistematico grande: la precisione da sola non basta.",
     "incertezza-di-misura": "L'incertezza di misura è un parametro non negativo che caratterizza la dispersione dei valori attribuiti al misurando. Non è un errore e non è un cerchio che contiene di sicuro il valore vero: si dichiara con un livello di fiducia. La dispersione dei punti gialli (deviazione standard sperimentale s) è solo uno dei suoi contributi (valutazione di tipo A della guida JCGM 100:2008): piccolo in A e C, grande in B e D. L'incertezza si valuta dopo aver corretto gli errori sistematici conosciuti, come chiede la stessa guida: per C e D l'errore sistematico va prima stimato con la taratura e corretto, e l'incertezza della taratura si aggiunge. Il cerchio blu NON è l'incertezza: è l'errore massimo tollerato.",
     "errore-di-misura": "Ogni punto giallo ha il suo errore di misura: valore misurato meno valore di riferimento, cioè lo spostamento in verticale dal punto blu, con il segno (sopra = positivo, sotto = negativo). Senza un valore di riferimento l'errore non si può conoscere.",
-    "errore-sistematico-di-misura": "L'errore sistematico è la componente dell'errore di misura che, nelle misure ripetute, resta costante o varia in modo prevedibile: lo stima lo spostamento del punto rosso (media dei valori misurati) dal punto blu (valore di riferimento). In C e D vale circa +0,012 kWh: errori sempre positivi. Nel caso C tutti gli errori stanno dentro l'errore massimo tollerato, ma sono sempre dalla stessa parte (zona arancione): il contatore indica sempre un po' più energia di quella che è davvero passata, e chi paga in base all'indicazione paga sempre di più. Un contatore così è NON LEGALE, anche se ogni singolo errore è entro il limite: viola il requisito della direttiva MID riportato qui sotto. La regolazione lo riduce.",
+    "errore-sistematico-di-misura": "L'errore sistematico è la componente dell'errore di misura che, nelle misure ripetute, resta costante o varia in modo prevedibile: lo stima lo spostamento del punto rosso (media dei valori misurati) dal punto blu (valore di riferimento). In C e D vale circa +0,012 kWh: errori sempre positivi. Nel caso C tutti gli errori stanno dentro l'errore massimo tollerato, ma sono sempre dalla stessa parte (zona arancione): il contatore indica sempre un po' più energia di quella che è davvero passata, e chi paga in base all'indicazione paga sempre di più: l'errore è a favore di chi vende. Un contatore così è NON LEGALE, anche se ogni singolo errore è entro il limite: viola il requisito della direttiva MID riportato qui sotto. La regolazione lo riduce.",
     "errore-casuale-di-misura": "L'errore casuale è la componente dell'errore di misura che varia in modo imprevedibile nelle misure ripetute: è lo sparpagliamento dei punti gialli attorno al punto rosso, misurato dalla deviazione standard sperimentale s. Piccolo in A e C, grande in B e D. La regolazione non lo toglie: D diventa come B, non come A.",
     "taratura": "La taratura stabilisce la relazione tra le indicazioni dello strumento di misura e i valori dati dal campione di misura, ciascuno con la sua incertezza (freccia blu, fase 3), senza toccare lo strumento. Uno strumento come C si può tarare benissimo: dopo la taratura si conosce una stima del suo errore sistematico, circa +0,012 kWh, con la sua incertezza.",
     "regolazione-di-un-sistema-di-misura": "La regolazione è l'insieme di operazioni sullo strumento di misura perché dia le indicazioni prescritte (fase 4): la media dei valori misurati torna sul valore di riferimento. Riduce l'errore sistematico (C diventa come A) ma non l'errore casuale (D diventa come B). Nello schema originale questa operazione è chiamata \"calibrazione\".",
