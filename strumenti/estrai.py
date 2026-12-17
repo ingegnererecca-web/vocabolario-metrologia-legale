@@ -577,7 +577,7 @@ def _sezioni_definizioni_generiche(testo: str, fonte: dict) -> list[tuple[str, i
 
 # Stile «"termine" means ...» delle leggi di lingua inglese (Regno Unito, Canada, India, Sudafrica, Australia)
 _VOCE_VIRGOLETTE = re.compile(
-    r"(?m)^\s*(?:\(?[a-z]{1,3}\)|\(\d{1,3}\))?\s*(?:[“\"]|‘‘|‘)\s*([^”\"’]{2,100}?)\s*(?:[”\"]|’’|’)\s*(?=,|\s*(?:means|includes|has|in relation|shall|is|are|refers|does not)\b)"
+    r"(?m)^\s*(?:\(?[a-z]{1,3}\)|\(\d{1,3}\))?\s*(?:[“\"]|‘‘|‘)\s*([^”\"’]{2,100}?)\s*(?:[”\"]|’’|’)\s*(?=,|\s+or\s+[“\"‘]|\s*(?:means|includes|has|in relation|shall|is|are|refers|does not)\b)"
     r"|^\s*([a-z][\w\s()/,'’-]{1,60}?)\s*\n\s*(?=(?:means|includes|has the (?:same )?meaning)\b)"
     # testo integrale canadese (laws-lois.justice.gc.ca): «dealer means any person…», «measure, when used as a verb, includes…»
     r"|^([a-z][\w ()/'’-]{1,60}?)(?:, when used as an? (?:verb|noun)[^\n]{0,40}?)? (?=(?:means|includes)\b)"
@@ -611,8 +611,19 @@ _VOCE_TRATTINO = re.compile(r"(?m)^\s*[–—-]\s*([^:\n]{2,100}?)\s*:")
 _VOCE_TITOLO_SENZA_NUMERO = re.compile(r"(?m)^[ \t]*([a-z][a-z0-9 ()/'’,-]{1,60}?(?:[ \t]*\((?:[^()\n]|\[[^\]\n]*\])*\))?)[ \t]*\n(?=[ \t]*[a-z(][^\n]{28,})")
 # Stile «[[VOCE]] termine⏎definizione»: righe delle tabelle Term | Definition scritte dal lettore dei PDF (guide WELMEC 7.x)
 _VOCE_TABELLA = re.compile(r"(?m)^\[\[VOCE\]\][ \t]*([^\n]{2,90})[ \t]*\n(?=\S)")
+# Stile polacco «1) legalna jednostka miary – jednostkę miary, …» (Prawo o miarach, art. 4): numero con parentesi, termine, lineetta
+_VOCE_PARENTESI_TRATTINO = re.compile(r"(?m)^\s*\d{1,3}[a-z]?\)\s*([^–—\n]{2,100}?)\s+[–—]\s+(?=\S)")
+# Stile messicano «I. Acreditación: al reconocimiento …» (Ley de Infraestructura de la Calidad, art. 4): numero romano maiuscolo
+_VOCE_ROMANO_DUE_PUNTI = re.compile(r"(?m)^\s*[IVXL]{1,7}\.\s*([^:\n]{2,100}?)\s*:\s")
+# Stile croato «1. Zakonsko mjeriteljstvo je dio mjeriteljstva …» (Zakon o mjeriteljstvu, čl. 3): numero, termine, poi "je"/"su"
+_VOCE_ELENCO_JE = re.compile(r"(?m)^\s*\d{1,3}\.\s+([A-ZČĆŠŽĐ][^\n:]{2,80}?)\s+(?=(?:je|su)\b)")
+# Stile colombiano «1. Acreditación. Atestación de tercera parte …» (Decreto 1595 de 2015, art. 2.2.1.7.2.1): numero, termine, punto
+# (nelle pagine web il numero, il termine e il punto possono stare su righe separate: «1.⏎Acreditación⏎. Atestación …»)
+_VOCE_NUMERO_TERMINE_PUNTO = re.compile(r"(?m)^[ \t]*\d{1,3}[ \t]*\n?[ \t]*\.[ \t]*\n?[ \t]*([A-ZÁÉÍÓÚÑ][^\n.]{1,150}?(?:\([^)]{1,40}\))?)[ \t]*\n?[ \t]*\.\s+(?=[A-ZÁÉÍÓÚÑ«“\"])")
 _STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA, "trattino": _VOCE_TRATTINO,
-                       "titolo_senza_numero": _VOCE_TITOLO_SENZA_NUMERO, "tabella": _VOCE_TABELLA}
+                       "titolo_senza_numero": _VOCE_TITOLO_SENZA_NUMERO, "tabella": _VOCE_TABELLA,
+                       "parentesi_trattino": _VOCE_PARENTESI_TRATTINO, "romano_due_punti": _VOCE_ROMANO_DUE_PUNTI,
+                       "elenco_je": _VOCE_ELENCO_JE, "numero_termine_punto": _VOCE_NUMERO_TERMINE_PUNTO}
 _NOTA_O_RIMANDO = re.compile(r"(?m)^\s*(?:NOTE|Note|NOTA|EXAMPLE|Example|Examples|ESEMPIO|Esempio|adapted from|\[OIML|\[JCGM|\[ISO|\[IEC)\b")
 # Un "termine" che comincia con una preposizione o una congiunzione è un pezzo di frase, non un termine definito
 _TERMINE_PREPOSIZIONE = re.compile(r"^(?:per|con|senza|nel|nella|nei|nelle|dal|dalla|dai|dalle|se|quando|for|with|without|when|if|pour|avec|sans|für|mit|ohne|wenn|bei)\b", re.I)
@@ -634,6 +645,15 @@ def _fine_ultima_voce(blocco: str, dopo: int) -> int:
         taglio = blocco.rfind(". ", dopo, dopo + _LIMITE_ULTIMA_VOCE)
         fine = taglio + 1 if taglio > dopo else dopo + _LIMITE_ULTIMA_VOCE
     return fine
+
+
+_PAROLE_GRAMMATICALI = {"el", "la", "los", "las", "un", "una", "todo", "toda", "todos", "es", "son", "que", "de", "del",
+                        "the", "a", "an", "any", "is", "le", "les", "un", "une", "est", "il", "lo", "è", "der", "die", "das", "ist"}
+
+
+def _definizione_breve_chiara(resto: str) -> bool:
+    parole = re.findall(r"[^\W\d_]+", resto.lower())
+    return len("".join(parole)) >= 12 and any(p in _PAROLE_GRAMMATICALI for p in parole)
 
 
 def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
@@ -679,6 +699,9 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
             gruppi = [g for g in v.groups() if g]
             termine = _pulisci(gruppi[-1]) if gruppi else ""
             termine = termine.strip(" ,;.")
+            # "(Sicerco⏎)" di una pagina web spezzata su due righe: nel nome del termine niente spazi dentro le parentesi
+            if "numero_termine_punto" in richiesti:
+                termine = re.sub(r"\(\s+", "(", re.sub(r"\s+\)", ")", termine))
             # "user interface (VIML 6.08 [2])", "calibration (OIML V 2-200, 2.39) [2]": il rimando alla fonte non fa parte
             # del termine (resta nel testo parola per parola); così la voce si aggancia alla scheda giusta e non ne nasce una doppia
             termine = _RIF_FONTE_NEL_TERMINE.sub("", termine).strip() or termine
@@ -701,6 +724,9 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
                 "riferimento": f"{fonte.get('sezione', 'definizioni')}, voce \"{termine}\"",
                 "pagina": _pagina_di(testo, base + v.start()),
                 "estratto_fonte": _estratto(testo, base + v.start(), base + fine),
+                # «75. Producto. Todo bien o servicio.»: definizione breve ma chiara (termine e definizione separati dal punto,
+                # almeno 12 lettere e una parola grammaticale): solo per lo stile numero_termine_punto, vedi definizione_chiara
+                **({"breve_ammessa": True} if "numero_termine_punto" in richiesti and _definizione_breve_chiara(blocco[v.end():fine]) else {}),
             })
     # stesso termine ripetuto (indice + testo): si tiene la voce più lunga
     per_termine: dict = {}
@@ -893,7 +919,7 @@ def definizione_chiara(voce: dict) -> bool:
     if 0 <= i <= 40:
         corpo = corpo[i + len(termine):]
     lettere = re.findall(r"[^\W\d_]", corpo)
-    if len(lettere) < 20:
+    if len(lettere) < (12 if voce.get("breve_ammessa") else 20):
         return False
     # un rimando ("See 'excess and deficiency'", "has the same meaning as in the Fuel Tax Act") non definisce nulla
     if _RIMANDO.match(corpo.strip(" .–-:")) and len(lettere) < 90:
