@@ -399,6 +399,7 @@ def glossario_alfabetico(testo: str, fonte: dict) -> list[dict]:
 # Parole che, nel titolo di un articolo o paragrafo, annunciano un elenco di definizioni (una per lingua)
 _TITOLI_DEFINIZIONI = re.compile(
     r"(?im)^[^\n]{0,60}\b(Definizioni|Definitions?|Interpretation|Begriffsbestimmungen|D[ée]finitions|Definiciones|Defini[çc][õo]es|Begripsbepalingen)\b[^\n]{0,40}$"
+    r"|^[^\n]{0,120}\b(wordt verstaan onder)\s*:?\s*$"  # leggi olandesi: "In deze wet ... wordt verstaan onder:"
 )
 # Un titolo di articolo/paragrafo qualsiasi: chiude la sezione delle definizioni
 _TITOLO_QUALSIASI = re.compile(r"(?m)^\s*(?:Art(?:icolo|icle|ikel|[ií]culo|igo)?\.?|§|Section|Regulation|Hoofdstuk|Chapter|Capo|Titolo|Kapitel)\s*(?:\d+[a-z]?|[IVX]+-[A-Z]\d*\.)\b")
@@ -444,7 +445,9 @@ _STILI = {"virgolette": _VOCE_VIRGOLETTE, "elenco": _VOCE_ELENCO, "numero_tratti
 # Stile «C.3.8 The t-distribution; Student's distribution⏎The t-distribution or Student's distribution is…» (GUM, annesso C.3):
 # numero e titolo sulla stessa riga. Si usa solo se la fonte lo chiede (non nel tentativo automatico, prenderebbe i titoli dei paragrafi).
 _VOCE_NUMERO_TITOLO_IN_RIGA = re.compile(r"(?m)^\s*[A-Z]\.\d+\.\d+\s+([A-Z][^\n]{1,90}?)\s*\n(?=\s*\S)")
-_STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA}
+# Stile «– termine: definizione;» (ordinanze svizzere, es. OSMRI 941.210.5 allegato 1)
+_VOCE_TRATTINO = re.compile(r"(?m)^\s*[–—-]\s*([^:\n]{2,100}?)\s*:")
+_STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA, "trattino": _VOCE_TRATTINO}
 
 
 # L'ultima voce di un blocco non ha una voce dopo che la delimiti: si chiude al primo titolo
@@ -516,7 +519,33 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
             per_termine[k] = r
     return list(per_termine.values())
 
+_UNITA_UE = re.compile(r"(?m)^[ \t]*Unità di ([^\n>]+?)[ \t]*\n[ \t]*((?:Il|La|Lo|L[’'])\s*([a-zà-ÿ]+)[^\n]*)")
+
+
+def unita_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
+    """Direttiva 80/181/CEE, allegato: «Unità di lunghezza⏎Il metro è la lunghezza pari a…».
+    Il termine è il nome dell'unità (metro, chilogrammo, secondo…); la definizione finisce alla riga
+    della risoluzione CGPM tra parentesi o alla voce successiva. Le unità date solo come immagine
+    (ampere, candela nel file EUR-Lex) non si leggono: niente viene scritto a mano."""
+    risultati = []
+    voci = list(_UNITA_UE.finditer(testo))
+    for j, v in enumerate(voci):
+        limite = voci[j + 1].start() if j + 1 < len(voci) else len(testo)
+        m = re.compile(r"(?m)^[ \t]*\(").search(testo, v.end(), limite)  # riga "(11a CGMP, 1960, ris. 6)."
+        fine = m.start() if m else limite
+        risultati.append({
+            "numero": None,
+            "termine": v.group(3),
+            "testo_verbatim": _pulisci(testo[v.start():fine]),
+            "riferimento": f"Allegato, unità di {_pulisci(v.group(1))}",
+            "pagina": None,
+            "estratto_fonte": _estratto(testo, v.start(), fine),
+        })
+    return risultati
+
+
 ESTRATTORI = {
+    "unita_ue_definizioni": unita_ue_definizioni,
     "definizioni_generiche": definizioni_generiche,
     "glossario_alfabetico": glossario_alfabetico,
     "terminologia_oiml": terminologia_oiml,
