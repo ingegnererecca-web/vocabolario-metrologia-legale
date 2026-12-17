@@ -90,7 +90,7 @@ def atto_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
         blocco = testo[inizio:fine]
         voci = list(re.finditer(r"(?m)^\s*(\d+)\)\s*«([^»]+)»\s*:?", blocco))
         if not voci:  # atti più vecchi: lettere a), b) ... con o senza virgolette
-            voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2})\)\s*[«\"“]?([^«»\"“”:;\n]{2,120}?)[»\"”]?\s*:", blocco))
+            voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2})\)\s*[«\"“]?([^«»\"“”:;,\n]{2,120}?)[»\"”]?\s*[:,]", blocco))  # 2004/22/CE: a) "termine", definizione
         for j, v in enumerate(voci):
             fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(blocco)
             risultati.append({

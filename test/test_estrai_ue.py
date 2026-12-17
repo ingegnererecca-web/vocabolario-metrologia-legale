@@ -10,3 +10,9 @@ def test_direttiva_vecchia_con_intende_per_senza_titolo_definizioni():
     voci = atto_ue_definizioni(t, {})
     assert [v["termine"] for v in voci] == ["strumento per pesare", "strumento"]
     assert voci[0]["riferimento"] == "Articolo 2, punto 1"
+
+
+def test_direttiva_2004_22_con_virgolette_dritte_e_virgola():
+    t = 'Articolo 4\nDefinizioni\nAi fini della presente direttiva s\'intende per:\na) "strumento di misura", ogni dispositivo o sistema con funzioni di misura;\nb) "sottounità", un dispositivo hardware;\nArticolo 5\nAltro\n'
+    voci = atto_ue_definizioni(t, {})
+    assert [v["termine"] for v in voci] == ["strumento di misura", "sottounità"]
