@@ -9,11 +9,12 @@ from comune import DATI
 
 def test_sostituzioni():
     lx = carica_lessico()
-    t, fatte = correggi_testo("La calibrazione periodica e la verifica periodica rendono la bilancia precisa.", lx)
-    assert t == "La taratura periodica e la verificazione periodica rendono la bilancia accurata."
+    t, fatte = correggi_testo("La calibrazione periodica e la verifica periodica delle classi di precisione.", lx)
+    assert t == "La taratura periodica e la verificazione periodica delle classi di accuratezza."
     assert "calibrazione → taratura" in fatte
-    t2, _ = correggi_testo("Precisissima bilancia; la precisione di misura è un'altra cosa.", lx)
-    assert t2.startswith("Molto accurata")
+    # "precisione" da sola non si tocca in automatico: può essere il termine VIM 2.15 o il senso comune
+    t2, fatte2 = correggi_testo("La precisione di misura è l'accordo tra misure ripetute.", lx)
+    assert t2.startswith("La precisione") and not fatte2
 
 
 def test_schede_a_mano_rispettano_il_lessico():
