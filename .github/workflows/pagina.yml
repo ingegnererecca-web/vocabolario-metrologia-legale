@@ -10,7 +10,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["sito/index.html", ".github/workflows/pagina.yml"]
+    paths: ["sito/index.html", "sito/disegni.js", ".github/workflows/pagina.yml"]
   workflow_dispatch:
 
 permissions:
@@ -38,6 +38,7 @@ jobs:
           git fetch --depth 1 origin aggiornamento-automatico || true
           mkdir -p /tmp/pagina
           cp sito/index.html /tmp/pagina/
+          cp sito/disegni.js /tmp/pagina/ 2>/dev/null || true
           if git cat-file -e origin/aggiornamento-automatico:sito/vocabolario.js 2>/dev/null; then
             git show origin/aggiornamento-automatico:sito/vocabolario.js > /tmp/pagina/vocabolario.js
             git show origin/aggiornamento-automatico:sito/vocabolario.json > /tmp/pagina/vocabolario.json

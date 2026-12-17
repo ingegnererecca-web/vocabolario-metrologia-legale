@@ -117,6 +117,7 @@
   <span id="generato"></span> · <span id="origine"></span>
 </footer>
 <script src="vocabolario.js"></script>
+<script src="disegni.js"></script>
 <script>
 (function () {
   "use strict";
@@ -411,6 +412,7 @@
     h += blocco("b) Significato in italiano semplice", spiegazione(s.significato_semplice, s));
     h += blocco("c) Scopo: a che cosa serve", spiegazione(s.scopo, s));
     h += blocco("d) Perché è importante, per chi non è del mestiere", spiegazione(s.importanza, s));
+    if (window.disegnoScheda) h += window.disegnoScheda(s);
     if ((s.termini_collegati || []).length) h += blocco("Termini collegati", '<div>' + s.termini_collegati.map(function (t) {
       return '<a href="#termine/' + encodeURIComponent(t) + '">' + esc(t) + '</a>'; }).join(" · ") + '</div>');
     var titolo = encodeURIComponent("[" + nomeTermine(s) + "] ");
