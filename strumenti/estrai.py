@@ -424,7 +424,7 @@ _VOCE_VIRGOLETTE = re.compile(
     r"(?m)^\s*(?:\(?[a-z]{1,3}\)|\(\d{1,3}\))?\s*(?:[“\"]|‘‘|‘)\s*([^”\"’]{2,100}?)\s*(?:[”\"]|’’|’)\s*(?=,|\s*(?:means|includes|has|in relation|shall|is|are|refers|does not)\b)"
     r"|^\s*([a-z][\w\s()/,'’-]{1,60}?)\s*\n\s*(?=(?:means|includes|has the (?:same )?meaning)\b)"
     # testo integrale canadese (laws-lois.justice.gc.ca): «dealer means any person…», «measure, when used as a verb, includes…»
-    r"|^([a-z][\w\s()/'’-]{1,60}?)(?:, when used as an? (?:verb|noun)[^\n]{0,40}?)? (?=(?:means|includes)\b)"
+    r"|^([a-z][\w ()/'’-]{1,60}?)(?:, when used as an? (?:verb|noun)[^\n]{0,40}?)? (?=(?:means|includes)\b)"
 )
 # Stile «1. Termine: definizione» / «a. termine: definizione» / «1° terme : définition» (tedesco, olandese, svizzero, spagnolo, francese)
 # Dopo una lettera può esserci il numero di una nota a piè di pagina ("a. 9 strumento di misurazione:" su Fedlex)
@@ -445,6 +445,24 @@ _STILI = {"virgolette": _VOCE_VIRGOLETTE, "elenco": _VOCE_ELENCO, "numero_tratti
 # numero e titolo sulla stessa riga. Si usa solo se la fonte lo chiede (non nel tentativo automatico, prenderebbe i titoli dei paragrafi).
 _VOCE_NUMERO_TITOLO_IN_RIGA = re.compile(r"(?m)^\s*[A-Z]\.\d+\.\d+\s+([A-Z][^\n]{1,90}?)\s*\n(?=\s*\S)")
 _STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA}
+
+
+# L'ultima voce di un blocco non ha una voce dopo che la delimiti: si chiude al primo titolo
+# (riga breve senza punteggiatura finale, o "Marginal note:" delle leggi canadesi) e comunque entro un limite,
+# altrimenti si porterebbe dietro tutto il resto dell'atto (successo con il Weights and Measures Act: 47 000 caratteri).
+_RIGA_TITOLO = re.compile(r"(?m)^[ \t]*(?:Marginal note:.*|PART\s+[IVX\d]+.*|CHAPTER\s+\S+.*|Sections?\s+\d.*|R\.S\.,.*|\d{4}, c\. \d+.*|[A-Z][A-Za-z0-9 ,'’()/-]{2,60})[ \t]*$")
+_LIMITE_ULTIMA_VOCE = 3000
+
+
+def _fine_ultima_voce(blocco: str, dopo: int) -> int:
+    m = _RIGA_TITOLO.search(blocco, dopo)
+    while m and (m.start() == dopo or not blocco[m.start() - 1:m.start()] in ("\n", "")):
+        m = _RIGA_TITOLO.search(blocco, m.end())
+    fine = m.start() if m else len(blocco)
+    if fine - dopo > _LIMITE_ULTIMA_VOCE:
+        taglio = blocco.rfind(". ", dopo, dopo + _LIMITE_ULTIMA_VOCE)
+        fine = taglio + 1 if taglio > dopo else dopo + _LIMITE_ULTIMA_VOCE
+    return fine
 
 
 def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
@@ -469,10 +487,13 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
                 voci = list(tutti[nome].finditer(blocco))
                 if len(voci) > len(migliori):
                     migliori = voci
+        # un "termine" che è un pezzo di frase ("any liquid commodity by" davanti a "means of") non è una voce
+        # e non deve nemmeno fare da confine alla voce precedente
+        migliori = [v for v in migliori if not _frammento_di_frase(_pulisci([g for g in v.groups() if g][-1]).strip(" ,;.")) ] if migliori and migliori[0].groups() else migliori
         if len(migliori) < 2 and not fonte.get("sezione_intera"):
             continue  # una voce sola: quasi sempre è l'indice o una citazione, non l'elenco delle definizioni
         for j, v in enumerate(migliori):
-            fine = migliori[j + 1].start() if j + 1 < len(migliori) else len(blocco)
+            fine = migliori[j + 1].start() if j + 1 < len(migliori) else _fine_ultima_voce(blocco, v.end())
             gruppi = [g for g in v.groups() if g]
             termine = _pulisci(gruppi[-1]) if gruppi else ""
             termine = termine.strip(" ,;.")

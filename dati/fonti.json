@@ -489,7 +489,7 @@
     {
       "categoria": "estero",
       "testo_ufficiale_italiano": false,
-      "formato": "html",
+      "formato": "pdf",
       "estrattore": "definizioni_generiche",
       "in_vigore": true,
       "url_verificato": false,
@@ -497,19 +497,33 @@
       "id": "ca-wma",
       "ente": "Canada (Parlamento)",
       "titolo": "Weights and Measures Act (R.S.C., 1985, c. W-6), section 2 (Definitions)",
-      "edizione": "testo vigente su laws-lois.justice.gc.ca",
+      "edizione": "codificazione ufficiale PDF, aggiornata al 29 novembre 2026 (ultima modifica 20 novembre 2026)",
       "lingua_originale": "en",
-      "url": "https://laws-lois.justice.gc.ca/eng/acts/W-6/section-2.html",
+      "url": "https://laws-lois.justice.gc.ca/PDF/W-6.pdf",
       "url_alternativi": [
+        "https://laws-lois.justice.gc.ca/eng/acts/W-6/section-2.html",
         "https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html",
-        "https://laws-lois.justice.gc.ca/PDF/W-6.pdf",
         "https://laws-lois.justice.gc.ca/eng/XML/W-6.xml"
       ],
       "stile": "virgolette",
       "sezione": null,
       "controllo_contenuto": "measuring machine",
-      "nota": "Il sito del Ministero della Giustizia canadese rifiuta ogni programma (403, anche da GitHub). Il 17/12/2026 il testo della pagina ufficiale FullText.html (sezioni 1-34: la sezione 2 'Definitions' è completa) è stato copiato dal navigatore con un programma, senza passaggi a mano, e messo in dati/fonti_caricate/ca-wma.txt; il PDF ufficiale completo resta all'indirizzo originale. Le schede citano sempre l'indirizzo ufficiale.",
-      "url_riferimento": "https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html"
+      "nota": "Il sito del Ministero della Giustizia canadese rifiuta ogni programma (403, anche da GitHub). Il 17/12/2026 Maurizio ha scaricato il PDF ufficiale W-6.pdf (codificazione bilingue, 'Current to November 29, 2026') e lo ha messo in dati/fonti_caricate/ca-wma.pdf: il programma lo legge (colonna inglese), lo archivia come prova e lo verifica come le altre fonti. Prima (giri del 17/12 mattina) si usava il testo della pagina FullText.html copiato dal navigatore (ca-wma.txt).",
+      "url_riferimento": "https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html",
+      "colonne": 2,
+      "lingue_colonne": [
+        "en",
+        "fr"
+      ],
+      "ricuci_sillabe": true,
+      "righe_di_servizio": [
+        "^Current to .*$",
+        "^Last amended on .*$",
+        "^Weights and Measures$",
+        "^(?:PART|Sections?) .*$",
+        "^Interpretation$",
+        "^\\d{1,3}$"
+      ]
     },
     {
       "categoria": "estero",

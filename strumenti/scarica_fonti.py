@@ -42,7 +42,7 @@ def _togli_righe_di_servizio(testo: str, schemi: list[str]) -> str:
     return "\n".join(r for r in testo.split("\n") if not any(x.match(r.strip()) for x in regex))
 
 
-_CAMPI_LETTURA = ("colonne", "lingue_colonne", "tolleranza_spazi", "scarta_testo_ruotato", "legature", "righe_di_servizio", "formato")
+_CAMPI_LETTURA = ("colonne", "lingue_colonne", "tolleranza_spazi", "scarta_testo_ruotato", "legature", "righe_di_servizio", "formato", "ricuci_sillabe")
 
 
 _VERSIONE_LETTURA = 2  # 2: scarto dei caratteri inclinati (filigrana diagonale della Gazzetta 2007)
@@ -182,6 +182,9 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
     testo = _togli_righe_di_servizio(testo, fonte.get("righe_di_servizio", []))
     if fonte.get("legature"):
         testo = ripara_legature(testo)
+    if fonte.get("ricuci_sillabe"):
+        # parola spezzata a fine riga con il trattino ("mea-" / "sure"): si ricuce solo tra due minuscole
+        testo = re.sub(r"([a-zà-ÿ])-\n([a-zà-ÿ])", r"\1\2", testo)
     return testo
 
 

@@ -9,7 +9,8 @@ Nel registro degli scaricamenti resta scritto che la copia è stata fornita a ma
 Il controllo del contenuto (`controllo_contenuto` nel registro delle fonti) vale anche per i file caricati a mano:
 un file sbagliato viene rifiutato.
 
-## ca-wma.txt (17/12/2026)
-Testo della pagina ufficiale https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html (Weights and Measures Act, R.S.C. 1985, c. W-6),
-copiato dal navigatore con un programma (estensione Chrome) il 17/12/2026, sezioni 1-34 (la sezione 2 "Definitions" è completa).
-Il sito rifiuta i programmi che scaricano (403). Il PDF ufficiale completo è https://laws-lois.justice.gc.ca/PDF/W-6.pdf.
+## ca-wma.pdf (17/12/2026)
+PDF ufficiale https://laws-lois.justice.gc.ca/PDF/W-6.pdf (Weights and Measures Act, R.S.C. 1985, c. W-6, codificazione bilingue
+"Current to November 29, 2026", ultima modifica 20 novembre 2026), scaricato da Maurizio con il suo navigatore il 17/12/2026 e caricato qui.
+Il programma legge la colonna inglese (colonne 2, lingue en/fr), toglie intestazioni e piè di pagina e ricuce le parole spezzate a fine riga.
+Le 12 definizioni della sezione 2 coincidono parola per parola con quelle lette prima dalla pagina FullText.html (ca-wma.txt, ora tolto).
