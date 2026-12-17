@@ -82,7 +82,7 @@ jobs:
         run: |
           git config user.name "vocabolario-bot"
           git config user.email "vocabolario-bot@users.noreply.github.com"
-          git add dati/fonti_caricate dati/termini dati/candidati dati/diagnostica dati/rete dati/traduzioni.json dati/novita.json dati/archivio.json dati/fonti_scoperte.json dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
+          git add dati/fonti_caricate dati/termini dati/candidati dati/diagnostica dati/rete dati/traduzioni.json dati/dubbi_traduzione.json dati/novita.json dati/archivio.json dati/fonti_scoperte.json dati/rapporto_verifica.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json
           if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
           git commit -m "Aggiornamento automatico: fonti, candidati, verifica, incongruenze"
           if ! git push --force origin HEAD:aggiornamento-automatico; then

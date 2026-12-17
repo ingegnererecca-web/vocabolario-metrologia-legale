@@ -33,6 +33,7 @@ ETICHETTA_RIVISTA = "traduzione della redazione, non ufficiale"
 MOTORE = "Argos Translate (programma, senza revisione umana)"
 AUTORE_RIVISTA = "redazione (traduzione rivista sul testo originale)"
 GLOSSARIO = DATI / "glossario_traduzioni.json"   # parole di metrologia che il programma sbaglia sempre
+DUBBI = DATI / "dubbi_traduzione.json"   # parole con senso diverso o dubbio (es. calibration/adjustment): segnalate, non corrette
 MOTORE_GLOSSARIO = "Argos Translate (programma) con correzione automatica delle parole di metrologia"
 LINGUE = ("en", "fr", "de", "es", "pt")   # lingue di partenza per cui si prova a installare il modello → it
 
@@ -103,6 +104,34 @@ def _pulisci_per_traduzione(testo: str) -> str:
     return re.sub(r"\s+", " ", testo).strip()
 
 
+_CAL = re.compile(r"cali-?\s?bra[tc]|étalonn|etalonn|kalibrier", re.I)
+_ADJ = re.compile(r"adjust|ajust|calibrage|justier", re.I)
+_DUBBI_FONTE = [
+    (re.compile(r"calibration (parameter|adjustment)|calibration parameters?\s*\(e\.\s?g\.[^)]*adjust", re.I),
+     "la fonte chiama 'calibration' (taratura) un parametro che serve a regolare lo strumento: per il VIM sarebbe 'adjustment' (regolazione)"),
+    (re.compile(r"\bgaug(ing|ed)\b", re.I),
+     "'gauging' (serbatoi): assegnare i volumi alle tacche dell'asta; parola diversa da 'calibration', traduzione italiana da confermare"),
+    (re.compile(r"verification.{0,120}adjust", re.I | re.S),
+     "la fonte fa rientrare la regolazione ('adjusting') nella verificazione: senso diverso dal VIM"),
+    (re.compile(r"self-calibrat|auto-?calibrat", re.I),
+     "'self-calibration': per il VIM (2.39 nota 2) è in realtà una regolazione"),
+]
+
+
+def dubbio_taratura(originale: str, italiano: str) -> list[str]:
+    """Casi da segnalare (non da correggere): la parola della fonte ha un senso diverso o dubbio
+    rispetto a taratura (calibration, VIM 2.39) e regolazione (adjustment, VIM 3.11)."""
+    motivi = [m for r, m in _DUBBI_FONTE if r.search(originale or "")]
+    resta = re.search(r"calibr", italiano or "", re.I) and not re.search(r"calibrator|calibratore", (originale or "") + (italiano or ""), re.I)
+    if resta and _CAL.search(originale or ""):
+        motivi.append("la fonte dice 'calibration' ma la traduzione dice 'calibrazione': in italiano metrologico è 'taratura' (VIM 2.39)")
+    elif resta:
+        motivi.append("nella traduzione resta 'calibr…' ma la fonte non dice né 'calibration' né 'adjustment': parola da controllare")
+    if _CAL.search(originale or "") and _ADJ.search(originale or "") and not motivi:
+        pass  # la fonte usa le due parole distinte: la traduzione le tiene distinte (taratura / regolazione)
+    return motivi
+
+
 def carica_glossario(percorso=GLOSSARIO) -> list[tuple]:
     regole = []
     for r in (leggi_json(percorso, {}) or {}).get("regole", []):
@@ -147,15 +176,31 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
     regole = carica_glossario(glossario_file)
     fonti = carica_fonti()
     conta = {"termini": 0, "definizioni": 0, "dalla_memoria": 0, "nuove": 0, "schede_toccate": 0, "riviste": 0, "glossario": 0}
+    dubbi = []
+    _defs_da_segnare = []
 
-    def con_glossario(voce: dict, originale: str) -> bool:
-        """Ripassa col glossario una traduzione del programma già presente nella scheda."""
+    def segna(scheda: str, cosa: str, fonte, originale: str, voce: dict | None):
+        it = (voce or {}).get("testo") or ""
+        for motivo in dubbio_taratura(originale, it):
+            dubbi.append({"scheda": scheda, "cosa": cosa, "fonte": fonte, "motivo": motivo,
+                          "originale": originale[:300], "italiano": it[:300], "autore": (voce or {}).get("autore")})
+
+    def con_glossario(voce: dict, originale: str, lingua: str | None = None) -> bool:
+        """Ripassa col glossario una traduzione del programma già presente nella scheda.
+        Se era già stata corretta, riparte dall'uscita grezza del programma (in memoria):
+        così una regola cambiata (es. calibrazione -> taratura solo se l'originale dice 'calibration')
+        si applica davvero e una correzione sbagliata non resta."""
         if not voce or voce.get("autore") not in (MOTORE, MOTORE_GLOSSARIO) or not voce.get("testo"):
             return False
-        nuovo = applica_glossario(voce["testo"], originale, regole)
-        if nuovo == voce["testo"]:
+        base = voce["testo"]
+        grezza = (memoria.get(_impronta(lingua, originale)) or {}).get("it") if lingua else None
+        if voce.get("autore") == MOTORE_GLOSSARIO and grezza:
+            base = grezza
+        nuovo = applica_glossario(base, originale, regole)
+        autore = MOTORE if (grezza and base == grezza and nuovo == grezza) else MOTORE_GLOSSARIO
+        if nuovo == voce["testo"] and autore == voce.get("autore"):
             return False
-        voce["testo"], voce["autore"] = nuovo, MOTORE_GLOSSARIO
+        voce["testo"], voce["autore"] = nuovo, autore
         conta["glossario"] += 1
         return True
 
@@ -193,7 +238,7 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
                 conta["termini"] += 1
                 conta["riviste"] += 1
                 cambiata = True
-            elif lingua and con_glossario(s.get("termine_tradotto"), altre[lingua]):
+            elif lingua and con_glossario(s.get("termine_tradotto"), altre[lingua], lingua):
                 cambiata = True
             elif lingua and not (s.get("termine_tradotto") or {}).get("testo"):
                 it = tradotto(altre[lingua], lingua)
@@ -203,6 +248,11 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
                                              "autore": MOTORE if gl == it else MOTORE_GLOSSARIO, "data": oggi()}
                     conta["termini"] += 1
                     cambiata = True
+        if not s.get("termine"):
+            altre = s.get("termini_altre_lingue") or {}
+            lg = next((l for l in LINGUE if altre.get(l)), None)
+            if lg:
+                segna(percorso.stem, "termine", None, altre[lg], s.get("termine_tradotto"))
         if not solo_termini:
             for d in s.get("definizioni", []):
                 if d.get("testo_ufficiale_italiano") or not d.get("testo_verbatim"):
@@ -212,6 +262,7 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
                 if lingua not in LINGUE:
                     continue
                 pulito = _pulisci_per_traduzione(d["testo_verbatim"])
+                _defs_da_segnare.append((percorso.stem, d.get("fonte_id"), pulito, d))
                 rv = rivista(pulito, lingua)
                 if rv and _sostituibile(tr) and _diversa(tr, rv):
                     d["traduzione_italiana"] = {"testo": rv, "etichetta": ETICHETTA_RIVISTA, "autore": AUTORE_RIVISTA, "data": oggi()}
@@ -220,7 +271,7 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
                     cambiata = True
                     continue
                 if tr.get("testo"):
-                    if con_glossario(tr, pulito):
+                    if con_glossario(tr, pulito, lingua):
                         cambiata = True
                     continue
                 it = tradotto(pulito, lingua)
@@ -230,10 +281,16 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
                                                 "autore": MOTORE if gl == it else MOTORE_GLOSSARIO, "data": oggi()}
                     conta["definizioni"] += 1
                     cambiata = True
+        for scheda, fonte, pulito, d in _defs_da_segnare:
+            segna(scheda, "definizione", fonte, pulito, d.get("traduzione_italiana"))
+        _defs_da_segnare.clear()
         if cambiata:
             conta["schede_toccate"] += 1
             scrivi_json(percorso, s)
     scrivi_json(memoria_file, memoria)
+    scrivi_json(DUBBI, {"nota": "Casi in cui la parola della fonte (calibration, adjustment, gauging, verification…) ha un senso diverso o dubbio rispetto al VIM: segnalati, non corretti. VIM 2.39 nota 2: https://jcgm.bipm.org/vim/en/2.39.html ; VIM 3.11 nota 2: https://jcgm.bipm.org/vim/en/3.11.html",
+                        "quanti": len(dubbi), "casi": dubbi})
+    conta["dubbi"] = len(dubbi)
     return conta
 
 
@@ -243,6 +300,7 @@ def main() -> int:
     p.add_argument("--massimo", type=int, default=None, help="quante traduzioni nuove al massimo in questo giro")
     a = p.parse_args()
     conta = traduci_tutto(Traduttore(), a.solo_termini, a.massimo)
+    print(f"Dubbi segnalati: {conta.get('dubbi', 0)}")
     print(f"Traduzioni: termini {conta['termini']}, definizioni {conta['definizioni']} "
           f"(nuove {conta['nuove']}, dalla memoria {conta['dalla_memoria']}, riviste a mano {conta['riviste']}); schede toccate {conta['schede_toccate']}")
     return 0

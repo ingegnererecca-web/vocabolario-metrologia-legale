@@ -148,19 +148,59 @@
   },
   {
    "cerca": "\\bcalibrazione\\b",
-   "sostituisci": "taratura"
+   "sostituisci": "taratura",
+   "se_originale": "cali-?\\s?bra[tc]|étalonn|etalonn|kalibrier"
   },
   {
    "cerca": "\\bcalibrazioni\\b",
-   "sostituisci": "tarature"
+   "sostituisci": "tarature",
+   "se_originale": "cali-?\\s?bra[tc]|étalonn|etalonn|kalibrier"
   },
   {
    "cerca": "\\bcalibrat([oaie])\\b",
-   "sostituisci": "tarat\\1"
+   "sostituisci": "tarat\\1",
+   "se_originale": "cali-?\\s?bra[tc]|étalonn|etalonn|kalibrier"
   },
   {
    "cerca": "\\bcalibrare\\b",
-   "sostituisci": "tarare"
+   "sostituisci": "tarare",
+   "se_originale": "cali-?\\s?bra[tc]|étalonn|etalonn|kalibrier"
+  },
+  {
+   "cerca": "\\bcalibrazione\\b",
+   "sostituisci": "regolazione",
+   "se_originale": "adjust|ajust|calibrage|justier",
+   "salvo_originale": "cali-?\\s?bra[tc]|étalonn|etalonn|kalibrier"
+  },
+  {
+   "cerca": "\\bcalibrazioni\\b",
+   "sostituisci": "regolazioni",
+   "se_originale": "adjust|ajust|calibrage|justier",
+   "salvo_originale": "cali-?\\s?bra[tc]|étalonn|etalonn|kalibrier"
+  },
+  {
+   "cerca": "\\bcalibrat([oaie])\\b",
+   "sostituisci": "regolat\\1",
+   "se_originale": "adjust|ajust|calibrage|justier",
+   "salvo_originale": "cali-?\\s?bra[tc]|étalonn|etalonn|kalibrier"
+  },
+  {
+   "cerca": "\\bcalibrare\\b",
+   "sostituisci": "regolare",
+   "se_originale": "adjust|ajust|calibrage|justier",
+   "salvo_originale": "cali-?\\s?bra[tc]|étalonn|etalonn|kalibrier"
+  },
+  {
+   "cerca": "\\bcalibrazione\\b",
+   "sostituisci": "verificazione",
+   "se_originale": "\\beich|geeicht",
+   "salvo_originale": "cali-?\\s?bra[tc]|étalonn|etalonn|kalibrier|adjust|ajust|calibrage|justier"
+  },
+  {
+   "cerca": "\\bcalibrazioni\\b",
+   "sostituisci": "verificazioni",
+   "se_originale": "\\beich|geeicht",
+   "salvo_originale": "cali-?\\s?bra[tc]|étalonn|etalonn|kalibrier|adjust|ajust|calibrage|justier"
   },
   {
    "cerca": "\\bquantità di influenza\\b",
@@ -348,5 +388,6 @@
    "cerca": "\\bcampione di misura nazionali\\b",
    "sostituisci": "campione di misura nazionale"
   }
- ]
+ ],
+ "_nota_taratura": "calibrazione/taratura/regolazione dipendono dalla parola ORIGINALE (VIM 2.39 nota 2 e 3.11 nota 2: calibration non va confusa con adjustment). taratura solo se l'originale dice calibration/calibración/étalonnage/Kalibrierung; regolazione se dice adjustment/ajustage/ajuste/calibrage/Justierung; verificazione se dice Eichung. Se l'originale non dice nessuna di queste, la parola resta com'è e il caso va tra i dubbi."
 }

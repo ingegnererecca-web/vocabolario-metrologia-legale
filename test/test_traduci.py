@@ -71,3 +71,22 @@ def test_glossario_corregge_le_parole_di_metrologia():
     assert g("quantità di influenza", "influence quantity") == "grandezza d'influenza"
     # senza la parola nell'originale la regola condizionata non scatta
     assert g("la distanza tra le lauree", "distance between degrees") == "la distanza tra le lauree"
+
+
+def test_taratura_dipende_dalla_parola_originale():
+    from traduci import carica_glossario, applica_glossario
+    r = carica_glossario()
+    assert applica_glossario("calibrazione dello strumento", "calibration of the instrument", r) == "taratura dello strumento"
+    assert applica_glossario("calibrazione dello strumento", "adjustment of the instrument", r) == "regolazione dello strumento"
+    assert applica_glossario("calibrazione", "Eichung", r) == "verificazione"
+    assert applica_glossario("calibrazione", "étalonnage", r) == "taratura"
+    assert applica_glossario("calibrazione", "calibrage", r) == "regolazione"
+    # parola diversa nella fonte: non si tocca, si segnala
+    assert applica_glossario("calibrazione del serbatoio", "gauging of the tank", r) == "calibrazione del serbatoio"
+
+
+def test_dubbi_segnalati():
+    from traduci import dubbio_taratura
+    assert dubbio_taratura("calibration parameters (e.g. span adjustment)", "parametri di taratura")
+    assert dubbio_taratura("gauging of the tank", "calibrazione del serbatoio")
+    assert not dubbio_taratura("calibration of the instrument", "taratura dello strumento")
