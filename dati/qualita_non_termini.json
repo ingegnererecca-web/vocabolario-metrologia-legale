@@ -1,6 +1,6 @@
 {
- "nota": "Schede che il controllo di qualità (17/12/2026) giudica NON termini: titoli di paragrafo, tabelle di simboli, testi illeggibili o pezzi di frase. Il lettore non deve crearle.",
- "schede": [
+ "nota": "Controllo di qualità del 17/12/2026, scheda per scheda. non_termini: titoli di paragrafo, tabelle di simboli o di modifiche, regole e pezzi di frase letti come termini: costruisci_sito.py NON li pubblica. da_rileggere: termini veri con il testo estratto male (parole attaccate, colonne mescolate, frase interrotta): restano pubblicati come 'da verificare' finché il lettore non li rilegge dalla fonte. rinvii: termini definiti dalla legge solo con un rimando a un'altra sezione: il lettore deve agganciare il testo della sezione richiamata.",
+ "non_termini": [
   {
    "id": "conformance",
    "motivo": "titolo di paragrafo di una norma statunitense sui fluidi per trasmissioni: è una clausola di legge, non la definizione di un termine di metrologia",
@@ -41,32 +41,6 @@
     [
      "us-nist-hb130",
      "Definitions, voce \"Inactive or Obsolete Service Categories\""
-    ]
-   ]
-  },
-  {
-   "id": "joint-distribution-function",
-   "motivo": "definizione illeggibile: testo estratto male, con parole attaccate e simboli corrotti",
-   "nomi": {
-    "en": "joint distribution function"
-   },
-   "definizioni": [
-    [
-     "oiml-g001-102",
-     "voce 3.13"
-    ]
-   ]
-  },
-  {
-   "id": "lulama",
-   "motivo": "testo in lingua tshivenda illeggibile e traduzione corrotta: non si ricava una definizione",
-   "nomi": {
-    "en": "lulama"
-   },
-   "definizioni": [
-    [
-     "za-lma-2014",
-     "section 1, voce \"lulama\""
     ]
    ]
   },
@@ -153,19 +127,6 @@
    ]
   },
   {
-   "id": "ukhwathisedza",
-   "motivo": "testo in lingua tshivenda illeggibile e traduzione corrotta: non si ricava una definizione",
-   "nomi": {
-    "en": "ukhwathisedza"
-   },
-   "definizioni": [
-    [
-     "za-lma-2014",
-     "section 1, voce \"ukhwathisedza\""
-    ]
-   ]
-  },
-  {
    "id": "use-of-other-diesel-terminology",
    "motivo": "titolo di paragrafo di una norma statunitense sulla pubblicità del gasolio: è una regola commerciale, non la definizione di un termine",
    "nomi": {
@@ -205,19 +166,6 @@
    ]
   },
   {
-   "id": "characteristic-partial-internal-absorbance",
-   "motivo": "definizione illeggibile: pezzo di frase di un'altra voce con formula spezzata",
-   "nomi": {
-    "en": "Characteristic partial internal absorbance"
-   },
-   "definizioni": [
-    [
-     "oiml-r135",
-     "voce 2.18"
-    ]
-   ]
-  },
-  {
    "id": "general-terms",
    "motivo": "titolo di paragrafo, non è un termine",
    "nomi": {
@@ -235,32 +183,6 @@
    ]
   },
   {
-   "id": "just-terms",
-   "motivo": "definizione solo di rinvio alla Costituzione australiana, senza contenuto, con altre voci di legge incollate",
-   "nomi": {
-    "en": "just terms"
-   },
-   "definizioni": [
-    [
-     "au-nma-1960",
-     "section 3, voce \"just terms\""
-    ]
-   ]
-  },
-  {
-   "id": "made-available-as-a-public-weighbridge",
-   "motivo": "definizione solo di rinvio a un'altra sezione della legge australiana, senza contenuto, con un'altra voce incollata",
-   "nomi": {
-    "en": "made available as a public weighbridge"
-   },
-   "definizioni": [
-    [
-     "au-nma-1960",
-     "section 3, voce \"made available as a public weighbridge\""
-    ]
-   ]
-  },
-  {
    "id": "measurement-terms",
    "motivo": "titolo di paragrafo con più voci incollate, non è un termine",
    "nomi": {
@@ -270,32 +192,6 @@
     [
      "oiml-r129-1",
      "voce 2.2"
-    ]
-   ]
-  },
-  {
-   "id": "notice-to-remedy",
-   "motivo": "definizione solo di rinvio a un'altra sezione della legge australiana, senza contenuto, con un'altra voce incollata",
-   "nomi": {
-    "en": "notice to remedy"
-   },
-   "definizioni": [
-    [
-     "au-nma-1960",
-     "section 3, voce \"notice to remedy\""
-    ]
-   ]
-  },
-  {
-   "id": "packed-in-advance-ready-for-sale",
-   "motivo": "definizione solo di rinvio a un'altra sezione della legge australiana, senza contenuto, con un'altra voce incollata",
-   "nomi": {
-    "en": "packed in advance ready for sale"
-   },
-   "definizioni": [
-    [
-     "au-nma-1960",
-     "section 3, voce \"packed in advance ready for sale\""
     ]
    ]
   },
@@ -352,19 +248,6 @@
    ]
   },
   {
-   "id": "tshivhalo-tsha-zwithu-zwine-zwa-kwamea",
-   "motivo": "definizione illeggibile, testo rovinato e traduzione assente",
-   "nomi": {
-    "en": "tshivhalo tsha zwithu zwine zwa kwamea"
-   },
-   "definizioni": [
-    [
-     "za-lma-2014",
-     "section 1, voce \"tshivhalo tsha zwithu zwine zwa kwamea\""
-    ]
-   ]
-  },
-  {
    "id": "zero-drift-6-8-1-zero-drift",
    "motivo": "pezzo di tabella di revisione, senza definizione",
    "nomi": {
@@ -391,19 +274,6 @@
     [
      "oiml-r146-1",
      "voce 2.4"
-    ]
-   ]
-  },
-  {
-   "id": "centration-error-of-the-instrument",
-   "motivo": "definizione interrotta a metà frase, illeggibile",
-   "nomi": {
-    "en": "Centration error of the instrument"
-   },
-   "definizioni": [
-    [
-     "oiml-r093",
-     "voce 3.11"
     ]
    ]
   },
@@ -447,32 +317,6 @@
    ]
   },
   {
-   "id": "mass-flow-rate-dependent-detector",
-   "motivo": "definizione incompleta: dà solo unità e formula e rimanda ai simboli di un'altra voce",
-   "nomi": {
-    "en": "Mass-flow-rate-dependent detector"
-   },
-   "definizioni": [
-    [
-     "oiml-r113",
-     "voce 3.12.2"
-    ]
-   ]
-  },
-  {
-   "id": "measuring-instrument-gives-an-inaccurate-measurement",
-   "motivo": "la definizione rimanda solo a un'altra sottosezione e non spiega nulla",
-   "nomi": {
-    "en": "measuring instrument gives an inaccurate measurement"
-   },
-   "definizioni": [
-    [
-     "au-nma-1960",
-     "section 3, voce \"measuring instrument gives an inaccurate measurement\""
-    ]
-   ]
-  },
-  {
    "id": "products-subject-to-unit",
    "motivo": "pezzo di titolo e intestazioni di pagina, nessuna definizione",
    "nomi": {
@@ -499,19 +343,6 @@
    ]
   },
   {
-   "id": "spectral-width-at-one-hundredth",
-   "motivo": "testo mescolato con un'altra voce e interrotto, illeggibile",
-   "nomi": {
-    "en": "Spectral width at one-hundredth"
-   },
-   "definizioni": [
-    [
-     "oiml-r135",
-     "voce 2.22"
-    ]
-   ]
-  },
-  {
    "id": "testing-terms",
    "motivo": "titolo di paragrafo con più voci incollate (prova, procedura di prova, programma di prova ecc.)",
    "nomi": {
@@ -534,19 +365,6 @@
     [
      "oiml-r075-1",
      "voce 4.10"
-    ]
-   ]
-  },
-  {
-   "id": "false-radiation-fraction",
-   "motivo": "definizione illeggibile e spezzata: pezzi di frasi di voci diverse incollati",
-   "nomi": {
-    "en": "False radiation fraction"
-   },
-   "definizioni": [
-    [
-     "oiml-r135",
-     "voce 2.23"
     ]
    ]
   },
@@ -679,6 +497,125 @@
      "regulation 2, voce \"transmitted by electronic\""
     ]
    ]
+  }
+ ],
+ "da_rileggere": [
+  {
+   "id": "joint-distribution-function",
+   "motivo": "definizione illeggibile: testo estratto male, con parole attaccate e simboli corrotti",
+   "nomi": {
+    "en": "joint distribution function"
+   },
+   "definizioni": [
+    [
+     "oiml-g001-102",
+     "voce 3.13"
+    ]
+   ]
+  },
+  {
+   "id": "lulama",
+   "motivo": "testo in lingua tshivenda illeggibile e traduzione corrotta: non si ricava una definizione",
+   "nomi": {
+    "en": "lulama"
+   },
+   "definizioni": [
+    [
+     "za-lma-2014",
+     "section 1, voce \"lulama\""
+    ]
+   ]
+  },
+  {
+   "id": "ukhwathisedza",
+   "motivo": "testo in lingua tshivenda illeggibile e traduzione corrotta: non si ricava una definizione",
+   "nomi": {
+    "en": "ukhwathisedza"
+   },
+   "definizioni": [
+    [
+     "za-lma-2014",
+     "section 1, voce \"ukhwathisedza\""
+    ]
+   ]
+  },
+  {
+   "id": "characteristic-partial-internal-absorbance",
+   "motivo": "definizione illeggibile: pezzo di frase di un'altra voce con formula spezzata",
+   "nomi": {
+    "en": "Characteristic partial internal absorbance"
+   },
+   "definizioni": [
+    [
+     "oiml-r135",
+     "voce 2.18"
+    ]
+   ]
+  },
+  {
+   "id": "tshivhalo-tsha-zwithu-zwine-zwa-kwamea",
+   "motivo": "definizione illeggibile, testo rovinato e traduzione assente",
+   "nomi": {
+    "en": "tshivhalo tsha zwithu zwine zwa kwamea"
+   },
+   "definizioni": [
+    [
+     "za-lma-2014",
+     "section 1, voce \"tshivhalo tsha zwithu zwine zwa kwamea\""
+    ]
+   ]
+  },
+  {
+   "id": "centration-error-of-the-instrument",
+   "motivo": "definizione interrotta a metà frase, illeggibile",
+   "nomi": {
+    "en": "Centration error of the instrument"
+   },
+   "definizioni": [
+    [
+     "oiml-r093",
+     "voce 3.11"
+    ]
+   ]
+  },
+  {
+   "id": "mass-flow-rate-dependent-detector",
+   "motivo": "definizione incompleta: dà solo unità e formula e rimanda ai simboli di un'altra voce",
+   "nomi": {
+    "en": "Mass-flow-rate-dependent detector"
+   },
+   "definizioni": [
+    [
+     "oiml-r113",
+     "voce 3.12.2"
+    ]
+   ]
+  },
+  {
+   "id": "spectral-width-at-one-hundredth",
+   "motivo": "testo mescolato con un'altra voce e interrotto, illeggibile",
+   "nomi": {
+    "en": "Spectral width at one-hundredth"
+   },
+   "definizioni": [
+    [
+     "oiml-r135",
+     "voce 2.22"
+    ]
+   ]
+  },
+  {
+   "id": "false-radiation-fraction",
+   "motivo": "definizione illeggibile e spezzata: pezzi di frasi di voci diverse incollati",
+   "nomi": {
+    "en": "False radiation fraction"
+   },
+   "definizioni": [
+    [
+     "oiml-r135",
+     "voce 2.23"
+    ]
+   ]
   },
   {
    "id": "u-lugisa",
@@ -690,6 +627,73 @@
     [
      "za-lma-2014",
      "section 1, voce \"u lugisa\""
+    ]
+   ]
+  }
+ ],
+ "rinvii": [
+  {
+   "id": "just-terms",
+   "motivo": "definizione solo di rinvio alla Costituzione australiana, senza contenuto, con altre voci di legge incollate",
+   "nomi": {
+    "en": "just terms"
+   },
+   "definizioni": [
+    [
+     "au-nma-1960",
+     "section 3, voce \"just terms\""
+    ]
+   ]
+  },
+  {
+   "id": "made-available-as-a-public-weighbridge",
+   "motivo": "definizione solo di rinvio a un'altra sezione della legge australiana, senza contenuto, con un'altra voce incollata",
+   "nomi": {
+    "en": "made available as a public weighbridge"
+   },
+   "definizioni": [
+    [
+     "au-nma-1960",
+     "section 3, voce \"made available as a public weighbridge\""
+    ]
+   ]
+  },
+  {
+   "id": "notice-to-remedy",
+   "motivo": "definizione solo di rinvio a un'altra sezione della legge australiana, senza contenuto, con un'altra voce incollata",
+   "nomi": {
+    "en": "notice to remedy"
+   },
+   "definizioni": [
+    [
+     "au-nma-1960",
+     "section 3, voce \"notice to remedy\""
+    ]
+   ]
+  },
+  {
+   "id": "packed-in-advance-ready-for-sale",
+   "motivo": "definizione solo di rinvio a un'altra sezione della legge australiana, senza contenuto, con un'altra voce incollata",
+   "nomi": {
+    "en": "packed in advance ready for sale"
+   },
+   "definizioni": [
+    [
+     "au-nma-1960",
+     "section 3, voce \"packed in advance ready for sale\""
+    ]
+   ]
+  },
+  {
+   "id": "measuring-instrument-gives-an-inaccurate-measurement",
+   "motivo": "la definizione rimanda solo a un'altra sottosezione e non spiega nulla",
+   "nomi": {
+    "en": "measuring instrument gives an inaccurate measurement"
+   },
+   "definizioni": [
+    [
+     "au-nma-1960",
+     "section 3, voce \"measuring instrument gives an inaccurate measurement\""
     ]
    ]
   }

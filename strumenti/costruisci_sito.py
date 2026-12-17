@@ -64,9 +64,13 @@ def main() -> int:
     fonti = carica_fonti()
     ordine = {c: i for i, c in enumerate(registro.get("ordine_precedenza", []))}
 
+    # Controllo di qualità: le voci che non sono termini (titoli di paragrafo, tabelle di simboli…) non si pubblicano.
+    non_termini = {x["id"] for x in leggi_json(DATI / "qualita_non_termini.json", {}).get("non_termini", [])}
     schede = []
     for percorso in sorted(TERMINI.glob("*.json")):
         s = leggi_json(percorso)
+        if s.get("id") in non_termini:
+            continue
         if a.solo_approvate and not s.get("approvata_da"):
             continue
         definizioni = []
