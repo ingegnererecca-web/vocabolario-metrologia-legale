@@ -250,10 +250,9 @@
 
   // Indice di ricerca: termine, altre lingue, sigle, testo delle definizioni, traduzioni, spiegazioni, fonti
   var indice = V.schede.map(function (s) {
-    var parti = [nomeTermine(s)];
-    Object.keys(s.termini_altre_lingue || {}).forEach(function (k) { parti.push(s.termini_altre_lingue[k]); });
-    if (s.termine_tradotto && s.termine_tradotto.testo) parti.push(s.termine_tradotto.testo);
-    (s.sigle || []).forEach(function (x) { parti.push(x); });
+    // nomi: anche le varianti (alias) della scheda, per esempio "dato di misura" per "dati di misura"
+    var parti = window.RicercaSignificato ? window.RicercaSignificato.nomiDellaScheda(s, nomeTermine) : [nomeTermine(s)];
+    var soloNomi = parti.join(" | ");
     (s.ambiti || []).forEach(function (x) { parti.push(x); });
     var testi = [];
     (s.definizioni || []).forEach(function (d) {
@@ -262,7 +261,11 @@
       var f = V.fonti[d.fonte_id] || {}; testi.push(f.ente || "", f.titolo || "", d.fonte_id || "");
     });
     testi.push((s.significato_semplice || {}).testo || "", (s.scopo || {}).testo || "");
-    return { s: s, titolo: piano(parti.join(" | ")), testo: piano(testi.join(" | ")) };
+    var F = window.RicercaSignificato && window.RicercaSignificato.forme;
+    return { s: s, titolo: piano(parti.join(" | ")), testo: piano(testi.join(" | ")),
+      nomi: " | " + piano(soloNomi).split("|").map(function (x) { return x.trim(); }).join(" | ") + " | ",
+      nomiF: F ? " | " + soloNomi.split("|").map(function (x) { return F(x).trim(); }).join(" | ") + " | " : "",
+      titoloF: F ? F(parti.join(" | ")) : "", testoF: F ? F(testi.join(" | ")) : "" };
   });
 
   // Filtri
@@ -331,6 +334,11 @@
   function cerca() {
     var q = piano($("q").value.trim()), fa = $("fAmbito").value, ff = $("fFonte").value, fl = $("fLingua").value, fs = $("fStato").value;
     var parole = q.split(/\s+/).filter(Boolean);
+    // singolare e plurale contano uguale ("dato" trova "dati"), parola per parola
+    var FM = window.RicercaSignificato && window.RicercaSignificato.forma;
+    var formeQ = parole.map(function (p) { return FM && /^[a-z]{4,}$/.test(p) ? " " + FM(p) + " " : null; });
+    var nelTitolo = function (x, p, i) { return x.titolo.indexOf(p) >= 0 || (formeQ[i] && x.titoloF.indexOf(formeQ[i]) >= 0); };
+    var nelTesto = function (x, p, i) { return x.testo.indexOf(p) >= 0 || (formeQ[i] && x.testoF.indexOf(formeQ[i]) >= 0); };
     risultati = indice.filter(function (x) {
       var s = x.s, defs = s.definizioni || [];
       if (fa && (s.ambiti || []).indexOf(fa) < 0) return false;
@@ -338,10 +346,14 @@
       if (fl && !defs.some(function (d) { return d.lingua === fl; })) return false;
       if (fs && statoScheda(s) !== fs) return false;
       if (!perStrumento(s)) return false;
-      return parole.every(function (p) { return x.titolo.indexOf(p) >= 0 || x.testo.indexOf(p) >= 0; });
+      return parole.every(function (p, i) { return nelTitolo(x, p, i) || nelTesto(x, p, i); });
     }).map(function (x) {
-      var punti = 0; parole.forEach(function (p) {
-        if (x.titolo.indexOf(p) === 0) punti += 5; else if (x.titolo.indexOf(p) >= 0) punti += 3; else punti += 1; });
+      var punti = 0; parole.forEach(function (p, i) {
+        if (x.titolo.indexOf(p) === 0) punti += 5; else if (nelTitolo(x, p, i)) punti += 3; else punti += 1; });
+      // il nome uguale a quanto scritto va in cima, poi i nomi che contengono la frase intera
+      var qF = FM ? window.RicercaSignificato.forme(q).trim() : q;
+      if (q && (x.nomi.indexOf(" | " + q + " | ") >= 0 || (qF && x.nomiF.indexOf(" | " + qF + " | ") >= 0))) punti += 40;
+      else if (q && parole.length > 1 && (x.nomi.indexOf(q) >= 0 || (qF && x.nomiF.indexOf(" " + qF + " ") >= 0))) punti += 15;
       return { s: x.s, punti: punti, gen: perStrumento(x.s) === "generale" };
     }).sort(function (a, b) { return (a.gen ? 1 : 0) - (b.gen ? 1 : 0) || b.punti - a.punti || piano(nomeTermine(a.s)).localeCompare(piano(nomeTermine(b.s))); });
     if (capisci && capisci.decidi($("q").value, risultati.map(function (r) { return r.s; }), filtroAttivo)) {

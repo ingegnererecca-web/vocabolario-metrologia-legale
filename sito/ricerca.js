@@ -75,8 +75,29 @@
 
   // Radice italiana semplice (toglie le desinenze più comuni). "verificazione", "verifica", "verificare" → "verific".
   var SUFFISSI = ["azioni", "azione", "amenti", "amento", "imenti", "imento", "atrici", "atrice", "atori", "atore", "ature", "atura", "mente", "abile", "abili", "ibile", "ibili", "zioni", "zione", "ivita", "ivo", "iva", "ivi", "ive", "are", "ere", "ire", "ato", "ata", "ati", "ate", "uto", "uta", "uti", "ute", "ita", "ing", "ion", "ed", "es", "i", "e", "a", "o", "s"];
+  // Forma comune di singolare e plurale: "dato"/"dati" → "dat", "misura"/"misure" → "misur", "bilancia"/"bilance" → "bilanc"
+  function forma(w) {
+    w = piano(w);
+    if (w.length < 4 || !/^[a-z]+$/.test(w)) return w;
+    w = w.replace(/[aeiou]$/, "");
+    if (/[cg]h$/.test(w)) w = w.slice(0, -1);
+    else if (/[cg]i$/.test(w)) w = w.slice(0, -1);
+    return w;
+  }
+  function forme(testo) { return " " + piano(testo).replace(/[^a-z0-9]+/g, " ").trim().split(" ").map(forma).join(" ") + " "; }
+  // Tutti i nomi di una scheda: termine, traduzione, altre lingue, sigle e varianti (alias) registrate nella scheda
+  function nomiDellaScheda(s, nomeTermine) {
+    var nomi = [nomeTermine ? nomeTermine(s) : (s.termine || (s.termine_tradotto || {}).testo || s.id)];
+    if (s.termine_tradotto && s.termine_tradotto.testo) nomi.push(s.termine_tradotto.testo);
+    Object.keys(s.termini_altre_lingue || {}).forEach(function (l) { nomi.push(s.termini_altre_lingue[l]); });
+    var al = s.alias_altre_lingue || {};
+    Object.keys(al).forEach(function (l) { (Array.isArray(al[l]) ? al[l] : [al[l]]).forEach(function (x) { if (x) nomi.push(x); }); });
+    (s.alias || []).forEach(function (x) { nomi.push(x); });
+    (s.sigle || []).forEach(function (x) { nomi.push(x); });
+    return nomi;
+  }
   function radice(w) {
-    if (w.length <= 4) return w;
+    if (w.length <= 4) return w.length === 4 ? forma(w) : w;
     for (var i = 0; i < SUFFISSI.length; i++) {
       var x = SUFFISSI[i];
       if (w.length - x.length >= 4 && w.slice(-x.length) === x) return w.slice(0, -x.length);
@@ -108,17 +129,15 @@
     var schede = V.schede || [];
 
     // Documenti: per ogni scheda le radici con un peso secondo il campo da cui vengono
-    var docs = [], df = {}, vocab = {}, nomiPiani = [];
+    var docs = [], df = {}, vocab = {}, nomiPiani = [], nomiForme = [];
     schede.forEach(function (s, k) {
       var pesi = {};
       function aggiungi(testo, peso) {
         radici(testo).forEach(function (r) { if (r.length > 1) pesi[r] = Math.max(pesi[r] || 0, peso); });
       }
-      var nomi = [nomeTermine(s)];
-      if (s.termine_tradotto && s.termine_tradotto.testo) nomi.push(s.termine_tradotto.testo);
-      Object.keys(s.termini_altre_lingue || {}).forEach(function (l) { nomi.push(s.termini_altre_lingue[l]); });
-      (s.sigle || []).forEach(function (x) { nomi.push(x); });
+      var nomi = nomiDellaScheda(s, nomeTermine);
       nomiPiani[k] = piano(nomi.join(" | "));
+      nomiForme[k] = forme(nomi.join(" | "));
       aggiungi(nomi.join(" "), 3);
       (s.ambiti || []).forEach(function (a) { aggiungi(a, 0.6); });
       aggiungi((s.significato_semplice || {}).testo, 1.6);
@@ -176,8 +195,9 @@
       if (!pp.length) return true;
       if (pp.join("").length < 3) return true;           // una o due lettere: si sta ancora scrivendo
       return (trovatiEsatti || []).some(function (s) {
-        var k = perId[s.id]; var nomi = k == null ? piano(nomeTermine(s)) : nomiPiani[k];
-        return pp.every(function (w) { return nomi.indexOf(w) >= 0; });
+        var k = perId[s.id]; var nomi = k == null ? piano(nomeTermine(s)) : nomiPiani[k], nf = k == null ? forme(nomeTermine(s)) : nomiForme[k];
+        // singolare e plurale contano uguale: "dato di misura" è chiaro se esiste "dati di misura"
+        return pp.every(function (w) { return nomi.indexOf(w) >= 0 || nf.indexOf(" " + forma(w) + " ") >= 0; });
       });
     }
 
@@ -243,7 +263,7 @@
       return r.lista.filter(function (x) { return piano(nomeTermine(x.s)) !== nome0 && dichiarati.indexOf(x.s.id) < 0; }).slice(0, quante || 6);
     }
 
-    return { chiara: chiara, proposte: proposte, collegati: collegati, modiTrovati: modiTrovati, radice: radice, piano: piano };
+    return { forma: forma, forme: forme, nomiDellaScheda: nomiDellaScheda, chiara: chiara, proposte: proposte, collegati: collegati, modiTrovati: modiTrovati, radice: radice, piano: piano };
   }
 
   // ---- Interfaccia: riquadro "Cercava …?" e "Forse cercava anche…" ----------------------
@@ -276,7 +296,7 @@
     function nascondi() { box.hidden = true; box.innerHTML = ""; }
     function nomeVisto(s) {
       var n = opz.nome(s), o = opz.nomeOriginale ? opz.nomeOriginale(s) : "";
-      return esc(n) + (o && o !== n ? ' <span class="orig">(' + esc(o) + ')</span>' : "");
+      return esc(n) + (o && o !== n && o !== s.id ? ' <span class="orig">(' + esc(o) + ')</span>' : "");
     }
 
     // Restituisce true se la pagina deve aspettare la conferma (ricerca dubbia), false se può cercare subito
@@ -378,7 +398,7 @@
   }
   function elencoStrumenti() { return STRUMENTI.map(function (x) { return x[0]; }).concat([GENERALE]); }
 
-  var esporta = { prepara: prepara, interfaccia: interfaccia, MODI_DI_DIRE: MODI_DI_DIRE,
+  var esporta = { forma: forma, forme: forme, nomiDellaScheda: nomiDellaScheda, prepara: prepara, interfaccia: interfaccia, MODI_DI_DIRE: MODI_DI_DIRE,
     strumentoDellaFonte: strumentoDellaFonte, strumentiDellaScheda: strumentiDellaScheda, elencoStrumenti: elencoStrumenti, GENERALE: GENERALE };
   if (typeof module !== "undefined" && module.exports) module.exports = esporta;
   if (typeof window !== "undefined") window.RicercaSignificato = esporta;
