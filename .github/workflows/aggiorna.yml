@@ -31,8 +31,8 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.local/share/argos-translate
-          key: argos-modelli-v2
-      - run: pip install argostranslate || echo "traduttore non installabile, il giro continua senza traduzioni"
+          key: argos-modelli-v1
+      - run: pip install argostranslate "torch==2.15.0" || echo "traduttore non installabile, il giro continua senza traduzioni"
       - name: Riprendi dal ramo la memoria delle traduzioni e le correzioni già fatte
         run: |
           git fetch --depth 1 origin aggiornamento-automatico || true
