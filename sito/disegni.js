@@ -43,9 +43,9 @@
       t(x, y - 10, etichetta, { a: "middle", f: 10, c: "#fff", b: true }) + '</g>';
     return g;
   }
-  function bersaglio(cx, cy, colpi, colore) {
+  function bersaglio(cx, cy, colpi, colore, centro) {
     var h = [44, 30, 16].map(function (r) { return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="' + C.tenue + '"/>'; }).join('') +
-      '<circle cx="' + cx + '" cy="' + cy + '" r="3.5" fill="#1f4fd1" stroke="#fff"/>';
+      '<circle cx="' + cx + '" cy="' + cy + '" r="3.5" fill="' + (centro || "#1f4fd1") + '" stroke="#fff"/>';
     colpi.forEach(function (p, i) {
       h += '<circle cx="' + (cx + p[0]) + '" cy="' + (cy + p[1]) + '" r="4" fill="#f2d21b" stroke="#6b5a00" stroke-width="0.8" opacity="0">' +
         '<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;' + (0.08 * i).toFixed(2) + ';' + (0.08 * i + 0.04).toFixed(2) + ';0.9;1" dur="7s" repeatCount="indefinite"/></circle>';
@@ -83,7 +83,7 @@
     spiega: "Prima di misurare bisogna dire esattamente che cosa si misura: quale grandezza, di quale oggetto, in quali condizioni (per esempio la temperatura)."
   };
   D["valore-vero"] = {
-    svg: svg(bersaglio(110, 100, [[6, -4], [-5, 7], [9, 3], [-2, -8], [4, 9], [-8, -1]]) + t(110, 170, "centro mai visto esattamente", { a: "middle", f: 10 }) +
+    svg: svg(bersaglio(110, 100, [[6, -4], [-5, 7], [9, 3], [-2, -8], [4, 9], [-8, -1]], null, C.no) + t(110, 170, "centro mai visto esattamente", { a: "middle", f: 10 }) +
       gauss(265, 150, 150, 80) + '<line x1="265" y1="150" x2="265" y2="62" stroke="' + C.no + '" stroke-dasharray="4 3"/>' + t(265, 56, "valore vero (ignoto)", { a: "middle", f: 11, c: C.no }) +
       t(265, 170, "misure distribuite attorno", { a: "middle", f: 10 }), "Il valore vero è il centro ideale, mai conosciuto esattamente"),
     formula: "<i>x</i><sub>misurato</sub> = <i>x</i><sub>vero</sub> + <i>E</i> &nbsp; (con <i>E</i> errore, sconosciuto)",
@@ -310,6 +310,7 @@
     "misurazione": { f: M(I("Y"), O("="), I("y"), O("±"), I("U")), simboli: [["Y", "grandezza misurata (misurando)"], ["y", "valore misurato"], ["U", "incertezza estesa"]], fonte: "JCGM 100:2008 (GUM), §7.2" },
     "risultato-di-misura": { f: M(I("Y"), O("="), I("y"), O("±"), I("U")), simboli: [["Y", "misurando"], ["y", "valore misurato attribuito"], ["U", "incertezza estesa"]], fonte: "JCGM 100:2008 (GUM), §7.2", spiega: "Il risultato di una misura non è un numero solo: è il valore trovato insieme alla sua incertezza e all'unità di misura." },
     "valore-misurato": { f: M(xb, O("="), F(N(1), I("n")), SUM("i", "n"), xi), simboli: [["x̄", "valore misurato come media delle letture"], ["x<sub>i</sub>", "singola lettura"], ["n", "numero di letture"]], fonte: "JCGM 100:2008 (GUM), §4.2.1, eq. (3)", spiega: "Quando si ripete la misura più volte, come valore misurato si usa di solito la media delle letture." },
+    "verificazione-di-uno-strumento-di-misura": { "errore trovato con i campioni": "verde", "errore massimo tollerato": "fascia" },
     "valore-vero": { f: M(xm, O("="), S(I("x"), T("vero")), O("+"), I("E")), simboli: [["x<sub>mis</sub>", "valore indicato dallo strumento"], ["x<sub>vero</sub>", "valore vero, mai conosciuto esattamente"], ["E", "errore di misura, sconosciuto"]] },
     "errore-di-misura": { f: M(I("E"), O("="), xm, O("−"), xr), simboli: [["E", "errore di misura"], ["x<sub>mis</sub>", "valore misurato"], ["x<sub>rif</sub>", "valore di riferimento (campione)"]], fonte: "dalla definizione VIM 2.16" },
     "errore-di-indicazione": { f: M(I("E"), O("="), S(I("x"), T("ind")), O("−"), xr), simboli: [["x<sub>ind</sub>", "indicazione dello strumento"], ["x<sub>rif</sub>", "valore di riferimento"]] },
@@ -359,7 +360,7 @@
     "selettivita-di-un-sistema-di-misura": { f: M(F(W(O("∂"), I("y")), W(O("∂"), S(I("Q"), I("j")))), O("≈"), N(0), T("  per ogni "), I("j"), O("≠"), I("i")), simboli: [["y", "indicazione"], ["Q<sub>i</sub>", "grandezza che si vuole misurare"], ["Q<sub>j</sub>", "altre grandezze presenti"]], spiega: "Uno strumento è selettivo se risponde solo alla grandezza da misurare e non alle altre presenti insieme." },
     "deriva-strumentale": { f: M(I("D"), O("="), F(W(O("Δ"), S(I("x"), T("ind"))), W(O("Δ"), I("t")))), simboli: [["D", "deriva"], ["Δx<sub>ind</sub>", "variazione dell'indicazione con lo stesso misurando"], ["Δt", "intervallo di tempo"]] },
     "stabilita-di-uno-strumento-di-misura": { f: M(ABS(W(S(I("x"), T("ind")), PAR(W(I("t"), O("+"), O("Δ"), I("t"))), O("−"), S(I("x"), T("ind")), PAR(I("t")))), O("≤"), S(I("δ"), T("amm"))), simboli: [["x<sub>ind</sub>(t)", "indicazione allo stesso misurando nel tempo"], ["δ<sub>amm</sub>", "variazione ammessa"]], spiega: "Uno strumento è stabile se, con la stessa grandezza da misurare, la sua indicazione resta costante nel tempo." },
-    "grandezza-d-influenza": { f: M(S(I("x"), T("ind")), O("="), I("f"), PAR(W(I("Y"), O(","), I("T"), O(","), I("φ"), O(","), O("…")))), simboli: [["Y", "misurando"], ["T", "temperatura"], ["φ", "umidità relativa"]] },
+    "grandezza-d-influenza": { f: M(S(I("x"), T("ind")), O("="), I("f"), PAR(W(I("Y"), O(","), I("T"), O(","), I("φ"), O(","), O("…")))), simboli: [["x<sub>ind</sub>", "indicazione"], ["Y", "misurando"], ["T", "temperatura"], ["φ", "umidità relativa"]] },
     "fattore-d-influenza": { alias: "grandezza-d-influenza" },
     "variazione-dovuta-a-una-grandezza-d-influenza": { f: M(O("Δ"), I("x"), O("="), I("x"), PAR(S(I("I"), N(2))), O("−"), I("x"), PAR(S(I("I"), N(1)))), simboli: [["x(I<sub>1</sub>), x(I<sub>2</sub>)", "indicazioni con lo stesso misurando e due valori diversi della grandezza d'influenza"]], spiega: "È di quanto cambia l'indicazione quando cambia solo una grandezza d'influenza (per esempio la temperatura), con tutto il resto uguale." },
     "tempo-di-risposta-al-gradino": { f: M(ABS(W(I("y"), PAR(I("t")), O("−"), S(I("y"), O("∞")))), O("≤"), I("ε"), T("  per ogni "), I("t"), O("≥"), S(I("t"), T("r"))), simboli: [["t<sub>r</sub>", "tempo di risposta"], ["y<sub>∞</sub>", "indicazione finale stabile"], ["ε", "scostamento ammesso"]], spiega: "Se la grandezza cambia di colpo, è il tempo che serve all'indicazione per arrivare e restare vicino al nuovo valore." },
@@ -729,9 +730,9 @@
   D["diagramma-di-taratura"] = { alias: "curva-di-taratura" };
   D["compatibilita-metrologica"] = {
     svg: svg('<line x1="30" y1="150" x2="330" y2="150" stroke="' + C.linea + '"/>' +
-      '<rect x="90" y="70" width="120" height="20" fill="' + C.acc + '" opacity="0.3"/><line x1="150" y1="64" x2="150" y2="96" stroke="' + C.acc + '" stroke-width="2"/>' + t(150, 60, "laboratorio A: y₁ ± U₁", { a: "middle", f: 10, c: C.acc }) +
+      '<rect x="90" y="70" width="120" height="20" fill="' + C.acc + '" opacity="0.3"/><line x1="150" y1="64" x2="150" y2="96" stroke="' + C.acc + '" stroke-width="2"/>' + t(150, 60, "laboratorio A: y₁ ± u₁", { a: "middle", f: 10, c: C.acc }) +
       '<rect x="170" y="110" width="110" height="20" fill="' + C.ok + '" opacity="0.3"><animate attributeName="x" values="170;250;170" dur="6s" repeatCount="indefinite"/></rect>' +
-      t(225, 146, "laboratorio B: y₂ ± U₂", { a: "middle", f: 10, c: C.ok }) +
+      t(225, 146, "laboratorio B: y₂ ± u₂", { a: "middle", f: 10, c: C.ok }) +
       t(180, 30, "le fasce si sovrappongono: risultati compatibili", { a: "middle", f: 11 }) + t(180, 178, "se si separano troppo, almeno uno dei due sbaglia", { a: "middle", f: 10, c: C.no }), "Compatibilità tra due risultati"),
     spiega: "Due laboratori misurano la stessa cosa: i risultati sono compatibili se la loro differenza è piccola rispetto alle incertezze."
   };
@@ -1070,6 +1071,9 @@
     gradinoblu: '<path d="M1 13 H6 V8 H11 V3 H17" fill="none" stroke="#0b6bcb" stroke-width="1.8"/>',
     frecciarossa: '<line x1="2" y1="8" x2="14" y2="8" stroke="#c0392b" stroke-width="1.8"/><path d="M17.5 8 L13 5 L13 11 Z" fill="#c0392b"/>',
     tickrosso: '<line x1="9" y1="1" x2="9" y2="15" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="3 2"/>',
+    frecciagiuverde: '<line x1="9" y1="1" x2="9" y2="11" stroke="#1b8a4b" stroke-width="2"/><path d="M9 15.5 L5.5 10 L12.5 10 Z" fill="#1b8a4b"/>',
+    tacchescure: '<line x1="1" y1="12" x2="17" y2="12" stroke="#1f3a5f" stroke-width="1.5"/><line x1="5" y1="6" x2="5" y2="12" stroke="#1f3a5f" stroke-width="1.5"/><line x1="13" y1="6" x2="13" y2="12" stroke="#1f3a5f" stroke-width="1.5"/>',
+    blocco: '<rect x="1.5" y="3" width="15" height="10" rx="2.5" fill="#fff" stroke="#1f3a5f" stroke-width="1.3"/>',
     verde: '<circle cx="9" cy="8" r="5" fill="#1b8a4b"/>',
     fascia: '<rect x="1" y="3" width="16" height="10" fill="#1b8a4b" fill-opacity=".18"/><line x1="1" y1="3" x2="17" y2="3" stroke="#1b8a4b" stroke-width="1.6"/><line x1="1" y1="13" x2="17" y2="13" stroke="#1b8a4b" stroke-width="1.6"/>',
     erroreblu: '<rect x="1" y="3" width="16" height="10" rx="2" fill="#fff" stroke="#0b6bcb"/><text x="9" y="11.5" font-size="8.5" font-weight="bold" font-family="Arial" text-anchor="middle" fill="#0b6bcb">E</text>',
@@ -1111,6 +1115,13 @@
     "risoluzione": { "risoluzione: il più piccolo passo leggibile": "tag:d:#0b6bcb" }, "risoluzione-di-un-dispositivo-visualizzatore": { "risoluzione: il più piccolo passo leggibile": "tag:d:#0b6bcb" },
     "campione-di-misura": { "incertezza del campione": "tag:Uc:#1f3a5f" },
     "misurazione": { "incertezza estesa": "tag:U:#1f3a5f", "grandezza misurata (misurando)": "peso" },
+    "valore-di-una-grandezza": { "grandezza": "tag:m:#1f3a5f", "valore numerico": "frecciagiu", "unità di misura": "frecciagiuverde" },
+    "unita-di-misura": { "unità di misura": "frecciagiuverde" }, "valore-numerico-di-una-grandezza": { "valore numerico": "frecciagiu", "unità scelta": "frecciagiuverde" },
+    "sottomultiplo-di-un-unita": { "prefisso milli = 10<sup>−3</sup>": "tag:mm:#1f3a5f" },
+    "multiplo-di-un-unita": { "prefisso chilo = 10<sup>3</sup>": "tag:km:#1f3a5f" },
+    "catena-di-misura": { "risposta di ciascun elemento": "blocco", "sensibilità di ciascun elemento": "blocco" },
+    "divisione-della-scala": { "valore della divisione": "tag:d:#0b6bcb", "valori di due tacche consecutive": "tacchescure" },
+    "valore-vero": { "valore indicato dallo strumento": "giallo", "valore vero, mai conosciuto esattamente": "puntorosso" },
     "incertezza-tipo": { "scarto tipo sperimentale delle letture": "frecciablu", "singola lettura": "curva", "media": "tratteggio" },
     "incertezza-estesa": { "incertezza estesa": "bandaU", "fattore di copertura (di solito 2, circa 95 %)": "tag:k:#1f3a5f" }, "fattore-di-copertura": { "incertezza estesa": "bandaU", "fattore di copertura": "tag:k:#1f3a5f" },
     "intervallo-di-copertura": { "valore misurato": "tratteggio", "incertezza estesa": "bandau" }, "incertezza-di-misura": { "valore misurato": "tratteggio", "incertezza estesa": "bandau" },
