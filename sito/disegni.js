@@ -194,7 +194,7 @@
       '<line x1="200" y1="150" x2="340" y2="150" stroke="' + C.linea + '"/>' +
       [0, 1, 2, 3, 4, 5, 6, 7].map(function (i) { return '<line x1="' + (205 + i * 18) + '" y1="142" x2="' + (205 + i * 18) + '" y2="158" stroke="' + C.linea + '"/>'; }).join('') +
       freccia(205, 130, 223, 130, C.acc) + t(214, 122, "e", { a: "middle", f: 13, b: true, c: C.acc }) +
-      t(200, 60, "valore usato dalla legge", { f: 11 }) + t(200, 76, "per classificare la bilancia", { f: 11 }) + t(200, 92, "e fissare gli errori ammessi", { f: 11 }), "Divisione di verifica e"),
+      t(200, 60, "valore usato dalla legge", { f: 11 }) + t(200, 76, "per classificare la bilancia", { f: 11 }) + t(200, 92, "e fissare gli errori", { f: 11 }) + t(200, 108, "massimi tollerati", { f: 11 }), "Divisione di verifica e"),
     formula: "<i>n</i> = Max / <i>e</i>",
     spiega: "La divisione di verifica <i>e</i> è il passo, scritto sulla targa della bilancia, che serve a classificarla e a calcolare gli errori massimi tollerati. Il numero di divisioni <i>n</i> si ottiene dividendo la portata massima per <i>e</i>."
   };
@@ -1047,6 +1047,15 @@
     bandau: '<rect x="5" y="2" width="8" height="12" fill="#0b6bcb" fill-opacity=".3"/>',
     bandaU: '<rect x="1" y="2" width="16" height="12" fill="#1b8a4b" fill-opacity=".3"/><rect x="5" y="2" width="8" height="12" fill="#0b6bcb" fill-opacity=".2"/>',
     scatola: '<rect x="3" y="2" width="12" height="12" rx="1.5" fill="#e8c88a" stroke="#1f3a5f"/>',
+    anellorosso: '<circle cx="9" cy="8" r="6" fill="none" stroke="#c0392b" stroke-width="2"/>',
+    lineablu: '<path d="M1 11 L6 10 L11 11 L17 9" fill="none" stroke="#0b6bcb" stroke-width="2"/>',
+    linearossa: '<path d="M1 12 L17 5" fill="none" stroke="#c0392b" stroke-width="2"/>',
+    limiterosso: '<line x1="1" y1="8" x2="17" y2="8" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="3 2"/>',
+    termometro: '<rect x="7" y="1" width="4" height="10" rx="2" fill="#fff" stroke="#1f3a5f"/><rect x="8" y="5" width="2" height="6" fill="#c0392b"/><circle cx="9" cy="12.5" r="3" fill="#c0392b"/>',
+    frecciaverde: '<line x1="1" y1="8" x2="13" y2="8" stroke="#1b8a4b" stroke-width="2"/><path d="M17 8 L12 4.5 L12 11.5 Z" fill="#1b8a4b"/>',
+    orologio: '<circle cx="9" cy="8" r="6.5" fill="#fff" stroke="#1f3a5f"/><line x1="9" y1="8" x2="12" y2="5" stroke="#c0392b" stroke-width="1.5"/>',
+    barre: '<rect x="1" y="3" width="9" height="5" fill="#0b6bcb" fill-opacity=".35"/><rect x="8" y="9" width="9" height="5" fill="#1b8a4b" fill-opacity=".35"/>',
+    puntorosso: '<circle cx="9" cy="8" r="4" fill="#c0392b"/>',
     verde: '<circle cx="9" cy="8" r="5" fill="#1b8a4b"/>',
     fascia: '<rect x="1" y="3" width="16" height="10" fill="#1b8a4b" fill-opacity=".18"/><line x1="1" y1="3" x2="17" y2="3" stroke="#1b8a4b" stroke-width="1.6"/><line x1="1" y1="13" x2="17" y2="13" stroke="#1b8a4b" stroke-width="1.6"/>',
     erroreblu: '<rect x="1" y="3" width="16" height="10" rx="2" fill="#fff" stroke="#0b6bcb"/><text x="9" y="11.5" font-size="8.5" font-weight="bold" font-family="Arial" text-anchor="middle" fill="#0b6bcb">E</text>',
@@ -1058,6 +1067,16 @@
     "valore del campione": "peso", "quantità nominale": "scatola", "grandezza misurata (misurando)": "peso"
   };
   var MKO_ID = {
+    "guasto": { "guasto": "anellorosso", "errore dello strumento": "lineablu" },
+    "guasto-significativo": { "limite di guasto fissato dalla norma": "limiterosso" }, "limite-di-guasto": { "limite di guasto fissato dalla norma": "limiterosso" },
+    "deriva-strumentale": { "deriva": "linearossa" },
+    "curva-di-taratura": { "funzione inversa: dalla lettura al valore": "lineablu", "valore della grandezza (dal campione)": "puntorosso" },
+    "diagramma-di-taratura": { "incertezza": "bandau" },
+    "divisione-di-verifica": { "divisione di verifica": "display" }, "numero-di-divisioni-di-verifica": { "divisione di verifica": "display" },
+    "classe-di-accuratezza": { "errore dello strumento": "verde", "errore massimo tollerato previsto per quella classe": "fascia" },
+    "compatibilita-metrologica": { "loro incertezze tipo (risultati indipendenti)": "barre" },
+    "grandezza-d-influenza": { "temperatura": "termometro" }, "fattore-d-influenza": { "temperatura": "termometro" },
+    "equazione-tra-grandezze": { "lunghezza percorsa": "frecciaverde", "tempo": "orologio" },
     "incertezza-tipo": { "scarto tipo sperimentale delle letture": "frecciablu", "singola lettura": "curva" },
     "incertezza-estesa": { "incertezza estesa": "bandaU" }, "fattore-di-copertura": { "incertezza estesa": "bandaU" },
     "intervallo-di-copertura": { "valore misurato": "tratteggio" }, "incertezza-di-misura": { "valore misurato": "tratteggio" }
