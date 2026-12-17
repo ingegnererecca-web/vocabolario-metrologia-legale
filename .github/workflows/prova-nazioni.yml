@@ -1,0 +1,58 @@
+name: Prova delle fonti di nuove nazioni (solo ramo nuove-nazioni)
+
+# Scarica e legge SOLO le fonti di dati/fonti_nuove_nazioni.json, senza toccare main, le schede o il sito.
+# I testi letti e le definizioni trovate si salvano nella cartella prove_nazioni/ del ramo, per controllarli.
+on:
+  push:
+    branches: [nuove-nazioni]
+    paths: ["dati/fonti_nuove_nazioni.json", "strumenti/**", ".github/workflows/prova-nazioni.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prova-nazioni
+  cancel-in-progress: true
+
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Solo le fonti nuove (nel registro di prova)
+        run: |
+          cp dati/fonti_nuove_nazioni.json dati/fonti.json
+          rm -f dati/fonti_scoperte.json
+      - name: Scarica
+        run: python strumenti/scarica_fonti.py || true
+      - name: Leggi le definizioni
+        run: python strumenti/estrai.py || true
+      - name: Salva testi e risultati sul ramo
+        run: |
+          mkdir -p prove_nazioni
+          python - <<'PY'
+          import json, pathlib
+          f = json.load(open("dati/fonti.json"))["fonti"]
+          reg = json.load(open("dati/cache/registro_scaricamenti.json")) if pathlib.Path("dati/cache/registro_scaricamenti.json").exists() else {}
+          righe = []
+          for x in f:
+              i = x["id"]; t = pathlib.Path(f"dati/cache/{i}.txt"); c = pathlib.Path(f"dati/candidati/{i}.json")
+              if t.exists(): pathlib.Path(f"prove_nazioni/{i}.txt").write_text(t.read_text(encoding="utf-8"), encoding="utf-8")
+              n = len(json.load(open(c))["voci"]) if c.exists() else None
+              if c.exists(): pathlib.Path(f"prove_nazioni/{i}.candidati.json").write_text(c.read_text(encoding="utf-8"), encoding="utf-8")
+              e = reg.get(i, {})
+              righe.append({"id": i, "scaricata": e.get("ok"), "errore": e.get("errore"), "url_finale": e.get("url_finale"), "byte": e.get("byte"), "sha256": e.get("sha256"), "caratteri_testo": len(t.read_text(encoding="utf-8")) if t.exists() else 0, "definizioni": n})
+          json.dump(righe, open("prove_nazioni/riepilogo.json", "w"), ensure_ascii=False, indent=1)
+          print(json.dumps(righe, ensure_ascii=False, indent=1))
+          PY
+          git checkout -- dati/fonti.json
+          git config user.name "vocabolario-bot"
+          git config user.email "vocabolario-bot@users.noreply.github.com"
+          git add prove_nazioni
+          git commit -m "Prova delle fonti di nuove nazioni: testi letti e definizioni trovate" || exit 0
+          git push origin HEAD:nuove-nazioni
