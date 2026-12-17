@@ -23,6 +23,7 @@ import argparse
 import hashlib
 import re
 import sys
+from pathlib import Path
 
 from comune import DATI, TERMINI, adesso, carica_fonti, leggi_json, oggi, scrivi_json
 
@@ -220,7 +221,7 @@ def _diversa(voce: dict | None, testo_rivisto: str) -> bool:
 
 
 def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = None, memoria_file=MEMORIA,
-                  revisionate_file=REVISIONATE, glossario_file=GLOSSARIO) -> dict:
+                  revisionate_file=REVISIONATE, glossario_file=GLOSSARIO, dubbi_file=None) -> dict:
     memoria = leggi_json(memoria_file, {})
     riviste = leggi_json(revisionate_file, {})
     regole = carica_glossario(glossario_file)
@@ -345,7 +346,9 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
             conta["schede_toccate"] += 1
             scrivi_json(percorso, s)
     scrivi_json(memoria_file, memoria)
-    scrivi_json(DUBBI, {"nota": "Casi in cui la parola della fonte (calibration, adjustment, gauging, verification…) ha un senso diverso o dubbio rispetto al VIM: segnalati, non corretti. VIM 2.39 nota 2: https://jcgm.bipm.org/vim/en/2.39.html ; VIM 3.11 nota 2: https://jcgm.bipm.org/vim/en/3.11.html",
+    if dubbi_file is None:   # nelle prove (memoria in una cartella temporanea) non si tocca il file vero
+        dubbi_file = DUBBI if Path(memoria_file) == MEMORIA else Path(memoria_file).with_name("dubbi_traduzione.json")
+    scrivi_json(dubbi_file, {"nota": "Casi in cui la parola della fonte (calibration, adjustment, gauging, verification…) ha un senso diverso o dubbio rispetto al VIM: segnalati, non corretti. VIM 2.39 nota 2: https://jcgm.bipm.org/vim/en/2.39.html ; VIM 3.11 nota 2: https://jcgm.bipm.org/vim/en/3.11.html",
                         "quanti": len(dubbi), "casi": dubbi,
                         "nota_termini": "Regola di Maurizio (17/12/2026): ogni parola tecnica tradotta deve derivare da un termine definito nel vocabolario. Qui i casi in cui la fonte usa un termine che ha una scheda italiana, ma la traduzione non usa quel termine italiano (a volte perché la fonte lo usa in un altro senso, es. 'quantity' = quantità di prodotto).",
                         "termini_non_usati_quanti": len(non_usati), "termini_non_usati": non_usati})
