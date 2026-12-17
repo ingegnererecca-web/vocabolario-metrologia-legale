@@ -36,7 +36,7 @@ AUTORE_RIVISTA = "redazione (traduzione rivista sul testo originale)"
 GLOSSARIO = DATI / "glossario_traduzioni.json"   # parole di metrologia che il programma sbaglia sempre
 DUBBI = DATI / "dubbi_traduzione.json"   # parole con senso diverso o dubbio (es. calibration/adjustment): segnalate, non corrette
 MOTORE_GLOSSARIO = "Argos Translate (programma) con correzione automatica delle parole di metrologia"
-LINGUE = ("en", "fr", "de", "es", "pt")   # lingue di partenza per cui si prova a installare il modello → it
+LINGUE = ("en", "fr", "de", "es", "pt", "nl", "sv", "da", "fi", "pl", "cs", "sk", "hu", "ro", "el", "tr", "ru", "ja", "zh", "ko", "ar")   # lingue di partenza per cui si prova a installare il modello → it
 
 
 def _impronta(lingua: str, testo: str) -> str:

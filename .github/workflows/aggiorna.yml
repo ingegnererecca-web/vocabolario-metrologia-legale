@@ -31,7 +31,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.local/share/argos-translate
-          key: argos-modelli-v1
+          key: argos-modelli-v2
       - run: pip install argostranslate || echo "traduttore non installabile, il giro continua senza traduzioni"
       - name: Riprendi dal ramo la memoria delle traduzioni e le correzioni già fatte
         run: |
