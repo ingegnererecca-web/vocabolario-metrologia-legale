@@ -229,16 +229,16 @@
    "sostituisci": "misurando"
   },
   {
-   "cerca": "\\berrore massimo (ammissibile|consentito|ammissibili)\\b",
-   "sostituisci": "errore massimo ammesso"
+   "cerca": "\\berrore massimo (ammissibile|consentito|ammissibili|ammesso)\\b",
+   "sostituisci": "errore massimo tollerato"
   },
   {
-   "cerca": "\\berrori massimi (ammissibili|consentiti)\\b",
-   "sostituisci": "errori massimi ammessi"
+   "cerca": "\\berrori massimi (ammissibili|consentiti|ammessi)\\b",
+   "sostituisci": "errori massimi tollerati"
   },
   {
-   "cerca": "\\b(massimo errore|errore massimo) di misura (ammissibile|consentito)\\b",
-   "sostituisci": "errore di misura massimo ammesso"
+   "cerca": "\\b(massimo errore|errore massimo) di misura (ammissibile|consentito|ammesso)\\b",
+   "sostituisci": "errore massimo tollerato"
   },
   {
    "cerca": "\\blaure([ae])\\b",
@@ -387,7 +387,123 @@
   {
    "cerca": "\\bcampione di misura nazionali\\b",
    "sostituisci": "campione di misura nazionale"
+  },
+  {
+   "cerca": "\\bverific(a|he) inizial[ei]\\b",
+   "sostituisci": "verificazione prima",
+   "se_originale": "initial verification"
+  },
+  {
+   "cerca": "\\bverifica successiva\\b",
+   "sostituisci": "verificazione successiva",
+   "se_originale": "subsequent verification"
+  },
+  {
+   "cerca": "\\bverifica periodica\\b",
+   "sostituisci": "verificazione periodica",
+   "se_originale": "periodic verification"
+  },
+  {
+   "cerca": "\\b(marchio|segno) di verifica\\b",
+   "sostituisci": "marchio di verificazione",
+   "se_originale": "verification mark"
+  },
+  {
+   "cerca": "\\bsorveglianza del mercato\\b",
+   "sostituisci": "vigilanza del mercato",
+   "se_originale": "market surveillance"
+  },
+  {
+   "cerca": "\\baudit trail\\b",
+   "sostituisci": "registro degli eventi",
+   "se_originale": "audit trail"
+  },
+  {
+   "cerca": "\\btraccia di controllo\\b",
+   "sostituisci": "registro degli eventi",
+   "se_originale": "audit trail"
+  },
+  {
+   "cerca": "\\b(dispositivo|struttura|impianto) di controllo\\b(?! interno)",
+   "sostituisci": "dispositivo di controllo interno",
+   "se_originale": "checking facilit"
+  },
+  {
+   "cerca": "\\bprov[ae] (di|delle) prestazion[ei]\\b",
+   "sostituisci": "prova di funzionamento",
+   "se_originale": "performance test"
+  },
+  {
+   "cerca": "\\btest di prestazione\\b",
+   "sostituisci": "prova di funzionamento",
+   "se_originale": "performance test"
+  },
+  {
+   "cerca": "\\bproduttore\\b",
+   "sostituisci": "fabbricante",
+   "se_originale": "manufacturer"
+  },
+  {
+   "cerca": "\\bproduttori\\b",
+   "sostituisci": "fabbricanti",
+   "se_originale": "manufacturer"
+  },
+  {
+   "cerca": "\\bcostruttore\\b",
+   "sostituisci": "fabbricante",
+   "se_originale": "manufacturer"
+  },
+  {
+   "cerca": "\\b(attrezzatura|apparecchiatura|apparecchio) (in|sotto) (prova|test)\\b",
+   "sostituisci": "apparecchiatura in prova",
+   "se_originale": "equipment under test"
+  },
+  {
+   "cerca": "\\bsottoassiemi\\b",
+   "sostituisci": "sottounità",
+   "se_originale": "sub-?assembl"
+  },
+  {
+   "cerca": "\\bsottoassieme\\b",
+   "sostituisci": "sottounità",
+   "se_originale": "sub-?assembl"
+  },
+  {
+   "cerca": "\\bperturbazione\\b",
+   "sostituisci": "disturbo",
+   "se_originale": "disturbance"
+  },
+  {
+   "cerca": "\\bperturbazioni\\b",
+   "sostituisci": "disturbi",
+   "se_originale": "disturbance"
+  },
+  {
+   "cerca": "\\bmisurato\\b(?= [A-Z(\\[]|$)",
+   "sostituisci": "misurando",
+   "se_originale": "measurand"
+  },
+  {
+   "cerca": "\\bvalore di quantità\\b",
+   "sostituisci": "valore di una grandezza",
+   "se_originale": "quantity value"
+  },
+  {
+   "cerca": "\\bdispositivo di indicazione\\b",
+   "sostituisci": "dispositivo indicatore",
+   "se_originale": "indicating device"
+  },
+  {
+   "cerca": "\\bdurata\\b",
+   "sostituisci": "durabilità",
+   "se_originale": "durability"
+  },
+  {
+   "cerca": "\\bguasto significativo\\b",
+   "sostituisci": "guasto significativo",
+   "se_originale": "significant fault"
   }
  ],
- "_nota_taratura": "calibrazione/taratura/regolazione dipendono dalla parola ORIGINALE (VIM 2.39 nota 2 e 3.11 nota 2: calibration non va confusa con adjustment). taratura solo se l'originale dice calibration/calibración/étalonnage/Kalibrierung; regolazione se dice adjustment/ajustage/ajuste/calibrage/Justierung; verificazione se dice Eichung. Se l'originale non dice nessuna di queste, la parola resta com'è e il caso va tra i dubbi."
+ "_nota_taratura": "calibrazione/taratura/regolazione dipendono dalla parola ORIGINALE (VIM 2.39 nota 2 e 3.11 nota 2: calibration non va confusa con adjustment). taratura solo se l'originale dice calibration/calibración/étalonnage/Kalibrierung; regolazione se dice adjustment/ajustage/ajuste/calibrage/Justierung; verificazione se dice Eichung. Se l'originale non dice nessuna di queste, la parola resta com'è e il caso va tra i dubbi.",
+ "_nota_vocabolario": "Regola di Maurizio (17/12/2026): ogni parola tecnica tradotta deve derivare da un termine definito nel vocabolario. Le regole con se_originale portano la traduzione al termine italiano della scheda corrispondente; i casi residui sono in dati/dubbi_traduzione.json (termini_non_usati)."
 }

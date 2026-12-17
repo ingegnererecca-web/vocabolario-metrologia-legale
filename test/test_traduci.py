@@ -65,7 +65,7 @@ def test_glossario_corregge_le_parole_di_metrologia():
     regole = traduci.carica_glossario()
     g = lambda it, en: traduci.applica_glossario(it, en, regole)
     assert g("Calibrazione dello strumento di pesatura", "Calibration of the weighing instrument") == "Taratura dello strumento per pesare"
-    assert g("errore massimo ammissibile", "maximum permissible error") == "errore massimo ammesso"
+    assert g("errore massimo ammissibile", "maximum permissible error") == "errore massimo tollerato"
     assert g("valore dell'intervallo di scala di verifica", "value of verification scale interval") == "valore della divisione di verifica"
     assert g("standard di misura", "measurement standard") == "campione di misura"
     assert g("quantità di influenza", "influence quantity") == "grandezza d'influenza"

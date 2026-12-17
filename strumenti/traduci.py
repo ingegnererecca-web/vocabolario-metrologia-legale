@@ -132,6 +132,56 @@ def dubbio_taratura(originale: str, italiano: str) -> list[str]:
     return motivi
 
 
+def _radice(testo: str) -> str:
+    """Parole senza l'ultima vocale: 'divisioni della scala' e 'divisione della scala' si confrontano uguali."""
+    articoli = {"il", "lo", "la", "l", "i", "gli", "le", "un", "uno", "una"}
+    return " ".join(re.sub(r"(?:io|ie|ia|[aeiouàèéìòù])$", "", w) for w in re.findall(r"\w+", (testo or "").lower()) if w not in articoli)
+
+
+def carica_dizionario(cartella=None) -> dict:
+    """Termini italiani definiti nel vocabolario, con le parole straniere che li indicano.
+    Regola di Maurizio (17/12/2026): ogni parola tecnica tradotta deve derivare da un termine definito nel vocabolario."""
+    diz = {}
+    for percorso in sorted((cartella or TERMINI).glob("*.json")):
+        s = leggi_json(percorso) or {}
+        if not s.get("termine"):
+            continue
+        forme = list((s.get("termini_altre_lingue") or {}).items())
+        for l, ts in (s.get("alias_altre_lingue") or {}).items():
+            forme += [(l, t) for t in (ts if isinstance(ts, list) else [ts])]
+        for l, t in forme:
+            if t and len(t.strip()) >= 4:
+                diz.setdefault(l, {}).setdefault(t.lower().strip(), set()).add((s["termine"], s.get("id")))
+    return diz
+
+
+def termini_non_usati(originale: str, lingua: str, italiano: str, diz: dict) -> list[dict]:
+    """Termini del vocabolario presenti nella fonte ma non resi con il loro termine italiano.
+    Si guarda prima il termine più lungo ('maximum permissible error' prima di 'error')."""
+    voci = diz.get(lingua) or {}
+    if not originale or not italiano or not voci:
+        return []
+    testo = originale.lower()
+    rad_it = " " + _radice(italiano) + " "
+    trovati = []
+    for estero in sorted(voci, key=len, reverse=True):
+        rx = re.compile(r"\b" + re.escape(estero) + r"(?:s|es)?\b")
+        if not rx.search(testo):
+            continue
+        if " " not in estero and lingua == "en":
+            # una parola sola usata come aggettivo ('measurement transducer') in italiano diventa 'di misura':
+            # conta solo quando è un sostantivo a sé
+            da_solo = re.compile(r"\b" + re.escape(estero) + r"(?:s|es)?\b(?=\s*(?:$|[,.;:()\[\]]|(?:of|is|are|was|were|be|and|or|in|by|for|with|to|that|which|at|on|shall|may|must|from|as|under|without|within)\b))")
+            if not da_solo.search(testo):
+                testo = rx.sub(" § ", testo)
+                continue
+        testo = rx.sub(" § ", testo)   # il termine più lungo copre quelli più corti contenuti in esso
+        italiani = sorted(voci[estero])
+        if not any(" " + _radice(i) + " " in rad_it for i, _ in italiani):
+            trovati.append({"estero": estero, "italiano": [i for i, _ in italiani], "schede": [x for _, x in italiani]})
+    return trovati
+
+
 def carica_glossario(percorso=GLOSSARIO) -> list[tuple]:
     regole = []
     for r in (leggi_json(percorso, {}) or {}).get("regole", []):
@@ -179,11 +229,18 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
     dubbi = []
     _defs_da_segnare = []
 
-    def segna(scheda: str, cosa: str, fonte, originale: str, voce: dict | None):
+    diz = carica_dizionario()
+    non_usati = []
+
+    def segna(scheda: str, cosa: str, fonte, originale: str, voce: dict | None, lingua: str | None = None):
         it = (voce or {}).get("testo") or ""
         for motivo in dubbio_taratura(originale, it):
             dubbi.append({"scheda": scheda, "cosa": cosa, "fonte": fonte, "motivo": motivo,
                           "originale": originale[:300], "italiano": it[:300], "autore": (voce or {}).get("autore")})
+        if lingua and it:
+            for t in termini_non_usati(originale, lingua, it, diz):
+                non_usati.append({"scheda": scheda, "cosa": cosa, "fonte": fonte, **t,
+                                  "italiano_tradotto": it[:300], "autore": (voce or {}).get("autore")})
 
     def con_glossario(voce: dict, originale: str, lingua: str | None = None) -> bool:
         """Ripassa col glossario una traduzione del programma già presente nella scheda.
@@ -252,7 +309,7 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
             altre = s.get("termini_altre_lingue") or {}
             lg = next((l for l in LINGUE if altre.get(l)), None)
             if lg:
-                segna(percorso.stem, "termine", None, altre[lg], s.get("termine_tradotto"))
+                segna(percorso.stem, "termine", None, altre[lg], s.get("termine_tradotto"), lg)
         if not solo_termini:
             for d in s.get("definizioni", []):
                 if d.get("testo_ufficiale_italiano") or not d.get("testo_verbatim"):
@@ -262,7 +319,7 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
                 if lingua not in LINGUE:
                     continue
                 pulito = _pulisci_per_traduzione(d["testo_verbatim"])
-                _defs_da_segnare.append((percorso.stem, d.get("fonte_id"), pulito, d))
+                _defs_da_segnare.append((percorso.stem, d.get("fonte_id"), pulito, d, lingua))
                 rv = rivista(pulito, lingua)
                 if rv and _sostituibile(tr) and _diversa(tr, rv):
                     d["traduzione_italiana"] = {"testo": rv, "etichetta": ETICHETTA_RIVISTA, "autore": AUTORE_RIVISTA, "data": oggi()}
@@ -281,16 +338,19 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
                                                 "autore": MOTORE if gl == it else MOTORE_GLOSSARIO, "data": oggi()}
                     conta["definizioni"] += 1
                     cambiata = True
-        for scheda, fonte, pulito, d in _defs_da_segnare:
-            segna(scheda, "definizione", fonte, pulito, d.get("traduzione_italiana"))
+        for scheda, fonte, pulito, d, lg in _defs_da_segnare:
+            segna(scheda, "definizione", fonte, pulito, d.get("traduzione_italiana"), lg)
         _defs_da_segnare.clear()
         if cambiata:
             conta["schede_toccate"] += 1
             scrivi_json(percorso, s)
     scrivi_json(memoria_file, memoria)
     scrivi_json(DUBBI, {"nota": "Casi in cui la parola della fonte (calibration, adjustment, gauging, verification…) ha un senso diverso o dubbio rispetto al VIM: segnalati, non corretti. VIM 2.39 nota 2: https://jcgm.bipm.org/vim/en/2.39.html ; VIM 3.11 nota 2: https://jcgm.bipm.org/vim/en/3.11.html",
-                        "quanti": len(dubbi), "casi": dubbi})
+                        "quanti": len(dubbi), "casi": dubbi,
+                        "nota_termini": "Regola di Maurizio (17/12/2026): ogni parola tecnica tradotta deve derivare da un termine definito nel vocabolario. Qui i casi in cui la fonte usa un termine che ha una scheda italiana, ma la traduzione non usa quel termine italiano (a volte perché la fonte lo usa in un altro senso, es. 'quantity' = quantità di prodotto).",
+                        "termini_non_usati_quanti": len(non_usati), "termini_non_usati": non_usati})
     conta["dubbi"] = len(dubbi)
+    conta["termini_non_usati"] = len(non_usati)
     return conta
 
 
@@ -300,7 +360,7 @@ def main() -> int:
     p.add_argument("--massimo", type=int, default=None, help="quante traduzioni nuove al massimo in questo giro")
     a = p.parse_args()
     conta = traduci_tutto(Traduttore(), a.solo_termini, a.massimo)
-    print(f"Dubbi segnalati: {conta.get('dubbi', 0)}")
+    print(f"Dubbi segnalati: {conta.get('dubbi', 0)}; termini del vocabolario non usati nella traduzione: {conta.get('termini_non_usati', 0)}")
     print(f"Traduzioni: termini {conta['termini']}, definizioni {conta['definizioni']} "
           f"(nuove {conta['nuove']}, dalla memoria {conta['dalla_memoria']}, riviste a mano {conta['riviste']}); schede toccate {conta['schede_toccate']}")
     return 0
