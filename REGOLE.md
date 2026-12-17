@@ -226,5 +226,5 @@ I pulsanti Giusta/Sbagliata non aprono più GitHub: la pagina manda la correzion
 (www.recca.info/vocabolario/correzione.php, registro in una cartella protetta accanto a vocabolario/, nessun dato
 personale). Ogni 10 minuti il flusso impara.yml copia le correzioni nuove in dati/correzioni.jsonl e fa partire il
 giro che riaddestra la rete riusando i documenti già scaricati. Le segnalazioni GitHub (correzioni.yml) restano valide.
-Nella vista #rete la riga dei collegamenti è sostituita dal titolo "Considerazioni della RETE NEURALE".
+Sotto la ricerca, dopo "N termini trovati su N", resta un solo collegamento: "Considerazioni della RETE NEURALE" (apre la vista #rete). I collegamenti a GitHub, Novità e ⚙ GitHub sono tolti dalla pagina (richiesta di Maurizio, 17/12 20:59).
 - 17/12/2026 sera (Maurizio: "ancora non c'è dato di misura, perché?"): singolare e plurale contano uguale ("dato" trova "dati", "bilance" trova "bilancia"); le varianti registrate nella scheda (alias_altre_lingue, alias) valgono come nome del termine; il termine con il nome uguale a quanto scritto va in cima all'elenco.
