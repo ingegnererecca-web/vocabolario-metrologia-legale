@@ -73,7 +73,7 @@ def _righe_per_linea_di_base(parole):
     return [sorted(r, key=lambda w: w["x0"]) for r in righe]
 
 
-def _testo_due_colonne_stessa_lingua(pagina, tolleranza_spazi: float = 3) -> str:
+def _testo_due_colonne_stessa_lingua(pagina, tolleranza_spazi: float = 3, scarta_ruotato: bool = False) -> str:
     """Pagina a due colonne nella stessa lingua (Gazzetta Ufficiale).
 
     Prima si decide se la pagina è davvero a due colonne: lo è se tra le parole di sinistra
@@ -86,6 +86,10 @@ def _testo_due_colonne_stessa_lingua(pagina, tolleranza_spazi: float = 3) -> str
     # tolleranza_spazi: sotto questa distanza (punti) due lettere stanno nella stessa parola;
     # le Gazzette più vecchie (2007) hanno spazi stretti e con il valore normale (3) le parole si incollano
     parole = pagina.extract_words(keep_blank_chars=False, use_text_flow=False, x_tolerance=tolleranza_spazi) or []
+    if scarta_ruotato:
+        # le Gazzette del 2007 hanno la scritta verticale "GAZZETTA UFFICIALE" nel margine:
+        # le sue lettere, ruotate, finirebbero in mezzo alle righe ("T Definizioni", "1. Z Ai fini")
+        parole = [w for w in parole if w.get("upright", True)]
     if not parole:
         return ""
     meta = _divisione_colonne(pagina)
@@ -140,7 +144,7 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + s)
                 destra.append(f"\n[[PAGINA {n}]]\n" + d)
             elif colonne == 2:
-                sinistra.append(f"\n[[PAGINA {n}]]\n" + _testo_due_colonne_stessa_lingua(pagina, float(fonte.get("tolleranza_spazi", 3))))
+                sinistra.append(f"\n[[PAGINA {n}]]\n" + _testo_due_colonne_stessa_lingua(pagina, float(fonte.get("tolleranza_spazi", 3)), bool(fonte.get("scarta_testo_ruotato"))))
             else:
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + (pagina.extract_text() or ""))
     if colonne == 2 and fonte.get("lingue_colonne"):
