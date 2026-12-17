@@ -448,6 +448,8 @@ _VOCE_NUMERO_TITOLO_IN_RIGA = re.compile(r"(?m)^\s*[A-Z]\.\d+\.\d+\s+([A-Z][^\n]
 # Stile «– termine: definizione;» (ordinanze svizzere, es. OSMRI 941.210.5 allegato 1)
 _VOCE_TRATTINO = re.compile(r"(?m)^\s*[–—-]\s*([^:\n]{2,100}?)\s*:")
 _STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA, "trattino": _VOCE_TRATTINO}
+# Un "termine" che comincia con una preposizione o una congiunzione è un pezzo di frase, non un termine definito
+_TERMINE_PREPOSIZIONE = re.compile(r"^(?:per|con|senza|nel|nella|nei|nelle|dal|dalla|dai|dalle|se|quando|for|with|without|when|if|pour|avec|sans|für|mit|ohne|wenn|bei)\b", re.I)
 
 
 # L'ultima voce di un blocco non ha una voce dopo che la delimiti: si chiude al primo titolo
@@ -497,9 +499,17 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
             continue  # una voce sola: quasi sempre è l'indice o una citazione, non l'elenco delle definizioni
         for j, v in enumerate(migliori):
             fine = migliori[j + 1].start() if j + 1 < len(migliori) else _fine_ultima_voce(blocco, v.end())
+            if "trattino" in richiesti:
+                # «– termine: definizione;» ogni voce finisce al punto e virgola di fine riga:
+                # l'ultima non deve portarsi dietro l'allegato seguente ("valore operativo … ; 10 Strumenti di misurazione…")
+                m_fine = re.compile(r";[ \t]*\n").search(blocco, v.end(), fine)
+                if m_fine:
+                    fine = m_fine.end()
             gruppi = [g for g in v.groups() if g]
             termine = _pulisci(gruppi[-1]) if gruppi else ""
             termine = termine.strip(" ,;.")
+            if _TERMINE_PREPOSIZIONE.match(termine):
+                continue  # "per gli strumenti che misurano il prodotto dose-superficie": è una frase, non un termine (regola 31)
             corpo = _pulisci(blocco[v.start():fine])
             if len(termine) < 2 or len(corpo) < len(termine) + 10 or len(termine) > 100 or len(termine.split()) > 12 or sembra_un_requisito(corpo[len(termine):].lstrip(" :\"”»")):
                 continue

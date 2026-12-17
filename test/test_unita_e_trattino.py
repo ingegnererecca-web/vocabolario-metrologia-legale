@@ -22,3 +22,19 @@ def test_stile_trattino():
     voci = definizioni_generiche(t, {"stile": "trattino", "sezione": "Allegato 1"})
     assert [v["termine"] for v in voci] == ["attivimetro", "becquerel (Bq)"]
     assert voci[0]["testo_verbatim"].endswith("radioattive;")
+
+
+def test_trattino_ultima_voce_e_frase_non_termine():
+    from estrai import definizioni_generiche
+    testo = (
+        "Allegato 1\nDefinizioni\n"
+        "– sorgente di controllo: sorgente radioattiva utilizzata per l'esame di stabilità;\n"
+        "– per gli strumenti che misurano il prodotto dose-superficie: il risultato della moltiplicazione;\n"
+        "– valore operativo: valore di un'intensità di radiazione, dedotto da un valore limite;\n"
+        "10 Strumenti di misurazione 941.210.5 Allegato 2 (art. 4–6)\nSistemi dosimetrici\n1 Costruzione\nOgni sistema è composto di una camera.\n"
+    )
+    voci = definizioni_generiche(testo, {"estrattore": "definizioni_generiche", "stile": "trattino", "sezione": "Allegato 1", "sezione_intera": True})
+    termini = {v["termine"]: v["testo_verbatim"] for v in voci}
+    assert "per gli strumenti che misurano il prodotto dose-superficie" not in termini
+    assert termini["valore operativo"].endswith("valore limite;")
+    assert "Allegato 2" not in termini["valore operativo"]
