@@ -38,3 +38,17 @@ def test_trattino_ultima_voce_e_frase_non_termine():
     assert "per gli strumenti che misurano il prodotto dose-superficie" not in termini
     assert termini["valore operativo"].endswith("valore limite;")
     assert "Allegato 2" not in termini["valore operativo"]
+
+
+def test_rimando_alla_fonte_fuori_dal_termine_oiml():
+    from estrai import terminologia_oiml
+    testo = (
+        "T Terminology\n"
+        "T.5.5.1 Error (of indication) [adapted from VIM 1993, 3.10]\nIndication of an instrument minus the (conventional) true value of the corresponding mass.\n"
+        "T.5.5.2 Intrinsic error [VIM: 1993, 5.4]\nError of an instrument determined under reference conditions.\n"
+        "3.5.2.6 fault limit (VIML, 5.13 [2])\nvalue specified in the applicable Recommendation delimiting non-significant faults\n"
+        "4 Metrological requirements\n4.1 The instrument shall comply.\n"
+    )
+    voci = {v["termine"]: v for v in terminologia_oiml(testo, {})}
+    assert set(voci) == {"Error (of indication)", "Intrinsic error", "fault limit"}
+    assert voci["Intrinsic error"]["testo_verbatim"].startswith("T.5.5.2 Intrinsic error [VIM: 1993, 5.4] Error of")

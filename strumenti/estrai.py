@@ -342,6 +342,9 @@ def sembra_un_requisito(definizione: str) -> bool:
     return bool(_REQUISITO.search(definizione[:220])) or bool(_PRESCRIZIONE_DEBOLE.match(definizione.strip()))
 
 
+_RIF_FONTE_NEL_TERMINE = re.compile(r"\s*[\[(](?:adapted from |from |see )?(?:VIM|VIML|OIML|ISO|IEC|JCGM|GUM)\b(?:[^\])]|\[[^\]]*\])*[\])]\s*$", re.I)
+
+
 def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
     sezione = testo[inizio_sez:fine_sez]
     voce = re.compile(r"(?m)^\s*((?:T|[A-Z]?\d{1,2})(?:\.\d{1,3})+)\.?[ \t]+([A-Za-z(][^\n]{1,120}?)\s*$|^\s*((?:T|[A-Z]?\d{1,2})(?:\.\d{1,3})+)\.?\s*$\n^(?!\[\[)([A-Za-z(][^\n]{1,120}?)\s*$")
@@ -349,7 +352,10 @@ def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
     risultati = []
     for j, v in enumerate(voci):
         numero = v.group(1) or v.group(3)
-        termine = _pulisci(v.group(2) or v.group(4)).rstrip(",")  # "multi-tariff meter," nelle liste
+        termine_riga = _pulisci(v.group(2) or v.group(4)).rstrip(",")  # "multi-tariff meter," nelle liste
+        # "intrinsic error (VIML, 0.06 [2])", "Load cell [OIML R 60: 2000, 2.1.2]": il rimando alla fonte
+        # non fa parte del termine (resta nel testo parola per parola); così la voce si aggancia alla scheda italiana
+        termine = _RIF_FONTE_NEL_TERMINE.sub("", termine_riga).strip() or termine_riga
         if not sembra_un_termine(termine):
             continue  # riga di un requisito ("4.10 A calibration data plate shall be fixed..."), non un termine
         fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(sezione)
@@ -363,7 +369,7 @@ def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
         risultati.append({
             "numero": numero,
             "termine": termine,
-            "testo_verbatim": _pulisci(f"{numero} {termine} {definizione}"),
+            "testo_verbatim": _pulisci(f"{numero} {termine_riga} {definizione}"),
             "riferimento": f"voce {numero}",
             "pagina": None,
             "estratto_fonte": _estratto(testo, inizio_sez + v.start(), inizio_sez + fine_voce),
