@@ -501,13 +501,15 @@
    "lingua_originale": "en",
    "url": "https://laws-lois.justice.gc.ca/eng/acts/W-6/section-2.html",
    "url_alternativi": [
+    "https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html",
     "https://laws-lois.justice.gc.ca/PDF/W-6.pdf",
-    "https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html"
+    "https://laws-lois.justice.gc.ca/eng/XML/W-6.xml"
    ],
    "stile": "virgolette",
-   "sezione": "section 2",
+   "sezione": null,
    "controllo_contenuto": "measuring machine",
-   "nota": "Il sito canadese ha risposto 403 al programma il 16/12/2026; si provano il PDF ufficiale e il testo completo."
+   "nota": "Il sito del Ministero della Giustizia canadese rifiuta ogni programma (403, anche da GitHub). Il 17/12/2026 il testo della pagina ufficiale FullText.html (sezioni 1-34: la sezione 2 'Definitions' è completa) è stato copiato dal navigatore con un programma, senza passaggi a mano, e messo in dati/fonti_caricate/ca-wma.txt; il PDF ufficiale completo resta all'indirizzo originale. Le schede citano sempre l'indirizzo ufficiale.",
+   "url_riferimento": "https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html"
   },
   {
    "categoria": "estero",
@@ -904,7 +906,8 @@
    "colonne": 2,
    "ritaglio": {
     "da": "DECRETO LEGISLATIVO\\s+2\\s+febbraio\\s+2007\\s*,?\\s*n\\.\\s*2\\s*2(?!\\s*\\d)",
-    "a": "(?m)^\\s*(?:(?:DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*|DELIBERA|ORDINANZA|DETERMINA|PROVVEDIMENTO)\\s+\\d{1,2}\\s+\\w+\\s+2007\\s*,?\\s*n\\.\\s*(?!2\\s*2(?!\\s*\\d))\\d(?:\\s*\\d)*|(?:ESTRATTI, SUNTI E COMUNICATI|CIRCOLARI|CONCORSI ED ESAMI|ATTI DEGLI ORGANI COSTITUZIONALI|DECRETI E DELIBERE DI ALTRE AUTORIT)\\b)"
+    "a": "(?m)^\\s*(?:(?:DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*|DELIBERA|ORDINANZA|DETERMINA|PROVVEDIMENTO)\\s+\\d{1,2}\\s+\\w+\\s+2007\\s*,?\\s*n\\.\\s*(?!2\\s*2(?!\\s*\\d))\\d(?:\\s*\\d)*|(?:ESTRATTI, SUNTI E COMUNICATI|CIRCOLARI|CONCORSI ED ESAMI|ATTI DEGLI ORGANI COSTITUZIONALI|DECRETI E DELIBERE DI ALTRE AUTORIT)\\b)",
+    "fine_facoltativa": true
    },
    "righe_di_servizio": [
     "^—\\s*\\d+\\s*—?$",
@@ -912,7 +915,8 @@
     "^.*REPUBBLICA ITALIANA\\s+Serie generale\\s*-\\s*n\\.\\s*\\d+$",
     "^\\d{1,3}$"
    ],
-   "legature": true
+   "legature": true,
+   "tolleranza_spazi": 1.5
   },
   {
    "id": "ch-oiq-941-204",

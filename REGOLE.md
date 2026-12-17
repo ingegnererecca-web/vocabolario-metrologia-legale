@@ -1,7 +1,7 @@
 # Regole del Vocabolario mondiale di metrologia legale
 
 Autore del progetto: Ing. Maurizio Recca.
-Queste regole valgono per chi scrive le schede: persone, Claude e programmi automatici.
+Queste regole valgono per chi scrive le schede: persone e programmi automatici.
 Lo scopo è uno solo: un vocabolario di cui ci si possa fidare sempre, riga per riga.
 
 ---
@@ -33,7 +33,7 @@ Ogni termine ha una scheda. Le parti della scheda sono sempre separate e non si 
 |---|---|---|
 | a) Termine | il termine in italiano, e i nomi nelle altre lingue | dalla fonte |
 | a1) Definizione ufficiale | il testo della fonte, parola per parola (verbatim) | copiato dalla fonte, mai scritto a mano |
-| b) Significato semplice | che cosa vuol dire, in italiano semplice | redazione (persona o Claude), dichiarato come spiegazione |
+| b) Significato semplice | che cosa vuol dire, in italiano semplice | redazione (persona), dichiarato come spiegazione |
 | b1) Fonte straniera | testo originale verbatim + traduzione italiana dichiarata "traduzione" | originale copiato; traduzione dichiarata |
 | c) Scopo | a che cosa serve il termine nella pratica | redazione, dichiarato come spiegazione |
 | d) Fonte esatta | ente, documento, edizione, articolo o paragrafo, pagina, collegamento | dalla fonte |
@@ -72,7 +72,7 @@ Se una fonte cambia o sparisce, la scheda torna "da verificare" e viene segnalat
 Ogni documento scaricato ha la sua "impronta" (codice SHA-256): se l'impronta cambia, il documento è cambiato.
 
 **Regola 10. Mai inventare.**
-Né persone né Claude né programmi possono scrivere a memoria una definizione, un numero di articolo o un collegamento.
+Né persone né programmi possono scrivere a memoria una definizione, un numero di articolo o un collegamento.
 Un'intelligenza artificiale che legge una pagina può riassumere senza dirlo: per questo il testo verbatim si prende solo con la copia diretta del programma, mai da un riassunto.
 
 ---

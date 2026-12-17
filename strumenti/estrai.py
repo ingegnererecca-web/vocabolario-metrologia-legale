@@ -302,10 +302,13 @@ def _sezioni_definizioni_generiche(testo: str, fonte: dict) -> list[tuple[str, i
 _VOCE_VIRGOLETTE = re.compile(
     r"(?m)^\s*(?:\(?[a-z]{1,3}\)|\(\d{1,3}\))?\s*(?:[“\"]|‘‘|‘)\s*([^”\"’]{2,100}?)\s*(?:[”\"]|’’|’)\s*(?=,|\s*(?:means|includes|has|in relation|shall|is|are|refers|does not)\b)"
     r"|^\s*([a-z][\w\s()/,'’-]{1,60}?)\s*\n\s*(?=(?:means|includes|has the (?:same )?meaning)\b)"
+    # testo integrale canadese (laws-lois.justice.gc.ca): «dealer means any person…», «measure, when used as a verb, includes…»
+    r"|^([a-z][\w\s()/'’-]{1,60}?)(?:, when used as an? (?:verb|noun)[^\n]{0,40}?)? (?=(?:means|includes)\b)"
 )
 # Stile «1. Termine: definizione» / «a. termine: definizione» / «1° terme : définition» (tedesco, olandese, svizzero, spagnolo, francese)
+# Dopo una lettera può esserci il numero di una nota a piè di pagina ("a. 9 strumento di misurazione:" su Fedlex)
 _VOCE_ELENCO = re.compile(
-    r"(?m)^\s*(\d{1,3}|[a-z]{1,2}|[ivx]{1,5})\s*[.)°]\s*\n?\s*[„«\"“‘]?([^:„“«»\"”\n]{2,100}?)[“»\"”’]?\s*:"
+    r"(?m)^\s*(?:([a-z]{1,2})\s*[.)°]\s*(?:\d{1,2}\s+)?|(\d{1,3}|[ivx]{1,5})\s*[.)°]\s*)\n?\s*[„«\"“‘]?([^:„“«»\"”\n]{2,100}?)[“»\"”’]?\s*:"
 )
 # Stile «III-A1.1. Termine. – definizione» / «1.1. Term. - definition» dei manuali NIST (Handbook 130)
 _VOCE_NUMERO_TRATTINO = re.compile(r"(?m)^\s*(?:[A-Z]{1,4}-)?[A-Z]?\d+(?:\.\d+)*\.?\s+([A-Z][^\n]{1,90}?)\.\s*[–—-]\s+(?=\S)")
@@ -378,6 +381,9 @@ def ritaglia(testo: str, rit: dict) -> str | None:
     resto = testo[m.end():]
     m2 = re.search(rit["a"], resto)
     if not m2:
+        if rit.get("fine_facoltativa"):
+            # supplemento che contiene solo questo atto: si tiene tutto fino alla fine del documento
+            return testo[m.start():]
         return None
     return testo[m.start():m.end() + m2.start()]
 

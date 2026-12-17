@@ -66,8 +66,8 @@ Poi si apre `sito/index.html` nel browser (serve un piccolo server locale per al
       "verifica": null
     }
   ],
-  "significato_semplice": {"testo": "...", "etichetta": "spiegazione della redazione", "autore": "Claude", "data": "2026-12-16"},
-  "scopo": {"testo": "...", "etichetta": "spiegazione della redazione", "autore": "Claude", "data": "2026-12-16"},
+  "significato_semplice": {"testo": "...", "etichetta": "spiegazione della redazione", "autore": "redazione", "data": "2026-12-16"},
+  "scopo": {"testo": "...", "etichetta": "spiegazione della redazione", "autore": "redazione", "data": "2026-12-16"},
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,

@@ -8,3 +8,8 @@ Al giro successivo il programma lo legge, lo archivia con l'impronta SHA-256 e l
 Nel registro degli scaricamenti resta scritto che la copia è stata fornita a mano e da quale indirizzo ufficiale dichiara di venire.
 Il controllo del contenuto (`controllo_contenuto` nel registro delle fonti) vale anche per i file caricati a mano:
 un file sbagliato viene rifiutato.
+
+## ca-wma.txt (17/12/2026)
+Testo della pagina ufficiale https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html (Weights and Measures Act, R.S.C. 1985, c. W-6),
+copiato dal navigatore con un programma (estensione Chrome) il 17/12/2026, sezioni 1-34 (la sezione 2 "Definitions" è completa).
+Il sito rifiuta i programmi che scaricano (403). Il PDF ufficiale completo è https://laws-lois.justice.gc.ca/PDF/W-6.pdf.

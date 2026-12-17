@@ -105,3 +105,22 @@ def test_codice_punto_nist_hb130():
     t = "Section III-A1. Definitions\nWhen used in this Act:\nIII-A1.1. Weight(s) and (or) Measure(s).\nThe term “weight(s) and (or) measure(s)” means all weights and measures of every kind.\nIII-A1.2. Weight.\nThe term “weight” means net weight.\nSection III-A2. Systems of Weights and Measures\nIII-A2.1. Something.\nThe system shall be.\n"
     voci = definizioni_generiche(t, {"stile": "codice_punto"})
     assert [v["termine"] for v in voci] == ["Weight(s) and (or) Measure(s)", "Weight"]
+
+
+def test_elenco_con_numero_di_nota_dopo_la_lettera():
+    testo = ("Art. 4 Definizioni\nAi sensi della presente ordinanza s'intende per:\n"
+             "a. 9 strumento di misurazione: le misure materializzate e gli apparecchi;\n"
+             "b. metodo di misurazione: la totalità delle attività;\n"
+             "c. tipo: la versione di uno strumento.\nArt. 5 Altro\n")
+    voci = definizioni_generiche(testo, {"id": "x", "stile": "elenco", "sezione": "Art. 4", "lingua_originale": "it"})
+    termini = [v["termine"] for v in voci]
+    assert "strumento di misurazione" in termini and "metodo di misurazione" in termini and "tipo" in termini
+
+
+def test_ritaglio_con_fine_facoltativa():
+    from estrai import ritaglia
+    testo = "indice DECRETO 1 gennaio 2007, n. 5\n...\nDECRETO 1 gennaio 2007, n. 5\nArt. 1 corpo"
+    rit = {"da": r"DECRETO 1 gennaio 2007, n\. 5", "a": r"ESTRATTI"}
+    assert ritaglia(testo, rit) is None
+    rit["fine_facoltativa"] = True
+    assert ritaglia(testo, rit).startswith("DECRETO 1 gennaio 2007, n. 5\nArt. 1")
