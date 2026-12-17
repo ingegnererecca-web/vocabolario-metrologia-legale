@@ -60,6 +60,12 @@ def controlla(cartella: Path, lessico: dict) -> list[tuple[str, str, str]]:
             for voce in lessico["sostituzioni"]:
                 if _schema(voce["evita"]).search(v["testo"]):
                     problemi.append((p.stem, campo, voce["evita"]))
+        es = s.get("esempi")
+        if isinstance(es, dict):  # esempi della redazione: stesse parole del vocabolario (regola 34)
+            for testo in es.get("voci") or []:
+                for voce in lessico["sostituzioni"]:
+                    if _schema(voce["evita"]).search(testo):
+                        problemi.append((p.stem, "esempi", voce["evita"]))
     return problemi
 
 
