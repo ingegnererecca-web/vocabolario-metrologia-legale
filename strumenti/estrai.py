@@ -407,6 +407,37 @@ def ritaglia(testo: str, rit: dict) -> str | None:
     return testo[m.start():m.end() + m2.start()]
 
 
+_TITOLI_DI_SERVIZIO = _TITOLI_NON_TERMINI | {
+    "deleted", "equations", "errors", "figure", "figures", "table", "tables", "notes", "note", "examples", "example",
+    "remarks", "general considerations", "generalities", "general provisions", "preamble", "purpose", "objective",
+    "normative references", "field of application", "descriptive documents", "electrical data", "test report", "summary",
+    "general information", "miscellaneous", "other", "others", "reserved", "vacant", "intentionally left blank",
+}
+
+
+def definizione_chiara(voce: dict) -> bool:
+    """Regola 31: resta solo ciò che definisce con chiarezza un termine.
+    Si scartano i titoli di servizio dei documenti ("Deleted", "Equations", "Errors", "General Considerations"),
+    le voci senza un testo che spieghi (meno di 20 lettere dopo il termine) e i blocchi di sole formule o sigle."""
+    termine = (voce.get("termine") or "").strip()
+    testo = (voce.get("testo_verbatim") or "").strip()
+    if not termine or not testo:
+        return False
+    if re.sub(r"[^a-z ]", "", termine.lower()).strip() in _TITOLI_DI_SERVIZIO:
+        return False
+    corpo = testo
+    i = corpo.lower().find(termine.lower())
+    if 0 <= i <= 40:
+        corpo = corpo[i + len(termine):]
+    lettere = re.findall(r"[^\W\d_]", corpo)
+    if len(lettere) < 20:
+        return False
+    # un blocco di formule o tabelle ha poche lettere rispetto a simboli e cifre
+    if len(lettere) < 0.5 * len(corpo.replace(" ", "")):
+        return False
+    return True
+
+
 def estrai_tutto() -> None:
     CANDIDATI.mkdir(parents=True, exist_ok=True)
     for id_fonte, fonte in carica_fonti().items():
@@ -429,7 +460,7 @@ def estrai_tutto() -> None:
                 print(f"!!   {id_fonte}: inizio o fine dell'atto non trovati nel documento, nessuna estrazione")
                 scrivi_json(CANDIDATI / f"{id_fonte}.json", {"fonte": id_fonte, "estratto_il": adesso(), "voci": [], "errore": "ritaglio dell'atto non riuscito"})
                 continue
-        candidati = estrattore(testo, fonte)
+        candidati = [v for v in estrattore(testo, fonte) if definizione_chiara(v)]
         scrivi_json(CANDIDATI / f"{id_fonte}.json", {"fonte": id_fonte, "estratto_il": adesso(), "voci": candidati})
         print(f"OK   {id_fonte}: {len(candidati)} definizioni candidate")
 
