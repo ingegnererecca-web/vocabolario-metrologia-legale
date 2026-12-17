@@ -82,6 +82,7 @@ SERVIZIO = [
     (re.compile(r"Gazzetta Ufficiale .{0,40}Serie generale", re.I), "testata della Gazzetta"),
     (re.compile(r"Official Journal of the European Union|Gazzetta ufficiale dell'Unione europea\s+L\s*\d", re.I),
      "testata della Gazzetta UE"),
+    (re.compile(r"//:sptth|gro\.\w+//|\.HB\.TSIN"), "intestazione di pagina capovolta"),
     (re.compile(r"\u00a9|\(c\)\s*OIML|All rights reserved", re.I), "nota di copyright"),
 ]
 
@@ -157,18 +158,19 @@ def controlla_scheda(sc: dict) -> list[dict]:
         if not nome:
             continue
         ult = _ultima_parola(nome)
-        if ult in FINALI_TRONCHI.get(lingua, TUTTI_FINALI) and len(nome.split()) > 1:
+        simbolo = re.search(r",\s*\S{1,4}$|\(\w{1,3}\)$", nome)
+        if not simbolo and ult in FINALI_TRONCHI.get(lingua, TUTTI_FINALI) and len(nome.split()) > 1:
             d("B", f"nome {lingua} «{nome}» finisce con «{ult}»")
         if len(nome) > 90:
             d("B", f"nome {lingua} lungo {len(nome)} caratteri: forse contiene la definizione")
-        if re.search(r"(?:^|\s)\d+(?:\.\d+)+\s", nome + " "):
+        if re.search(r"(?:^|\s)\d+(?:\.\d+)+\s|\s\d{1,2}\s+[A-Z][a-z]", nome + " "):
             d("B", f"nome {lingua} «{nome}» contiene un numero di voce")
         if re.search(r"\badapted from\b|\b(?:VIM|VIML|OIML|ISO|IEC)\b.{0,20}\d|\[\d+\]", nome, re.I):
             d("B", f"nome {lingua} «{nome}» contiene un riferimento alla fonte")
         if nome != nome.strip() or "  " in nome:
             d("B", f"nome {lingua} «{nome}» con spazi di troppo")
     tt = (sc.get("termine_tradotto") or {}).get("testo")
-    if tt and _ultima_parola(tt) in FINALI_TRONCHI["it"] and len(tt.split()) > 1:
+    if tt and not re.search(r",\s*\S{1,4}$|\(\w{1,3}\)$", tt) and _ultima_parola(tt) in FINALI_TRONCHI["it"] and len(tt.split()) > 1:
         d("B", f"nome italiano tradotto «{tt}» finisce con «{_ultima_parola(tt)}»")
 
     for df in defs:
