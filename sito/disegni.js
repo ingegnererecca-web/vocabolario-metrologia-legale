@@ -279,10 +279,151 @@
     spiega: "Un campione è un oggetto o uno strumento il cui valore è noto con una certa incertezza, usato come riferimento per confrontare e tarare altri strumenti."
   };
 
+  /* ---------- Formule in tipografia matematica (MathML, letta dal navigatore senza librerie) ---------- */
+  function el(tag, x) { return '<' + tag + '>' + x + '</' + tag + '>'; }
+  function I(x) { return el("mi", x); }                       /* simbolo in corsivo */
+  function R(x) { return '<mi mathvariant="normal">' + x + '</mi>'; } /* simbolo dritto (unità, nomi) */
+  function O(x) { return el("mo", x); }                       /* operatore */
+  function N(x) { return el("mn", x); }                       /* numero */
+  function T(x) { return el("mtext", String(x).replace(/ /g, "\u00a0")); }                    /* testo */
+  function W() { return el("mrow", Array.prototype.join.call(arguments, "")); }
+  function S(b, s) { return el("msub", W(b) + W(s)); }        /* pedice */
+  function P(b, s) { return el("msup", W(b) + W(s)); }        /* esponente */
+  function SP(b, s, p) { return el("msubsup", W(b) + W(s) + W(p)); }
+  function F(a, b) { return el("mfrac", W(a) + W(b)); }       /* frazione */
+  function Q(x) { return el("msqrt", W(x)); }                 /* radice */
+  function UO(b, s, p) { return el("munderover", W(b) + W(s) + W(p)); }
+  function PAR(x) { return W(O("("), x, O(")")); }
+  function ABS(x) { return W('<mo fence="true" form="prefix">|</mo>', x, '<mo fence="true" form="postfix">|</mo>'); }
+  function SUM(i, n) { return UO(O("∑"), W(I(i), O("="), N(1)), I(n)); }
+  function BAR(x) { return '<mover accent="true">' + W(x) + O("¯") + '</mover>'; }
+  function M() { return '<math display="block">' + Array.prototype.join.call(arguments, "") + '</math>'; }
+  var xm = S(I("x"), T("mis")), xr = S(I("x"), T("rif")), xi = S(I("x"), I("i")), xb = BAR(I("x"));
+  var Uc = S(I("u"), T("c"));
+  var SC = function (n) { return '<span class="simb">' + n + '</span>'; };
+
+  /* id → { f: formula MathML, simboli: [[simbolo, significato]], spiega?: testo se la scheda non ha disegno, fonte?: da dove viene } */
+  var FORMULE = {
+    "misurazione": { f: M(I("Y"), O("="), I("y"), O("±"), I("U")), simboli: [["Y", "grandezza misurata (misurando)"], ["y", "valore misurato"], ["U", "incertezza estesa"]], fonte: "JCGM 100:2008 (GUM), §7.2" },
+    "risultato-di-misura": { f: M(I("Y"), O("="), I("y"), O("±"), I("U")), simboli: [["Y", "misurando"], ["y", "valore misurato attribuito"], ["U", "incertezza estesa"]], fonte: "JCGM 100:2008 (GUM), §7.2", spiega: "Il risultato di una misura non è un numero solo: è il valore trovato insieme alla sua incertezza e all'unità di misura." },
+    "valore-misurato": { f: M(xb, O("="), F(N(1), I("n")), SUM("i", "n"), xi), simboli: [["x̄", "valore misurato come media delle letture"], ["x<sub>i</sub>", "singola lettura"], ["n", "numero di letture"]], fonte: "JCGM 100:2008 (GUM), §4.2.1, eq. (3)", spiega: "Quando si ripete la misura più volte, come valore misurato si usa di solito la media delle letture." },
+    "valore-vero": { f: M(xm, O("="), S(I("x"), T("vero")), O("+"), I("E")), simboli: [["x<sub>mis</sub>", "valore indicato dallo strumento"], ["x<sub>vero</sub>", "valore vero, mai conosciuto esattamente"], ["E", "errore di misura, sconosciuto"]] },
+    "errore-di-misura": { f: M(I("E"), O("="), xm, O("−"), xr), simboli: [["E", "errore di misura"], ["x<sub>mis</sub>", "valore misurato"], ["x<sub>rif</sub>", "valore di riferimento (campione)"]], fonte: "dalla definizione VIM 2.16" },
+    "errore-di-indicazione": { f: M(I("E"), O("="), S(I("x"), T("ind")), O("−"), xr), simboli: [["x<sub>ind</sub>", "indicazione dello strumento"], ["x<sub>rif</sub>", "valore di riferimento"]] },
+    "errore-di-misura-al-valore-di-riferimento": { f: M(S(I("E"), T("rif")), O("="), xm, O("−"), xr), simboli: [["E<sub>rif</sub>", "errore nel punto di misura stabilito"], ["x<sub>rif</sub>", "valore di riferimento scelto"]], spiega: "È l'errore dello strumento valutato in un punto preciso, stabilito prima (per esempio a metà della portata)." },
+    "errore-intrinseco": { f: M(S(I("E"), T("int")), O("="), S(I("x"), T("ind")), O("−"), xr, T("  (condizioni di riferimento)")), simboli: [["E<sub>int</sub>", "errore intrinseco"], ["x<sub>ind</sub>", "indicazione"], ["x<sub>rif</sub>", "valore di riferimento"]], spiega: "È l'errore dello strumento misurato nelle condizioni di riferimento, cioè senza disturbi di temperatura, umidità o altro." },
+    "errore-intrinseco-iniziale": { f: M(S(I("E"), T("int,0")), O("="), S(I("x"), T("ind")), O("−"), xr, T("  (prima delle prove)")), simboli: [["E<sub>int,0</sub>", "errore intrinseco misurato all'inizio delle prove"]], spiega: "È l'errore intrinseco misurato una sola volta, prima delle prove di funzionamento e di durata: serve da punto di partenza per i confronti." },
+    "errore-di-durabilita": { f: M(S(I("E"), T("dur")), O("="), S(I("E"), T("int,fine")), O("−"), S(I("E"), T("int,0"))), simboli: [["E<sub>dur</sub>", "errore di durabilità"], ["E<sub>int,fine</sub>", "errore intrinseco dopo il periodo di uso o di prova"], ["E<sub>int,0</sub>", "errore intrinseco iniziale"]], spiega: "Dice quanto è cambiato l'errore dello strumento dopo un lungo periodo di uso (o una prova che lo simula)." },
+    "errore-di-durabilita-significativo": { f: M(ABS(S(I("E"), T("dur"))), O(">"), S(I("E"), T("lim"))), simboli: [["E<sub>dur</sub>", "errore di durabilità"], ["E<sub>lim</sub>", "valore limite fissato dalla norma"]], spiega: "L'errore di durabilità diventa significativo quando supera il limite fissato dalla norma per quello strumento." },
+    "errore-sistematico-di-misura": { f: M(S(I("E"), T("sist")), O("≈"), xb, O("−"), xr), simboli: [["x̄", "media di molte misure"], ["x<sub>rif</sub>", "valore di riferimento"]] },
+    "errore-sistematico-stimato": { f: M(S('<mover accent="true">' + I("E") + O("^") + '</mover>', T("sist")), O("="), xb, O("−"), xr), simboli: [["Ê<sub>sist</sub>", "stima dell'errore sistematico (scostamento)"], ["x̄", "media delle letture"], ["x<sub>rif</sub>", "valore di riferimento"]], spiega: "L'errore sistematico vero non si conosce: se ne fa una stima con la media di molte misure di un campione." },
+    "errore-sistematico-strumentale": { f: M(S(I("E"), T("sist,str")), O("="), S(xb, T("ind")), O("−"), xr), simboli: [["x̄<sub>ind</sub>", "media delle indicazioni dello strumento"], ["x<sub>rif</sub>", "valore di riferimento"]], spiega: "È la parte sistematica dell'errore dovuta allo strumento stesso." },
+    "giustezza-di-misura": { f: M(I("b"), O("="), xb, O("−"), xr), simboli: [["b", "scostamento (bias): misura inversa della giustezza"], ["x̄", "media di infinite (in pratica molte) misure"], ["x<sub>rif</sub>", "valore di riferimento"]], spiega: "La giustezza dice quanto la media delle misure si avvicina al valore di riferimento. Non è un numero: si esprime con lo scostamento b, più è piccolo più la misura è giusta." },
+    "errore-casuale-di-misura": { f: M(S(I("E"), T("cas,i")), O("="), xi, O("−"), xb), simboli: [["x<sub>i</sub>", "singola misura"], ["x̄", "media delle misure"]] },
+    "errore-di-zero": { f: M(S(I("E"), N(0)), O("="), S(I("x"), T("ind")), ABS(W(S(I("x"), T("rif")), O("="), N(0)))), simboli: [["E<sub>0</sub>", "errore di zero"], ["x<sub>ind</sub>", "indicazione con misurando nullo"]] },
+    "errore-massimo-tollerato": { f: M(ABS(I("E")), O("≤"), T("EMT"), O("⇒"), T("conforme")), simboli: [["E", "errore trovato in verifica"], ["EMT", "errore massimo tollerato fissato dalla legge o dalla norma"]] },
+    "classe-di-accuratezza": { f: M(ABS(I("E")), O("≤"), S(T("EMT"), T("classe"))), simboli: [["E", "errore dello strumento"], ["EMT<sub>classe</sub>", "errore massimo tollerato previsto per quella classe"]], spiega: "Gli strumenti vengono divisi in classi: ogni classe ha i suoi limiti di errore. Uno strumento appartiene a una classe se il suo errore resta entro quei limiti." },
+    "verificazione-di-uno-strumento-di-misura": { f: M(ABS(I("E")), O("≤"), T("EMT")), simboli: [["E", "errore trovato con i campioni"], ["EMT", "errore massimo tollerato"]], spiega: "Verificare vuol dire controllare, con campioni, che l'errore dello strumento resti entro i limiti di legge, e in caso positivo apporre il marchio." },
+    "incertezza-di-misura": { f: M(I("y"), O("−"), I("U"), O("≤"), I("Y"), O("≤"), I("y"), O("+"), I("U")), simboli: [["y", "valore misurato"], ["U", "incertezza estesa"], ["Y", "valore del misurando"]], fonte: "JCGM 100:2008 (GUM), §6.2.1" },
+    "incertezza-tipo": { f: M(I("s"), O("="), Q(W(F(N(1), W(I("n"), O("−"), N(1))), SUM("i", "n"), P(PAR(W(xi, O("−"), xb)), N(2)))), O(","), T("   "), I("u"), PAR(xb), O("="), F(I("s"), Q(I("n")))), simboli: [["s", "scarto tipo sperimentale delle letture"], ["x<sub>i</sub>", "singola lettura"], ["x̄", "media"], ["n", "numero di letture"], ["u(x̄)", "incertezza tipo della media"]], fonte: "JCGM 100:2008 (GUM), §4.2.2–4.2.3, eq. (4)–(5)" },
+    "valutazione-di-tipo-a-dell-incertezza": { f: M(I("u"), PAR(xb), O("="), F(I("s"), Q(I("n"))), O("="), Q(W(F(N(1), W(I("n"), PAR(W(I("n"), O("−"), N(1))))), SUM("i", "n"), P(PAR(W(xi, O("−"), xb)), N(2))))), simboli: [["u(x̄)", "incertezza tipo della media"], ["s", "scarto tipo delle letture"], ["n", "numero di letture"]], fonte: "JCGM 100:2008 (GUM), §4.2.3, eq. (5)", spiega: "Valutazione \"di tipo A\": l'incertezza si calcola con la statistica, ripetendo la misura e guardando quanto variano le letture." },
+    "valutazione-di-tipo-b-dell-incertezza": { f: M(I("u"), O("="), F(I("a"), Q(N(3)))), simboli: [["u", "incertezza tipo"], ["a", "semiampiezza dell'intervallo in cui si sa che sta il valore (es. ± a dal certificato o dalla risoluzione)"]], fonte: "JCGM 100:2008 (GUM), §4.3.7, eq. (7) (distribuzione rettangolare)", spiega: "Valutazione \"di tipo B\": l'incertezza si ricava da informazioni già note (certificati, dati del costruttore, risoluzione), senza ripetere misure. Se si sa solo che il valore sta tra −a e +a, con uguale probabilità, si usa questa formula." },
+    "incertezza-tipo-relativa": { f: M(S(I("u"), T("r")), PAR(I("x")), O("="), F(W(I("u"), PAR(I("x"))), ABS(I("x")))), simboli: [["u<sub>r</sub>(x)", "incertezza tipo relativa"], ["u(x)", "incertezza tipo"], ["x", "valore misurato, diverso da zero"]], spiega: "È l'incertezza divisa per il valore misurato: permette di confrontare misure di grandezza molto diversa (spesso si dà in percentuale)." },
+    "incertezza-tipo-composta": { f: M(SP(I("u"), T("c"), N(2)), PAR(I("y")), O("="), SUM("i", "N"), P(PAR(W(F(W(O("∂"), I("f")), W(O("∂"), xi)))), N(2)), P(I("u"), N(2)), PAR(xi)), simboli: [["u<sub>c</sub>(y)", "incertezza tipo composta del risultato"], ["f", "modello di misura y = f(x<sub>1</sub>, …, x<sub>N</sub>)"], ["∂f/∂x<sub>i</sub>", "coefficiente di sensibilità"], ["u(x<sub>i</sub>)", "incertezza tipo di ciascuna grandezza d'ingresso"]], fonte: "JCGM 100:2008 (GUM), §5.1.2, eq. (10) (grandezze d'ingresso non correlate)" },
+    "bilancio-dell-incertezza": { f: M(Uc, O("="), Q(W(SUM("i", "N"), P(PAR(W(S(I("c"), I("i")), S(I("u"), I("i")))), N(2))))), simboli: [["u<sub>c</sub>", "incertezza tipo composta"], ["c<sub>i</sub>", "coefficiente di sensibilità del contributo i"], ["u<sub>i</sub>", "incertezza tipo del contributo i"]], fonte: "JCGM 100:2008 (GUM), §5.1.2–5.1.3", spiega: "Il bilancio è la tabella che elenca tutte le cause di incertezza, quanto pesa ciascuna e come si sommano nel risultato finale." },
+    "incertezza-estesa": { f: M(I("U"), O("="), I("k"), O("·"), Uc, PAR(I("y"))), simboli: [["U", "incertezza estesa"], ["k", "fattore di copertura (di solito 2, circa 95 %)"], ["u<sub>c</sub>(y)", "incertezza tipo composta"]], fonte: "JCGM 100:2008 (GUM), §6.2.1, eq. (18)" },
+    "fattore-di-copertura": { f: M(I("k"), O("="), F(I("U"), W(Uc, PAR(I("y"))))), simboli: [["k", "fattore di copertura"], ["U", "incertezza estesa"], ["u<sub>c</sub>(y)", "incertezza tipo composta"]], fonte: "JCGM 100:2008 (GUM), §6.2.1 e §6.3", spiega: "È il numero per cui si moltiplica l'incertezza tipo per ottenere un intervallo più sicuro: con k = 2 il valore cade dentro l'intervallo in circa 95 casi su 100 (distribuzione normale)." },
+    "intervallo-di-copertura": { f: M(O("["), I("y"), O("−"), I("U"), O(","), I("y"), O("+"), I("U"), O("]")), simboli: [["y", "valore misurato"], ["U", "incertezza estesa"]], spiega: "È l'intervallo, attorno al valore misurato, che contiene il valore della grandezza con una probabilità dichiarata (per esempio 95 %)." },
+    "probabilita-di-copertura": { f: M(I("p"), O("="), R("Pr"), O("{"), I("y"), O("−"), I("U"), O("≤"), I("Y"), O("≤"), I("y"), O("+"), I("U"), O("}")), simboli: [["p", "probabilità di copertura (es. 0,95)"], ["Y", "valore del misurando"], ["y ± U", "intervallo di copertura"]], spiega: "È la probabilità che il valore della grandezza stia davvero dentro l'intervallo dichiarato." },
+    "incertezza-obiettivo": { f: M(I("U"), O("≤"), S(I("U"), T("obiettivo"))), simboli: [["U", "incertezza ottenuta"], ["U<sub>obiettivo</sub>", "incertezza massima decisa in anticipo per l'uso previsto"]], spiega: "È l'incertezza massima che si decide prima di misurare, in base all'uso del risultato. La misura è adatta allo scopo se la sua incertezza non la supera." },
+    "modello-di-misura": { f: M(I("Y"), O("="), I("f"), PAR(W(S(I("X"), N(1)), O(","), S(I("X"), N(2)), O(","), O("…"), O(","), S(I("X"), I("N"))))), simboli: [["Y", "grandezza d'uscita (misurando)"], ["X<sub>1</sub> … X<sub>N</sub>", "grandezze d'ingresso (letture, correzioni, temperature…)"], ["f", "relazione matematica che le lega"]], fonte: "JCGM 100:2008 (GUM), §4.1.1, eq. (1)", spiega: "È la formula che dice come il risultato dipende da tutte le grandezze che entrano nella misura." },
+    "grandezza-d-ingresso-in-un-modello-di-misura": { f: M(I("Y"), O("="), I("f"), PAR(W(S(I("X"), N(1)), O(","), O("…"), O(","), S(I("X"), I("N"))))), simboli: [["X<sub>i</sub>", "grandezze d'ingresso"]], fonte: "JCGM 100:2008 (GUM), §4.1.1, eq. (1)", spiega: "Sono le grandezze che servono per calcolare il risultato: letture, correzioni, temperatura, valori dei campioni." },
+    "grandezza-d-uscita-in-un-modello-di-misura": { f: M(I("Y"), O("="), I("f"), PAR(W(S(I("X"), N(1)), O(","), O("…"), O(","), S(I("X"), I("N"))))), simboli: [["Y", "grandezza d'uscita: il misurando calcolato"]], fonte: "JCGM 100:2008 (GUM), §4.1.1, eq. (1)", spiega: "È la grandezza che si ottiene alla fine, calcolata dal modello di misura a partire dalle grandezze d'ingresso." },
+    "taratura": { f: M(I("C"), O("="), xr, O("−"), S(I("x"), T("ind")), O("="), O("−"), I("E"), O(","), T("   "), S(I("x"), T("corr")), O("="), S(I("x"), T("ind")), O("+"), I("C")), simboli: [["C", "correzione"], ["x<sub>rif</sub>", "valore del campione"], ["x<sub>ind</sub>", "indicazione dello strumento"], ["x<sub>corr</sub>", "valore corretto"]] },
+    "curva-di-taratura": { f: M(I("y"), O("="), I("f"), PAR(I("x")), O("⇔"), I("x"), O("="), P(I("f"), W(O("−"), N(1))), PAR(I("y"))), simboli: [["x", "valore della grandezza (dal campione)"], ["y", "indicazione dello strumento"], ["f<sup>−1</sup>", "funzione inversa: dalla lettura al valore"]], spiega: "È la curva che lega l'indicazione dello strumento al valore vero della grandezza, ottenuta con i campioni." },
+    "diagramma-di-taratura": { f: M(I("x"), O("∈"), O("["), P(I("f"), W(O("−"), N(1))), PAR(I("y")), O("−"), I("U"), O(","), P(I("f"), W(O("−"), N(1))), PAR(I("y")), O("+"), I("U"), O("]")), simboli: [["y", "indicazione"], ["U", "incertezza"]], spiega: "È la curva di taratura disegnata come una striscia larga quanto l'incertezza: a ogni lettura corrisponde un intervallo di valori." },
+    "ripetibilita-di-misura": { f: M(S(I("s"), T("r")), O("="), Q(W(F(N(1), W(I("n"), O("−"), N(1))), SUM("i", "n"), P(PAR(W(xi, O("−"), xb)), N(2))))), simboli: [["s<sub>r</sub>", "scarto tipo di ripetibilità"], ["x<sub>i</sub>", "letture nelle stesse condizioni"], ["n", "numero di letture"]] },
+    "precisione-di-misura": { f: M(I("s"), O("="), Q(W(F(N(1), W(I("n"), O("−"), N(1))), SUM("i", "n"), P(PAR(W(xi, O("−"), xb)), N(2))))), simboli: [["s", "scarto tipo: più è piccolo, più la misura è precisa"]] },
+    "precisione-intermedia": { f: M(S(I("s"), T("r")), O("≤"), S(I("s"), T("I")), O("≤"), S(I("s"), T("R"))), simboli: [["s<sub>r</sub>", "scarto tipo di ripetibilità"], ["s<sub>I</sub>", "scarto tipo di precisione intermedia (stesso laboratorio, giorni o operatori diversi)"], ["s<sub>R</sub>", "scarto tipo di riproducibilità"]], spiega: "Sta a metà tra ripetibilità e riproducibilità: stesso laboratorio e stesso metodo, ma in giorni diversi o con operatori diversi." },
+    "condizione-di-precisione-intermedia": { alias: "precisione-intermedia" },
+    "riproducibilita-di-misura": { f: M(S(I("s"), T("R")), O("≥"), S(I("s"), T("r"))), simboli: [["s<sub>R</sub>", "scarto tipo di riproducibilità"], ["s<sub>r</sub>", "scarto tipo di ripetibilità"]] },
+    "compatibilita-metrologica": { f: M(ABS(W(S(I("y"), N(1)), O("−"), S(I("y"), N(2)))), O("≤"), I("κ"), O("·"), Q(W(SP(I("u"), N(1), N(2)), O("+"), SP(I("u"), N(2), N(2))))), simboli: [["y<sub>1</sub>, y<sub>2</sub>", "due risultati della stessa grandezza"], ["u<sub>1</sub>, u<sub>2</sub>", "loro incertezze tipo (risultati indipendenti)"], ["κ", "fattore scelto (per esempio 2)"]], fonte: "dalla definizione VIM 2.47 e sua nota", spiega: "Due risultati sono compatibili se la loro differenza è piccola rispetto alle loro incertezze messe insieme." },
+    "risoluzione": { f: M(S(I("u"), T("ris")), O("="), F(I("d"), Q(N(12)))), simboli: [["d", "risoluzione: il più piccolo passo leggibile"], ["u<sub>ris</sub>", "incertezza tipo dovuta alla risoluzione"]], fonte: "JCGM 100:2008 (GUM), §F.2.2.1" },
+    "risoluzione-di-un-dispositivo-visualizzatore": { alias: "risoluzione" },
+    "soglia-di-discriminazione": { f: M(S(I("Δx"), T("min")), O(":"), T(" la più piccola "), I("Δx"), T(" per cui "), I("Δy"), O("≠"), N(0)), simboli: [["Δx", "piccola variazione della grandezza misurata"], ["Δy", "variazione dell'indicazione"]], spiega: "È la variazione più piccola della grandezza che fa cambiare in modo percepibile l'indicazione dello strumento." },
+    "banda-morta": { f: M(I("Δy"), O("="), N(0), T("  per  "), I("x"), O("∈"), O("["), S(I("x"), N(1)), O(","), S(I("x"), N(2)), O("]")), simboli: [["[x<sub>1</sub>, x<sub>2</sub>]", "intervallo in cui l'indicazione non si muove quando la grandezza cambia verso"]], spiega: "È la zona in cui si può variare la grandezza, invertendo il verso, senza che l'indicazione cambi." },
+    "sensibilita-di-un-sistema-di-misura": { f: M(I("S"), O("="), F(I("Δy"), I("Δx"))), simboli: [["S", "sensibilità"], ["Δy", "variazione dell'indicazione"], ["Δx", "variazione della grandezza misurata"]], fonte: "dalla definizione VIM 4.12" },
+    "selettivita-di-un-sistema-di-misura": { f: M(F(W(O("∂"), I("y")), W(O("∂"), S(I("Q"), I("j")))), O("≈"), N(0), T("  per ogni "), I("j"), O("≠"), I("i")), simboli: [["y", "indicazione"], ["Q<sub>i</sub>", "grandezza che si vuole misurare"], ["Q<sub>j</sub>", "altre grandezze presenti"]], spiega: "Uno strumento è selettivo se risponde solo alla grandezza da misurare e non alle altre presenti insieme." },
+    "deriva-strumentale": { f: M(I("D"), O("="), F(W(O("Δ"), S(I("x"), T("ind"))), W(O("Δ"), I("t")))), simboli: [["D", "deriva"], ["Δx<sub>ind</sub>", "variazione dell'indicazione con lo stesso misurando"], ["Δt", "intervallo di tempo"]] },
+    "stabilita-di-uno-strumento-di-misura": { f: M(ABS(W(S(I("x"), T("ind")), PAR(W(I("t"), O("+"), O("Δ"), I("t"))), O("−"), S(I("x"), T("ind")), PAR(I("t")))), O("≤"), S(I("δ"), T("amm"))), simboli: [["x<sub>ind</sub>(t)", "indicazione allo stesso misurando nel tempo"], ["δ<sub>amm</sub>", "variazione ammessa"]], spiega: "Uno strumento è stabile se, con la stessa grandezza da misurare, la sua indicazione resta costante nel tempo." },
+    "grandezza-d-influenza": { f: M(S(I("x"), T("ind")), O("="), I("f"), PAR(W(I("Y"), O(","), I("T"), O(","), I("φ"), O(","), O("…")))), simboli: [["Y", "misurando"], ["T", "temperatura"], ["φ", "umidità relativa"]] },
+    "fattore-d-influenza": { alias: "grandezza-d-influenza" },
+    "variazione-dovuta-a-una-grandezza-d-influenza": { f: M(O("Δ"), I("x"), O("="), I("x"), PAR(S(I("I"), N(2))), O("−"), I("x"), PAR(S(I("I"), N(1)))), simboli: [["x(I<sub>1</sub>), x(I<sub>2</sub>)", "indicazioni con lo stesso misurando e due valori diversi della grandezza d'influenza"]], spiega: "È di quanto cambia l'indicazione quando cambia solo una grandezza d'influenza (per esempio la temperatura), con tutto il resto uguale." },
+    "tempo-di-risposta-al-gradino": { f: M(ABS(W(I("y"), PAR(I("t")), O("−"), S(I("y"), O("∞")))), O("≤"), I("ε"), T("  per ogni "), I("t"), O("≥"), S(I("t"), T("r"))), simboli: [["t<sub>r</sub>", "tempo di risposta"], ["y<sub>∞</sub>", "indicazione finale stabile"], ["ε", "scostamento ammesso"]], spiega: "Se la grandezza cambia di colpo, è il tempo che serve all'indicazione per arrivare e restare vicino al nuovo valore." },
+    "azzeramento-di-un-sistema-di-misura": { f: M(S(I("x"), T("ind")), ABS(W(I("Y"), O("="), N(0))), O("="), N(0)), simboli: [["x<sub>ind</sub>", "indicazione quando il misurando vale zero"]], spiega: "Azzerare vuol dire regolare lo strumento perché indichi zero quando la grandezza misurata vale zero." },
+    "regolazione-di-un-sistema-di-misura": { f: M(ABS(S(I("E"), T("dopo"))), O("<"), ABS(S(I("E"), T("prima")))), simboli: [["E", "errore dello strumento prima e dopo la regolazione"]], spiega: "Regolare vuol dire intervenire sullo strumento perché le sue indicazioni si avvicinino ai valori giusti. Non va confusa con la taratura, che misura l'errore senza toccare lo strumento." },
+    "divisione-di-verifica": { f: M(I("n"), O("="), F(T("Max"), I("e"))), simboli: [["n", "numero di divisioni di verifica"], ["Max", "portata massima"], ["e", "divisione di verifica"]] },
+    "numero-di-divisioni-di-verifica": { f: M(I("n"), O("="), F(T("Max"), I("e"))), simboli: [["n", "numero di divisioni di verifica"], ["Max", "portata massima"], ["e", "divisione di verifica"]], spiega: "Dice in quanti passi di verifica è divisa la portata della bilancia: insieme a e decide la classe." },
+    "intervallo-di-misura": { f: M(O("["), T("Min"), O(","), T("Max"), O("]")), simboli: [["Min", "valore più piccolo misurabile entro gli errori ammessi"], ["Max", "valore più grande misurabile entro gli errori ammessi"]], spiega: "È l'insieme dei valori che lo strumento misura rispettando i suoi limiti di errore." },
+    "intervallo-di-indicazione": { f: M(O("["), S(I("x"), T("min")), O(","), S(I("x"), T("max")), O("]")), simboli: [["x<sub>min</sub>, x<sub>max</sub>", "indicazione minima e massima possibili"]], spiega: "Sono tutti i valori che lo strumento può mostrare, dal più piccolo al più grande." },
+    "intervallo-nominale-di-indicazione": { alias: "intervallo-di-indicazione" },
+    "ampiezza-dell-intervallo-nominale-di-indicazione": { f: M(I("A"), O("="), ABS(W(S(I("x"), T("max")), O("−"), S(I("x"), T("min"))))), simboli: [["A", "ampiezza (per esempio da −10 V a +10 V: 20 V)"]], fonte: "dalla definizione VIM 4.5 e suo esempio", spiega: "È la differenza tra il valore più alto e il più basso che lo strumento può indicare." },
+    "valore-di-una-grandezza": { f: M(I("Q"), O("="), O("{"), I("Q"), O("}"), O("·"), O("["), I("Q"), O("]")), simboli: [["Q", "grandezza"], ["{Q}", "valore numerico"], ["[Q]", "unità di misura"]], fonte: "ISO 80000-1" },
+    "valore-numerico-di-una-grandezza": { f: M(O("{"), I("Q"), O("}"), O("="), F(I("Q"), W(O("["), I("Q"), O("]")))), simboli: [["{Q}", "valore numerico"], ["[Q]", "unità scelta"]], fonte: "ISO 80000-1", spiega: "È il numero che si ottiene dividendo la grandezza per l'unità: 2,5 kg ha valore numerico 2,5 in chilogrammi e 2500 in grammi." },
+    "unita-di-misura": { f: M(I("Q"), O("="), O("{"), I("Q"), O("}"), O("·"), O("["), I("Q"), O("]"), O(","), T("   es. "), I("m"), O("="), N("2,5"), T(" "), R("kg")), simboli: [["[Q]", "unità di misura"]], spiega: "L'unità è la grandezza di riferimento con cui si confrontano le altre della stessa specie." },
+    "equazione-tra-grandezze": { f: M(I("v"), O("="), F(I("l"), I("t"))), simboli: [["v", "velocità"], ["l", "lunghezza percorsa"], ["t", "tempo"]], spiega: "È una relazione tra grandezze che vale qualunque unità si usi." },
+    "equazione-tra-unita": { f: M(O("["), I("v"), O("]"), O("="), F(W(O("["), I("l"), O("]")), W(O("["), I("t"), O("]"))), O(","), T("   "), N(1), T(" "), R("m/s"), O("="), F(W(N(1), T(" "), R("m")), W(N(1), T(" "), R("s")))), simboli: [["[ ]", "unità della grandezza"]], spiega: "È una relazione tra unità di misura, ricavata dall'equazione tra grandezze." },
+    "equazione-tra-valori-numerici": { f: M(S(O("{") + I("v") + O("}"), R("km/h")), O("="), N("3,6"), O("·"), S(O("{") + I("v") + O("}"), R("m/s"))), simboli: [["{v}", "valore numerico della velocità nelle due unità"]], spiega: "È una relazione tra i soli numeri: vale solo per le unità indicate." },
+    "fattore-di-conversione-tra-unita": { f: M(N(1), T(" "), R("km/h"), O("="), F(N(1), N("3,6")), T(" "), R("m/s")), simboli: [["1/3,6", "fattore di conversione da km/h a m/s"]], spiega: "È il numero che serve per passare da un'unità a un'altra della stessa grandezza." },
+    "dimensione-di-una-grandezza": { f: M(R("dim"), T(" "), I("Q"), O("="), P(R("L"), I("α")), P(R("M"), I("β")), P(R("T"), I("γ")), P(R("I"), I("δ")), P(R("Θ"), I("ε")), P(R("N"), I("ζ")), P(R("J"), I("η"))), simboli: [["L, M, T, I, Θ, N, J", "dimensioni di lunghezza, massa, tempo, corrente elettrica, temperatura, quantità di sostanza, intensità luminosa"], ["α … η", "esponenti (numeri interi o frazioni)"]], fonte: "ISO 80000-1; Brochure SI (BIPM), 9ª ed., §2.3.3", spiega: "Dice di quali grandezze di base è fatta una grandezza: per esempio la velocità ha dimensione L·T<sup>−1</sup>." },
+    "grandezza-adimensionale": { f: M(R("dim"), T(" "), I("Q"), O("="), N(1)), simboli: [["dim Q = 1", "tutti gli esponenti delle dimensioni sono zero"]], fonte: "ISO 80000-1", spiega: "È una grandezza senza dimensione, come un rapporto tra due lunghezze o un numero di oggetti." },
+    "grandezza-derivata": { f: M(I("v"), O("="), F(I("l"), I("t")), O(","), T("   "), R("dim"), T(" "), I("v"), O("="), R("L"), O("·"), P(R("T"), W(O("−"), N(1)))), simboli: [["v", "velocità, ricavata da lunghezza l e tempo t"]], spiega: "È una grandezza che si ottiene da quelle di base con una formula (velocità, forza, pressione…)." },
+    "unita-derivata": { f: M(N(1), T(" "), R("N"), O("="), N(1), T(" "), R("kg"), O("·"), R("m"), O("·"), P(R("s"), W(O("−"), N(2)))), simboli: [["N", "newton, unità di forza"]], fonte: "Brochure SI (BIPM), 9ª ed., tab. 4", spiega: "È un'unità ottenuta combinando le unità di base, come il newton per la forza." },
+    "unita-derivata-coerente": { f: M(N(1), T(" "), R("Pa"), O("="), N(1), T(" "), F(R("N"), P(R("m"), N(2)))), simboli: [["Pa", "pascal, unità di pressione"]], fonte: "Brochure SI (BIPM), 9ª ed., §2.3.4", spiega: "È coerente perché nella formula non compare nessun numero diverso da 1." },
+    "multiplo-di-un-unita": { f: M(N(1), T(" "), R("km"), O("="), P(N(10), N(3)), T(" "), R("m")), simboli: [["k", "prefisso chilo = 10<sup>3</sup>"]], fonte: "Brochure SI (BIPM), 9ª ed., tab. 7", spiega: "È un'unità più grande ottenuta moltiplicando per una potenza di dieci." },
+    "sottomultiplo-di-un-unita": { f: M(N(1), T(" "), R("mg"), O("="), P(N(10), W(O("−"), N(3))), T(" "), R("g")), simboli: [["m", "prefisso milli = 10<sup>−3</sup>"]], fonte: "Brochure SI (BIPM), 9ª ed., tab. 7", spiega: "È un'unità più piccola ottenuta dividendo per una potenza di dieci." },
+    "strumento-per-pesare": { f: M(I("m"), O("="), F(I("F"), I("g"))), simboli: [["m", "massa"], ["F", "forza peso sul piatto"], ["g", "accelerazione di gravità del luogo"]] },
+    "strumento-per-pesare-a-funzionamento-non-automatico": { alias: "strumento-per-pesare" },
+    "strumento-di-misura": { f: M(S(I("x"), T("ind")), O("="), I("f"), PAR(I("Y"))), simboli: [["Y", "grandezza misurata"], ["x<sub>ind</sub>", "indicazione"]], spiega: "Uno strumento trasforma la grandezza da misurare in un'indicazione leggibile." },
+    "trasduttore-di-misura": { f: M(I("y"), O("="), I("f"), PAR(I("x"))), simboli: [["x", "grandezza d'ingresso (per esempio la forza)"], ["y", "grandezza d'uscita (per esempio una tensione elettrica)"]], spiega: "Trasforma una grandezza in un'altra legata alla prima da una legge nota, come la cella di carico che trasforma la forza in segnale elettrico." },
+    "preimballaggio": { f: M(I("δ"), O("="), S(I("Q"), T("eff")), O("−"), S(I("Q"), T("n"))), simboli: [["Q<sub>eff</sub>", "quantità effettiva nella confezione"], ["Q<sub>n</sub>", "quantità nominale scritta sull'etichetta"], ["δ", "scarto"]] },
+    "campione-di-misura": { f: M(S(I("x"), T("c")), O("±"), S(I("U"), T("c"))), simboli: [["x<sub>c</sub>", "valore del campione"], ["U<sub>c</sub>", "incertezza del campione"]] },
+    "riferibilita-metrologica": { f: M(SP(I("u"), T("str"), N(2)), O("="), SP(I("u"), T("camp"), N(2)), O("+"), SP(I("u"), T("conf"), N(2)), O("+"), O("…")), simboli: [["u<sub>str</sub>", "incertezza dello strumento"], ["u<sub>camp</sub>", "incertezza del campione usato"], ["u<sub>conf</sub>", "incertezza del confronto"]] },
+    "catena-di-riferibilita-metrologica": { alias: "riferibilita-metrologica" },
+    "gerarchia-di-taratura": { alias: "riferibilita-metrologica" },
+    "riferibilita-metrologica-a-un-unita-di-misura": { alias: "riferibilita-metrologica" },
+    "verification-scale-interval-e": { alias: "divisione-di-verifica" }
+  };
+  /* la stessa scheda illustrata per i campioni dei vari livelli */
+  ["campione-di-lavoro", "campione-di-riferimento", "campione-internazionale", "campione-nazionale", "campione-primario", "campione-secondario", "campione-viaggiatore"].forEach(function (k) { if (!D[k]) D[k] = { alias: "campione-di-misura" }; if (!FORMULE[k]) FORMULE[k] = { alias: "campione-di-misura" }; });
+  ["catena-di-riferibilita-metrologica", "gerarchia-di-taratura"].forEach(function (k) { if (!D[k]) D[k] = { alias: "riferibilita-metrologica" }; });
+  if (!D["verificazione-di-uno-strumento-di-misura"]) D["verificazione-di-uno-strumento-di-misura"] = { alias: "errore-massimo-tollerato" };
+  if (!D["classe-di-accuratezza"]) D["classe-di-accuratezza"] = { alias: "errore-massimo-tollerato" };
+  if (!D["giustezza-di-misura"]) D["giustezza-di-misura"] = { alias: "errore-sistematico-di-misura" };
+  if (!D["errore-sistematico-stimato"]) D["errore-sistematico-stimato"] = { alias: "errore-sistematico-di-misura" };
+  if (!D["errore-sistematico-strumentale"]) D["errore-sistematico-strumentale"] = { alias: "errore-sistematico-di-misura" };
+  if (!D["numero-di-divisioni-di-verifica"]) D["numero-di-divisioni-di-verifica"] = { alias: "divisione-di-verifica" };
+  if (!D["fattore-d-influenza"]) D["fattore-d-influenza"] = { alias: "grandezza-d-influenza" };
+  if (!D["variazione-dovuta-a-una-grandezza-d-influenza"]) D["variazione-dovuta-a-una-grandezza-d-influenza"] = { alias: "grandezza-d-influenza" };
+  if (!D["valutazione-di-tipo-a-dell-incertezza"]) D["valutazione-di-tipo-a-dell-incertezza"] = { alias: "incertezza-tipo" };
+  if (!D["fattore-di-copertura"]) D["fattore-di-copertura"] = { alias: "incertezza-estesa" };
+  if (!D["intervallo-di-copertura"]) D["intervallo-di-copertura"] = { alias: "incertezza-di-misura" };
+  if (!D["risultato-di-misura"]) D["risultato-di-misura"] = { alias: "incertezza-di-misura" };
+  if (!D["valore-misurato"]) D["valore-misurato"] = { alias: "ripetibilita-di-misura" };
+  if (!D["bilancio-dell-incertezza"]) D["bilancio-dell-incertezza"] = { alias: "incertezza-tipo-composta" };
+  if (!D["stabilita-di-uno-strumento-di-misura"]) D["stabilita-di-uno-strumento-di-misura"] = { alias: "deriva-strumentale" };
+  if (!D["valore-numerico-di-una-grandezza"]) D["valore-numerico-di-una-grandezza"] = { alias: "valore-di-una-grandezza" };
+  if (!D["unita-di-misura"]) D["unita-di-misura"] = { alias: "valore-di-una-grandezza" };
+  if (!D["strumento-di-misura"]) D["strumento-di-misura"] = { alias: "strumento-per-pesare" };
+  if (!D["errore-intrinseco"]) D["errore-intrinseco"] = { alias: "errore-di-misura" };
+  if (!D["errore-intrinseco-iniziale"]) D["errore-intrinseco-iniziale"] = { alias: "errore-di-misura" };
+  if (!D["errore-di-misura-al-valore-di-riferimento"]) D["errore-di-misura-al-valore-di-riferimento"] = { alias: "errore-di-misura" };
+
+  function segui(tab, id) { var d = tab[id], giri = 0; while (d && d.alias && giri++ < 4) d = tab[d.alias]; return d || null; }
   function prendi(id) {
-    var d = D[id], giri = 0;
-    while (d && d.alias && giri++ < 3) d = D[d.alias];
-    return d || null;
+    var dis = segui(D, id), fo = FORMULE[id] && !FORMULE[id].alias ? FORMULE[id] : segui(FORMULE, id);
+    if (!dis && !fo) return null;
+    return { svg: dis && dis.svg, spiega: (FORMULE[id] && FORMULE[id].spiega) || (D[id] && D[id].spiega) || (fo && fo.spiega) || (dis && dis.spiega) || "", fo: fo };
   }
   var stileMesso = false;
   function stile() {
@@ -290,7 +431,10 @@
     var s = document.createElement("style");
     s.textContent = ".disegno{background:#fff;border:1px solid #d5dee8;border-radius:10px;padding:10px;margin:6px 0}" +
       ".disegno-svg{width:100%;max-width:560px;height:auto;display:block;margin:0 auto}" +
-      ".disegno .formula{font-family:'Cambria Math','STIX Two Math',Cambria,'Times New Roman',serif;font-size:1.15em;text-align:center;margin:10px 0 4px;padding:6px;background:#f4f7fb;border-radius:6px}" +
+      ".disegno .formula{text-align:center;margin:10px 0 6px;padding:10px 6px;background:#f4f7fb;border-radius:6px;overflow-x:auto}" +
+      ".disegno math{font-family:'STIX Two Math','Cambria Math','Latin Modern Math',math;font-size:1.35em}" +
+      ".disegno table.simboli{border-collapse:collapse;margin:4px auto 8px;font-size:.92em}.disegno table.simboli td{padding:2px 8px;border-bottom:1px solid #e3e9f0;vertical-align:top}" +
+      ".disegno td.simb{font-family:'STIX Two Math','Cambria Math','Times New Roman',serif;font-style:italic;white-space:nowrap;text-align:right}" +
       ".disegno .nota{font-size:.85em;color:#55657a;margin-top:6px}" +
       "@media (prefers-reduced-motion: reduce){.disegno-svg *{animation:none!important}}";
     document.head.appendChild(s);
@@ -299,12 +443,17 @@
     var d = s && prendi(s.id);
     if (!d) return "";
     stile();
-    return '<section class="sez"><h3>e) Disegno animato e formula</h3><div class="disegno">' + d.svg +
-      (d.formula ? '<div class="formula">' + d.formula + '</div>' : '') +
-      '<div>' + d.spiega + '</div>' +
-      '<div class="nota">Illustrazione della redazione, con valori di esempio: spiega il concetto, non sostituisce la definizione ufficiale riportata sopra.</div></div></section>';
+    var fo = d.fo, h = '<section class="sez"><h3>e) ' + (d.svg ? 'Disegno animato e formula' : 'Formula') + '</h3><div class="disegno">' + (d.svg || '');
+    if (fo && fo.f) {
+      h += '<div class="formula">' + fo.f + '</div>';
+      if (fo.simboli && fo.simboli.length) h += '<table class="simboli"><tbody>' + fo.simboli.map(function (r) { return '<tr><td class="simb">' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table>';
+      if (fo.fonte) h += '<div class="nota">Riferimento della formula: ' + fo.fonte + '.</div>';
+    }
+    h += '<div>' + d.spiega + '</div>' +
+      '<div class="nota">' + (d.svg ? 'Illustrazione della redazione, con valori di esempio' : 'Formula della redazione') + ': spiega il concetto, non sostituisce la definizione ufficiale riportata sopra.</div></div></section>';
+    return h;
   };
-  window.disegniDisponibili = function () { return Object.keys(D); };
+  window.disegniDisponibili = function () { var k = {}; Object.keys(D).concat(Object.keys(FORMULE)).forEach(function (x) { k[x] = 1; }); return Object.keys(k); };
   /* con "meno movimento" si fermano anche le animazioni SVG native */
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     document.addEventListener("DOMContentLoaded", function () {
