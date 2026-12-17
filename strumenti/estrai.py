@@ -617,10 +617,12 @@ _VOCE_PARENTESI_TRATTINO = re.compile(r"(?m)^\s*\d{1,3}[a-z]?\)\s*([^–—\n]{2
 _VOCE_ROMANO_DUE_PUNTI = re.compile(r"(?m)^\s*[IVXL]{1,7}\.\s*([^:\n]{2,100}?)\s*:\s")
 # Stile croato «1. Zakonsko mjeriteljstvo je dio mjeriteljstva …» (Zakon o mjeriteljstvu, čl. 3): numero, termine, poi "je"/"su"
 _VOCE_ELENCO_JE = re.compile(r"(?m)^\s*\d{1,3}\.\s+([A-ZČĆŠŽĐ][^\n:]{2,80}?)\s+(?=(?:je|su)\b)")
+# Stile colombiano «1. Acreditación. Atestación de tercera parte …» (Decreto 1595 de 2015, art. 2.2.1.7.2.1): numero, termine, punto
+_VOCE_NUMERO_TERMINE_PUNTO = re.compile(r"(?m)^\s*\d{1,3}\.\s+([A-ZÁÉÍÓÚÑ][^\n.]{1,150}?(?:\([^)\n]{1,40}\))?)\.\s+(?=[A-ZÁÉÍÓÚÑ«“\"])")
 _STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA, "trattino": _VOCE_TRATTINO,
                        "titolo_senza_numero": _VOCE_TITOLO_SENZA_NUMERO, "tabella": _VOCE_TABELLA,
                        "parentesi_trattino": _VOCE_PARENTESI_TRATTINO, "romano_due_punti": _VOCE_ROMANO_DUE_PUNTI,
-                       "elenco_je": _VOCE_ELENCO_JE}
+                       "elenco_je": _VOCE_ELENCO_JE, "numero_termine_punto": _VOCE_NUMERO_TERMINE_PUNTO}
 _NOTA_O_RIMANDO = re.compile(r"(?m)^\s*(?:NOTE|Note|NOTA|EXAMPLE|Example|Examples|ESEMPIO|Esempio|adapted from|\[OIML|\[JCGM|\[ISO|\[IEC)\b")
 # Un "termine" che comincia con una preposizione o una congiunzione è un pezzo di frase, non un termine definito
 _TERMINE_PREPOSIZIONE = re.compile(r"^(?:per|con|senza|nel|nella|nei|nelle|dal|dalla|dai|dalle|se|quando|for|with|without|when|if|pour|avec|sans|für|mit|ohne|wenn|bei)\b", re.I)

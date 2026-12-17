@@ -56,4 +56,16 @@ Pojedini pojmovi u smislu ovoga Zakona imaju sljedeće značenje:
 def test_stili_nuovi_non_entrano_nel_tentativo_automatico():
     # senza "stile" dichiarato dalla fonte gli stili nuovi non si provano (non devono cambiare le fonti già registrate)
     from estrai import _STILI
-    assert not {"parentesi_trattino", "romano_due_punti", "elenco_je"} & set(_STILI)
+    assert not {"parentesi_trattino", "romano_due_punti", "elenco_je", "numero_termine_punto"} & set(_STILI)
+
+
+def test_colombiano_numero_termine_punto():
+    testo = """ARTÍCULO 2.2.1.7.2.1. Definiciones. Sin perjuicio de lo establecido en las decisiones andinas y las leyes, para los efectos del presente capítulo se utilizarán las siguientes definiciones:
+1. Aceptación de los resultados de evaluación de la conformidad. Utilización de un resultado de evaluación de la conformidad proporcionado por otra persona o por otro organismo.
+2. Acreditación. Atestación de tercera parte relativa a un organismo de evaluación de la conformidad.
+6. Acuerdo de Reconocimiento Mutuo (ARM). Acuerdo entre dos o más Estados.
+ARTÍCULO 2.2.1.7.3.1. Normalización.
+"""
+    t = ritaglia(testo, {"da": r"(?i)Definiciones\.\s+Sin perjuicio de lo establecido en las decisiones", "a": r"(?i)art[íi]culo\s+2\.2\.1\.7\.3\.1"})
+    assert _termini(t, {"stile": "numero_termine_punto", "sezione_intera": True}) == [
+        "Aceptación de los resultados de evaluación de la conformidad", "Acreditación", "Acuerdo de Reconocimiento Mutuo (ARM)"]
