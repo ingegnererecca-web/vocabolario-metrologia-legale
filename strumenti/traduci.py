@@ -110,7 +110,7 @@ _DUBBI_FONTE = [
     (re.compile(r"calibration (parameter|adjustment)|calibration parameters?\s*\(e\.\s?g\.[^)]*adjust", re.I),
      "la fonte chiama 'calibration' (taratura) un parametro che serve a regolare lo strumento: per il VIM sarebbe 'adjustment' (regolazione)"),
     (re.compile(r"\bgaug(ing|ed)\b", re.I),
-     "'gauging' (serbatoi): assegnare i volumi alle tacche dell'asta; parola diversa da 'calibration', traduzione italiana da confermare"),
+     "'gauging' (serbatoi): assegnare i volumi alle tacche dell'asta; parola diversa da 'calibration': resa in modo descrittivo con il termine originale accanto"),
     (re.compile(r"verification.{0,120}adjust", re.I | re.S),
      "la fonte fa rientrare la regolazione ('adjusting') nella verificazione: senso diverso dal VIM"),
     (re.compile(r"self-calibrat|auto-?calibrat", re.I),
