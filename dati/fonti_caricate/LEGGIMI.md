@@ -17,3 +17,6 @@ Le 12 definizioni della sezione 2 coincidono parola per parola con quelle lette 
 
 ## Francia (17/12/2026)
 - `fr-decret-2001-387.html` e `fr-arrete-2001-12-31.html`: testo consolidato di Légifrance (JORFTEXT000000579193 e JORFTEXT000000776201, versione in vigore al 17/12/2026), copiato dal navigatore perché Légifrance rifiuta i programmi e i PDF del Ministero non esistono più. Il file contiene il testo della pagina dentro `<pre>`, con l'indirizzo di origine nel `<meta name="source">`.
+
+## Germania (18/12/2026)
+- `de-messeg.pdf` e `de-messev.pdf`: i PDF ufficiali di www.gesetze-im-internet.de (MessEG.pdf e MessEV.pdf) già scaricati e archiviati dal programma il 17/12/2026 (release archivio). Il sito a volte non risponde dai server di GitHub (timeout nel giro delle 22:07 UTC): con la copia qui dentro la lettura non dipende più dalla rete.
