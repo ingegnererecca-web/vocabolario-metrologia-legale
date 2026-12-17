@@ -1056,6 +1056,12 @@
     orologio: '<circle cx="9" cy="8" r="6.5" fill="#fff" stroke="#1f3a5f"/><line x1="9" y1="8" x2="12" y2="5" stroke="#c0392b" stroke-width="1.5"/>',
     barre: '<rect x="1" y="3" width="9" height="5" fill="#0b6bcb" fill-opacity=".35"/><rect x="8" y="9" width="9" height="5" fill="#1b8a4b" fill-opacity=".35"/>',
     puntorosso: '<circle cx="9" cy="8" r="4" fill="#c0392b"/>',
+    bicchiere: '<path d="M3 2 L15 2 L13 15 L5 15 Z" fill="#dbe9f7" stroke="#1f3a5f"/><circle cx="7" cy="9" r="1.6" fill="#e0a100"/><circle cx="11" cy="11" r="1.6" fill="#0b6bcb"/><circle cx="10" cy="6.5" r="1.6" fill="#0b6bcb"/>',
+    assey: '<line x1="4" y1="15" x2="4" y2="3" stroke="#1f3a5f" stroke-width="1.6"/><path d="M4 0.5 L1 5 L7 5 Z" fill="#1f3a5f"/>',
+    assex: '<line x1="1" y1="12" x2="14" y2="12" stroke="#1f3a5f" stroke-width="1.6"/><path d="M17.5 12 L13 9 L13 15 Z" fill="#1f3a5f"/>',
+    puntoscuro: '<circle cx="9" cy="8" r="5" fill="#1f3a5f"/>',
+    barraverde: '<rect x="1" y="4" width="16" height="8" fill="#9fd3b5" stroke="#1f3a5f" stroke-width=".8"/>',
+    bandarossa: '<rect x="1" y="4" width="16" height="8" fill="#c0392b" fill-opacity=".3"/>',
     verde: '<circle cx="9" cy="8" r="5" fill="#1b8a4b"/>',
     fascia: '<rect x="1" y="3" width="16" height="10" fill="#1b8a4b" fill-opacity=".18"/><line x1="1" y1="3" x2="17" y2="3" stroke="#1b8a4b" stroke-width="1.6"/><line x1="1" y1="13" x2="17" y2="13" stroke="#1b8a4b" stroke-width="1.6"/>',
     erroreblu: '<rect x="1" y="3" width="16" height="10" rx="2" fill="#fff" stroke="#0b6bcb"/><text x="9" y="11.5" font-size="8.5" font-weight="bold" font-family="Arial" text-anchor="middle" fill="#0b6bcb">E</text>',
@@ -1077,6 +1083,14 @@
     "compatibilita-metrologica": { "loro incertezze tipo (risultati indipendenti)": "barre" },
     "grandezza-d-influenza": { "temperatura": "termometro" }, "fattore-d-influenza": { "temperatura": "termometro" },
     "equazione-tra-grandezze": { "lunghezza percorsa": "frecciaverde", "tempo": "orologio" },
+    "alcol": { "volume di alcol puro e volume totale della miscela": "bicchiere", "massa di alcol puro e massa totale": "bicchiere" }, "percento-del-volume-vol": { "volume di alcol puro e volume totale della miscela": "bicchiere", "massa di alcol puro e massa totale": "bicchiere" }, "percento-della-massa-mass": { "volume di alcol puro e volume totale della miscela": "bicchiere", "massa di alcol puro e massa totale": "bicchiere" }, "quantita-di-alcol": { "volume di alcol puro e volume totale della miscela": "bicchiere", "massa di alcol puro e massa totale": "bicchiere" }, "tenore-alcolico": { "volume di alcol puro e volume totale della miscela": "bicchiere", "massa di alcol puro e massa totale": "bicchiere" },
+    "rischio": { "livello di rischio": "puntoscuro", "probabilità che il danno si verifichi": "assey", "gravità del danno": "assex" },
+    "intervallo-di-misura": { "valore più piccolo misurabile entro gli errori ammessi": "barraverde", "valore più grande misurabile entro gli errori ammessi": "barraverde" },
+    "intervallo-di-indicazione": { "indicazione minima e massima possibili": "barraverde" }, "intervallo-nominale-di-indicazione": { "indicazione minima e massima possibili": "barraverde" },
+    "incertezza-tipo-relativa": { "valore misurato, diverso da zero": "tratteggio" },
+    "errore-di-durabilita": { "errore di durabilità": "lineablu", "errore intrinseco dopo il periodo di uso o di prova": "lineablu", "errore intrinseco iniziale": "lineablu" },
+    "errore-di-durabilita-significativo": { "errore di durabilità": "lineablu", "valore limite fissato dalla norma": "fascia" },
+    "banda-morta": { "intervallo in cui l'indicazione non si muove quando la grandezza cambia verso": "bandarossa" },
     "incertezza-tipo": { "scarto tipo sperimentale delle letture": "frecciablu", "singola lettura": "curva" },
     "incertezza-estesa": { "incertezza estesa": "bandaU" }, "fattore-di-copertura": { "incertezza estesa": "bandaU" },
     "intervallo-di-copertura": { "valore misurato": "tratteggio" }, "incertezza-di-misura": { "valore misurato": "tratteggio" }
@@ -1114,7 +1128,7 @@
     h += (d.svg || '');
     if (fo && fo.f) {
       h += '<div class="formula">' + fo.f + '</div>';
-      if (fo.simboli && fo.simboli.length) h += '<table class="simboli"><tbody>' + fo.simboli.map(function (r) { var ido = MKO_ID[s.id] || MKO_ID[d.collegato] || {}, k = r.length > 2 ? r[2] : (r[1] in ido ? ido[r[1]] : (r[1] in MKO ? MKO[r[1]] : pallino(r[1], d.svg || '', !!idB))); return '<tr><td class="mkc">' + icona(k) + '</td><td class="simb">' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table>';
+      if (fo.simboli && fo.simboli.length) h += '<table class="simboli"><tbody>' + fo.simboli.map(function (r) { var ido = MKO_ID[s.id] || MKO_ID[d.collegato] || MKO_ID[Object.keys(MKO_ID).filter(function (q) { return FORMULE[q] === fo; })[0]] || {}, k = r.length > 2 ? r[2] : (r[1] in ido ? ido[r[1]] : (r[1] in MKO ? MKO[r[1]] : pallino(r[1], d.svg || '', !!idB))); return '<tr><td class="mkc">' + icona(k) + '</td><td class="simb">' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table>';
       if (fo.fonte) h += '<div class="nota">Riferimento della formula: ' + fo.fonte + '.</div>';
     }
     if (d.collegato) h += '<div class="nota">Illustrazione del termine italiano con lo stesso significato: <a href="#termine/' + d.collegato + '">' + d.collegato.replace(/-/g, ' ') + '</a>.</div>';
