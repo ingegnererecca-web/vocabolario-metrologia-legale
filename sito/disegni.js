@@ -114,13 +114,13 @@
   D["incertezza-di-misura"] = {
     svg: svg(gauss(180, 160, 260, 110) +
       '<rect x="130" y="50" width="100" height="110" fill="' + C.acc + '" opacity="0.15"><animate attributeName="width" values="0;100;100" dur="4s" repeatCount="indefinite"/><animate attributeName="x" values="180;130;130" dur="4s" repeatCount="indefinite"/></rect>' +
-      '<line x1="180" y1="50" x2="180" y2="160" stroke="' + C.linea + '" stroke-dasharray="4 3"/>' + t(180, 178, "x = 1,002 kg", { a: "middle", f: 12, b: true }) +
-      t(130, 192, "x − U", { a: "middle", f: 11 }) + t(230, 192, "x + U", { a: "middle", f: 11 }) + t(180, 38, "intervallo in cui si trova, con alta probabilità, il valore", { a: "middle", f: 11 }), "Incertezza: fascia attorno al valore misurato"),
+      '<line x1="180" y1="50" x2="180" y2="160" stroke="' + C.linea + '" stroke-dasharray="4 3"/>' + t(180, 178, "y = 1,002 kg", { a: "middle", f: 12, b: true }) +
+      t(130, 192, "y − U", { a: "middle", f: 11 }) + t(230, 192, "y + U", { a: "middle", f: 11 }) + t(180, 38, "intervallo in cui si trova, con alta probabilità, il valore", { a: "middle", f: 11 }), "Incertezza: fascia attorno al valore misurato"),
     formula: "<i>m</i> = (1,002 ± 0,001) kg &nbsp;→&nbsp; <i>x</i> − <i>U</i> ≤ valore ≤ <i>x</i> + <i>U</i>",
     spiega: "Nessuna misura è perfetta: l'incertezza dice quanto ci si può fidare del numero letto. Una misura senza incertezza non permette di decidere se uno strumento o un prodotto è a norma."
   };
   D["incertezza-tipo"] = {
-    svg: svg(gauss(180, 160, 260, 110) + '<line x1="139" y1="160" x2="139" y2="93" stroke="' + C.acc + '" stroke-width="2"/><line x1="221" y1="160" x2="221" y2="93" stroke="' + C.acc + '" stroke-width="2"/>' +
+    svg: svg(gauss(180, 160, 260, 110) + '<line x1="180" y1="104" x2="180" y2="160" stroke="' + C.linea + '" stroke-dasharray="4 3"/>' + t(186, 152, "x̄", { f: 12, b: true }) + '<line x1="139" y1="160" x2="139" y2="93" stroke="' + C.acc + '" stroke-width="2"/><line x1="221" y1="160" x2="221" y2="93" stroke="' + C.acc + '" stroke-width="2"/>' +
       freccia(180, 100, 221, 100, C.acc) + freccia(180, 100, 139, 100, C.acc) + t(180, 92, "± u", { a: "middle", f: 13, b: true, c: C.acc }) +
       sequenza(180, 40, ["letture: 1,001 · 1,003 · 1,002 · 1,002 · 1,001 kg", "media x̄ = 1,0018 kg", "scarto tipo s = 0,0008 kg", "u = s / √n = 0,0004 kg"], 8, { a: "middle", f: 12 }), "Incertezza tipo come scarto tipo"),
     formula: "<i>s</i> = √[ Σ(<i>x</i><sub>i</sub> − <i>x̄</i>)² / (<i>n</i> − 1) ] &nbsp;&nbsp; <i>u</i>(<i>x̄</i>) = <i>s</i> / √<i>n</i>",
@@ -261,7 +261,8 @@
     svg: svg('<g><animateTransform attributeName="transform" type="translate" values="0,-70;0,0;0,0;0,-70" keyTimes="0;0.2;0.85;1" dur="6s" repeatCount="indefinite"/>' +
       '<rect x="150" y="62" width="60" height="50" rx="3" fill="#e9c98f" stroke="' + C.linea + '"/>' + t(180, 84, "500 g", { a: "middle", f: 12, b: true }) + t(180, 100, "℮", { a: "middle", f: 14, b: true }) + '</g>' +
       bilancia(180, 112, disp(180, 157, ["0,0 g", "0,0 g", "498,7 g", "498,7 g", "498,7 g"], 6)) +
-      t(20, 28, "quantità nominale scritta  ↔  quantità effettiva pesata", { f: 11 }), "Preimballaggio controllato con una bilancia"),
+      t(20, 28, "quantità nominale scritta  ↔  quantità effettiva pesata", { f: 11 }) +
+      t(272, 150, "E", { f: 13, b: true, c: C.no }) + t(281, 154, "ind", { f: 8, b: true, c: C.no }) + t(298, 150, "= −1,3 g", { f: 13, b: true, c: C.no }), "Preimballaggio controllato con una bilancia"),
     formula: "scarto = <i>Q</i><sub>effettiva</sub> − <i>Q</i><sub>nominale</sub>",
     spiega: "È un prodotto confezionato senza il cliente presente, con la quantità scritta sull'etichetta. I controlli pesano le confezioni per verificare che, in media e una per una, il contenuto non sia inferiore a quanto dichiarato oltre i limiti di legge."
   };
@@ -1087,13 +1088,14 @@
     "rischio": { "livello di rischio": "puntoscuro", "probabilità che il danno si verifichi": "assey", "gravità del danno": "assex" },
     "intervallo-di-misura": { "valore più piccolo misurabile entro gli errori ammessi": "barraverde", "valore più grande misurabile entro gli errori ammessi": "barraverde" },
     "intervallo-di-indicazione": { "indicazione minima e massima possibili": "barraverde" }, "intervallo-nominale-di-indicazione": { "indicazione minima e massima possibili": "barraverde" },
-    "incertezza-tipo-relativa": { "valore misurato, diverso da zero": "tratteggio" },
     "errore-di-durabilita": { "errore di durabilità": "lineablu", "errore intrinseco dopo il periodo di uso o di prova": "lineablu", "errore intrinseco iniziale": "lineablu" },
     "errore-di-durabilita-significativo": { "errore di durabilità": "lineablu", "valore limite fissato dalla norma": "fascia" },
     "banda-morta": { "intervallo in cui l'indicazione non si muove quando la grandezza cambia verso": "bandarossa" },
-    "incertezza-tipo": { "scarto tipo sperimentale delle letture": "frecciablu", "singola lettura": "curva" },
+    "incertezza-tipo": { "scarto tipo sperimentale delle letture": "frecciablu", "singola lettura": "curva", "media": "tratteggio" },
     "incertezza-estesa": { "incertezza estesa": "bandaU" }, "fattore-di-copertura": { "incertezza estesa": "bandaU" },
-    "intervallo-di-copertura": { "valore misurato": "tratteggio" }, "incertezza-di-misura": { "valore misurato": "tratteggio" }
+    "intervallo-di-copertura": { "valore misurato": "tratteggio", "incertezza estesa": "bandau" }, "incertezza-di-misura": { "valore misurato": "tratteggio", "incertezza estesa": "bandau" },
+    "risultato-di-misura": { "valore misurato attribuito": "tratteggio", "incertezza estesa": "bandau" },
+    "probabilita-di-copertura": { "intervallo di copertura": "bandau" }, "incertezza-obiettivo": { "incertezza ottenuta": "bandau" }
   };
   function icona(k) { return MK[k] ? '<svg ' + NS + ' viewBox="0 0 18 16" width="18" height="16" class="mk" aria-hidden="true">' + MK[k] + '</svg>' : ''; }
   /* sceglie il pallino dal significato del simbolo e solo se quell'elemento c'è davvero nel disegno */
