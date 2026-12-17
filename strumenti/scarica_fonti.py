@@ -45,11 +45,16 @@ def _togli_righe_di_servizio(testo: str, schemi: list[str]) -> str:
 _CAMPI_LETTURA = ("colonne", "lingue_colonne", "tolleranza_spazi", "scarta_testo_ruotato", "legature", "righe_di_servizio", "formato")
 
 
+_VERSIONE_LETTURA = 2  # 2: scarto dei caratteri inclinati (filigrana diagonale della Gazzetta 2007)
+
+
 def impronta_lettura(fonte: dict) -> str:
     """Riassunto dei campi della fonte che cambiano il testo ricavato dal documento (non la definizione estratta)."""
     import hashlib
     import json as _json
     base = {k: fonte.get(k) for k in _CAMPI_LETTURA if fonte.get(k) is not None}
+    # versione del lettore: si alza quando cambia il modo di leggere i PDF, così la cache si rinnova
+    base["versione_lettura"] = _VERSIONE_LETTURA
     return hashlib.sha256(_json.dumps(base, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
 
 
@@ -84,6 +89,14 @@ def _righe_per_linea_di_base(parole):
     return [sorted(r, key=lambda w: w["x0"]) for r in righe]
 
 
+def _carattere_dritto(c) -> bool:
+    """Vero se il carattere non è ruotato né inclinato (matrice senza termini di rotazione)."""
+    m = c.get("matrix")
+    if not m or len(m) < 4:
+        return bool(c.get("upright", True))
+    return abs(m[1]) < 0.01 and abs(m[2]) < 0.01 and bool(c.get("upright", True))
+
+
 def _testo_due_colonne_stessa_lingua(pagina, tolleranza_spazi: float = 3, scarta_ruotato: bool = False) -> str:
     """Pagina a due colonne nella stessa lingua (Gazzetta Ufficiale).
 
@@ -96,11 +109,13 @@ def _testo_due_colonne_stessa_lingua(pagina, tolleranza_spazi: float = 3, scarta
     """
     # tolleranza_spazi: sotto questa distanza (punti) due lettere stanno nella stessa parola;
     # le Gazzette più vecchie (2007) hanno spazi stretti e con il valore normale (3) le parole si incollano
-    parole = pagina.extract_words(keep_blank_chars=False, use_text_flow=False, x_tolerance=tolleranza_spazi) or []
     if scarta_ruotato:
-        # le Gazzette del 2007 hanno la scritta verticale "GAZZETTA UFFICIALE" nel margine:
-        # le sue lettere, ruotate, finirebbero in mezzo alle righe ("T Definizioni", "1. Z Ai fini")
-        parole = [w for w in parole if w.get("upright", True)]
+        # le Gazzette del 2007 hanno la scritta diagonale "GAZZETTA UFFICIALE" stampata di traverso
+        # sulla pagina: le sue lettere grandi, inclinate, finirebbero in mezzo alle righe
+        # ("T Definizioni", "1. Z Ai fini", "dCella"). pdfplumber le considera "dritte" perché
+        # l'inclinazione non è di 90 gradi: si guardano i termini di rotazione della matrice.
+        pagina = pagina.filter(lambda o: o.get("object_type") != "char" or _carattere_dritto(o))
+    parole = pagina.extract_words(keep_blank_chars=False, use_text_flow=False, x_tolerance=tolleranza_spazi) or []
     if not parole:
         return ""
     meta = _divisione_colonne(pagina)
