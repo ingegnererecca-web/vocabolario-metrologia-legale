@@ -30,17 +30,17 @@
   }
   /* bilancia elettronica: piatto, corpo, display */
   function bilancia(x, y, displayHtml) {
-    return '<g>' +
+    return '<g><g class="sb" data-xy="' + x + ',' + y + '">' +
       '<rect x="' + (x - 70) + '" y="' + (y + 18) + '" width="140" height="44" rx="6" fill="#dfe6ee" stroke="' + C.linea + '"/>' +
       '<rect x="' + (x - 80) + '" y="' + (y + 8) + '" width="160" height="10" rx="3" fill="#c9d3de" stroke="' + C.linea + '"/>' +
-      '<rect x="' + (x - 46) + '" y="' + (y + 28) + '" width="92" height="24" rx="3" fill="#102030"/>' +
+      '<rect x="' + (x - 46) + '" y="' + (y + 28) + '" width="92" height="24" rx="3" fill="#102030"/></g>' +
       (displayHtml || '') + '</g>';
   }
   function peso(x, y, etichetta, cade) {
     var g = '<g>' + (cade ? '<animateTransform attributeName="transform" type="translate" values="0,-70;0,0;0,0;0,-70" keyTimes="0;0.2;0.85;1" dur="6s" repeatCount="indefinite"/>' : '') +
-      '<path d="M' + (x - 22) + ' ' + y + ' L' + (x + 22) + ' ' + y + ' L' + (x + 16) + ' ' + (y - 30) + ' L' + (x - 16) + ' ' + (y - 30) + ' Z" fill="#8a96a3" stroke="' + C.linea + '"/>' +
+      '<g class="sp" data-xy="' + x + ',' + y + '" data-l="' + etichetta + '"><path d="M' + (x - 22) + ' ' + y + ' L' + (x + 22) + ' ' + y + ' L' + (x + 16) + ' ' + (y - 30) + ' L' + (x - 16) + ' ' + (y - 30) + ' Z" fill="#8a96a3" stroke="' + C.linea + '"/>' +
       '<rect x="' + (x - 6) + '" y="' + (y - 38) + '" width="12" height="8" rx="2" fill="#8a96a3" stroke="' + C.linea + '"/>' +
-      t(x, y - 10, etichetta, { a: "middle", f: 10, c: "#fff", b: true }) + '</g>';
+      t(x, y - 10, etichetta, { a: "middle", f: 10, c: "#fff", b: true }) + '</g></g>';
     return g;
   }
   function bersaglio(cx, cy, colpi, colore, centro) {
@@ -127,7 +127,7 @@
     spiega: "L'incertezza tipo è l'incertezza espressa come scarto tipo: dice di quanto, in media, le misure si allontanano dal loro valore medio. La formula è quella della valutazione \"di tipo A\" della guida JCGM 100:2008 (GUM), §4.2."
   };
   D["incertezza-tipo-composta"] = {
-    svg: svg(t(30, 50, "u(massa letta)", { f: 12 }) + t(30, 90, "u(taratura)", { f: 12 }) + t(30, 130, "u(temperatura)", { f: 12 }) +
+    svg: svg(t(30, 50, "u(indicazione)", { f: 12 }) + t(30, 90, "u(taratura)", { f: 12 }) + t(30, 130, "u(temperatura)", { f: 12 }) +
       freccia(130, 46, 220, 90, C.acc) + freccia(130, 86, 220, 92, C.acc) + freccia(130, 126, 220, 96, C.acc) +
       '<circle cx="245" cy="93" r="24" fill="' + C.acc + '" opacity="0.2"><animate attributeName="r" values="14;26;14" dur="3s" repeatCount="indefinite"/></circle>' +
       t(245, 98, "u<tspan baseline-shift=\"sub\" font-size=\"9\">c</tspan>", { a: "middle", f: 15, b: true }) +
@@ -1159,6 +1159,130 @@
     }
     return '';
   }
+  /* ===== Esempio adatto allo strumento scelto =====
+   * I disegni generali usano una bilancia. Se nel filtro è scelto un contatore (o un distributore di carburante),
+   * la bilancia diventa quello strumento e il peso diventa il campione di misura collegato in serie:
+   * nella taratura e nella verificazione di un contatore la stessa energia (o lo stesso volume) passa
+   * prima nel campione di misura e poi nel contatore, e si confrontano le due indicazioni. */
+  var PROFILI = {
+    "Contatori di energia elettrica": { nome: "contatore", nomeLungo: "contatore di energia elettrica attiva", u: "kWh", us: "Wh", nomeUs: "wattora",
+      stessa: "la stessa energia", flusso: "passa l'energia", vuoto: "nessuna energia in transito", grandezza: "l'energia attiva E",
+      questo: "in QUESTO punto, nel periodo scelto", sim: "E", collega: "nello stesso circuito (in serie)", led: true,
+      sente: ["il contatore sente tensione u e corrente i", "e ne somma il prodotto nel tempo"], legge: "E = ∫ u · i dt",
+      sensore: ["sensore di corrente: la corrente i del filo", "crea un segnale proporzionale"], sensoreSpiega: "Il sensore è l'elemento che entra in contatto con la grandezza da misurare: nel contatore di energia elettrica sono i sensori di corrente e di tensione, che trasformano corrente e tensione in segnali misurabili.",
+      catena: ["SI: definizione di ampere, volt, secondo", "campione nazionale (INRiM)", "laboratorio accreditato", "campione di misura del verificatore", "contatore dell'utente"] },
+    "Contatori di calore": { nome: "contatore", nomeLungo: "contatore di energia termica", u: "kWh", us: "Wh", nomeUs: "wattora",
+      stessa: "la stessa energia termica", flusso: "passa il liquido caldo", vuoto: "nessun flusso di liquido", grandezza: "l'energia termica Q",
+      questo: "in QUESTO punto, nel periodo scelto", sim: "Q", collega: "sulla stessa tubazione (in serie)",
+      sente: ["il contatore misura il volume di liquido", "e la differenza di temperatura"], legge: "Q = ∫ k · Δθ dV",
+      sensore: ["sensori: due sonde di temperatura", "e un sensore di flusso"], sensoreSpiega: "Il sensore è l'elemento che entra in contatto con la grandezza da misurare: nel contatore di calore sono le due sonde di temperatura (mandata e ritorno) e il sensore di flusso.",
+      catena: ["SI: definizione di kelvin, metro, secondo", "campione nazionale (INRiM)", "laboratorio accreditato", "campione di misura del verificatore", "contatore dell'utente"] },
+    "Contatori del gas e sistemi per gas combustibile": { nome: "contatore", nomeLungo: "contatore del gas", u: "m³", us: "dm³", nomeUs: "decimetri cubi",
+      stessa: "lo stesso volume", flusso: "passa il gas", vuoto: "nessun flusso di gas", grandezza: "il volume di gas V",
+      questo: "in QUESTO punto, nel periodo scelto", sim: "V", collega: "sulla stessa tubazione (in serie)",
+      sente: ["il gas riempie e svuota camere", "di volume noto: il contatore le conta"], legge: "V = n · V₀",
+      sensore: ["sensore: le camere di misura", "(o il sensore di flusso) a contatto col gas"], sensoreSpiega: "Il sensore è l'elemento che entra in contatto con la grandezza da misurare: nel contatore del gas sono le camere di misura (o il sensore di flusso) attraversate dal gas.",
+      catena: ["SI: definizione del metro", "campione nazionale (INRiM)", "laboratorio accreditato", "campione di misura del verificatore", "contatore dell'utente"] },
+    "Contatori dell'acqua": { nome: "contatore", nomeLungo: "contatore dell'acqua", u: "m³", us: "dm³", nomeUs: "decimetri cubi",
+      stessa: "lo stesso volume", flusso: "passa l'acqua", vuoto: "nessun flusso d'acqua", grandezza: "il volume d'acqua V",
+      questo: "in QUESTO punto, nel periodo scelto", sim: "V", collega: "sulla stessa tubazione (in serie)",
+      sente: ["l'acqua fa girare una turbina", "(o attraversa un sensore di flusso)"], legge: "V = n · V₀",
+      sensore: ["sensore: la turbina (o il sensore", "di flusso) a contatto con l'acqua"], sensoreSpiega: "Il sensore è l'elemento che entra in contatto con la grandezza da misurare: nel contatore dell'acqua è la turbina (o il sensore di flusso) attraversata dall'acqua.",
+      catena: ["SI: definizione del metro", "campione nazionale (INRiM)", "laboratorio accreditato", "campione di misura del verificatore", "contatore dell'utente"] },
+    "Carburanti e liquidi: distributori, serbatoi, cisterne": { nome: "distributore", nomeLungo: "distributore di carburante", u: "L", us: "mL", nomeUs: "millilitri",
+      stessa: "lo stesso volume", flusso: "passa il carburante", vuoto: "nessun flusso di carburante", grandezza: "il volume di carburante V",
+      questo: "erogato QUI, in questo rifornimento", sim: "V", collega: "nello stesso recipiente tarato",
+      sente: ["il carburante muove i pistoni", "del misuratore: il distributore li conta"], legge: "V = n · V₀",
+      sensore: ["sensore: il misuratore a pistoni", "attraversato dal carburante"], sensoreSpiega: "Il sensore è l'elemento che entra in contatto con la grandezza da misurare: nel distributore è il misuratore attraversato dal carburante.",
+      catena: ["SI: definizione del metro", "campione nazionale (INRiM)", "laboratorio accreditato", "recipiente tarato del verificatore", "distributore della stazione"] }
+  };
+  var SOLO_PESATA = { "sistema-internazionale-di-unita": 1, "misura-materializzata": 1, "strumento-per-pesare": 1, "divisione-di-verifica": 1, "numero-di-divisioni-di-verifica": 1, "preimballaggio": 1 };
+  var BILANCIA_OK = { "Bilance e strumenti per pesare": 1, "Pesi e masse campione": 1, "Preimballaggi e prodotti confezionati": 1, "Fonti generali (tutti gli strumenti)": 1 };
+  function strumentoProfilo(P, x, y) {
+    var h = '<rect x="' + (x - 64) + '" y="' + (y - 4) + '" width="128" height="68" rx="8" fill="#e8edf2" stroke="' + C.linea + '"/>' +
+      t(x - 56, y + 12, P.nome, { f: 9, b: true }) + t(x + 56, y + 23, P.u, { a: "end", f: 9, b: true }) +
+      '<rect x="' + (x - 46) + '" y="' + (y + 28) + '" width="92" height="24" rx="3" fill="#102030"/>' +
+      '<rect x="' + (x - 34) + '" y="' + (y + 64) + '" width="10" height="7" fill="#9aa3ad" stroke="' + C.linea + '"/><rect x="' + (x + 24) + '" y="' + (y + 64) + '" width="10" height="7" fill="#9aa3ad" stroke="' + C.linea + '"/>';
+    if (P.led) h += '<circle cx="' + (x + 52) + '" cy="' + (y + 8) + '" r="3.5" fill="#c0392b"><animate attributeName="opacity" values="1;0.15;1" dur="0.8s" repeatCount="indefinite"/></circle>';
+    return h;
+  }
+  function campioneProfilo(P, x, y, l) {
+    var ign = !/\d/.test(l), w = 96;
+    return '<rect x="' + (x - w / 2) + '" y="' + (y - 42) + '" width="' + w + '" height="26" rx="5" fill="' + (ign ? "#fff" : "#6b7a8a") + '" stroke="' + C.linea + '"/>' +
+      t(x, y - 25, ign ? "misurando" : "campione di misura", { a: "middle", f: 9.5, b: true, c: ign ? C.linea : "#fff" }) +
+      '<line x1="' + x + '" y1="' + (y - 16) + '" x2="' + x + '" y2="' + (y - 4) + '" stroke="' + C.acc + '" stroke-width="3"/>' +
+      '<circle cx="' + x + '" cy="' + (y - 16) + '" r="2.5" fill="' + C.acc + '"><animate attributeName="cy" values="' + (y - 16) + ';' + (y - 5) + '" dur="0.9s" repeatCount="indefinite"/></circle>';
+  }
+  function testiProfilo(P) {
+    return [
+      [/Si pesa un campione di misura di valore noto/g, "Campione di misura e " + P.nome + ": " + P.stessa],
+      [/si appoggia l'oggetto → si confronta → si legge/g, P.flusso + " → si confronta → si legge"],
+      [/con lo stesso peso/g, "con " + P.stessa], [/stesso peso, /g, P.stessa + ", "],
+      [/piatto vuoto/g, P.vuoto], [/senza nulla sopra/g, "senza " + P.vuoto.replace(/^nessuna? /, "")], [/tasto di zero/g, "azzeramento"], [/Con il piatto vuoto la bilancia/g, "Con " + P.vuoto + " il " + P.nome],
+      [/la bilancia, tarata con/g, "il " + P.nome + ", tarato con"], [/la bilancia può mostrare i grammi/g, "il " + P.nome + " può mostrare i " + P.nomeUs],
+      [/stessa bilancia/g, "stesso " + P.nome], [/della bilancia/g, "del " + P.nome], [/alla bilancia/g, "al " + P.nome], [/sulla bilancia/g, "sul " + P.nome],
+      [/[Ll]a bilancia/g, function (m) { return (m[0] === "L" ? "Il " : "il ") + P.nome; }], [/[Uu]na bilancia/g, function (m) { return (m[0] === "U" ? "Un " : "un ") + P.nome; }],
+      [/bilancia/g, P.nome], [/pesate/g, "misurazioni"], [/pesata/g, "misurazione"], [/grammi/g, P.nomeUs],
+      [/(\d) kg\b/g, "$1 " + P.u], [/(\d) g\b/g, "$1 " + P.us], [/\bkg\b/g, P.u], [/peso campione/g, "campione di misura"], [/la massa di un peso/g, P.grandezza]
+    ];
+  }
+  function sostituisciTesti(html, lista) {
+    return html.replace(/(>|aria-label=")([^<>"]*)/g, function (m, a, testo) {
+      lista.forEach(function (r) { testo = testo.replace(r[0], r[1]); });
+      return a + testo;
+    });
+  }
+  /* disegni con testi propri dello strumento: si riscrivono interi */
+  function svgProfilo(id, P) {
+    if (id === "procedura-di-misura") return svg(["1. controllare le condizioni di riferimento", "2. collegare campione di misura e " + P.nome, "   " + P.collega, "3. far passare " + P.stessa + " in entrambi", "4. confrontare le indicazioni", "5. scrivere valore, incertezza, unità"].map(function (r, i) {
+        return '<g opacity="0">' + t(34, 50 + i * 24, r, { f: 12 }) + '<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;' + (i * 0.13).toFixed(2) + ';' + (i * 0.13 + 0.05).toFixed(2) + ';1" dur="7s" repeatCount="indefinite"/></g>';
+      }).join('') + t(180, 28, "PROCEDURA SCRITTA (esempio: " + P.nome + ")", { a: "middle", f: 10, b: true }), "Procedura di misura");
+    if (id === "sensore") return svg('<line x1="30" y1="110" x2="330" y2="110" stroke="' + C.acc + '" stroke-width="6"/>' +
+        '<circle cx="180" cy="110" r="4" fill="#fff"><animate attributeName="cx" values="30;330" dur="2.5s" repeatCount="indefinite"/></circle>' +
+        '<rect x="150" y="88" width="60" height="44" rx="8" fill="none" stroke="' + C.giallo + '" stroke-width="5"/>' + t(180, 150, "sensore", { a: "middle", f: 11, b: true, c: C.giallo }) +
+        t(30, 40, P.sensore[0], { f: 11 }) + t(30, 56, P.sensore[1], { f: 11 }) + t(30, 104, P.flusso, { f: 10, c: C.acc }) +
+        t(180, 178, "il sensore è la parte che \"sente\" la grandezza", { a: "middle", f: 11 }), "Sensore del " + P.nome);
+    if (id === "riferibilita-metrologica") return svg(P.catena.map(function (r, i) {
+        var y = 30 + i * 36;
+        return '<rect x="40" y="' + (y - 16) + '" width="220" height="24" rx="5" fill="#fff" stroke="' + C.linea + '"><animate attributeName="stroke" values="' + C.linea + ';' + C.acc + ';' + C.linea + '" begin="' + i + 's" dur="5s" repeatCount="indefinite"/></rect>' +
+          t(150, y, r, { a: "middle", f: 10.5 }) + (i < 4 ? freccia(150, y + 8, 150, y + 19, C.acc) : '');
+      }).join('') + t(270, 60, "ogni anello è", { f: 10 }) + t(270, 74, "una taratura con", { f: 10 }) + t(270, 88, "la sua incertezza", { f: 10 }), "Catena di riferibilità");
+    if (id === "valore-di-una-grandezza") return svg(t(180, 70, P.sim + " = 2,5 " + P.u, { a: "middle", f: 30, b: true }) +
+        freccia(150, 84, 150, 108, C.acc) + freccia(205, 84, 205, 108, C.ok) + t(150, 124, "numero {" + P.sim + "}", { a: "middle", f: 11, c: C.acc }) + t(210, 124, "unità [" + P.sim + "]", { a: "middle", f: 11, c: C.ok }) +
+        t(180, 160, "senza l'unità il numero non dice nulla", { a: "middle", f: 11 }), "Valore di una grandezza");
+    if (id === "misurando") return svg(campioneProfilo(P, 90, 112, "?") + strumentoProfilo(P, 90, 112) + disp(90, 157, ["? " + P.u], 6) +
+        t(170, 60, "misurando:", { f: 12, b: true, c: C.acc }) + t(170, 78, P.grandezza, { f: 12, b: true, c: C.acc }) + t(170, 96, P.questo, { f: 10 }) +
+        t(170, 130, "non il " + P.nome + ", non il numero", { f: 10 }) + t(170, 145, "indicato: la grandezza", { f: 10 }) + t(170, 160, "che si vuole conoscere", { f: 10 }) +
+        '<rect x="38" y="62" width="104" height="36" rx="8" fill="none" stroke="' + C.giallo + '" stroke-width="2" stroke-dasharray="6 4"><animate attributeName="opacity" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/></rect>', "Il misurando è la grandezza che si vuole misurare");
+    if (id === "strumento-di-misura") return svg(campioneProfilo(P, 140, 112, "?") + strumentoProfilo(P, 140, 112) + disp(140, 157, ["0,000 " + P.u, "1,000 " + P.u, "2,000 " + P.u], 6) +
+        t(225, 80, P.legge, { f: 13, b: true, c: C.acc }) + t(20, 24, P.sente[0], { f: 11 }) + t(20, 40, P.sente[1], { f: 11 }), "Strumento di misura: " + P.nome);
+    return null;
+  }
+  var SPIEGA_PROFILO = {
+    "sensore": function (P) { return P.sensoreSpiega; },
+    "valore-di-una-grandezza": function (P) { return "Il valore di una grandezza è un numero moltiplicato per un'unità di misura: 2,5 " + P.u + " = 2500 " + P.us + " è lo stesso valore scritto con unità diverse."; },
+    "strumento-di-misura": function (P) { return "Uno strumento trasforma la grandezza da misurare in un'indicazione leggibile: il " + P.nome + " trasforma " + P.grandezza + " nel numero del display."; }
+  };
+  function adattaAlloStrumento(html, s, str) {
+    if (!str || BILANCIA_OK[str]) return html;
+    var P = PROFILI[str], d = prendi(s.id), id = (d && d.collegato) || s.id;
+    var idAlias = id, giri = 0; while (D[idAlias] && D[idAlias].alias && giri++ < 4) idAlias = D[idAlias].alias;
+    var conBilancia = html.indexOf('class="sb"') >= 0 || html.indexOf('class="sp"') >= 0;
+    if (idAlias === "strumento-per-pesare" && !SOLO_PESATA[s.id] && !/pesare/.test(s.id)) idAlias = "strumento-di-misura";
+    var chiave = [s.id, d && d.collegato, idAlias].filter(function (k) { return k && (svgProfilo(k, P || PROFILI["Contatori di energia elettrica"]) || SPIEGA_PROFILO[k]); })[0] || idAlias;
+    var nuovo = P && svgProfilo(chiave, P);
+    if (!P) return conBilancia ? html.replace('<div class="disegno">', '<div class="disegno"><div class="nota"><b>Esempio con una bilancia</b>: il concetto vale allo stesso modo per lo strumento scelto (' + str + ').</div>') : html;
+    if (!nuovo && (SOLO_PESATA[idAlias] || SOLO_PESATA[s.id] || /pesare/.test(s.id))) return html;
+    var parole = /\bkg\b|bilancia|pesat|\d g\b|\bpeso\b/.test(html.replace(/<div class="bersaglio"[\s\S]*?<\/div><\/div>/, ''));
+    if (!conBilancia && !nuovo && !parole) return html;
+    if (nuovo) html = html.replace(/<svg [^>]*class="disegno-svg"[\s\S]*?<\/svg>(?![\s\S]*class="disegno-svg")/, nuovo);
+    html = html.replace(/<animateTransform[^>]*\/>(<g class="sp")/g, '$1')
+      .replace(/<g class="sp" data-xy="(\d+),(\d+)" data-l="([^"]*)">[\s\S]*?<\/g>/g, function (m, x, y, l) { return '<g>' + campioneProfilo(P, +x, +y, l) + '</g>'; })
+      .replace(/<g class="sb" data-xy="(\d+),(\d+)">[\s\S]*?<\/g>/g, function (m, x, y) { return '<g>' + strumentoProfilo(P, +x, +y) + '</g>'; });
+    if (SPIEGA_PROFILO[chiave] && d && d.spiega) html = html.split(conTermini(d.spiega)).join(SPIEGA_PROFILO[chiave](P));
+    html = sostituisciTesti(html, testiProfilo(P).concat([[/misurando: la massa m/g, "misurando: " + P.grandezza], [/di QUESTO oggetto, a 20 °C/g, P.questo]]));
+    return html.replace('<div class="disegno">', '<div class="disegno"><div class="nota">Esempio con: <b>' + P.nomeLungo + '</b> (strumento scelto nel filtro).</div>');
+  }
   function disegnoGrezzo(s) {
     var d = s && prendi(s.id);
     if (!d) return "";
@@ -1179,7 +1303,7 @@
       '<div class="nota">' + (d.svg ? 'Illustrazione della redazione, con valori di esempio' : 'Formula della redazione') + ': spiega il concetto, non sostituisce la definizione ufficiale riportata qui sotto.</div></div></section>';
     return h;
   }
-  window.disegnoScheda = function (s) { var h = disegnoGrezzo(s); return h ? conTermini(h) : h; };
+  window.disegnoScheda = function (s, strumento) { var h = disegnoGrezzo(s); if (h) h = conTermini(h); if (h && strumento) h = adattaAlloStrumento(h, s, strumento); return h; };
 
   window.disegniDisponibili = function () { var k = {}; Object.keys(D).concat(Object.keys(FORMULE)).forEach(function (x) { k[x] = 1; }); return Object.keys(k); };
   /* con "meno movimento" si fermano anche le animazioni SVG native */

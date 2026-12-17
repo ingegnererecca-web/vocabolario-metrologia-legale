@@ -486,7 +486,12 @@
     }
     h += '<div class="lingue">' + (altre || "") + ((s.sigle || []).length ? " · sigle: " + esc(s.sigle.join(", ")) : "") +
          ((s.ambiti || []).length ? ' · ambito: ' + esc(s.ambiti.join(', ')) : '') + ' <button class="copia" id="copia">Copia indirizzo della scheda</button></div>';
-    if (window.disegnoScheda) h += window.disegnoScheda(s);
+    if (window.disegnoScheda) {
+      /* lo strumento scelto nel filtro (o quello dell'unica fonte specifica della scheda) decide l'esempio del disegno */
+      var strDis = $("fStrumento").value, lsd = (strumentiScheda[s.id] || []).filter(function (x) { return RSF && x !== RSF.GENERALE; });
+      if (!strDis && lsd.length === 1) strDis = lsd[0];
+      h += window.disegnoScheda(s, strDis);
+    }
     h += blocco("a1) Definizione ufficiale (parola per parola)" + ((s.definizioni || []).length > 1 ? " – " + s.definizioni.length + " fonti" : ""),
       (s.definizioni || []).map(function (d) { return definizione(d, q, s); }).join("") || '<div class="box"><span class="vuoto">Nessuna definizione ancora verificata.</span></div>');
     if (s.differenze_tra_fonti) h += blocco("Differenze tra le fonti", spiegazione(s.differenze_tra_fonti.testo ? s.differenze_tra_fonti : { testo: s.differenze_tra_fonti }));
@@ -540,6 +545,7 @@
 
   ["q", "fAmbito", "fFonte", "fLingua", "fStato", "fStrumento", "fGenerali"].forEach(function (id) { $(id).addEventListener("input", cerca); });
   $("fGenerali").addEventListener("change", cerca);
+  $("fStrumento").addEventListener("input", function () { var m = location.hash.match(/^#termine\/(.+)$/); if (m) mostra(decodeURIComponent(m[1])); });
   $("fStrumento").addEventListener("input", function () { $("lGenerali").hidden = !this.value || this.value === (RSF && RSF.GENERALE); });
   function nuovaRicerca() {
     // ricerca nuova: via la scheda aperta e l'indirizzo del termine precedente, elenco ricalcolato
