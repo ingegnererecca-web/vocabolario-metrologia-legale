@@ -45,7 +45,7 @@ def _togli_righe_di_servizio(testo: str, schemi: list[str]) -> str:
 _CAMPI_LETTURA = ("colonne", "lingue_colonne", "tolleranza_spazi", "scarta_testo_ruotato", "legature", "righe_di_servizio", "formato", "ricuci_sillabe")
 
 
-_VERSIONE_LETTURA = 2  # 2: scarto dei caratteri inclinati (filigrana diagonale della Gazzetta 2007)
+_VERSIONE_LETTURA = 3  # 2: scarto dei caratteri inclinati (filigrana diagonale della Gazzetta 2007); 3: sillabe ricucite in tutti i PDF
 
 
 def impronta_lettura(fonte: dict) -> str:
@@ -182,10 +182,31 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
     testo = _togli_righe_di_servizio(testo, fonte.get("righe_di_servizio", []))
     if fonte.get("legature"):
         testo = ripara_legature(testo)
-    if fonte.get("ricuci_sillabe"):
-        # parola spezzata a fine riga con il trattino ("mea-" / "sure"): si ricuce solo tra due minuscole
-        testo = re.sub(r"([a-zà-ÿ])-\n([a-zà-ÿ])", r"\1\2", testo)
+    if fonte.get("ricuci_sillabe", True):
+        testo = ricuci_sillabe(testo)
     return testo
+
+
+# Prefissi che nei testi tecnici si scrivono davvero con il trattino ("non-automatic", "self-indicating"):
+# se la riga finisce con uno di questi, il trattino resta.
+_PREFISSI_CON_TRATTINO = re.compile(
+    r"(?:\b(?:non|self|pre|post|re|co|multi|sub|anti|semi|inter|intra|over|under|cross|de|e|in|un|all|two|three|one|single|half|quasi|pseudo|auto|extra|ultra|micro|macro|low|high|long|short|full|part|dual|bi|tri|type|time|per|by|built|read|write|stand|stop|set|cut|on|off|ex))$",
+    re.I,
+)
+
+
+def ricuci_sillabe(testo: str) -> str:
+    """Parola spezzata a fine riga dal PDF ("mo-⏎tivi" → "motivi", richiesta di Maurizio del 17/12/2026).
+
+    Si ricuce solo tra due lettere minuscole, e non dopo un prefisso che porta il trattino per davvero
+    ("non-⏎automatic" resta "non-automatic"). Vale per tutti i PDF; una fonte può spegnerlo con ricuci_sillabe: false.
+    """
+    def unisci(m):
+        prima, dopo = m.group(1), m.group(2)
+        if _PREFISSI_CON_TRATTINO.search(prima):
+            return prima + "-" + dopo
+        return prima + dopo
+    return re.sub(r"([a-zà-ÿA-Z][a-zà-ÿ]*)-\n([a-zà-ÿ])", unisci, testo)
 
 
 # Parole italiane che finiscono davvero in -fi/-ffi: dopo di loro lo spazio è vero e non va tolto

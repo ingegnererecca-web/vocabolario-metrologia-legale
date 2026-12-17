@@ -83,3 +83,16 @@ def test_titolo_senza_numero_oiml_d31():
     assert v["measurement data"] == "measurement data data used during the measurement process"
     assert v["measurement"].endswith("attributed to a quantity")
     assert "measurement error" in v
+
+
+def test_terminologia_oiml_ripiega_sulle_voci_senza_numero():
+    from estrai import terminologia_oiml
+    testo = (
+        "3 Terms and definitions\n"
+        "measurement data\ndata used during the measurement process\nNote: see Annex C.\n"
+        "measurement error\nmeasured quantity value minus a reference quantity value\n"
+        "event counter\nnon-resettable counter that increments each time an event occurs\n"
+        "4 Instructions for use\n4.1 The instrument shall comply.\n"
+    )
+    v = {x["termine"] for x in terminologia_oiml(testo, {})}
+    assert v == {"measurement data", "measurement error", "event counter"}

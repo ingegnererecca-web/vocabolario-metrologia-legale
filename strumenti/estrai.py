@@ -299,7 +299,18 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
         spezzoni = [(titolo.end(), fine_sezione(titolo.end(), fine))]
     risultati = []
     for inizio_sez, fine_sez in spezzoni:
-        risultati.extend(_voci_sezione(testo, inizio_sez, fine_sez))
+        numerate = _voci_sezione(testo, inizio_sez, fine_sez)
+        if len(numerate) < 3:
+            # Capitolo di definizioni senza numeri di voce (es. OIML D 31:2023): termine su una riga,
+            # definizione sotto. Nessun termine deve mancare: si prova l'altro modo di lettura e si tiene il più ricco.
+            blocco = testo[inizio_sez:fine_sez]
+            senza_numero = definizioni_generiche(blocco, {**fonte, "stile": "titolo_senza_numero", "sezione_intera": True,
+                                                          "sezione": fonte.get("sezione") or "Terms and definitions"})
+            for v in senza_numero:
+                v["pagina"] = _pagina_di(testo, inizio_sez)
+            if len(senza_numero) > len(numerate):
+                numerate = senza_numero
+        risultati.extend(numerate)
     return risultati
 
 
