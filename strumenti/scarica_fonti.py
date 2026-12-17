@@ -379,7 +379,7 @@ def main() -> int:
         # tolleranza degli spazi, testo ruotato o ritaglio, il testo va rifatto dal documento originale.
         impronta = impronta_lettura(fonte)
         if a.riusa_ore and prima.get("ok") and prima.get("url") == fonte.get("url") and file_testo(id_fonte).exists() \
-                and _ore_da(prima.get("quando")) < a.riusa_ore and prima.get("impronta_lettura", impronta) == impronta:
+                and _ore_da(prima.get("quando")) < a.riusa_ore and prima.get("impronta_lettura") == impronta:
             esito = dict(prima, riusato=True, impronta_lettura=impronta)
             print(f"=    {id_fonte}: riusato dalla cache (scaricato {prima.get('quando', '')[:16]})")
         else:
