@@ -485,6 +485,7 @@
     }
     h += '<div class="lingue">' + (altre || "") + ((s.sigle || []).length ? " · sigle: " + esc(s.sigle.join(", ")) : "") +
          ((s.ambiti || []).length ? ' · ambito: ' + esc(s.ambiti.join(', ')) : '') + ' <button class="copia" id="copia">Copia indirizzo della scheda</button></div>';
+    if (window.disegnoScheda) h += window.disegnoScheda(s);
     h += blocco("a1) Definizione ufficiale (parola per parola)" + ((s.definizioni || []).length > 1 ? " – " + s.definizioni.length + " fonti" : ""),
       (s.definizioni || []).map(function (d) { return definizione(d, q, s); }).join("") || '<div class="box"><span class="vuoto">Nessuna definizione ancora verificata.</span></div>');
     if (s.differenze_tra_fonti) h += blocco("Differenze tra le fonti", spiegazione(s.differenze_tra_fonti.testo ? s.differenze_tra_fonti : { testo: s.differenze_tra_fonti }));
@@ -505,7 +506,6 @@
     h += blocco("b) Significato in italiano semplice", spiegazione(s.significato_semplice, s));
     h += blocco("c) Scopo: a che cosa serve", spiegazione(s.scopo, s));
     h += blocco("d) Perché è importante, per chi non è del mestiere", spiegazione(s.importanza, s));
-    if (window.disegnoScheda) h += window.disegnoScheda(s);
     if ((s.termini_collegati || []).length) h += blocco("Termini collegati", '<div>' + s.termini_collegati.map(function (t) {
       return '<a href="#termine/' + encodeURIComponent(t) + '">' + esc(t) + '</a>'; }).join(" · ") + '</div>');
     var titolo = encodeURIComponent("[" + nomeTermine(s) + "] ");

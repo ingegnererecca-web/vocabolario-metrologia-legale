@@ -443,14 +443,14 @@
     var d = s && prendi(s.id);
     if (!d) return "";
     stile();
-    var fo = d.fo, h = '<section class="sez"><h3>e) ' + (d.svg ? 'Disegno animato e formula' : 'Formula') + '</h3><div class="disegno">' + (d.svg || '');
+    var fo = d.fo, h = '<section class="sez"><h3>Illustrazione: ' + (d.svg ? 'disegno animato e formula' : 'formula') + '</h3><div class="disegno">' + (d.svg || '');
     if (fo && fo.f) {
       h += '<div class="formula">' + fo.f + '</div>';
       if (fo.simboli && fo.simboli.length) h += '<table class="simboli"><tbody>' + fo.simboli.map(function (r) { return '<tr><td class="simb">' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table>';
       if (fo.fonte) h += '<div class="nota">Riferimento della formula: ' + fo.fonte + '.</div>';
     }
     h += '<div>' + d.spiega + '</div>' +
-      '<div class="nota">' + (d.svg ? 'Illustrazione della redazione, con valori di esempio' : 'Formula della redazione') + ': spiega il concetto, non sostituisce la definizione ufficiale riportata sopra.</div></div></section>';
+      '<div class="nota">' + (d.svg ? 'Illustrazione della redazione, con valori di esempio' : 'Formula della redazione') + ': spiega il concetto, non sostituisce la definizione ufficiale riportata qui sotto.</div></div></section>';
     return h;
   };
   window.disegniDisponibili = function () { var k = {}; Object.keys(D).concat(Object.keys(FORMULE)).forEach(function (x) { k[x] = 1; }); return Object.keys(k); };
