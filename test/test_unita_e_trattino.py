@@ -96,3 +96,14 @@ def test_terminologia_oiml_ripiega_sulle_voci_senza_numero():
     )
     v = {x["termine"] for x in terminologia_oiml(testo, {})}
     assert v == {"measurement data", "measurement error", "event counter"}
+
+
+def test_verbatim_oiml_conserva_il_punto_dopo_il_numero():
+    from estrai import terminologia_oiml
+    from comune import normalizza_per_confronto
+    testo = "3 Terminology\n3.2.1. actual volume V a\ntotal volume of water passing through the meter, disregarding the time taken\n[[PAGINA 9]]\nNote 1: This is the measurand.\n3.2.2. indicated volume\nvolume of water indicated by the meter, corresponding to the actual volume\n4 Requirements\n"
+    v = {x["riferimento"]: x["testo_verbatim"] for x in terminologia_oiml(testo, {})}
+    assert v["voce 3.2.1"].startswith("3.2.1. actual volume V a total volume")
+    for t in v.values():
+        assert normalizza_per_confronto(t) in normalizza_per_confronto(testo)
+    assert normalizza_per_confronto("quale de- finito all’articolo") == normalizza_per_confronto("quale de-\nfinito all’articolo") == "quale definito all’articolo"

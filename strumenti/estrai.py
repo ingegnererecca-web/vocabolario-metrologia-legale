@@ -335,8 +335,9 @@ def sembra_un_termine(termine: str) -> bool:
         return False
     if re.sub(r"[^a-z ]", "", termine.lower()).strip() in _TITOLI_NON_TERMINI:
         return False
-    if _INIZIO_FRASE.match(termine) or _FINE_FRASE.search(termine):
+    if _INIZIO_FRASE.match(termine) or (_FINE_FRASE.search(termine) and not re.search(r"\b[A-Z]\b", termine)):
         return False  # "a load receptor", "been verified previously", "immune during": pezzi di frase, non termini
+        # (ma "actual volume V a" della R 49 è un termine con il simbolo V_a: le lettere isolate lo salvano)
     if re.search(r"\s\d{1,2}\.\d{1,3}\s", termine):
         return False  # "Investigation 2.11 Verification of a measuring instrument": due voci sulla stessa riga
     return not _FRASE.search(termine)
@@ -379,7 +380,9 @@ def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
         # "intrinsic error (VIML, 0.06 [2])", "Load cell [OIML R 60: 2000, 2.1.2]": il rimando alla fonte
         # non fa parte del termine (resta nel testo parola per parola); così la voce si aggancia alla scheda italiana
         termine = _RIF_FONTE_NEL_TERMINE.sub("", termine_riga).strip() or termine_riga
-        if not sembra_un_termine(termine):
+        # "actual volume V a", "maximum capacity Max", "scale interval d": il simbolo in coda non è una parola di frase
+        senza_simboli = re.sub(r"(?:\s+(?:[A-Za-z]|Max|Min|[A-Z][a-z]?\d?)\s?\d?)+$", "", termine) or termine
+        if not sembra_un_termine(termine) and not sembra_un_termine(senza_simboli):
             continue  # riga di un requisito ("4.10 A calibration data plate shall be fixed..."), non un termine
         fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(sezione)
         corpo = sezione[v.end():fine_voce]
@@ -392,7 +395,9 @@ def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
         risultati.append({
             "numero": numero,
             "termine": termine,
-            "testo_verbatim": _pulisci(f"{numero} {termine_riga} {definizione}"),
+            # il testo parola per parola si prende dal documento ("3.2.1. actual volume", con il punto dopo il numero),
+            # non si ricompone: altrimenti la verifica non lo ritrova identico
+            "testo_verbatim": _pulisci(f"{v.group(0).strip()} {definizione}"),
             "riferimento": f"voce {numero}",
             "pagina": None,
             "estratto_fonte": _estratto(testo, inizio_sez + v.start(), inizio_sez + fine_voce),
