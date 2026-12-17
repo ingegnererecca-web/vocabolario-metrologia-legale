@@ -69,3 +69,17 @@ ARTÍCULO 2.2.1.7.3.1. Normalización.
     t = ritaglia(testo, {"da": r"(?i)Definiciones\.\s+Sin perjuicio de lo establecido en las decisiones", "a": r"(?i)art[íi]culo\s+2\.2\.1\.7\.3\.1"})
     assert _termini(t, {"stile": "numero_termine_punto", "sezione_intera": True}) == [
         "Aceptación de los resultados de evaluación de la conformidad", "Acreditación", "Acuerdo de Reconocimiento Mutuo (ARM)"]
+
+
+def test_colombiano_definizione_breve_chiara():
+    from estrai import definizione_chiara
+    testo = """74. Productor. Persona natural o jurídica que fabrica un producto en el territorio nacional.
+75.
+Producto
+. Todo bien o servicio.
+76. Proveedor de ensayos de aptitud. Organización que asume la responsabilidad de todas las tareas.
+"""
+    voci = [v for v in definizioni_generiche(testo, {"stile": "numero_termine_punto", "sezione_intera": True}) if definizione_chiara(v)]
+    assert "Producto" in [v["termine"] for v in voci]
+    # fuori da questo stile la soglia di 20 lettere resta com'era
+    assert not definizione_chiara({"termine": "Producto", "testo_verbatim": "75. Producto . Todo bien o servicio."})

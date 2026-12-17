@@ -56,3 +56,57 @@ jobs:
           git add prove_nazioni
           git commit -m "Prova delle fonti di nuove nazioni: testi letti e definizioni trovate" || exit 0
           git push origin HEAD:nuove-nazioni
+
+  confronta:
+    # Le modifiche di estrai.py del ramo non devono far perdere voci alle fonti già registrate:
+    # si leggono gli stessi testi (cache dell'ultimo giro) con estrai.py di main e con quello del ramo.
+    runs-on: ubuntu-latest
+    needs: prova
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: nuove-nazioni
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Testi scaricati dall'ultimo giro
+        uses: actions/cache/restore@v4
+        with:
+          path: dati/cache
+          key: documenti-nessuna
+          restore-keys: documenti-
+      - name: Confronto per fonte
+        run: |
+          git fetch --depth 1 origin main aggiornamento-automatico
+          git checkout origin/aggiornamento-automatico -- dati/fonti_scoperte.json || true
+          git show origin/main:dati/fonti.json > dati/fonti.json
+          ls dati/cache | wc -l
+          mkdir -p /tmp/main && git --work-tree=/tmp/main checkout origin/main -- strumenti && git checkout HEAD -- strumenti && ln -s "$PWD/dati" /tmp/main/dati
+          conta() { python - "$1" <<'PY'
+          import json, sys, pathlib
+          out = {}
+          for f in sorted(pathlib.Path("dati/candidati").glob("*.json")):
+              out[f.stem] = len(json.load(open(f))["voci"])
+          json.dump(out, open(sys.argv[1], "w"), indent=1)
+          PY
+          }
+          rm -rf dati/candidati; python /tmp/main/strumenti/estrai.py > /dev/null; conta /tmp/prima.json
+          rm -rf dati/candidati; python strumenti/estrai.py > /dev/null; conta /tmp/dopo.json
+          git checkout -- dati/fonti.json
+          git fetch origin nuove-nazioni && git reset -q --hard origin/nuove-nazioni
+          mkdir -p prove_nazioni
+          python - <<'PY'
+          import json
+          a, b = json.load(open("/tmp/prima.json")), json.load(open("/tmp/dopo.json"))
+          righe = {k: {"prima": a.get(k, 0), "dopo": b.get(k, 0)} for k in sorted(set(a) | set(b)) if a.get(k, 0) != b.get(k, 0)}
+          r = {"fonti_confrontate": len(set(a) | set(b)), "totale_prima": sum(a.values()), "totale_dopo": sum(b.values()),
+               "fonti_che_perdono_voci": {k: v for k, v in righe.items() if v["dopo"] < v["prima"]}, "fonti_cambiate": righe}
+          json.dump(r, open("prove_nazioni/confronto_fonti_registrate.json", "w"), ensure_ascii=False, indent=1)
+          print(json.dumps(r, ensure_ascii=False, indent=1))
+          PY
+          git config user.name "vocabolario-bot"
+          git config user.email "vocabolario-bot@users.noreply.github.com"
+          git add prove_nazioni/confronto_fonti_registrate.json
+          git commit -m "Confronto delle fonti già registrate: estrai.py di main e del ramo sugli stessi testi" || exit 0
+          git push origin HEAD:nuove-nazioni

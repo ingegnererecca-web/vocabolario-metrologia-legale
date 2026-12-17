@@ -647,6 +647,15 @@ def _fine_ultima_voce(blocco: str, dopo: int) -> int:
     return fine
 
 
+_PAROLE_GRAMMATICALI = {"el", "la", "los", "las", "un", "una", "todo", "toda", "todos", "es", "son", "que", "de", "del",
+                        "the", "a", "an", "any", "is", "le", "les", "un", "une", "est", "il", "lo", "è", "der", "die", "das", "ist"}
+
+
+def _definizione_breve_chiara(resto: str) -> bool:
+    parole = re.findall(r"[^\W\d_]+", resto.lower())
+    return len("".join(parole)) >= 12 and any(p in _PAROLE_GRAMMATICALI for p in parole)
+
+
 def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
     """Lettore generale per leggi e manuali in varie lingue. La fonte può indicare lo stile
     (virgolette, elenco, numero_trattino); se non lo indica si prova ogni stile e si tiene quello che trova più voci.
@@ -714,6 +723,9 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
                 "riferimento": f"{fonte.get('sezione', 'definizioni')}, voce \"{termine}\"",
                 "pagina": _pagina_di(testo, base + v.start()),
                 "estratto_fonte": _estratto(testo, base + v.start(), base + fine),
+                # «75. Producto. Todo bien o servicio.»: definizione breve ma chiara (termine e definizione separati dal punto,
+                # almeno 12 lettere e una parola grammaticale): solo per lo stile numero_termine_punto, vedi definizione_chiara
+                **({"breve_ammessa": True} if "numero_termine_punto" in richiesti and _definizione_breve_chiara(blocco[v.end():fine]) else {}),
             })
     # stesso termine ripetuto (indice + testo): si tiene la voce più lunga
     per_termine: dict = {}
@@ -906,7 +918,7 @@ def definizione_chiara(voce: dict) -> bool:
     if 0 <= i <= 40:
         corpo = corpo[i + len(termine):]
     lettere = re.findall(r"[^\W\d_]", corpo)
-    if len(lettere) < 20:
+    if len(lettere) < (12 if voce.get("breve_ammessa") else 20):
         return False
     # un rimando ("See 'excess and deficiency'", "has the same meaning as in the Fuel Tax Act") non definisce nulla
     if _RIMANDO.match(corpo.strip(" .–-:")) and len(lettere) < 90:
