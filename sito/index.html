@@ -77,8 +77,8 @@
   .rete .prop .verbatim { font-size:.92rem; }
   button.copia { font-size:.8rem; padding:4px 10px; border-radius:6px; border:1px solid var(--bordo); background:#fff; cursor:pointer; }
   .piccolo { font-size: 0.85em; color: #555; }
-  .link-dettaglio { background:none; border:none; padding:0; color:#1a5fb4; cursor:pointer; font:inherit; font-size:0.9em; text-decoration:underline dotted; }
-  .link-dettaglio:hover { text-decoration:underline; }
+  .link-dettaglio { display:inline-block; background:#eef4fb; border:1px solid #1a5fb4; border-radius:6px; padding:5px 12px; color:#1a5fb4; cursor:pointer; font:inherit; font-size:0.9em; font-weight:600; }
+  .link-dettaglio:hover { background:#1a5fb4; color:#fff; }
   dialog.finestra { max-width:720px; width:calc(100% - 32px); border:1px solid var(--bordo); border-radius:10px; padding:18px 20px; box-shadow:0 10px 40px rgba(0,0,0,.25); }
   dialog.finestra::backdrop { background:rgba(0,0,0,.35); }
   dialog.finestra .finestra-testa { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:10px; }
@@ -320,7 +320,8 @@
   function finestra(titolo, html) {
     // Un pulsante discreto che apre una finestra con il dettaglio professionale (regola di Maurizio, 17/12/2026)
     var id = "fin" + (++contatoreFinestre);
-    return '<div class="piccolo" style="margin-top:6px"><button type="button" class="link-dettaglio" data-finestra="' + id + '" data-titolo="' + esc(titolo) + '">' + esc(titolo) + ' ▸</button></div>' +
+    // Pulsante ben visibile "Approfondisci" (Maurizio, 17/12 10:30: il pulsantino deve vedersi); il titolo va nella finestra
+    return '<div style="margin-top:8px"><button type="button" class="link-dettaglio" data-finestra="' + id + '" data-titolo="' + esc(titolo) + '" title="' + esc(titolo) + '">Approfondisci ▸ <span class="piccolo" style="font-weight:normal">' + esc(titolo) + '</span></button></div>' +
       '<template id="' + id + '">' + html + '</template>';
   }
   function apriFinestra(bottone) {
