@@ -677,6 +677,112 @@
   };
   ["legge-sulla-metrologia", "regolamento-di-metrologia-legale", "funzione-di-misura-legale", "strumento-di-misura-soggetto-a-controllo-legale", "strumento-di-misura-ammissibile-alla-verificazione", "autorita-metrologica", "raccomandazione-oiml"].forEach(function (k) { D[k] = { alias: "metrologia-legale" }; });
 
+  /* ---------- Terza serie: operatori economici, mercato, rischio, grandezze e procedure ---------- */
+  D["operatore-economico"] = {
+    svg: svg([["fabbricante", 14], ["importatore", 102], ["distributore", 190], ["utilizzatore", 278]].map(function (r, i) { return scatola(r[1], 84, 72, 34, r[0]) + (i < 3 ? freccia(r[1] + 74, 101, r[1] + 86, 101) : ''); }).join('') +
+      '<rect x="0" y="0" width="16" height="12" fill="#e9c98f" stroke="' + C.linea + '"><animateMotion path="M40,66 L128,66 L216,66 L304,66" dur="6s" repeatCount="indefinite"/></rect>' +
+      t(140, 140, "mandatario: agisce per conto del fabbricante", { a: "middle", f: 10 }) + '<line x1="50" y1="120" x2="50" y2="136" stroke="' + C.tenue + '" stroke-dasharray="3 2"/>' +
+      t(180, 36, "chi fabbrica, importa o vende lo strumento", { a: "middle", f: 11 }) + t(180, 172, "ognuno ha obblighi precisi verso chi compra", { a: "middle", f: 11, b: true }), "La catena degli operatori economici"),
+    spiega: "Sono le persone o imprese che fanno arrivare lo strumento a chi lo usa: fabbricante, suo mandatario, importatore, distributore. La legge dà a ciascuno obblighi precisi."
+  };
+  ["operatori-economici", "fabbricante", "importatore", "distributore", "mandatario", "rappresentante-autorizzato", "fornitore-di-servizi-di-logistica", "utilizzatore-finale", "titolare-dello-strumento", "prestatore-di-servizi-della-societa-dell-informazione", "interfaccia-online"].forEach(function (k) { D[k] = { alias: "operatore-economico" }; });
+  D["immissione-sul-mercato"] = {
+    svg: svg('<line x1="30" y1="110" x2="330" y2="110" stroke="' + C.linea + '" stroke-width="2"/>' +
+      [[62, "immissione", "prima volta nell'UE"], [180, "messa a disposizione", "vendite successive"], [298, "messa in servizio", "primo uso"]].map(function (p, i) {
+        return '<circle cx="' + p[0] + '" cy="110" r="9" fill="' + C.acc + '"><animate attributeName="r" values="7;11;7" begin="' + i + 's" dur="3s" repeatCount="indefinite"/></circle>' + t(p[0], 90, p[1], { a: "middle", f: 10, b: true }) + t(p[0], 136, p[2], { a: "middle", f: 9 });
+      }).join('') + '<rect x="0" y="0" width="16" height="12" fill="#e9c98f" stroke="' + C.linea + '"><animateMotion path="M54,62 L172,62 L290,62" dur="6s" repeatCount="indefinite"/></rect>' +
+      t(180, 36, "le tappe della vita commerciale dello strumento", { a: "middle", f: 11 }) + t(180, 172, "da quel momento valgono gli obblighi di legge", { a: "middle", f: 10 }), "Immissione sul mercato, messa a disposizione, messa in servizio"),
+    spiega: "Immettere sul mercato vuol dire rendere disponibile per la prima volta uno strumento nell'Unione europea; ogni passaggio successivo è una messa a disposizione; la messa in servizio è il primo utilizzo."
+  };
+  ["messa-a-disposizione-sul-mercato", "messa-in-servizio", "immissione-in-libera-pratica", "prodotti-che-entrano-nel-mercato-dell-unione", "autorita-doganali"].forEach(function (k) { D[k] = { alias: "immissione-sul-mercato" }; });
+  D["normativa-europea"] = {
+    svg: svg('<polygon points="180,30 300,160 60,160" fill="none" stroke="' + C.linea + '" stroke-width="1.5"/>' +
+      '<line x1="117" y1="98" x2="243" y2="98" stroke="' + C.linea + '"/>' + '<line x1="90" y1="128" x2="270" y2="128" stroke="' + C.linea + '"/>' +
+      t(180, 86, "norme UE", { a: "middle", f: 10, b: true }) + t(180, 118, "leggi nazionali", { a: "middle", f: 10, b: true }) + t(180, 150, "decreti, norme tecniche, guide", { a: "middle", f: 10 }) +
+      '<rect x="60" y="30" width="240" height="130" fill="' + C.acc + '" opacity="0"><animate attributeName="opacity" values="0;0.08;0" dur="3s" repeatCount="indefinite"/></rect>' +
+      t(180, 182, "le regole più in alto valgono sopra quelle più in basso", { a: "middle", f: 10 }), "Gerarchia delle regole"),
+    spiega: "Gli strumenti di misura sono regolati a più livelli: norme europee comuni a tutti gli Stati, leggi nazionali che le applicano, decreti e norme tecniche per i dettagli."
+  };
+  ["normativa-comunitaria-di-armonizzazione", "normativa-di-armonizzazione-dell-unione", "normativa-nazionale", "organismo-nazionale-responsabile", "unioncamere", "autorita-interpellata", "autorita-richiedente", "categoria-di-strumenti"].forEach(function (k) { D[k] = { alias: "normativa-europea" }; });
+  D["riconoscimento-della-verificazione"] = { alias: "marchio-di-verificazione" };
+  D["riqualificazione-di-uno-strumento-di-misura"] = { alias: "verificazione-prima" };
+  D["misura-volontaria"] = { alias: "vigilanza-del-mercato" };
+  D["scia"] = { alias: "accreditamento" }; D["organismo"] = { alias: "accreditamento" };
+  D["rischio"] = {
+    svg: svg('<line x1="50" y1="160" x2="300" y2="160" stroke="' + C.linea + '"/><line x1="50" y1="160" x2="50" y2="40" stroke="' + C.linea + '"/>' +
+      '<rect x="50" y="40" width="250" height="120" fill="url(#gr)"/>' + '<defs><linearGradient id="gr" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="' + C.ok + '" stop-opacity="0.25"/><stop offset="0.5" stop-color="' + C.giallo + '" stop-opacity="0.3"/><stop offset="1" stop-color="' + C.no + '" stop-opacity="0.35"/></linearGradient></defs>' +
+      '<circle r="7" fill="' + C.linea + '"><animateMotion path="M80,140 L170,100 L270,60 L80,140" dur="7s" repeatCount="indefinite"/></circle>' +
+      t(300, 178, "gravità del danno →", { a: "end", f: 10 }) + t(56, 36, "probabilità ↑", { f: 10 }) + t(275, 56, "grave", { a: "middle", f: 11, b: true, c: C.no }) + t(85, 152, "basso", { a: "middle", f: 10, c: C.ok }), "Rischio: probabilità per gravità"),
+    spiega: "Il rischio unisce due cose: quanto è probabile che un danno accada e quanto sarebbe grave. Un prodotto presenta un rischio grave quando la combinazione richiede un intervento rapido delle autorità."
+  };
+  FORMULE["rischio"] = { f: M(I("R"), O("="), I("P"), O("×"), I("G")), simboli: [["R", "livello di rischio"], ["P", "probabilità che il danno si verifichi"], ["G", "gravità del danno"]], spiega: "Il rischio unisce due cose: quanto è probabile che un danno accada e quanto sarebbe grave." };
+  ["prodotto-che-presenta-un-rischio", "prodotto-che-presenta-un-rischio-grave"].forEach(function (k) { D[k] = { alias: "rischio" }; FORMULE[k] = { alias: "rischio" }; });
+  D["curva-di-taratura"] = {
+    svg: svg('<line x1="50" y1="160" x2="320" y2="160" stroke="' + C.linea + '"/><line x1="50" y1="160" x2="50" y2="40" stroke="' + C.linea + '"/>' +
+      '<path d="M50 160 Q 180 100 310 50" fill="none" stroke="' + C.acc + '" stroke-width="2"/>' + '<path d="M50 150 Q 180 90 310 40 L310 60 Q 180 110 50 170 Z" fill="' + C.acc + '" opacity="0.12"/>' +
+      [[90, 141], [140, 120], [190, 99], [240, 79], [290, 58]].map(function (p, i) { return '<g opacity="0">' + '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="5" fill="' + C.no + '"/><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;' + (0.1 + i * 0.15).toFixed(2) + ';' + (0.15 + i * 0.15).toFixed(2) + ';1" dur="7s" repeatCount="indefinite"/></g>'; }).join('') +
+      t(316, 176, "valore del campione x", { a: "end", f: 10 }) + t(56, 36, "indicazione y", { f: 10 }) + t(200, 140, "punti misurati con i campioni", { f: 10, c: C.no }), "Curva di taratura"),
+    spiega: "Si misurano più campioni di valore noto e si traccia la curva che lega indicazione e valore: con essa ogni lettura futura si converte nel valore corretto."
+  };
+  D["diagramma-di-taratura"] = { alias: "curva-di-taratura" };
+  D["compatibilita-metrologica"] = {
+    svg: svg('<line x1="30" y1="150" x2="330" y2="150" stroke="' + C.linea + '"/>' +
+      '<rect x="90" y="70" width="120" height="20" fill="' + C.acc + '" opacity="0.3"/><line x1="150" y1="64" x2="150" y2="96" stroke="' + C.acc + '" stroke-width="2"/>' + t(150, 60, "laboratorio A: y₁ ± U₁", { a: "middle", f: 10, c: C.acc }) +
+      '<rect x="170" y="110" width="110" height="20" fill="' + C.ok + '" opacity="0.3"><animate attributeName="x" values="170;250;170" dur="6s" repeatCount="indefinite"/></rect>' +
+      t(225, 146, "laboratorio B: y₂ ± U₂", { a: "middle", f: 10, c: C.ok }) +
+      t(180, 30, "le fasce si sovrappongono: risultati compatibili", { a: "middle", f: 11 }) + t(180, 178, "se si separano troppo, almeno uno dei due sbaglia", { a: "middle", f: 10, c: C.no }), "Compatibilità tra due risultati"),
+    spiega: "Due laboratori misurano la stessa cosa: i risultati sono compatibili se la loro differenza è piccola rispetto alle incertezze."
+  };
+  D["confrontabilita-metrologica"] = { alias: "riferibilita-metrologica" };
+  D["equazione-tra-grandezze"] = {
+    svg: svg('<line x1="30" y1="140" x2="330" y2="140" stroke="' + C.linea + '"/>' +
+      '<g><animateTransform attributeName="transform" type="translate" values="0,0;230,0;230,0" keyTimes="0;0.8;1" dur="5s" repeatCount="indefinite"/><rect x="40" y="112" width="50" height="20" rx="5" fill="' + C.acc + '"/><circle cx="52" cy="136" r="6" fill="' + C.linea + '"/><circle cx="80" cy="136" r="6" fill="' + C.linea + '"/></g>' +
+      freccia(65, 160, 295, 160, C.ok) + t(180, 176, "lunghezza l = 100 m", { a: "middle", f: 11, c: C.ok }) +
+      '<circle cx="300" cy="60" r="22" fill="#fff" stroke="' + C.linea + '"/><line x1="300" y1="60" x2="300" y2="44" stroke="' + C.no + '" stroke-width="2"><animateTransform attributeName="transform" type="rotate" values="0 300 60;360 300 60" dur="5s" repeatCount="indefinite"/></line>' + t(300, 96, "t = 5 s", { a: "middle", f: 11 }) +
+      t(30, 50, "v = l / t = 100 m / 5 s = 20 m/s", { f: 13, b: true }) + t(30, 72, "= 72 km/h", { f: 12 }), "Equazione tra grandezze: velocità"),
+    spiega: "Le grandezze sono legate da equazioni: la velocità è la lunghezza percorsa divisa per il tempo. Cambiando unità, il numero cambia ma la grandezza resta la stessa."
+  };
+  ["equazione-tra-unita", "equazione-tra-valori-numerici", "fattore-di-conversione-tra-unita", "grandezza-derivata", "unita-derivata", "unita-derivata-coerente", "dimensione-di-una-grandezza", "calcolo-con-le-grandezze", "grandezza-adimensionale"].forEach(function (k) { D[k] = { alias: "equazione-tra-grandezze" }; });
+  ["grandezza", "unita-di-misura-fuori-sistema"].forEach(function (k) { D[k] = { alias: "valore-di-una-grandezza" }; });
+  D["multiplo-di-un-unita"] = {
+    svg: svg([["1 km", "= 10³ m", 40], ["1 m", "unità", 100], ["1 mm", "= 10⁻³ m", 160]].map(function (r, i) {
+      return '<rect x="40" y="' + (r[2] + 4) + '" width="' + [260, 130, 30][i] + '" height="14" fill="' + [C.acc, C.ok, C.giallo][i] + '" opacity="0.5"><animate attributeName="width" values="0;' + [260, 130, 30][i] + ';' + [260, 130, 30][i] + '" dur="4s" begin="' + i * 0.5 + 's" repeatCount="indefinite"/></rect>' +
+        t(40, r[2], r[0] + "  " + r[1], { f: 12, b: true });
+    }).join('') + t(320, 120, "prefissi SI:", { a: "end", f: 10 }) + t(320, 134, "potenze di dieci", { a: "end", f: 10 }), "Multipli e sottomultipli"),
+    spiega: "Multipli e sottomultipli si ottengono moltiplicando o dividendo l'unità per una potenza di dieci, indicata dal prefisso (chilo, milli…). Il disegno non è in scala."
+  };
+  D["sottomultiplo-di-un-unita"] = { alias: "multiplo-di-un-unita" };
+  ["modello-di-misura", "grandezza-d-ingresso-in-un-modello-di-misura", "grandezza-d-uscita-in-un-modello-di-misura", "incertezza-strumentale"].forEach(function (k) { D[k] = { alias: "incertezza-tipo-composta" }; });
+  ["valutazione-di-tipo-b-dell-incertezza", "incertezza-tipo-relativa", "incertezza-obiettivo", "probabilita-di-copertura", "incertezza-definizionale", "incertezza-di-misura-allo-zero"].forEach(function (k) { D[k] = { alias: "incertezza-di-misura" }; });
+  D["procedura-di-misura"] = {
+    svg: svg(["1. controllare le condizioni (temperatura)", "2. azzerare lo strumento", "3. appoggiare l'oggetto al centro", "4. attendere la stabilità e leggere", "5. scrivere valore, incertezza, unità"].map(function (r, i) {
+      return '<g opacity="0">' + t(40, 50 + i * 26, r, { f: 12 }) + '<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;' + (i * 0.15).toFixed(2) + ';' + (i * 0.15 + 0.05).toFixed(2) + ';1" dur="7s" repeatCount="indefinite"/></g>';
+    }).join('') + t(180, 28, "PROCEDURA SCRITTA (esempio per una pesata)", { a: "middle", f: 10, b: true }), "Procedura di misura"),
+    spiega: "La procedura descrive passo per passo come fare la misura, in modo che chiunque la segua ottenga risultati confrontabili."
+  };
+  ["procedura-di-misura-di-riferimento", "procedura-di-misura-primaria-di-riferimento", "metodo-di-misura"].forEach(function (k) { D[k] = { alias: "procedura-di-misura" }; });
+  D["principio-di-misura"] = { alias: "strumento-per-pesare" };
+  D["funzione-di-misura"] = { alias: "strumento-per-pesare" };
+  ["calibratore", "campione-intrinseco", "conservazione-di-un-campione", "dispositivo-di-trasferimento", "valore-convenzionale", "valore-di-riferimento"].forEach(function (k) { D[k] = { alias: "campione-di-misura" }; });
+  ["dati-di-riferimento", "dati-di-riferimento-normalizzati", "commutabilita-di-un-materiale-di-riferimento"].forEach(function (k) { D[k] = { alias: "materiale-di-riferimento" }; });
+  D["valore-nominale"] = { alias: "misura-materializzata" };
+  ["precisione-intermedia", "condizione-di-precisione-intermedia"].forEach(function (k) { D[k] = { alias: "riproducibilita-di-misura" }; });
+  D["selettivita-di-un-sistema-di-misura"] = { alias: "sensore" }; D["rivelatore"] = { alias: "sensore" };
+  D["scala-ordinale"] = {
+    svg: svg([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(function (n, i) { var h = 10 + i * 9; return '<rect x="' + (30 + i * 30) + '" y="' + (160 - h) + '" width="22" height="' + h + '" fill="' + C.acc + '" opacity="' + (0.25 + i * 0.07).toFixed(2) + '"/>' + t(41 + i * 30, 176, String(n), { a: "middle", f: 11 }); }).join('') +
+      '<polygon points="0,0 -7,-12 7,-12" fill="' + C.no + '"><animateTransform attributeName="transform" type="translate" values="41,62;131,62;311,62;41,62" dur="7s" repeatCount="indefinite"/></polygon>' +
+      t(180, 24, "esempio: durezza di Mohs, dal talco (1) al diamante (10)", { a: "middle", f: 11 }) + t(180, 42, "conta l'ordine, non la distanza tra i gradini", { a: "middle", f: 10, c: C.no }), "Scala ordinale"),
+    spiega: "In una scala ordinale i valori si possono solo mettere in ordine (più duro, meno duro), ma le differenze tra i gradini non hanno un significato numerico: 10 non è \"il doppio\" di 5."
+  };
+  ["grandezza-ordinale", "scala-di-riferimento-convenzionale", "scala-di-valori-di-una-grandezza"].forEach(function (k) { D[k] = { alias: "scala-ordinale" }; });
+  ["dispositivo-ausiliario", "dispositivo-di-controllo-interno", "terminale", "interfaccia-utente", "sottounita", "famiglia-di-moduli", "famiglia-di-strumenti-di-misura", "strumento-di-misura-associato"].forEach(function (k) { D[k] = { alias: "catena-di-misura" }; });
+  ["strumento-di-controllo", "apparecchiatura-di-verificazione", "apparecchiatura-in-prova", "esame-preliminare"].forEach(function (k) { D[k] = { alias: "verificazione-prima" }; });
+  D["prova-di-funzionamento"] = { alias: "condizione-nominale-di-funzionamento" };
+  ["parametro-specifico-del-dispositivo", "parametro-specifico-del-tipo"].forEach(function (k) { D[k] = { alias: "protezione-del-software" }; });
+  D["indicazione-del-bianco"] = { alias: "errore-di-zero" };
+  ["verifica-vim", "validazione"].forEach(function (k) { D[k] = { alias: "valutazione-della-conformita" }; });
+  D["metrologia"] = { alias: "misurazione" };
+
   function segui(tab, id) { var d = tab[id], giri = 0; while (d && d.alias && giri++ < 4) d = tab[d.alias]; return d || null; }
   function prendi(id) {
     var dis = segui(D, id), fo = FORMULE[id] && !FORMULE[id].alias ? FORMULE[id] : segui(FORMULE, id);
