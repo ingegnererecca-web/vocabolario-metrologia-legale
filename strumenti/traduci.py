@@ -37,7 +37,27 @@ AUTORE_RIVISTA = "redazione (traduzione rivista sul testo originale)"
 GLOSSARIO = DATI / "glossario_traduzioni.json"   # parole di metrologia che il programma sbaglia sempre
 DUBBI = DATI / "dubbi_traduzione.json"   # parole con senso diverso o dubbio (es. calibration/adjustment): segnalate, non corrette
 MOTORE_GLOSSARIO = "Argos Translate (programma) con correzione automatica delle parole di metrologia"
-LINGUE = ("en", "fr", "de", "es", "pt", "nl", "sv", "da", "fi", "pl", "cs", "sk", "hu", "ro", "el", "tr", "ru", "ja", "zh", "ko", "ar")   # lingue di partenza per cui si prova a installare il modello → it
+_LINGUE_BASE = ("en", "fr", "de", "es", "pt", "nl", "sv", "da", "fi", "pl", "cs", "sk", "hr", "sl", "hu", "ro", "bg",
+                "el", "lt", "lv", "et", "tr", "ru", "uk", "ja", "zh", "ko", "ar", "ms", "id")
+
+
+def _lingue() -> tuple:
+    """Lingue di partenza da tradurre in italiano: l'elenco base più OGNI lingua_originale delle fonti registrate.
+    Regola di Maurizio (17/12/2026 sera): quando entra una nazione nuova con una lingua diversa,
+    il sistema di traduzione si aggiorna da solo (si prova il modello diretto, altrimenti si passa dall'inglese)."""
+    lingue = list(_LINGUE_BASE)
+    try:
+        for f in (carica_fonti() or {}).values():
+            l = (f.get("lingua_originale") or "").strip().lower()[:2] if isinstance(f, dict) else ""
+            if l and l != "it" and l.isalpha() and l not in lingue:
+                lingue.append(l)
+    except Exception as e:   # fonti non leggibili: resta l'elenco base
+        print(f"Elenco delle fonti non leggibile per le lingue ({e}): uso l'elenco base")
+    return tuple(lingue)
+
+
+LINGUE = _lingue()   # lingue di partenza per cui si prova a installare il modello → it
+LINGUE_RAPPORTO = DATI / "lingue_traduzione.json"   # quali lingue hanno un modello e quali no (da dire a Maurizio)
 
 
 def _impronta(lingua: str, testo: str) -> str:
@@ -93,6 +113,14 @@ class Traduttore:
                 print(f"Lingua {lingua}: traduzione passando dall'inglese ({lingua}->en->it)")
             else:
                 print(f"Lingua {lingua}: nessun modello disponibile, resta senza traduzione")
+        try:
+            scrivi_json(LINGUE_RAPPORTO, {
+                "nota": "Lingue delle fonti e modello di traduzione verso l'italiano (Argos Translate). Le lingue in 'senza_modello' restano senza traduzione automatica: vanno tradotte a mano in dati/traduzioni_redazione.json.",
+                "data": oggi(),
+                "con_modello": sorted(l for l in LINGUE if self.pronto.get(l)),
+                "senza_modello": sorted(l for l in LINGUE if not self.pronto.get(l))})
+        except Exception as e:
+            print(f"Rapporto lingue non scritto: {e}")
 
     def traduci(self, testo: str, lingua: str) -> str | None:
         if not self._tr or not self.pronto.get(lingua):
@@ -370,6 +398,9 @@ def main() -> int:
     p.add_argument("--massimo", type=int, default=None, help="quante traduzioni nuove al massimo in questo giro")
     a = p.parse_args()
     tr = Traduttore()
+    if not LINGUE_RAPPORTO.exists():   # traduttore non installabile: il rapporto c'è lo stesso (il giro lo salva)
+        scrivi_json(LINGUE_RAPPORTO, {"nota": "Traduttore automatico non disponibile in questo giro.", "data": oggi(),
+                                      "con_modello": [], "senza_modello": list(LINGUE)})
     conta = traduci_tutto(tr, a.solo_termini, a.massimo)
     if getattr(tr, "fallite", 0):
         print(f"ATTENZIONE: {tr.fallite} traduzioni del programma non riuscite: quei testi restano senza italiano")
