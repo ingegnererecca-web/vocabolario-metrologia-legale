@@ -618,7 +618,8 @@ _VOCE_ROMANO_DUE_PUNTI = re.compile(r"(?m)^\s*[IVXL]{1,7}\.\s*([^:\n]{2,100}?)\s
 # Stile croato «1. Zakonsko mjeriteljstvo je dio mjeriteljstva …» (Zakon o mjeriteljstvu, čl. 3): numero, termine, poi "je"/"su"
 _VOCE_ELENCO_JE = re.compile(r"(?m)^\s*\d{1,3}\.\s+([A-ZČĆŠŽĐ][^\n:]{2,80}?)\s+(?=(?:je|su)\b)")
 # Stile colombiano «1. Acreditación. Atestación de tercera parte …» (Decreto 1595 de 2015, art. 2.2.1.7.2.1): numero, termine, punto
-_VOCE_NUMERO_TERMINE_PUNTO = re.compile(r"(?m)^\s*\d{1,3}\.\s+([A-ZÁÉÍÓÚÑ][^\n.]{1,150}?(?:\([^)\n]{1,40}\))?)\.\s+(?=[A-ZÁÉÍÓÚÑ«“\"])")
+# (nelle pagine web il numero, il termine e il punto possono stare su righe separate: «1.⏎Acreditación⏎. Atestación …»)
+_VOCE_NUMERO_TERMINE_PUNTO = re.compile(r"(?m)^[ \t]*\d{1,3}[ \t]*\n?[ \t]*\.[ \t]*\n?[ \t]*([A-ZÁÉÍÓÚÑ][^\n.]{1,150}?(?:\([^)]{1,40}\))?)[ \t]*\n?[ \t]*\.\s+(?=[A-ZÁÉÍÓÚÑ«“\"])")
 _STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA, "trattino": _VOCE_TRATTINO,
                        "titolo_senza_numero": _VOCE_TITOLO_SENZA_NUMERO, "tabella": _VOCE_TABELLA,
                        "parentesi_trattino": _VOCE_PARENTESI_TRATTINO, "romano_due_punti": _VOCE_ROMANO_DUE_PUNTI,
@@ -689,6 +690,8 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
             gruppi = [g for g in v.groups() if g]
             termine = _pulisci(gruppi[-1]) if gruppi else ""
             termine = termine.strip(" ,;.")
+            # "(Sicerco⏎)" di una pagina web spezzata su due righe: nel nome del termine niente spazi dentro le parentesi
+            termine = re.sub(r"\(\s+", "(", re.sub(r"\s+\)", ")", termine))
             # "user interface (VIML 6.08 [2])", "calibration (OIML V 2-200, 2.39) [2]": il rimando alla fonte non fa parte
             # del termine (resta nel testo parola per parola); così la voce si aggancia alla scheda giusta e non ne nasce una doppia
             termine = _RIF_FONTE_NEL_TERMINE.sub("", termine).strip() or termine
