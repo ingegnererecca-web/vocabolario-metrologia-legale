@@ -42,6 +42,7 @@ jobs:
           echo "=====COLLEGAMENTI====="
           python - <<'EOF2'
           import requests, re
+          import re as _re
           from bs4 import BeautifulSoup
           u = "${{ github.event.inputs.url }}"
           dati = "${{ github.event.inputs.post }}"
@@ -70,6 +71,24 @@ jobs:
           z = BeautifulSoup(r.content, "html.parser")
           for a in z.find_all("a", href=True)[:3000]:
               print(a["href"], "|", re.sub(r"\s+", " ", a.get_text()).strip()[:80])
+          print("=====MODULI=====")
+          for f in z.find_all("form"):
+              print("form", f.get("method"), f.get("action"))
+              for i in f.find_all(["input", "select", "button"]):
+                  print("   ", i.name, i.get("name"), i.get("type"), (i.get("value") or "")[:40], [o.get("value") for o in i.find_all("option")][:30] if i.name == "select" else "")
+          print("=====SCRIPT=====")
+          for s in z.find_all("script"):
+              if s.get("src"):
+                  print("src", s["src"])
+              else:
+                  t = s.get_text()
+                  if re.search(r"publication|ajax|fetch\(|XMLHttpRequest|p_type", t):
+                      print("inline:", re.sub(r"\s+", " ", t)[:3000])
+          if cerca:
+              print("=====RIGHE HTML CHE CORRISPONDONO=====")
+              for i, riga in enumerate(r.text.splitlines()):
+                  if _re.search(cerca, riga):
+                      print(f"{i}: {riga.strip()[:400]}")
           EOF2
       - name: Prendi i documenti scaricati dall'ultimo giro
         uses: actions/cache/restore@v4
