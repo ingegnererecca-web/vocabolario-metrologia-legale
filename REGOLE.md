@@ -201,3 +201,10 @@ con la forma «termine = che cosa è». Non entrano: titoli di paragrafo, paragr
 descrittivi o facoltativi («an instrument may be equipped with…»), proposte della rete neurale non confermate da una persona.
 La traduzione rende soltanto ciò che la fonte dice. Nulla del testo ufficiale viene scelto, completato o riassunto di nostra iniziativa.
 Significato semplice, scopo, importanza e disegni restano, come blocchi separati e dichiarati «spiegazione della redazione» (decisione di Maurizio, 17/12/2026).
+
+## Regola 32 - Ricerca che capisce l'intenzione (17/12/2026, Maurizio: "prima di avviare la ricerca fai una conferma di ciò che cerchi con il suggerimento e poi avvii la ricerca. vale per il dubbio sulla ricerca")
+- Codice in sito/ricerca.js, tutto dentro la pagina, nessun servizio esterno. Accanto alla ricerca esatta di sempre.
+- Ricerca chiara (tutte le parole scritte stanno nel nome di almeno un termine): si cerca subito.
+- Ricerca dubbia (parole comuni, frasi, errori di battitura): la pagina chiede prima "Cercava …?" con il termine proposto e fino a tre alternative; la ricerca parte solo dopo la conferma. C'è sempre il tasto "No, cerco le parole così come le ho scritte".
+- Modi di dire comuni (tabella MODI_DI_DIRE in sito/ricerca.js): "contatore della luce", "piombino", "omologazione"... portano alle parole tecniche.
+- Sotto la scheda: "Forse cercava anche…", termini di significato vicino. È solo un aiuto alla ricerca: non cambia e non aggiunge nulla al testo ufficiale né alle spiegazioni.

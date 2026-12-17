@@ -126,6 +126,7 @@
 </footer>
 <script src="vocabolario.js"></script>
 <script src="disegni.js"></script>
+<script src="ricerca.js"></script>
 <script>
 (function () {
   "use strict";
@@ -199,6 +200,25 @@
   }
 
   var risultati = [];
+  // Ricerca che capisce l'intenzione (sito/ricerca.js): se la ricerca è dubbia chiede prima "Cercava …?"
+  var RS = window.RicercaSignificato ? window.RicercaSignificato.prepara(V, { nome: nomeTermine }) : null;
+  var capisci = RS ? window.RicercaSignificato.interfaccia(RS, {
+    dopo: document.querySelector(".ricerca"), scheda: $("scheda"), nome: nomeTermine, nomeOriginale: nomeOriginale,
+    cercaParole: function () { cerca(); },
+    mostraLista: function (lista, etichetta, idDaAprire) {
+      risultati = lista.map(function (s) { return { s: s, punti: 0 }; });
+      disegnaElenco(etichetta);
+      location.hash = "#termine/" + encodeURIComponent(idDaAprire);
+    }
+  }) : null;
+  function filtroAttivo(s) {
+    var fa = $("fAmbito").value, ff = $("fFonte").value, fl = $("fLingua").value, fs = $("fStato").value, defs = s.definizioni || [];
+    if (fa && (s.ambiti || []).indexOf(fa) < 0) return false;
+    if (ff && !defs.some(function (d) { return d.fonte_id === ff; })) return false;
+    if (fl && !defs.some(function (d) { return d.lingua === fl; })) return false;
+    if (fs && statoScheda(s) !== fs) return false;
+    return true;
+  }
   function cerca() {
     var q = piano($("q").value.trim()), fa = $("fAmbito").value, ff = $("fFonte").value, fl = $("fLingua").value, fs = $("fStato").value;
     var parole = q.split(/\s+/).filter(Boolean);
@@ -214,6 +234,13 @@
         if (x.titolo.indexOf(p) === 0) punti += 5; else if (x.titolo.indexOf(p) >= 0) punti += 3; else punti += 1; });
       return { s: x.s, punti: punti };
     }).sort(function (a, b) { return b.punti - a.punti || piano(nomeTermine(a.s)).localeCompare(piano(nomeTermine(b.s))); });
+    if (capisci && capisci.decidi($("q").value, risultati.map(function (r) { return r.s; }), filtroAttivo)) {
+      // ricerca dubbia: si aspetta la conferma, l'elenco resta fermo
+      risultati = [];
+      $("conteggio").textContent = "Confermi sopra che cosa cerca: la ricerca parte dopo la conferma.";
+      $("elenco").innerHTML = '<p class="vuoto" style="padding:12px">In attesa della conferma nel riquadro giallo.</p>';
+      return;
+    }
     disegnaElenco($("q").value.trim());
   }
 
@@ -488,6 +515,7 @@
   $("bCerca").onclick = nuovaRicerca;
   $("q").addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); nuovaRicerca(); } });
   $("bAzzera").onclick = function () {
+    if (capisci) capisci.nascondi();
     $("q").value = ""; ["fAmbito", "fFonte", "fLingua", "fStato"].forEach(function (id) { $(id).value = ""; });
     nuovaRicerca(); $("q").focus();
   };
