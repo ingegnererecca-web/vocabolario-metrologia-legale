@@ -43,7 +43,7 @@ def _pulisci(s: str) -> str:
 _NUM_ART = r"([A-Z]?\d+(?:\s*-?\s*(?:bis|ter|quater|quinquies))?)"
 _TIT_PAR = r"\s*\.?\s*\(\s*[^)\n]{2,80}\)\s*\.?\s*(?:—|-|–)?"
 ART_TITOLO = re.compile(
-    r"(?m)^\s*[«\"“]?\s*(Articolo|Art\.)\s*" + _NUM_ART + r"(?:" + _TIT_PAR + r"\s*$|\s*\.?\s*$|" + _TIT_PAR[:-1] + r")"
+    r"(?m)^\s*[«\"“]?\s*(Articolo|Art\.)\s*" + _NUM_ART + r"(?:" + _TIT_PAR + r"\s*$|\s*\.?\s*$|" + _TIT_PAR[:-1] + r"|\s*\.?\s*Defi\s?nizioni\s*\.?\s*$)"
 )
 
 
@@ -61,10 +61,17 @@ def _sezioni_definizioni(testo: str):
         intestazione = m.group(0)
         corpo = testo[m.end():fine]
         # "Defi nizioni": nei PDF della Gazzetta la legatura "fi" esce seguita da uno spazio
-        if re.search(r"\(\s*Defi\s?nizion", intestazione) or re.match(r"\s*(\(?\s*)?Defi\s?nizion", corpo):
+        # "Art. 2 (Definizioni)" oppure, nelle note della Gazzetta che riportano l'articolo vigente, "“Art. 3. Definizioni."
+        if re.search(r"(?:\(\s*|\.\s*)Defi\s?nizion", intestazione) or re.match(r"\s*(\(?\s*)?Defi\s?nizion", corpo):
+            # l'articolo finisce anche a un titolo di articolo scritto in altro modo ("“Art. 16. Vigilanza del mercato."
+            # nelle note della Gazzetta): le lettere dell'articolo seguente non sono definizioni
+            altro = _QUALSIASI_ART.search(testo, m.end(), fine)
+            if altro:
+                fine = altro.start()
             yield f"{tipo} {numero}", m.end(), fine
 
 
+_QUALSIASI_ART = re.compile(r"(?m)^\s*[«\"“]?\s*(?:Articolo|Art\.)\s*\d+(?:\s*-?\s*(?:bis|ter|quater|quinquies))?\s*[.)]?\s+\S")
 _INTENDE_PER = re.compile(r"(?i)(?:s[’']\s*intende|si intende|si intendono|valgono le seguenti definizioni)[^\n]{0,40}:")
 _PROSSIMO_ARTICOLO = re.compile(r"(?m)^\s*Articolo\s+\d+")
 
@@ -251,9 +258,17 @@ def vocabolario_numerato(testo: str, fonte: dict) -> list[dict]:
         definizione = _pulisci(corpo)
         if len(definizione) < 15:
             continue
+        # Termine spezzato su due righe ("metrological compatibility of" / "measurement results", VIM 2.47):
+        # la riga del termine che finisce con una parola di legamento continua sulla riga dopo
+        termine = _pulisci(v.group(2))
+        righe_dopo = corpo[v.end() - v.start():].split("\n")[1:]
+        for riga in righe_dopo[:2]:
+            if not _termine_tronco(termine) or not riga.strip() or riga.startswith("[["):
+                break
+            termine = _pulisci(termine + " " + riga)
         risultati.append({
             "numero": v.group(1),
-            "termine": _pulisci(v.group(2)),
+            "termine": termine,
             "testo_verbatim": definizione,
             "riferimento": f"voce {v.group(1)}",
             "pagina": _pagina_di(testo, v.start()),
@@ -340,11 +355,23 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
                 v["pagina"] = _pagina_di(testo, inizio_sez + max(dove, 0))
                 if not _voce_senza_numero_valida(v["termine"], v["testo_verbatim"], blocco, dove):
                     continue
+                if _e_sinonimo_di_voce_numerata(blocco, dove):
+                    continue  # "model" sotto "3.7 measurement model / model of measurement" (GUM 102): termine ammesso, non voce nuova
                 if _chiave_termine(v["termine"]) not in gia and not _termine_tronco(v["termine"]):
                     numerate.append(v)
                     gia.add(_chiave_termine(v["termine"]))
+            # una voce numerata seguita da voci senza numero ("3.3.6.6 software separation" poi "data storage device",
+            # "interface"…, R 61-1) finisce dove comincia la prima di quelle: la definizione non deve inglobare le vicine
+            inizi = [v["testo_verbatim"][:70] for v in numerate if v.get("numero") is None]
+            for v in numerate:
+                if v.get("numero") is None:
+                    continue
+                tagli = [v["testo_verbatim"].find(i, len(v["termine"]) + 20) for i in inizi if len(i) >= 40]
+                tagli = [t for t in tagli if t > 0]
+                if tagli:
+                    v["testo_verbatim"] = v["testo_verbatim"][:min(tagli)].rstrip()
             # un titolo numerato ("3.2 Mode of use") il cui testo comincia con una delle voci senza numero è un titolo, non un termine
-            aggiunte = [v["termine"] for v in numerate if v.get("numero") is None]
+            aggiunte = [v["testo_verbatim"][:60] for v in numerate if v.get("numero") is None]
             numerate = [v for v in numerate if v.get("numero") is None
                         or not any(v["testo_verbatim"].startswith(f"{v['numero']} {v['termine']} {t}") for t in aggiunte)]
         risultati.extend(numerate)
@@ -353,6 +380,30 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
 
 # Parole che in un "termine" senza numero rivelano un pezzo di frase ("box which fully encloses the object")
 _PAROLE_DI_FRASE = re.compile(r"\b(?:which|that|who|whose|starting|carried|having|provided|especially|not|from|than|as|at|under|with|all|any|such|into|about|between|during|when|where|while|also|either|neither)\b", re.I)
+
+
+_RIGA_NUMERATA = re.compile(r"^\s*(?:T|[A-Z]?\d{1,2})(?:\.\d{1,3})+\.?(?:[ \t]+\S.*)?$")
+_RIGA_NUMERO_SOLO = re.compile(r"^\s*(?:T|[A-Z]?\d{1,2})(?:\.\d{1,3})+\.?\s*$")
+
+
+def _e_sinonimo_di_voce_numerata(blocco: str, dove: int) -> bool:
+    """Riga corta che sta subito sotto il numero di una voce scritta alla maniera del VIM (numero da solo su una riga,
+    poi il termine e i termini ammessi su righe corte: "3.7" / "measurement model" / "model of measurement" / "model"):
+    è un termine ammesso della stessa voce, non una voce a sé. Sotto un titolo numerato con il testo in riga
+    ("3.1 General", "3.2 Mode of use") le righe corte sono invece voci vere (R 91-1)."""
+    if dove < 0:
+        return False
+    righe = blocco[:dove].split("\n")
+    for riga in reversed(righe[-5:]):
+        if not riga.strip():
+            return False
+        if _RIGA_NUMERO_SOLO.match(riga):
+            return True
+        if _RIGA_NUMERATA.match(riga):
+            return False
+        if len(riga.strip()) > 60 or riga.rstrip().endswith((".", ";")):
+            return False
+    return False
 
 
 def _voce_senza_numero_valida(termine: str, testo: str, blocco: str, dove: int) -> bool:
@@ -554,7 +605,8 @@ _VOCE_NUMERO_TITOLO_IN_RIGA = re.compile(r"(?m)^\s*[A-Z]\.\d+\.\d+\s+([A-Z][^\n]
 _VOCE_TRATTINO = re.compile(r"(?m)^\s*[–—-]\s*([^:\n]{2,100}?)\s*:")
 # Stile «measurement data⏎data used during the measurement process⏎Note: …» (OIML D 31:2023, capitolo 3): voci senza numero,
 # termine su una riga corta che inizia in minuscolo, definizione sulla riga dopo (lunga, in minuscolo). Solo su richiesta della fonte.
-_VOCE_TITOLO_SENZA_NUMERO = re.compile(r"(?m)^[ \t]*([a-z][a-z0-9 ()/'’,-]{1,60}?)[ \t]*\n(?=[ \t]*[a-z(][^\n]{28,})")
+# il termine può portare in coda il rimando alla fonte: "interface (OIML D 31 [9])", "module (VIML, 4.04 [2])" (R 61-1)
+_VOCE_TITOLO_SENZA_NUMERO = re.compile(r"(?m)^[ \t]*([a-z][a-z0-9 ()/'’,-]{1,60}?(?:[ \t]*\((?:[^()\n]|\[[^\]\n]*\])*\))?)[ \t]*\n(?=[ \t]*[a-z(][^\n]{28,})")
 # Stile «[[VOCE]] termine⏎definizione»: righe delle tabelle Term | Definition scritte dal lettore dei PDF (guide WELMEC 7.x)
 _VOCE_TABELLA = re.compile(r"(?m)^\[\[VOCE\]\][ \t]*([^\n]{2,90})[ \t]*\n(?=\S)")
 _STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA, "trattino": _VOCE_TRATTINO,
@@ -625,6 +677,9 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
             gruppi = [g for g in v.groups() if g]
             termine = _pulisci(gruppi[-1]) if gruppi else ""
             termine = termine.strip(" ,;.")
+            if "titolo_senza_numero" in richiesti:
+                # "user interface (VIML 6.08 [2])": il rimando alla fonte non fa parte del termine
+                termine = _RIF_FONTE_NEL_TERMINE.sub("", termine).strip() or termine
             if "titolo_senza_numero" in richiesti and not sembra_un_termine(termine):
                 continue
             if _TERMINE_PREPOSIZIONE.match(termine):

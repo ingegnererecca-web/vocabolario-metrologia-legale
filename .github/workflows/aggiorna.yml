@@ -82,6 +82,8 @@ jobs:
         run: python strumenti/incongruenze.py
       - name: Prepara la pagina web (tutte le schede, con lo stato di ciascuna)
         run: python strumenti/costruisci_sito.py
+      - name: Controllo di qualità di ogni scheda (dati/rapporto_qualita.json)
+        run: python strumenti/qualita.py || echo "controllo di qualità non riuscito, il giro continua"
       - name: Che cosa è cambiato rispetto al giro precedente (pagina Novità)
         run: python strumenti/novita.py --precedente /tmp/vocabolario_precedente.json
       - name: "Riquadro della fonte: ritaglio del documento originale con la definizione evidenziata"

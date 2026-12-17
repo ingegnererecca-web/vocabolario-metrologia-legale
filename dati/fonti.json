@@ -698,28 +698,33 @@
       "categoria": "estero",
       "testo_ufficiale_italiano": false,
       "formato": "html",
-      "estrattore": null,
+      "estrattore": "definizioni_generiche",
       "in_vigore": true,
       "url_verificato": false,
       "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
       "id": "fr-decret-2001-387",
       "ente": "Francia (Governo) - testo ufficiale in francese",
       "titolo": "Décret n° 2001-387 du 3 mai 2001 relatif au contrôle des instruments de mesure",
-      "edizione": "testo consolidato su Légifrance (versione in vigore)",
+      "edizione": "testo consolidato su Légifrance, in vigore al 17 dicembre 2026",
       "lingua_originale": "fr",
       "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000579193",
       "url_alternativi": [
         "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000579193/2015-03-26"
       ],
       "stile": "elenco",
-      "sezione": "Décret 2001-387",
+      "sezione": "Décret 2001-387, art. 5-1 e 5-2",
       "controllo_contenuto": "instruments de mesure",
-      "nota": "Il PDF consolidato del Ministero non esiste più dal 17/12/2026 (sito confluito in entreprises.gouv.fr, 404): si archivia il testo consolidato ufficiale su Légifrance. Il decreto non ha un articolo di definizioni: l'unica definizione è in linea nell'art. 1 (\"on entend par instruments de mesure, …\"), letta il 17/12/2026 nel navigatore; fonte archiviata, nessuna estrazione automatica."
+      "nota": "Légifrance rifiuta i programmi: il testo consolidato è stato copiato il 17/12/2026 dal navigatore (pagina JORFTEXT000000579193, versione in vigore) in dati/fonti_caricate/fr-decret-2001-387.html. Le definizioni sono nell'art. 5-1 (II) e nell'art. 5-2: voci «1° “ Termine ” : definizione».",
+      "sezione_intera": true,
+      "ritaglio": {
+        "da": "(?m)^Article 5-1\\s*$",
+        "a": "(?m)^Article 5-3\\s*$"
+      }
     },
     {
       "categoria": "estero",
       "testo_ufficiale_italiano": false,
-      "formato": "pdf",
+      "formato": "html",
       "estrattore": null,
       "in_vigore": true,
       "url_verificato": false,
@@ -727,18 +732,14 @@
       "id": "fr-arrete-2001-12-31",
       "ente": "Francia (Ministero) - testo ufficiale in francese",
       "titolo": "Arrêté du 31 décembre 2001 fixant les modalités d'application du décret 2001-387",
-      "edizione": "testo consolidato 2009 del Ministero",
+      "edizione": "testo consolidato su Légifrance, in vigore al 17 dicembre 2026",
       "lingua_originale": "fr",
-      "url": "https://metrologie.entreprises.gouv.fr/files_metrologie/files/reglemen/textes/arr-20011231-cons2009.pdf",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000776201",
       "url_alternativi": [
-        "https://metrologie.entreprises.gouv.fr/files_metrologie/files/reglemen/textes/arr-31122001.pdf",
-        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000422913",
-        "https://www.entreprises.gouv.fr/files/directions_services/metrologie/reglemen/textes/arr-20011231-cons2009.pdf"
+        "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000776201/2025-05-26"
       ],
-      "stile": "elenco",
-      "sezione": "Arrêté 31/12/2001",
       "controllo_contenuto": "instruments de mesure",
-      "nota": "I PDF del Ministero (metrologie.entreprises.gouv.fr) non esistono più dal 17/12/2026 (404); su Légifrance l'identificativo non è ancora stato trovato (JORFTEXT000000770536 è un altro arrêté). Fonte registrata, testo da recuperare. 17/12/2026: il sito metrologie.entreprises.gouv.fr non esiste più; su Légifrance l'arrêté dovrebbe essere JORFTEXT000000422913 (trovato con una ricerca, pagina non aperta: Légifrance rifiuta i programmi). Serve il PDF caricato a mano in dati/fonti_caricate/fr-arrete-2001-12-31.pdf."
+      "nota": "Légifrance rifiuta i programmi: il testo consolidato è stato copiato il 17/12/2026 dal navigatore (pagina JORFTEXT000000776201) in dati/fonti_caricate/fr-arrete-2001-12-31.html. L'arrêté non contiene un elenco di definizioni (controllato il 17/12/2026): fonte archiviata come prova, nessuna estrazione automatica."
     },
     {
       "categoria": "oiml",
@@ -1172,6 +1173,59 @@
       "in_vigore": true,
       "url_verificato": false,
       "nota": "PDF a due colonne nella stessa lingua (letto per colonne); capitolo 2 unità SI e capitolo 4 altre unità: termine = nome dell'unità, definizione = frase «The metre is…»."
+    },
+    {
+      "id": "it-dlgs-80-2016",
+      "ente": "Repubblica Italiana",
+      "titolo": "Decreto legislativo 18 maggio 2016, n. 80 - Attuazione della direttiva 2014/30/UE (compatibilità elettromagnetica)",
+      "edizione": "GU Serie Generale n. 121 del 25.5.2016, Supplemento Ordinario",
+      "categoria": "legge_it",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2016/05/25/121/so/16/sg/pdf",
+      "formato": "pdf",
+      "estrattore": "atto_it_definizioni",
+      "diritti": "libero: atto ufficiale (art. 5 legge 633/1941)",
+      "in_vigore": true,
+      "url_verificato": false,
+      "url_alternativi": [
+        "https://www.gazzettaufficiale.it/eli/gu/2016/05/25/121/so/15/sg/pdf",
+        "https://www.gazzettaufficiale.it/eli/gu/2016/05/25/121/so/17/sg/pdf",
+        "https://www.gazzettaufficiale.it/eli/gu/2016/05/25/121/sg/pdf"
+      ],
+      "colonne": 2,
+      "controllo_contenuto": "18 maggio 2016, n. 80",
+      "ritaglio": {
+        "da": "DECRETO LEGISLATIVO\\s+18\\s+maggio\\s+2016\\s*,?\\s*n\\.\\s*8\\s*0(?!\\s*\\d)",
+        "a": "(?m)^\\s*(?:(?:DECRETO LEGISLATIVO|DECRETO-LEGGE|DECRETO|LEGGE|DECRETO DEL PRESIDENTE[A-Z ]*|DELIBERA|ORDINANZA|DETERMINA|PROVVEDIMENTO)\\s+\\d{1,2}\\s+\\w+\\s+2016\\s*,?\\s*n\\.\\s*(?!8\\s*0(?!\\s*\\d))\\d(?:\\s*\\d)*|(?:ESTRATTI, SUNTI E COMUNICATI|CIRCOLARI|CONCORSI ED ESAMI|ATTI DEGLI ORGANI COSTITUZIONALI|DECRETI E DELIBERE DI ALTRE AUTORIT)\\b)"
+      },
+      "nota": "Aggiunta il 17/12/2026: Maurizio cercava «compatibilità» e la compatibilità elettromagnetica non era definita da nessuna fonte. Art. 2 (Definizioni). Stesso Supplemento Ordinario n. 16 alla GU n. 121 del 25/5/2016 dei d.lgs. 83 e 84.",
+      "righe_di_servizio": [
+        "^—\\s*\\d+\\s*—?$",
+        "^\\d{1,2}-\\d{1,2}-\\d{4}\\s+GAZZETTA UFFICIALE.*$",
+        "^.*REPUBBLICA ITALIANA\\s+Serie generale\\s*-\\s*n\\.\\s*\\d+$",
+        "^\\d{1,3}$"
+      ],
+      "legature": true
+    },
+    {
+      "id": "ue-2014-30",
+      "ente": "Unione europea (Parlamento europeo e Consiglio)",
+      "titolo": "Direttiva 2014/30/UE concernente l'armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica (rifusione)",
+      "edizione": "26 febbraio 2014, GU UE L 96 del 29.3.2014",
+      "categoria": "ue",
+      "lingua_originale": "it",
+      "testo_ufficiale_italiano": true,
+      "url": "https://publications.europa.eu/resource/celex/32014L0030",
+      "formato": "html",
+      "estrattore": "atto_ue_definizioni",
+      "diritti": "libero: atti ufficiali UE riproducibili citando la fonte",
+      "in_vigore": true,
+      "url_verificato": false,
+      "url_alternativi": [
+        "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32014L0030"
+      ],
+      "nota": "Aggiunta il 17/12/2026 per la definizione di «compatibilità elettromagnetica» (art. 3, punto 4) e dei termini collegati (perturbazione elettromagnetica, immunità, ambiente elettromagnetico)."
     }
   ]
 }

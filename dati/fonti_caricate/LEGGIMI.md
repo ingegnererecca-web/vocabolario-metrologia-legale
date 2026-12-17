@@ -14,3 +14,6 @@ PDF ufficiale https://laws-lois.justice.gc.ca/PDF/W-6.pdf (Weights and Measures 
 "Current to November 29, 2026", ultima modifica 20 novembre 2026), scaricato da Maurizio con il suo navigatore il 17/12/2026 e caricato qui.
 Il programma legge la colonna inglese (colonne 2, lingue en/fr), toglie intestazioni e piè di pagina e ricuce le parole spezzate a fine riga.
 Le 12 definizioni della sezione 2 coincidono parola per parola con quelle lette prima dalla pagina FullText.html (ca-wma.txt, ora tolto).
+
+## Francia (17/12/2026)
+- `fr-decret-2001-387.html` e `fr-arrete-2001-12-31.html`: testo consolidato di Légifrance (JORFTEXT000000579193 e JORFTEXT000000776201, versione in vigore al 17/12/2026), copiato dal navigatore perché Légifrance rifiuta i programmi e i PDF del Ministero non esistono più. Il file contiene il testo della pagina dentro `<pre>`, con l'indirizzo di origine nel `<meta name="source">`.
