@@ -322,7 +322,15 @@ def sembra_un_termine(termine: str) -> bool:
         return False
     if re.sub(r"[^a-z ]", "", termine.lower()).strip() in _TITOLI_NON_TERMINI:
         return False
+    if _INIZIO_FRASE.match(termine) or _FINE_FRASE.search(termine):
+        return False  # "a load receptor", "been verified previously", "immune during": pezzi di frase, non termini
     return not _FRASE.search(termine)
+
+
+# Un termine non comincia con un articolo indeterminativo, una preposizione o un verbo ausiliare seguiti da spazio
+# ("in-service light indicator" e "no-load reference value" invece sono termini) e non finisce con una parola di servizio
+_INIZIO_FRASE = re.compile(r"^(?:a|an|and|or|of|in|on|at|by|for|with|to|from|under|into|between|been|that|which|is|are|was|were|has|have|had|be|as|if|when|where|not)\s", re.I)
+_FINE_FRASE = re.compile(r"\s(?:a|an|the|and|or|of|in|on|at|by|for|with|to|from|under|into|between|that|which|is|are|was|were|has|have|had|be|as|if|when|where|not|its|their|any|each|during)$", re.I)
 
 
 _REQUISITO = re.compile(r"\b(shall|must|should)\b|\b(deve|devono|dovrà|dovranno)\b", re.I)

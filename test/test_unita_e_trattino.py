@@ -52,3 +52,11 @@ def test_rimando_alla_fonte_fuori_dal_termine_oiml():
     voci = {v["termine"]: v for v in terminologia_oiml(testo, {})}
     assert set(voci) == {"Error (of indication)", "Intrinsic error", "fault limit"}
     assert voci["Intrinsic error"]["testo_verbatim"].startswith("T.5.5.2 Intrinsic error [VIM: 1993, 5.4] Error of")
+
+
+def test_pezzi_di_frase_non_sono_termini():
+    from estrai import sembra_un_termine
+    for t in ["a load receptor", "been verified previously", "between the calibration under ideal conditions and actual", "immune during", "for rated operating conditions"]:
+        assert not sembra_un_termine(t), t
+    for t in ["no-load reference value", "in-service light indicator", "the Directive", "Being in service (use)", "Capacity"]:
+        assert sembra_un_termine(t), t
