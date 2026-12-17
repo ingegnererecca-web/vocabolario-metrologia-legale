@@ -1063,6 +1063,13 @@
     puntoscuro: '<circle cx="9" cy="8" r="5" fill="#1f3a5f"/>',
     barraverde: '<rect x="1" y="4" width="16" height="8" fill="#9fd3b5" stroke="#1f3a5f" stroke-width=".8"/>',
     bandarossa: '<rect x="1" y="4" width="16" height="8" fill="#c0392b" fill-opacity=".3"/>',
+    frecciagiu: '<line x1="9" y1="1" x2="9" y2="11" stroke="#0b6bcb" stroke-width="2"/><path d="M9 15.5 L5.5 10 L12.5 10 Z" fill="#0b6bcb"/>',
+    tacche: '<line x1="5" y1="2" x2="5" y2="14" stroke="#c0392b" stroke-width="2"/><line x1="13" y1="2" x2="13" y2="14" stroke="#c0392b" stroke-width="2"/>',
+    ondablu: '<path d="M1 12 H5 V5 H12 V12 H17" fill="none" stroke="#0b6bcb" stroke-width="1.8"/>',
+    ondaverde: '<path d="M1 12 H5 V5 H12 V12 H17" fill="none" stroke="#1b8a4b" stroke-width="1.8"/>',
+    gradinoblu: '<path d="M1 13 H6 V8 H11 V3 H17" fill="none" stroke="#0b6bcb" stroke-width="1.8"/>',
+    frecciarossa: '<line x1="2" y1="8" x2="14" y2="8" stroke="#c0392b" stroke-width="1.8"/><path d="M17.5 8 L13 5 L13 11 Z" fill="#c0392b"/>',
+    tickrosso: '<line x1="9" y1="1" x2="9" y2="15" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="3 2"/>',
     verde: '<circle cx="9" cy="8" r="5" fill="#1b8a4b"/>',
     fascia: '<rect x="1" y="3" width="16" height="10" fill="#1b8a4b" fill-opacity=".18"/><line x1="1" y1="3" x2="17" y2="3" stroke="#1b8a4b" stroke-width="1.6"/><line x1="1" y1="13" x2="17" y2="13" stroke="#1b8a4b" stroke-width="1.6"/>',
     erroreblu: '<rect x="1" y="3" width="16" height="10" rx="2" fill="#fff" stroke="#0b6bcb"/><text x="9" y="11.5" font-size="8.5" font-weight="bold" font-family="Arial" text-anchor="middle" fill="#0b6bcb">E</text>',
@@ -1074,7 +1081,7 @@
     "valore del campione": "peso", "quantità nominale": "scatola", "grandezza misurata (misurando)": "peso"
   };
   var MKO_ID = {
-    "guasto": { "guasto": "anellorosso", "errore dello strumento": "lineablu" },
+    "guasto": { "guasto": "anellorosso", "errore dello strumento": "lineablu", "errore intrinseco": "lineablu" },
     "guasto-significativo": { "limite di guasto fissato dalla norma": "limiterosso" }, "limite-di-guasto": { "limite di guasto fissato dalla norma": "limiterosso" },
     "deriva-strumentale": { "deriva": "linearossa" },
     "curva-di-taratura": { "funzione inversa: dalla lettura al valore": "lineablu", "valore della grandezza (dal campione)": "puntorosso" },
@@ -1091,13 +1098,26 @@
     "errore-di-durabilita": { "errore di durabilità": "lineablu", "errore intrinseco dopo il periodo di uso o di prova": "lineablu", "errore intrinseco iniziale": "lineablu" },
     "errore-di-durabilita-significativo": { "errore di durabilità": "lineablu", "valore limite fissato dalla norma": "fascia" },
     "banda-morta": { "intervallo in cui l'indicazione non si muove quando la grandezza cambia verso": "bandarossa" },
+    "strumento-di-misura": { "grandezza misurata": "peso" },
+    "strumento-per-pesare": { "massa": "peso", "forza peso sul piatto": "frecciagiu" },
+    "strumenti-di-misurazione-per-i-controlli-della-velocita": { "velocità del veicolo": "display", "distanza nota tra i due punti di rilevamento": "frecciaverde", "tempo misurato per percorrerla": "tacche" },
+    "strumenti-di-misurazione-per-la-sorveglianza-della-fase-rossa-ai-semafori": { "tempo trascorso dall'accensione del rosso al passaggio sulla linea": "puntorosso" },
+    "trasduttore-di-misura": { "grandezza d'ingresso (per esempio la forza)": "ondablu", "grandezza d'uscita (per esempio una tensione elettrica)": "ondaverde" },
+    "sensibilita-di-un-sistema-di-misura": { "sensibilità": "lineablu", "variazione dell'indicazione": "tag:Δy:#c0392b", "variazione della grandezza misurata": "tag:Δx:#c0392b" },
+    "soglia-di-discriminazione": { "piccola variazione della grandezza misurata": "frecciarossa", "variazione dell'indicazione": "gradinoblu" },
+    "selettivita-di-un-sistema-di-misura": { "grandezza che si vuole misurare": "frecciagiu" },
+    "stabilita-di-uno-strumento-di-misura": { "indicazione allo stesso misurando nel tempo": "linearossa" },
+    "tempo-di-risposta-al-gradino": { "tempo di risposta": "tickrosso", "indicazione finale stabile": "tratteggio", "scostamento ammesso": "fascia" },
+    "risoluzione": { "risoluzione: il più piccolo passo leggibile": "tag:d:#0b6bcb" }, "risoluzione-di-un-dispositivo-visualizzatore": { "risoluzione: il più piccolo passo leggibile": "tag:d:#0b6bcb" },
     "incertezza-tipo": { "scarto tipo sperimentale delle letture": "frecciablu", "singola lettura": "curva", "media": "tratteggio" },
     "incertezza-estesa": { "incertezza estesa": "bandaU" }, "fattore-di-copertura": { "incertezza estesa": "bandaU" },
     "intervallo-di-copertura": { "valore misurato": "tratteggio", "incertezza estesa": "bandau" }, "incertezza-di-misura": { "valore misurato": "tratteggio", "incertezza estesa": "bandau" },
     "risultato-di-misura": { "valore misurato attribuito": "tratteggio", "incertezza estesa": "bandau" },
     "probabilita-di-copertura": { "intervallo di copertura": "bandau" }, "incertezza-obiettivo": { "incertezza ottenuta": "bandau" }
   };
-  function icona(k) { return MK[k] ? '<svg ' + NS + ' viewBox="0 0 18 16" width="18" height="16" class="mk" aria-hidden="true">' + MK[k] + '</svg>' : ''; }
+  function icona(k) {
+    if (k && k.indexOf('tag:') === 0) { var q = k.split(':'); return '<svg ' + NS + ' viewBox="0 0 18 16" width="18" height="16" class="mk" aria-hidden="true"><rect x="0.5" y="2" width="17" height="12" rx="2" fill="#fff" stroke="' + q[2] + '"/><text x="9" y="11.5" font-size="8.5" font-weight="bold" font-family="Arial" text-anchor="middle" fill="' + q[2] + '">' + q[1] + '</text></svg>'; }
+    return MK[k] ? '<svg ' + NS + ' viewBox="0 0 18 16" width="18" height="16" class="mk" aria-hidden="true">' + MK[k] + '</svg>' : ''; }
   /* sceglie il pallino dal significato del simbolo e solo se quell'elemento c'è davvero nel disegno */
   function pallino(sig, dis, conBersaglio) {
     if (/^numero/.test(sig)) return '';
