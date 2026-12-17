@@ -485,7 +485,9 @@ def sembra_un_requisito(definizione: str) -> bool:
     return bool(_REQUISITO.search(definizione[:220])) or bool(_PRESCRIZIONE_DEBOLE.match(definizione.strip()))
 
 
-_RIF_FONTE_NEL_TERMINE = re.compile(r"\s*[\[(](?:adapted from |from |see )?(?:VIM3?|VIML|OIML|ISO|IEC|JCGM|GUM)\b(?:[^\])]|\[[^\]]*\])*[\])]\s*$", re.I)
+# "calibration (OIML V 2-200, 2.39) [2]", "drift (adapted from OIML V 2-200 4.21)", "y [VIM:1993, 5.20 [1]]",
+# "accreditation (ISO/IEC 17000:2004; 5.6) [1]1": rimando alla fonte, con eventuale numero di bibliografia in coda
+_RIF_FONTE_NEL_TERMINE = re.compile(r"(?:\s*[\[(](?:adapted from |from |see )?(?:VIM3?|VIML|OIML|ISO|IEC|JCGM|GUM)\b(?:[^\])]|\[[^\]]*\])*[\])])?(?:\s*\[\d{1,2}\]\d?)*\s*$", re.I)
 
 
 def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
@@ -677,9 +679,9 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
             gruppi = [g for g in v.groups() if g]
             termine = _pulisci(gruppi[-1]) if gruppi else ""
             termine = termine.strip(" ,;.")
-            if "titolo_senza_numero" in richiesti:
-                # "user interface (VIML 6.08 [2])": il rimando alla fonte non fa parte del termine
-                termine = _RIF_FONTE_NEL_TERMINE.sub("", termine).strip() or termine
+            # "user interface (VIML 6.08 [2])", "calibration (OIML V 2-200, 2.39) [2]": il rimando alla fonte non fa parte
+            # del termine (resta nel testo parola per parola); così la voce si aggancia alla scheda giusta e non ne nasce una doppia
+            termine = _RIF_FONTE_NEL_TERMINE.sub("", termine).strip() or termine
             if "titolo_senza_numero" in richiesti and not sembra_un_termine(termine):
                 continue
             if _TERMINE_PREPOSIZIONE.match(termine):
