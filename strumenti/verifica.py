@@ -21,6 +21,14 @@ ETICHETTA_REDAZIONE = "spiegazione della redazione"
 ETICHETTA_TRADUZIONE = "traduzione di servizio, non ufficiale"
 
 
+def etichetta_di_traduzione_valida(etichetta) -> bool:
+    """Regola 6: l'etichetta deve dichiarare che è una traduzione e che non è ufficiale.
+    Vanno bene "traduzione di servizio, non ufficiale", "traduzione automatica di servizio, non ufficiale"
+    e "traduzione della redazione, non ufficiale"."""
+    e = (etichetta or "").lower()
+    return "traduzione" in e and "non ufficiale" in e
+
+
 def errori_struttura(scheda: dict, fonti: dict) -> list[str]:
     e = []
     for campo in ("id", "definizioni", "significato_semplice", "scopo", "storico"):
@@ -39,7 +47,7 @@ def errori_struttura(scheda: dict, fonti: dict) -> list[str]:
             e.append(f"definizione {i}: manca articolo/paragrafo (regola 7)")
         if not d.get("testo_ufficiale_italiano"):
             t = d.get("traduzione_italiana") or {}
-            if t.get("testo") and t.get("etichetta") != ETICHETTA_TRADUZIONE:
+            if t.get("testo") and not etichetta_di_traduzione_valida(t.get("etichetta")):
                 e.append(f"definizione {i}: la traduzione deve dire '{ETICHETTA_TRADUZIONE}' (regola 6)")
     return e
 

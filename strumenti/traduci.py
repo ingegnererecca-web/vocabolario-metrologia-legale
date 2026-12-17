@@ -53,19 +53,31 @@ class Traduttore:
             print(f"Indice dei modelli non raggiungibile ({e}); uso i modelli già installati")
             disponibili = []
         installati = {(p.from_code, p.to_code) for p in pacchetti.get_installed_packages()}
-        for lingua in LINGUE:
-            if (lingua, "it") in installati:
-                self.pronto[lingua] = True
-                continue
-            pacc = [p for p in disponibili if p.from_code == lingua and p.to_code == "it"]
+
+        def installa(da: str, a: str) -> bool:
+            if (da, a) in installati:
+                return True
+            pacc = [p for p in disponibili if p.from_code == da and p.to_code == a]
             if not pacc:
-                continue
+                return False
             try:
                 pacchetti.install_from_path(pacc[0].download())
-                self.pronto[lingua] = True
-                print(f"Modello {lingua}->it installato")
+                installati.add((da, a))
+                print(f"Modello {da}->{a} installato")
+                return True
             except Exception as e:
-                print(f"Modello {lingua}->it non installabile: {e}")
+                print(f"Modello {da}->{a} non installabile: {e}")
+                return False
+
+        for lingua in LINGUE:
+            if installa(lingua, "it"):
+                self.pronto[lingua] = True
+            elif lingua != "en" and installa(lingua, "en") and installa("en", "it"):
+                # Argos non ha il modello diretto (es. spagnolo->italiano): passa dall'inglese
+                self.pronto[lingua] = True
+                print(f"Lingua {lingua}: traduzione passando dall'inglese ({lingua}->en->it)")
+            else:
+                print(f"Lingua {lingua}: nessun modello disponibile, resta senza traduzione")
 
     def traduci(self, testo: str, lingua: str) -> str | None:
         if not self._tr or not self.pronto.get(lingua):
