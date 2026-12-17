@@ -23,10 +23,11 @@ from pathlib import Path
 
 from comune import CACHE, SITO, leggi_json, scrivi_json
 
-ZOOM = 1.35          # nitidezza della fotografia
-QUALITA_JPG = 58
+ZOOM = 1.3          # nitidezza della fotografia
+QUALITA_JPG = 50
 ALTEZZA_MAX = 210   # punti tipografici: oltre, il ritaglio mostra solo l'inizio della definizione
-MARGINE = 26        # righe di contesto sopra e sotto
+MARGINE = 26        # per trovare la larghezza della colonna
+CONTESTO = 160      # punti di documento sopra e sotto la definizione, da scorrere con il mouse nel riquadro
 
 
 def norm(s: str) -> str:
@@ -115,8 +116,10 @@ class Documento:
             vicine = [w for w in ws if w[3] > y0 - MARGINE and w[1] < y1 + MARGINE and w[2] > x0 - 5 and w[0] < x1 + 5]
             for w in vicine:
                 x0, x1 = min(x0, w[0]), max(x1, w[2])
-        alto = min([w[1] for w in vicine if w[3] > y0 - MARGINE] + [y0])
-        basso = max([w[3] for w in vicine if w[1] < y1 + MARGINE] + [y1])
+        # contesto da scorrere: le righe intere della stessa colonna fino a CONTESTO punti sopra e sotto
+        colonna = [w for w in ws if w[2] > x0 - 5 and w[0] < x1 + 5]
+        alto = min([w[1] for w in colonna if w[1] >= y0 - CONTESTO and w[3] <= y0 + 1] + [y0])
+        basso = max([w[3] for w in colonna if w[3] <= y1 + CONTESTO and w[1] >= y1 - 1] + [y1])
         clip = pymupdf.Rect(x0 - 8, alto - 4, x1 + 8, basso + 4) & pagina.rect
         if clip.is_empty or clip.width < 20 or clip.height < 8:
             return None
@@ -127,7 +130,8 @@ class Documento:
             pagina.delete_annot(nota)
         uscita.parent.mkdir(parents=True, exist_ok=True)
         pix.save(str(uscita), jpg_quality=QUALITA_JPG)
-        return p0 + 1
+        # dove comincia l'evidenziato, in frazione dell'altezza: la pagina apre il riquadro lì
+        return p0 + 1, round(max(0.0, (y0 - clip.y0) / clip.height), 4)
 
 
 def documento_di(id_fonte: str, cache: Path):
@@ -195,7 +199,8 @@ def main(argv=None) -> int:
                     fatte[imp] = None
             if fatte[imp]:
                 # pagina HTML convertita: il numero di pagina non esiste nell'originale e non si scrive
-                o["ritaglio"] = {"img": rel, "pagina": None if f.suffix.lower() in (".html", ".htm") else fatte[imp]}
+                pg, inizio = fatte[imp]
+                o["ritaglio"] = {"img": rel, "pagina": None if f.suffix.lower() in (".html", ".htm") else pg, "inizio": inizio}
                 fatti += 1
             else:
                 mancati += 1

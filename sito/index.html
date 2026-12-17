@@ -48,9 +48,11 @@
   .ok { color:var(--verde); } .no { color:var(--arancio); } .neutro { color:var(--grigio); }
   .verbatim { font-family: Georgia, "Times New Roman", serif; font-size:1.05rem; white-space:pre-wrap; }
   .fonte { font-size:.88rem; color:#333; margin-top:8px; }
-  .riquadro { display:block; max-width:520px; margin:6px 0 4px; border:1px solid #b9c2cf; border-radius:6px; background:#fff; overflow:hidden; text-decoration:none; box-shadow:0 1px 3px rgba(0,0,0,.08); }
-  .riquadro img { display:block; width:100%; height:auto; max-height:150px; object-fit:cover; object-position:top left; }
-  .riquadro .riq-nota { display:block; font-size:.75rem; color:#456; background:#f3f6fa; border-top:1px solid #dde3ea; padding:2px 8px; }
+  .riquadro { display:block; max-width:560px; margin:6px 0 4px; border:1px solid #b9c2cf; border-radius:6px; background:#fff; overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  .riquadro .riq-scorri { height:170px; overflow-y:auto; overflow-x:hidden; cursor:grab; touch-action:pan-y; overscroll-behavior:contain; user-select:none; }
+  .riquadro .riq-scorri.trascina { cursor:grabbing; }
+  .riquadro img { display:block; width:100%; height:auto; pointer-events:none; }
+  .riquadro .riq-nota { display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; font-size:.75rem; color:#456; background:#f3f6fa; border-top:1px solid #dde3ea; padding:2px 8px; }
   .riquadro:hover { border-color:#1d4f91; }
   .fonte a { color:var(--blu2); word-break:break-all; }
   .vuoto { color:var(--grigio); font-style:italic; }
@@ -223,12 +225,36 @@
       (conProva ? prova(fid, true) : '');
   }
   function riquadro(fid, rif, x) {
+    /* Maurizio, 17/12 22:03: "voglio che col mouse scorra il riquadro del pdf": il riquadro è una finestrella
+       sul documento originale che si scorre con la rotella o trascinando; si apre sul punto evidenziato. */
     var r = x && x.ritaglio; if (!r || !r.img) return '';
     var f = V.fonti[fid] || {}, u = indirizzoFonte(f, r.pagina) || ((V.archivio || {})[fid] || {}).url_prova || "";
-    var img = '<img loading="lazy" src="' + esc(BASE_RITAGLI + r.img) + '" alt="Il punto del documento originale dove compare la definizione" onerror="this.closest(\'.riquadro\').style.display=\'none\'">';
-    return '<a class="riquadro" href="' + esc(u || "#") + '" target="_blank" rel="noopener" title="' + esc(nomeIntero(f, fid, rif)) + ' – apri la fonte">' + img +
-      '<span class="riq-nota">' + (r.pagina ? 'pag. ' + esc(r.pagina) + ' del documento originale' : 'testo del documento originale') + ' · apri la fonte ↗</span></a>';
+    var img = '<img src="' + esc(BASE_RITAGLI + r.img) + '" draggable="false" alt="Il documento originale nel punto dove compare la definizione" onerror="this.closest(\'.riquadro\').style.display=\'none\'">';
+    return '<div class="riquadro" title="' + esc(nomeIntero(f, fid, rif)) + '"><div class="riq-scorri" data-inizio="' + esc(r.inizio == null ? 0 : r.inizio) + '">' + img + '</div>' +
+      '<div class="riq-nota"><span>↕ scorra con il mouse' + (r.pagina ? ' · pag. ' + esc(r.pagina) + ' del documento originale' : '') + '</span>' +
+      (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">apri la fonte ↗</a>' : '') + '</div></div>';
   }
+  /* apre ogni riquadro sul punto evidenziato e lo fa scorrere anche trascinando con il mouse */
+  function preparaRiquadri(radice) {
+    Array.prototype.forEach.call((radice || document).querySelectorAll(".riq-scorri:not([data-pronto])"), function (box) {
+      box.setAttribute("data-pronto", "1");
+      var img = box.querySelector("img");
+      /* si posa sul punto evidenziato la prima volta che il riquadro si vede (può nascere dentro una finestra chiusa) */
+      function posa() {
+        if (box.getAttribute("data-posato") || !img.naturalHeight || !img.clientHeight) return;
+        box.scrollTop = Math.max(0, parseFloat(box.getAttribute("data-inizio") || 0) * img.clientHeight - 24);
+        box.setAttribute("data-posato", "1");
+      }
+      img.addEventListener("load", posa); posa();
+      if (window.IntersectionObserver) new IntersectionObserver(function (v) { if (v[0].isIntersecting) posa(); }).observe(box);
+      var giu = false, y0 = 0, t0 = 0;
+      box.addEventListener("pointerdown", function (e) { giu = true; y0 = e.clientY; t0 = box.scrollTop; box.classList.add("trascina"); if (box.setPointerCapture) box.setPointerCapture(e.pointerId); });
+      box.addEventListener("pointermove", function (e) { if (giu) box.scrollTop = t0 - (e.clientY - y0); });
+      function su() { giu = false; box.classList.remove("trascina"); }
+      box.addEventListener("pointerup", su); box.addEventListener("pointercancel", su);
+    });
+  }
+  if (window.MutationObserver) new MutationObserver(function () { preparaRiquadri(); }).observe(document.body, { childList: true, subtree: true });
   function piano(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
   function nomeOriginale(s) {
     var l = s.termini_altre_lingue || {}; var k = Object.keys(l)[0];

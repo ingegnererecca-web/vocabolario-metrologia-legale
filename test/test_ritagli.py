@@ -33,7 +33,7 @@ def test_ritaglio_e_campo_nel_vocabolario(tmp_path):
     ritagli.main(["--vocabolario", str(vp), "--cache", str(cache), "--uscita", str(tmp_path / "ritagli")])
     nuovo = json.loads(vp.read_text(encoding="utf-8"))
     r = nuovo["schede"][0]["definizioni"][0]["ritaglio"]
-    assert r["pagina"] == 1 and r["img"].startswith("ritagli/it-prova/")
+    assert r["pagina"] == 1 and 0 <= r["inizio"] < 1 and r["img"].startswith("ritagli/it-prova/")
     assert (tmp_path / r["img"]).stat().st_size > 500
     assert "ritaglio" not in nuovo["proposte"]["proposte"][0]
     assert (tmp_path / "vocabolario.js").read_text(encoding="utf-8").startswith("window.VOCABOLARIO = ")
