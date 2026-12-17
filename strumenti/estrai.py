@@ -465,7 +465,12 @@ _STILI = {"virgolette": _VOCE_VIRGOLETTE, "elenco": _VOCE_ELENCO, "numero_tratti
 _VOCE_NUMERO_TITOLO_IN_RIGA = re.compile(r"(?m)^\s*[A-Z]\.\d+\.\d+\s+([A-Z][^\n]{1,90}?)\s*\n(?=\s*\S)")
 # Stile «– termine: definizione;» (ordinanze svizzere, es. OSMRI 941.210.5 allegato 1)
 _VOCE_TRATTINO = re.compile(r"(?m)^\s*[–—-]\s*([^:\n]{2,100}?)\s*:")
-_STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA, "trattino": _VOCE_TRATTINO}
+# Stile «measurement data⏎data used during the measurement process⏎Note: …» (OIML D 31:2023, capitolo 3): voci senza numero,
+# termine su una riga corta che inizia in minuscolo, definizione sulla riga dopo (lunga, in minuscolo). Solo su richiesta della fonte.
+_VOCE_TITOLO_SENZA_NUMERO = re.compile(r"(?m)^[ \t]*([a-z][a-z0-9 ()/'’,-]{1,60}?)[ \t]*\n(?=[ \t]*[a-z(][^\n]{28,})")
+_STILI_SU_RICHIESTA = {"numero_titolo_in_riga": _VOCE_NUMERO_TITOLO_IN_RIGA, "trattino": _VOCE_TRATTINO,
+                       "titolo_senza_numero": _VOCE_TITOLO_SENZA_NUMERO}
+_NOTA_O_RIMANDO = re.compile(r"(?m)^\s*(?:NOTE|Note|NOTA|EXAMPLE|Example|Examples|ESEMPIO|Esempio|adapted from|\[OIML|\[JCGM|\[ISO|\[IEC)\b")
 # Un "termine" che comincia con una preposizione o una congiunzione è un pezzo di frase, non un termine definito
 _TERMINE_PREPOSIZIONE = re.compile(r"^(?:per|con|senza|nel|nella|nei|nelle|dal|dalla|dai|dalle|se|quando|for|with|without|when|if|pour|avec|sans|für|mit|ohne|wenn|bei)\b", re.I)
 
@@ -523,9 +528,16 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
                 m_fine = re.compile(r";[ \t]*\n").search(blocco, v.end(), fine)
                 if m_fine:
                     fine = m_fine.end()
+            if "titolo_senza_numero" in richiesti:
+                # la definizione finisce alla prima nota, esempio o rimando alla fonte (che restano nell'estratto)
+                m_nota = _NOTA_O_RIMANDO.search(blocco, v.end(), fine)
+                if m_nota:
+                    fine = m_nota.start()
             gruppi = [g for g in v.groups() if g]
             termine = _pulisci(gruppi[-1]) if gruppi else ""
             termine = termine.strip(" ,;.")
+            if "titolo_senza_numero" in richiesti and not sembra_un_termine(termine):
+                continue
             if _TERMINE_PREPOSIZIONE.match(termine):
                 continue  # "per gli strumenti che misurano il prodotto dose-superficie": è una frase, non un termine (regola 31)
             corpo = _pulisci(blocco[v.start():fine])

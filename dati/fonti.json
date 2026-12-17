@@ -762,7 +762,7 @@
       "categoria": "oiml",
       "testo_ufficiale_italiano": false,
       "formato": "pdf",
-      "estrattore": "terminologia_oiml",
+      "estrattore": "definizioni_generiche",
       "in_vigore": true,
       "url_verificato": false,
       "diritti": "OIML: documento pubblicato liberamente sul sito OIML; testo riportato come citazione con fonte",
@@ -775,7 +775,19 @@
       "url_alternativi": [
         "https://www.oiml.org/en/files/pdf_d/d031-e08.pdf"
       ],
-      "controllo_contenuto": "software"
+      "controllo_contenuto": "software",
+      "stile": "titolo_senza_numero",
+      "sezione_intera": true,
+      "sezione": "3 Terms and definitions",
+      "ritaglio": {
+        "da": "(?m)^3\\s+Terms and definitions\\s*$",
+        "a": "(?m)^4\\s+Instructions for use"
+      },
+      "righe_di_servizio": [
+        "^OIML D 31:2023$",
+        "^\\d{1,3}$"
+      ],
+      "nota": "Capitolo 3 senza numeri di voce: termine su una riga, definizione sotto; note e rimandi restano nell'estratto."
     },
     {
       "categoria": "oiml",

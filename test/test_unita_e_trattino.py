@@ -68,3 +68,18 @@ def test_titoli_e_doppie_voci_non_sono_termini():
         assert not sembra_un_termine(t), t
     assert _RIF_FONTE_NEL_TERMINE.sub("", "indication (VIM3 4.1)") == "indication"
     assert _RIF_FONTE_NEL_TERMINE.sub("", "initial verification (from VIML, 2.12 [3])") == "initial verification"
+
+
+def test_titolo_senza_numero_oiml_d31():
+    from estrai import definizioni_generiche
+    testo = (
+        "measurement\nprocess of experimentally obtaining one or more quantity values that can reasonably be\nattributed to a quantity\n"
+        "Note 1: Measurement does not apply to nominal properties.\nadapted from [OIML V 2-200:2012, 2.1]\n"
+        "measurement data\ndata used during the measurement process\n"
+        "Note: Measurement data include the measured quantity value, measurement result\nrelevant data and measurement process data, see Annex C.\n"
+        "measurement error\nmeasured quantity value minus a reference quantity value\n"
+    )
+    v = {x["termine"]: x["testo_verbatim"] for x in definizioni_generiche(testo, {"stile": "titolo_senza_numero", "sezione_intera": True, "sezione": "3 Terms and definitions"})}
+    assert v["measurement data"] == "measurement data data used during the measurement process"
+    assert v["measurement"].endswith("attributed to a quantity")
+    assert "measurement error" in v
