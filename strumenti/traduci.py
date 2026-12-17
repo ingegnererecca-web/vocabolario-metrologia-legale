@@ -20,6 +20,7 @@ Uso:  python strumenti/traduci.py [--solo-termini] [--massimo N]
 from __future__ import annotations
 
 import argparse
+import os
 import hashlib
 import re
 import sys
@@ -49,6 +50,10 @@ class Traduttore:
     def __init__(self):
         self.pronto: dict[str, bool] = {}
         try:
+            # Le versioni nuove di PyTorch (dalla 2.6) caricano i modelli solo in formato "weights_only":
+            # i modelli di frase di Argos (stanza) sono nel formato vecchio e senza questa variabile
+            # ogni traduzione fallisce ("Cannot use weights_only=True…", giro del 17/12/2026 sera).
+            os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")
             import argostranslate.package as pacchetti
             import argostranslate.translate as traduzione
         except ImportError:
@@ -95,7 +100,9 @@ class Traduttore:
         try:
             return self._tr.translate(testo, lingua, "it").strip() or None
         except Exception as e:
-            print(f"Traduzione fallita ({lingua}): {e}")
+            self.fallite = getattr(self, "fallite", 0) + 1
+            if self.fallite <= 3:
+                print(f"Traduzione fallita ({lingua}): {e}")
             return None
 
 
@@ -362,7 +369,10 @@ def main() -> int:
     p.add_argument("--solo-termini", action="store_true")
     p.add_argument("--massimo", type=int, default=None, help="quante traduzioni nuove al massimo in questo giro")
     a = p.parse_args()
-    conta = traduci_tutto(Traduttore(), a.solo_termini, a.massimo)
+    tr = Traduttore()
+    conta = traduci_tutto(tr, a.solo_termini, a.massimo)
+    if getattr(tr, "fallite", 0):
+        print(f"ATTENZIONE: {tr.fallite} traduzioni del programma non riuscite: quei testi restano senza italiano")
     print(f"Dubbi segnalati: {conta.get('dubbi', 0)}; termini del vocabolario non usati nella traduzione: {conta.get('termini_non_usati', 0)}")
     print(f"Traduzioni: termini {conta['termini']}, definizioni {conta['definizioni']} "
           f"(nuove {conta['nuove']}, dalla memoria {conta['dalla_memoria']}, riviste a mano {conta['riviste']}); schede toccate {conta['schede_toccate']}")
