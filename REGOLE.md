@@ -189,3 +189,8 @@ Il lettore generale `definizioni_generiche` legge le leggi in inglese ("term" me
 A ogni giro `strumenti/novita.py` confronta il vocabolario nuovo con quello del giro precedente (copia del ramo) e scrive in
 `dati/novita.json` (ultimi 30 giri): schede entrate/uscite, definizioni nuove/tolte, fonti lette per la prima volta,
 spiegazioni aggiunte. La pagina le mostra nella vista "Novità". Così chi consulta vede che cosa è cambiato e quando.
+
+## Regola 30 - Fonti caricate a mano (17/12/2026)
+Se un sito ufficiale rifiuta i programmi, una persona può mettere la copia ufficiale in `dati/fonti_caricate/<id>.pdf`.
+Il programma la legge, la archivia e la verifica come le altre, ma il registro dice che è stata fornita a mano e il
+controllo del contenuto resta obbligatorio. La definizione resta copiata dal programma, mai scritta a mano (regola 10).

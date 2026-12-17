@@ -19,7 +19,7 @@ import time
 import requests
 from bs4 import BeautifulSoup
 
-from comune import (CACHE, REGISTRO_SCARICAMENTI, adesso, carica_fonti, file_cache,
+from comune import (CACHE, DATI, REGISTRO_SCARICAMENTI, adesso, carica_fonti, file_cache,
                     file_testo, impronta, leggi_json, scrivi_json)
 
 INTESTAZIONI = {
@@ -200,8 +200,41 @@ def _prova(url: str, minimo: int = MINIMO_BYTE) -> tuple[requests.Response | Non
     return r, None
 
 
+FONTI_CARICATE = DATI / "fonti_caricate"  # documenti scaricati a mano da una persona (siti che rifiutano i programmi)
+
+
+def documento_caricato_a_mano(fonte: dict) -> dict | None:
+    """Se una persona ha messo in dati/fonti_caricate/<id>.pdf (o .html) la copia ufficiale di una fonte che il
+    programma non riesce a scaricare, si usa quella: letta, archiviata e verificata come le altre, ma il registro
+    dice chiaramente che è stata fornita a mano e da quale indirizzo ufficiale dichiara di venire."""
+    for formato in ("pdf", "html", "htm", "xml", "txt"):
+        f = FONTI_CARICATE / f"{fonte['id']}.{formato}"
+        if f.exists() and f.stat().st_size > 0:
+            contenuto = f.read_bytes()
+            fmt = "pdf" if contenuto[:5] == b"%PDF-" else "html"
+            try:
+                testo = testo_da_pdf(contenuto, fonte) if fmt == "pdf" else testo_da_html(contenuto)
+            except Exception as e:
+                return {"id": fonte["id"], "url": fonte.get("url"), "quando": adesso(), "ok": False,
+                        "errore": f"documento caricato a mano non leggibile ({type(e).__name__})", "caricato_a_mano": str(f.name)}
+            atteso = fonte.get("controllo_contenuto")
+            if atteso and " ".join(atteso.split()) not in " ".join(testo.split()):
+                return {"id": fonte["id"], "url": fonte.get("url"), "quando": adesso(), "ok": False,
+                        "errore": f"il documento caricato a mano non contiene il testo atteso «{atteso}»", "caricato_a_mano": str(f.name)}
+            file_cache(fonte["id"], fmt).write_bytes(contenuto)
+            file_testo(fonte["id"]).write_text(testo, encoding="utf-8")
+            return {"id": fonte["id"], "url": fonte.get("url"), "quando": adesso(), "ok": True, "http": None,
+                    "url_usato": fonte.get("url"), "caricato_a_mano": str(f.name),
+                    "tentativi": [f"dati/fonti_caricate/{f.name} -> ok (copia fornita a mano da una persona)"],
+                    "sha256": impronta(contenuto), "byte": len(contenuto), "formato": fmt}
+    return None
+
+
 def scarica(fonte: dict) -> dict:
     """Prova l'indirizzo principale e poi quelli alternativi; si ferma al primo documento valido."""
+    a_mano = documento_caricato_a_mano(fonte)
+    if a_mano:
+        return a_mano
     esito = {"id": fonte["id"], "url": fonte.get("url"), "quando": adesso()}
     indirizzi = [u for u in [fonte.get("url"), *fonte.get("url_alternativi", [])] if u]
     if not indirizzi:
