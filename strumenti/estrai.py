@@ -101,6 +101,100 @@ def atto_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
                 "pagina": None,
                 "estratto_fonte": _estratto(testo, inizio + v.start(), inizio + fine_voce),
             })
+    risultati.extend(allegati_ue_definizioni(testo, fonte))
+    return risultati
+
+
+# Definizioni negli allegati degli atti UE (es. direttiva 2014/32/UE: Allegato I e allegati MI-001…MI-010):
+# un titolo "DEFINIZIONI", poi coppie "riga breve del termine" + "paragrafo della definizione",
+# fino al prossimo titolo in maiuscolo (es. "REQUISITI SPECIFICI").
+_ALLEGATO_UE = re.compile(r"(?m)^[ \t]*ALLEGATO[ \t]+([IVXLC]+|\d+)[ \t]*$")
+_TITOLO_DEFINIZIONI_ALLEGATO = re.compile(r"(?m)^[ \t]*DEFINIZIONI[ \t]*$")
+
+
+def _righe_allegato(blocco: str):
+    """Righe non vuote del blocco con la loro posizione; una riga con una parentesi aperta
+    e non chiusa (es. 'Portata minima (Q' / '1' / ')', dove il pedice sta su una riga a sé)
+    viene ricucita con le righe seguenti fino alla chiusura."""
+    righe = []
+    for m in re.finditer(r"[^\n]+", blocco):
+        r = m.group(0).strip()
+        if not r:
+            continue
+        if righe and righe[-1][1].count("(") > righe[-1][1].count(")") and len(righe[-1][1]) < 120:
+            ini, prec, _ = righe[-1]
+            sep = "" if (prec.endswith("(") or re.search(r"\([A-Za-z]{0,3}$", prec) or r.startswith(")")) else " "
+            righe[-1] = (ini, prec + sep + r, m.end())
+            continue
+        righe.append((m.start(), r, m.end()))
+    return righe
+
+
+# "Un contatore di energia termica è uno strumento destinato a..." (MI-003, MI-004): il termine sta dentro la frase
+_TERMINE_IN_FRASE = re.compile(r"^(?:Un|Una|Uno|Il|Lo|La|L[’'])\s+([^,;:()]{3,60}?)\s+(?:è|e')\s+(?:un|uno|una|lo|la|il|l[’'])\s+(?!o\b)")
+
+
+def _e_titolo_maiuscolo(riga: str) -> bool:
+    lettere = re.sub(r"[^A-Za-zÀ-ÿ]", "", riga)
+    return len(lettere) >= 8 and lettere.isupper()
+
+
+def _e_riga_termine(riga: str) -> bool:
+    if len(riga) > 80 or _e_titolo_maiuscolo(riga):
+        return False
+    if re.search(r"[.;:]$", riga) or re.match(r"^[—–-]|^\d+[.)]|^[a-z]\)|^=|^\(|^[A-Za-z]{1,3}$", riga):
+        return False
+    return bool(re.match(r"^[A-ZÀ-Ü]", riga)) and len(re.sub(r"[^A-Za-zÀ-ÿ]", "", riga)) >= 3 and len(riga.split()) <= 10
+
+
+def _voce_allegato(testo, base, ini_rel, fin_rel, termine, nome):
+    ini, fin = base + ini_rel, base + fin_rel
+    verbatim = _pulisci(testo[ini:fin])
+    # pedici spezzati su più righe nell'HTML: "(Q 1 )" -> "(Q1)", "(Q min )" -> "(Qmin)"
+    verbatim = re.sub(r"\(([A-Za-z]{1,2}) (\w{1,3}) \)", r"(\1\2)", verbatim)
+    return {
+        "numero": None,
+        "termine": termine,
+        "testo_verbatim": verbatim,
+        "riferimento": f"{nome}, Definizioni",
+        "pagina": None,
+        "estratto_fonte": _estratto(testo, ini, fin),
+    }
+
+
+def allegati_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
+    risultati = []
+    allegati = list(_ALLEGATO_UE.finditer(testo))
+    for i, a in enumerate(allegati):
+        fine_allegato = allegati[i + 1].start() if i + 1 < len(allegati) else len(testo)
+        corpo = testo[a.end():fine_allegato]
+        titolo = re.search(r"\S[^\n]*", corpo)
+        sigla = re.search(r"\((MI-\d{3})\)", titolo.group(0)) if titolo else None
+        nome = f"Allegato {a.group(1)}" + (f" ({sigla.group(1)})" if sigla else "")
+        for d in _TITOLO_DEFINIZIONI_ALLEGATO.finditer(corpo):
+            blocco = corpo[d.end():]
+            righe = _righe_allegato(blocco)
+            # il blocco finisce al primo titolo in maiuscolo
+            fine = len(righe)
+            for k, (_, r, _) in enumerate(righe):
+                if _e_titolo_maiuscolo(r):
+                    fine = k
+                    break
+            righe = righe[:fine]
+            k = 0
+            while k < len(righe):
+                _, r, _ = righe[k]
+                if _e_riga_termine(r) and k + 1 < len(righe) and not _e_riga_termine(righe[k + 1][1]) and len(righe[k + 1][1]) >= 20:
+                    j = k + 1
+                    while j < len(righe) and not _e_riga_termine(righe[j][1]):
+                        j += 1
+                    risultati.append(_voce_allegato(testo, a.end() + d.end(), righe[k][0], righe[j - 1][2], _pulisci(r), nome))
+                    k = j
+                    continue
+                f = _TERMINE_IN_FRASE.match(r)
+                if f and len(f.group(1).split()) >= 2 and len(r) >= 40:
+                    risultati.append(_voce_allegato(testo, a.end() + d.end(), righe[k][0], righe[k][2], _pulisci(f.group(1)), nome))
+                k += 1
     return risultati
 
 
