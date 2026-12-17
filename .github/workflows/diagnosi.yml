@@ -84,11 +84,12 @@ jobs:
                   t = s.get_text()
                   if re.search(r"publication|ajax|fetch\(|XMLHttpRequest|p_type", t):
                       print("inline:", re.sub(r"\s+", " ", t)[:3000])
+          cerca = r"""${{ github.event.inputs.cerca }}"""
           if cerca:
-              print("=====RIGHE HTML CHE CORRISPONDONO=====")
+              print("=====RIGHE CHE CORRISPONDONO=====")
               for i, riga in enumerate(r.text.splitlines()):
-                  if _re.search(cerca, riga):
-                      print(f"{i}: {riga.strip()[:400]}")
+                  for m in _re.finditer(cerca, riga):
+                      print(f"{i}@{m.start()}: {riga[max(0, m.start()-300):m.start()+600]}")
           EOF2
       - name: Prendi i documenti scaricati dall'ultimo giro
         uses: actions/cache/restore@v4
