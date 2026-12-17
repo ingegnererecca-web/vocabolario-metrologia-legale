@@ -4,7 +4,10 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "strumenti"))
-import ritagli
+import pytest
+
+pytest.importorskip("pymupdf")  # in GitHub arriva da requirements.txt; in locale senza PyMuPDF la prova si salta
+import ritagli  # noqa: E402
 
 
 def _pdf(percorso: Path):
