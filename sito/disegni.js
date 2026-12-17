@@ -419,6 +419,264 @@
   if (!D["errore-intrinseco-iniziale"]) D["errore-intrinseco-iniziale"] = { alias: "errore-di-misura" };
   if (!D["errore-di-misura-al-valore-di-riferimento"]) D["errore-di-misura-al-valore-di-riferimento"] = { alias: "errore-di-misura" };
 
+  /* ---------- Seconda serie: strumenti, catene di misura e controlli legali ---------- */
+  function scatola(x, y, w, h, testo, col) {
+    return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="6" fill="#fff" stroke="' + (col || C.linea) + '" stroke-width="1.5"/>' +
+      t(x + w / 2, y + h / 2 + 4, testo, { a: "middle", f: 11 });
+  }
+  function puntino(path, dur, col) {
+    return '<circle r="5" fill="' + (col || C.acc) + '"><animateMotion path="' + path + '" dur="' + dur + 's" repeatCount="indefinite"/></circle>';
+  }
+  function etichettaMarchio(x, y, testo, col) {
+    return '<rect x="' + (x - 22) + '" y="' + (y - 14) + '" width="44" height="28" rx="4" fill="' + (col || C.ok) + '"/>' + t(x, y + 4, testo, { a: "middle", f: 11, b: true, c: "#fff" });
+  }
+  function quadrante(cx, cy, r, valori) { /* strumento a lancetta */
+    var h = '<path d="M' + (cx - r) + ' ' + cy + ' A' + r + ' ' + r + ' 0 0 1 ' + (cx + r) + ' ' + cy + '" fill="#fff" stroke="' + C.linea + '" stroke-width="1.5"/>';
+    for (var i = 0; i <= 10; i++) {
+      var a = Math.PI * (1 - i / 10), l = i % 5 === 0 ? 12 : 7;
+      h += '<line x1="' + (cx + r * Math.cos(a)).toFixed(1) + '" y1="' + (cy - r * Math.sin(a)).toFixed(1) + '" x2="' + (cx + (r - l) * Math.cos(a)).toFixed(1) + '" y2="' + (cy - (r - l) * Math.sin(a)).toFixed(1) + '" stroke="' + C.linea + '"/>';
+    }
+    h += '<line x1="' + cx + '" y1="' + cy + '" x2="' + cx + '" y2="' + (cy - r + 14) + '" stroke="' + C.no + '" stroke-width="2.5"><animateTransform attributeName="transform" type="rotate" values="' + valori.map(function (v) { return v + ' ' + cx + ' ' + cy; }).join(';') + '" dur="6s" repeatCount="indefinite"/></line><circle cx="' + cx + '" cy="' + cy + '" r="4" fill="' + C.linea + '"/>';
+    return h;
+  }
+
+  D["sensore"] = {
+    svg: svg('<rect x="60" y="120" width="40" height="30" fill="#c9d3de" stroke="' + C.linea + '"/>' +
+      '<path d="M100 120 L260 120 L260 136 L100 136 Z" fill="#dfe6ee" stroke="' + C.linea + '"><animate attributeName="d" values="M100 120 L260 120 L260 136 L100 136 Z;M100 120 L260 128 L260 144 L100 136 Z;M100 120 L260 120 L260 136 L100 136 Z" dur="4s" repeatCount="indefinite"/></path>' +
+      '<rect x="160" y="114" width="40" height="6" fill="' + C.giallo + '"/>' + t(180, 108, "estensimetro", { a: "middle", f: 10 }) +
+      freccia(245, 60, 245, 112, C.acc) + t(250, 70, "forza F", { f: 11, c: C.acc }) +
+      t(30, 40, "cella di carico: la forza piega la trave,", { f: 11 }) + t(30, 56, "l'estensimetro si allunga e cambia resistenza", { f: 11 }) +
+      t(180, 178, "il sensore è la parte che \"sente\" la grandezza", { a: "middle", f: 11 }), "Sensore: cella di carico con estensimetro"),
+    spiega: "Il sensore è l'elemento che entra in contatto con la grandezza da misurare e ne viene modificato: nella bilancia è la cella di carico, che si deforma sotto il peso."
+  };
+  FORMULE["sensore"] = { f: M(F(W(O("Δ"), I("R")), I("R")), O("="), I("k"), O("·"), I("ε")), simboli: [["ΔR/R", "variazione relativa di resistenza dell'estensimetro"], ["k", "fattore di taratura dell'estensimetro (gauge factor)"], ["ε", "deformazione (allungamento relativo)"]] };
+  D["trasduttore-di-misura"] = {
+    svg: svg(t(40, 90, "forza F", { f: 12, b: true }) + freccia(95, 86, 135, 86) + scatola(140, 60, 90, 52, "trasduttore") + freccia(232, 86, 272, 86) + t(278, 90, "tensione V", { f: 12, b: true }) +
+      '<polyline points="40,150 80,150 80,130 130,130 130,150 170,150" fill="none" stroke="' + C.acc + '" stroke-width="2"/>' +
+      '<polyline points="200,150 240,150 240,130 290,130 290,150 330,150" fill="none" stroke="' + C.ok + '" stroke-width="2"/>' +
+      puntino("M40,150 L80,150 L80,130 L130,130 L130,150 L170,150", 4) + puntino("M200,150 L240,150 L240,130 L290,130 L290,150 L330,150", 4, C.ok) +
+      t(180, 182, "l'uscita segue l'ingresso secondo una legge nota", { a: "middle", f: 11 }), "Trasduttore: trasforma una grandezza in un'altra"),
+    spiega: "Il trasduttore trasforma una grandezza in un'altra più comoda da misurare (per esempio una forza in una tensione elettrica), seguendo una legge nota."
+  };
+  D["catena-di-misura"] = {
+    svg: svg(scatola(14, 76, 70, 40, "sensore") + freccia(86, 96, 100, 96) + scatola(102, 76, 76, 40, "amplificatore") + freccia(180, 96, 194, 96) + scatola(196, 76, 70, 40, "convertitore") + freccia(268, 96, 282, 96) +
+      '<rect x="284" y="78" width="64" height="36" rx="4" fill="#102030"/>' + t(316, 101, "1,000", { a: "middle", f: 13, b: true, c: "#5cf28a" }) +
+      puntino("M20,135 L340,135", 3) + '<line x1="20" y1="135" x2="340" y2="135" stroke="' + C.tenue + '" stroke-dasharray="4 4"/>' +
+      t(180, 50, "il segnale passa da un elemento all'altro", { a: "middle", f: 12 }) + t(180, 170, "ogni anello aggiunge il suo errore e la sua incertezza", { a: "middle", f: 11 }), "Catena di misura dal sensore al display"),
+    spiega: "È la successione di elementi che porta il segnale dal sensore fino all'indicazione: ogni elemento può aggiungere errori."
+  };
+  FORMULE["catena-di-misura"] = { f: M(I("y"), O("="), S(I("f"), N(4)), PAR(W(S(I("f"), N(3)), PAR(W(S(I("f"), N(2)), PAR(W(S(I("f"), N(1)), PAR(I("x")))))))), O(","), T("   "), I("S"), O("="), S(I("S"), N(1)), O("·"), S(I("S"), N(2)), O("·"), S(I("S"), N(3)), O("·"), S(I("S"), N(4))), simboli: [["f<sub>1</sub>…f<sub>4</sub>", "risposta di ciascun elemento"], ["S", "sensibilità complessiva (elementi lineari in serie)"], ["S<sub>i</sub>", "sensibilità di ciascun elemento"]] };
+  D["sistema-di-misura"] = { alias: "catena-di-misura" };
+  D["modulo"] = { alias: "catena-di-misura" };
+  D["indicazione"] = {
+    svg: svg(quadrante(110, 140, 80, [-70, 20, 35, 35, -70]) + t(110, 165, "indicazione analogica", { a: "middle", f: 11 }) +
+      '<rect x="220" y="90" width="110" height="40" rx="4" fill="#102030"/>' + disp(275, 117, ["0,00", "2,37", "2,37", "2,37"], 6) + t(275, 150, "indicazione digitale", { a: "middle", f: 11 }) +
+      t(180, 30, "ciò che lo strumento mostra: posizione della lancetta o cifre", { a: "middle", f: 11 }), "Indicazione analogica e digitale"),
+    spiega: "L'indicazione è ciò che lo strumento fornisce: la posizione di una lancetta, le cifre di un display, un segnale. Diventa un valore misurato solo dopo aver tenuto conto di correzioni e incertezza."
+  };
+  ["indicazione-primaria", "dispositivo-indicatore", "strumento-di-misura-indicatore", "strumento-di-misura-visualizzatore"].forEach(function (k) { D[k] = { alias: "indicazione" }; });
+  D["divisione-della-scala"] = {
+    svg: svg('<line x1="40" y1="110" x2="320" y2="110" stroke="' + C.linea + '" stroke-width="2"/>' +
+      [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(function (i) { var x = 40 + i * 28; return '<line x1="' + x + '" y1="' + (i % 5 ? 98 : 90) + '" x2="' + x + '" y2="110" stroke="' + C.linea + '"/>' + (i % 5 ? '' : t(x, 128, String(i * 10) + " g", { a: "middle", f: 10 })); }).join('') +
+      '<rect x="96" y="80" width="28" height="34" fill="' + C.acc + '" opacity="0.25"><animate attributeName="x" values="40;292;40" dur="8s" repeatCount="indefinite"/></rect>' +
+      t(180, 60, "divisione = spazio tra due tacche vicine", { a: "middle", f: 12 }) + t(180, 160, "valore di una divisione: 10 g", { a: "middle", f: 12, b: true, c: C.acc }), "Divisione della scala"),
+    spiega: "È lo spazio tra due tacche vicine di una scala. Il suo valore (qui 10 g) dice di quanto cambia la lettura passando da una tacca alla successiva."
+  };
+  FORMULE["divisione-della-scala"] = { f: M(I("d"), O("="), S(I("x"), W(I("k"), O("+"), N(1))), O("−"), S(I("x"), I("k"))), simboli: [["d", "valore della divisione"], ["x<sub>k</sub>, x<sub>k+1</sub>", "valori di due tacche consecutive"]] };
+  D["scala-di-uno-strumento-di-misura-visualizzatore"] = { alias: "divisione-della-scala" };
+  D["intervallo-di-misura"] = {
+    svg: svg('<rect x="40" y="96" width="280" height="20" fill="#e3e9f0" stroke="' + C.linea + '"/>' + '<rect x="80" y="96" width="210" height="20" fill="' + C.ok + '" opacity="0.35"/>' +
+      t(80, 140, "Min", { a: "middle", f: 12, b: true }) + t(290, 140, "Max", { a: "middle", f: 12, b: true }) +
+      '<polygon points="0,0 -7,-12 7,-12" fill="' + C.no + '" transform="translate(60,94)"><animateTransform attributeName="transform" type="translate" values="60,94;180,94;305,94;60,94" dur="7s" repeatCount="indefinite"/></polygon>' +
+      t(180, 60, "dentro Min … Max lo strumento rispetta gli errori ammessi", { a: "middle", f: 11 }) + t(180, 170, "fuori dall'intervallo la misura non è garantita", { a: "middle", f: 11, c: C.no }), "Intervallo di misura tra Min e Max"),
+    spiega: "È l'insieme dei valori che lo strumento misura rispettando i suoi limiti di errore. Una bilancia con Max 15 kg non garantisce nulla se si pesano 20 kg."
+  };
+  D["intervallo-di-indicazione"] = { alias: "intervallo-di-misura" };
+  D["intervallo-nominale-di-indicazione"] = { alias: "intervallo-di-misura" };
+  D["ampiezza-dell-intervallo-nominale-di-indicazione"] = { alias: "intervallo-di-misura" };
+  D["soglia-di-discriminazione"] = {
+    svg: svg('<line x1="40" y1="160" x2="320" y2="160" stroke="' + C.linea + '"/><line x1="40" y1="160" x2="40" y2="40" stroke="' + C.linea + '"/>' +
+      '<line x1="40" y1="150" x2="320" y2="70" stroke="' + C.tenue + '" stroke-dasharray="4 3"/>' + t(232, 62, "grandezza reale", { f: 10 }) +
+      '<polyline points="40,150 110,150 110,127 180,127 180,104 250,104 250,81 320,81" fill="none" stroke="' + C.acc + '" stroke-width="2.5"/>' + t(255, 120, "indicazione", { f: 10, c: C.acc }) +
+      freccia(110, 172, 180, 172, C.no) + t(145, 190, "Δx minima", { a: "middle", f: 11, c: C.no }) + puntino("M40,150 L110,150 L110,127 L180,127 L180,104 L250,104 L250,81 L320,81", 6),
+      "Soglia di discriminazione"),
+    spiega: "Se la grandezza cambia di pochissimo, l'indicazione può restare ferma. La soglia è la variazione più piccola che fa muovere l'indicazione in modo percepibile."
+  };
+  D["banda-morta"] = {
+    svg: svg('<line x1="40" y1="160" x2="320" y2="160" stroke="' + C.linea + '"/><line x1="40" y1="160" x2="40" y2="40" stroke="' + C.linea + '"/>' +
+      '<polyline points="60,150 200,70 240,70 100,150 60,150" fill="' + C.acc + '" fill-opacity="0.08" stroke="' + C.acc + '" stroke-width="2"/>' +
+      '<rect x="200" y="62" width="40" height="16" fill="' + C.no + '" opacity="0.25"/>' + t(220, 54, "banda morta", { a: "middle", f: 11, c: C.no }) +
+      puntino("M60,150 L200,70 L240,70 L100,150 L60,150", 8) + t(316, 176, "grandezza (sale, poi scende)", { a: "end", f: 10 }) + t(46, 36, "indicazione", { f: 10 }), "Banda morta"),
+    spiega: "Quando la grandezza cambia verso (prima sale, poi scende), l'indicazione resta ferma per un tratto: quel tratto è la banda morta, dovuta ad attriti o giochi meccanici."
+  };
+  D["tempo-di-risposta-al-gradino"] = {
+    svg: svg('<line x1="40" y1="160" x2="330" y2="160" stroke="' + C.linea + '"/><line x1="40" y1="160" x2="40" y2="40" stroke="' + C.linea + '"/>' +
+      '<polyline points="40,150 70,150 70,70 330,70" fill="none" stroke="' + C.tenue + '" stroke-width="2" stroke-dasharray="5 3"/>' +
+      '<rect x="70" y="62" width="260" height="16" fill="' + C.ok + '" opacity="0.15"/>' +
+      (function () { var p = []; for (var i = 0; i <= 26; i++) { var tt = i * 10; p.push((70 + tt).toFixed(0) + ',' + (150 - 80 * (1 - Math.exp(-tt / 45))).toFixed(1)); } return '<polyline points="40,150 ' + p.join(' ') + '" fill="none" stroke="' + C.acc + '" stroke-width="2.5" stroke-dasharray="400" stroke-dashoffset="400"><animate attributeName="stroke-dashoffset" values="400;0;0" keyTimes="0;0.6;1" dur="6s" repeatCount="indefinite"/></polyline>'; })() +
+      '<line x1="215" y1="58" x2="215" y2="160" stroke="' + C.no + '" stroke-dasharray="3 3"/>' + t(215, 176, "t<tspan baseline-shift=\"sub\" font-size=\"9\">r</tspan>", { a: "middle", f: 12, c: C.no, b: true }) +
+      t(74, 178, "salto", { f: 10 }) + t(250, 56, "fascia ± ε", { f: 10, c: C.ok }) + t(46, 36, "indicazione", { f: 10 }), "Tempo di risposta al gradino"),
+    spiega: "Quando la grandezza cambia di colpo, l'indicazione non salta subito al nuovo valore: lo raggiunge dopo un certo tempo. Il tempo di risposta è quanto serve perché entri, e resti, nella fascia ammessa."
+  };
+  D["condizione-nominale-di-funzionamento"] = {
+    svg: svg('<rect x="40" y="60" width="280" height="30" fill="' + C.no + '" opacity="0.15"/>' + '<rect x="80" y="60" width="200" height="30" fill="' + C.giallo + '" opacity="0.25"/>' + '<rect x="150" y="60" width="60" height="30" fill="' + C.ok + '" opacity="0.4"/>' +
+      t(180, 34, "temperatura (esempio di grandezza d'influenza)", { a: "middle", f: 11 }) +
+      t(180, 110, "di riferimento", { a: "middle", f: 10, b: true, c: C.ok }) + t(115, 110, "nominali", { a: "middle", f: 10, b: true, c: "#9a6b00" }) + t(245, 110, "nominali", { a: "middle", f: 10, b: true, c: "#9a6b00" }) + t(58, 110, "limite", { a: "middle", f: 10, b: true, c: C.no }) + t(302, 110, "limite", { a: "middle", f: 10, b: true, c: C.no }) +
+      '<polygon points="0,0 -7,-12 7,-12" fill="' + C.linea + '"><animateTransform attributeName="transform" type="translate" values="180,58;100,58;55,58;260,58;180,58" dur="8s" repeatCount="indefinite"/></polygon>' +
+      t(30, 140, "riferimento: si misurano gli errori di base", { f: 10 }) + t(30, 156, "nominali: lo strumento deve restare negli errori ammessi", { f: 10 }) + t(30, 172, "limite: non deve guastarsi, ma può sbagliare di più", { f: 10 }), "Condizioni di riferimento, nominali e limite"),
+    spiega: "Le norme dicono in quali condizioni (temperatura, umidità, tensione…) lo strumento deve funzionare: in quelle di riferimento si provano gli errori di base, in quelle nominali deve restare a norma, in quelle limite non deve rovinarsi."
+  };
+  D["condizione-di-riferimento-di-funzionamento"] = { alias: "condizione-nominale-di-funzionamento" };
+  D["condizione-limite-di-funzionamento"] = { alias: "condizione-nominale-di-funzionamento" };
+  D["condizione-di-regime-stazionario"] = { alias: "tempo-di-risposta-al-gradino" };
+  D["misura-materializzata"] = {
+    svg: svg([[60, 150, "1 kg"], [120, 150, "500 g"], [175, 150, "200 g"], [222, 150, "100 g"]].map(function (p, i) { var s = 1 - i * 0.15; return '<g transform="translate(' + p[0] + ',' + p[1] + ') scale(' + s + ')">' + peso(0, 0, "", false) + '</g>' + t(p[0], 168, p[2], { a: "middle", f: 10 }); }).join('') +
+      '<rect x="260" y="100" width="80" height="14" fill="' + C.giallo + '" stroke="' + C.linea + '"/>' + [0, 1, 2, 3, 4, 5, 6, 7, 8].map(function (i) { return '<line x1="' + (262 + i * 9.5) + '" y1="100" x2="' + (262 + i * 9.5) + '" y2="' + (i % 2 ? 105 : 109) + '" stroke="' + C.linea + '"/>'; }).join('') + t(300, 132, "metro", { a: "middle", f: 10 }) +
+      t(180, 46, "riproducono un valore fisso della grandezza,", { a: "middle", f: 12 }) + t(180, 64, "senza parti in movimento né display", { a: "middle", f: 12 }), "Misure materializzate: pesi e metro"),
+    spiega: "Una misura materializzata è un oggetto che, da solo, rappresenta uno o più valori di una grandezza: un peso, un metro, un recipiente graduato."
+  };
+  D["materiale-di-riferimento"] = {
+    svg: svg('<rect x="80" y="70" width="40" height="90" rx="6" fill="#e8f0fb" stroke="' + C.linea + '"/><rect x="80" y="110" width="40" height="50" rx="4" fill="' + C.acc + '" opacity="0.4"><animate attributeName="opacity" values="0.3;0.6;0.3" dur="3s" repeatCount="indefinite"/></rect><rect x="86" y="58" width="28" height="14" fill="' + C.linea + '"/>' +
+      '<rect x="160" y="60" width="160" height="100" fill="#fff" stroke="' + C.linea + '"/>' + t(240, 80, "CERTIFICATO", { a: "middle", f: 10, b: true }) + t(170, 102, "proprietà: valore", { f: 10 }) + t(170, 120, "incertezza: ± U", { f: 10 }) + t(170, 138, "riferibilità: SI", { f: 10 }) +
+      t(180, 40, "sostanza omogenea e stabile, con valore noto", { a: "middle", f: 11 }), "Materiale di riferimento con certificato"),
+    spiega: "È una sostanza preparata apposta, omogenea e stabile, con una proprietà nota (per esempio una concentrazione): serve a tarare strumenti di analisi o a controllare un metodo."
+  };
+  D["materiale-di-riferimento-certificato"] = { alias: "materiale-di-riferimento" };
+  D["azzeramento-di-un-sistema-di-misura"] = {
+    svg: svg(bilancia(130, 100, disp(130, 145, ["0,003 kg", "0,003 kg", "0,000 kg", "0,000 kg"], 6)) +
+      '<circle cx="250" cy="130" r="18" fill="#dfe6ee" stroke="' + C.linea + '"><animate attributeName="r" values="18;18;15;18;18" keyTimes="0;0.45;0.5;0.55;1" dur="6s" repeatCount="indefinite"/></circle>' + t(250, 134, "→0←", { a: "middle", f: 10, b: true }) +
+      t(130, 70, "piatto vuoto", { a: "middle", f: 12 }) + t(250, 90, "tasto di zero", { a: "middle", f: 11 }), "Azzeramento"),
+    spiega: "Con il piatto vuoto la bilancia deve indicare zero: l'azzeramento riporta l'indicazione a zero quando la grandezza misurata è nulla."
+  };
+  D["regolazione-di-un-sistema-di-misura"] = {
+    svg: svg(peso(95, 112, "1 kg", false) + bilancia(95, 112, disp(95, 157, ["1,004 kg", "1,003 kg", "1,001 kg", "1,000 kg", "1,000 kg"], 6)) +
+      '<g><animateTransform attributeName="transform" type="rotate" values="0 270 110;25 270 110;0 270 110" dur="2s" repeatCount="indefinite"/><rect x="266" y="60" width="8" height="40" fill="' + C.giallo + '" stroke="' + C.linea + '"/><rect x="268" y="100" width="4" height="22" fill="#8a96a3"/></g>' +
+      t(270, 150, "si regola lo strumento", { a: "middle", f: 11 }) + t(270, 166, "finché segna giusto", { a: "middle", f: 11 }), "Regolazione di uno strumento"),
+    spiega: "Regolare vuol dire intervenire sullo strumento (una vite, un parametro) perché segni il valore giusto. È diversa dalla taratura, che misura l'errore senza toccare nulla."
+  };
+  D["disturbo"] = {
+    svg: svg(bilancia(200, 100, disp(200, 145, ["1,000 kg", "1,000 kg", "1,037 kg", "0,982 kg", "1,000 kg"], 5)) +
+      [0, 1, 2].map(function (i) { return '<path d="M' + (40 + i * 14) + ' 70 q10 -15 20 0 t20 0 t20 0" fill="none" stroke="' + C.no + '" stroke-width="2"><animate attributeName="opacity" values="0;1;0" begin="' + i * 0.4 + 's" dur="1.6s" repeatCount="indefinite"/></path>'; }).join('') +
+      t(70, 100, "campo elettromagnetico,", { a: "middle", f: 10 }) + t(70, 114, "scariche, vibrazioni", { a: "middle", f: 10 }) + t(180, 30, "il disturbo agisce dall'esterno e altera l'indicazione", { a: "middle", f: 11 }), "Disturbo elettromagnetico su una bilancia"),
+    spiega: "Un disturbo è un'azione esterna, non voluta, che può alterare il funzionamento dello strumento: per esempio un telefono vicino, una scarica elettrostatica, un calo di tensione. Le norme provano gli strumenti contro questi disturbi."
+  };
+  FORMULE["disturbo"] = { f: M(ABS(W(S(I("x"), T("con disturbo")), O("−"), S(I("x"), T("senza")))), O("≤"), T("limite di guasto")), simboli: [["x", "indicazioni con e senza disturbo, stesso misurando"]] };
+  D["guasto"] = {
+    svg: svg('<line x1="40" y1="150" x2="320" y2="150" stroke="' + C.linea + '"/><line x1="40" y1="70" x2="320" y2="70" stroke="' + C.no + '" stroke-dasharray="5 3"/>' + t(322, 74, "limite", { f: 10, c: C.no }) +
+      '<polyline points="40,140 120,138 160,139 170,100 175,60 180,138 320,137" fill="none" stroke="' + C.acc + '" stroke-width="2"/>' +
+      '<circle cx="175" cy="60" r="8" fill="none" stroke="' + C.no + '" stroke-width="2"><animate attributeName="r" values="6;12;6" dur="1.5s" repeatCount="indefinite"/></circle>' +
+      t(180, 40, "differenza tra errore e errore intrinseco", { a: "middle", f: 11 }) + t(180, 176, "se supera il limite: guasto significativo", { a: "middle", f: 11, c: C.no }), "Guasto e guasto significativo"),
+    spiega: "Il guasto è la differenza tra l'errore dello strumento e il suo errore di base. Se supera il limite fissato dalla norma è un guasto significativo: lo strumento deve accorgersene o bloccarsi."
+  };
+  FORMULE["guasto"] = { f: M(I("G"), O("="), I("E"), O("−"), S(I("E"), T("int"))), simboli: [["G", "guasto"], ["E", "errore dello strumento"], ["E<sub>int</sub>", "errore intrinseco"]], fonte: "dalla definizione OIML V 1 / OIML D 11" };
+  FORMULE["guasto-significativo"] = { f: M(ABS(W(I("E"), O("−"), S(I("E"), T("int")))), O(">"), S(I("G"), T("lim"))), simboli: [["G<sub>lim</sub>", "limite di guasto fissato dalla norma"]] };
+  FORMULE["limite-di-guasto"] = { alias: "guasto-significativo" };
+  D["guasto-significativo"] = { alias: "guasto" }; D["limite-di-guasto"] = { alias: "guasto" };
+  D["durabilita"] = {
+    svg: svg('<rect x="40" y="70" width="280" height="60" fill="' + C.ok + '" opacity="0.15"/><line x1="40" y1="100" x2="320" y2="100" stroke="' + C.linea + '" stroke-dasharray="4 3"/>' +
+      '<polyline points="40,100 80,98 120,101 160,97 200,99 240,95 280,96 320,94" fill="none" stroke="' + C.acc + '" stroke-width="2" stroke-dasharray="300" stroke-dashoffset="300"><animate attributeName="stroke-dashoffset" values="300;0;0" keyTimes="0;0.7;1" dur="6s" repeatCount="indefinite"/></polyline>' +
+      t(320, 150, "anni di uso →", { a: "end", f: 10 }) + t(40, 60, "fascia degli errori ammessi", { f: 10, c: C.ok }) + t(180, 176, "uno strumento durevole resta nella fascia nel tempo", { a: "middle", f: 11 }), "Durabilità: l'errore resta nei limiti nel tempo"),
+    spiega: "Uno strumento è durevole se mantiene le sue caratteristiche metrologiche per tutto il periodo d'uso previsto."
+  };
+  ["prova-di-durabilita", "errore-di-durabilita", "errore-di-durabilita-significativo"].forEach(function (k) { D[k] = { alias: "durabilita" }; });
+  D["sigillatura"] = {
+    svg: svg('<rect x="60" y="60" width="160" height="90" rx="6" fill="#dfe6ee" stroke="' + C.linea + '"/>' + '<circle cx="110" cy="105" r="10" fill="#c9d3de" stroke="' + C.linea + '"/><line x1="102" y1="105" x2="118" y2="105" stroke="' + C.linea + '" stroke-width="2"/>' +
+      '<path d="M110 105 C150 80 170 130 200 105" fill="none" stroke="#777" stroke-width="1.5"/>' + '<circle cx="205" cy="105" r="12" fill="#9aa3ad" stroke="' + C.linea + '"/>' + t(205, 109, "✓", { a: "middle", f: 12, b: true, c: "#fff" }) +
+      t(232, 90, "la vite di regolazione", { f: 10 }) + t(232, 106, "è bloccata da un sigillo:", { f: 10 }) + t(232, 122, "se si rompe, si vede", { f: 10, c: C.no, b: true }) +
+      '<circle cx="205" cy="105" r="18" fill="none" stroke="' + C.giallo + '" stroke-width="2"><animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/></circle>', "Sigillatura della vite di regolazione"),
+    spiega: "Il sigillo impedisce di aprire o regolare lo strumento senza lasciare traccia. Se il sigillo è rotto, lo strumento non può più essere usato per scopi legali finché non viene verificato di nuovo."
+  };
+  ["sigilli", "marchio-di-sigillatura", "protezione-da-accessi-non-autorizzati"].forEach(function (k) { D[k] = { alias: "sigillatura" }; });
+  D["marchio-di-verificazione"] = {
+    svg: svg(bilancia(130, 100, disp(130, 145, ["0,000 kg"], 4)) +
+      '<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4;0.5;1" dur="6s" repeatCount="indefinite"/>' + etichettaMarchio(270, 130, "✓ anno") + '</g>' +
+      t(270, 100, "verifica superata:", { a: "middle", f: 11 }) + t(270, 164, "marchio con l'anno", { a: "middle", f: 11 }) + t(180, 40, "il marchio dice a chiunque che lo strumento è stato controllato", { a: "middle", f: 11 }), "Marchio di verificazione"),
+    spiega: "È il segno messo sullo strumento quando supera la verificazione: chi compra può vedere che lo strumento è stato controllato e quando."
+  };
+  ["marcatura", "contrassegno", "marcatura-metrologica-supplementare", "marcatura-ce", "certificato-di-verificazione", "annullamento-del-marchio-di-verificazione"].forEach(function (k) { D[k] = { alias: "marchio-di-verificazione" }; });
+  D["marchio-di-rifiuto"] = {
+    svg: svg(bilancia(130, 100, disp(130, 145, ["1,012 kg"], 4)) + etichettaMarchio(275, 130, "✗", C.no) +
+      t(275, 100, "errore fuori dai limiti:", { a: "middle", f: 11 }) + t(275, 164, "marchio di rifiuto", { a: "middle", f: 11, c: C.no, b: true }) + t(180, 40, "lo strumento non può essere usato finché non è riparato e riverificato", { a: "middle", f: 10 }), "Marchio di rifiuto"),
+    spiega: "Se lo strumento non supera la verificazione, riceve un segno di rifiuto: non può essere usato per scopi legali finché non viene riparato e verificato di nuovo."
+  };
+  ["rifiuto-di-uno-strumento-di-misura", "avviso-di-rifiuto"].forEach(function (k) { D[k] = { alias: "marchio-di-rifiuto" }; });
+  D["verificazione-periodica"] = {
+    svg: svg('<circle cx="180" cy="105" r="62" fill="none" stroke="' + C.tenue + '" stroke-width="10"/>' +
+      '<circle cx="180" cy="105" r="62" fill="none" stroke="' + C.acc + '" stroke-width="10" stroke-dasharray="390" stroke-dashoffset="390" transform="rotate(-90 180 105)"><animate attributeName="stroke-dashoffset" values="390;0" dur="6s" repeatCount="indefinite"/></circle>' +
+      t(180, 100, "uso", { a: "middle", f: 13, b: true }) + t(180, 118, "nel tempo", { a: "middle", f: 11 }) + etichettaMarchio(180, 35, "verifica") +
+      t(300, 100, "a scadenza", { a: "middle", f: 10 }) + t(300, 114, "fissata", { a: "middle", f: 10 }) + t(300, 128, "dalla legge", { a: "middle", f: 10 }) + t(62, 100, "si ricontrolla", { a: "middle", f: 10 }) + t(62, 114, "con i campioni", { a: "middle", f: 10 }), "Verificazione periodica: controllo ciclico"),
+    spiega: "Lo strumento già in uso viene ricontrollato a intervalli fissati dalla legge, per scoprire derive o guasti comparsi nel tempo."
+  };
+  ["verificazione-periodica-obbligatoria", "verificazione-successiva", "controllo-casuale-o-a-richiesta"].forEach(function (k) { D[k] = { alias: "verificazione-periodica" }; });
+  D["verificazione-prima"] = {
+    svg: svg(scatola(10, 80, 70, 40, "fabbrica") + freccia(82, 100, 102, 100) + scatola(104, 80, 140, 40, "prova con i campioni") + freccia(246, 100, 276, 100) + etichettaMarchio(310, 100, "✓") +
+      puntino("M20,140 L340,140", 4) + t(180, 50, "prima della vendita o della messa in servizio", { a: "middle", f: 11 }) + t(180, 170, "ogni singolo strumento nuovo viene controllato", { a: "middle", f: 11 }), "Verificazione prima"),
+    spiega: "È il primo controllo legale di uno strumento nuovo (o riparato), fatto prima che venga venduto o usato: si accerta che sia conforme al tipo approvato e che i suoi errori siano nei limiti."
+  };
+  ["verificazione-prima-con-il-sistema-qualita-del-fabbricante", "verificazione-per-campionamento", "ispezione-per-campionamento"].forEach(function (k) { D[k] = { alias: "verificazione-prima" }; });
+  D["approvazione-del-tipo"] = {
+    svg: svg(peso(50, 110, "tipo", false) + freccia(80, 96, 110, 96) + scatola(112, 74, 90, 44, "prove complete") + freccia(204, 96, 230, 96) +
+      '<rect x="232" y="66" width="44" height="58" fill="#fff" stroke="' + C.linea + '"/>' + t(254, 90, "CERT.", { a: "middle", f: 9, b: true }) + t(254, 104, "tipo", { a: "middle", f: 9 }) +
+      [0, 1, 2].map(function (i) { return '<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;' + (0.4 + i * 0.12).toFixed(2) + ';' + (0.45 + i * 0.12).toFixed(2) + ';1" dur="6s" repeatCount="indefinite"/>' + '<rect x="' + (290 + i * 20) + '" y="' + (80 + i * 6) + '" width="16" height="24" fill="#8a96a3" stroke="' + C.linea + '"/></g>'; }).join('') +
+      t(180, 40, "si prova a fondo un esemplare del modello…", { a: "middle", f: 11 }) + t(180, 160, "…poi si producono copie uguali al tipo approvato", { a: "middle", f: 11 }), "Approvazione del tipo"),
+    spiega: "Prima di produrre in serie, un esemplare del modello viene provato a fondo da un organismo autorizzato. Se supera le prove si rilascia il certificato: tutte le copie dovranno essere uguali a quel tipo."
+  };
+  ["valutazione-del-tipo", "certificato-di-approvazione-del-tipo", "tipo-approvato", "esemplare-di-un-tipo-approvato", "marchio-di-approvazione-del-tipo", "approvazione-del-tipo-con-effetto-limitato", "riconoscimento-dell-approvazione-del-tipo", "revoca-dell-approvazione-del-tipo", "tipo-di-uno-strumento-di-misura-o-modulo", "programma-di-prova"].forEach(function (k) { D[k] = { alias: "approvazione-del-tipo" }; });
+  D["vigilanza-del-mercato"] = {
+    svg: svg(bilancia(110, 100, disp(110, 145, ["0,000 kg"], 4)) +
+      '<g><animateTransform attributeName="transform" type="translate" values="0,0;-60,10;0,0" dur="5s" repeatCount="indefinite"/><circle cx="240" cy="90" r="26" fill="#e8f0fb" fill-opacity="0.6" stroke="' + C.linea + '" stroke-width="3"/><line x1="258" y1="108" x2="285" y2="135" stroke="' + C.linea + '" stroke-width="6"/></g>' +
+      t(180, 30, "l'autorità controlla i prodotti già in commercio", { a: "middle", f: 11 }) + t(180, 180, "e fa ritirare o correggere quelli non conformi", { a: "middle", f: 11 }), "Vigilanza del mercato"),
+    spiega: "Le autorità pubbliche controllano che gli strumenti già messi in vendita o in uso rispettino le regole, e possono imporre correzioni, ritiri o richiami."
+  };
+  ["autorita-di-vigilanza-del-mercato", "sorveglianza-metrologica", "vigilanza-sugli-strumenti", "controllo-metrologico-legale", "controlli-metrologici-legali", "controllo-legale-degli-strumenti-di-misura", "misura-correttiva", "ritiro", "richiamo"].forEach(function (k) { D[k] = { alias: "vigilanza-del-mercato" }; });
+  D["valutazione-della-conformita"] = {
+    svg: svg('<rect x="40" y="60" width="120" height="100" fill="#fff" stroke="' + C.linea + '"/>' + t(100, 78, "REQUISITI", { a: "middle", f: 10, b: true }) +
+      ["errori ammessi", "marcature", "protezione", "documenti"].map(function (r, i) { return t(52, 98 + i * 16, r, { f: 10 }) + '<g opacity="0">' + t(148, 98 + i * 16, "✓", { a: "middle", f: 12, b: true, c: C.ok }) + '<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;' + (0.15 + i * 0.15).toFixed(2) + ';' + (0.2 + i * 0.15).toFixed(2) + ';1" dur="6s" repeatCount="indefinite"/></g>'; }).join('') +
+      peso(260, 140, "", false) + t(260, 160, "prodotto", { a: "middle", f: 11 }) + freccia(170, 110, 225, 110) + t(180, 40, "si dimostra che il prodotto rispetta ogni requisito", { a: "middle", f: 11 }), "Valutazione della conformità"),
+    spiega: "È il procedimento con cui si dimostra che uno strumento rispetta tutti i requisiti di legge prima di essere messo in commercio."
+  };
+  ["organismo-di-valutazione-della-conformita", "organismo-notificato", "documento-normativo", "norma-armonizzata", "specifica-tecnica", "specificazione-tecnica", "non-conformita"].forEach(function (k) { D[k] = { alias: "valutazione-della-conformita" }; });
+  D["accreditamento"] = {
+    svg: svg(scatola(95, 30, 210, 34, "ente nazionale di accreditamento") + freccia(200, 66, 200, 92, C.acc) + scatola(95, 94, 210, 34, "laboratorio / organismo") + freccia(200, 130, 200, 152, C.acc) + scatola(95, 154, 210, 30, "certificati riconosciuti") +
+      '<rect x="95" y="94" width="210" height="34" rx="6" fill="none" stroke="' + C.ok + '" stroke-width="3"><animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite"/></rect>' +
+      t(30, 110, "competenza", { f: 10 }) + t(30, 124, "verificata", { f: 10 }), "Accreditamento"),
+    spiega: "L'ente nazionale di accreditamento attesta che un laboratorio o un organismo è competente e imparziale: così i suoi certificati sono accettati ovunque."
+  };
+  ["organismo-nazionale-di-accreditamento", "valutazione-inter-pares"].forEach(function (k) { D[k] = { alias: "accreditamento" }; });
+  D["registro-degli-eventi"] = {
+    svg: svg('<rect x="60" y="40" width="240" height="130" fill="#fff" stroke="' + C.linea + '"/>' + t(180, 58, "REGISTRO DEGLI EVENTI", { a: "middle", f: 10, b: true }) +
+      ["n. 001  modifica parametro  12/03", "n. 002  aggiornamento software  05/06", "n. 003  modifica taratura  21/09"].map(function (r, i) { return '<g opacity="0">' + t(72, 84 + i * 22, r, { f: 11 }) + '<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;' + (0.2 + i * 0.25).toFixed(2) + ';' + (0.25 + i * 0.25).toFixed(2) + ';1" dur="7s" repeatCount="indefinite"/></g>'; }).join('') +
+      t(180, 160, "ogni intervento resta scritto e non si cancella", { a: "middle", f: 10, c: C.no }), "Registro degli eventi"),
+    spiega: "Lo strumento registra da solo ogni intervento sui parametri legalmente rilevanti, con numero e data: così si vede se qualcuno lo ha modificato."
+  };
+  ["evento", "dispositivo-di-memorizzazione", "libretto-metrologico"].forEach(function (k) { D[k] = { alias: "registro-degli-eventi" }; });
+  D["protezione-del-software"] = {
+    svg: svg('<rect x="50" y="60" width="130" height="90" rx="6" fill="#102030"/>' + t(115, 90, "software", { a: "middle", f: 11, c: "#5cf28a" }) + t(115, 108, "legale", { a: "middle", f: 11, c: "#5cf28a" }) +
+      '<rect x="150" y="100" width="40" height="34" rx="4" fill="' + C.giallo + '" stroke="' + C.linea + '"/><path d="M158 100 v-10 a12 12 0 0 1 24 0 v10" fill="none" stroke="' + C.linea + '" stroke-width="4"/>' +
+      t(210, 80, "versione: 1.04", { f: 11 }) + t(210, 98, "impronta: 7A3F…", { f: 11 }) + t(210, 126, "se il codice cambia,", { f: 11 }) + t(210, 142, "l'impronta non coincide", { f: 11, c: C.no }) +
+      '<rect x="205" y="85" width="110" height="18" fill="' + C.ok + '" opacity="0.2"><animate attributeName="opacity" values="0;0.3;0" dur="2.5s" repeatCount="indefinite"/></rect>', "Protezione e identificazione del software"),
+    spiega: "La parte di software che calcola le misure deve essere protetta da modifiche e riconoscibile (nome, versione, impronta): così il verificatore controlla che sia proprio quella approvata."
+  };
+  ["identificazione-del-software", "separazione-del-software", "interfaccia-software", "parametro-legalmente-rilevante", "legalmente-rilevante", "metrologicamente-rilevante"].forEach(function (k) { D[k] = { alias: "protezione-del-software" }; });
+  D["sistema-internazionale-di-unita"] = {
+    svg: svg([["s", "tempo"], ["m", "lunghezza"], ["kg", "massa"], ["A", "corrente"], ["K", "temperatura"], ["mol", "sostanza"], ["cd", "luce"]].map(function (u, i) {
+      var a = -Math.PI / 2 + i * 2 * Math.PI / 7, x = 180 + 64 * Math.cos(a), y = 92 + 62 * Math.sin(a);
+      return '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="20" fill="#fff" stroke="' + C.acc + '" stroke-width="2"><animate attributeName="fill" values="#fff;#d8e8fb;#fff" begin="' + i * 0.6 + 's" dur="4.2s" repeatCount="indefinite"/></circle>' +
+        t(x, y + 4, u[0], { a: "middle", f: 13, b: true }) + t(x, y + 32, u[1], { a: "middle", f: 9 });
+    }).join('') + t(180, 99, "SI", { a: "middle", f: 20, b: true, c: C.acc }), "Le sette unità di base del Sistema Internazionale"),
+    spiega: "Il Sistema Internazionale si fonda su sette unità di base (secondo, metro, chilogrammo, ampere, kelvin, mole, candela), definite dal 2019 fissando il valore di costanti della natura. Tutte le altre unità si ottengono da queste."
+  };
+  FORMULE["sistema-internazionale-di-unita"] = { f: M(I("h"), O("="), N("6,626 070 15"), O("×"), P(N(10), W(O("−"), N(34))), T(" "), R("J s")), simboli: [["h", "costante di Planck, valore esatto per definizione: da essa discende il chilogrammo"]], fonte: "Brochure SI (BIPM), 9ª ed., §2.2, tab. 1" };
+  ["unita-di-base", "sistema-di-unita", "sistema-coerente-di-unita", "unita-di-misura-legali", "grandezza-di-base", "sistema-internazionale-di-grandezze", "sistema-di-grandezze"].forEach(function (k) { D[k] = { alias: "sistema-internazionale-di-unita" }; });
+  D["metrologia-legale"] = {
+    svg: svg(bilancia(100, 100, disp(100, 145, ["1,000 kg"], 4)) + etichettaMarchio(100, 80, "✓") +
+      '<rect x="210" y="60" width="54" height="70" fill="' + C.acc + '" stroke="' + C.linea + '"/><rect x="216" y="66" width="42" height="58" fill="none" stroke="#fff"/>' + t(237, 100, "LEGGE", { a: "middle", f: 9, b: true, c: "#fff" }) +
+      freccia(205, 96, 175, 96, C.acc) + t(290, 90, "regole,", { f: 10 }) + t(290, 104, "controlli,", { f: 10 }) + t(290, 118, "marchi", { f: 10 }) +
+      t(180, 36, "misure giuste dove c'è un interesse pubblico", { a: "middle", f: 11 }) + t(180, 182, "commercio, salute, sicurezza, ambiente, tasse", { a: "middle", f: 11 }), "Metrologia legale"),
+    spiega: "La metrologia legale è la parte della scienza delle misure regolata dalla legge: garantisce misure affidabili quando sono in gioco soldi, salute, sicurezza o ambiente."
+  };
+  ["legge-sulla-metrologia", "regolamento-di-metrologia-legale", "funzione-di-misura-legale", "strumento-di-misura-soggetto-a-controllo-legale", "strumento-di-misura-ammissibile-alla-verificazione", "autorita-metrologica", "raccomandazione-oiml"].forEach(function (k) { D[k] = { alias: "metrologia-legale" }; });
+
   function segui(tab, id) { var d = tab[id], giri = 0; while (d && d.alias && giri++ < 4) d = tab[d.alias]; return d || null; }
   function prendi(id) {
     var dis = segui(D, id), fo = FORMULE[id] && !FORMULE[id].alias ? FORMULE[id] : segui(FORMULE, id);
