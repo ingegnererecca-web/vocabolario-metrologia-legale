@@ -489,7 +489,7 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
                     migliori = voci
         # un "termine" che è un pezzo di frase ("any liquid commodity by" davanti a "means of") non è una voce
         # e non deve nemmeno fare da confine alla voce precedente
-        migliori = [v for v in migliori if not _frammento_di_frase(_pulisci([g for g in v.groups() if g][-1]).strip(" ,;.")) ] if migliori and migliori[0].groups() else migliori
+        migliori = [v for v in migliori if not _termine_tronco(_pulisci(([g for g in v.groups() if g] or [""])[-1]))]
         if len(migliori) < 2 and not fonte.get("sezione_intera"):
             continue  # una voce sola: quasi sempre è l'indice o una citazione, non l'elenco delle definizioni
         for j, v in enumerate(migliori):
@@ -554,6 +554,12 @@ _PAROLE_VUOTE = {"and", "or", "by", "of", "the", "a", "an", "in", "on", "to", "f
                  "et", "ou", "de", "la", "le", "und", "oder", "der", "die", "das", "y", "o", "e", "di", "il"}
 
 
+def _termine_tronco(termine: str) -> bool:
+    """Termine che finisce con una parola di legamento ("any liquid commodity by"): è un pezzo di frase."""
+    parole = re.findall(r"[^\W\d_]+", termine.lower())
+    return bool(parole) and parole[-1] in ("and", "or", "by", "of", "the", "a", "an", "to", "for", "with", "under", "in")
+
+
 def _frammento_di_frase(termine: str) -> bool:
     """Un pezzo di frase preso per un termine: "a thing by", "and", "by or under this Act and also",
     "in [6])", "instrument ) by", oppure una parola di una lingua non letta (venda nella legge sudafricana:
@@ -570,7 +576,8 @@ def _frammento_di_frase(termine: str) -> bool:
         return True
     if termine.count("(") != termine.count(")") or termine.count("[") != termine.count("]"):
         return True
-    if re.search(r"\s[\)\]]", termine) or re.match(r"^[\(\[]", termine):
+    # "(measurable) quantity" (GUM: parole facoltative tra parentesi) va bene; "(a) by" o "[6]) x" no
+    if re.search(r"\s[\)\]]", termine) or re.match(r"^\[", termine) or re.match(r"^\([^)]*\)\s*$", termine) or re.match(r"^\([a-z]{1,3}\)", termine):
         return True
     if len(parole) == 1 and len(parole[0]) > 22:
         return True
