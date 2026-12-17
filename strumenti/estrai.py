@@ -306,7 +306,9 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
 # Titoli di capitolo e paragrafi di requisiti che hanno la forma di un termine ma non lo sono
 _TITOLI_NON_TERMINI = {
     "general", "scope", "application", "terminology", "tests", "documentation", "examination", "controls",
-    "mounting", "abbreviations", "symbols",
+    "mounting", "abbreviations", "symbols", "acronyms and symbols", "general metrological terms",
+    "terms specific to this guide", "terms specific to this recommendation", "the term uncertainty", "categories of instruments",
+    "indications and errors", "influences and reference conditions", "construction of an instrument",
     "abbreviations and symbols", "abbreviations and acronyms", "references", "introduction", "units of measurement",
     "general requirements", "performance tests", "requirements", "scope and application", "definitions", "terms and definitions",
     "foreword", "contents", "annex", "bibliography", "installation", "maintenance",
@@ -324,13 +326,15 @@ def sembra_un_termine(termine: str) -> bool:
         return False
     if _INIZIO_FRASE.match(termine) or _FINE_FRASE.search(termine):
         return False  # "a load receptor", "been verified previously", "immune during": pezzi di frase, non termini
+    if re.search(r"\s\d{1,2}\.\d{1,3}\s", termine):
+        return False  # "Investigation 2.11 Verification of a measuring instrument": due voci sulla stessa riga
     return not _FRASE.search(termine)
 
 
 # Un termine non comincia con un articolo indeterminativo, una preposizione o un verbo ausiliare seguiti da spazio
 # ("in-service light indicator" e "no-load reference value" invece sono termini) e non finisce con una parola di servizio
 _INIZIO_FRASE = re.compile(r"^(?:a|an|and|or|of|in|on|at|by|for|with|to|from|under|into|between|been|that|which|is|are|was|were|has|have|had|be|as|if|when|where|not)\s", re.I)
-_FINE_FRASE = re.compile(r"\s(?:a|an|the|and|or|of|in|on|at|by|for|with|to|from|under|into|between|that|which|is|are|was|were|has|have|had|be|as|if|when|where|not|its|their|any|each|during)$", re.I)
+_FINE_FRASE = re.compile(r"\s(?:a|an|the|and|or|of|in|on|at|by|for|with|to|from|under|into|between|that|which|is|are|was|were|has|have|had|be|as|if|when|where|not|its|their|any|each|during|measuring|weighing)$", re.I)
 
 
 _REQUISITO = re.compile(r"\b(shall|must|should)\b|\b(deve|devono|dovrà|dovranno)\b", re.I)
@@ -350,7 +354,7 @@ def sembra_un_requisito(definizione: str) -> bool:
     return bool(_REQUISITO.search(definizione[:220])) or bool(_PRESCRIZIONE_DEBOLE.match(definizione.strip()))
 
 
-_RIF_FONTE_NEL_TERMINE = re.compile(r"\s*[\[(](?:adapted from |from |see )?(?:VIM|VIML|OIML|ISO|IEC|JCGM|GUM)\b(?:[^\])]|\[[^\]]*\])*[\])]\s*$", re.I)
+_RIF_FONTE_NEL_TERMINE = re.compile(r"\s*[\[(](?:adapted from |from |see )?(?:VIM3?|VIML|OIML|ISO|IEC|JCGM|GUM)\b(?:[^\])]|\[[^\]]*\])*[\])]\s*$", re.I)
 
 
 def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:

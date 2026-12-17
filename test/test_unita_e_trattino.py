@@ -60,3 +60,11 @@ def test_pezzi_di_frase_non_sono_termini():
         assert not sembra_un_termine(t), t
     for t in ["no-load reference value", "in-service light indicator", "the Directive", "Being in service (use)", "Capacity"]:
         assert sembra_un_termine(t), t
+
+
+def test_titoli_e_doppie_voci_non_sono_termini():
+    from estrai import sembra_un_termine, _RIF_FONTE_NEL_TERMINE
+    for t in ["Investigation 2.11 Verification of a measuring instrument", "Conformity assessment of a measuring", "General metrological terms", "The term “uncertainty”", "Acronyms and symbols"]:
+        assert not sembra_un_termine(t), t
+    assert _RIF_FONTE_NEL_TERMINE.sub("", "indication (VIM3 4.1)") == "indication"
+    assert _RIF_FONTE_NEL_TERMINE.sub("", "initial verification (from VIML, 2.12 [3])") == "initial verification"
