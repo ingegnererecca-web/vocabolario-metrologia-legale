@@ -32,3 +32,11 @@ def test_rimandi_scartati():
     assert not definizione_chiara(_v("deficiency", "deficiency. – See “excess and deficiency.” [1.10]"))
     assert not definizione_chiara(_v("fuel tax credit", "fuel tax credit has the same meaning as in the Fuel Tax Act 2006 ."))
     assert definizione_chiara(_v("graduation", "graduation. – A defining line or one of the lines defining the subdivisions of a graduated series."))
+
+
+def test_frammenti_di_frase_scartati():
+    for t in ("a thing by", "and", "by", "by or under this Act and also", "any other valuable consideration and",
+              "in [6])", "instrument ) by", "khwathisedzoineyatevhela", "and initial verification 6.6.1 errors for type approval"):
+        assert not definizione_chiara(_v(t, t + " means something that is clearly explained in many words here")), t
+    for t in ("accuracy class (VIM 4.25)", "calibration [VIM 2.39]", "current (I)", "counterbalance weight(s)", "by-pass valve"):
+        assert definizione_chiara(_v(t, t + " means something that is clearly explained in many words here")), t

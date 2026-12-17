@@ -415,6 +415,33 @@ _TITOLI_DI_SERVIZIO = _TITOLI_NON_TERMINI | {
 }
 
 
+_PAROLE_VUOTE = {"and", "or", "by", "of", "the", "a", "an", "in", "on", "to", "for", "with", "as", "at", "also", "any",
+                 "et", "ou", "de", "la", "le", "und", "oder", "der", "die", "das", "y", "o", "e", "di", "il"}
+
+
+def _frammento_di_frase(termine: str) -> bool:
+    """Un pezzo di frase preso per un termine: "a thing by", "and", "by or under this Act and also",
+    "in [6])", "instrument ) by", oppure una parola di una lingua non letta (venda nella legge sudafricana:
+    "khwathisedzoineyatevhela", con il segno "˙")."""
+    t = termine.strip().lower()
+    parole = re.findall(r"[^\W\d_]+(?:-[^\W\d_]+)*", t)
+    if not parole or all(p in _PAROLE_VUOTE for p in parole):
+        return True
+    if parole[0] in ("and", "or", "by", "also", "thing") or parole[-1] in ("and", "or", "by", "of", "the", "also", "a", "an", "to", "for", "with", "under"):
+        return True
+    if t.startswith("a thing"):
+        return True
+    if "˙" in termine or "ˆ" in termine:
+        return True
+    if termine.count("(") != termine.count(")") or termine.count("[") != termine.count("]"):
+        return True
+    if re.search(r"\s[\)\]]", termine) or re.match(r"^[\(\[]", termine):
+        return True
+    if len(parole) == 1 and len(parole[0]) > 22:
+        return True
+    return False
+
+
 _RIMANDO = re.compile(r"^(?:See|Voir|Siehe|Véase|Vedi|Cfr\.?|Refer to)\b|^has the same meaning as\b", re.I)
 
 
@@ -427,6 +454,8 @@ def definizione_chiara(voce: dict) -> bool:
     if not termine or not testo:
         return False
     if re.sub(r"[^a-z ]", "", termine.lower()).strip() in _TITOLI_DI_SERVIZIO:
+        return False
+    if _frammento_di_frase(termine):
         return False
     corpo = testo
     i = corpo.lower().find(termine.lower())
