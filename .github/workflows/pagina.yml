@@ -44,11 +44,14 @@ jobs:
             git show origin/aggiornamento-automatico:sito/vocabolario.js > /tmp/pagina/vocabolario.js
             git show origin/aggiornamento-automatico:sito/vocabolario.json > /tmp/pagina/vocabolario.json
             git show origin/aggiornamento-automatico:sito/index.html > /tmp/pagina/index_ramo.html || true
+            # riquadri della fonte (ritagli dei documenti originali): li usa anche la copia su recca.info
+            git archive origin/aggiornamento-automatico sito/ritagli 2>/dev/null | tar -x -C /tmp && mv /tmp/sito/ritagli /tmp/pagina/ritagli || echo "nessun ritaglio ancora"
           else
             cp sito/vocabolario.js sito/vocabolario.json /tmp/pagina/
           fi
           printf 'User-agent: *\nDisallow: /\n' > /tmp/pagina/robots.txt
           ls -la /tmp/pagina
+          du -sh /tmp/pagina
       - uses: actions/configure-pages@v5
         with:
           enablement: true
