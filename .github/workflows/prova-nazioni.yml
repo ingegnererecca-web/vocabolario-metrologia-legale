@@ -88,7 +88,7 @@ jobs:
           import json, sys, pathlib
           out = {}
           for f in sorted(pathlib.Path("dati/candidati").glob("*.json")):
-              out[f.stem] = len(json.load(open(f))["voci"])
+              out[f.stem] = sorted(v["termine"] + " || " + v["testo_verbatim"][:160] for v in json.load(open(f))["voci"])
           json.dump(out, open(sys.argv[1], "w"), indent=1)
           PY
           }
@@ -99,10 +99,13 @@ jobs:
           mkdir -p prove_nazioni
           python - <<'PY'
           import json
-          a, b = json.load(open("/tmp/prima.json")), json.load(open("/tmp/dopo.json"))
+          A, B = json.load(open("/tmp/prima.json")), json.load(open("/tmp/dopo.json"))
+          a, b = {k: len(v) for k, v in A.items()}, {k: len(v) for k, v in B.items()}
+          differenze = {k: {"solo_prima": sorted(set(A.get(k, [])) - set(B.get(k, []))), "solo_dopo": sorted(set(B.get(k, [])) - set(A.get(k, [])))}
+                        for k in sorted(set(A) | set(B)) if set(A.get(k, [])) != set(B.get(k, []))}
           righe = {k: {"prima": a.get(k, 0), "dopo": b.get(k, 0)} for k in sorted(set(a) | set(b)) if a.get(k, 0) != b.get(k, 0)}
           r = {"fonti_confrontate": len(set(a) | set(b)), "totale_prima": sum(a.values()), "totale_dopo": sum(b.values()),
-               "fonti_che_perdono_voci": {k: v for k, v in righe.items() if v["dopo"] < v["prima"]}, "fonti_cambiate": righe}
+               "fonti_che_perdono_voci": {k: v for k, v in righe.items() if v["dopo"] < v["prima"]}, "fonti_cambiate": righe, "voci_diverse": differenze}
           json.dump(r, open("prove_nazioni/confronto_fonti_registrate.json", "w"), ensure_ascii=False, indent=1)
           print(json.dumps(r, ensure_ascii=False, indent=1))
           PY
