@@ -46,7 +46,7 @@ jobs:
               n = len(json.load(open(c))["voci"]) if c.exists() else None
               if c.exists(): pathlib.Path(f"prove_nazioni/{i}.candidati.json").write_text(c.read_text(encoding="utf-8"), encoding="utf-8")
               e = reg.get(i, {})
-              righe.append({"id": i, "scaricata": e.get("ok"), "errore": e.get("errore"), "url_finale": e.get("url_finale"), "byte": e.get("byte"), "sha256": e.get("sha256"), "caratteri_testo": len(t.read_text(encoding="utf-8")) if t.exists() else 0, "definizioni": n})
+              righe.append({"id": i, "scaricata": e.get("ok"), "errore": e.get("errore"), "url_finale": e.get("url_finale"), "byte": e.get("byte"), "sha256": e.get("sha256"), "tentativi": e.get("tentativi"), "avviso": e.get("avviso"), "caratteri_testo": len(t.read_text(encoding="utf-8")) if t.exists() else 0, "definizioni": n})
           json.dump(righe, open("prove_nazioni/riepilogo.json", "w"), ensure_ascii=False, indent=1)
           print(json.dumps(righe, ensure_ascii=False, indent=1))
           PY
