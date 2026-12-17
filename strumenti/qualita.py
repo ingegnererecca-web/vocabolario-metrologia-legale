@@ -206,7 +206,7 @@ def controlla_scheda(sc: dict) -> list[dict]:
         ult = _ultima_parola(fine)
         if fine and fine[-1] not in ".;:)]»\"'”’" and ult in FINALI_TRONCHI.get(lingua, TUTTI_FINALI):
             d("E", f"finisce con «…{fine[-40:]}»", df)
-        elif fine.endswith((",", "-", "–", "(")):
+        elif fine.endswith(("-", "–", "(")) or (fine.endswith(",") and not re.search(r"§|Art\.|art\.|section|regulation|lettera|Definiciones|Article", df.get("riferimento") or "")):
             d("E", f"finisce con «…{fine[-40:]}»", df)
         # F
         for sch, cosa in SERVIZIO:
