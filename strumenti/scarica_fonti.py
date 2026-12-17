@@ -185,6 +185,13 @@ def _righe_tabella_termini(pagina, attiva: bool) -> tuple[list[str], bool]:
     return righe, attiva
 
 
+def _parole_incollate(testo: str) -> bool:
+    """Vero se il testo di una pagina ha troppo pochi spazi per essere prosa (meno di 8 ogni 100 caratteri)."""
+    if len(testo) < 300:
+        return False
+    return testo.count(" ") / len(testo) < 0.08
+
+
 def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
     """Estrae il testo del PDF pagina per pagina.
 
@@ -216,7 +223,13 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
                 # due colonne nella stessa lingua dichiarate (Gazzetta Ufficiale) oppure riconoscimento automatico
                 # pagina per pagina (molti PDF OIML, es. D 2 e R 136-1, sono a due colonne senza che il registro lo dica);
                 # una pagina a tutta larghezza resta intera. "colonna_unica": true nel registro spegne il riconoscimento.
-                sinistra.append(f"\n[[PAGINA {n}]]\n" + _testo_due_colonne_stessa_lingua(pagina, float(fonte.get("tolleranza_spazi", 3)), bool(fonte.get("scarta_testo_ruotato"))))
+                tolleranza = float(fonte.get("tolleranza_spazi", 3))
+                testo_pagina = _testo_due_colonne_stessa_lingua(pagina, tolleranza, bool(fonte.get("scarta_testo_ruotato")))
+                if _parole_incollate(testo_pagina) and "tolleranza_spazi" not in fonte:
+                    # alcuni PDF (JCGM 102, GUM 6) hanno spazi strettissimi: con la tolleranza normale le parole
+                    # escono incollate ("forarandomvariableX"); si rilegge la pagina con una tolleranza più fine
+                    testo_pagina = _testo_due_colonne_stessa_lingua(pagina, 1.5, bool(fonte.get("scarta_testo_ruotato")))
+                sinistra.append(f"\n[[PAGINA {n}]]\n" + testo_pagina)
             else:
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + (pagina.extract_text() or ""))
     if colonne == 2 and fonte.get("lingue_colonne"):
