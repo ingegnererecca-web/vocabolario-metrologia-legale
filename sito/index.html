@@ -21,6 +21,10 @@
   .ricerca button.cerca { font-size:1rem; padding:10px 16px; border-radius:8px; border:0; background:var(--blu2); color:#fff; cursor:pointer; }
   .ricerca button.azzera { font-size:1rem; padding:10px 14px; border-radius:8px; border:1px solid var(--bordo); background:#fff; color:var(--grigio); cursor:pointer; }
   .ricerca button:hover { filter:brightness(0.95); }
+  .ricerca label.generali { display:flex; align-items:center; gap:6px; font-size:.92rem; color:var(--grigio); flex:1 1 100%; }
+  .ricerca label.generali input { flex:0 0 auto; width:18px; height:18px; padding:0; }
+  .elenco .gruppo { padding:8px 12px; background:#f3f6fa; font-weight:600; font-size:.9rem; color:#444; border-bottom:1px solid var(--bordo); }
+  .elenco .gen { font-size:.75rem; color:#555; border:1px solid #ccc; border-radius:10px; padding:0 6px; margin-left:4px; }
   .ricerca select { padding:10px; border:1px solid var(--bordo); border-radius:8px; background:#fff; font-size:.95rem; }
   .conteggio { color:var(--grigio); font-size:.9rem; margin:4px 0 12px; }
   .griglia { display:grid; grid-template-columns: 320px 1fr; gap:16px; }
@@ -97,6 +101,8 @@
     <select id="fAmbito"><option value="">Tutti gli ambiti di applicazione</option></select>
     <select id="fFonte"><option value="">Tutte le fonti</option></select>
     <select id="fLingua"><option value="">Tutte le lingue</option></select>
+    <select id="fStrumento"><option value="">Tutti gli strumenti di misura</option></select>
+    <label id="lGenerali" class="generali" hidden><input type="checkbox" id="fGenerali" checked> mostra anche i termini generali che valgono per questo strumento</label>
     <select id="fStato">
       <option value="">Tutti gli stati</option>
       <option value="verificato">Solo verificati</option>
@@ -186,6 +192,23 @@
   Object.keys(lingueUsate).sort().forEach(function (l) {
     var o = document.createElement("option"); o.value = l; o.textContent = NOMI_LINGUA[l] || l; $("fLingua").appendChild(o); });
 
+  // Filtro per strumento di misura: lo strumento si ricava dalla fonte di ogni definizione (sito/ricerca.js)
+  var RSF = window.RicercaSignificato, strumentiScheda = {};
+  if (RSF && RSF.strumentiDellaScheda) {
+    var contaStr = {};
+    V.schede.forEach(function (s) { strumentiScheda[s.id] = RSF.strumentiDellaScheda(s, V.fonti); strumentiScheda[s.id].forEach(function (x) { contaStr[x] = (contaStr[x] || 0) + 1; }); });
+    RSF.elencoStrumenti().forEach(function (x) { if (!contaStr[x]) return;
+      var o = document.createElement("option"); o.value = x; o.textContent = x + " (" + contaStr[x] + ")"; $("fStrumento").appendChild(o); });
+  } else $("fStrumento").hidden = true;
+  // "specifico" = il termine ha una definizione da una fonte di quello strumento; "generale" = solo da fonti generali
+  function perStrumento(s) {
+    var fz = $("fStrumento").value; if (!fz) return "si";
+    var l = strumentiScheda[s.id] || [];
+    if (l.indexOf(fz) >= 0) return "specifico";
+    if (fz !== RSF.GENERALE && $("fGenerali").checked && l.indexOf(RSF.GENERALE) >= 0) return "generale";
+    return "";
+  }
+
   function evidenzia(testo, q) {
     var t = esc(testo); if (!q) return t;
     var parole = q.split(/\s+/).filter(function (p) { return p.length > 1; });
@@ -217,6 +240,7 @@
     if (ff && !defs.some(function (d) { return d.fonte_id === ff; })) return false;
     if (fl && !defs.some(function (d) { return d.lingua === fl; })) return false;
     if (fs && statoScheda(s) !== fs) return false;
+    if (!perStrumento(s)) return false;
     return true;
   }
   function cerca() {
@@ -228,12 +252,13 @@
       if (ff && !defs.some(function (d) { return d.fonte_id === ff; })) return false;
       if (fl && !defs.some(function (d) { return d.lingua === fl; })) return false;
       if (fs && statoScheda(s) !== fs) return false;
+      if (!perStrumento(s)) return false;
       return parole.every(function (p) { return x.titolo.indexOf(p) >= 0 || x.testo.indexOf(p) >= 0; });
     }).map(function (x) {
       var punti = 0; parole.forEach(function (p) {
         if (x.titolo.indexOf(p) === 0) punti += 5; else if (x.titolo.indexOf(p) >= 0) punti += 3; else punti += 1; });
-      return { s: x.s, punti: punti };
-    }).sort(function (a, b) { return b.punti - a.punti || piano(nomeTermine(a.s)).localeCompare(piano(nomeTermine(b.s))); });
+      return { s: x.s, punti: punti, gen: perStrumento(x.s) === "generale" };
+    }).sort(function (a, b) { return (a.gen ? 1 : 0) - (b.gen ? 1 : 0) || b.punti - a.punti || piano(nomeTermine(a.s)).localeCompare(piano(nomeTermine(b.s))); });
     if (capisci && capisci.decidi($("q").value, risultati.map(function (r) { return r.s; }), filtroAttivo)) {
       // ricerca dubbia: si aspetta la conferma, l'elenco resta fermo
       risultati = [];
@@ -248,14 +273,22 @@
     var n = risultati.length;
     $("conteggio").textContent = n + (n === 1 ? " termine trovato" : " termini trovati") + " su " + V.schede.length;
     $("elenco").onclick = function (ev) { var a = ev.target.closest && ev.target.closest("a[data-id]"); if (a && "#termine/" + encodeURIComponent(a.getAttribute("data-id")) === location.hash) { ev.preventDefault(); mostra(a.getAttribute("data-id")); } };
+    var fz = $("fStrumento").value, prec = null;
     $("elenco").innerHTML = risultati.map(function (r) {
-      var s = r.s, st = statoScheda(s);
+      var s = r.s, st = statoScheda(s), testa = "";
+      if (fz && fz !== (RSF && RSF.GENERALE) && r.gen !== prec) {
+        testa = '<div class="gruppo">' + (r.gen ? "Termini generali che valgono anche per: " : "Termini specifici di: ") + esc(fz) + '</div>'; prec = r.gen; }
+      return testa + voceElenco(r, s, st, q);
+    }).join("") || '<p class="vuoto" style="padding:12px">Nessun termine trovato.</p>';
+    segnaAttivo();
+  }
+  function voceElenco(r, s, st, q) {
+    return (function () {
       var sotto = (s.definizioni || []).map(function (d) { return d.fonte_id; }).join(", ");
       return '<a href="#termine/' + encodeURIComponent(s.id) + '" data-id="' + esc(s.id) + '">' +
         '<div class="t">' + evidenzia(nomeTermine(s), q) + ((s.termine || !(s.termine_tradotto && s.termine_tradotto.testo)) ? '' : ' <i class="orig">' + evidenzia(nomeOriginale(s), q) + '</i>') + '</div>' +
-        '<div class="s"><span class="' + (st === "verificato" ? "ok" : "no") + '">●</span> ' + esc(sotto || "nessuna definizione") + '</div></a>';
-    }).join("") || '<p class="vuoto" style="padding:12px">Nessun termine trovato.</p>';
-    segnaAttivo();
+        '<div class="s"><span class="' + (st === "verificato" ? "ok" : "no") + '">●</span> ' + esc(sotto || "nessuna definizione") + (r.gen ? ' <span class="gen">generale</span>' : '') + '</div></a>';
+    })();
   }
 
   function blocco(titolo, html) { return '<section class="sez"><h3>' + titolo + '</h3>' + html + '</section>'; }
@@ -504,7 +537,9 @@
   }
   function daIndirizzo() { if (location.hash === "#rete") { mostraRete(); return; } if (location.hash === "#novita") { mostraNovita(); return; } var m = location.hash.match(/^#termine\/(.+)$/); if (m) mostra(decodeURIComponent(m[1])); }
 
-  ["q", "fAmbito", "fFonte", "fLingua", "fStato"].forEach(function (id) { $(id).addEventListener("input", cerca); });
+  ["q", "fAmbito", "fFonte", "fLingua", "fStato", "fStrumento", "fGenerali"].forEach(function (id) { $(id).addEventListener("input", cerca); });
+  $("fGenerali").addEventListener("change", cerca);
+  $("fStrumento").addEventListener("input", function () { $("lGenerali").hidden = !this.value || this.value === (RSF && RSF.GENERALE); });
   function nuovaRicerca() {
     // ricerca nuova: via la scheda aperta e l'indirizzo del termine precedente, elenco ricalcolato
     if (location.hash) history.replaceState(null, "", location.pathname + location.search);
@@ -516,7 +551,7 @@
   $("q").addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); nuovaRicerca(); } });
   $("bAzzera").onclick = function () {
     if (capisci) capisci.nascondi();
-    $("q").value = ""; ["fAmbito", "fFonte", "fLingua", "fStato"].forEach(function (id) { $(id).value = ""; });
+    $("q").value = ""; ["fAmbito", "fFonte", "fLingua", "fStato", "fStrumento"].forEach(function (id) { $(id).value = ""; }); $("fGenerali").checked = true; $("lGenerali").hidden = true;
     nuovaRicerca(); $("q").focus();
   };
   window.addEventListener("hashchange", daIndirizzo);

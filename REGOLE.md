@@ -208,3 +208,9 @@ Significato semplice, scopo, importanza e disegni restano, come blocchi separati
 - Ricerca dubbia (parole comuni, frasi, errori di battitura): la pagina chiede prima "Cercava …?" con il termine proposto e fino a tre alternative; la ricerca parte solo dopo la conferma. C'è sempre il tasto "No, cerco le parole così come le ho scritte".
 - Modi di dire comuni (tabella MODI_DI_DIRE in sito/ricerca.js): "contatore della luce", "piombino", "omologazione"... portano alle parole tecniche.
 - Sotto la scheda: "Forse cercava anche…", termini di significato vicino. È solo un aiuto alla ricerca: non cambia e non aggiunge nulla al testo ufficiale né alle spiegazioni.
+
+## Regola 33 - Filtro per strumento di misura (17/12/2026, Maurizio: "inserisci nel vocabolario anche un filtro dei termini in base allo strumento di misura"; "se un termine generale si applica ad uno strumento di misura, che fai?")
+- Lo strumento si ricava SOLO dalla fonte della definizione (titolo del documento, numero della guida WELMEC), mai da una supposizione. Tabella STRUMENTI in sito/ricerca.js.
+- Fonti che valgono per tutti gli strumenti (VIM, VIML, GUM, OIML D, MID e leggi quadro, NIST HB 44 e HB 130, leggi nazionali generali): "Fonti generali (tutti gli strumenti)".
+- Scelto uno strumento, l'elenco mostra prima i termini specifici di quello strumento, poi i termini generali che valgono anche per lui, segnati "generale". Una casella permette di nasconderli.
+- Se un termine ha sia una definizione generale sia una specifica, la scheda le mostra tutte, ciascuna con la sua fonte.

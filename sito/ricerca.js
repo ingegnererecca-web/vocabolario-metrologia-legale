@@ -335,7 +335,51 @@
     return { decidi: decidi, nascondi: function () { nascondi(); nota.hidden = true; }, dimentica: function () { paroleConfermate = null; } };
   }
 
-  var esporta = { prepara: prepara, interfaccia: interfaccia, MODI_DI_DIRE: MODI_DI_DIRE };
+  // ---- Filtro per strumento di misura (17/12/2026, Maurizio) ------------------------------
+  // Lo strumento si ricava SOLO dalla fonte della definizione (titolo del documento, numero della guida WELMEC),
+  // mai dal testo o da una supposizione. Le fonti che valgono per tutti gli strumenti (VIM, VIML, GUM, leggi quadro,
+  // OIML D, NIST HB 44 e HB 130...) vanno in "Fonti generali (tutti gli strumenti)".
+  var GENERALE = "Fonti generali (tutti gli strumenti)";
+  var STRUMENTI = [
+    ["Bilance e strumenti per pesare", /weigh|load cell|nawi|strumenti per pesare|catchweigh|gravimetric filling|non-automatic weighing|2014\/31|2009\/23|welmec guide 2\./],
+    ["Pesi e masse campione", /weights of classes/],
+    ["Contatori di energia elettrica", /electrical energy meter|welmec guide 11\./],
+    ["Contatori del gas e sistemi per gas combustibile", /gas meters|gaseous fuel/],
+    ["Contatori dell'acqua", /water meters/],
+    ["Contatori di calore", /heat meters/],
+    ["Carburanti e liquidi: distributori, serbatoi, cisterne", /liquids other than water|storage tanks|tankers|ships' tanks|level gaug|capacity measures|vessels for commercial|mass of liquids|welmec guide 10\./],
+    ["Tassametri e tachigrafi", /taximeter|speedometer|chronotachograph/],
+    ["Misuratori di velocità del traffico", /traffic speed|velocit/],
+    ["Etilometri e misura dell'alcol", /breath analys|tenore alcolico/],
+    ["Preimballaggi e prodotti confezionati", /prepackage|preconfezionat|imballaggi|welmec guide 6\./],
+    ["Misure di lunghezza e dimensioni", /measures of length|line measures|multi-dimensional/],
+    ["Cereali: umidità, proteine, massa ettolitrica", /cereal/],
+    ["Strumenti medici", /sphygmomanometer|tonometer|medical laborator|focimeter|ergometer/],
+    ["Ambiente e analisi chimiche", /chromatograph|spectromet|pollut|emissions|dosimetry|conductivity|refractometer/],
+    ["Temperatura e radiazione termica", /radiation thermometer|blackbody|thermographic/],
+    ["Pressione e forza", /pressure balance|force measuring|material testing/],
+    ["Vetreria di misura (pipette, burette)", /pipette|burette/]
+  ];
+  var cacheStrumento = {};
+  function strumentoDellaFonte(id, fonte) {
+    if (cacheStrumento.hasOwnProperty(id)) return cacheStrumento[id];
+    var f = fonte || {};
+    var t = piano([f.titolo, f.id || id].join(" ")).replace(/welmec-guida-(\d+)-/, "welmec guide $1.");
+    if (/^welmec/.test(id) && !/welmec guide \d/.test(t)) t += " welmec guide " + id.replace(/^welmec-guida-(\d+)-.*/, "$1") + ".";
+    var trovato = GENERALE;
+    if (!/weights and measures|weighing and measuring/.test(t)) for (var i = 0; i < STRUMENTI.length; i++) if (STRUMENTI[i][1].test(t)) { trovato = STRUMENTI[i][0]; break; }
+    cacheStrumento[id] = trovato;
+    return trovato;
+  }
+  function strumentiDellaScheda(s, fonti) {
+    var out = [];
+    (s.definizioni || []).forEach(function (d) { var x = strumentoDellaFonte(d.fonte_id, (fonti || {})[d.fonte_id]); if (out.indexOf(x) < 0) out.push(x); });
+    return out;
+  }
+  function elencoStrumenti() { return STRUMENTI.map(function (x) { return x[0]; }).concat([GENERALE]); }
+
+  var esporta = { prepara: prepara, interfaccia: interfaccia, MODI_DI_DIRE: MODI_DI_DIRE,
+    strumentoDellaFonte: strumentoDellaFonte, strumentiDellaScheda: strumentiDellaScheda, elencoStrumenti: elencoStrumenti, GENERALE: GENERALE };
   if (typeof module !== "undefined" && module.exports) module.exports = esporta;
   if (typeof window !== "undefined") window.RicercaSignificato = esporta;
 })();
