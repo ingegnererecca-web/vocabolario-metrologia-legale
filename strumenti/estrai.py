@@ -700,7 +700,8 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
             termine = _pulisci(gruppi[-1]) if gruppi else ""
             termine = termine.strip(" ,;.")
             # "(Sicerco⏎)" di una pagina web spezzata su due righe: nel nome del termine niente spazi dentro le parentesi
-            termine = re.sub(r"\(\s+", "(", re.sub(r"\s+\)", ")", termine))
+            if "numero_termine_punto" in richiesti:
+                termine = re.sub(r"\(\s+", "(", re.sub(r"\s+\)", ")", termine))
             # "user interface (VIML 6.08 [2])", "calibration (OIML V 2-200, 2.39) [2]": il rimando alla fonte non fa parte
             # del termine (resta nel testo parola per parola); così la voce si aggancia alla scheda giusta e non ne nasce una doppia
             termine = _RIF_FONTE_NEL_TERMINE.sub("", termine).strip() or termine
