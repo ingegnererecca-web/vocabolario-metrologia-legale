@@ -415,6 +415,9 @@ _TITOLI_DI_SERVIZIO = _TITOLI_NON_TERMINI | {
 }
 
 
+_RIMANDO = re.compile(r"^(?:See|Voir|Siehe|Véase|Vedi|Cfr\.?|Refer to)\b|^has the same meaning as\b", re.I)
+
+
 def definizione_chiara(voce: dict) -> bool:
     """Regola 31: resta solo ciò che definisce con chiarezza un termine.
     Si scartano i titoli di servizio dei documenti ("Deleted", "Equations", "Errors", "General Considerations"),
@@ -431,6 +434,9 @@ def definizione_chiara(voce: dict) -> bool:
         corpo = corpo[i + len(termine):]
     lettere = re.findall(r"[^\W\d_]", corpo)
     if len(lettere) < 20:
+        return False
+    # un rimando ("See 'excess and deficiency'", "has the same meaning as in the Fuel Tax Act") non definisce nulla
+    if _RIMANDO.match(corpo.strip(" .–-:")) and len(lettere) < 90:
         return False
     # un blocco di formule o tabelle ha poche lettere rispetto a simboli e cifre
     if len(lettere) < 0.5 * len(corpo.replace(" ", "")):

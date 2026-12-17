@@ -26,3 +26,9 @@ def test_definizione_vera_tenuta():
     assert definizione_chiara(_v("Dip", "3.19 Dip Vertical distance between the dipping datum point and the liquid level."))
     assert definizione_chiara(_v("flow rate", "3.3.1 flow rate Q Q = dV/dt where V is actual volume (3.2.1) and t is the time taken for this volume to pass through the meter"))
     assert definizione_chiara(_v("strumento di misura", "a) strumento di misura, ogni dispositivo o sistema con funzioni di misura rientrante nell'articolo 1;"))
+
+
+def test_rimandi_scartati():
+    assert not definizione_chiara(_v("deficiency", "deficiency. – See “excess and deficiency.” [1.10]"))
+    assert not definizione_chiara(_v("fuel tax credit", "fuel tax credit has the same meaning as in the Fuel Tax Act 2006 ."))
+    assert definizione_chiara(_v("graduation", "graduation. – A defining line or one of the lines defining the subdivisions of a graduated series."))
