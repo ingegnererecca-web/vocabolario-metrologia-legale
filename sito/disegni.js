@@ -100,14 +100,14 @@
   D["errore-di-indicazione"] = { alias: "errore-di-misura" };
   D["errore-sistematico-di-misura"] = {
     svg: svg(bersaglio(100, 100, [[20, -14], [24, -10], [18, -18], [23, -15], [21, -11], [26, -16]]) + '<circle cx="122" cy="86" r="3" fill="' + C.linea + '"/>' +
-      freccia(100, 100, 120, 87, C.no) + t(200, 70, "tutti i colpi spostati", { f: 12 }) + t(200, 88, "dalla stessa parte:", { f: 12 }) + t(200, 112, "errore sistematico", { f: 13, b: true, c: C.no }) +
-      t(200, 132, "si corregge con la taratura", { f: 11 }), "Errore sistematico: misure spostate sempre nello stesso verso"),
+      freccia(100, 100, 120, 87, C.no) + t(200, 70, "valori misurati spostati", { f: 12 }) + t(200, 88, "dalla stessa parte:", { f: 12 }) + t(200, 112, "errore sistematico", { f: 13, b: true, c: C.no }) +
+      t(200, 132, "la taratura lo stima", { f: 11 }), "Errore sistematico: misure spostate sempre nello stesso verso"),
     formula: "<i>E</i><sub>sist</sub> ≈ <i>x̄</i> − <i>x</i><sub>riferimento</sub> &nbsp; (<i>x̄</i> = media di molte misure)",
     spiega: "È la parte dell'errore che si ripete uguale, misura dopo misura. Facendo la media non sparisce; si scopre confrontando lo strumento con un campione e si toglie con una correzione."
   };
   D["errore-casuale-di-misura"] = {
-    svg: svg(bersaglio(100, 100, [[8, -12], [-14, 5], [11, 13], [-6, -16], [15, 2], [-10, 12]]) + t(200, 70, "i colpi si sparpagliano", { f: 12 }) + t(200, 88, "a caso attorno alla media:", { f: 12 }) +
-      t(200, 112, "errore casuale", { f: 13, b: true, c: C.acc }) + t(200, 132, "si riduce facendo la media", { f: 11 }) + t(200, 148, "di più misure", { f: 11 }), "Errore casuale: misure sparse a caso"),
+    svg: svg(bersaglio(100, 100, [[8, -12], [-14, 5], [11, 13], [-6, -16], [15, 2], [-10, 12]]) + t(200, 70, "i valori misurati si sparpagliano", { f: 12 }) + t(200, 88, "a caso attorno alla media:", { f: 12 }) +
+      t(200, 112, "errore casuale", { f: 13, b: true, c: C.acc }) + t(200, 132, "si riduce facendo la media", { f: 11 }) + t(200, 148, "di più valori misurati", { f: 11 }), "Errore casuale: misure sparse a caso"),
     formula: "<i>E</i><sub>cas, i</sub> = <i>x</i><sub>i</sub> − <i>x̄</i>",
     spiega: "È la parte dell'errore che cambia in modo imprevedibile da una misura all'altra (vibrazioni, correnti d'aria, rumore elettrico). Non si corregge, ma si stima e si riduce ripetendo le misure."
   };
@@ -150,23 +150,23 @@
       t(324, 74, "+EMT", { f: 11, c: C.ok }) + t(324, 134, "−EMT", { f: 11, c: C.ok }) + t(324, 104, "0", { f: 11 }) +
       '<circle cx="80" cy="100" r="6" fill="' + C.ok + '"><animate attributeName="cy" values="100;84;112;92;150;150;100" keyTimes="0;0.15;0.3;0.45;0.6;0.85;1" dur="7s" repeatCount="indefinite"/>' +
       '<animate attributeName="fill" values="' + [C.ok, C.ok, C.ok, C.ok, C.no, C.no, C.ok].join(';') + '" keyTimes="0;0.15;0.3;0.45;0.6;0.85;1" dur="7s" repeatCount="indefinite" calcMode="discrete"/></circle>' +
-      t(40, 160, "● = errore trovato in verifica", { f: 11 }) + t(40, 40, "dentro la fascia: conforme · fuori: non conforme", { f: 12, b: true }) +
+      t(40, 160, "● = errore trovato in verifica", { f: 11 }) + t(40, 40, "dentro: errore ammesso · fuori: non ammesso", { f: 12, b: true }) +
       t(40, 178, "l'ampiezza della fascia la fissa la legge o la norma", { f: 11 }), "Errore massimo tollerato: fascia di accettazione"),
-    formula: "| <i>E</i> | ≤ EMT &nbsp;⇒&nbsp; conforme",
-    spiega: "È il limite di errore che la legge o la norma consente a uno strumento. In verifica si confronta l'errore trovato con questo limite: se lo supera, lo strumento non può essere usato per scopi legali (commercio, tariffe)."
+    formula: "| <i>E</i> | ≤ EMT",
+    spiega: "È il limite di errore che la legge o la norma consente a uno strumento. In verifica si confronta l'errore trovato con questo limite: se lo supera, lo strumento non può essere usato per scopi legali (commercio, tariffe). Per i contatori della direttiva MID non basta stare dentro il limite: gli errori non devono nemmeno favorire sistematicamente una parte (caso C dello schema a bersaglio)."
   };
   D["taratura"] = {
     svg: svg(peso(90, 112, "1 kg", true) + bilancia(90, 112, disp(90, 157, ["0,000", "0,000", "1,002", "1,002", "1,002"], 6)) +
       t(176, 40, "campione: 1,000 0 kg ± 0,000 1 kg", { f: 10 }) +
-      '<rect x="176" y="56" width="160" height="96" fill="#fff" stroke="' + C.linea + '"/>' + t(256, 74, "CERTIFICATO DI TARATURA", { a: "middle", f: 9, b: true }) +
-      t(184, 96, "indicazione: 1,002 kg", { f: 10 }) + t(184, 114, "correzione: −0,002 kg", { f: 10, c: C.acc, b: true }) + t(184, 132, "incertezza U: 0,0005 kg (k=2)", { f: 10 }) +
-      t(20, 192, "La taratura confronta con un campione e scrive correzione e incertezza", { f: 10 }), "Taratura di una bilancia con un peso campione"),
+      '<rect x="176" y="56" width="160" height="96" fill="#fff" stroke="' + C.linea + '"/>' + t(256, 74, "RISULTATO DELLA TARATURA", { a: "middle", f: 9, b: true }) +
+      t(184, 96, "indicazione: 1,002 kg", { f: 10 }) + t(184, 114, "errore di misura: +0,002 kg", { f: 10, c: C.acc, b: true }) + t(184, 132, "incertezza U: 0,0005 kg (k=2)", { f: 10 }) +
+      t(20, 192, "la taratura confronta con il campione di misura: errore e incertezza", { f: 10 }), "Taratura di una bilancia con un peso campione"),
     formula: "<i>C</i> = <i>x</i><sub>riferimento</sub> − <i>x</i><sub>indicato</sub> = −<i>E</i> &nbsp;&nbsp; <i>x</i><sub>corretto</sub> = <i>x</i><sub>indicato</sub> + <i>C</i>",
     spiega: "Tarare non vuol dire \"aggiustare\": vuol dire confrontare lo strumento con un campione più preciso e scrivere quanto sbaglia (correzione) e con quale incertezza. Così le misure diventano riferibili alle unità SI."
   };
   D["ripetibilita-di-misura"] = {
     svg: svg(peso(110, 112, "1 kg", true) + bilancia(110, 112, disp(110, 157, ["1,001 kg", "1,002 kg", "1,002 kg", "1,003 kg", "1,001 kg", "1,002 kg"], 6)) +
-      t(210, 60, "stesso operatore", { f: 12 }) + t(210, 78, "stessa bilancia e peso", { f: 12 }) + t(210, 96, "stesso posto, subito", { f: 12 }) +
+      t(210, 60, "stesso operatore", { f: 12 }) + t(210, 78, "stessa bilancia e campione", { f: 12 }) + t(210, 96, "stesso posto, subito", { f: 12 }) +
       t(210, 124, "→ letture quasi uguali", { f: 12, b: true, c: C.ok }), "Ripetibilità: stesse condizioni, letture vicine"),
     formula: "<i>s</i><sub>r</sub> = √[ Σ(<i>x</i><sub>i</sub> − <i>x̄</i>)² / (<i>n</i> − 1) ]",
     spiega: "Ripetendo la stessa misura nelle stesse condizioni, le letture devono restare vicine. Quanto si sparpagliano (scarto tipo <i>s</i><sub>r</sub>) dice quanto è \"ferma\" la misura."
@@ -315,13 +315,13 @@
     "errore-intrinseco-iniziale": { f: M(S(I("E"), T("int,0")), O("="), S(I("x"), T("ind")), O("−"), xr, T("  (prima delle prove)")), simboli: [["E<sub>int,0</sub>", "errore intrinseco misurato all'inizio delle prove"]], spiega: "È l'errore intrinseco misurato una sola volta, prima delle prove di funzionamento e di durata: serve da punto di partenza per i confronti." },
     "errore-di-durabilita": { f: M(S(I("E"), T("dur")), O("="), S(I("E"), T("int,fine")), O("−"), S(I("E"), T("int,0"))), simboli: [["E<sub>dur</sub>", "errore di durabilità"], ["E<sub>int,fine</sub>", "errore intrinseco dopo il periodo di uso o di prova"], ["E<sub>int,0</sub>", "errore intrinseco iniziale"]], spiega: "Dice quanto è cambiato l'errore dello strumento dopo un lungo periodo di uso (o una prova che lo simula)." },
     "errore-di-durabilita-significativo": { f: M(ABS(S(I("E"), T("dur"))), O(">"), S(I("E"), T("lim"))), simboli: [["E<sub>dur</sub>", "errore di durabilità"], ["E<sub>lim</sub>", "valore limite fissato dalla norma"]], spiega: "L'errore di durabilità diventa significativo quando supera il limite fissato dalla norma per quello strumento." },
-    "errore-sistematico-di-misura": { f: M(S(I("E"), T("sist")), O("≈"), xb, O("−"), xr), simboli: [["x̄", "media di molte misure"], ["x<sub>rif</sub>", "valore di riferimento"]] },
-    "errore-sistematico-stimato": { f: M(S('<mover accent="true">' + I("E") + O("^") + '</mover>', T("sist")), O("="), xb, O("−"), xr), simboli: [["Ê<sub>sist</sub>", "stima dell'errore sistematico (scostamento)"], ["x̄", "media delle letture"], ["x<sub>rif</sub>", "valore di riferimento"]], spiega: "L'errore sistematico vero non si conosce: se ne fa una stima con la media di molte misure di un campione." },
+    "errore-sistematico-di-misura": { f: M(S(I("E"), T("sist")), O("≈"), xb, O("−"), xr), simboli: [["x̄", "media di molti valori misurati"], ["x<sub>rif</sub>", "valore di riferimento"]] },
+    "errore-sistematico-stimato": { f: M(S('<mover accent="true">' + I("E") + O("^") + '</mover>', T("sist")), O("="), xb, O("−"), xr), simboli: [["Ê<sub>sist</sub>", "errore sistematico stimato"], ["x̄", "media dei valori misurati"], ["x<sub>rif</sub>", "valore di riferimento"]], spiega: "L'errore sistematico non si conosce esattamente: se ne fa una stima con la media di molti valori misurati di un campione di misura." },
     "errore-sistematico-strumentale": { f: M(S(I("E"), T("sist,str")), O("="), S(xb, T("ind")), O("−"), xr), simboli: [["x̄<sub>ind</sub>", "media delle indicazioni dello strumento"], ["x<sub>rif</sub>", "valore di riferimento"]], spiega: "È la parte sistematica dell'errore dovuta allo strumento stesso." },
-    "giustezza-di-misura": { f: M(I("b"), O("="), xb, O("−"), xr), simboli: [["b", "scostamento (bias): misura inversa della giustezza"], ["x̄", "media di infinite (in pratica molte) misure"], ["x<sub>rif</sub>", "valore di riferimento"]], spiega: "La giustezza dice quanto la media delle misure si avvicina al valore di riferimento. Non è un numero: si esprime con lo scostamento b, più è piccolo più la misura è giusta." },
-    "errore-casuale-di-misura": { f: M(S(I("E"), T("cas,i")), O("="), xi, O("−"), xb), simboli: [["x<sub>i</sub>", "singola misura"], ["x̄", "media delle misure"]] },
+    "giustezza-di-misura": { f: M(S('<mover accent="true">' + I("E") + O("^") + '</mover>', T("sist")), O("="), xb, O("−"), xr), simboli: [["Ê<sub>sist</sub>", "errore sistematico stimato: più è piccolo, più la giustezza è alta"], ["x̄", "media di un numero molto grande di valori misurati"], ["x<sub>rif</sub>", "valore di riferimento"]], spiega: "La giustezza (measurement trueness, VIM 2.14) dice quanto la media di un numero infinito di valori misurati ripetuti si avvicina al valore di riferimento. Non è un numero: si esprime con l'errore sistematico stimato." },
+    "errore-casuale-di-misura": { f: M(S(I("E"), T("cas,i")), O("="), xi, O("−"), xb), simboli: [["x<sub>i</sub>", "singolo valore misurato"], ["x̄", "media dei valori misurati"]] },
     "errore-di-zero": { f: M(S(I("E"), N(0)), O("="), S(I("x"), T("ind")), ABS(W(S(I("x"), T("rif")), O("="), N(0)))), simboli: [["E<sub>0</sub>", "errore di zero"], ["x<sub>ind</sub>", "indicazione con misurando nullo"]] },
-    "errore-massimo-tollerato": { f: M(ABS(I("E")), O("≤"), T("EMT"), O("⇒"), T("conforme")), simboli: [["E", "errore trovato in verifica"], ["EMT", "errore massimo tollerato fissato dalla legge o dalla norma"]] },
+    "errore-massimo-tollerato": { f: M(ABS(I("E")), O("≤"), T("EMT")), simboli: [["E", "errore trovato in verifica"], ["EMT", "errore massimo tollerato fissato dalla legge o dalla norma"]] },
     "classe-di-accuratezza": { f: M(ABS(I("E")), O("≤"), S(T("EMT"), T("classe"))), simboli: [["E", "errore dello strumento"], ["EMT<sub>classe</sub>", "errore massimo tollerato previsto per quella classe"]], spiega: "Gli strumenti vengono divisi in classi: ogni classe ha i suoi limiti di errore. Uno strumento appartiene a una classe se il suo errore resta entro quei limiti." },
     "verificazione-di-uno-strumento-di-misura": { f: M(ABS(I("E")), O("≤"), T("EMT")), simboli: [["E", "errore trovato con i campioni"], ["EMT", "errore massimo tollerato"]], spiega: "Verificare vuol dire controllare, con campioni, che l'errore dello strumento resti entro i limiti di legge, e in caso positivo apporre il marchio." },
     "incertezza-di-misura": { f: M(I("y"), O("−"), I("U"), O("≤"), I("Y"), O("≤"), I("y"), O("+"), I("U")), simboli: [["y", "valore misurato"], ["U", "incertezza estesa"], ["Y", "valore del misurando"]], fonte: "JCGM 100:2008 (GUM), §6.2.1" },
@@ -339,7 +339,7 @@
     "modello-di-misura": { f: M(I("Y"), O("="), I("f"), PAR(W(S(I("X"), N(1)), O(","), S(I("X"), N(2)), O(","), O("…"), O(","), S(I("X"), I("N"))))), simboli: [["Y", "grandezza d'uscita (misurando)"], ["X<sub>1</sub> … X<sub>N</sub>", "grandezze d'ingresso (letture, correzioni, temperature…)"], ["f", "relazione matematica che le lega"]], fonte: "JCGM 100:2008 (GUM), §4.1.1, eq. (1)", spiega: "È la formula che dice come il risultato dipende da tutte le grandezze che entrano nella misura." },
     "grandezza-d-ingresso-in-un-modello-di-misura": { f: M(I("Y"), O("="), I("f"), PAR(W(S(I("X"), N(1)), O(","), O("…"), O(","), S(I("X"), I("N"))))), simboli: [["X<sub>i</sub>", "grandezze d'ingresso"]], fonte: "JCGM 100:2008 (GUM), §4.1.1, eq. (1)", spiega: "Sono le grandezze che servono per calcolare il risultato: letture, correzioni, temperatura, valori dei campioni." },
     "grandezza-d-uscita-in-un-modello-di-misura": { f: M(I("Y"), O("="), I("f"), PAR(W(S(I("X"), N(1)), O(","), O("…"), O(","), S(I("X"), I("N"))))), simboli: [["Y", "grandezza d'uscita: il misurando calcolato"]], fonte: "JCGM 100:2008 (GUM), §4.1.1, eq. (1)", spiega: "È la grandezza che si ottiene alla fine, calcolata dal modello di misura a partire dalle grandezze d'ingresso." },
-    "taratura": { f: M(I("C"), O("="), xr, O("−"), S(I("x"), T("ind")), O("="), O("−"), I("E"), O(","), T("   "), S(I("x"), T("corr")), O("="), S(I("x"), T("ind")), O("+"), I("C")), simboli: [["C", "correzione"], ["x<sub>rif</sub>", "valore del campione"], ["x<sub>ind</sub>", "indicazione dello strumento"], ["x<sub>corr</sub>", "valore corretto"]] },
+    "taratura": { f: M(S('<mover accent="true">' + I("E") + O("^") + '</mover>', T("sist")), O("="), S(xb, T("ind")), O("−"), xr, O(","), T("   "), S(I("x"), T("corr")), O("="), S(I("x"), T("ind")), O("−"), S('<mover accent="true">' + I("E") + O("^") + '</mover>', T("sist"))), simboli: [["Ê<sub>sist</sub>", "errore sistematico stimato con la taratura"], ["x̄<sub>ind</sub>", "media delle indicazioni dello strumento di misura"], ["x<sub>rif</sub>", "valore di riferimento del campione di misura"], ["x<sub>corr</sub>", "risultato corretto (JCGM 100:2008, B.2.13)"]] },
     "curva-di-taratura": { f: M(I("y"), O("="), I("f"), PAR(I("x")), O("⇔"), I("x"), O("="), P(I("f"), W(O("−"), N(1))), PAR(I("y"))), simboli: [["x", "valore della grandezza (dal campione)"], ["y", "indicazione dello strumento"], ["f<sup>−1</sup>", "funzione inversa: dalla lettura al valore"]], spiega: "È la curva che lega l'indicazione dello strumento al valore vero della grandezza, ottenuta con i campioni." },
     "diagramma-di-taratura": { f: M(I("x"), O("∈"), O("["), P(I("f"), W(O("−"), N(1))), PAR(I("y")), O("−"), I("U"), O(","), P(I("f"), W(O("−"), N(1))), PAR(I("y")), O("+"), I("U"), O("]")), simboli: [["y", "indicazione"], ["U", "incertezza"]], spiega: "È la curva di taratura disegnata come una striscia larga quanto l'incertezza: a ogni lettura corrisponde un intervallo di valori." },
     "ripetibilita-di-misura": { f: M(S(I("s"), T("r")), O("="), Q(W(F(N(1), W(I("n"), O("−"), N(1))), SUM("i", "n"), P(PAR(W(xi, O("−"), xb)), N(2))))), simboli: [["s<sub>r</sub>", "scarto tipo di ripetibilità"], ["x<sub>i</sub>", "letture nelle stesse condizioni"], ["n", "numero di letture"]] },
@@ -386,7 +386,7 @@
     "strumento-per-pesare-a-funzionamento-non-automatico": { alias: "strumento-per-pesare" },
     "strumento-di-misura": { f: M(S(I("x"), T("ind")), O("="), I("f"), PAR(I("Y"))), simboli: [["Y", "grandezza misurata"], ["x<sub>ind</sub>", "indicazione"]], spiega: "Uno strumento trasforma la grandezza da misurare in un'indicazione leggibile." },
     "trasduttore-di-misura": { f: M(I("y"), O("="), I("f"), PAR(I("x"))), simboli: [["x", "grandezza d'ingresso (per esempio la forza)"], ["y", "grandezza d'uscita (per esempio una tensione elettrica)"]], spiega: "Trasforma una grandezza in un'altra legata alla prima da una legge nota, come la cella di carico che trasforma la forza in segnale elettrico." },
-    "preimballaggio": { f: M(I("δ"), O("="), S(I("Q"), T("eff")), O("−"), S(I("Q"), T("n"))), simboli: [["Q<sub>eff</sub>", "quantità effettiva nella confezione"], ["Q<sub>n</sub>", "quantità nominale scritta sull'etichetta"], ["δ", "scarto"]] },
+    "preimballaggio": { f: M(S(I("E"), T("ind")), O("="), S(I("Q"), T("eff")), O("−"), S(I("Q"), T("n"))), simboli: [["E<sub>ind</sub>", "errore di preimballaggio individuale"], ["Q<sub>eff</sub>", "quantità effettiva nel preimballaggio"], ["Q<sub>n</sub>", "quantità nominale"]] },
     "campione-di-misura": { f: M(S(I("x"), T("c")), O("±"), S(I("U"), T("c"))), simboli: [["x<sub>c</sub>", "valore del campione"], ["U<sub>c</sub>", "incertezza del campione"]] },
     "riferibilita-metrologica": { f: M(SP(I("u"), T("str"), N(2)), O("="), SP(I("u"), T("camp"), N(2)), O("+"), SP(I("u"), T("conf"), N(2)), O("+"), O("…")), simboli: [["u<sub>str</sub>", "incertezza dello strumento"], ["u<sub>camp</sub>", "incertezza del campione usato"], ["u<sub>conf</sub>", "incertezza del confronto"]] },
     "catena-di-riferibilita-metrologica": { alias: "riferibilita-metrologica" },
@@ -443,13 +443,12 @@
   D["sensore"] = {
     svg: svg('<rect x="60" y="120" width="40" height="30" fill="#c9d3de" stroke="' + C.linea + '"/>' +
       '<path d="M100 120 L260 120 L260 136 L100 136 Z" fill="#dfe6ee" stroke="' + C.linea + '"><animate attributeName="d" values="M100 120 L260 120 L260 136 L100 136 Z;M100 120 L260 128 L260 144 L100 136 Z;M100 120 L260 120 L260 136 L100 136 Z" dur="4s" repeatCount="indefinite"/></path>' +
-      '<rect x="160" y="114" width="40" height="6" fill="' + C.giallo + '"/>' + t(180, 108, "estensimetro", { a: "middle", f: 10 }) +
+      '<rect x="160" y="114" width="40" height="6" fill="' + C.giallo + '"/>' + t(180, 108, "elemento che si allunga", { a: "middle", f: 10 }) +
       freccia(245, 60, 245, 112, C.acc) + t(250, 70, "forza F", { f: 11, c: C.acc }) +
-      t(30, 40, "cella di carico: la forza piega la trave,", { f: 11 }) + t(30, 56, "l'estensimetro si allunga e cambia resistenza", { f: 11 }) +
+      t(30, 40, "cella di carico: la forza piega la trave,", { f: 11 }) + t(30, 56, "un elemento si allunga e cambia il segnale", { f: 11 }) +
       t(180, 178, "il sensore è la parte che \"sente\" la grandezza", { a: "middle", f: 11 }), "Sensore: cella di carico con estensimetro"),
     spiega: "Il sensore è l'elemento che entra in contatto con la grandezza da misurare e ne viene modificato: nella bilancia è la cella di carico, che si deforma sotto il peso."
   };
-  FORMULE["sensore"] = { f: M(F(W(O("Δ"), I("R")), I("R")), O("="), I("k"), O("·"), I("ε")), simboli: [["ΔR/R", "variazione relativa di resistenza dell'estensimetro"], ["k", "fattore di taratura dell'estensimetro (gauge factor)"], ["ε", "deformazione (allungamento relativo)"]] };
   D["trasduttore-di-misura"] = {
     svg: svg(t(40, 90, "forza F", { f: 12, b: true }) + freccia(95, 86, 135, 86) + scatola(140, 60, 90, 52, "trasduttore") + freccia(232, 86, 272, 86) + t(278, 90, "tensione V", { f: 12, b: true }) +
       '<polyline points="40,150 80,150 80,130 130,130 130,150 170,150" fill="none" stroke="' + C.acc + '" stroke-width="2"/>' +
@@ -827,6 +826,117 @@
   /* schede da fonti straniere collegate al termine italiano con lo stesso significato (corrispondenza esatta del termine) */
   var STRANIERI = {"accuracy-class-vim-4-25":"classe-di-accuratezza","audit-trail-oiml-d-31-3-1-1":"registro-degli-eventi","audit-trail-oiml-d-31-3-1-2":"registro-degli-eventi","calibration-oiml-v-2-200-2-39-2":"taratura","calibration-oiml-v2-200-2012-2-39-2":"taratura","calibration-vim-2-39":"taratura","control-instrument-viml-5-08-2":"strumento-di-controllo","device-specific-parameter-viml-4-12-2":"parametro-specifico-del-dispositivo","disturbance-oiml-d-11-3-13-2":"disturbo","disturbance-oiml-v-1-5-19-1":"disturbo","durability-oiml-d-11-3-17":"durabilita","error-of-indication-adapted-from-vim-1993-3-10":"errore-di-indicazione","error-of-indication-vim-1993-5-20-1":"errore-di-indicazione","fault-limit-oiml-v-1-5-12-1":"limite-di-guasto","fault-limit-viml-5-13-2":"limite-di-guasto","fault-oiml-d-11-2013-3-9":"guasto","fault-oiml-d-11-3-10":"guasto","fault-oiml-d-11-3-9":"guasto","fault-oiml-v-1-5-12-1":"guasto","fault-viml-5-12-2":"guasto","influence-factor-viml-5-18-2":"fattore-d-influenza","influence-quantity-vim-1993-2-7-1":"grandezza-d-influenza","influence-quantity-vim-2-52":"grandezza-d-influenza","initial-intrinsic-error-viml-5-11-2":"errore-intrinseco-iniziale","initial-verification-oiml-v-1-2-12-1":"verificazione-prima","instrumental-drift-vim-4-21":"deriva-strumentale","intrinsic-error-oiml-d-11-2013-3-7":"errore-intrinseco","intrinsic-error-oiml-d-11-3-7":"errore-intrinseco","intrinsic-error-oiml-d-11-3-8":"errore-intrinseco","intrinsic-error-vim-1993-5-24-1":"errore-intrinseco","intrinsic-error-vim-1993-5-4":"errore-intrinseco","intrinsic-error-viml-0-06-2":"errore-intrinseco","legally-relevant-oiml-d-31-2008-3-1-29":"legalmente-rilevante","legally-relevant-oiml-d-31-3-1-25":"legalmente-rilevante","legally-relevant-oiml-d-31-3-1-29":"legalmente-rilevante","legally-relevant-oiml-v-1-4-08-1":"legalmente-rilevante","legally-relevant-parameter-oiml-d-31-3-1-26":"parametro-legalmente-rilevante","mandatory-periodic-verification-oiml-v-1-2-14-1":"verificazione-periodica-obbligatoria","maximum-permissible-measurement-error-oiml-v2-200-2012-0-05-2":"errore-massimo-tollerato","measurand-vim-2-3":"misurando","measurement-error-oiml-v-2-200-2-16-2":"errore-di-misura","measurement-error-vim-2-16-1":"errore-di-misura","measurement-precision-oiml-v-2-200-2-qq-15-2":"precisione-di-misura","measurement-precision-vim-2-15":"precisione-di-misura","measurement-repeatability-oiml-v-2-200-2-21-2":"ripetibilita-di-misura","measurement-reproducibility-oiml-v-2-200-2-25-2":"riproducibilita-di-misura","measuring-transducer-vim-3-7":"trasduttore-di-misura","performance-test-oiml-d-11-3-20-3":"prova-di-funzionamento","resolution-of-a-displaying-device-vim-4-15":"risoluzione-di-un-dispositivo-visualizzatore","sealing-oiml-v-1-2-20-1":"sigillatura","sensor-vim-3-8":"sensore","significant-fault-oiml-v-1-5-14-1":"guasto-significativo","significant-fault-viml-5-14-2":"guasto-significativo","significant-fault-viml-5-14":"guasto-significativo","software-identification-oiml-d-31-3-1-48-5":"identificazione-del-software","software-identification-viml-6-01-2":"identificazione-del-software","software-separation-viml-6-02-2":"separazione-del-software","subsequent-verification-oiml-v-1-2-13-1":"verificazione-successiva","test-program-oiml-d-11-3-20-2":"programma-di-prova","type-approval-viml-2-05":"approvazione-del-tipo","type-pattern-evaluation-viml-2-04":"valutazione-del-tipo","type-specific-parameter-viml-4-11-2":"parametro-specifico-del-tipo","user-interface-oiml-d-31-3-1-60-5":"interfaccia-utente","verification-of-a-measuring-instrument-viml-2-09":"verificazione-di-uno-strumento-di-misura","verification-oiml-v2-200-2012-2-44-2":"verifica-vim","zero-adjustment-of-a-measuring-system-vim-3-11":"azzeramento-di-un-sistema-di-misura","accreditation-iso-iec-17000-2004-5-6-1-1":"accreditamento","accuracy-measurement-accuracy-vim-2-13":"accuratezza-di-misura","agentes-economicos":"operatori-economici","calibracion":"taratura","certified-reference-material-crm-vim-5-14":"materiale-di-riferimento-certificato","comercializacion":"messa-a-disposizione-sul-mercato","computer-terminal":"terminale","error-of-measurement":"errore-di-misura","importador":"importatore","instrumento-de-medida":"strumento-di-misura","interfaz-de-usuario":"interfaccia-utente","marcado-ce":"marcatura-ce","material-de-referencia":"materiale-di-riferimento","maximum-permissible-errors":"errori-massimi-tollerati","measurement-repeatability-repeatability-vim-2-21":"ripetibilita-di-misura","measurement-reproducibility-reproducibility-vim-2-25":"riproducibilita-di-misura","measurement-transducer":"trasduttore-di-misura","medida-materializada":"misura-materializzata","method-of-measurement":"metodo-di-misura","net-quantity":"quantita-netta","nominal-quantity":"quantita-nominale","organismo-notificado":"organismo-notificato","parametro-legalmente-relevante":"parametro-legalmente-rilevante","perturbacion":"disturbo","place-on-the-market":"immissione-sul-mercato","principle-of-measurement":"principio-di-misura","proteccion-del-software":"protezione-del-software","reference-quantity-value-reference-value-vim-5-18":"valore-di-riferimento","representante-autorizado":"rappresentante-autorizzato","type-evaluation":"valutazione-del-tipo","type":"tipo","uncertainty-of-measurement":"incertezza-di-misura","unit-of-measurement":"unita-di-misura","validacion":"validazione","verify":"verifica-vim","patron-de-medida":"campione-di-misura","puesta-en-servicio":"messa-in-servizio"};
 
+  /* ---------- Schema a bersaglio (da uno schema dell'Ing. Maurizio Recca), animato ----------
+     Asse verticale = segno dell'errore (su: lo strumento segna più del vero; giù: segna meno).
+     Distanza dal centro = ampiezza dell'errore. Cerchio blu = errore massimo tollerato (EMT) di esempio.
+     Scala: raggio 46 = 0,020 kWh (5 % di 0,400 kWh), quindi 1 % = 9,2 unità. */
+  function bersaglioRecca() {
+    var U = [[0.3, -0.5], [-0.8, 0.2], [0.6, 0.7], [-0.2, -1.0], [1.0, 0.1], [-0.6, -0.6], [0.1, 0.9], [-1.1, 0.5], [0.8, -0.9], [-0.3, 0.3]];
+    var casi = [
+      { l: "A", cx: 90, sp: 6, sh: [0, 0], righe: ["media valori misurati: 0,400 kWh", "errore sistematico ≈ 0", "s ≈ 0,003 kWh (dev. standard sper.)", "errori tutti entro l'EMT"], esito: ["giustezza alta", "precisione alta", "ACCURATEZZA ALTA"], col: C.ok },
+      { l: "B", cx: 270, sp: 18, sh: [0, 0], righe: ["media valori misurati: 0,400 kWh", "errore sistematico ≈ 0", "s ≈ 0,008 kWh (dev. standard sper.)", "errori entro l'EMT"], esito: ["giustezza alta", "precisione bassa", "ACCURATEZZA BASSA"], col: C.giallo },
+      { l: "C", cx: 450, sp: 6, sh: [20, -19], righe: ["media valori misurati: 0,412 kWh", "errore sistematico ≈ +0,012 kWh", "s ≈ 0,003 kWh (dev. standard sper.)", "entro l'EMT, ma sempre positivi"], esito: ["giustezza bassa", "precisione alta", "ACCURATEZZA BASSA"], col: C.giallo },
+      { l: "D", cx: 630, sp: 18, sh: [20, -19], righe: ["media valori misurati: 0,412 kWh", "errore sistematico ≈ +0,012 kWh", "s ≈ 0,008 kWh (dev. standard sper.)", "alcuni errori oltre l'EMT"], esito: ["giustezza bassa", "precisione bassa", "ACCURATEZZA BASSA"], col: C.no }
+    ];
+    var cy = 200, DUR = 18, h = '';
+    function kt(a) { return a.map(function (x) { return x.toFixed(3); }).join(';'); }
+    h += '<rect x="0" y="0" width="720" height="500" rx="12" fill="' + C.fondo + '"/>';
+    h += t(360, 16, "valore di riferimento (campione di misura): 0,400 kWh di energia attiva", { a: "middle", f: 11, b: true }) + t(360, 30, "cerchio blu: errore massimo tollerato (EMT), esempio ± 0,020 kWh", { a: "middle", f: 10 });
+    h += '<path d="M14 62 q0 -10 10 -10 h322 q10 0 10 10" fill="none" stroke="' + C.linea + '"/>' + '<a href="#termine/giustezza-di-misura">' + t(180, 46, "errore sistematico ≈ 0: GIUSTEZZA ALTA", { a: "middle", f: 11, b: true, c: C.acc }) + '</a>';
+    h += '<path d="M374 62 q0 -10 10 -10 h322 q10 0 10 10" fill="none" stroke="' + C.linea + '"/>' + '<a href="#termine/giustezza-di-misura">' + t(540, 46, "errore sistematico grande: GIUSTEZZA BASSA", { a: "middle", f: 11, b: true, c: C.no }) + '</a>';
+    casi.forEach(function (c, i) {
+      var piccola = c.sp < 10;
+      h += t(c.cx, 74, piccola ? "errore casuale piccolo" : "errore casuale grande", { a: "middle", f: 10, b: true }) + t(c.cx, 86, piccola ? "precisione alta" : "precisione bassa", { a: "middle", f: 10 });
+      h += t(c.cx, 98, piccola ? "incertezza di misura piccola" : "incertezza di misura grande", { a: "middle", f: 10 });
+      h += '<rect x="' + (c.cx - 80) + '" y="' + (cy - 82) + '" width="160" height="164" fill="#fff" stroke="' + C.linea + '"/>' + t(c.cx - 72, cy - 66, c.l, { f: 15, b: true, c: i < 2 ? C.linea : C.no });
+      h += '<circle cx="' + c.cx + '" cy="' + cy + '" r="70" fill="#f3b6b6" stroke="' + C.linea + '"/>';
+      h += '<circle cx="' + c.cx + '" cy="' + cy + '" r="58" fill="#f6c9c9" stroke="#888"/>';
+      h += '<circle cx="' + c.cx + '" cy="' + cy + '" r="46" fill="#d7ecd5" stroke="#1f4fd1" stroke-width="2.5"/>';
+      [12, 24, 36].forEach(function (r) { h += '<circle cx="' + c.cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="#6b7a6a"/>'; });
+      h += '<line x1="' + (c.cx - 76) + '" y1="' + cy + '" x2="' + (c.cx + 76) + '" y2="' + cy + '" stroke="#333"/><line x1="' + c.cx + '" y1="' + (cy - 76) + '" x2="' + c.cx + '" y2="' + (cy + 76) + '" stroke="#333"/>';
+      /* nuvola di misure: le C e D vengono regolate (riportate al centro) a metà ciclo */
+      var g = '<g>';
+      if (c.sh[0] || c.sh[1]) g = '<g><animateTransform attributeName="transform" type="translate" values="0,0;0,0;' + (-c.sh[0]) + ',' + (-c.sh[1]) + ';' + (-c.sh[0]) + ',' + (-c.sh[1]) + ';0,0" keyTimes="' + kt([0, 0.58, 0.7, 0.96, 1]) + '" dur="' + DUR + 's" repeatCount="indefinite"/>';
+      h += g;
+      U.forEach(function (u, k) {
+        var x = c.cx + c.sh[0] + u[0] * c.sp, y = cy + c.sh[1] + u[1] * c.sp, a = 0.02 + k * 0.022;
+        h += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="4" fill="#f2d21b" stroke="#6b5a00" stroke-width="0.8" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="' + kt([0, a, a + 0.01, 0.97, 1]) + '" dur="' + DUR + 's" repeatCount="indefinite"/></circle>';
+      });
+      var mx = c.cx + c.sh[0] - 0.02 * c.sp, my = cy + c.sh[1] - 0.03 * c.sp;
+      h += '<circle cx="' + mx.toFixed(1) + '" cy="' + my.toFixed(1) + '" r="5" fill="#d9241b" stroke="#fff" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="' + kt([0, 0.26, 0.28, 0.97, 1]) + '" dur="' + DUR + 's" repeatCount="indefinite"/></circle>';
+      h += '</g>';
+      h += '<circle cx="' + c.cx + '" cy="' + cy + '" r="4.5" fill="#1f4fd1" stroke="#fff"/>';
+      if (c.sh[0] || c.sh[1]) { /* taratura: si misura lo scostamento tra campione e media */
+        h += '<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="' + kt([0, 0.34, 0.36, 0.56, 0.58, 1]) + '" dur="' + DUR + 's" repeatCount="indefinite"/>' +
+          freccia(c.cx, cy, c.cx + c.sh[0] - 3, cy + c.sh[1] + 3, "#1f4fd1") + '</g>';
+      }
+      if (i === 2) { /* MID: entro l'EMT ma sempre dalla stessa parte */
+        h += '<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="' + kt([0, 0.26, 0.28, 0.56, 0.58, 1]) + '" dur="' + DUR + 's" repeatCount="indefinite"/>' +
+          '<rect x="' + (c.cx - 79) + '" y="' + (cy - 81) + '" width="158" height="81" fill="#f59e0b" fill-opacity="0.22" stroke="#d97706" stroke-dasharray="5 3"/>' +
+          t(c.cx + 74, cy - 68, "errori tutti positivi:", { a: "end", f: 9, b: true, c: "#b45309" }) + t(c.cx + 74, cy - 57, "sempre dalla stessa parte", { a: "end", f: 9, b: true, c: "#b45309" }) +
+          t(c.cx, 110, "NON LEGALE: favorisce sempre una parte", { a: "middle", f: 10, b: true, c: C.no }) + '</g>';
+      }
+      var ty = cy + 98;
+      c.righe.forEach(function (r, k) { h += t(c.cx, ty + k * 14, r, { a: "middle", f: 9.5 }); });
+      h += t(c.cx, ty + 62, c.esito[0] + " + " + c.esito[1], { a: "middle", f: 10, b: true });
+      h += t(c.cx, ty + 77, c.esito[2], { a: "middle", f: 11, b: true, c: c.col });
+    });
+    /* asse verticale: segno dell'errore */
+    h += t(8, 150, "+", { f: 16, b: true }) + t(8, 252, "−", { f: 16, b: true });
+    /* didascalie che cambiano con le fasi */
+    var fasi = [
+      [0, 0.26, "1) Ogni punto giallo è un valore misurato | il punto blu è il valore di riferimento del campione di misura"],
+      [0.26, 0.34, "2) Punto rosso = media dei valori misurati: distanza dal blu = errore sistematico | sparpagliamento dei gialli = errore casuale"],
+      [0.34, 0.58, "3) TARATURA: il confronto con il campione di misura stabilisce l'errore sistematico (freccia) | lo strumento di misura non viene toccato"],
+      [0.58, 0.96, "4) REGOLAZIONE: operazioni sullo strumento di misura, la media torna sul valore di riferimento | C diventa come A; D come B: l'errore casuale resta"],
+      [0.96, 1, " "]
+    ];
+    fasi.forEach(function (f) {
+      var pz = f[2].split(" | ");
+      h += '<text x="360" y="462" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="bold" fill="' + C.linea + '" opacity="0">' + pz[0] + (pz[1] ? '<tspan x="360" dy="15">' + pz[1] + '</tspan>' : '') +
+        '<animate attributeName="opacity" values="0;1;1;0" keyTimes="' + kt([0, Math.max(f[0], 0.0001), f[1], Math.min(f[1] + 0.0001, 1)].map(function (x, i) { return i === 0 ? 0 : x; })) + '" dur="' + DUR + 's" repeatCount="indefinite" calcMode="discrete"/></text>';
+    });
+    h += '<circle cx="140" cy="490" r="4" fill="#f2d21b" stroke="#6b5a00"/>' + t(148, 494, "valore misurato", { f: 10 }) +
+      '<circle cx="270" cy="490" r="4" fill="#1f4fd1"/>' + t(278, 494, "valore di riferimento", { f: 10 }) +
+      '<circle cx="390" cy="490" r="4" fill="#d9241b"/>' + t(398, 494, "media dei valori misurati", { f: 10 }) +
+      '<rect x="530" y="485" width="10" height="10" fill="#d7ecd5" stroke="#1f4fd1"/>' + t(544, 494, "entro EMT", { f: 10 }) +
+      '<rect x="610" y="485" width="10" height="10" fill="#f3b6b6"/>' + t(624, 494, "oltre EMT", { f: 10 });
+    return '<svg ' + NS + ' viewBox="0 0 720 500" role="img" aria-label="Schema a bersaglio: giustezza, precisione, accuratezza, taratura e regolazione" class="disegno-svg largo">' + h + '</svg>';
+  }
+  var MID_FRASE = '<div class="spiega-b"><b>Caso C, zona arancione: NON LEGALE.</b> Tutti gli errori stanno entro l\'errore massimo tollerato, ma sono sempre dalla stessa parte. Requisito della direttiva, parola per parola:</div><blockquote class="cit">«Il contatore non deve sfruttare gli errori massimi tollerati o favorire sistematicamente una parte.»</blockquote>' +
+    '<div class="nota">Direttiva 2014/32/UE (MID), allegato V (MI-003, contatori di energia elettrica attiva), punto 3 «Errori massimi tollerati», testo italiano della Gazzetta ufficiale dell\'Unione europea L 96 del 29.3.2014: <a href="https://eur-lex.europa.eu/eli/dir/2014/32/oj" target="_blank" rel="noopener">EUR-Lex</a> · <a href="https://github.com/ingegnererecca-web/vocabolario-metrologia-legale/releases/download/archivio-20261216-2358/ue-2014-32.html" target="_blank" rel="noopener">copia archiviata</a>. La stessa frase compare negli allegati sui contatori dell\'acqua, del gas e di energia termica.</div>';
+  var BERS = {
+    "accuratezza-di-misura": "L'accuratezza è la vicinanza di ogni valore misurato al valore vero: servono insieme <b>errore casuale piccolo</b> (precisione alta) ed <b>errore sistematico piccolo</b> (giustezza alta). Solo il caso A ha accuratezza alta. Nel caso B la giustezza è alta, ma i singoli valori misurati sono lontani dal centro: l'accuratezza è bassa.",
+    "precisione-di-misura": "La precisione riguarda solo quanto i valori misurati (punti gialli) sono vicini <b>tra loro</b>, non quanto sono vicini al valore di riferimento: precisione alta in A e C, bassa in B e D. C ha precisione alta ma errore sistematico grande: la precisione da sola non basta.",
+    "incertezza-di-misura": "L'incertezza di misura caratterizza la dispersione dei valori attribuiti al misurando: nuvola stretta (A, C) = incertezza piccola, nuvola larga (B, D) = incertezza grande. Non dice se la media è sul valore di riferimento: per questo serve la taratura con il campione di misura.",
+    "errore-di-misura": "Ogni punto giallo ha il suo errore di misura: valore misurato meno valore di riferimento, cioè la distanza dal punto blu, con il segno (sopra = positivo, sotto = negativo). Senza un valore di riferimento l'errore non si può conoscere.",
+    "errore-sistematico-di-misura": "L'errore sistematico è la componente dell'errore di misura che resta costante nelle misure ripetute: è lo spostamento del punto rosso (media dei valori misurati) dal punto blu (valore di riferimento). In C e D vale circa +0,012 kWh: errori sempre positivi. Nel caso C tutti gli errori stanno dentro l'errore massimo tollerato, ma sono sempre dalla stessa parte (zona arancione): il contatore indica sempre un po' più energia di quella che è davvero passata, e chi paga in base all'indicazione paga sempre di più. Un contatore così è NON LEGALE, anche se ogni singolo errore è entro il limite: viola il requisito della direttiva MID riportato qui sotto. La regolazione lo riduce.",
+    "errore-casuale-di-misura": "L'errore casuale è la componente dell'errore di misura che varia in modo imprevedibile nelle misure ripetute: è lo sparpagliamento dei punti gialli attorno al punto rosso, misurato dalla deviazione standard sperimentale s. Piccolo in A e C, grande in B e D. La regolazione non lo toglie: D diventa come B, non come A.",
+    "taratura": "La taratura stabilisce la relazione tra le indicazioni dello strumento di misura e i valori dati dal campione di misura (freccia blu, fase 3), senza toccare lo strumento. Uno strumento come C si può tarare benissimo: dopo la taratura si conosce il suo errore sistematico, circa +0,012 kWh.",
+    "regolazione-di-un-sistema-di-misura": "La regolazione è l'insieme di operazioni sullo strumento di misura perché dia le indicazioni prescritte (fase 4): la media dei valori misurati torna sul valore di riferimento. Riduce l'errore sistematico (C diventa come A) ma non l'errore casuale (D diventa come B). Nello schema originale questa operazione è chiamata \"calibrazione\".",
+    "errore-massimo-tollerato": "Il cerchio blu è l'errore massimo tollerato (qui un esempio di ± 0,020 kWh, non il limite di legge di un contatore di energia elettrica attiva): dentro, zona verde, l'errore di misura è ammesso; fuori, zona rossa, no. In D alcuni errori escono. C resta dentro, ma con errori sempre positivi, cioè sempre dalla stessa parte (zona arancione): stare entro l'errore massimo tollerato non basta, perché la direttiva MID chiede anche di non favorire sistematicamente una parte (testo qui sotto). Un contatore come C è NON LEGALE."
+  };
+
+  /* Regola di Maurizio (17/12): ogni parola tecnica dei disegni deve essere un termine con scheda nel vocabolario.
+     Sostituzioni applicate a tutto il testo visibile delle illustrazioni (non agli attributi). */
+  var TERMINI = [
+    [/scarto tipo sperimentale/g, "deviazione standard sperimentale"], [/[Ss]carto tipo/g, function (m) { return (m[0] === "S" ? "D" : "d") + "eviazione standard sperimentale"; }],
+    [/esattezza/g, "giustezza"], [/errori ammessi/g, "errori massimi tollerati"], [/errori di base/g, "errore intrinseco"], [/errore di base/g, "errore intrinseco"],
+    [/precisione nota/g, "incertezza di misura nota"], [/valore corretto/g, "risultato corretto"],
+    [/pesi campione/g, "campioni di misura"], [/peso campione/g, "campione di misura"], [/masse campione/g, "campioni di misura"],
+    [/\bletture\b/g, "indicazioni"], [/\bLetture\b/g, "Indicazioni"], [/\blettura\b/g, "indicazione"], [/\bletto:/g, "indicazione:"], [/il numero letto/g, "l\u2019indicazione"], [/del numero letto/g, "dell\u2019indicazione"],
+    [/\bmisure materializzate\b/g, "\u0001MM"], [/\bmisura materializzata\b/g, "\u0001mm"],
+    [/\bmisure\b/g, "misurazioni"], [/\b(una|la|ogni|della|alla|nella|stessa|singola|Una|Nessuna|La|Ogni) misura\b/g, "$1 misurazione"],
+    [/\u0001MM/g, "misure materializzate"], [/\u0001mm/g, "misura materializzata"],
+    [/certificati di taratura/g, "risultati di taratura"], [/scostamento ammesso/g, "differenza ammessa"],
+    [/\bverifica superata/g, "verificazione superata"], [/In verifica\b/g, "In verificazione"], [/in verifica\b/g, "in verificazione"], [/verifiche periodiche/g, "verificazioni periodiche"],
+    [/^riferimento: /g, "valore di riferimento: "]
+  ];
+  function conTermini(html) {
+    return html.replace(/>([^<]+)</g, function (m, testo) {
+      var x = testo; TERMINI.forEach(function (r) { x = x.replace(r[0], r[1]); }); return ">" + x + "<";
+    });
+  }
   function segui(tab, id) { var d = tab[id], giri = 0; while (d && d.alias && giri++ < 4) d = tab[d.alias]; return d || null; }
   function prendi(id) {
     if (!D[id] && !FORMULE[id] && STRANIERI[id]) { var r = prendi(STRANIERI[id]); if (r) r.collegato = STRANIERI[id]; return r; }
@@ -845,14 +955,20 @@
       ".disegno table.simboli{border-collapse:collapse;margin:4px auto 8px;font-size:.92em}.disegno table.simboli td{padding:2px 8px;border-bottom:1px solid #e3e9f0;vertical-align:top}" +
       ".disegno td.simb{font-family:'STIX Two Math','Cambria Math','Times New Roman',serif;font-style:italic;white-space:nowrap;text-align:right}" +
       ".disegno .nota{font-size:.85em;color:#55657a;margin-top:6px}" +
+      ".disegno-svg.largo{max-width:760px}.bersaglio{margin-bottom:14px;padding-bottom:10px;border-bottom:1px dashed #c9d3de}.spiega-b{margin:6px 0}.disegno blockquote.cit{margin:8px 0;padding:6px 10px;border-left:4px solid #1f4fd1;background:#f4f7fb;font-style:italic}" +
       "@media (prefers-reduced-motion: reduce){.disegno-svg *{animation:none!important}}";
     document.head.appendChild(s);
   }
-  window.disegnoScheda = function (s) {
+  function disegnoGrezzo(s) {
     var d = s && prendi(s.id);
     if (!d) return "";
     stile();
-    var fo = d.fo, h = '<section class="sez"><h3>Illustrazione: ' + (d.svg ? 'disegno animato e formula' : 'formula') + '</h3><div class="disegno">' + (d.svg || '');
+    var fo = d.fo, h = '<section class="sez"><h3>Illustrazione: ' + (d.svg ? 'disegno animato e formula' : 'formula') + '</h3><div class="disegno">';
+    var idB = BERS[s.id] ? s.id : (d.collegato && BERS[d.collegato] ? d.collegato : null);
+    if (idB) h += '<div class="bersaglio">' + bersaglioRecca() + '<div class="spiega-b">' + BERS[idB] + '</div>' +
+      MID_FRASE +
+      '<div class="nota">Disegno animato da uno schema dell\'Ing. Maurizio Recca; valori di esempio, coerenti con il disegno. Nomi e significati seguono le definizioni ufficiali riportate qui sotto (VIM 2.13–2.26, 2.39, 3.11, 4.26).</div></div>';
+    h += (d.svg || '');
     if (fo && fo.f) {
       h += '<div class="formula">' + fo.f + '</div>';
       if (fo.simboli && fo.simboli.length) h += '<table class="simboli"><tbody>' + fo.simboli.map(function (r) { return '<tr><td class="simb">' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table>';
@@ -862,7 +978,9 @@
     h += '<div>' + d.spiega + '</div>' +
       '<div class="nota">' + (d.svg ? 'Illustrazione della redazione, con valori di esempio' : 'Formula della redazione') + ': spiega il concetto, non sostituisce la definizione ufficiale riportata qui sotto.</div></div></section>';
     return h;
-  };
+  }
+  window.disegnoScheda = function (s) { var h = disegnoGrezzo(s); return h ? conTermini(h) : h; };
+
   window.disegniDisponibili = function () { var k = {}; Object.keys(D).concat(Object.keys(FORMULE)).forEach(function (x) { k[x] = 1; }); return Object.keys(k); };
   /* con "meno movimento" si fermano anche le animazioni SVG native */
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
