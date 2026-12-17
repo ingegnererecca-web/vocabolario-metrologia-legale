@@ -1,0 +1,352 @@
+{
+ "_nota": "Correzioni sicure delle parole di metrologia nelle traduzioni del programma. Ogni regola cambia una parola sbagliata nella parola italiana usata dal VIM/VIML e dagli atti UE in italiano. 'se_originale': la regola vale solo se il testo originale contiene quella parola.",
+ "regole": [
+  {
+   "cerca": "\\bdell'intervallo di scala di verifica\\b",
+   "sostituisci": "della divisione di verifica"
+  },
+  {
+   "cerca": "\\bnell'intervallo di scala di verifica\\b",
+   "sostituisci": "nella divisione di verifica"
+  },
+  {
+   "cerca": "\\ball'intervallo di scala di verifica\\b",
+   "sostituisci": "alla divisione di verifica"
+  },
+  {
+   "cerca": "\\bdall'intervallo di scala di verifica\\b",
+   "sostituisci": "dalla divisione di verifica"
+  },
+  {
+   "cerca": "\\bsull'intervallo di scala di verifica\\b",
+   "sostituisci": "sulla divisione di verifica"
+  },
+  {
+   "cerca": "\\bl'intervallo di scala di verifica\\b",
+   "sostituisci": "la divisione di verifica"
+  },
+  {
+   "cerca": "\\bun intervallo di scala di verifica\\b",
+   "sostituisci": "una divisione di verifica"
+  },
+  {
+   "cerca": "\\bintervallo di scala di verifica\\b",
+   "sostituisci": "divisione di verifica"
+  },
+  {
+   "cerca": "\\bdegli intervalli di scala di verifica\\b",
+   "sostituisci": "delle divisioni di verifica"
+  },
+  {
+   "cerca": "\\bnegli intervalli di scala di verifica\\b",
+   "sostituisci": "nelle divisioni di verifica"
+  },
+  {
+   "cerca": "\\bagli intervalli di scala di verifica\\b",
+   "sostituisci": "alle divisioni di verifica"
+  },
+  {
+   "cerca": "\\bdagli intervalli di scala di verifica\\b",
+   "sostituisci": "dalle divisioni di verifica"
+  },
+  {
+   "cerca": "\\bsugli intervalli di scala di verifica\\b",
+   "sostituisci": "sulle divisioni di verifica"
+  },
+  {
+   "cerca": "\\bgli intervalli di scala di verifica\\b",
+   "sostituisci": "le divisioni di verifica"
+  },
+  {
+   "cerca": "\\bintervalli di scala di verifica\\b",
+   "sostituisci": "divisioni di verifica"
+  },
+  {
+   "cerca": "\\bdell'intervallo di scala\\b",
+   "sostituisci": "della divisione",
+   "se_originale": "scale interval"
+  },
+  {
+   "cerca": "\\bnell'intervallo di scala\\b",
+   "sostituisci": "nella divisione",
+   "se_originale": "scale interval"
+  },
+  {
+   "cerca": "\\ball'intervallo di scala\\b",
+   "sostituisci": "alla divisione",
+   "se_originale": "scale interval"
+  },
+  {
+   "cerca": "\\bdall'intervallo di scala\\b",
+   "sostituisci": "dalla divisione",
+   "se_originale": "scale interval"
+  },
+  {
+   "cerca": "\\bsull'intervallo di scala\\b",
+   "sostituisci": "sulla divisione",
+   "se_originale": "scale interval"
+  },
+  {
+   "cerca": "\\bl'intervallo di scala\\b",
+   "sostituisci": "la divisione",
+   "se_originale": "scale interval"
+  },
+  {
+   "cerca": "\\bun intervallo di scala\\b",
+   "sostituisci": "una divisione",
+   "se_originale": "scale interval"
+  },
+  {
+   "cerca": "\\bintervallo di scala\\b",
+   "sostituisci": "divisione",
+   "se_originale": "scale interval"
+  },
+  {
+   "cerca": "\\bdegli intervalli di scala\\b",
+   "sostituisci": "delle divisioni",
+   "se_originale": "scale intervals"
+  },
+  {
+   "cerca": "\\bnegli intervalli di scala\\b",
+   "sostituisci": "nelle divisioni",
+   "se_originale": "scale intervals"
+  },
+  {
+   "cerca": "\\bagli intervalli di scala\\b",
+   "sostituisci": "alle divisioni",
+   "se_originale": "scale intervals"
+  },
+  {
+   "cerca": "\\bdagli intervalli di scala\\b",
+   "sostituisci": "dalle divisioni",
+   "se_originale": "scale intervals"
+  },
+  {
+   "cerca": "\\bsugli intervalli di scala\\b",
+   "sostituisci": "sulle divisioni",
+   "se_originale": "scale intervals"
+  },
+  {
+   "cerca": "\\bgli intervalli di scala\\b",
+   "sostituisci": "le divisioni",
+   "se_originale": "scale intervals"
+  },
+  {
+   "cerca": "\\bintervalli di scala\\b",
+   "sostituisci": "divisioni",
+   "se_originale": "scale intervals"
+  },
+  {
+   "cerca": "\\bstandard (di misura|di riferimento|di lavoro|di controllo|primario|secondario|terziario|nazionale|internazionale)\\b",
+   "sostituisci": "campione \\1",
+   "se_originale": "\\bstandards?\\b"
+  },
+  {
+   "cerca": "\\bstandard di misurazione\\b",
+   "sostituisci": "campione di misura",
+   "se_originale": "\\bstandards?\\b"
+  },
+  {
+   "cerca": "\\bcalibrazione\\b",
+   "sostituisci": "taratura"
+  },
+  {
+   "cerca": "\\bcalibrazioni\\b",
+   "sostituisci": "tarature"
+  },
+  {
+   "cerca": "\\bcalibrat([oaie])\\b",
+   "sostituisci": "tarat\\1"
+  },
+  {
+   "cerca": "\\bcalibrare\\b",
+   "sostituisci": "tarare"
+  },
+  {
+   "cerca": "\\bquantità di influenza\\b",
+   "sostituisci": "grandezza d'influenza"
+  },
+  {
+   "cerca": "\\bquantità d'influenza\\b",
+   "sostituisci": "grandezza d'influenza"
+  },
+  {
+   "cerca": "\\bquantità fisica\\b",
+   "sostituisci": "grandezza fisica"
+  },
+  {
+   "cerca": "\\bvalore (di una|della) quantità\\b",
+   "sostituisci": "valore \\1 grandezza",
+   "se_originale": "\\bquantity value|value of a quantity|value of the quantity"
+  },
+  {
+   "cerca": "\\bvalore quantità\\b",
+   "sostituisci": "valore di grandezza",
+   "se_originale": "\\bquantity value"
+  },
+  {
+   "cerca": "\\bmeasurand\\b",
+   "sostituisci": "misurando"
+  },
+  {
+   "cerca": "\\berrore massimo (ammissibile|consentito|ammissibili)\\b",
+   "sostituisci": "errore massimo ammesso"
+  },
+  {
+   "cerca": "\\berrori massimi (ammissibili|consentiti)\\b",
+   "sostituisci": "errori massimi ammessi"
+  },
+  {
+   "cerca": "\\b(massimo errore|errore massimo) di misura (ammissibile|consentito)\\b",
+   "sostituisci": "errore di misura massimo ammesso"
+  },
+  {
+   "cerca": "\\blaure([ae])\\b",
+   "sostituisci": "graduazion\\1",
+   "se_originale": "graduat"
+  },
+  {
+   "cerca": "\\bdiploma\\b",
+   "sostituisci": "graduazione",
+   "se_originale": "graduat"
+  },
+  {
+   "cerca": "\\b(recettore|ricevitore) di carico\\b",
+   "sostituisci": "ricettore del carico"
+  },
+  {
+   "cerca": "\\b(recettore|ricevitore) del carico\\b",
+   "sostituisci": "ricettore del carico"
+  },
+  {
+   "cerca": "\\b(recettore|ricevitore) di forza\\b",
+   "sostituisci": "ricettore di forza"
+  },
+  {
+   "cerca": "\\bstrumento di (pesata|pesatura)\\b",
+   "sostituisci": "strumento per pesare"
+  },
+  {
+   "cerca": "\\bstrumenti di (pesata|pesatura)\\b",
+   "sostituisci": "strumenti per pesare"
+  },
+  {
+   "cerca": "\\b(meccanismo|dispositivo) (di|a) zero-setting\\b",
+   "sostituisci": "dispositivo di azzeramento"
+  },
+  {
+   "cerca": "\\b(meccanismo|dispositivo) di impostazione (dello )?zero\\b",
+   "sostituisci": "dispositivo di azzeramento"
+  },
+  {
+   "cerca": "\\b(meccanismo|dispositivo) di regolazione (dello )?zero\\b",
+   "sostituisci": "dispositivo di azzeramento",
+   "se_originale": "zero-setting"
+  },
+  {
+   "cerca": "\\bzero-setting\\b",
+   "sostituisci": "azzeramento"
+  },
+  {
+   "cerca": "\\b(meccanismo|dispositivo) (di|a) zero-tracking\\b",
+   "sostituisci": "dispositivo di inseguimento dello zero"
+  },
+  {
+   "cerca": "\\bzero-tracking\\b",
+   "sostituisci": "inseguimento dello zero"
+  },
+  {
+   "cerca": "\\bgamma di (misura|misurazione)\\b",
+   "sostituisci": "campo di misura"
+  },
+  {
+   "cerca": "\\bgamma di (pesata|pesatura)\\b",
+   "sostituisci": "campo di pesatura"
+  },
+  {
+   "cerca": "\\bclasse di precisione\\b",
+   "sostituisci": "classe di accuratezza",
+   "se_originale": "accuracy class|class of accuracy|clase de exactitud"
+  },
+  {
+   "cerca": "\\bprecisione di misura\\b",
+   "sostituisci": "accuratezza di misura",
+   "se_originale": "measurement accuracy|accuracy of measurement|exactitud de medida",
+   "salvo_originale": "precision"
+  },
+  {
+   "cerca": "\\bincertezza standard\\b",
+   "sostituisci": "incertezza tipo"
+  },
+  {
+   "cerca": "\\bincertezza della misura\\b",
+   "sostituisci": "incertezza di misura"
+  },
+  {
+   "cerca": "\\btracciabilità metrologica\\b",
+   "sostituisci": "riferibilità metrologica"
+  },
+  {
+   "cerca": "\\bmonitoraggio (metrologico|metodologico)\\b",
+   "sostituisci": "controllo metrologico",
+   "se_originale": "control metrol"
+  },
+  {
+   "cerca": "\\bmodulo metrologico scambiabile\\b",
+   "sostituisci": "modulo metrologico intercambiabile"
+  },
+  {
+   "cerca": "\\bmisuratore di (gas|acqua|energia elettrica|energia termica|calore)\\b",
+   "sostituisci": "contatore di \\1",
+   "se_originale": "\\bmeters?\\b"
+  },
+  {
+   "cerca": "\\bmisuratore d'acqua\\b",
+   "sostituisci": "contatore d'acqua"
+  },
+  {
+   "cerca": "\\bmisuratori di (gas|acqua)\\b",
+   "sostituisci": "contatori di \\1"
+  },
+  {
+   "cerca": "\\bTest di prova\\b",
+   "sostituisci": "Prova"
+  },
+  {
+   "cerca": "\\blo campione\\b",
+   "sostituisci": "il campione"
+  },
+  {
+   "cerca": "\\buno campione\\b",
+   "sostituisci": "un campione"
+  },
+  {
+   "cerca": "\\bdello campione\\b",
+   "sostituisci": "del campione"
+  },
+  {
+   "cerca": "\\ballo campione\\b",
+   "sostituisci": "al campione"
+  },
+  {
+   "cerca": "\\bdallo campione\\b",
+   "sostituisci": "dal campione"
+  },
+  {
+   "cerca": "\\bsullo campione\\b",
+   "sostituisci": "sul campione"
+  },
+  {
+   "cerca": "\\bnello campione\\b",
+   "sostituisci": "nel campione"
+  },
+  {
+   "cerca": "\\bcampione di misura (primari|secondari|terziari)a\\b",
+   "sostituisci": "campione di misura \\1o"
+  },
+  {
+   "cerca": "\\bcampione di misura nazionali\\b",
+   "sostituisci": "campione di misura nazionale"
+  }
+ ]
+}

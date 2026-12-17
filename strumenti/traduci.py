@@ -32,6 +32,8 @@ ETICHETTA = "traduzione automatica di servizio, non ufficiale"
 ETICHETTA_RIVISTA = "traduzione della redazione, non ufficiale"
 MOTORE = "Argos Translate (programma, senza revisione umana)"
 AUTORE_RIVISTA = "redazione (traduzione rivista sul testo originale)"
+GLOSSARIO = DATI / "glossario_traduzioni.json"   # parole di metrologia che il programma sbaglia sempre
+MOTORE_GLOSSARIO = "Argos Translate (programma) con correzione automatica delle parole di metrologia"
 LINGUE = ("en", "fr", "de", "es", "pt")   # lingue di partenza per cui si prova a installare il modello → it
 
 
@@ -101,11 +103,36 @@ def _pulisci_per_traduzione(testo: str) -> str:
     return re.sub(r"\s+", " ", testo).strip()
 
 
+def carica_glossario(percorso=GLOSSARIO) -> list[tuple]:
+    regole = []
+    for r in (leggi_json(percorso, {}) or {}).get("regole", []):
+        regole.append((re.compile(r["cerca"], re.IGNORECASE), r["sostituisci"],
+                       re.compile(r["se_originale"], re.IGNORECASE) if r.get("se_originale") else None,
+                       re.compile(r["salvo_originale"], re.IGNORECASE) if r.get("salvo_originale") else None))
+    return regole
+
+
+def applica_glossario(it: str, originale: str, regole: list[tuple]) -> str:
+    """Cambia solo parole di metrologia sbagliate dal programma (es. 'calibrazione' -> 'taratura').
+    Mantiene la maiuscola iniziale. Non aggiunge e non toglie concetti: sostituisce una parola con quella giusta."""
+    for cerca, sost, se_orig, salvo in regole:
+        if se_orig and not se_orig.search(originale):
+            continue
+        if salvo and salvo.search(originale):
+            continue
+
+        def _rimpiazza(m, sost=sost):
+            nuovo = m.expand(sost)
+            return nuovo[:1].upper() + nuovo[1:] if m.group(0)[:1].isupper() else nuovo
+        it = cerca.sub(_rimpiazza, it)
+    return it
+
+
 def _sostituibile(voce: dict | None) -> bool:
     """Una traduzione già nella scheda si può sostituire con quella rivista solo se l'ha fatta il programma."""
     if not voce or not voce.get("testo"):
         return True
-    return voce.get("autore") in (MOTORE, AUTORE_RIVISTA)
+    return voce.get("autore") in (MOTORE, MOTORE_GLOSSARIO, AUTORE_RIVISTA)
 
 
 def _diversa(voce: dict | None, testo_rivisto: str) -> bool:
@@ -114,11 +141,23 @@ def _diversa(voce: dict | None, testo_rivisto: str) -> bool:
 
 
 def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = None, memoria_file=MEMORIA,
-                  revisionate_file=REVISIONATE) -> dict:
+                  revisionate_file=REVISIONATE, glossario_file=GLOSSARIO) -> dict:
     memoria = leggi_json(memoria_file, {})
     riviste = leggi_json(revisionate_file, {})
+    regole = carica_glossario(glossario_file)
     fonti = carica_fonti()
-    conta = {"termini": 0, "definizioni": 0, "dalla_memoria": 0, "nuove": 0, "schede_toccate": 0, "riviste": 0}
+    conta = {"termini": 0, "definizioni": 0, "dalla_memoria": 0, "nuove": 0, "schede_toccate": 0, "riviste": 0, "glossario": 0}
+
+    def con_glossario(voce: dict, originale: str) -> bool:
+        """Ripassa col glossario una traduzione del programma già presente nella scheda."""
+        if not voce or voce.get("autore") not in (MOTORE, MOTORE_GLOSSARIO) or not voce.get("testo"):
+            return False
+        nuovo = applica_glossario(voce["testo"], originale, regole)
+        if nuovo == voce["testo"]:
+            return False
+        voce["testo"], voce["autore"] = nuovo, MOTORE_GLOSSARIO
+        conta["glossario"] += 1
+        return True
 
     def rivista(testo: str, lingua: str) -> str | None:
         voce = riviste.get(_impronta(lingua, testo))
@@ -154,10 +193,14 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
                 conta["termini"] += 1
                 conta["riviste"] += 1
                 cambiata = True
+            elif lingua and con_glossario(s.get("termine_tradotto"), altre[lingua]):
+                cambiata = True
             elif lingua and not (s.get("termine_tradotto") or {}).get("testo"):
                 it = tradotto(altre[lingua], lingua)
                 if it:
-                    s["termine_tradotto"] = {"testo": it, "lingua_originale": lingua, "etichetta": ETICHETTA, "autore": MOTORE, "data": oggi()}
+                    gl = applica_glossario(it, altre[lingua], regole)
+                    s["termine_tradotto"] = {"testo": gl, "lingua_originale": lingua, "etichetta": ETICHETTA,
+                                             "autore": MOTORE if gl == it else MOTORE_GLOSSARIO, "data": oggi()}
                     conta["termini"] += 1
                     cambiata = True
         if not solo_termini:
@@ -177,10 +220,14 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
                     cambiata = True
                     continue
                 if tr.get("testo"):
+                    if con_glossario(tr, pulito):
+                        cambiata = True
                     continue
                 it = tradotto(pulito, lingua)
                 if it:
-                    d["traduzione_italiana"] = {"testo": it, "etichetta": ETICHETTA, "autore": MOTORE, "data": oggi()}
+                    gl = applica_glossario(it, pulito, regole)
+                    d["traduzione_italiana"] = {"testo": gl, "etichetta": ETICHETTA,
+                                                "autore": MOTORE if gl == it else MOTORE_GLOSSARIO, "data": oggi()}
                     conta["definizioni"] += 1
                     cambiata = True
         if cambiata:

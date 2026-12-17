@@ -59,3 +59,15 @@ def test_traduzione_rivista_vale_piu_del_programma_ma_non_tocca_la_redazione(tmp
     assert c["riviste"] == 2
     # secondo giro: nulla da cambiare
     assert traduci.traduci_tutto(Finto(), memoria_file=tmp_path / "mem.json", revisionate_file=riv)["riviste"] == 0
+
+
+def test_glossario_corregge_le_parole_di_metrologia():
+    regole = traduci.carica_glossario()
+    g = lambda it, en: traduci.applica_glossario(it, en, regole)
+    assert g("Calibrazione dello strumento di pesatura", "Calibration of the weighing instrument") == "Taratura dello strumento per pesare"
+    assert g("errore massimo ammissibile", "maximum permissible error") == "errore massimo ammesso"
+    assert g("valore dell'intervallo di scala di verifica", "value of verification scale interval") == "valore della divisione di verifica"
+    assert g("standard di misura", "measurement standard") == "campione di misura"
+    assert g("quantità di influenza", "influence quantity") == "grandezza d'influenza"
+    # senza la parola nell'originale la regola condizionata non scatta
+    assert g("la distanza tra le lauree", "distance between degrees") == "la distanza tra le lauree"
