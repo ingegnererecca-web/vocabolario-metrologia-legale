@@ -912,8 +912,59 @@
       '<circle cx="390" cy="490" r="4" fill="#d9241b"/>' + t(398, 494, "media dei valori misurati", { f: 10 }) +
       '<rect x="530" y="485" width="10" height="10" fill="#d7ecd5" stroke="#1f4fd1"/>' + t(544, 494, "entro EMT", { f: 10 }) +
       '<rect x="610" y="485" width="10" height="10" fill="#f3b6b6"/>' + t(624, 494, "oltre EMT", { f: 10 });
+    /* sovrapposizioni: un termine toccato nell'elenco accende la sua parte del disegno */
+    var MG = "#c2185b", X = [90, 270, 450, 630], Y = 200;
+    function bx(x, y, w, hh) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + hh + '" rx="4" fill="' + MG + '" fill-opacity="0.10" stroke="' + MG + '" stroke-width="2.2" stroke-dasharray="6 3"/>'; }
+    function an(x, y, r) { return '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="none" stroke="' + MG + '" stroke-width="3"/>'; }
+    function et(x, y, testo) { var w = testo.length * 5.6 + 12; return '<rect x="' + (x - w / 2) + '" y="' + (y - 11) + '" width="' + w + '" height="15" rx="7" fill="' + MG + '"/>' + t(x, y, testo, { a: "middle", f: 9.5, b: true, c: "#fff" }); }
+    function righe(k, quali) { return quali.map(function (i) { return bx(X[i] - 88, 298 + k * 14 - 10, 176, 13); }).join(''); }
+    function nuvole(quali) { return quali.map(function (i) { var c = casi[i]; return an(X[i], Y + c.sh[1], c.sp * 1.25 + 8); }).join(''); }
+    var OV = {
+      "valore-misurato": nuvole([0, 1, 2, 3]) + et(360, 437, "ogni punto giallo è un valore misurato"),
+      "valore-di-riferimento": X.map(function (x) { return an(x, Y, 9); }).join('') + bx(150, 5, 420, 18),
+      "valore-vero": X.map(function (x) { return an(x, Y, 9); }).join('') + bx(110, 394, 500, 28) + et(360, 437, "il valore vero non si conosce: ne fa le veci il punto blu"),
+      "misurando": bx(150, 5, 420, 18) + et(360, 437, "misurando: l'energia attiva che si vuole misurare"),
+      "energia-attiva": bx(150, 5, 420, 18) + et(360, 437, "la grandezza misurata è l'energia attiva, in kWh"),
+      "campione-di-misura": bx(150, 5, 420, 18) + X.map(function (x) { return an(x, Y, 9); }).join('') + et(360, 437, "il campione di misura dà il valore di riferimento"),
+      "strumento-di-misura": bx(40, 448, 640, 34) + et(360, 438, "lo strumento di misura: qui il contatore sotto prova"),
+      "errore-di-misura": freccia(608, Y, 608, Y - 44, MG) + an(626, Y - 48, 7) + et(630, 437, "errore di un valore misurato"),
+      "errore-sistematico-di-misura": freccia(X[2] - 14, Y, X[2] - 14, Y - 28, MG) + freccia(X[3] - 14, Y, X[3] - 14, Y - 28, MG) + bx(376, 36, 328, 15) + righe(1, [2, 3]),
+      "errore-sistematico-stimato": righe(1, [0, 1, 2, 3]) + et(360, 437, "stima: media dei valori misurati − valore di riferimento"),
+      "errore-casuale-di-misura": nuvole([1, 3]) + bx(186, 66, 168, 13) + bx(546, 66, 168, 13),
+      "experimental-standard-deviation": righe(2, [0, 1, 2, 3]) + et(360, 437, "s: quanto i punti gialli sono sparpagliati"),
+      "ripetibilita-di-misura": righe(2, [0, 1, 2, 3]) + bx(40, 448, 640, 34) + et(360, 437, "stesso strumento, stesso operatore, stesso luogo, poco tempo"),
+      "precisione-di-misura": X.map(function (x) { return bx(x - 88, 79, 176, 12); }).join('') + nuvole([0, 1, 2, 3]),
+      "giustezza-di-misura": bx(16, 36, 328, 15) + bx(376, 36, 328, 15) + X.map(function (x) { return bx(x - 88, 363, 176, 14); }).join(''),
+      "accuratezza-di-misura": X.map(function (x) { return bx(x - 88, 365, 176, 15); }).join(''),
+      "incertezza-di-misura": X.map(function (x) { return bx(x - 88, 91, 176, 12); }).join('') + et(360, 437, "il cerchio blu NON è l'incertezza"),
+      "valutazione-di-tipo-a-dell-incertezza": righe(2, [0, 1, 2, 3]) + X.map(function (x) { return bx(x - 88, 91, 176, 12); }).join(''),
+      "errore-massimo-tollerato": X.map(function (x) { return an(x, Y, 46); }).join('') + bx(150, 22, 420, 12) + righe(3, [0, 1, 2, 3]),
+      "taratura": freccia(X[2] + 14, Y, X[2] + 14, Y - 28, "#1f4fd1") + freccia(X[3] + 14, Y, X[3] + 14, Y - 28, "#1f4fd1") + et(540, 437, "taratura: confronto con il campione, nulla si tocca"),
+      "regolazione-di-un-sistema-di-misura": freccia(X[2] + 22, Y - 28, X[2] + 22, Y - 2, MG) + freccia(X[3] + 22, Y - 28, X[3] + 22, Y - 2, MG) + et(540, 437, "regolazione: si interviene sullo strumento di misura")
+    };
+    Object.keys(OV).forEach(function (k) { h += '<g class="ov ov-' + k + '">' + OV[k] + '</g>'; });
     return '<svg ' + NS + ' viewBox="0 0 720 500" role="img" aria-label="Schema a bersaglio: giustezza, precisione, accuratezza, taratura e regolazione" class="disegno-svg largo">' + h + '</svg>';
   }
+  var TB = [["valore-misurato", "valore misurato"], ["valore-di-riferimento", "valore di riferimento"], ["valore-vero", "valore vero"], ["misurando", "misurando"],
+    ["energia-attiva", "energia attiva", "active-energy"], ["campione-di-misura", "campione di misura"], ["strumento-di-misura", "strumento di misura"],
+    ["errore-di-misura", "errore di misura"], ["errore-sistematico-di-misura", "errore sistematico"], ["errore-sistematico-stimato", "errore sistematico stimato"],
+    ["errore-casuale-di-misura", "errore casuale"], ["experimental-standard-deviation", "deviazione standard sperimentale"], ["ripetibilita-di-misura", "ripetibilità di misura"],
+    ["precisione-di-misura", "precisione"], ["giustezza-di-misura", "giustezza (measurement trueness)"], ["accuratezza-di-misura", "accuratezza"],
+    ["incertezza-di-misura", "incertezza di misura"], ["valutazione-di-tipo-a-dell-incertezza", "valutazione di tipo A dell'incertezza"],
+    ["errore-massimo-tollerato", "errore massimo tollerato"], ["taratura", "taratura"], ["regolazione-di-un-sistema-di-misura", "regolazione"]];
+  function elencoTermini() {
+    var h = '<div class="tb-lista"><div class="tb-tit">Tocca un termine: si accende la sua parte del disegno (tocca di nuovo per spegnere). Il collegamento → apre la sua scheda.</div>';
+    TB.forEach(function (x) {
+      h += '<span class="tb-v"><button type="button" class="tb" onclick="window.__evB(this,\'' + x[0] + '\')">' + x[1] + '</button><a class="tb-a" href="#termine/' + (x[2] || x[0]) + '" title="apri la scheda">→</a></span>';
+    });
+    return h + '</div>';
+  }
+  window.__evB = function (b, k) {
+    var c = b.closest('.bersaglio'); if (!c) return;
+    var on = c.getAttribute('data-ev') === k;
+    c.setAttribute('data-ev', on ? '' : k);
+    Array.prototype.forEach.call(c.querySelectorAll('.tb'), function (x) { x.classList.toggle('on', !on && x === b); });
+  };
   var MID_FRASE = '<div class="spiega-b"><b>Caso C, zona arancione: NON LEGALE.</b> Tutti gli errori stanno entro l\'errore massimo tollerato, ma sono sempre dalla stessa parte. Requisito della direttiva, parola per parola:</div><blockquote class="cit">«Il contatore non deve sfruttare gli errori massimi tollerati o favorire sistematicamente una parte.»</blockquote>' +
     '<div class="nota">Direttiva 2014/32/UE (MID), allegato V (MI-003, contatori di energia elettrica attiva), punto 3 «Errori massimi tollerati», testo italiano della Gazzetta ufficiale dell\'Unione europea L 96 del 29.3.2014: <a href="https://eur-lex.europa.eu/eli/dir/2014/32/oj" target="_blank" rel="noopener">EUR-Lex</a> · <a href="https://github.com/ingegnererecca-web/vocabolario-metrologia-legale/releases/download/archivio-20261216-2358/ue-2014-32.html" target="_blank" rel="noopener">copia archiviata</a>. La stessa frase compare negli allegati sui contatori dell\'acqua, del gas e di energia termica.</div>';
   var BERS = {
@@ -967,6 +1018,10 @@
       ".disegno td.simb{font-family:'STIX Two Math','Cambria Math','Times New Roman',serif;font-style:italic;white-space:nowrap;text-align:right}" +
       ".disegno .nota{font-size:.85em;color:#55657a;margin-top:6px}" +
       ".disegno-svg.largo{max-width:760px}.bersaglio{margin-bottom:14px;padding-bottom:10px;border-bottom:1px dashed #c9d3de}.spiega-b{margin:6px 0}.disegno blockquote.cit{margin:8px 0;padding:6px 10px;border-left:4px solid #1f4fd1;background:#f4f7fb;font-style:italic}" +
+      ".bersaglio .ov{display:none}" + TB.map(function (x) { return '.bersaglio[data-ev="' + x[0] + '"] .ov-' + x[0] + '{display:inline}'; }).join('') +
+      ".tb-lista{margin:8px 0;line-height:1.7}.tb-tit{font-size:.88em;color:#55657a;margin-bottom:2px}.tb-v{display:inline-block;margin:0 6px 4px 0;white-space:nowrap}" +
+      ".tb{font:inherit;font-size:.85em;padding:2px 8px;border:1px solid #c2185b;border-radius:14px;background:#fff;color:#8a1040;cursor:pointer}.tb.on{background:#c2185b;color:#fff}" +
+      ".tb-a{margin-left:3px;text-decoration:none;color:#1f4fd1;font-weight:bold}" +
       "@media (prefers-reduced-motion: reduce){.disegno-svg *{animation:none!important}}";
     document.head.appendChild(s);
   }
@@ -976,7 +1031,7 @@
     stile();
     var fo = d.fo, h = '<section class="sez"><h3>Illustrazione: ' + (d.svg ? 'disegno animato e formula' : 'formula') + '</h3><div class="disegno">';
     var idB = BERS[s.id] ? s.id : (d.collegato && BERS[d.collegato] ? d.collegato : null);
-    if (idB) h += '<div class="bersaglio">' + bersaglioRecca() + '<div class="spiega-b">' + BERS[idB] + '</div>' +
+    if (idB) h += '<div class="bersaglio" data-ev="">' + bersaglioRecca() + elencoTermini() + '<div class="spiega-b">' + BERS[idB] + '</div>' +
       MID_FRASE +
       '<div class="nota">Disegno animato da uno schema dell\'Ing. Maurizio Recca; valori di esempio, coerenti con il disegno. Nomi e significati seguono le definizioni ufficiali riportate qui sotto (VIM 2.13–2.26, 2.39, 3.11, 4.26).</div></div>';
     h += (d.svg || '');
