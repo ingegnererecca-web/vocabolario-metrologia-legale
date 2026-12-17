@@ -3,8 +3,9 @@
 Uso:  python strumenti/scopri_fonti.py
 
 Cataloghi letti:
-  - OIML: elenco delle Raccomandazioni (R) e dei Documenti (D); per ogni pubblicazione
-    si apre la sua pagina e si prende il PDF in inglese o bilingue (inglese/francese).
+  - OIML: elenco delle Raccomandazioni (R) dalle pagine del sito (per ogni pubblicazione
+    si apre la sua pagina e si prende il PDF in inglese o bilingue); Documenti (D) e Guide (G)
+    dall'elenco che il sito stesso usa (@@API/publications), perché le loro pagine sono vuote.
   - WELMEC: pagina delle guide (si provano più indirizzi, il sito cambia).
 Scrive dati/fonti_scoperte.json: ogni voce ha lo stesso formato del registro dati/fonti.json
 e viene usata dal programma di scaricamento insieme alle fonti registrate a mano.
@@ -125,6 +126,61 @@ def scopri_oiml() -> list[dict]:
     return trovate
 
 
+# Il sito OIML carica gli elenchi dei Documenti (D) e delle Guide (G) con un programma nella pagina,
+# che chiede i dati a questo indirizzo (letto nel file publication_view.js del sito):
+# id_type 2 = Documenti, 3 = Guide; id_status 1 = in vigore. La risposta è un elenco con
+# riferimento ("D 2-en"), titolo e percorso del PDF ("en/files/pdf_d/d002-e07.pdf").
+API_OIML = "https://www.oiml.org/en/@@API/publications?id_type={tipo}&id_status=1"
+TIPI_API_OIML = [("D", 2), ("G", 3)]
+
+
+def scopri_oiml_api() -> list[dict]:
+    trovate = []
+    for lettera, id_type in TIPI_API_OIML:
+        indice = API_OIML.format(tipo=id_type)
+        try:
+            r = requests.get(indice, headers=INTESTAZIONI, timeout=60)
+            dati = r.json() if r.status_code == 200 else None
+        except (requests.RequestException, ValueError):
+            dati = None
+        if not dati or not isinstance(dati.get("publications"), list):
+            print(f"--   catalogo OIML {lettera} (API): non raggiungibile")
+            continue
+        n = 0
+        for pub in dati["publications"]:
+            percorso = pub.get("url_en") or pub.get("url") or ""
+            rif = _testo_pulito(pub.get("ref_en") or pub.get("ref") or "")
+            m = re.match(rf"^{lettera}\s*(\d+)(?:-([\w]+))?", rif)
+            if not percorso.lower().endswith(".pdf") or not m or pub.get("fileExists_en") is False:
+                continue
+            num, parte = int(m.group(1)), (m.group(2) or "").lower()
+            if parte in ("en", "fr", "e", "f"):
+                parte = ""
+            url = urljoin("https://www.oiml.org/", percorso)
+            nome_file = url.rsplit("/", 1)[-1]
+            bilingue = "-ef" in nome_file.lower()
+            titolo = _testo_pulito(pub.get("title") or "")
+            breve = _testo_pulito(pub.get("shortTitle") or f"{lettera} {num}")
+            edizione = pub.get("edition_en") or pub.get("edition")
+            ident = f"oiml-{lettera.lower()}{num:03d}" + (f"-{parte}" if parte else "")
+            trovate.append({
+                "id": ident,
+                "ente": "OIML - Organizzazione Internazionale di Metrologia Legale",
+                "titolo": f"OIML {breve.split('(')[0].strip()} - {titolo}" if titolo else f"OIML {breve}",
+                "edizione": str(edizione) if edizione else f"file {nome_file} (edizione indicata nel documento)",
+                "categoria": "oiml", "lingua_originale": "en", "testo_ufficiale_italiano": False,
+                "url": url, "url_alternativi": [], "url_pagina": "https://www.oiml.org/en/publications/" + ("documents" if lettera == "D" else "guides"),
+                "formato": "pdf", "colonne": 2 if bilingue else 1, "lingue_colonne": ["en", "fr"] if bilingue else None,
+                "righe_di_servizio": [r"^OIML [RDG] [\d\-]+:?\d* ?\([EF/]+\)$", r"^\d{1,3}$"],
+                "estrattore": "terminologia_oiml",
+                "diritti": "da chiarire: documento OIML protetto da diritto d'autore; breve citazione con fonte o permesso dell'OIML",
+                "in_vigore": True, "url_verificato": False, "scoperta_il": adesso(), "scoperta_da": indice,
+            })
+            n += 1
+        print(f"OK   catalogo OIML {lettera} (API): {n} pubblicazioni in vigore")
+    return trovate
+
+
 def scopri_welmec() -> list[dict]:
     for indice in CATALOGHI_WELMEC:
         z = pagina(indice)
@@ -180,11 +236,14 @@ def scopri_welmec() -> list[dict]:
 
 def main() -> int:
     precedenti = {f["id"]: f for f in leggi_json(USCITA, {"fonti": []})["fonti"]}
-    nuove = scopri_oiml() + scopri_welmec()
-    registrate = {f["id"] for f in leggi_json(DATI / "fonti.json", {"fonti": []})["fonti"]}
+    nuove = scopri_oiml() + scopri_oiml_api() + scopri_welmec()
+    a_mano = leggi_json(DATI / "fonti.json", {"fonti": []})["fonti"]
+    registrate = {f["id"] for f in a_mano}
+    # lo stesso documento può essere registrato a mano con un id diverso (es. oiml-d1 e oiml-d001): comanda il file
+    file_registrati = {str(f.get("url", "")).rsplit("/", 1)[-1].lower() for f in a_mano if f.get("url")}
     aggiunte = 0
     for f in nuove:
-        if f["id"] in registrate:
+        if f["id"] in registrate or f["url"].rsplit("/", 1)[-1].lower() in file_registrati:
             continue  # già nel registro a mano: comanda quello
         if f["id"] not in precedenti:
             aggiunte += 1
