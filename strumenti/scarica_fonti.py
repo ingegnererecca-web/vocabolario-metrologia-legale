@@ -36,16 +36,27 @@ def _togli_righe_di_servizio(testo: str, schemi: list[str]) -> str:
     Sono righe di impaginazione, non di contenuto: lasciarle spezzerebbe le definizioni
     a cavallo di due pagine. Gli schemi sono dichiarati nel registro delle fonti.
     """
-    if not schemi:
-        return testo
-    regex = [re.compile(s) for s in schemi]
+    regex = [re.compile(s) for s in list(schemi) + _RIGHE_DI_SERVIZIO_COMUNI]
     return "\n".join(r for r in testo.split("\n") if not any(x.match(r.strip()) for x in regex))
+
+
+# Intestazioni e piè di pagina che tornano uguali in intere famiglie di documenti (controllo di qualità del 17/12/2026):
+# "OIML R 51-1: 2006 (E)", "OIML G 15 (ex P 9): 1997 (E)", "JCGM 100:2008", "© JCGM 2008", e nei manuali NIST l'avviso
+# scritto in verticale che il lettore restituisce capovolto, una parola per riga
+# ("7202-031.BH.TSIN/8206.01/gro.iod//:sptth", "morf", "egrahc", "fo", "eerf", "elbaliava", "si", "noitacilbup", "sihT").
+_RIGHE_DI_SERVIZIO_COMUNI = [
+    r"^OIML [RDGV] ?\d{1,3}(?:-\d{1,2})?(?: ?\(ex P ?\d+\))? ?: ?\d{4} ?\([EF]\)$",
+    r"^(?:JCGM|OIML [RDGV]) ?\d{1,3}(?:-\d{1,2})?:\d{4}$",
+    r"^© ?(?:JCGM|OIML|BIPM|WELMEC|ISO|IEC)\b.*$",
+    r"^\S*//:sptth\S*$",
+    r"^(?:morf|egrahc|fo|eerf|elbaliava|si|noitacilbup|sihT)$",
+]
 
 
 _CAMPI_LETTURA = ("colonne", "colonna_unica", "senza_tabelle", "lingue_colonne", "tolleranza_spazi", "scarta_testo_ruotato", "legature", "righe_di_servizio", "formato", "ricuci_sillabe")
 
 
-_VERSIONE_LETTURA = 4  # 4: colonne riconosciute da sole in ogni PDF; 2: scarto dei caratteri inclinati (filigrana diagonale della Gazzetta 2007); 3: sillabe ricucite in tutti i PDF
+_VERSIONE_LETTURA = 5  # 4: colonne riconosciute da sole in ogni PDF; 2: scarto dei caratteri inclinati (filigrana diagonale della Gazzetta 2007); 3: sillabe ricucite in tutti i PDF
 
 
 def impronta_lettura(fonte: dict) -> str:

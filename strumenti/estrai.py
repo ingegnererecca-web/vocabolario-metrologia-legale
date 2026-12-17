@@ -249,7 +249,8 @@ def vocabolario_numerato(testo: str, fonte: dict) -> list[dict]:
     # Documenti bilingui: si legge solo la prima colonna (prima lingua), vedi scarica_fonti.py
     testo = testo.split("[[COLONNA DESTRA]]")[0]
     # Voce: riga con il solo numero ("0.05", "A.1", oppure "2.39 (6.11)" nel VIM), poi la riga del termine
-    voci = list(re.finditer(r"(?m)^\s*([A-Z]?\d{1,2}\.\d{1,3})(?:\s*\([\d.]+\))?\s*$\n^(?!\[\[)(.+)$", testo))
+    # "2.39 (6.11)" e "2.42 (6.10 Note 2)" nel VIM: tra parentesi il numero della vecchia edizione
+    voci = list(re.finditer(r"(?m)^\s*([A-Z]?\d{1,2}\.\d{1,3})(?:\s*\([^()\n]{1,30}\))?\s*$\n^(?!\[\[)(.+)$", testo))
     for j, v in enumerate(voci):
         fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(testo)
         corpo = testo[v.start():fine_voce]
@@ -457,6 +458,8 @@ def sembra_un_termine(termine: str) -> bool:
     if _INIZIO_FRASE.match(termine) or (_FINE_FRASE.search(termine) and not re.search(r"\b[A-Z]\b", termine)):
         return False  # "a load receptor", "been verified previously", "immune during": pezzi di frase, non termini
         # (ma "actual volume V a" della R 49 è un termine con il simbolo V_a: le lettere isolate lo salvano)
+    if _FINE_GERUNDIO.search(termine) and len(termine.split()) > 4:
+        return False  # "the instrument used for weighing" è una frase; "coupled wagon weighing", "train weighing" (R 106-1) sono termini
     if re.search(r"\s\d{1,2}\.\d{1,3}\s", termine):
         return False  # "Investigation 2.11 Verification of a measuring instrument": due voci sulla stessa riga
     return not _FRASE.search(termine)
@@ -465,7 +468,8 @@ def sembra_un_termine(termine: str) -> bool:
 # Un termine non comincia con un articolo indeterminativo, una preposizione o un verbo ausiliare seguiti da spazio
 # ("in-service light indicator" e "no-load reference value" invece sono termini) e non finisce con una parola di servizio
 _INIZIO_FRASE = re.compile(r"^(?:a|an|and|or|of|in|on|at|by|for|with|to|from|under|into|between|been|that|which|is|are|was|were|has|have|had|be|as|if|when|where|not)\s", re.I)
-_FINE_FRASE = re.compile(r"\s(?:a|an|the|and|or|of|in|on|at|by|for|with|to|from|under|into|between|that|which|is|are|was|were|has|have|had|be|as|if|when|where|not|its|their|any|each|during|measuring|weighing)$", re.I)
+_FINE_FRASE = re.compile(r"\s(?:a|an|the|and|or|of|in|on|at|by|for|with|to|from|under|into|between|that|which|is|are|was|were|has|have|had|be|as|if|when|where|not|its|their|any|each|during)$", re.I)
+_FINE_GERUNDIO = re.compile(r"\s(?:measuring|weighing)$", re.I)
 
 
 _REQUISITO = re.compile(r"\b(shall|must|should)\b|\b(deve|devono|dovrà|dovranno)\b", re.I)
