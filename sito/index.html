@@ -122,6 +122,38 @@
   dialog.finestra .finestra-titolo { font-weight:600; }
   dialog.finestra .finestra-chiudi { font:inherit; padding:4px 10px; cursor:pointer; }
   dialog.finestra ul { padding-left:20px; }
+
+  /* Ricerca semplice (Maurizio, 18/12/2026: "scrivo la parola e mostri il significato dato da ogni nazione") */
+  .modi { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px; }
+  .modi button { font:inherit; font-size:.95rem; padding:8px 14px; border-radius:20px; border:1px solid var(--blu2); background:#fff; color:var(--blu2); cursor:pointer; }
+  .modi button.attivo { background:var(--blu2); color:#fff; }
+  body.modo-semplice .ricerca, body.modo-semplice .conteggio, body.modo-semplice .griglia, body.modo-semplice #gitPannello { display:none; }
+  body:not(.modo-semplice) #semplice { display:none; }
+  #semplice .cerca-una { display:flex; gap:8px; flex-wrap:wrap; }
+  #semplice .cerca-una input { flex:1 1 320px; font-size:1.3rem; padding:14px 16px; border:2px solid var(--blu2); border-radius:10px; }
+  #semplice .cerca-una input:focus { outline:3px solid #cfe0f5; }
+  #semplice .cerca-una button { font-size:1.05rem; padding:10px 18px; border-radius:10px; border:0; background:var(--blu2); color:#fff; cursor:pointer; }
+  .suggerimenti { margin:10px 0 0; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .suggerimenti a { display:inline-block; padding:6px 12px; border:1px solid var(--bordo); border-radius:18px; background:#fff; color:var(--blu); text-decoration:none; font-size:.95rem; }
+  .suggerimenti a:hover { background:#e9f0fa; border-color:var(--blu2); }
+  .suggerimenti .domanda { font-weight:600; color:var(--blu); margin-right:4px; }
+  .pn-titolo { margin:18px 0 4px; color:var(--blu); font-size:1.6rem; }
+  .pn-sotto { color:var(--grigio); font-size:.92rem; margin-bottom:10px; }
+  .pn-semplice { background:var(--redaz); border-left:5px solid var(--blu2); border-radius:0 8px 8px 0; padding:10px 14px; margin:8px 0 14px; }
+  .pn-nazione { background:#fff; border:1px solid var(--bordo); border-radius:10px; padding:12px 16px; margin:10px 0; }
+  .pn-nazione h3 { margin:0 0 8px; font-size:1.1rem; color:var(--blu); display:flex; align-items:center; gap:8px; }
+  .pn-nazione h3 .segno { height:1.2em; margin:0; }
+  .pn-def { background:var(--ufficiale); border-left:5px solid #c9a227; border-radius:0 8px 8px 0; padding:10px 12px; margin:8px 0; overflow-wrap:anywhere; }
+  .pn-def .testo { font-family: Georgia, "Times New Roman", serif; font-size:1.06rem; }
+  .pn-def .fonte { margin-top:6px; }
+  .pn-indice { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 6px; }
+  .pn-indice a { display:inline-flex; align-items:center; gap:2px; padding:4px 10px; border:1px solid var(--bordo); border-radius:16px; background:#fff; color:var(--blu); text-decoration:none; font-size:.9rem; }
+  .pn-indice a:hover { background:#e9f0fa; }
+  .pn-nazione { scroll-margin-top:10px; }
+  .pn-altre summary { cursor:pointer; color:var(--blu2); font-weight:600; padding:6px 0; }
+  .pn-completa { display:inline-block; margin:12px 0 4px; padding:8px 14px; border-radius:8px; border:1px solid var(--blu2); color:var(--blu2); text-decoration:none; background:#fff; }
+  .pn-completa:hover { background:#e9f0fa; }
+  @media (max-width: 600px) { .pn-titolo { font-size:1.35rem; } .pn-nazione { padding:10px 12px; } }
 </style>
 </head>
 <body>
@@ -131,8 +163,20 @@
 </header>
 <main>
   <div class="avviso" id="avviso" hidden></div>
+  <div class="modi" role="tablist">
+    <button type="button" id="mSemplice" class="attivo">🌍 Una parola, il significato in ogni nazione</button>
+    <button type="button" id="mCompleto">📚 Vocabolario completo (elenco e filtri)</button>
+  </div>
+  <section id="semplice">
+    <div class="cerca-una">
+      <input id="qs" type="search" autofocus placeholder="Scriva una parola, per esempio: strumento di misura, taratura, contatore…" autocomplete="off" aria-label="Parola da cercare">
+      <button type="button" id="bCercaS">🔍 Mostra il significato</button>
+    </div>
+    <div id="suggS" class="suggerimenti"></div>
+    <div id="rispostaS"></div>
+  </section>
   <div class="ricerca">
-    <input id="q" type="search" placeholder="Cerca un termine, una sigla o una parola della definizione…" autocomplete="off" autofocus>
+    <input id="q" type="search" placeholder="Cerca un termine, una sigla o una parola della definizione…" autocomplete="off">
     <button type="button" id="bCerca" class="cerca">🔍 Cerca</button>
     <button type="button" id="bAzzera" class="azzera">✕ Azzera</button>
     <select id="fAmbito"><option value="">Tutti gli ambiti di applicazione</option></select>
@@ -181,7 +225,7 @@
   var G = { token: localStorage.getItem("vocabolario_token") || "" };
 
   function avvia(V, origine) {
-  var NOMI_LINGUA = { it:"italiano", en:"inglese", fr:"francese", de:"tedesco", es:"spagnolo", pt:"portoghese", ru:"russo", zh:"cinese", ja:"giapponese", nl:"olandese" };
+  var NOMI_LINGUA = { it:"italiano", en:"inglese", fr:"francese", de:"tedesco", es:"spagnolo", pt:"portoghese", ru:"russo", zh:"cinese", ja:"giapponese", nl:"olandese", pl:"polacco", hr:"croato", sv:"svedese", da:"danese", fi:"finlandese", cs:"ceco", sk:"slovacco", sl:"sloveno", hu:"ungherese", ro:"rumeno", el:"greco", bg:"bulgaro", af:"afrikaans", ko:"coreano", ar:"arabo", tr:"turco" };
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
     return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]; }); }
@@ -765,7 +809,125 @@
     Array.prototype.forEach.call(document.querySelectorAll(".elenco a"), function (a) {
       a.classList.toggle("attivo", a.getAttribute("data-id") === id); });
   }
-  function daIndirizzo() { if (location.hash === "#rete") { mostraRete(); return; } if (location.hash === "#novita") { mostraNovita(); return; } var m = location.hash.match(/^#termine\/(.+)$/); if (m) mostra(decodeURIComponent(m[1])); }
+
+  /* ---- Ricerca semplice: una parola, il significato dato da ogni nazione (Maurizio, 18/12/2026) ----
+     Si scrive una parola; si sceglie il termine tra i suggerimenti (se non è sicuro quale si cerca, si chiede prima);
+     poi si vedono le definizioni ufficiali raggruppate per nazione (e per organismo internazionale), ciascuna in italiano,
+     con il tasto "lingua originale", la fonte e la scheda completa a un clic. */
+  var ORDINE_GRUPPI = { it: 0, eu: 1, oiml: 2, JCGM: 3, welmec: 4 };
+  function gruppoDi(fid) {
+    var k = chiaveSegno(fid, V.fonti[fid]);
+    if (!k) { var f = V.fonti[fid] || {}; return { chiave: "altro:" + ((f.ente || fid).split(" (")[0]), nome: (f.ente || fid).split(" (")[0], fid: fid, ord: 9 }; }
+    var nome = k[2] ? k[1].split(" - ")[0].toUpperCase() + " (organismo internazionale)" : k[1];
+    return { chiave: k[0], nome: nome, fid: fid, ord: ORDINE_GRUPPI[k[0]] != null ? ORDINE_GRUPPI[k[0]] : 5 };
+  }
+  function classifica(testo) {
+    var q = piano(testo.trim()); if (!q) return [];
+    var parole = q.split(/\s+/).filter(Boolean), FM = window.RicercaSignificato && window.RicercaSignificato.forma;
+    var formeQ = parole.map(function (p) { return FM && /^[a-z]{4,}$/.test(p) ? " " + FM(p) + " " : null; });
+    var qF = FM ? window.RicercaSignificato.forme(q).trim() : q;
+    return indice.filter(function (x) {
+      return parole.every(function (p, i) { return x.titolo.indexOf(p) >= 0 || (formeQ[i] && x.titoloF.indexOf(formeQ[i]) >= 0); });
+    }).map(function (x) {
+      var punti = 0, esatto = x.nomi.indexOf(" | " + q + " | ") >= 0 || (qF && x.nomiF.indexOf(" | " + qF + " | ") >= 0);
+      if (esatto) punti += 100;
+      else if (x.nomi.indexOf(" | " + q) >= 0) punti += 30;
+      else if (x.nomi.indexOf(q) >= 0) punti += 15;
+      var naz = {}; (x.s.definizioni || []).forEach(function (d) { naz[gruppoDi(d.fonte_id).chiave] = 1; });
+      punti += Math.min(10, Object.keys(naz).length);            // a parità, prima i termini definiti da più nazioni
+      punti -= Math.min(10, nomeTermine(x.s).length / 10);       // e i nomi più corti
+      return { s: x.s, punti: punti, esatto: esatto };
+    }).sort(function (a, b) { return b.punti - a.punti; });
+  }
+  function suggerisci(apriSeSicuro) {
+    var testo = $("qs").value, r = classifica(testo), box = $("suggS");
+    if (!testo.trim()) { box.innerHTML = ""; return; }
+    if (!r.length) { box.innerHTML = '<span class="vuoto">Nessun termine contiene queste parole. Provi con una parola sola, o apra il vocabolario completo per cercare anche dentro le definizioni.</span>'; return; }
+    var esatti = r.filter(function (x) { return x.esatto; });
+    var visti = {}; r = r.filter(function (x) { var k = piano(nomeTermine(x.s)).trim(); if (visti[k]) return false; visti[k] = 1; return true; });
+    esatti = r.filter(function (x) { return x.esatto; });
+    if (apriSeSicuro && (esatti.length === 1 || r.length === 1)) { location.hash = "#nazioni/" + encodeURIComponent((esatti[0] || r[0]).s.id); return; }
+    box.innerHTML = '<span class="domanda">' + (apriSeSicuro ? 'Quale di questi termini cerca?' : 'Termini trovati:') + '</span>' +
+      r.slice(0, 12).map(function (x) {
+        var stesse = stessoNome(x.s), defs = [];
+        stesse.forEach(function (z) { defs = defs.concat(z.definizioni || []); });
+        var naz = {}; defs.forEach(function (d) { naz[gruppoDi(d.fonte_id).chiave] = 1; });
+        var n = Object.keys(naz).length;
+        return '<a href="#nazioni/' + encodeURIComponent(x.s.id) + '" title="Definito da ' + n + (n === 1 ? ' nazione o organismo' : ' nazioni e organismi') + '">' + esc(nomeTermine(x.s)) + ' ' + segniFonti(defs.map(function (d) { return d.fonte_id; })) + '</a>';
+      }).join("") + (r.length > 12 ? '<span class="piccolo">e altri ' + (r.length - 12) + '</span>' : '');
+  }
+  /* la stessa parola può stare in più schede (per esempio "taratura" da fonti diverse): si mostrano tutte insieme */
+  var perNome = {};
+  V.schede.forEach(function (x) { var k = piano(nomeTermine(x)).trim(); (perNome[k] = perNome[k] || []).push(x); });
+  function stessoNome(s) {
+    return (perNome[piano(nomeTermine(s)).trim()] || [s]).slice().sort(function (a, b) { return (b === s) - (a === s) || (b.definizioni || []).length - (a.definizioni || []).length; });
+  }
+  function perNazione(id) {
+    var s = V.schede.filter(function (x) { return x.id === id; })[0]; if (!s) return;
+    var stesse = stessoNome(s), tutte = [];
+    stesse.forEach(function (z) { tutte = tutte.concat(z.definizioni || []); });
+    var gruppi = {}, n = 0;
+    function metti(fid, d, rif, identico) {
+      var g = gruppoDi(fid); gruppi[g.chiave] = gruppi[g.chiave] || { g: g, voci: [] };
+      gruppi[g.chiave].voci.push({ fid: fid, d: d, rif: rif, identico: identico });
+    }
+    tutte.forEach(function (d) {
+      metti(d.fonte_id, d, d.riferimento, null);
+      (d.fonti_identiche || []).forEach(function (x) { metti(x.fonte_id, d, x.riferimento, d.fonte_id); });
+    });
+    var lista = Object.keys(gruppi).map(function (k) { return gruppi[k]; })
+      .sort(function (a, b) { return a.g.ord - b.g.ord || a.g.nome.localeCompare(b.g.nome); });
+    var h = '<h2 class="pn-titolo">' + esc(nomeTermine(s)) + '</h2>';
+    var al = {}; stesse.forEach(function (z) { Object.keys(z.termini_altre_lingue || {}).forEach(function (k) { al[k] = al[k] || []; if (al[k].indexOf(z.termini_altre_lingue[k]) < 0) al[k].push(z.termini_altre_lingue[k]); }); });
+    var altre = Object.keys(al).map(function (k) { return esc(NOMI_LINGUA[k] || k) + ': <i>' + esc(al[k].join(", ")) + '</i>'; }).join(" · ");
+    h += '<div class="pn-sotto">Definito da ' + lista.length + (lista.length === 1 ? ' nazione o organismo' : ' nazioni e organismi') + (altre ? ' · ' + altre : '') + '</div>';
+    if (s.significato_semplice && s.significato_semplice.testo)
+      h += '<div class="pn-semplice"><span class="etichetta neutro">' + esc(s.significato_semplice.etichetta || "spiegazione della redazione") + '</span> <b>In parole semplici:</b> ' + esc(s.significato_semplice.testo) + '</div>';
+    if (lista.length > 1) h += '<div class="pn-indice">' + lista.map(function (G, i) {
+      return '<a href="#" data-va="pn-g' + i + '">' + segnoFonte(G.g.fid, V.fonti[G.g.fid]) + esc(G.g.nome.split(" - ")[0].split(" (")[0]) + ' <span class="piccolo">(' + G.voci.length + ')</span></a>'; }).join("") + '</div>';
+    var MOSTRATE = 2;
+    h += lista.map(function (G, gi) {
+      return '<section class="pn-nazione" id="pn-g' + gi + '"><h3>' + segnoFonte(G.g.fid, V.fonti[G.g.fid]) + esc(G.g.nome) +
+        (G.voci.length > 1 ? ' <span class="piccolo">' + G.voci.length + ' definizioni</span>' : '') + '</h3>' + G.voci.map(function (v, vi) {
+        var d = v.d, f = V.fonti[v.fid] || {}, ita = d.testo_ufficiale_italiano;
+        var t = ita ? d.testo_verbatim : (d.traduzione_italiana && d.traduzione_italiana.testo);
+        var idp = "pn-orig-" + (n++), u = indirizzoFonte(f, !v.identico && d.ritaglio && d.ritaglio.pagina);
+        var breve = [String(f.titolo || v.fid).split(" - ")[0].split(" concernente")[0].split(" relativa")[0], v.rif].filter(Boolean).join(", ");
+        return (vi === MOSTRATE ? '<details class="pn-altre"><summary>' + (G.voci.length - MOSTRATE === 1 ? "Mostra l'altra definizione di " : 'Mostra le altre ' + (G.voci.length - MOSTRATE) + ' definizioni di ') + esc(G.g.nome.split(" - ")[0].split(" (")[0]) + '</summary>' : '') +
+          '<div class="pn-def"><div class="testo">' + (t ? '«' + esc(t) + '»' : '<span class="vuoto">testo in italiano non ancora disponibile</span>') + '</div>' +
+          (ita ? '<span class="etichetta neutro">testo ufficiale in italiano</span>' : '<span class="etichetta no">traduzione italiana non ufficiale</span>') +
+          (d.stato === "verificato" ? '' : '<span class="etichetta no">⚠ da verificare</span>') +
+          (v.identico ? '<span class="etichetta neutro">stesso testo, parola per parola, di ' + esc(((V.fonti[v.identico] || {}).titolo || v.identico).split(" - ")[0]) + '</span>' : '') +
+          '<div class="fonte">Fonte: ' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener" title="' + esc(nomeIntero(f, v.fid, v.rif)) + '">' + esc(breve) + '</a>'
+                                     : '<span class="vuoto" title="' + esc(nomeIntero(f, v.fid, v.rif)) + '">' + esc(breve) + '</span>') + prova(v.fid, true) + '</div>' +
+          (ita ? '' : pulsanteLinguaOriginale(idp, d.lingua) +
+            '<div class="estratto" id="' + idp + '"><div class="intest">Testo originale, parola per parola (' + esc(NOMI_LINGUA[d.lingua] || d.lingua || "") + ')</div>' + esc(d.testo_verbatim || "") + '</div>') +
+          '</div>' + (vi > MOSTRATE - 1 && vi === G.voci.length - 1 && G.voci.length > MOSTRATE ? '</details>' : '');
+      }).join("") + '</section>';
+    }).join("") || '<p class="vuoto">Nessuna definizione per questo termine.</p>';
+    h += stesse.map(function (z, i) { return '<a class="pn-completa" href="#termine/' + encodeURIComponent(z.id) + '">📄 Scheda completa' + (stesse.length > 1 ? ' ' + (i + 1) + ' di ' + stesse.length + ' (' + segniFonti((z.definizioni || []).map(function (d) { return d.fonte_id; })) + ')' : ': scopo, esempi, disegno, confronto tra le fonti') + ' →</a> '; }).join("");
+    $("rispostaS").innerHTML = h;
+    $("suggS").innerHTML = "";
+    attivaPulsantiEstratto();
+    Array.prototype.forEach.call(document.querySelectorAll("#rispostaS [data-va]"), function (a) {
+      a.onclick = function (ev) { ev.preventDefault(); $(a.getAttribute("data-va")).scrollIntoView({ behavior: "smooth", block: "start" }); }; });
+  }
+  function modo(semplice) {
+    document.body.classList.toggle("modo-semplice", !!semplice);
+    $("mSemplice").classList.toggle("attivo", !!semplice); $("mCompleto").classList.toggle("attivo", !semplice);
+  }
+  $("mSemplice").onclick = function () { history.replaceState(null, "", location.pathname + location.search); modo(true); $("rispostaS").innerHTML = ""; suggerisci(false); $("qs").focus(); };
+  $("mCompleto").onclick = function () { location.hash = "#completo"; };
+  var attesa = null;
+  $("qs").addEventListener("input", function () { clearTimeout(attesa); attesa = setTimeout(function () { suggerisci(false); }, 150); });
+  $("qs").addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); suggerisci(true); } });
+  $("bCercaS").onclick = function () { suggerisci(true); };
+  function daIndirizzo() {
+    var mn = location.hash.match(/^#nazioni\/(.+)$/);
+    if (mn) { modo(true); var sn = V.schede.filter(function (x) { return x.id === decodeURIComponent(mn[1]); })[0];
+      if (sn && !$("qs").value) $("qs").value = nomeTermine(sn); perNazione(decodeURIComponent(mn[1])); window.scrollTo(0, 0); return; }
+    modo(!location.hash);
+    if (location.hash === "#rete") { mostraRete(); return; } if (location.hash === "#novita") { mostraNovita(); return; } var m = location.hash.match(/^#termine\/(.+)$/); if (m) mostra(decodeURIComponent(m[1])); }
 
   ["q", "fAmbito", "fFonte", "fLingua", "fStato", "fStrumento", "fGenerali"].forEach(function (id) { $(id).addEventListener("input", cerca); });
   $("fGenerali").addEventListener("change", cerca);
