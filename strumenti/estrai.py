@@ -222,7 +222,9 @@ def atto_it_definizioni(testo: str, fonte: dict) -> list[dict]:
     risultati = []
     for articolo, inizio, fine in _sezioni_definizioni(testo):
         blocco = testo[inizio:fine]
-        voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2}(?:\s*-\s*(?:bis|ter|quater|quinquies|sexies|septies|octies))?)\s*\)\s*\n?\s*(?:«([^»\n]{2,120}?)»|[\"“]([^\"”\n]{2,120}?)[\"”]|([^«»\"“”:;,\n]{2,120}?))\s*[:,]", blocco))
+        # lettere anche "h-nonies", "i-decies"; termine tra virgolette anche a cavallo di due righe ("strumento per pesare a
+        # funzionamento non au-⏎tomatico") e con un secondo nome dopo "o" («… o “strumento”:», d.lgs. 83/2016)
+        voci = list(re.finditer(r"(?m)^\s*([a-z]{1,2}(?:\s*-\s*(?:bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|undecies|duodecies|terdecies|quaterdecies))?)\s*\)\s*\n?\s*(?:«([^»]{2,120}?)»|[\"“]([^\"”]{2,120}?)[\"”](?:\s*(?:o|oppure)\s*[\"“][^\"”\n]{1,60}[\"”])?|([^«»\"“”:;,\n]{2,120}?))\s*[:,]", blocco))
         for j, v in enumerate(voci):
             fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(blocco)
             termine = _pulisci(v.group(2) or v.group(3) or v.group(4))
@@ -612,7 +614,7 @@ _VOCE_TRATTINO = re.compile(r"(?m)^\s*[–—-]\s*([^:\n]{2,100}?)\s*:")
 # Stile «measurement data⏎data used during the measurement process⏎Note: …» (OIML D 31:2023, capitolo 3): voci senza numero,
 # termine su una riga corta che inizia in minuscolo, definizione sulla riga dopo (lunga, in minuscolo). Solo su richiesta della fonte.
 # il termine può portare in coda il rimando alla fonte: "interface (OIML D 31 [9])", "module (VIML, 4.04 [2])" (R 61-1)
-_VOCE_TITOLO_SENZA_NUMERO = re.compile(r"(?m)^[ \t]*([a-z][a-z0-9 ()/'’,-]{1,60}?(?:[ \t]*\((?:[^()\n]|\[[^\]\n]*\])*\))?)[ \t]*\n(?=[ \t]*[a-z(][^\n]{28,})")
+_VOCE_TITOLO_SENZA_NUMERO = re.compile(r"(?m)^[ \t]*([a-z][a-z0-9 ()/'’,-]{1,60}?(?:[ \t]*\((?:[^()\n]|\[[^\]\n]*\])*\)|[ \t]*\[[^\]\n]{1,40}\])?)[ \t]*\n(?=[ \t]*[a-z(][^\n]{28,})")
 # Stile «[[VOCE]] termine⏎definizione»: righe delle tabelle Term | Definition scritte dal lettore dei PDF (guide WELMEC 7.x)
 _VOCE_TABELLA = re.compile(r"(?m)^\[\[VOCE\]\][ \t]*([^\n]{2,90})[ \t]*\n(?=\S)")
 # Stile polacco «1) legalna jednostka miary – jednostkę miary, …» (Prawo o miarach, art. 4): numero con parentesi, termine, lineetta
