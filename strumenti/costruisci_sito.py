@@ -17,6 +17,9 @@ import sys
 from comune import DATI, FONTI_FILE, SITO, TERMINI, adesso, carica_fonti, leggi_json, scrivi_json
 
 
+_NOMI_PROPRI = {"Unioncamere", "Scia", "MeV", "OIML", "SI", "CE", "UE", "WELMEC"}
+
+
 def testo_pubblicabile(fonte: dict) -> bool:
     """Si pubblica il testo salvo divieto espresso. Per le fonti non libere (OIML, JCGM, WELMEC) la
     definizione è una breve citazione a scopo di documentazione e studio, con la fonte indicata
@@ -92,6 +95,11 @@ def main() -> int:
             # definizioni (voce non più letta, nome cambiato) non si pubblica; il file resta e si riaggancia.
             continue
         s = dict(s, definizioni=definizioni)
+        tt = s.get("termine_tradotto") or {}
+        if re.match(r"^[A-ZÀ-Ý][a-zà-ÿ]", tt.get("testo") or "") and tt["testo"].split()[0] not in _NOMI_PROPRI:
+            # nome italiano tradotto: iniziale minuscola come nei vocabolari («Contatore del gas» -> «contatore del gas»);
+            # il nome originale della fonte resta com'è in termini_altre_lingue
+            s["termine_tradotto"] = dict(tt, testo=tt["testo"][0].lower() + tt["testo"][1:])
         s.pop("storico", None)
         schede.append(s)
 

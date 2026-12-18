@@ -16,7 +16,7 @@ def _df(testo, rif="voce 3.3.6.6", fonte="oiml-r061-1", lingua="en", **kw):
 def _sc(id_, en, defs, **kw):
     spieg = {"testo": "x", "etichetta": "spiegazione della redazione"}
     s = {"id": id_, "termine": None, "termini_altre_lingue": {"en": en}, "definizioni": defs,
-         "termine_tradotto": {"testo": "nome"}, "significato_semplice": spieg, "scopo": spieg, "importanza": spieg,
+         "termine_tradotto": {"testo": "nome di prova " + id_.replace("-", " ") + " finale"}, "significato_semplice": spieg, "scopo": spieg, "importanza": spieg,
          "esempi": {"voci": ["x"], "etichetta": "spiegazione della redazione"}}
     s.update(kw)
     return s
@@ -59,3 +59,12 @@ def test_traduzione_monca():
     t = "12° « Accréditation » : l'accréditation au sens de l'article 2, point 10), du règlement (CE) n° 765/2008 ;"
     rap = controlla_tutto({"schede": [_sc("m", "accréditation", [_df(t, lingua="fr", rif="art. 1", traduzione_italiana={"testo": "12°", "etichetta": "traduzione automatica, non ufficiale"})])]})
     assert "I" in _codici(rap, "m")
+
+
+def test_stesso_nome_con_maiuscole_diverse():
+    rap = controlla_tutto({"schede": [
+        _sc("contatore-del-gas", "x", [_df("meter for measuring the volume of gas that passed through it.", rif="voce 1.1")], termine="Contatore del gas"),
+        _sc("gas-meter", "gas meter", [_df("instrument designed to measure the quantity of gas that has passed.", rif="voce 1.2")], termine_tradotto={"testo": "contatore del gas"}),
+    ]})
+    assert "H" in _codici(rap, "gas-meter") and "H" in _codici(rap, "contatore-del-gas")
+    assert "B" in _codici(rap, "contatore-del-gas")

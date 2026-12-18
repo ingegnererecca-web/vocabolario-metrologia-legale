@@ -35,6 +35,14 @@ from pathlib import Path
 
 RADICE = Path(__file__).resolve().parent.parent
 VOCABOLARIO = RADICE / "sito" / "vocabolario.json"
+NOMI_PROPRI = {"Unioncamere", "Scia", "MeV", "OIML", "SI", "CE", "UE", "WELMEC"}
+
+
+def _leggi(percorso: Path) -> dict:
+    try:
+        return json.loads(percorso.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
 RAPPORTO = RADICE / "dati" / "rapporto_qualita.json"
 
 GRAVI = {"A", "C", "G", "H"}
@@ -170,6 +178,9 @@ def controlla_scheda(sc: dict) -> list[dict]:
         if nome != nome.strip() or "  " in nome:
             d("B", f"nome {lingua} «{nome}» con spazi di troppo")
     tt = (sc.get("termine_tradotto") or {}).get("testo")
+    nome_it = sc.get("termine") or tt
+    if nome_it and re.match(r"^[A-ZÀ-Ý][a-zà-ÿ]", nome_it) and nome_it.split()[0] not in NOMI_PROPRI:
+        d("B", f"nome italiano «{nome_it}» con l'iniziale maiuscola (nei vocabolari i termini comuni si scrivono minuscoli)")
     if tt and not re.search(r",\s*\S{1,4}$|\(\w{1,3}\)$", tt) and _ultima_parola(tt) in FINALI_TRONCHI["it"] and len(tt.split()) > 1:
         d("B", f"nome italiano tradotto «{tt}» finisce con «{_ultima_parola(tt)}»")
 
@@ -288,8 +299,20 @@ def controlla_tutto(voc: dict) -> dict:
             chiave = (df.get("fonte_id"), _norm(_corpo_def(df, "")))
             if len(chiave[1]) >= 20:
                 visti[chiave].append(sc["id"])
+    # H: stesso nome italiano (senza badare alle maiuscole) su due schede, salvo omonimi registrati
+    omonimi = {g["nome"] for g in _leggi(RADICE / "dati" / "qualita_omonimi.json").get("gruppi", []) if not g.get("ids")}
+    fuori = {i for g in _leggi(RADICE / "dati" / "qualita_omonimi.json").get("gruppi", []) for i in g.get("ids", [])}
+    per_nome = collections.defaultdict(list)
+    for sc in schede:
+        n = (sc.get("termine") or (sc.get("termine_tradotto") or {}).get("testo") or "").strip().lower()
+        if n and n not in omonimi and sc["id"] not in fuori:
+            per_nome[n].append(sc["id"])
     for sc in schede:
         dif = controlla_scheda(sc)
+        n = (sc.get("termine") or (sc.get("termine_tradotto") or {}).get("testo") or "").strip().lower()
+        altri_nome = [x for x in per_nome.get(n, []) if x != sc["id"]]
+        if altri_nome:
+            dif.append({"codice": "H", "dettaglio": f"stesso nome italiano «{n}» anche nella scheda: {', '.join(sorted(altri_nome)[:5])}"})
         gia = {(x.get("fonte_id"), x.get("riferimento")) for x in dif if x["codice"] == "C"}
         dif += [x for x in voci_inglobate(sc, inizi) if (x["fonte_id"], x["riferimento"]) not in gia]
         for df in sc.get("definizioni") or []:
