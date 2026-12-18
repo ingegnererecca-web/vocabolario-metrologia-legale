@@ -8,7 +8,7 @@ from qualita import controlla_tutto, voci_successive, numero_della_voce
 
 def _df(testo, rif="voce 3.3.6.6", fonte="oiml-r061-1", lingua="en", **kw):
     d = {"fonte_id": fonte, "riferimento": rif, "lingua": lingua, "testo_verbatim": testo, "stato": "verificato",
-         "traduzione_italiana": {"testo": "x", "etichetta": "traduzione della redazione, non ufficiale"}}
+         "traduzione_italiana": {"testo": "traduzione italiana finta abbastanza lunga da sembrare completa per il controllo delle traduzioni monche, con molte parole quante quelle delle definizioni di prova", "etichetta": "traduzione della redazione, non ufficiale"}}
     d.update(kw)
     return d
 
@@ -53,3 +53,9 @@ def test_difetti_riconosciuti():
 def test_congiunzioni_dopo_trattino_non_sono_difetti():
     rap = controlla_tutto({"schede": [_sc("a", "pre and post", [_df("tests before pre- and post-installation of the meter.", rif="voce 1.1")])]})
     assert "a" not in rap["schede"]
+
+
+def test_traduzione_monca():
+    t = "12° « Accréditation » : l'accréditation au sens de l'article 2, point 10), du règlement (CE) n° 765/2008 ;"
+    rap = controlla_tutto({"schede": [_sc("m", "accréditation", [_df(t, lingua="fr", rif="art. 1", traduzione_italiana={"testo": "12°", "etichetta": "traduzione automatica, non ufficiale"})])]})
+    assert "I" in _codici(rap, "m")

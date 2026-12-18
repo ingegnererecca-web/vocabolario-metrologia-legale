@@ -218,6 +218,9 @@ def controlla_scheda(sc: dict) -> list[dict]:
             tr = df.get("traduzione_italiana")
             if not tr or not (tr.get("testo") or "").strip():
                 d("I", f"definizione in {lingua} senza traduzione italiana", df)
+            elif len(testo) > 60 and len(re.findall(r"[^\W\d_]", tr["testo"])) < 0.3 * len(re.findall(r"[^\W\d_]", testo)):
+                # traduzione monca: per esempio solo il numero «12°» della voce di un decreto francese
+                d("I", f"traduzione italiana incompleta: «{tr['testo'][:40]}»", df)
             elif not re.search(r"non ufficiale", tr.get("etichetta") or "", re.I):
                 d("N", "traduzione senza etichetta «non ufficiale»", df)
         # M
