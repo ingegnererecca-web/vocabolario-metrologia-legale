@@ -897,6 +897,8 @@ def _frammento_di_frase(termine: str) -> bool:
         return True
     if termine.count("(") != termine.count(")") or termine.count("[") != termine.count("]"):
         return True
+    # un simbolo tra parentesi spaziate "( X )" (NIST: "systematic (average) error ( X )") è un simbolo, non un frammento
+    termine = re.sub(r"\(\s+(\S{1,3})\s+\)", r"(\1)", termine)
     # "(measurable) quantity" (GUM: parole facoltative tra parentesi) va bene; "(a) by" o "[6]) x" no
     if re.search(r"\s[\)\]]", termine) or re.match(r"^\[", termine) or re.match(r"^\([^)]*\)\s*$", termine) or re.match(r"^\([a-z]{1,3}\)", termine):
         return True
@@ -930,8 +932,10 @@ def definizione_chiara(voce: dict) -> bool:
     # un rimando ("See 'excess and deficiency'", "has the same meaning as in the Fuel Tax Act") non definisce nulla
     if _RIMANDO.match(corpo.strip(" .–-:")) and len(lettere) < 90:
         return False
-    # un blocco di formule o tabelle ha poche lettere rispetto a simboli e cifre
-    if len(lettere) < 0.5 * len(corpo.replace(" ", "")):
+    # un blocco di formule o tabelle ha poche lettere rispetto a simboli e cifre;
+    # i rimandi in coda "[3.30, 3.31, 3.34]" e "(Added 2007)" dei glossari NIST non contano
+    senza_rimandi = re.sub(r"\[[^\]]*\]|\((?:Added|Amended)[^)]*\)", "", corpo)
+    if len(lettere) < 0.5 * len(senza_rimandi.replace(" ", "")):
         return False
     return True
 
