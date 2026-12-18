@@ -137,6 +137,8 @@ class Traduttore:
 def _pulisci_per_traduzione(testo: str) -> str:
     """Toglie il numero di voce iniziale ("2.05 ", "T.1.1 ") e gli a capo; il verbatim nella scheda non cambia."""
     testo = re.sub(r"^\s*(?:T|[A-Z]?\d{1,2})(?:\.\d{1,3})*\.?\s+", "", testo)
+    # numeri "alla francese" ("12° ", "1er ", "1re ") e lettere "a) ": Argos altrimenti traduce solo il numero
+    testo = re.sub(r"^\s*\d{1,2}\s?(?:°|º|er|re|bis|ter)\s+|^\s*[a-z]\)\s+", "", testo)
     return re.sub(r"\s+", " ", testo).strip()
 
 
