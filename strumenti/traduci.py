@@ -36,6 +36,7 @@ MOTORE = "Argos Translate (programma, senza revisione umana)"
 AUTORE_RIVISTA = "redazione (traduzione rivista sul testo originale)"
 GLOSSARIO = DATI / "glossario_traduzioni.json"   # parole di metrologia che il programma sbaglia sempre
 DUBBI = DATI / "dubbi_traduzione.json"   # parole con senso diverso o dubbio (es. calibration/adjustment): segnalate, non corrette
+PROPOSTE = DATI / "rete" / "proposte.json"   # proposte della rete neurale (tradotte anche loro)
 MOTORE_GLOSSARIO = "Argos Translate (programma) con correzione automatica delle parole di metrologia"
 _LINGUE_BASE = ("en", "fr", "de", "es", "pt", "nl", "sv", "da", "fi", "pl", "cs", "sk", "hr", "sl", "hu", "ro", "bg",
                 "el", "lt", "lv", "et", "tr", "ru", "uk", "ja", "zh", "ko", "ar", "ms", "id")
@@ -258,7 +259,7 @@ def _diversa(voce: dict | None, testo_rivisto: str) -> bool:
 
 
 def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = None, memoria_file=MEMORIA,
-                  revisionate_file=REVISIONATE, glossario_file=GLOSSARIO, dubbi_file=None) -> dict:
+                  revisionate_file=REVISIONATE, glossario_file=GLOSSARIO, dubbi_file=None, proposte_file=None) -> dict:
     memoria = leggi_json(memoria_file, {})
     riviste = leggi_json(revisionate_file, {})
     regole = carica_glossario(glossario_file)
@@ -382,6 +383,36 @@ def traduci_tutto(traduttore, solo_termini: bool = False, massimo: int | None = 
         if cambiata:
             conta["schede_toccate"] += 1
             scrivi_json(percorso, s)
+    # Proposte della rete neurale (vista "Considerazioni della RETE NEURALE"): anche lì termine e testo
+    # stranieri si mostrano in italiano, con l'originale a un clic (Maurizio 18/12/2026).
+    if proposte_file is None and Path(memoria_file) == MEMORIA:
+        proposte_file = PROPOSTE
+    if proposte_file is not None and not solo_termini and Path(proposte_file).exists():
+        pr = leggi_json(proposte_file, {})
+        toccate = 0
+        for p in pr.get("proposte", []):
+            lingua = p.get("lingua") or fonti.get(p.get("fonte_id"), {}).get("lingua_originale")
+            if lingua not in LINGUE:
+                continue
+            for campo, uscita in (("termine", "termine_tradotto"), ("testo", "traduzione_italiana")):
+                orig = p.get(campo) or ""
+                if not orig or (p.get(uscita) or {}).get("testo"):
+                    continue
+                pulito = _pulisci_per_traduzione(orig) if campo == "testo" else orig
+                rv = rivista(pulito, lingua)
+                if rv:
+                    p[uscita] = {"testo": rv, "etichetta": ETICHETTA_RIVISTA, "autore": AUTORE_RIVISTA, "data": oggi()}
+                else:
+                    it = tradotto(pulito, lingua)
+                    if not it:
+                        continue
+                    gl = applica_glossario(it, pulito, regole)
+                    p[uscita] = {"testo": gl, "etichetta": ETICHETTA, "autore": MOTORE if gl == it else MOTORE_GLOSSARIO, "data": oggi()}
+                p["lingua"] = lingua
+                toccate += 1
+        if toccate:
+            scrivi_json(proposte_file, pr)
+        conta["proposte"] = toccate
     scrivi_json(memoria_file, memoria)
     if dubbi_file is None:   # nelle prove (memoria in una cartella temporanea) non si tocca il file vero
         dubbi_file = DUBBI if Path(memoria_file) == MEMORIA else Path(memoria_file).with_name("dubbi_traduzione.json")
@@ -409,6 +440,7 @@ def main() -> int:
     print(f"Dubbi segnalati: {conta.get('dubbi', 0)}; termini del vocabolario non usati nella traduzione: {conta.get('termini_non_usati', 0)}")
     print(f"Traduzioni: termini {conta['termini']}, definizioni {conta['definizioni']} "
           f"(nuove {conta['nuove']}, dalla memoria {conta['dalla_memoria']}, riviste a mano {conta['riviste']}); schede toccate {conta['schede_toccate']}")
+    print(f"Proposte della rete tradotte: {conta.get('proposte', 0)}")
     return 0
 
 

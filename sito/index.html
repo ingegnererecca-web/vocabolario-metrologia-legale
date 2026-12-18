@@ -475,7 +475,7 @@
            (t.testo ? '<div class="verbatim">' + evidenzia(t.testo, q) + '</div>' : '<span class="vuoto">Traduzione in italiano non ancora disponibile: arriva con il prossimo giro automatico.</span>') + '</div>';
       if (d.testo_verbatim) {
         var ko = "orig-" + Math.random().toString(36).slice(2, 9);
-        h += '<button class="estr" type="button" data-apre="' + ko + '" data-chiuso="📜 Mostra il testo originale (parola per parola, in ' + esc(NOMI_LINGUA[d.lingua] || d.lingua || "lingua originale") + ')" data-aperto="Nascondi il testo originale">📜 Mostra il testo originale (parola per parola, in ' + esc(NOMI_LINGUA[d.lingua] || d.lingua || "lingua originale") + ')</button>';
+        h += pulsanteLinguaOriginale(ko, d.lingua);
         h += '<div class="estratto" id="' + ko + '"><div class="intest">Testo originale copiato dalla fonte, senza modifiche: è questo il testo che fa fede, non la traduzione.</div><div class="verbatim">' + evidenzia(d.testo_verbatim, q) + '</div></div>';
       } else {
         h += '<div class="vuoto">' + esc(d.testo_nascosto_motivo || "Testo originale non disponibile.") + '</div>';
@@ -545,6 +545,20 @@
     return h + '</div>';
   }
 
+  /* Regola di Maurizio (18/12/2026): ogni testo in lingua straniera si mostra in italiano (traduzione non ufficiale)
+     e un tasto con la scritta "lingua originale" apre il testo originale parola per parola. */
+  function pulsanteLinguaOriginale(id, lingua) {
+    var nome = NOMI_LINGUA[lingua] || lingua || "";
+    var chiuso = "🌐 lingua originale" + (nome ? " (" + nome + ")" : "");
+    return '<button class="estr" type="button" data-apre="' + id + '" data-chiuso="' + esc(chiuso) + '" data-aperto="Nascondi la lingua originale">' + esc(chiuso) + '</button>';
+  }
+  function attivaPulsantiEstratto() {
+    Array.prototype.forEach.call(document.querySelectorAll("button.estr"), function (b) {
+      b.onclick = function () { var pan = $(b.getAttribute("data-apre")); pan.classList.toggle("aperto");
+        b.textContent = pan.classList.contains("aperto") ? (b.getAttribute("data-aperto") || "Nascondi l'estratto della fonte") : (b.getAttribute("data-chiuso") || "📄 Mostra l'estratto della fonte originale"); };
+    });
+  }
+
   function mostraRete() {
     var R = V.rete || {};
     var P = (V.proposte || {}).proposte || [];
@@ -555,16 +569,30 @@
          (R.addestrata_il ? '<br><small>Ultima lezione: ' + esc(R.addestrata_il.slice(0, 16).replace("T", " ")) + ' · esempi: ' + esc(R.esempi_lezione) +
           ' · correzioni di persone: ' + esc(R.correzioni_persone) + (R.accuratezza_prova != null ? ' · risposte giuste sulla prova: ' + Math.round(R.accuratezza_prova * 100) + '%' : '') + '</small>' : '<br><small>La rete non è ancora stata addestrata.</small>') + '</div>';
     if (!P.length) h += '<p class="vuoto">Nessuna proposta al momento.</p>';
-    h += '<div class="rete">' + P.map(function (p) {
+    h += '<div class="rete">' + P.map(function (p, i) {
       var f = V.fonti[p.fonte_id] || {};
-      return '<div class="prop"><span class="etichetta neutro">🧠 ' + Math.round(p.fiducia * 100) + '%</span><b>' + esc(p.termine) + '</b>' +
-        '<div class="verbatim">' + esc(p.testo) + '</div>' +
+      var lingua = p.lingua || f.lingua_originale || "it";
+      var tt = p.termine_tradotto || {}, ti = p.traduzione_italiana || {};
+      var corpo;
+      if (lingua === "it") {
+        corpo = '<b>' + esc(p.termine) + '</b><div class="verbatim">' + esc(p.testo) + '</div>';
+      } else {
+        var ko = "prop-orig-" + i;
+        corpo = '<b>' + esc(tt.testo || p.termine) + '</b>' +
+          '<div><span class="etichetta no">traduzione italiana non ufficiale</span>' +
+          (ti.testo ? '<div class="verbatim">' + esc(ti.testo) + '</div>' : '<span class="vuoto">Traduzione in italiano non ancora disponibile: arriva con il prossimo giro automatico.</span>') + '</div>' +
+          pulsanteLinguaOriginale(ko, lingua) +
+          '<div class="estratto" id="' + ko + '"><div class="intest">Testo originale copiato dal documento, senza modifiche: è questo il testo che fa fede, non la traduzione.</div>' +
+          '<b>' + esc(p.termine) + '</b><div class="verbatim">' + esc(p.testo) + '</div></div>';
+      }
+      return '<div class="prop"><span class="etichetta neutro">🧠 ' + Math.round(p.fiducia * 100) + '%</span>' + corpo +
         '<div class="fonte">' + linkFonte(p.fonte_id, "voce " + p.numero, p) + '</div>' + riquadro(p.fonte_id, "voce " + p.numero, p) +
         '<div class="giudizio"><span>È una definizione?</span>' +
         correzione("giusta", null, p.fonte_id, "voce " + p.numero, p.termine, p.testo, f.titolo) +
         correzione("sbagliata", null, p.fonte_id, "voce " + p.numero, p.termine, p.testo, f.titolo) + '</div></div>';
     }).join("") + '</div>';
     $("scheda").innerHTML = h;
+    attivaPulsantiEstratto();
     window.scrollTo(0, 0);
   }
 
@@ -670,7 +698,7 @@
     if (defs.length) {
       des += voce("uff", "Fonte originale", linkFonte(defs[0].fonte_id, defs[0].riferimento, defs[0]) + (defs.length > 1 ? ' e altre ' + (defs.length - 1) + ' ' + segniFonti(defs.slice(1).map(function (d) { return d.fonte_id; })) : '') +
         riquadro(defs[0].fonte_id, defs[0].riferimento, defs[0]), pulsante("fonti", defs.length > 1 ? "Vedi tutte" : "Vedi la fonte"));
-      des += voce("uff", "Definizione originale", defs.length + (defs.length > 1 ? ' testi' : ' testo') + ' parola per parola (' + esc(Object.keys(lingue).join(", ")) + ')', pulsante("orig", "Leggi"));
+      des += voce("uff", "Definizione originale", defs.length + (defs.length > 1 ? ' testi' : ' testo') + ' parola per parola (' + esc(Object.keys(lingue).join(", ")) + ')', pulsante("orig", defs.some(function (d) { return !d.testo_ufficiale_italiano; }) ? "🌐 lingua originale" : "Leggi"));
     }
     des += voce("red", "Significato", P.sign ? esc(s.significato_semplice.testo) : '<span class="vuoto">ancora da scrivere</span>', pulsante("sign", "Apri"));
     des += voce("red", "Esempi", es.length ? esc(es[0]) : '<span class="vuoto">ancora da scrivere</span>', pulsante("es", "Tutti (" + es.length + ")"));
@@ -693,10 +721,7 @@
     $("scheda").innerHTML = h;
     if ($("torna")) $("torna").onclick = function (ev) { ev.preventDefault(); history.replaceState(null, "", location.pathname + location.search); $("elenco").scrollIntoView({ behavior: "smooth", block: "start" }); $("q").focus(); };
     if (window.matchMedia && window.matchMedia("(max-width: 820px)").matches) $("scheda").scrollIntoView({ behavior: "smooth", block: "start" });
-    Array.prototype.forEach.call(document.querySelectorAll("button.estr"), function (b) {
-      b.onclick = function () { var pan = $(b.getAttribute("data-apre")); pan.classList.toggle("aperto");
-        b.textContent = pan.classList.contains("aperto") ? (b.getAttribute("data-aperto") || "Nascondi l'estratto della fonte") : (b.getAttribute("data-chiuso") || "📄 Mostra l'estratto della fonte originale"); };
-    });
+    attivaPulsantiEstratto();
     disegnaGraffa();
     Array.prototype.forEach.call(document.querySelectorAll("#scheda [data-pannello]"), function (b) { b.onclick = function () { apriPannello(b.getAttribute("data-pannello")); }; });
     $("copia").onclick = function () { if (navigator.clipboard) navigator.clipboard.writeText(location.href); this.textContent = "Copiato"; };

@@ -90,3 +90,22 @@ def test_dubbi_segnalati():
     assert dubbio_taratura("calibration parameters (e.g. span adjustment)", "parametri di taratura")
     assert dubbio_taratura("gauging of the tank", "calibrazione del serbatoio")
     assert not dubbio_taratura("calibration of the instrument", "taratura dello strumento")
+
+
+def test_proposte_della_rete_tradotte_con_originale_intatto(tmp_path, monkeypatch):
+    # regola di Maurizio 18/12/2026: anche le proposte della rete si mostrano in italiano, originale a un clic
+    termini = tmp_path / "termini"
+    termini.mkdir()
+    monkeypatch.setattr(traduci, "TERMINI", termini)
+    monkeypatch.setattr(traduci, "carica_fonti", lambda: {"es-x": {"lingua_originale": "es"}, "it-x": {"lingua_originale": "it"}})
+    prop = tmp_path / "proposte.json"
+    traduci.scrivi_json(prop, {"proposte": [
+        {"fonte_id": "es-x", "numero": "e)", "termine": "Certificado de verificación", "testo": "documento emitido por un organismo", "fiducia": 1.0},
+        {"fonte_id": "it-x", "numero": "a)", "termine": "strumento", "testo": "dispositivo", "fiducia": 1.0}]})
+    c = traduci.traduci_tutto(Finto(), memoria_file=tmp_path / "mem.json", revisionate_file=tmp_path / "riv.json", proposte_file=prop)
+    p = traduci.leggi_json(prop)["proposte"]
+    assert c["proposte"] == 2
+    assert p[0]["termine"] == "Certificado de verificación" and p[0]["testo"] == "documento emitido por un organismo"
+    assert p[0]["termine_tradotto"]["testo"] and "non ufficiale" in p[0]["termine_tradotto"]["etichetta"]
+    assert p[0]["traduzione_italiana"]["testo"] and p[0]["lingua"] == "es"
+    assert "traduzione_italiana" not in p[1]
