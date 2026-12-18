@@ -87,6 +87,10 @@ def main() -> int:
             definizioni.append(d)
         definizioni.sort(key=lambda d: ordine.get(fonti.get(d.get("fonte_id"), {}).get("categoria"), 99))
         definizioni = raggruppa_identiche(definizioni)
+        if not definizioni:
+            # Regola 1: entra solo un termine con una definizione di una fonte. Una scheda rimasta senza
+            # definizioni (voce non più letta, nome cambiato) non si pubblica; il file resta e si riaggancia.
+            continue
         s = dict(s, definizioni=definizioni)
         s.pop("storico", None)
         schede.append(s)
