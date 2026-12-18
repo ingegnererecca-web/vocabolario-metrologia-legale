@@ -311,7 +311,8 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
     testo = testo.split("[[COLONNA DESTRA]]")[0]
     # Capitoli del documento: "T Terminology", "2 TERMINOLOGY", "3 Terms relating to quantity", "1 Scope"...
     # (senza i puntini dell'indice). Si leggono i capitoli il cui titolo parla di terminologia o definizioni.
-    capitoli = [m for m in re.finditer(r"(?m)^\s*(T|\d{1,2})\s*\.?[ \t]+([A-Z][^\n]{2,80}?)\s*$", testo)
+    # anche "2.a Abbreviations and symbols" (OIML G 19) è un capitolo
+    capitoli = [m for m in re.finditer(r"(?m)^\s*(T|\d{1,2}(?:\.[a-z])?)\s*\.?[ \t]+([A-Z][^\n]{2,80}?)\s*$", testo)
                 if not re.search(r"\.{4,}", m.group(0)) and _sembra_titolo_di_capitolo(m.group(2))]
 
     def fine_sezione(da: int, fine_capitolo: int) -> int:
@@ -475,7 +476,7 @@ _FINE_GERUNDIO = re.compile(r"\s(?:measuring|weighing)$", re.I)
 
 
 _REQUISITO = re.compile(r"\b(shall|must|should)\b|\b(deve|devono|dovrà|dovranno)\b", re.I)
-_FINE_TERMINOLOGIA = re.compile(r"(?m)^\s*(?:Annex|Appendix|Bibliography|Allegato|Annexe|Anhang)\b")
+_FINE_TERMINOLOGIA = re.compile(r"(?m)^\s*(?:Annex|Appendix|Bibliography|Allegato|Annexe|Anhang|\d{1,2}\.[a-z] Abbreviations)\b")
 # Paragrafo descrittivo o facoltativo ("An instrument may be equipped with…", "If a respective OIML Certificate exists…"):
 # comincia con un articolo o una congiunzione e contiene un verbo di prescrizione o facoltà nelle prime parole
 _PRESCRIZIONE_DEBOLE = re.compile(
@@ -638,7 +639,10 @@ _TERMINE_PREPOSIZIONE = re.compile(r"^(?:per|con|senza|nel|nella|nei|nelle|dal|d
 # L'ultima voce di un blocco non ha una voce dopo che la delimiti: si chiude al primo titolo
 # (riga breve senza punteggiatura finale, o "Marginal note:" delle leggi canadesi) e comunque entro un limite,
 # altrimenti si porterebbe dietro tutto il resto dell'atto (successo con il Weights and Measures Act: 47 000 caratteri).
-_RIGA_TITOLO = re.compile(r"(?m)^[ \t]*(?:Marginal note:.*|PART\s+[IVX\d]+.*|CHAPTER\s+\S+.*|Sections?\s+\d.*|R\.S\.,.*|\d{4}, c\. \d+.*|[A-Z][A-Za-z0-9 ,'’()/-]{2,60})[ \t]*$")
+_RIGA_TITOLO = re.compile(r"(?m)^[ \t]*(?:Marginal note:.*|PART\s+[IVX\d]+.*|CHAPTER\s+\S+.*|Sections?\s+\d.*|R\.S\.,.*|\d{4}, c\. \d+.*|(?:\d{1,2}(?:\.[a-z0-9]{1,3})*\s+)?[A-Z][A-Za-z0-9 ,'’()/-]{2,60})[ \t]*$")
+# L'ultima voce di un blocco finisce anche a un cambio di pagina, se prima del cambio c'è un punto o un punto e virgola
+# (legge sudafricana: le pagine inglesi si alternano a quelle in tshivenda)
+_FINE_A_PAGINA = re.compile(r"[;.][ \t]*(?:\d{1,2}[ \t]*)?\n(?=\[\[PAGINA \d+\]\])")
 _LIMITE_ULTIMA_VOCE = 3000
 
 
@@ -647,6 +651,9 @@ def _fine_ultima_voce(blocco: str, dopo: int) -> int:
     while m and (m.start() == dopo or not blocco[m.start() - 1:m.start()] in ("\n", "")):
         m = _RIGA_TITOLO.search(blocco, m.end())
     fine = m.start() if m else len(blocco)
+    pg = _FINE_A_PAGINA.search(blocco, dopo, fine)
+    if pg:
+        fine = pg.start() + 1
     if fine - dopo > _LIMITE_ULTIMA_VOCE:
         taglio = blocco.rfind(". ", dopo, dopo + _LIMITE_ULTIMA_VOCE)
         fine = taglio + 1 if taglio > dopo else dopo + _LIMITE_ULTIMA_VOCE

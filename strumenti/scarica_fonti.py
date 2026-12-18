@@ -53,7 +53,7 @@ _RIGHE_DI_SERVIZIO_COMUNI = [
 ]
 
 
-_CAMPI_LETTURA = ("colonne", "colonna_unica", "senza_tabelle", "lingue_colonne", "tolleranza_spazi", "scarta_testo_ruotato", "legature", "righe_di_servizio", "formato", "ricuci_sillabe")
+_CAMPI_LETTURA = ("colonne", "colonna_unica", "senza_tabelle", "lingue_colonne", "tolleranza_spazi", "scarta_testo_ruotato", "legature", "righe_di_servizio", "formato", "ricuci_sillabe", "scarta_pagine")
 
 
 _VERSIONE_LETTURA = 5  # 4: colonne riconosciute da sole in ogni PDF; 2: scarto dei caratteri inclinati (filigrana diagonale della Gazzetta 2007); 3: sillabe ricucite in tutti i PDF
@@ -243,6 +243,11 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + testo_pagina)
             else:
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + (pagina.extract_text() or ""))
+    if fonte.get("scarta_pagine"):
+        # pagine da scartare per intero (legge sudafricana: le pagine in tshivenda si alternano a quelle inglesi);
+        # il segno [[PAGINA n]] resta, così la numerazione non cambia
+        sp = re.compile(fonte["scarta_pagine"])
+        sinistra = [p if not sp.search(p) else p.split("\n", 2)[0] + "\n" + p.split("\n", 2)[1] + "\n" for p in sinistra]
     if colonne == 2 and fonte.get("lingue_colonne"):
         # bilingue: tutta la colonna sinistra (prima lingua), poi tutta la destra
         testo = "".join(sinistra) + "\n[[COLONNA DESTRA]]\n" + "".join(destra)
