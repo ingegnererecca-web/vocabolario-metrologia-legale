@@ -842,7 +842,91 @@ def unita_oiml_definizioni(testo: str, fonte: dict) -> list[dict]:
     return risultati
 
 
+# Testi integrati e delibere ARERA (Autorità di Regolazione per Energia Reti e Ambiente), richiesta di Maurizio del 19/12/2026.
+# Nell'articolo "Definizioni" le voci sono scritte in tre modi:
+#   «a) apparecchiatura di misura: l'insieme …»            (TIME, lettera e due punti)
+#   «a) “accettazione del preventivo” è l'accettazione …»  (TIQC, lettera, virgolette e "è")
+#   «• dato di misura è l'esito dell'attività di validazione;»  (TIVG, RQDG, 631/2013: pallino e "è")
+# Il termine finisce ai due punti o alla parola "è"/"sono"; tra virgolette può seguire la sigla: «“alta pressione” (AP) è …».
+_LETTERA_IT = r"[a-z]{1,2}(?:\s*-\s*(?:bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies))?"
+_VOCE_ARERA = re.compile(
+    r"(?m)^[ \t]*(?:[•●▪]|(" + _LETTERA_IT + r")\s*\))[ \t]*"
+    # tra virgolette il termine è sempre una voce, qualunque cosa segua: «“gruppo di misura”, o misuratore, è …»,
+    # «“data di messa a disposizione” è:», «“codice di rintracciabilità” codice comunicato …»
+    r"(?:[\"“«]([^\"”»\n•]{2,120}?(?:\n[^\"”»\n•]{1,80}?)?)[\"”»]"
+    # senza virgolette il termine finisce ai due punti o a "è"/"sono" (anche alla riga dopo, se il termine va a capo)
+    r"|([^\n:•“”\"«»]{2,120}?(?:\n[ \t]*[^\n:•“”\"«»]{1,60}?)?)[ \t]*(?=:|[ \t]+(?:è|sono)[ \t\n:]))"
+)
+# Dopo l'ultima voce l'elenco finisce al comma seguente («1.3 Ai fini …»), a un titolo o a una sezione
+_FINE_ELENCO_ARERA = re.compile(r"(?m)^[ \t]*(?:\d{1,3}\.\d{1,3}(?:\.\d+)?[ \t]+\S|TITOLO\b|Titolo\b|SEZIONE\b|PARTE\b|Parte\b|CAPO\b)")
+# Le voci che danno solo il nome breve di un altro atto («legge n. 481/95 è la legge 14 novembre 1995, n. 481»,
+# «TIT è il Testo integrato …», «RTDG è la Parte II del TUDG …») sono rimandi, non termini: non entrano nel vocabolario
+_ATTO_CITATO = re.compile(r"^(?:legge|decreto|d\.\s?lgs|d\.\s?p\.\s?r|deliberazione|delibera|direttiva|regolamento)\b.*\d", re.I)
+_RIMANDO_AD_ATTO = re.compile(
+    r"^[:\s]*(?:è\s+)?(?:il|la|l[’'])\s*(?:legge|decreto|deliberazione|direttiva|regolamento|allegato|testo\s+(?:integrato|unico)"
+    r"|parte\s+[IVX]+\s+del|codice\s+di\s+(?:trasmissione|condotta))\b", re.I)
+_COMMA_ARERA = re.compile(r"(?m)^[ \t]*(\d{1,3}\.\d{1,3})[ \t]+\S")
+
+
+_TITOLO_SOLO_DEFINIZIONI = re.compile(r"(?m)^[ \t]*Definizioni[ \t]*$")
+
+
+def _sezioni_definizioni_arera(testo: str):
+    """Gli articoli "Definizioni" con il loro numero e, in più, quelli il cui PDF non riporta "Articolo N"
+    (TIME 2024-2027: la riga del titolo è solo «Definizioni»). In questo caso il numero dell'articolo è quello
+    del primo comma («1.1 Ai fini …») e l'articolo finisce al primo comma di un altro articolo («2.1 …») o a un titolo."""
+    yield from _sezioni_definizioni(testo)
+    for m in _TITOLO_SOLO_DEFINIZIONI.finditer(testo):
+        primo = re.compile(r"(?m)^[ \t]*(\d{1,3})\.\d{1,3}[ \t]+\S").search(testo, m.end(), m.end() + 600)
+        if not primo:
+            continue  # riga dell'indice o titolo senza commi: non è l'articolo
+        n = primo.group(1)
+        fine = re.compile(r"(?m)^[ \t]*(?:(?!" + n + r"\.)\d{1,3}\.1[ \t]+\S|TITOLO\b|Titolo\b|SEZIONE\b|Articolo\b)").search(testo, primo.end())
+        yield f"Articolo {n}", m.end(), (fine.start() if fine else len(testo))
+
+
+def arera_definizioni(testo: str, fonte: dict) -> list[dict]:
+    """Delibere e testi integrati ARERA: voci a lettera o a pallino dentro gli articoli "Definizioni"."""
+    risultati = []
+    for articolo, inizio, fine in _sezioni_definizioni_arera(testo):
+        blocco = testo[inizio:fine]
+        voci = list(_VOCE_ARERA.finditer(blocco))
+        for j, v in enumerate(voci):
+            fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(blocco)
+            m_fine = _FINE_ELENCO_ARERA.search(blocco, v.end(), fine_voce)
+            if m_fine:
+                fine_voce = m_fine.start()
+            termine = _pulisci(v.group(2) or v.group(3) or "").strip(" ,;.")
+            if not termine or (not v.group(2) and len(termine.split()) > 14) or _NON_E_UN_TERMINE.search(termine) or _TERMINE_PREPOSIZIONE.match(termine):
+                continue
+            resto = blocco[v.end():fine_voce]
+            if _ATTO_CITATO.match(termine) or _RIMANDO_AD_ATTO.match(re.sub(r"^[\"”»\s]*", "", resto)):
+                continue
+            commi = list(_COMMA_ARERA.finditer(blocco, 0, v.start()))
+            comma = f", comma {commi[-1].group(1)}" if commi else ""
+            lettera = re.sub(r"\s+", "", v.group(1)) if v.group(1) else None
+            riferimento = f"{articolo}{comma}, " + (f"lettera {lettera})" if lettera else f"voce \"{termine}\"")
+            risultati.append({
+                "numero": lettera,
+                "termine": termine,
+                "testo_verbatim": _pulisci(blocco[v.start():fine_voce]),
+                "riferimento": riferimento,
+                "pagina": _pagina_di(testo, inizio + v.start()),
+                "estratto_fonte": _estratto(testo, inizio + v.start(), inizio + fine_voce),
+                # «condizione standard di temperatura è la temperatura di 15°C;»: breve ma chiara (vedi definizione_chiara)
+                **({"breve_ammessa": True} if _definizione_breve_chiara(resto) else {}),
+            })
+    # stesso termine in due articoli "Definizioni" dello stesso testo: si tiene la voce più lunga
+    per_termine: dict = {}
+    for r in risultati:
+        k = r["termine"].lower()
+        if k not in per_termine or len(r["testo_verbatim"]) > len(per_termine[k]["testo_verbatim"]):
+            per_termine[k] = r
+    return list(per_termine.values())
+
+
 ESTRATTORI = {
+    "arera_definizioni": arera_definizioni,
     "unita_oiml_definizioni": unita_oiml_definizioni,
     "unita_ue_definizioni": unita_ue_definizioni,
     "definizioni_generiche": definizioni_generiche,
@@ -884,7 +968,7 @@ _PAROLE_VUOTE = {"and", "or", "by", "of", "the", "a", "an", "in", "on", "to", "f
 
 def _termine_tronco(termine: str) -> bool:
     """Termine che finisce con una parola di legamento ("any liquid commodity by"): è un pezzo di frase."""
-    parole = re.findall(r"[^\W\d_]+", termine.lower())
+    parole = re.findall(r"[^\W\d_]+", re.sub(r"\b[^\W\d_]{1,3}\d+\w*", "codice", termine.lower()))
     return bool(parole) and parole[-1] in ("and", "or", "by", "of", "the", "a", "an", "to", "for", "with", "under", "in")
 
 
@@ -893,7 +977,9 @@ def _frammento_di_frase(termine: str) -> bool:
     "in [6])", "instrument ) by", oppure una parola di una lingua non letta (venda nella legge sudafricana:
     "khwathisedzoineyatevhela", con il segno "˙")."""
     t = termine.strip().lower()
-    parole = re.findall(r"[^\W\d_]+(?:-[^\W\d_]+)*", t)
+    # un codice in coda al termine ("dispersione di classe A1", "misuratore G4") non è una parola di legamento:
+    # senza questa riga la "a" di "A1" faceva scartare la voce come pezzo di frase
+    parole = re.findall(r"[^\W\d_]+(?:-[^\W\d_]+)*", re.sub(r"\b[^\W\d_]{1,3}\d+\w*", "codice", t))
     if not parole or all(p in _PAROLE_VUOTE for p in parole):
         return True
     if parole[0] in ("and", "or", "by", "also", "thing") or parole[-1] in ("and", "or", "by", "of", "the", "also", "a", "an", "to", "for", "with", "under"):
