@@ -8,7 +8,46 @@
   "ambiti": [
     "Caratteristiche degli strumenti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 4.20",
+      "pagina": 62,
+      "estratto_fonte": {
+        "prima": "iming the absence of a component in a material is β, given a probability α of falsely claiming its presence NOTE 1 IUPAC recommends default values for α and β equal to 0.05. NOTE 2 The abbreviation LOD is sometimes used. NOTE 3 The term “sensitivity” is discouraged for ‘detection limit’. 4.19 (5.14) stability of a measuring instrument stability property of a measuring instrument, whereby its metrological properties remain constant in time NOTE Stability may be quantified in several ways. EXAMPLE 1 In terms of the duration of a time interval over which a metrological property changes by a stated amount. EXAMPLE 2 In terms of the change of a property over a stated time interval.",
+        "definizione": "4.20 (5.25) instrumental bias average of replicate indications minus a reference quantity value",
+        "dopo": "4.21 (5.16) instrumental drift continuous or incremental change over time in indication, due to changes in metrological properties of a measuring instrument NOTE Instrumental drift is related neither to a change in a quantity being measured nor to a change of any recognized influence quantity. 4.22 variation due to an influence quantity difference in indication for a given measured quantity value, or in quantity values supplied by a material measure, when an influence quantity assumes successively two different quantity values 4.23 (5.17) step response time duration between the instant when an input quantity value of a measuring instrument or measuring system is subjected to an abrupt change",
+        "posizione_caratteri": [
+          97497,
+          97593
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "4.20 (5.25) instrumental bias average of replicate indications minus a reference quantity value",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "(5.25) errore sistematico strumentale media di indicazioni ripetute meno un valore di riferimento della grandezza",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la media degli errori di indicazione su misure ripetute meno un valore di riferimento.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 4.20)"
     }
   ],
   "esempi": {

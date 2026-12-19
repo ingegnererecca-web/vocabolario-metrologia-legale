@@ -8,7 +8,84 @@
   "ambiti": [
     "Strumenti di misura"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r085-1-2",
+      "riferimento": "voce 3.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "d an indicating device. 3.2 Electronic automatic level gauge Automatic level gauge using electronic means and/or equipped with electronic devices. 3.3 Ancillary device Device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results. Examples: (cid:131) repeating indicating device; (cid:131) printing device; (cid:131) memory device; (cid:131) conversion device. Note: For the purpose of this Recommendation ancillary equipment, in so far as it is subject to metrological control, is considered to be part of the ALG. 3.4 Liquid level sensor Element that senses the presence of the liquid surface and gives information on its level.",
+        "definizione": "3.5 Transducer Device that provides an output quantity, having a determined relationship to the input quantity.",
+        "dopo": "3.6 Correction sensor Sensor that measures a relevant property of the liquid and/or the medium above the liquid level for the purpose of applying a correction to the liquid level measurement. OIML R 85-1 & 2:2008 (E) 3.7 Calculator Part of the ALG that receives the output signals from the transducer and, if applicable, from ancillary devices and/or other devices, processes them and, if appropriate, stores the results in memory until they are used. In addition, the calculator may be capable of communicating both ways with other devices. 3.8 Indicating device Part of the ALG that displays or prints the measuring result. Note: For the application of this Recommendation the meaning",
+        "posizione_caratteri": [
+          10495,
+          10607
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.5 Transducer Device that provides an output quantity, having a determined relationship to the input quantity.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Trasduttore Dispositivo che fornisce una grandezza d'uscita con una relazione determinata con la grandezza d'ingresso.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r085-1-2-e08.pdf",
+        "sha256_documento": "a1581cc69278e9c43e56a3d37d101e632fa7a60160320887aafa3d7b427d9840"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r139-1",
+      "riferimento": "Terms and definitions, voce \"transducer\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "ended to measure continuously and display the total value of the quantity of gas passing the sensor at metering conditions Note: A meter includes at least a measuring device, a calculator (including adjustment or correction devices if present) and an indicating device (see Figure 1). measuring device part of the meter converting the flow, the volume or the mass of the measurand into signals representing the measured quantity required as input for the measurement calculator, comprising a sensor and a transducer. measurand quantity sensor sensor part of the measuring device, directly affected by a measurand quantity parameter producing an input signal for the transducer measurement transducer",
+        "definizione": "transducer device that provides an output quantity having a specified relation to the input quantity",
+        "dopo": "[OIML V 2-200:2012, 3.7] [OIML V 1:2013, 0.11] Note: For the purpose of this Recommendation this transducer is part of the measuring device and its output signal represents the output quantity which is based on the input from the sensor(s), being the input quantity. calculator association of metering calculator and operational calculator Note: The metering calculator and the operational calculator may be two separate elements or they may form a single unit. Only where there is a particular need to dissociate the two kinds of calculators is the association of both functions called the calculator in this Recommendation. metering calculator part of the meter that receives the outp",
+        "posizione_caratteri": [
+          4269,
+          4370
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "transducer device that provides an output quantity having a specified relation to the input quantity",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo del trasduttore che fornisce una quantità di uscita con una relazione specificata alla quantità di input",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r139-1-e18.pdf",
+        "sha256_documento": "ea4772a5d73ebcc2d5c2f57b63f5003320c7a95c701381fc897d87a1b1eea3ec"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.432,
+        "dubbio": true,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È un dispositivo che fornisce una grandezza in uscita con una relazione determinata con la grandezza in ingresso.",
     "etichetta": "spiegazione della redazione",
@@ -32,6 +109,18 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r085-1-2 (voce 3.5)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r139-1 (Terms and definitions, voce \"transducer\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -54,5 +143,32 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.449,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "determinata",
+          "grandezza",
+          "ingresso"
+        ],
+        "solo_nella_seconda": [
+          "input",
+          "quantita",
+          "specificata"
+        ],
+        "termine": "transducer",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.5",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"transducer\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

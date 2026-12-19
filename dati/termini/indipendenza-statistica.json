@@ -20,7 +20,46 @@
   "ambiti": [
     "Errori e incertezza"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008-annex-c",
+      "riferimento": "Annex C, voce \"Independence\"",
+      "pagina": 59,
+      "estratto_fonte": {
+        "prima": "ability distributions, the correlation coefficient matrix is usually given in place of the covariance matrix. Since ρ(y, y) = 1 and r(y, y) = 1, the diagonal elements of this matrix are unity. i i NOTE 3 If the input estimates x and x are correlated (see 5.2.2) and if a change δ in x produces a change δ in x, i j i i j j then the correlation coefficient associated with x i and x j is estimated approximately by r ( x,x ) ≈u ( x )δ ⎡u ( x ) δ⎤ i j i j j ⎣ i⎦ This relation can serve as a basis for estimating correlation coefficients experimentally. It can also be used to calculate the approximate change in one input estimate due to a change in another if their correlation coefficient is known.",
+        "definizione": "C.3.7 Independence Two random variables are statistically independent if their joint probability distribution is the product of their individual probability distributions. NOTE If two random variables are independent, their covariance and correlation coefficient are zero, but the converse is not necessarily true.",
+        "dopo": "C.3.8 The t-distribution; Student's distribution The t-distribution or Student's distribution is the probability distribution of a continuous random variable t whose probability density function is ⎛ v +1⎞ Γ −( v+1 ) 2 ⎜ ⎟ ⎛ ⎞ 1 ⎝ 2 ⎠ t2 p ( t,v ) = ⎜ 1+ ⎟ , −∞< t <+∞ ⎛v⎞ ⎜ v ⎟ πv Γ ⎝ ⎠ ⎜ ⎟ ⎝2⎠ where Γ is the gamma function and v > 0. The expectation of the t-distribution is zero and its variance is v/(v − 2) for v > 2. As v → ∞ , the t-distribution approaches a normal distribution with µ = 0 and σ = 1 (see C.2.14). The probability distribution of the variable (z −µ) z s(z) is the t-distribution if the random variable z is normally distributed with expectation µ, where z is the",
+        "posizione_caratteri": [
+          16765,
+          17080
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "C.3.7 Independence Two random variables are statistically independent if their joint probability distribution is the product of their individual probability distributions. NOTE If two random variables are independent, their covariance and correlation coefficient are zero, but the converse is not necessarily true.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "C.3.7 Indipendenza Due variabili casuali sono statisticamente indipendenti se la loro distribuzione di probabilità congiunta è il prodotto delle loro distribuzioni di probabilità individuali. NOTA Se due variabili casuali sono indipendenti, la loro covarianza e il coefficiente di correlazione sono zero, ma il converso non è necessariamente vero.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.792,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Due variabili casuali sono indipendenti se la probabilità congiunta è il prodotto delle singole probabilità: una non dice nulla sull'altra.",
     "etichetta": "spiegazione della redazione",
@@ -50,6 +89,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008-annex-c (Annex C, voce \"Independence\")"
     }
   ],
   "esempi": {

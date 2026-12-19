@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.3.13",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "3.11 distortion factor, d ratio of the RMS value of the harmonic content (obtained e.g. by subtracting its fundamental term from a non-sinusoidal alternating quantity) to the RMS value of the fundamental term. The distortion factor is usually expressed as a percentage. It is equal to the total harmonic distortion using the fundamental as the reference (denominator) 2.3.12 power factor, PF cosine, cos φ, of the phase difference, φ, between voltage, U, and current, I, under sinusoidal and either single-phase or symmetrical three-phase conditions Note: An EVSE is only required to measure active energy. Performance is verified using a reference that can measure apparent energy and power factor.",
+        "definizione": "2.3.13 power, instantaneous rate at which energy is transported. Instantaneous power is the product of voltage and current at each instance of time p(t)=u(t)⋅i(t) where: u(t) is the instantaneous voltage i(t) is the instantaneous current p(t) is the instantaneous power t is time",
+        "dopo": "2.3.14 DC ripple peak-to-peak deviation from the nominal DC signal expressed as a percentage of the nominal DC value 2.3.15 energy, active, E a instantaneous active power integrated over time 𝑇𝑇 𝐸𝐸a = � 𝑝𝑝(𝑡𝑡)⋅d𝑡𝑡 where: 0 E a is the active energy T is the total duration of the power delivery in a transaction t is time Other symbols are as defined in 2.3.13. Note: Active energy is usually expressed in kWh or MWh. Refer to 3.1 for requirements on units of measurement. 2.3.16 relative error (of indication) measured quantity value minus reference quantity value, divided by the reference quantity value. The relative error is usually expressed as a percentage Note: Since this Guide deals only wit",
+        "posizione_caratteri": [
+          23710,
+          23990
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.13 power, instantaneous rate at which energy is transported. Instantaneous power is the product of voltage and current at each instance of time p(t)=u(t)⋅i(t) where: u(t) is the instantaneous voltage i(t) is the instantaneous current p(t) is the instantaneous power t is time",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "potenza, tasso istantaneo a cui l'energia viene trasportata. La potenza istantanea è il prodotto di tensione e corrente ad ogni istanza di tempo p(t)=u(t)гi(t) dove: u(t) è la tensione istantanea i(t) è la corrente istantanea p(t) è la potenza istantanea t è il tempo",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la velocità con cui l'energia viene trasferita in un dato istante; si ottiene moltiplicando la tensione per la corrente in quell'istante.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.3.13)"
     }
   ],
   "esempi": {
@@ -45,5 +88,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "potenza istantanea",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

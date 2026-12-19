@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"D min (minimum load of the measuring range)\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ure of 70 F and under a pressure of 14.696 lb/in2 absolute that occupies one cubic foot (1 ft3). (See NTP.) [3.34] current. – The rate of the flow of electrical charge past any one point in a circuit. The unit of measurement is amperes (A) or coulombs (C) per second. [3.40] (Added 2022) “d,” dimension division value. – The smallest increment that the device displays for any axis and length of object in that axis. [5.58] d, value scale division. – See “scale division, value of (d).” [2.20, 2.22] D max (maximum load of the measuring range). – Largest value of a quantity (mass) which is applied to a load cell during test or use. This value shall not be greater than E max . [2.20] (Added 2005)",
+        "definizione": "D min (minimum load of the measuring range). – Smallest value of a quantity (mass) which is applied to a load cell during test or use. This value shall not be less than E min . [2.20] (Added 2006)",
+        "dopo": "data acquisition time (DAT). – The total time an object is completely on a load-receiving element while it is being weighed in motion. An object is completely on a load-receiving element from the time the trailing edge of an object to be weighed first moves onto the load-receiving element up to the time the leading edge of the object first moves off the load-receiving element. This time duration is affected by the length of the load-receiving element, speed of the object to be weighed, and the length of the object to be weighed. [2.20] (Added 2021) dairy-product-test scale. – A scale used in determining the moisture content of butter and/or cheese or in determining the butterfat content of m",
+        "posizione_caratteri": [
+          49068,
+          49265
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "D min (minimum load of the measuring range). – Smallest value of a quantity (mass) which is applied to a load cell during test or use. This value shall not be less than E min . [2.20] (Added 2006)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "D min (carico minimo dell'intervallo di misura). – Valore più piccolo di una quantità (massa) che viene applicata a una cella di carico durante la prova o l'uso. Questo valore non è inferiore a E min [2.20] (Added 2006)",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T23:37:32+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"D min (minimum load of the measuring range)\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "D min (carico minimo del campo di misura)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

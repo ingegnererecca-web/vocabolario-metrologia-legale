@@ -8,7 +8,84 @@
   "ambiti": [
     "Errori e tolleranze"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r059-1",
+      "riferimento": "voce 2.1.7",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ent error’ can be used both (a) when there is a single reference quantity value to refer to, which occurs if a calibration is made by means of a measurement standard with a measured quantity value having a negligible measurement uncertainty or if a conventional quantity value is given, in which case the measurement error is known, and true quantity values of negligible range, in which case the measurement error is not known, and (b) if a measurand is supposed to be represented by a unique true quantity value or a set of true quality values of negligible range, in which case the measurement error is not known. Note 2: Measurement error should not be confused with production error or mistake.",
+        "definizione": "2.1.7 measurement repeatability (repeatability)[VIM 2.21] measurement precision under a set of repeatability conditions of measurement",
+        "dopo": "2.1.8 measurement reproducibility (reproducibility) [VIM 2.25] measurement precision under reproducibility conditions of measurement Note: Relevant statistical terms are given in ISO 5725-1:1994 and ISO 5725-2:1994. Additional note: In this Recommendation, the reproducibility of measurements between units of the same type of instrument under reference conditions is assessed by the standard deviation of differences (SDD). The reproducibility of measurements from one I instrument when select influence factors are varied is assessed by the magnitude of the error shift or fault. 2.1.9 rated operating condition [VIM 4.9] operating condition that must be fulfilled during measurement in order that",
+        "posizione_caratteri": [
+          18537,
+          18685
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1.7 measurement repeatability (repeatability)[VIM 2.21] measurement precision under a set of repeatability conditions of measurement",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "ripetibilità di misura (ripetibilità)[VIM 2.21] precisione di misura in un insieme di condizioni di ripetibilità della misura",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r059-1-e16.pdf",
+        "sha256_documento": "f634e15d4e4a1966083ea9b4586920bfd69ec74e276a87a765e384f97d8c9844"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r142-1",
+      "riferimento": "voce 3.12",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ent error’ can be used both (a) when there is a single reference quantity value to refer to, which occurs if a calibration is made by means of a measurement standard with a measured quantity value having a negligible measurement uncertainty or if a conventional quantity value is given, in which case the measurement error is known, and true quantity values of negligible range, in which case the measurement error is not known, and (b) if a measurand is supposed to be represented by a unique true quantity value or a set of true quality values of negligible range, in which case the measurement error is not known. Note 2: Measurement error should not be confused with production error or mistake.",
+        "definizione": "3.12 measurement repeatability (repeatability) [VIM 2.21] measurement precision under a set of repeatability conditions of measurement",
+        "dopo": "3.13 measurement reproducibility (reproducibility) [VIM 2.25] measurement precision under reproducibility conditions of measurement Note1: Relevant statistical terms are given in ISO 5725-1:1994 and ISO 5725-2:1994. Note 2: In this Recommendation, the reproducibility of measurements between units of the same type of instrument under reference conditions is assessed by the standard deviation of differences (SDD). The reproducibility of measurements from one instrument when select influence factors are varied is assessed by the magnitude of the error shift or fault. 3.14 rated operating condition [VIM 4.9] operating condition that must be fulfilled during measurement in order that a measuring",
+        "posizione_caratteri": [
+          19188,
+          19323
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.12 measurement repeatability (repeatability) [VIM 2.21] measurement precision under a set of repeatability conditions of measurement",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "ripetibilità di misura (ripetibilità) [VIM 2.21] precisione di misura in un insieme di condizioni di ripetibilità",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r142-1-e25.pdf",
+        "sha256_documento": "2bb68b6c2dc282d5ccad1a03412bb78ec4c39257668be7aba8980e77a1bc5c4a"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la precisione di misura ottenuta ripetendo la misura in condizioni di ripetibilità, cioè in condizioni che restano le stesse.",
     "etichetta": "spiegazione della redazione",
@@ -44,6 +121,14 @@
     {
       "quando": "2026-12-17T21:20:31+00:00",
       "cosa": "controllo di qualità: unite in questa scheda le schede doppie dello stesso termine (measurement-repeatability-repeatability-vim-2-21); i loro nomi restano come varianti"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r059-1 (voce 2.1.7)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r142-1 (voce 3.12)"
     }
   ],
   "esempi": {
@@ -58,6 +143,32 @@
   "alias_altre_lingue": {
     "en": [
       "measurement repeatability (repeatability)[VIM 2.21]"
+    ]
+  },
+  "termine_tradotto": {
+    "testo": "ripetibilità di misura (ripetibilità)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.974,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "measurement-repeatability-repeatability",
+        "fonte_1": "oiml-r059-1",
+        "riferimento_1": "voce 2.1.7",
+        "fonte_2": "oiml-r142-1",
+        "riferimento_2": "voce 3.12",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
     ]
   }
 }

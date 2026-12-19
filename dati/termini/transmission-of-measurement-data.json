@@ -6,7 +6,84 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"transmission of measurement data\"",
+      "pagina": 17,
+      "estratto_fonte": {
+        "prima": "ble code. storage device device used for storing measurement data that are necessary to construct the measurement result Note: See Annex C for clarification regarding measurement-related terms. adapted from [OIML V 1:2022, 6.07] test item property or function of a software module that may be subject to a test Note 1: Test items are typically examined and tested as part of remote verification procedures. Note 2: Examples of potential test items include correctness of algorithms, software identity and software integrity. timestamp unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred",
+        "definizione": "transmission of measurement data electronic transportation of measurement data via communication lines or other means to a receiver",
+        "dopo": "type (pattern) evaluation conformity assessment procedure on one or more specimens of an identified type (pattern) of measuring instruments which results in an evaluation report or a certificate [OIML V 1:2022, 2.04] type-specific parameter legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control Note: Type-specific parameters are part of the legally relevant software. adapted from [OIML V 1:2022, 4.11] Example: Considering a measuring instrument intended for the dynamic measurement of liquids other than water, the range of kinematic viscosities of a turbine is a type-specific parameter, determined by the type evaluation",
+        "posizione_caratteri": [
+          21460,
+          21592
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "transmission of measurement data electronic transportation of measurement data via communication lines or other means to a receiver",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "trasmissione di dati di misura trasporto elettronico di dati di misura tramite linee di comunicazione o altro mezzo per un ricevitore",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r126-1",
+      "riferimento": "voce 3.3.12",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ainst any unauthorised modification, readjustment, removal of parts, software, etc. Note: This may be achieved by hardware, software, or a combination of both. 3.3.10 software examination (OIML D 31, 3.1.47) [5] technical operation that consists of determining one or more characteristics of the software according to the specific procedure (e.g. analysis of technical documentation or running the program under controlled conditions) 3.3.11 software identification (OIML D 31, 3.1.48) [5] sequence of readable characters (e.g. version number, checksum) that represents the software or software module under consideration Note: The identification can be checked on an instrument whilst it is in use.",
+        "definizione": "3.3.12 transmission of measurement data (OIML D 31, 3.1.56) [5] electronic transportation of measurement data via communication lines or other means to a receiver where they are further processed",
+        "dopo": "3.3.13 user interface (OIML D 31, 3.1.60) [5] interface that enables information to be interchanged between the operator and the measuring instrument or its hardware components or software modules Note: Examples are switches, keyboard, mouse, display, monitor, printer, touch-screen, software window on a screen including the software that generates it. 3.4 Abbreviations and symbols AC alternating current AM amplitude modulation ASD acceleration spectral density DC direct current EBA evidential breath alcohol analyser EM electromagnetic e.m.f. electromotive force ESD electrostatic discharge EUT equipment under test f nom nominal supply frequency IEC International Electrotechnical",
+        "posizione_caratteri": [
+          25271,
+          25467
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.12 transmission of measurement data (OIML D 31, 3.1.56) [5] electronic transportation of measurement data via communication lines or other means to a receiver where they are further processed",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "trasmissione di dati di misura (OIML D 31, 3.1.56) [5] trasporto elettronico di dati di misura tramite linee di comunicazione o altri mezzi a un ricevitore dove vengono ulteriormente elaborati",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r126-1-e21_update26.pdf",
+        "sha256_documento": "559f0278751a0aa342820fb50523775e654eae39e444869e5c3c282841cd5994"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +91,18 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"transmission of measurement data\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r126-1 (voce 3.3.12)"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "significato_semplice": {
@@ -42,5 +131,42 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "trasmissione dei dati di misura",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.605,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "altro",
+          "mezzo"
+        ],
+        "solo_nella_seconda": [
+          "altri",
+          "dove",
+          "elaborati",
+          "mezzi",
+          "oiml",
+          "ulteriormente",
+          "vengono"
+        ],
+        "termine": "transmission-of-measurement-data",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"transmission of measurement data\"",
+        "fonte_2": "oiml-r126-1",
+        "riferimento_2": "voce 3.3.12",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

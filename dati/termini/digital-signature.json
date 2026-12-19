@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"digital signature\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "each program needs for processing data Note: Data domains may belong to one software module only, or to several. device-specific parameter legally relevant parameter with a value that depends on the individual instrument, component and/or module(s) subject to legal control Note 1: Device-specific parameters comprise adjustment parameters (e.g. span adjustment or other adjustments or corrections) and configuration parameters (e.g. maximum value, minimum value, units of measurement, etc.). Note 2: See also 6.2.3.4. adapted from [OIML V 1:2022, 4.12] digital data processing unit part of a measuring instrument which only receives digital input data and generates digital output data",
+        "definizione": "digital signature software means which is added to software or data with the purpose to verify the origin of software or data, i.e., to prove their authenticity, or to check that the software or data are unchanged, i.e., to prove their integrity",
+        "dopo": "Note 1: For digital signing, a public key system is used in general, i.e., a pair of keys where only one needs to be kept private/secret; the other may be public. Note 2: The private key is used when software or data are secured. The public key is used when software or data are verified before use. Note 3: The verifying instance may require a cryptographic certificate of the securing instance (see 3.2.9) to be sure of the authenticity of the public key. Note 4: A digital signature provides nonrepudiation: the signee cannot deny signing the software or data. durability ability of the measuring instrument to maintain its performance characteristics over a period of use [OIML V 1:2022, 5.15] dy",
+        "posizione_caratteri": [
+          4261,
+          4507
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "digital signature software means which is added to software or data with the purpose to verify the origin of software or data, i.e., to prove their authenticity, or to check that the software or data are unchanged, i.e., to prove their integrity",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "software di firma digitale significa che viene aggiunto al software o ai dati con lo scopo di verificare l'origine del software o dei dati, vale a dire, per dimostrare la loro autenticità, o per verificare che il software o i dati siano invariati, cioè, per dimostrare la loro integrità.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.983,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"digital signature\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "firma digitale",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
   }
 }

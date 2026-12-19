@@ -1,60 +1,193 @@
 {
- "id": "contatore-di-energia-termica",
- "termine": "contatore di energia termica",
- "termini_altre_lingue": {
-  "en": "thermal energy meter"
- },
- "sigle": [],
- "ambiti": [
-  "Strumenti di misura"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "Strumento che misura l'energia termica che un liquido cede o assorbe in un circuito di scambio termico. Può essere completo oppure fatto di sottounità: sensore di flusso, coppia di sensori di temperatura, calcolatore.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "scopo": {
-  "testo": "Serve a ripartire le spese di riscaldamento e raffreddamento in base al consumo reale.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-17",
-   "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+  "id": "contatore-di-energia-termica",
+  "termine": "contatore di energia termica",
+  "termini_altre_lingue": {
+    "en": "thermal energy meter"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "importanza": {
-  "testo": "È regolato dalla MID (allegato MI-004): il risultato dipende da tre misurazioni insieme, per questo ogni sottounità è controllata.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "esempi": {
-  "voci": [
-   "In un appartamento collegato al teleriscaldamento, lo strumento che misura l'energia termica ceduta dall'acqua calda all'impianto di casa è un contatore di energia termica."
+  "sigle": [],
+  "ambiti": [
+    "Strumenti di misura"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "thermal energy meter"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "ue-2014-32",
+      "riferimento": "Allegato VI (MI-004), Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "bbricante può scegliere sono le seguenti: B + F o B + D o H1. ( 1 ) Per i contatori elettromeccanici . ( 2 ) Nel caso di contatori di elettricità elettromeccanici non vengono definiti valori di variazioni critici per contenuti armonici nei circuiti elettrici e per la corrente continua e armoniche nel circuito elettrico. ALLEGATO VI CONTATORI DI ENERGIA TERMICA (MI-004) I requisiti pertinenti dell’allegato I, i requisiti specifici e le procedure di valutazione della conformità elencati in questo allegato si applicano ai contatori di energia termica di seguito descritti e destinati ad uso residenziale, commerciale e per l’industria leggera. DEFINIZIONI",
+        "definizione": "Un contatore di energia termica è uno strumento destinato a misurare l’energia termica che, in un circuito di scambio termico, è assorbito o rilasciato da un liquido denominato liquido di trasmissione dell’energia termica.",
+        "dopo": "Un contatore è o uno strumento completo, oppure uno strumento composto dalle sottounità «sensore di flusso», «coppia di sensori di temperatura» e «calcolatore», conformemente alle definizioni dell’articolo 4, paragrafo 2, o ad una combinazione delle medesime. θ = la temperatura del liquido di trasmissione di energia termica; θ in = valore di θ all’ingresso del circuito di scambio termico; θ οut = valore di θ all’uscita del circuito di scambio termico; Δθ = la differenza di temperatura θ in — θ οut con Δ θ ≥ 0; θ max = il limite superiore di θ ai fini del corretto fu",
+        "posizione_caratteri": [
+          258966,
+          259188
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Un contatore di energia termica è uno strumento destinato a misurare l’energia termica che, in un circuito di scambio termico, è assorbito o rilasciato da un liquido denominato liquido di trasmissione dell’energia termica.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cb24c6ac-b723-11e3-86f9-01aa75ed71a1.0013.03/DOC_1",
+        "sha256_documento": "7734864d31c366c955f10fce5f964e50d91c4db8b6e5ae6fc557f4797d4601e4"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "uk-mir-2016",
+      "riferimento": "regulation 2, voce \"thermal energy meter\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "semblies with which it is compatible, or with a measuring instrument with which it is compatible; “ taximeter ” means a device that works together with a signal generator to make a measuring instrument with the device measuring duration, calculating distance on the basis of a signal delivered by the distance signal generator and calculating and displaying the fare to be paid for a trip on the basis of the calculated distance or the measured duration of the trip, or both; “ technical documentation ” means documentation prepared in accordance with Chapter 2 of Part 4; “ technical specification ” means a document that prescribes technical requirements to be fulfilled by a measuring instrument;",
+        "definizione": "“ thermal energy meter ” means an instrument designed to measure the thermal energy which, in a thermal energy exchange circuit, is given up by a liquid called the thermal energy-conveying liquid which is intended for residential, commercial or light industrial use and includes the following sub-assemblies, flow sensors, temperature sensor pairs and calculators where these are manufactured separately; [ F65",
+        "dopo": "“ UK(NI) indication ” means the marking in the form set out in Schedule 1 to the Product Safety and Metrology etc. (Amendment etc.) (UK(NI) Indication) (EU Exit) Regulations 2020; ] “ Union harmonisation legislation ” means any European Union legislation harmonising the conditions for the marketing of products; “ United Kingdom Accreditation Service ” means the company limited by guarantee incorporated in England and Wales under number 3076190; “ volume conversion device ” means a device fitted to a gas meter that automatically converts the quantity measured at metering conditions into a quantity at the specified conditions to which the measured quantity of fluid is converted; “ water mete",
+        "posizione_caratteri": [
+          44943,
+          45354
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "“ thermal energy meter ” means an instrument designed to measure the thermal energy which, in a thermal energy exchange circuit, is given up by a liquid called the thermal energy-conveying liquid which is intended for residential, commercial or light industrial use and includes the following sub-assemblies, flow sensors, temperature sensor pairs and calculators where these are manufactured separately; [ F65",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "\" contatore di calore \" indica uno strumento progettato per misurare l'energia termica che, in un circuito di scambio di energia termica, è ceduta da un liquido detto liquido vettore dell'energia termica, destinato a uso residenziale, commerciale o dell'industria leggera, e comprende le seguenti sottounità: sensori di flusso, coppie di sensori di temperatura e calcolatori, quando sono fabbricati separatamente; [ F65",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.legislation.gov.uk/uksi/2016/1153/regulation/2/data.htm",
+        "sha256_documento": "ad28f4054ae7f583c2de885e0f2e4f24f17b03a830bdc77a1ac4897c7d9328bf"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.474,
+        "dubbio": true,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "Strumento che misura l'energia termica che un liquido cede o assorbe in un circuito di scambio termico. Può essere completo oppure fatto di sottounità: sensore di flusso, coppia di sensori di temperatura, calcolatore.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "scopo": {
+    "testo": "Serve a ripartire le spese di riscaldamento e raffreddamento in base al consumo reale.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-17",
+      "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da ue-2014-32 (Allegato VI (MI-004), Definizioni)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da uk-mir-2016 (regulation 2, voce \"thermal energy meter\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:04+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "importanza": {
+    "testo": "È regolato dalla MID (allegato MI-004): il risultato dipende da tre misurazioni insieme, per questo ogni sottounità è controllata.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "esempi": {
+    "voci": [
+      "In un appartamento collegato al teleriscaldamento, lo strumento che misura l'energia termica ceduta dall'acqua calda all'impianto di casa è un contatore di energia termica."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "thermal energy meter"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:04+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.332,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "assorbito",
+          "denominato",
+          "rilasciato",
+          "termico",
+          "trasmissione"
+        ],
+        "solo_nella_seconda": [
+          "calcolatori",
+          "calore",
+          "ceduta",
+          "commerciale",
+          "comprende",
+          "coppie",
+          "detto",
+          "f65",
+          "fabbricati",
+          "flusso",
+          "indica",
+          "industria",
+          "leggera",
+          "progettato",
+          "quando",
+          "residenziale",
+          "seguenti",
+          "sensori",
+          "separatamente",
+          "sottounita",
+          "temperatura",
+          "uso",
+          "vettore"
+        ],
+        "termine": "contatore-di-energia-termica",
+        "fonte_1": "ue-2014-32",
+        "riferimento_1": "Allegato VI (MI-004), Definizioni",
+        "fonte_2": "uk-mir-2016",
+        "riferimento_2": "regulation 2, voce \"thermal energy meter\"",
+        "categoria_1": "ue",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
+  }
 }

@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r091-1",
+      "riferimento": "Terms and definitions, voce \"vehicle shape-related error\"",
+      "pagina": 13,
+      "estratto_fonte": {
+        "prima": "ed meter with compensation for cosine error using either a measured value of the measurement angle, a configured value of the expected measurement angle or a combination of the two Note 1: A variation of measurement angle can lead to negative or positive residual cosine errors for this class of speed meters. Note 2: A speed meter that is installed above the road and compensates for cosine error is also referred to as across-the-road speed meter, for simplicity. Note 3: Typical examples are most Doppler-radar based speed meters, 2D and 3D laser scanners and imagebased speed meters. aiming device device to orient the speed meter such that the azimuth and/or elevation are correct",
+        "definizione": "vehicle shape-related error measurement error due to changing target area on the measured vehicle during the measurement",
+        "dopo": "Note: The change can be manifold, e.g. a single step, multiple steps, or a gradual sliding. Beam changestargeton the measuredvehicle speedmeter Figure 4 – Exemplary arrangement where a vehicle shape-related error could occur target switching switching of the target from one vehicle to a different vehicle during the measurement magnifying viewfinder visual aid to magnify a target by a specified factor and to aim the measurement beam at the target Note: It is to be used with handheld speed meters. 3.5 Errors and faults error of indication / measurement error (OIML V 1 [1], 0.04) indication minus a reference quantity value maximum permissible error / MPE (OIML V 1 [1], 0.05) extreme value of er",
+        "posizione_caratteri": [
+          10863,
+          10984
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "vehicle shape-related error measurement error due to changing target area on the measured vehicle during the measurement",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "errore di misura relativo alla forma del veicolo a causa del cambiamento dell'area di destinazione sul veicolo misurato durante la misurazione",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r091-1-e25.pdf",
+        "sha256_documento": "664f4a2609aab93762dbbba2b1bb4136e68a9549a1dd3cd0609bc736c3cc781e"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T23:37:32+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r091-1 (Terms and definitions, voce \"vehicle shape-related error\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "errore dovuto alla forma del veicolo",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

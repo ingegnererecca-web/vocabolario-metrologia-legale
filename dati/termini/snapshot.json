@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"snapshot\"",
+      "pagina": 14,
+      "estratto_fonte": {
+        "prima": "ication, readjustment, removal of parts or software, etc. Note: This may be achieved by hardware, software or a combination of both. adapted from [OIML V 1:2022, 2.20] securing means preventing unauthorised access to hardware or software Note: This may be achieved by means of passwords. adapted from [OIML V 1:2022, 2.21] significant defect incident that has an undesirable impact on the compliance of the measuring instrument or a fault Note: Examples of significant defect include: a) deletion of the audit trail; b) inadmissible parameter changes; c) unauthorised updates; d) accidental software changes due to physical effects; e) a significant fault due to the effect of an influence quantity.",
+        "definizione": "snapshot static representation of a dynamic module of legally relevant software at a specific point in time that can include 1) algorithm design (e.g. topology and weights of a neural network); 2) trail of evolution of dynamic parameters of a module; 3) evolved parameters of the dynamic parts of the module",
+        "dopo": "software configuration management process to establish and maintain the integrity of the legally relevant software of a measuring instrument Note: Configuration management as a discipline covers all aspects of legally relevant parts of the measuring instrument, whether software or hardware. However, this document only covers the software related requirements. Configuration management regarding hardware parts are to be given in the relevant Recommendation. adapted from [ISO/IEC/IEEE 12207:2017, 6.3.5] software examination technical operation that consists of determining one or more characteristics of the software according to the specific procedure (e.g. analysis of technical documentation or",
+        "posizione_caratteri": [
+          17598,
+          17920
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "snapshot static representation of a dynamic module of legally relevant software at a specific point in time that can include 1) algorithm design (e.g. topology and weights of a neural network); 2) trail of evolution of dynamic parameters of a module; 3) evolved parameters of the dynamic parts of the module",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "rappresentazione statica istantanea di un modulo dinamico di software legalmente rilevante in un punto specifico nel tempo che può includere 1) progettazione dell'algoritmo (ad esempio topologia e pesi di una rete neurale); 2) percorso di evoluzione dei parametri dinamici di un modulo; 3) parametri evoluti delle parti dinamiche del modulo",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"snapshot\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "istantanea",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

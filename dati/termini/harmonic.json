@@ -8,7 +8,84 @@
   "ambiti": [
     "Energia e contatori"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.3.9",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "electrical voltage supplied to the electric vehicle at the connection point For DC EVSE: value of voltage supplied to the electric vehicle at the connection point 2.3.7 nominal voltage, U nom voltage specified by the manufacturer for normal operation of an AC EVSE. An EVSE may have multiple U nom Note: A DC EVSE has no single nominal voltage, but rather a range of voltages from U min to U max . 2.3.8 nominal output frequency, f nom frequency of the voltage (and current) specified by the manufacturer for the outpower of the EVSE Note 1: For AC EVSE, the frequency of the power supplied to the EVSE and the power the EVSE supplies to the vehicle are the same. Note 2: For DC EVSE, f nom is 0 Hz.",
+        "definizione": "2.3.9 harmonic part of a signal that has a frequency that is an integer multiple of the fundamental frequency of the power input to the EVSE. The fundamental frequency is generally the nominal frequency, f nom , for AC EVSE",
+        "dopo": "2.3.10 harmonic number integer number used to identify a harmonic. It is the ratio of the frequency of a harmonic to the fundamental frequency of the signal 2.3.11 distortion factor, d ratio of the RMS value of the harmonic content (obtained e.g. by subtracting its fundamental term from a non-sinusoidal alternating quantity) to the RMS value of the fundamental term. The distortion factor is usually expressed as a percentage. It is equal to the total harmonic distortion using the fundamental as the reference (denominator) 2.3.12 power factor, PF cosine, cos φ, of the phase difference, φ, between voltage, U, and current, I, under sinusoidal and either single-phase or symmetrical",
+        "posizione_caratteri": [
+          22613,
+          22837
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.9 harmonic part of a signal that has a frequency that is an integer multiple of the fundamental frequency of the power input to the EVSE. The fundamental frequency is generally the nominal frequency, f nom , for AC EVSE",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "parte armonica di un segnale che ha una frequenza che è un multiplo intero della frequenza fondamentale dell'ingresso di potenza all'EVSE. La frequenza fondamentale è generalmente la frequenza nominale, f nom , per AC EVSE",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r046-1-2",
+      "riferimento": "voce 2.2.10",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "t which the meter is specified by the manufacturer to meet the accuracy requirements 2.2.6 voltage (U) value of the electrical voltage supplied to the meter Note: The term “voltage” in this Recommendation indicates r.m.s. (root mean square) values unless otherwise specified. 2.2.7 nominal voltage (U nom ) voltage specified by the manufacturer for normal operation of the meter Note: Meters designed for operation across a range of voltages may have several nominal voltage values. 2.2.8 frequency (f) frequency of the voltage (and current) supplied to the meter 2.2.9 nominal frequency (f nom ) frequency of the voltage (and current) specified by the manufacturer for normal operation of the meter",
+        "definizione": "2.2.10 harmonic part of a signal that has a frequency that is an integer multiple of the fundamental frequency of the signal Note: The fundamental frequency is generally the nominal frequency (f nom )",
+        "dopo": "2.2.11 sub-harmonic frequency that is an integer fraction of the fundamental frequency of the signal, that is, 1/n times the fundamental frequency, where n is an integer greater than 1 OIML R 46-1 / R 46-2:2012 2.2.12 harmonic number integer number used to identify a harmonic Note: The harmonic number is the ratio of the frequency of a harmonic to the fundamental frequency of the signal. 2.2.13 distortion factor (d) ratio of the r.m.s. value of the harmonic content to the r.m.s. value of the fundamental term Note 1: The harmonic content is obtained e.g. by subtracting from a non-sinusoidal alternating quantity its fundamental term. Note 2: The distortion factor is usually expre",
+        "posizione_caratteri": [
+          34803,
+          35004
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.10 harmonic part of a signal that has a frequency that is an integer multiple of the fundamental frequency of the signal",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "armonica parte di un segnale che ha una frequenza multipla intera della frequenza fondamentale del segnale",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r046-1-2-e12.pdf",
+        "sha256_documento": "0932df7c8abd1dc7fef4c2b51e58321649804982637f96b3d81298c024113e4d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la parte di un segnale che ha una frequenza multipla intera della frequenza fondamentale.",
     "etichetta": "spiegazione della redazione",
@@ -32,6 +109,18 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.3.9)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r046-1-2 (voce 2.2.10)"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -55,5 +144,38 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.319,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "dell",
+          "evse",
+          "generalmente",
+          "ingresso",
+          "intero",
+          "multiplo",
+          "nom",
+          "nominale",
+          "potenza"
+        ],
+        "solo_nella_seconda": [
+          "intera",
+          "multipla"
+        ],
+        "termine": "harmonic",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.3.9",
+        "fonte_2": "oiml-r046-1-2",
+        "riferimento_2": "voce 2.2.10",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

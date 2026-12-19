@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r106-1",
+      "riferimento": "voce 0.3.1.11",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "0.3.1.6 train mass mass of the train combination including all wagon mass and excluding the locomotive 0.3.1.7 axle comprises two wheel assemblies with centers of rotation lying approximately on a common axis extending the full width of the wagon and oriented transversely to the nominal direction of travel of the wagon 0.3.1.8 bogie set of two or more axles included in a defined group at each end of a wagon and their respective interspaces 0.3.1.9 axle load fraction of the wagon mass that rests via the axle on the load receptor at the time of weighing 0.3.1.10 static reference single-axle load single-axle load of known conventional true value determined statically for a wagon",
+        "definizione": "0.3.1.11 bogie load sum of all axle loads in a defined bogie; a fraction of the wagon mass imposed on the static bogie from the effect of gravity at the time of weighing",
+        "dopo": "0.3.1.12 static reference bogie load bogie load of known conventional true value determined statically on a control instrument for a wagon equipped with four or more axles 0.3.2 capacity 0.3.2.1 maximum capacity, Max maximum permissible wagon mass. 0.3.2.2 minimum capacity, Min mass value below which a weighing-in-motion result before totalizing may be subject to an excessive relative error 0.3.2.3 weighing range range between the minimum and maximum capacities 0.3.3 scale interval, d value expressed in units of mass for weighing-in-motion of the difference between:  the values corresponding to two consecutive scale marks for analogue indication; or  two consecutive indicated values for di",
+        "posizione_caratteri": [
+          25068,
+          25238
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "0.3.1.11 bogie load sum of all axle loads in a defined bogie; a fraction of the wagon mass imposed on the static bogie from the effect of gravity at the time of weighing",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "carico del carrello somma di tutti i carichi per asse in un carrello definito; frazione della massa del carro che grava sul carrello fermo per effetto della gravità al momento della pesatura",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r106-1-e11.pdf",
+        "sha256_documento": "8e65cc537ef7f51c25f4bcd5660d5ef7e8cad4f56f01299c9233cc4c4717ee0d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.997,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la somma dei carichi su tutti gli assi di un carrello del vagone ferroviario, cioè la parte della massa del vagone che grava su quel carrello al momento della pesata.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r106-1 (voce 0.3.1.11)"
     }
   ],
   "esempi": {
@@ -45,5 +88,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "carico del carrello",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

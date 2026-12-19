@@ -8,7 +8,84 @@
   "ambiti": [
     "Incertezza di misura"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.38",
+      "pagina": 47,
+      "estratto_fonte": {
+        "prima": "ormation available NOTE 1 A coverage interval does not need to be centred on the chosen measured quantity value (see JCGM 101:2008). NOTE 2 A coverage interval should not be termed “confidence interval” to avoid confusion with the statistical concept (see GUM:1995, 6.2.2). NOTE 3 A coverage interval can be derived from an expanded measurement uncertainty (see GUM:1995, 2.3.5). 2.37 coverage probability probability that the set of true quantity values of a measurand is contained within a specified coverage interval NOTE 1 This definition pertains to the Uncertainty Approach as presented in the GUM. NOTE 2 The coverage probability is also termed “level of confidence” in the GUM.",
+        "definizione": "2.38 coverage factor number larger than one by which a combined standard measurement uncertainty is multiplied to obtain an expanded measurement uncertainty NOTE A coverage factor is usually symbolized k (see also GUM:1995, 2.3.6).",
+        "dopo": "2.39 (6.11) calibration operation that, under specified conditions, in a first step, establishes a relation between the quantity values with measurement uncertainties provided by measurement standards and corresponding indications with associated measurement uncertainties and, in a second step, uses this information to establish a relation for obtaining a measurement result from an indication NOTE 1 A calibration may be expressed by a statement, calibration function, calibration diagram, calibration curve, or calibration table. In some cases, it may consist of an additive or multiplicative correction of the indication with associated measurement uncertainty. NOTE 2 Calibration should not be",
+        "posizione_caratteri": [
+          71522,
+          71754
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.38 coverage factor number larger than one by which a combined standard measurement uncertainty is multiplied to obtain an expanded measurement uncertainty",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "fattore di copertura numero maggiore di uno per cui si moltiplica un'incertezza tipo composta per ottenere un'incertezza estesa",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-100",
+      "riferimento": "voce 2.3.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "tion of the distribution of values that could reasonably be attributed to the measurand NOTE 1 The fraction may be viewed as the coverage probability or level of confidence of the interval. NOTE 2 To associate a specific level of confidence with the interval defined by the expanded uncertainty requires explicit or implicit assumptions regarding the probability distribution characterized by the measurement result and its combined standard uncertainty. The level of confidence that may be attributed to this interval can be known only to the extent to which such assumptions may be justified. NOTE 3 Expanded uncertainty is termed overall uncertainty in paragraph 5 of Recommendation INC-1 (1980).",
+        "definizione": "2.3.6 coverage factor numerical factor used as a multiplier of the combined standard uncertainty in order to obtain an expanded uncertainty NOTE A coverage factor, k, is typically in the range 2 to 3.",
+        "dopo": "3 Basic concepts Additional discussion of basic concepts may be found in Annex D, which focuses on the ideas of “true” value, error and uncertainty and includes graphical illustrations of these concepts; and in Annex E, which explores the motivation and statistical basis for Recommendation INC-1 (1980) upon which this Guide rests. Annex J is a glossary of the principal mathematical symbols used throughout the Guide. 3.1 Measurement 3.1.1 The objective of a measurement (B.2.5) is to determine the value (B.2.2) of the measurand (B.2.9), that is, the value of the particular quantity (B.2.1, Note 1) to be measured. A measurement therefore begins with an appropriate specification of the measurand",
+        "posizione_caratteri": [
+          42772,
+          42987
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.6 coverage factor numerical factor used as a multiplier of the combined standard uncertainty in order to obtain an expanded uncertainty",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "fattore numerico di copertura utilizzato come moltiplicatore dell'incertezza tipo combinata al fine di ottenere un'incertezza ampliata",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-100-e08.pdf",
+        "sha256_documento": "d8c6e312057cbf34694c399a7150f4c3b252fa726a88ed62c47200cf87233f06"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.998,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il numero (di solito k = 2) per cui si moltiplica l'incertezza tipo composta per ottenere quella estesa.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.38)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-100 (voce 2.3.6)"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -51,5 +140,38 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.397,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "composta",
+          "estesa",
+          "maggiore",
+          "moltiplica",
+          "numero"
+        ],
+        "solo_nella_seconda": [
+          "ampliata",
+          "combinata",
+          "dell",
+          "fine",
+          "moltiplicatore",
+          "numerico",
+          "utilizzato"
+        ],
+        "termine": "fattore-di-copertura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.38",
+        "fonte_2": "oiml-g001-100",
+        "riferimento_2": "voce 2.3.6",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

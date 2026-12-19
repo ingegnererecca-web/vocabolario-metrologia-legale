@@ -8,7 +8,84 @@
   "ambiti": [
     "Principi generali"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 3.5",
+      "pagina": 54,
+      "estratto_fonte": {
+        "prima": "tity values within specified intervals for quantities of specified kinds NOTE A measuring system may consist of only one measuring instrument. 3.3 (4.6) indicating measuring instrument measuring instrument providing an output signal carrying information about the value of the quantity being measured EXAMPLES Voltmeter, micrometer, thermometer, electronic balance. NOTE 1 An indicating measuring instrument may provide a record of its indication. NOTE 2 An output signal may be presented in visual or acoustic form. It may also be transmitted to one or more other devices. 3.4 (4.6) displaying measuring instrument indicating measuring instrument where the output signal is presented in visual form",
+        "definizione": "3.5 (4.17) scale of a displaying measuring instrument part of a displaying measuring instrument, consisting of an ordered set of marks together with any associated quantity values",
+        "dopo": "3.6 (4.2) material measure measuring instrument reproducing or supplying, in a permanent manner during its use, quantities of one or more given kinds, each with an assigned quantity value EXAMPLES Standard weight, volume measure (supplying one or several quantity values, with or without a quantity-value scale), standard electric resistor, line scale (ruler), gauge block, standard signal generator, certified reference material. NOTE 1 The indication of a material measure is its assigned quantity value. NOTE 2 A material measure can be a measurement standard. 3.7 (4.3) measuring transducer device, used in measurement, that provides an output quantity having a specified relation t",
+        "posizione_caratteri": [
+          85420,
+          85600
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.5 (4.17) scale of a displaying measuring instrument part of a displaying measuring instrument, consisting of an ordered set of marks together with any associated quantity values",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "(4.17) scala di uno strumento di misura visualizzatore parte di uno strumento di misura visualizzatore costituita da un insieme ordinato di segni insieme con gli eventuali valori di grandezza associati",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 0.13",
+      "pagina": 13,
+      "estratto_fonte": {
+        "prima": "or a material measure. [OIML V 2-200:2012, 3.1] 0.11 measuring transducer device, used in measurement, that provides an output quantity having a specified relation to the input quantity Example Thermocouple, electric current transformer, strain gauge, pH electrode, Bourdon tube, bimetallic strip. [OIML V 2-200:2012, 3.7] 0.12 measuring system set of one or more measuring instruments and often other devices, including any reagent and supply, assembled and adapted to give information used to generate measured quantity values within specified intervals for quantities of specified kinds Note A measuring system may consist of only one measuring instrument. [OIML V 2-200:2012, 3.2]",
+        "definizione": "0.13 scale of a displaying measuring instrument part of a displaying measuring instrument, consisting of an ordered set of marks together with any associated quantity values [OIML V 2-200:2012, 3.5]",
+        "dopo": "0.14 calibration operation that, under specified conditions, in a first step, establishes a relation between the quantity values with measurement uncertainties provided by measurement standards and corresponding indications with associated measurement uncertainties and, in a second step, uses this information to establish a relation for obtaining a measurement result from an indication Note 1 A calibration may be expressed by a statement, calibration function, calibration diagram, calibration curve, or calibration table. In some cases, it may consist of an additive or multiplicative correction of the indication with associated measurement uncertainty. Note 2 Calibration should not be confuse",
+        "posizione_caratteri": [
+          16508,
+          16721
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "0.13 scale of a displaying measuring instrument part of a displaying measuring instrument, consisting of an ordered set of marks together with any associated quantity values",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "scala di uno strumento di misura visualizzatore parte di uno strumento di misura visualizzatore formata da un insieme ordinato di segni insieme agli eventuali valori della grandezza associati",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la parte dello strumento con le tacche ordinate e i numeri che permettono di leggere il valore (come il quadrante di un manometro).",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +117,14 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 3.5)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 0.13)"
     }
   ],
   "alias_altre_lingue": {
@@ -61,5 +146,28 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.899,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "costituita"
+        ],
+        "solo_nella_seconda": [
+          "formata"
+        ],
+        "termine": "scala-di-uno-strumento-di-misura-visualizzatore",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 3.5",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 0.13",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

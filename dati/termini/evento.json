@@ -8,7 +8,274 @@
   "ambiti": [
     "Software degli strumenti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"event\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "ical quantity using electronic means and/or equipped with electronic parts Note: For the purpose of this Document, auxiliary equipment, provided that it is subject to metrological control, is considered to be part of the measuring instrument. [OIML D 11:2013, 3.1] error of indication indication minus a reference quantity value Note: This reference value is sometimes referred to as a (conventional) true quantity value. See, however, also OIML V 2-200:2012, 2.12, Note 1). [OIML V 1:2022, 0.04] error log continuous data file containing an information record of failures or significant defects that have an influence on the legally relevant characteristics of the measuring instrument",
+        "definizione": "event action in which a modification of a measuring instrument parameter, adjustment factor or update of software module is made",
+        "dopo": "[OIML V 1:2022, 6.06] Note: For the purpose of this Document, events are considered changes in the value of the legally relevant parameters, or a modification or update of the legally relevant software, or other activities that are legally relevant and which may influence the metrological data and/or characteristics. event counter non-resettable counter that increments each time an event occurs executable code digital information installed in the measuring instrument or component (EPROM, hard disk, etc.) Note: This code is interpreted by the central processing unit (CPU) of the measuring instrument and converted into certain logical, arithmetical, decoding or data transporting operations. fa",
+        "posizione_caratteri": [
+          6307,
+          6436
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "event action in which a modification of a measuring instrument parameter, adjustment factor or update of software module is made",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "evento azione con cui si modifica un parametro dello strumento di misura o un fattore di regolazione o si aggiorna un modulo software",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 6.06",
+      "pagina": 38,
+      "estratto_fonte": {
+        "prima": "ce. 6.03 software interface program code and dedicated data domain receiving, filtering, or transmitting data between software modules Note A software interface is not necessarily legally relevant. 6.04 software protection protection of measuring instrument software or data domain by a hardware or software implemented seal Note The seal must be removed, damaged or broken to obtain access to change software. 6.05 audit trail continuous data file containing a time stamped information record of events, e.g. changes in the values of the parameters of a device or software updates, or other activities that are legally relevant and which may influence the metrological characteristics",
+        "definizione": "6.06 event action in which a modification of a measuring instrument parameter, adjustment factor or update of software module is made",
+        "dopo": "6.07 storage device device used for storing measurement data after completion of the measurement and keeping it available for later legally relevant purposes (e.g. the conclusion of a commercial transaction) 6.08 user interface interface that enables information to be interchanged between the operator and the measuring instrument or its hardware or software components, e.g. switches, keyboard, mouse, display, monitor, printer, touch-screen, software window on a screen including the software that generates it Annex A Terms relating to conformity assessment (Normative) A.1 conformity assessment demonstration that specified requirements are fulfilled Note 1 to entry: The process o",
+        "posizione_caratteri": [
+          41097,
+          41231
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "6.06 event action in which a modification of a measuring instrument parameter, adjustment factor or update of software module is made",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "evento azione con cui si modifica un parametro dello strumento di misura o un fattore di regolazione o si aggiorna un modulo software",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-1",
+      "riferimento": "Terminology, voce \"event\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "levant WELMEC Guide for that component. 7 [[VOCE]] custom solution A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. A custom solution can be implemented by the manufacturer if there is no acceptable solution available. The suitability is proven by a risk assessment. [[VOCE]] data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several. [[VOCE]] device-specific parameter Legally relevant parameter with a value that depends on the individual instrument, component and/or module(s) subject to legal control.",
+        "definizione": "[[VOCE]] event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software.",
+        "dopo": "[[VOCE]] fault Difference between the error of indication and the intrinsic error of a measuring instrument. Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic measuring instrument. Note 2: From the definition it follows that a “fault” is a numerical value which is expressed either in a unit of measurement or as a relative value, for instance as a percentage. [[VOCE]] generic attack vector Attack vector defined in Guide 7.2 to address most common attack paths for measuring instruments. [[VOCE]] integrity (of assets) Property of maintaining the consistency of assets. Note 1: Assurance that assets have not been subjected to a",
+        "posizione_caratteri": [
+          15680,
+          15908
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "evento Azione che ha un impatto su una proprietà di sicurezza di un bene all'interno di uno strumento di misura. Nota: Gli esempi per gli eventi sono la modifica di un parametro legalmente rilevante o l'aggiornamento del software legalmente rilevante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.1/WELMEC_Guide_7.1_2026__English_.pdf",
+        "sha256_documento": "bd6da985e8baa648e66b7451f57737890647652fc6a2c6a4984bda350f5fb86c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-2",
+      "riferimento": "Terminology, voce \"event\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "as specified in the relevant WEL- MEC Guide for that component. A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. A custom solution can be implemented by the manufacturer if there is no acceptable solution available. The suitability is proven by a risk assessment. 6 [[VOCE]] data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several. [[VOCE]] device-specific parameter Legally relevant parameter with a value that depends on the individual instrument, component and/or module(s) subject to legal control.",
+        "definizione": "[[VOCE]] event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software.",
+        "dopo": "[[VOCE]] fault Difference between the error of indication and the intrinsic error of a measuring instrument. Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic measuring instrument. Note 2: From the definition it follows that a “fault” is a numerical value which is expressed either in a unit of measurement or as a relative value, for in-stance as a percentage. [[VOCE]] generic attack vector Attack vector defined in Guide 7.2 to address most common attack paths for measuring in-struments. [[VOCE]] integrity (of assets) Property of maintaining the consistency of assets. Note 1: Assurance that assets have not been subjected to",
+        "posizione_caratteri": [
+          13756,
+          13984
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "evento Azione che ha un impatto su una proprietà di sicurezza di un bene all'interno di uno strumento di misura. Nota: Gli esempi per gli eventi sono la modifica di un parametro legalmente rilevante o l'aggiornamento del software legalmente rilevante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.2/2026/WELMEC_Guide_7.2_2026__English_.pdf",
+        "sha256_documento": "4c5ce40258b21b8065685cfa499df05bba13a9e963dd181ebf3c817d83bc0d25"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-3",
+      "riferimento": "Terminology, voce \"event\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "levant WELMEC Guide for that component. 6 [[VOCE]] custom solution A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. A custom solution can be implemented by the manufacturer if there is no acceptable solution available. The suitability is proven by a risk assessment. [[VOCE]] data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several. [[VOCE]] device-specific parameter Legally relevant parameter with a value that depends on the individual instrument, component and/or module(s) subject to legal control.",
+        "definizione": "[[VOCE]] event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software.",
+        "dopo": "[[VOCE]] fault Difference between the error of indication and the intrinsic error of a measuring instrument. Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic measuring instrument. Note 2: From the definition it follows that a “fault” is a numerical value which is expressed either in a unit of measurement or as a relative value, for instance as a percentage. [[VOCE]] generic attack vector Attack vector defined in Guide 7.2 to address most common attack paths for measuring instruments. [[VOCE]] integrity (of assets) Property of maintaining the consistency of assets. Note 1: Assurance that assets have not been subjected to a",
+        "posizione_caratteri": [
+          13378,
+          13606
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "evento Azione che ha un impatto su una proprietà di sicurezza di un bene all'interno di uno strumento di misura. Nota: Gli esempi per gli eventi sono la modifica di un parametro legalmente rilevante o l'aggiornamento del software legalmente rilevante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.3/2026/WELMEC_Guide_7.3_2026__English_.pdf",
+        "sha256_documento": "fcfd2a548ff563bea8e50b39f565ca26c9712d98bff5a1d7aa693f8800d613ad"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-4",
+      "riferimento": "Terminology, voce \"event\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "evant WELMEC Guide for that component. 6 [[VOCE]] custom solution A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. A custom solution can be implemented by the manufacturer if there is no acceptable solution available. The suitability is proven by a risk assessment. [[VOCE]] data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several. [[VOCE]] device-specific parameter Legally relevant parameter with a value that de-pends on the individual instrument, component and/or module(s) subject to legal control.",
+        "definizione": "[[VOCE]] event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software.",
+        "dopo": "[[VOCE]] fault Difference between the error of indication and the intrinsic error of a measuring instrument. Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic measuring instrument. Note 2: From the definition it follows that a “fault” is a numerical value which is ex-pressed either in a unit of measurement or as a relative value, for in-stance as a percentage. [[VOCE]] generic attack vector Attack vector defined in Guide 7.2 to address most common attack paths for measuring in-struments. [[VOCE]] integrity (of assets) Property of maintaining the consistency of assets. Note 1: Assurance that assets have not been subjected t",
+        "posizione_caratteri": [
+          11354,
+          11582
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "evento Azione che ha un impatto su una proprietà di sicurezza di un bene all'interno di uno strumento di misura. Nota: Gli esempi per gli eventi sono la modifica di un parametro legalmente rilevante o l'aggiornamento del software legalmente rilevante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.4/2026/WELMEC_Guide_7.4_2026__English_.pdf",
+        "sha256_documento": "d97760f259509635658a6b98a13a090579a0cf1e6088bb5b439054e7fccd8026"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-6",
+      "riferimento": "Terminology, voce \"event\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "vant WEL- MEC Guide for that component. 6 [[VOCE]] custom solution A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. A custom solution can be implemented by the manufacturer if there is no acceptable solution available. The suitability is proven by a risk assessment. [[VOCE]] data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several. [[VOCE]] device-specific parameter Legally relevant parameter with a value that depends on the individual instrument, component and/or module(s) subject to legal control.",
+        "definizione": "[[VOCE]] event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software.",
+        "dopo": "[[VOCE]] fault Difference between the error of indication and the intrinsic error of a measuring instrument. Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic measuring instrument. Note 2: From the definition it follows that a “fault” is a numerical value which is expressed either in a unit of measurement or as a relative value, for in-stance as a percentage. [[VOCE]] generic attack vector Attack vector defined in Guide 7.2 to address most common attack paths for measuring in-struments. [[VOCE]] integrity (of assets) Property of maintaining the consistency of assets. Note 1: Assurance that assets have not been subjected to",
+        "posizione_caratteri": [
+          13345,
+          13573
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "evento Azione che ha un impatto su una proprietà di sicurezza di un bene all'interno di uno strumento di misura. Nota: Gli esempi per gli eventi sono la modifica di un parametro legalmente rilevante o l'aggiornamento del software legalmente rilevante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.6/2026/WELMEC_Guide_7.6_2026__English_.pdf",
+        "sha256_documento": "511a1ccea79af3c8726cac60ff1bc9cf99d72295ee8f42385b262bcbe8006781"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È un'azione con cui viene modificato un parametro, un fattore di regolazione o un aggiornamento del software dello strumento.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +303,38 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"event\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 6.06)"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-1 (Terminology, voce \"event\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-2 (Terminology, voce \"event\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-3 (Terminology, voce \"event\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-4 (Terminology, voce \"event\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-6 (Terminology, voce \"event\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -52,5 +351,484 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "evento",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"event\"",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 6.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.308,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aggiorna",
+          "fattore",
+          "modulo",
+          "regolazione"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "bene",
+          "esempi",
+          "eventi",
+          "impatto",
+          "interno",
+          "legalmente",
+          "nota",
+          "proprieta",
+          "rilevante",
+          "sicurezza"
+        ],
+        "termine": "evento",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"event\"",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.308,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aggiorna",
+          "fattore",
+          "modulo",
+          "regolazione"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "bene",
+          "esempi",
+          "eventi",
+          "impatto",
+          "interno",
+          "legalmente",
+          "nota",
+          "proprieta",
+          "rilevante",
+          "sicurezza"
+        ],
+        "termine": "evento",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"event\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.308,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aggiorna",
+          "fattore",
+          "modulo",
+          "regolazione"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "bene",
+          "esempi",
+          "eventi",
+          "impatto",
+          "interno",
+          "legalmente",
+          "nota",
+          "proprieta",
+          "rilevante",
+          "sicurezza"
+        ],
+        "termine": "evento",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"event\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.308,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aggiorna",
+          "fattore",
+          "modulo",
+          "regolazione"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "bene",
+          "esempi",
+          "eventi",
+          "impatto",
+          "interno",
+          "legalmente",
+          "nota",
+          "proprieta",
+          "rilevante",
+          "sicurezza"
+        ],
+        "termine": "evento",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"event\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.308,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aggiorna",
+          "fattore",
+          "modulo",
+          "regolazione"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "bene",
+          "esempi",
+          "eventi",
+          "impatto",
+          "interno",
+          "legalmente",
+          "nota",
+          "proprieta",
+          "rilevante",
+          "sicurezza"
+        ],
+        "termine": "evento",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"event\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.308,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aggiorna",
+          "fattore",
+          "modulo",
+          "regolazione"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "bene",
+          "esempi",
+          "eventi",
+          "impatto",
+          "interno",
+          "legalmente",
+          "nota",
+          "proprieta",
+          "rilevante",
+          "sicurezza"
+        ],
+        "termine": "evento",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 6.06",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.308,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aggiorna",
+          "fattore",
+          "modulo",
+          "regolazione"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "bene",
+          "esempi",
+          "eventi",
+          "impatto",
+          "interno",
+          "legalmente",
+          "nota",
+          "proprieta",
+          "rilevante",
+          "sicurezza"
+        ],
+        "termine": "evento",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 6.06",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.308,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aggiorna",
+          "fattore",
+          "modulo",
+          "regolazione"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "bene",
+          "esempi",
+          "eventi",
+          "impatto",
+          "interno",
+          "legalmente",
+          "nota",
+          "proprieta",
+          "rilevante",
+          "sicurezza"
+        ],
+        "termine": "evento",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 6.06",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.308,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aggiorna",
+          "fattore",
+          "modulo",
+          "regolazione"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "bene",
+          "esempi",
+          "eventi",
+          "impatto",
+          "interno",
+          "legalmente",
+          "nota",
+          "proprieta",
+          "rilevante",
+          "sicurezza"
+        ],
+        "termine": "evento",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 6.06",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.308,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aggiorna",
+          "fattore",
+          "modulo",
+          "regolazione"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "bene",
+          "esempi",
+          "eventi",
+          "impatto",
+          "interno",
+          "legalmente",
+          "nota",
+          "proprieta",
+          "rilevante",
+          "sicurezza"
+        ],
+        "termine": "evento",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 6.06",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "evento",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"event\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "evento",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"event\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "evento",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"event\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "evento",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"event\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "evento",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"event\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "evento",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"event\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "evento",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"event\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "evento",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"event\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "evento",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"event\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "evento",
+        "fonte_1": "welmec-guida-7-4",
+        "riferimento_1": "Terminology, voce \"event\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"event\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
   }
 }

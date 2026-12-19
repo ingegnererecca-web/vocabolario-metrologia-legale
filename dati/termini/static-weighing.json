@@ -8,7 +8,84 @@
   "ambiti": [
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r106-1",
+      "riferimento": "voce 0.3.1.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ically added to indicate the wagon weight 0.3.1.2.2 bogie partial weighing weighing a wagon for each bogie weight on the same load receptor the results are automatically added to indicate the wagon weight 0.3.1.3 weighing-in-motion (WIM) determining the mass of railway vehicles that are in motion 0.3.1.3.1 uncoupled wagon weighing determining the mass of wagons that travel independently across the load receptor(s) (this is usually achieved by means of an incline of the approach to the load receptor) 0.3.1.3.2 coupled wagon weighing determining the individual wagon mass of a train of coupled wagons 0.3.1.3.3 train weighing determining the totalized mass of a number of wagons coupled together",
+        "definizione": "0.3.1.4 static weighing determining the mass of a stationary load",
+        "dopo": "0.3.1.5 wagon mass, WM mass of the single uncoupled wagon combination 0.3.1.5.1 maximum wagon mass largest wagon mass above which a weighing-in-motion result may be subject to an excessive relative error 0.3.1.5.2 minimum wagon mass wagon mass below which a weighing-in-motion result may be subject to an excessive relative error 0.3.1.6 train mass mass of the train combination including all wagon mass and excluding the locomotive 0.3.1.7 axle comprises two wheel assemblies with centers of rotation lying approximately on a common axis extending the full width of the wagon and oriented transversely to the nominal direction of travel of the wagon 0.3.1.8 bogie set of two or more ax",
+        "posizione_caratteri": [
+          23973,
+          24039
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "0.3.1.4 static weighing determining the mass of a stationary load",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "pesatura statica determinazione della massa di un carico fermo",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r106-1-e11.pdf",
+        "sha256_documento": "8e65cc537ef7f51c25f4bcd5660d5ef7e8cad4f56f01299c9233cc4c4717ee0d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r134-1",
+      "riferimento": "voce T.3.1.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ut the intervention of an operator. T.2.10.5 Zero-tracking device Device for maintaining the zero indication within certain limits automatically. T.3 METROLOGICAL CHARACTERISTICS T.3.1 Weighing T.3.1.1 Full-draught weighing Determining the mass of a vehicle that is entirely supported on the load receptor. T.3.1.2 Partial weighing Weighing a vehicle in two or more parts successively on the same load receptor. T.3.1.3 Weighing-in-motion (WIM) Process of determining the vehicle mass, the axle load, and if applicable, the axle-group load of a moving vehicle (i.e. a vehicle crossing over the load receptor of the weighing instrument) by measurement and analysis of the dynamic vehicle tyre forces.",
+        "definizione": "T.3.1.4 Static weighing Weighing vehicles or test loads that are stationary.",
+        "dopo": "T.3.1.5 Vehicle mass (VM) Total mass of the vehicle combination including all connected components. T.3.1.6 Axle Axis comprising two or more wheel assemblies with centers of rotation lying approximately on a common axis extending the full width of the vehicle and oriented transversely to the nominal direction of travel of the vehicle. T.3.1.7 Axle-group Two or more axles included in a defined group and their respective interspaces (or axle spacing). Note: The criteria for defining various axle-groups may be set by national regulations. T.3.1.8 Axle load Fraction of the vehicle mass that is supported via the axle on the load receptor at the time of weighing. T.3.1.9 Single-axle load Axle load",
+        "posizione_caratteri": [
+          23062,
+          23139
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.1.4 Static weighing Weighing vehicles or test loads that are stationary.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Pesatura statica Pesatura di veicoli o di carichi di prova fermi.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r134-1-e06.pdf",
+        "sha256_documento": "0a5a4457f19edf4a85cc722239f0615c50e788e923604b3628f48b65089958a3"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la determinazione della massa di un carico fermo.",
     "etichetta": "spiegazione della redazione",
@@ -32,6 +109,18 @@
     {
       "quando": "2026-12-18T01:49:13+00:00",
       "cosa": "controllo di qualità: esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r106-1 (voce 0.3.1.4)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r134-1 (voce T.3.1.4)"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -55,5 +144,34 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-18"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.254,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "carico",
+          "determinazione",
+          "fermo",
+          "massa"
+        ],
+        "solo_nella_seconda": [
+          "carichi",
+          "fermi",
+          "prova",
+          "veicoli"
+        ],
+        "termine": "static-weighing",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.3.1.4",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.3.1.4",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

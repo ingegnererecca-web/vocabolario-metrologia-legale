@@ -8,7 +8,84 @@
   "ambiti": [
     "Strumenti di misura"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r059-1",
+      "riferimento": "voce 2.3.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "d measurement range, as opposed to the variation in measured values at one point of the range Note: In this Recommendation, reference to a resulting ‘mean’ value is reserved for the mean of replicated measurements, i.e. the mean of measured values on the same test sample (usually taken under repeatability conditions). 2.3.3 auxiliary battery battery that is (a) mounted in, or connected to, an instrument that can also be powered by the mains power, and (b) capable of completely powering the instrument for a reasonable period of time. 2.3.4 back-up battery battery intended to power specific functions of an instrument in the absence of the primary power supply. Example: to preserve stored data",
+        "definizione": "2.3.5 calibration equation; calibration set of calibration coefficients for one type of grain to convert raw instrument data into a moisture content measurement Note: Both these terms are used in the same context as ‘calibration function’ in Note 1 of VIM 2.39.",
+        "dopo": "2.3.6 checking facility facility incorporated in a measuring instrument and which enables significant faults to be detected and acted upon Note: “Acted upon” refers to any adequate response by the measuring instrument (luminous signal, acoustic signal, prevention of the measurement process, etc.). 2.3.7 enabling/inhibiting sealable hardware physically sealable hardware, such as a two-position switch, located on a remotely configurable device, that enables and inhibits the capability to receive adjustment values or changes to sealable configuration parameters from a remote device 2.3.8 error shift with reference to a certified measurement standard: difference between the mean error of indicat",
+        "posizione_caratteri": [
+          26751,
+          27027
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.5 calibration equation; calibration set of calibration coefficients for one type of grain to convert raw instrument data into a moisture content measurement",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "equazione di taratura; taratura insieme dei coefficienti di taratura per un tipo di cereale, che convertono i dati grezzi dello strumento in una misurazione dell'umidità",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r059-1-e16.pdf",
+        "sha256_documento": "f634e15d4e4a1966083ea9b4586920bfd69ec74e276a87a765e384f97d8c9844"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r146-1",
+      "riferimento": "voce 2.2.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ues. The limiting values for y and SEP in 4.5, Table 4 shall be observed in order to deem a calibration as sufficiently accurate. 2.2.2 average error shift algebraic mean of error shift values calculated from samples of the same grain type with different protein (P MB ) levels Note: The resulting ‘average’ value is indicative of the average variation over the encompassed measurement range, as opposed to the variation in measured values at one point of the range. In this Recommendation, reference to a resulting ‘mean’ value is reserved for the mean of replicated measurements, i.e. the mean of measured values on the same test sample (usually taken under repeatability conditions).",
+        "definizione": "2.2.3 calibration equation; calibration set of calibration coefficients for one type of grain to convert raw instrument data into a protein content measurement Note: Both these terms are used in the same context as ‘calibration function’ in Note 1 of VIM 2.39.",
+        "dopo": "2.2.4 cryptographic means [further information in OIML D 31:2008, 3.1.11] encryption of data by the sender (storing or transmitting program) and decryption by the receiver (reading program) with the purpose of hiding information from unauthorized persons electronic signing of data with the purpose of enabling the receiver or user of the data to verify the origin of the data, i.e. to prove their authenticity 2.2.5 error shift difference between the mean error of indication while one or more influence quantities are varied within the rated operating conditions and the mean intrinsic error of a measuring instrument with reference to a certified measurement standard Refer to Table 2 for the rele",
+        "posizione_caratteri": [
+          14673,
+          14934
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.3 calibration equation; calibration set of calibration coefficients for one type of grain to convert raw instrument data into a protein content measurement",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "equazione di taratura; taratura insieme di coefficienti di taratura per un tipo di cereale, per convertire i dati grezzi dello strumento in una misurazione del contenuto di proteine",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r146-1-e16.pdf",
+        "sha256_documento": "434342d6d9336c9afa722923e32835c634f05d18ce819ee599db2be80880bc1d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È l'insieme di coefficienti che, per un tipo di cereale, trasforma i dati grezzi dello strumento in un valore di umidità.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r059-1 (voce 2.3.5)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da oiml-r146-1 (voce 2.2.3)"
+    },
+    {
+      "quando": "2026-12-19T12:09:04+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -58,5 +147,32 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:04+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.713,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "convertono",
+          "dell",
+          "umidita"
+        ],
+        "solo_nella_seconda": [
+          "contenuto",
+          "convertire",
+          "proteine"
+        ],
+        "termine": "calibration-equation-calibration",
+        "fonte_1": "oiml-r059-1",
+        "riferimento_1": "voce 2.3.5",
+        "fonte_2": "oiml-r146-1",
+        "riferimento_2": "voce 2.2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

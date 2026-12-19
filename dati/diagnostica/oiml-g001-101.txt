@@ -1,0 +1,439 @@
+### LUNGHEZZA 242248 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+G UIDE
+OIML G 1-101
+Edition 2008 (E)
+Evaluation of measurement data -
+Supplement 1 to the "Guide to the expression
+of uncertainty in measurement" - Propagation of
+distributions using a Monte Carlo method
+Evaluation des données de mesure -
+Supplément 1 du “Guide pour l’expression
+de l’incertitude de mesure” - Propagation de
+distributions par une méthode de Monte Carlo
+)E(
+8002
+ORGANISATION INTERNATIONALE
+noitidE
+DE MÉTROLOGIE LÉGALE
+INTERNATIONAL ORGANIZATION
+101-1GLMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+_________________________________________________________________________________________________________________________________________________________________________________________________________________________
+Contents
+OIML Foreword ............................................................................................................................................... 3
+Notice ............................................................................................................................................................... 4
+JCGM 101:2008 ............................................................................................................................................... 5
+[[PAGINA 3]]
+_________________________________________________________________________________________________________________________________________________________________________________________________________________________
+OIML Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national
+metrological services, or related organizations, of its Member States. The main categories of OIML
+publications are:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics, required of certain measuring instruments and which specify methods
+and equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are intended to
+harmonize and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are intended to
+give guidelines for the application of certain requirements to legal metrology; and
+• International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Technical Committees or
+Subcommittees which comprise representatives from the Member States. Certain international and regional
+institutions also participate on a consultation basis. Cooperative agreements have been established between
+the OIML and certain institutions, such as ISO and the IEC, with the objective of avoiding contradictory
+requirements. Consequently, manufacturers and users of measuring instruments, test laboratories, etc. may
+simultaneously apply OIML publications and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E) and
+translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are
+intended to provide information and advice, and are written solely from the viewpoint of their author,
+without the involvement of a Technical Committee or Subcommittee, nor that of the CIML. Thus, they do
+not necessarily represent the views of the OIML.
+This publication – reference OIML G 1-101:2008 (E), contains a reproduction of document JCGM 101:2008
+that was developed by the Joint Committee for Guides in Metrology (JCGM), in which OIML participates
+and is published as an OIML Guide following the terms of the JCGM Charter.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 4]]
+_________________________________________________________________________________________________________________________________________________________________________________________________________________________
+NPL in the UK offers software to support the examples of GUM Supplement 1. This software can be
+https://scicomp.npl.co.uk/eurometros/gen_report.php?category=distributions&pkey=24
+Additionally, to run the software, it is necessary to install Matlab's run-time libraries. An installer for these
+Notice
+downloaded from:
+libraries is available from
+http://scicomp.npl.co.uk/software/mcrinstaller/MCRInstaller.exe
+[[PAGINA 5]]
+Joint Committee for Guides in Metrology JCGM
+2008
+Evaluation of measurement data — Supplement 1 to the
+“Guide to the expression of uncertainty in measurement” —
+Propagation of distributions using a Monte Carlo method
+E´valuation des donn´ees de mesure – Suppl´ement 1 du “Guide pour l’expression de
+l’incertitude de mesure” — Propagation de distributions par une m´ethode de Monte
+Carlo
+(cid:13)c JCGM 2008— All rights reserved
+[[PAGINA 6]]
+(cid:13)c JCGM 2008
+CopyrightofthisJCGMguidancedocumentissharedjointlybytheJCGMmemberorganizations(BIPM,IEC,IFCC,
+ILAC, ISO, IUPAC, IUPAP and OIML).
+Copyright
+EvenifelectronicversionsareavailablefreeofchargeonthewebsiteofoneormoreoftheJCGMmemberorganizations,
+economic and moral copyrights related to all JCGM publications are internationally protected. The JCGM does not,
+without its written authorisation, permit third parties to rewrite or re-brand issues, to sell copies to the public, or to
+broadcast or use on-line its publications. Equally, the JCGM also objects to distortion, augmentation or mutilation
+of its publications, including its titles, slogans and logos, and those of its member organizations.
+Official versions and translations
+The only official versions of documents are those published by the JCGM, in their original languages.
+The JCGM’s publications may be translated into languages other than those in which the documents were originally
+published by the JCGM. Permission must be obtained from the JCGM before a translation can be made. All translationsshouldrespecttheoriginalandofficialformatoftheformulæandunits(withoutanyconversiontootherformulæ
+or units), and contain the following statement (to be translated into the chosen language):
+All JCGM’s products are internationally protected by copyright. This translation of the original JCGM
+document has been produced with the permission of the JCGM. The JCGM retains full internationally
+protected copyright on the design and content of this document and on the JCGM’s titles, slogan and
+logos. The member organizations of the JCGM also retain full internationally protected right on their titles,
+slogans and logos included in the JCGM’s publications. The only official version is the document published
+by the JCGM, in the original languages.
+The JCGM does not accept any liability for the relevance, accuracy, completeness or quality of the information and
+materialsofferedinanytranslation. AcopyofthetranslationshallbeprovidedtotheJCGMatthetimeofpublication.
+Reproduction
+TheJCGM’spublicationsmaybereproduced, providedwrittenpermissionhasbeengrantedbytheJCGM.Asample
+of any reproduced document shall be provided to the JCGM at the time of reproduction and contain the following
+statement:
+This document is reproduced with the permission of the JCGM, which retains full internationally protected
+copyright on the design and content of this document and on the JCGM’s titles, slogans and logos. The
+member organizations of the JCGM also retain full internationally protected right on their titles, slogans
+and logos included in the JCGM’s publications. The only official versions are the original versions of the
+documents published by the JCGM.
+Disclaimer
+The JCGM and its member organizations have published this document to enhance access to information about
+metrology. They endeavor to update it on a regular basis, but cannot guarantee the accuracy at all times and shall
+not be responsible for any direct or indirect damage that may result from its use. Any reference to commercial
+products of any kind (including but not restricted to any software, data or hardware) or links to websites, over which
+the JCGM and its member organizations have no control and for which they assume no responsibility, does not imply
+any approval, endorsement or recommendation by the JCGM and its member organizations.
+ii (cid:13)c JCGM 2008— All rights reserved
+[[PAGINA 7]]
+Contents Page
+Foreword. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . vi
+Introduction. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . vii
+1 Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+2 Normative references. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+3 Terms and definitions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+4 Conventions and notation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+5 Basic principles. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+5.1 Main stages of uncertainty evaluation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+5.2 Propagation of distributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+5.3 Obtaining summary information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+5.4 Implementations of the propagation of distributions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+5.5 Reporting the results . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+5.6 GUM uncertainty framework. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+5.7 Conditions for valid application of the GUM uncertainty framework for linear models. . . . . . . . . . . . . . 12
+5.8 Conditions for valid application of the GUM uncertainty framework for non-linear models . . . . . . . . . . 13
+5.9 Monte Carlo approach to the propagation and summarizing stages. . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+5.10Conditions for the valid application of the described Monte Carlo method . . . . . . . . . . . . . . . . . . . . . . 14
+5.11Comparison of the GUM uncertainty framework and the described Monte Carlo method . . . . . . . . . . . 16
+6 Probability density functions for the input quantities. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+6.1 General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+6.2 Bayes’ theorem. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+6.3 Principle of maximum entropy
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 131980)
+CM 106 0.00 2.00 [–3.92, 3.92]
+Adaptive MCM 1.23×106 0.00 2.00 [–3.92, 3.93] 0.00 0.01 Yes
+Adaptive MCM 1.02×106 0.00 2.00 [–3.92, 3.92] 0.00 0.00 Yes
+Analytical 0.00 2.00 [–3.92, 3.92]
+Figure 6 — Approximations for the model (21), with each X i assigned a standard Gaussian PDF, to the PDF
+for Y provided by (a) the GUM uncertainty framework and (b) MCM (9.2.2.6, 9.2.3.3). “Unit” denotes any
+unit
+9.2.2.7 Columns6to8oftable2alsoshowstheresultsofapplyingthevalidationproceduresof8.1and8.2. Using
+theterminologyof7.9.2,n dig =2,sincetwosignificantdecimaldigitsinu(y)aresought. Hence,u(y)=2.0=20×10−1,
+and so c=20 and ‘=−1. Thus, according to 7.9.2, the numerical tolerance is
+δ = ×10−1 =0.05.
+36 (cid:13)c JCGM 2008— All rights reserved
+[[PAGINA 49]]
+The magnitudes d low and d high of the endpoint differences (expressions (19) and (20)) are shown in table 2 for the
+two applications of the adaptive Monte Carlo procedure. Also shown is whether the GUM uncertainty framework has
+been validated for δ =0.05.
+9.2.2.8 Figure 7 shows the length y high −y low of the 95 % coverage interval for Y (see 7.7), as a function of the
+probability at its left-hand endpoint, determined from G. As expected for a symmetric PDF, the interval takes its
+shortest length when symmetrically located with respect to the expectation.
+Figure 7 — The length of the 95 % coverage interval, as a function of the probability at its left-hand
+endpoint, for the discrete representation G of the distribution function obtained by applying MCM to the
+model (21) (9.2.2.8, 9.4.2.2.11)
+9.2.2.9 Subclause 9.4 provides an example of an asymmetric PDF for which the shortest coverage interval differs
+appreciably from the probabilistically symmetric coverage interval.
+9.2.3 Rectangularly distributed input quantities with the same width
+9.2.3.1 Assign a rectangular PDF to each X i , so that X i has an expectation of zero and a standard deviation of
+unity (in contrast to 9.2.2.1 where a Gaussian PDF is assigned). Again, the best estimates of the X i are x i = 0,
+i=1,2,3,4, with associated standard uncertainties u(x i )=1.
+9.2.3.2 By following the analogous steps of 9.2.2.3 to 9.2.2.5, the results in table 3 were obtained. The analytic
+√
+solution for the endpoints of the probabilistically symmetric 95 % coverage interval, viz. ±2 3[2−(3/5)1/4]≈±3.88,
+was obtained as described in annex E.
+Table 3 — As table 2, but for rectangular PDFs, with the X i having the same expectations and standard
+deviations (9.2.3.2, 9.2.3.3, 9.2.3.4)
+Method M y u(y) Probabilistically symmetric d low d high GUF validated
+95 % coverage interval (δ=0.05)?
+GUF 0.00 2.00 [–3.92, 3.92]
+MCM 105 0.00 2.01 [–3.90, 3.89]
+MCM 106 0.00 2.00 [–3.89, 3.88]
+MCM 106 0.00 2.00 [–3.88, 3.88]
+Adaptive MCM 1.02×106 0.00 2.00 [–3.88, 3.89] 0.04 0.03 Yes
+Adaptive MCM 0.86×106 0.00 2.00 [–3.87, 3.87] 0.05 0.05 No
+Analytical 0.00 2.00 [–3.88, 3.88]
+9.2.3.3 Figure8showsthecounterpartoffigure6inthiscase. Bycomparisonwithfigure6,somemodestdifferences
+betweentheapproximationstothePDFscanbeseen. TheGUMuncertaintyframeworkprovidesexactlythesamePDF
+forY whenthePDFsfortheX i areGaussianorrectangular,becausetheexpectationsofthesequantitiesareidentical,
+(cid:13)c JCGM 2008— All rights reserved 37
+[[PAGINA 50]]
+asarethestandarddeviations,inthetwocases. ThePDFprovidedbyMCMtakessmallervaluesthanthoseprovided
+by the GUM uncertainty framework in the neighbourhood of the expectation and to a smaller extent towards the
+tails. It takes slightly greater values in the flanks. The endpoints of the coverage intervals provided are again almost
+visually indistinguishable, but table 3 shows small differences.
+9.2.3.4 The probabilistically symmetric 95 % coverage interval determined on the basis of the GUM un-certainty framework is in this case slightly more conservative than that obtained analytically. As for normally distributed quantities, the validation procedure was applied (columns 6 to 8 of table 3). As before,
+n dig =2, u(y)=20×10−1, c=20, ‘=−1 and δ =0.05. The endpoint differences d low and d high are larger than
+for the case of normally distributed quantities (table 2). For the first of the two applications of the adaptive Monte
+Carlo procedure, the GUM uncertainty framework is validated. For the second application, it is not validated, althoughd low andd high forthisapplicationareclosetothenumericaltoleranceδ =0.05(seenifmoredecimaldigitsthan
+in table 3 are considered). Different validation results such as these are an occasional consequence of the stochastic
+nature of the Monte Carlo method, especially in a case such as that here.
+Figure 8 — The counterpart of figure 6 for quantities having the same expectations and standard deviations,
+but rectangular PDFs (9.2.3.3)
+9.2.4 Rectangularly distributed input quantities with different widths
+9.2.4.1 Consider the example of 9.2.3, except that X 4 has a standard deviation of ten rather than unity. Table 4
+contains the results obtained.
+9.2.4.2 The numbers M of Monte Carlo trials taken by th
+
+### PRIMA OCCORRENZA DI 'terms and definitions' (pos 9623)
+ . . . . . . . . . . vi
+Introduction. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . vii
+1 Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+2 Normative references. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+3 Terms and definitions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+4 Conventions and notation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+5 Basic principles. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+5.1 Main stages of uncertainty evaluation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+5.2 Propagation of distributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+5.3 Obtaining summary information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+5.4 Implementations of the propagation of distributions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+5.5 Reporting the results . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+5.6 GUM uncertainty framework. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+5.7 Conditions for valid application of the GUM uncertainty framework for linear models. . . . . . . . . . . . . . 12
+5.8 Conditions for valid application of the GUM uncertainty framework for non-linear models . . . . . . . . . . 13
+5.9 Monte Carlo approach to the propagation and summarizing stages. . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+5.10Conditions for the valid application of the described Monte Carlo method . . . . . . . . . . . . . . . . . . . . . . 14
+5.11Comparison of the GUM uncertainty framework and the described Monte Carlo method . . . . . . . . . . . 16
+6 Probability density functions for the input quantities. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+6.1 General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+6.2 Bayes’ theorem. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+6.3 Principle of maximum entropy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+6.4 Probability density function assignment for some common circumstances . . . . . . . . . . . . . . . . . . . . . . . 19
+6.4.1 General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+6.4.2 Rectangular distributions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+6.4.3 Rectangular distributions with inexactly prescribed limits. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+6.4.4 Trapezoidal distributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+6.4.5 Triangular distributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+6.4.6 Arc sine (U-shaped) distributions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+6.4.7 Gaussian distributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+6.4.8 Multivariate Gaussian distributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+6.4.9 t-distributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+6.4.10Exponential distributions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+6.4.11Gamma distributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+6.5 Probability distributions from previous uncertainty calculations. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+7 Implementation of a Monte Carlo method . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+7.1 General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 209988)
+.1 Whenthe input quantities are correlated, the uncertaintymatrix associatedwiththe bestestimates ofthe
+input quantities is given in formulæ (27).
+F.3.2.2 The application of GUM subclause 5.2.2 gives
+#(cid:12)
+"(cid:18) (cid:19)2 (cid:18) (cid:19)2
+∂f ∂f ∂f ∂f (cid:12)
+u2(δy) = u2(x 1 )+ u2(x 2 )+2 r(x 1 ,x 2 )u(x 1 )u(x 2 ) (cid:12)
+∂X ∂X ∂X ∂X (cid:12)
+1 2 1 2
+(cid:12)X=x
+= 4x2u2(x 1 1 )+4x2u2(x 2 2 )+8r(x 1 ,x 2 )x 1 x 2 u(x 1 )u(x 2 ). (F.7)
+(cid:13)c JCGM 2008— All rights reserved 71
+[[PAGINA 84]]
+Annex G
+Glossary of principal symbols
+A random variable representing the lower limit of a rectangular distribution with inexactly prescribed
+limits
+a lower limit of the interval in which a random variable is known to lie
+a midpoint of the interval in which the lower limit A of a rectangular distribution with inexactly pre-scribed limits is known to lie
+B random variable representing the upper limit of a rectangular distribution with inexactly prescribed
+limits
+b upper limit of the interval in which a random variable is known to lie
+b midpoint of the interval in which the upper limit B of a rectangular distribution with inexactly
+prescribed limits is known to lie
+CTrap(a,b,d) rectangular distribution with inexactly prescribed limits (curvilinear trapezoid distribution) with parameters a, b, and d
+Cov(X i ,X j ) covariance for two random variables X i and X j
+c n dig -decimal digit integer
+c i ith sensitivity coefficient, obtained as the partial derivative of the model f for the measurement with
+respecttotheithinputquantityX i evaluatedatthevectorestimatexofthevectorinputquantityX
+d semi-width of the intervals in which the lower and upper limits A and B of a rectangular distribution
+with inexactly prescribed limits are known to lie
+d high absolute value of the difference between the right-hand endpoints of the coverage intervals provided
+by the GUM uncertainty framework and a Monte Carlo method
+d low absolute value of the difference between the left-hand endpoints of the coverage intervals provided by
+the GUM uncertainty framework and a Monte Carlo method
+e base of the natural logarithm
+E(X) expectation of a random variable X
+E(X) vector expectation of a vector random variable X
+E(Xr) rth moment of a random variable X
+Ex(λ) exponential distribution with parameter λ
+f mathematical model of measurement, expressed as a functional relationship between an output quantity Y and the input quantities X 1 ,...,X N on which Y depends
+G discrete representation of the distribution function G Y (η) for the output quantity Y from a Monte
+Carlo procedure
+G(α,β) gamma distribution with parameters α and β
+72 (cid:13)c JCGM 2008— All rights reserved
+[[PAGINA 85]]
+g X (ξ) probability density function with variable ξ for the input quantity X
+g X (ξ) joint(multivariate)probabilitydensityfunctionwithvectorvariableξ forthevectorinputquantityX
+g Xi (ξ i ) probability density function with variable ξ i for the input quantity X i
+G Y (η) distribution function with variable η for the output quantity Y
+Ge Y (η) continuous approximation to the distribution function G Y (η) for the output quantity Y
+g Y (η) probability density function with variable η for the output quantity Y
+g (η) derivative of Ge Y (η) with respect to η, providing a numerical approximation to the probability density
+eY
+function g Y (η) for the output quantity Y
+J smallest integer greater than or equal to 100/(1−p)
+k p coverage factor corresponding to the coverage probability p
+‘ integer in the representation c×10‘ of a numerical value, where c is an n dig -decimal digit integer
+M number of Monte Carlo trials
+N number of input quantities X 1 ,...,X N
+N(0,1) standard Gaussian distribution
+N(µ,σ2) Gaussian distribution with parameters µ and σ2
+N(µ,V) multivariate Gaussian distribution with parameters µ and V
+n number of indications in a series
+n dig number of significant decimal digits regarded as meaningful in a numerical value
+Pr(z) probability of the event z
+p coverage probability
+q integer part of pM +1/2
+q number of objects counted in a sample of specified size
+R upper triangular matrix
+R(0,1) standard rectangular distribution over the interval [0, 1]
+R(a,b) rectangular distribution over the interval [a, b]
+r(x i ,x j ) correlation coefficient associated with the estimates x i and x j of the input quantities X i and X j
+s standard deviation of a series of n indications x 1 ,...,x n
+s p pooled standard deviation obtained from several series of indications
+> superscript denoting matrix transpose
+(cid:13)c JCGM 2008— All rights reserved 73
+[[PAGINA 86]]
+s z standarddeviationassociatedwiththeaveragezofthevaluesz(1),...,z(h)inanadaptiveMonteCarlo
+procedure,wherez maydenoteanestimatey oftheoutputquantityY,thestandarduncertaintyu(y)
+associated with y, or the left-hand endpoint y low or right-hand endpoint y high of a coverage interval
+for Y
+T(a,b) triangular distribution over the interval [a, b]
+Trap(a,b,β) trapezoidal distribution over the interval [a, b] with parameter β
+t 
+
+### PRIMA OCCORRENZA DI 'n. 93' (pos 231974)
+ . . . . . . . . . . . . . . . . 6.4.11
+assignment to a quantity . . . . . . . . . . . . . . . . . 6.4.11.1
+expectation and variance. . . . . . . . . . . . . . . . .6.4.11.3
+probability density function . . . . . . . . . . . . . . 6.4.11.2
+sampling from . . . . . . . . . . . . . . . . . . . . . . . . . . . 6.4.11.4
+gamma function . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.5, 6.4.9.3
+Gaussian distribution . 3.4, 5.6–5.8, 5.11.6, 6.4.7, 9.2.2,
+9.4.1.8, 9.4.2.2.5, 9.4.2.3.2, D.3
+[[PAGINA 93]]
+assignment to a quantity 6.4.7.1, 9.3.1.4, 9.5.2.7.2,
+F.3.1.1
+expectation and variance . . . . . . . . . . . . . . . . . . 6.4.7.3
+probability density function . . . . . . . . . . . 3.4, 6.4.7.2
+sampling from. . . . . . . . . . . . . . . . . . . . . . . .6.4.7.4, C.4
+GUF. . . . . . . . .see GUM uncertainty framework (GUF)
+Guide to the expression of uncertainty in measurement
+(GUM) . . . . . . . . . . . . . . . . . . . 2, 3, 4.15, 5.6.1, A
+GUM . . . see Guide to the expression of uncertainty in
+measurement (GUM)
+GUM uncertainty framework (GUF). . . . .1, 3.18, 4.15,
+5.1.2, 5.4.2, 5.6, 5.10.2, F.3
+comparison with a Monte Carlo method . . . . . 5.11
+conditions for linear models. . . . . . . . . . . . . . . . . . .5.7
+conditions for non-linear models . . . . . . . . . . . . . . 5.8
+example . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9.1–9.5
+validation of. . . .8.1, 9.1.2, 9.2.2.7, 9.2.3.4, 9.2.4.5,
+9.3.2.6
+with higher-order terms 5.8.1, 8.1.2, 9.1.1, 9.3.2.1,
+9.3.2.6, 9.4.2.1.3, 9.4.2.2.1
+I
+indications, analysis of a series of . . 5.11.2, 6.1.3, 6.2.1,
+6.2.2, 6.3.1, 6.4.9.2, 6.4.9.4, 6.4.9.6, 9.5.1.3,
+9.5.2.3.1, 9.5.2.4.1
+input quantities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4.1, 5.1.1
+International vocabulary of basic and general terms in
+metrology (VIM) . . . . . . . . . . . . . . . . . . 2, 3, 4.15
+K
+knowledge
+about a quantity, incomplete . . . . . . . . . . . . . . . . 6.3.2
+about a quantity, prior. . . . . . . . . . . . . . . . . . . . .5.11.2
+about an input quantity . . . . . . . . . . . . . . 5.1.1, 6.1.6
+L
+level of confidence . . . . . . . . . . . . . . . . . . . . 3.13, 4.11, 7.9.4
+M
+MCM . . . . . . . . . . . . . . . see Monte Carlo method (MCM)
+mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5.3.4, 5.10.1, 7.5.1
+model of measurement. . . . . . . . . . . . . . . . . . . .1, 4.1, 5.1.1
+additive. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .9.2.1
+calibration of gauge block . . . . . . . . . . . . . . . . . 9.5.1.5
+calibration of mass standards. . . . . . . . . . . . . .9.3.1.3
+calibration of microwave power meter . . . . . 9.4.1.5
+linear. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .5.4.2, 5.7
+non-linear . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5.4.4, 5.8
+moment. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .3.9
+Monte Carlo method (MCM) 3.19, 4.15, 5.2, 5.4.1, 5.9,
+6.5, 7, 8.1.1, A.1, B.1, C.1.1, D.3
+adaptive procedure . . . . . . . . . . . . . . . . . . . . . . . . . . . 7.9
+comparison with GUM uncertainty framework5.11
+computation time. . . . . . . . . . . . . . . . . . . . . . . . . . . . .7.8
+conditions for application. . . . . . . . . . . . . . . . . . . .5.10
+example . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9.1–9.5
+number of trials . . . . . . . . . . . . . . . . . . . . . . . . 7.2, 7.9.1
+sampling from probability distributions . . . . . . . 7.3
+(cid:13)c JCGM 2008— All rights reserved
+multivariate Gaussian distribution . . . . . 6.4.8, 9.4.3.1.3
+assignment to a vector quantity . . . 6.4.8.1, 9.4.1.4
+expectation and covariance matrix . . . . . . . . 6.4.8.3
+probability density function . . . . . . . . . . . . . . . 6.4.8.2
+sampling from. . . . . . . . . . . . . . . . . . . . . . . .6.4.8.4, C.5
+mutual uncertainty. . . . . . . . . . . . . . . . . . . . . . . . .3.11, 5.6.3
+N
+normal distribution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.4
+numerical tolerance3.20, 5.1.3, 7.2.1, 7.2.3, 7.9.1, 7.9.2,
+7.9.4, 8.1.3, 8.2, 9.1.2, 9.2.2.3, 9.2.2.4, 9.2.2.7,
+9.2.4.2, 9.2.4.5, 9.3.2.2, 9.3.2.6, 9.5.3.2
+O
+output quantity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4.1, 5.1.1
+P
+partial derivative . . . 5.6.3, 5.8.1, 5.11.4, 5.11.6, 9.3.1.3,
+9.3.2.5, 9.4.2.2.1, 9.4.2.2.4, B.1, F.3.1.2
+PDF . . . . . . . . . . see probability density function (PDF)
+Poisson distribution . . . . . . . . . . . . . . . . . . . . . . . . . . 6.4.11.1
+principle of maximum entropy . . . . . . 6.1.1, 6.3, 6.4.2.1,
+6.4.3.1, 6.4.6.1, 6.4.7.1, 6.4.10.1
+probability . . . . . . . . 3.1, 3.2, 5.1.2, 5.11.2, 7.5.1, 9.2.2.8,
+9.4.2.2.9, 9.4.2.2.11, 9.5.2.9.1, 9.5.2.10.1, D.2
+probability density function (PDF) . . 3.3, 4.2, 4.3, 4.15
+asymmetric . . . . . . . . . . . . . . . . . . . . . . . . . . . 5.3.4, 5.3.6
+for input quantities5.1.1, 5.1.2, 5.4.4, 5.6.2, 5.11.2,
+5.11.4, 6, 6.1.3, 6.1.5, 6.2–6.4, 7.3, 7.4.1, 7.6,
+7.8.1
+for 

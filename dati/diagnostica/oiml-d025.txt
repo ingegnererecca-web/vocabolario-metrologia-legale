@@ -1,0 +1,331 @@
+### LUNGHEZZA 18577 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML D 25
+D OCUMENT Edition 2010 (E)
+(Edition 1996 with updated references)
+Vortex meters used in measuring systems for fluids
+Compteurs à vortex utilisés dans les ensembles de mesurage de fluides
+)E(
+0102
+ORGANISATION INTERNATIONALE
+noitidE DE MÉTROLOGIE LÉGALE
+D
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+BIML, 2010-06-30
+Updated references
+OIML TC 8 updated the following references in this Publication in 2010:
+Chapter Reference Document New or complete reference
+p.4, International vocabulary of basic and general
+VIM:1993 OIML V 2-200:2010
+Terminology terms in metrology
+p.4,
+VML:1978 Vocabulary of legal metrology OIML V 1:2000
+Terminology
+Measurement of fluid flow in closed conduits -
+p.4, Flowrate measurements by means of vortex
+ISO/CD12764 ISO/TR 12764:1997
+Terminology shedding flowmeters inserted in circular cross
+section conduits running full
+[[PAGINA 3]]
+CONTENTS
+Foreword .................................................................................................................................................................3
+1 Scope ............................................................................................................................................................4
+2 Terminology.................................................................................................................................................4
+3 Metrological characteristics.........................................................................................................................8
+4 Evaluation of the metrological performance of vortex meters ...................................................................8
+5 Installation conditions..................................................................................................................................9
+6 Application notes (advantage and disadvantage)......................................................................................11
+Annex A Experimental data ..............................................................................................................................12
+[[PAGINA 4]]
+Foreword
+The International Organization of Legal Metrology
+(OIML) is a worldwide, intergovernmental
+organization whose primary aim is to harmonize the
+regulations and metrological controls applied by the
+national metrological services, or related
+organizations, of its Member States.
+The two main categories of OIML publications are:
+• International Recommendations (OIML R),
+which are model regulations that establish the
+metrological characteristics required of certain
+measuring instruments and which specify
+methods and equipment for checking their
+conformity; the OIML Member States shall
+implement these Recommendations to the greatest
+possible extent;
+• International Documents (OIML D), which are
+informative in nature and intended to improve the
+work of the metrological services.
+OIML Draft Recommendations and Documents are
+developed by technical committees or subcommittees
+which are formed by the Member States. Certain
+international and regional institutions also participate
+on a consultation basis.
+Cooperative agreements are established between
+OIML and certain institutions, such as ISO and IEC,
+with the objective of avoiding contradictory
+requirements; consequently, manufacturers and users
+of measuring instruments, test laboratories, etc. may
+apply simultaneously OIML publications and those of
+other institutions.
+International Recommendations and International
+Documents are published in French (F) and English
+(E) and are subject to periodic revision.
+This publication – reference OIML D 25 (E), edition
+1996 – was developped within the OIML technical
+committee TC 8 Measurement of quantities of fluids.
+It was approved by the International Committee of
+Legal Metrology in 1994.
+OIML publications may be obtained from the
+Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (0)1 48 78 12 82 and 42 85 27 11
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 5]]
+VORTEX METERS USED IN MEASURING SYSTEMS FOR FLUIDS
+1 Scope
+This International Document describes the general metrological characteristics and performances
+attainable by measuring systems for fluids fitted with vortex meters and specifies the installation and testing
+conditions which should be fulfilled for these performances to be actually obtained.
+Safety matters are not subject to metrological control and are therefore not dealt with in this Document.
+2 Terminology
+The general terms used in this Document are in accordance with the International vocabulary of basic and
+general terms in metrology (VIM, 1993 edition) and the Vocabulary of legal metrology (VML, 1978 edition).
+For other terms used in this Document, please refer to ISO/CD12764 Measurement of fluid flow in closed
+conduits - Flowrate measurement by means of vortex shedding flowmeters inserted in circular cross section
+conduits running full.
+2.1 Vortex meter
+A vortex meter operates by sensing vortices shed from alternative sides of a bluff body located in the
+flowing fluid. The frequency of vortex shedding is dependant on the Reynolds number of the fluid.
+A vortex meter consists of four basic components as shown in Figure 1.
+[[PAGINA 6]]
+Typical arrangement of a measuring system fitted with a vortex meter is shown in Figure 2.
+2.2 K-factor
+The K-factor, in pulses per unit volume, is the ratio of the meter output (in number of pulses) to the
+corresponding total volume of fluid passing through the meter during the measuring period.
+The variations in the K-factor may be presented as a function of either the pipe Reynolds number or of the
+flowrate under a specific set of thermodynamic conditions (see Figure 3).
+The mean K-factor is commonly used and defined by:
+K max +K min
+K mean =
+where:
+K max is the maximum K-factor over a designated linear range, and
+K min is the minimum K-factor over the same linear range.
+[[PAGINA 7]]
+The K-factor may change in line with pressure and thermal effects on the body of the meter (see 4.5).
+The manufacturer of the meter should be consulted on the difference, if any, of the K-factor between liquid
+and gas, and between pipe schedules of the adjacent pipe.
+Note: The K-factor is the function of the Reynolds number. In this Document all the characteristics are given
+in relation to the Reynolds number. However, in legal metrology the characteristics are normally given
+in relation to the flowrate, which can be obtained from the Reynolds number.
+2.3 Linearity
+Linearity, L, refers to the constancy of the K-factor over a specific range, either defined by the pipe
+Reynolds number or by the flowrate (see Figure 3).
+This linear range is usually specified by a band defined by maximum and minimum K-factors, within
+which the K-factor is assumed to be equal to K mean .
+In equation form, linearity is defined as:
+K max −K
+L=± min×100%
+2×K mean
+The upper and lower limits of this range can be specified by the manufacturer either as a maximum and
+minimum Reynolds number range or as a flowrate range of a specified fluid and other meter design
+limitations such as fluid velocity profile, viscosity, density, pressure, temperature or installation effects (see
+clause 5).
+2.4 Meter accuracy
+When a complete meter is tested as one unit the following formula applies:
+I−V
+for the complete meter: E meter = ×100%
+V
+When the test is divided into separate transducer and calculator/indicator tests, the following formulae
+apply:
+N
+for the transducer: K tran =
+V
+N
+for the calculator/indicator: K calc =
+I
+K tran
+for the meter: E meter = −1 ×100%
+( )
+K calc
+where:
+I is the meter reading in terms of volume,
+V is the reading of volumetric measure (volume swept through the transducer),
+N is the number of factored pulses transmitted from the transducer,
+K tran is the calibration constant for the transducer,
+K calc is the calibration constant for the calculator/indicator, and
+E meter is the error of the meter.
+[[PAGINA 8]]
+2.5 Rangeability
+Flowmeter rangeability is the ratio of the maximum to minimum flowrate or Reynolds number in the range
+over which the meter is linear as defined in 2.3.
+Under certain conditions the meter is, or can be made, usable outside the linear range.
+As the Reynolds number decreases below the linear limit, the shedding and detection can become
+increasingly difficult and eventually the shedding can cease.
+2.6 Reynolds number
+The pipe Reynolds number is a dimensionless ratio of inertia to viscous forces which is used as a
+correlating parameter combining the effects of viscosity, density and pipe line velocity. It is defined as:
+Re = D × (U/ν) = D × U × (ρ/µ)
+where:
+D is the meter bore size,
+U is the average fluid velocity in the meter,
+ν is the kinematic viscosity,
+ρ is the fluid density, and
+µ is the absolute (dynamic) viscosity.
+2.7 Strouhal number
+The Strouhal number is a dimensionless parameter that is relevant to the separated flow past the bluff
+body(ies). It relates the measured vortex shedding frequency to the fluid velocity and the bluff body
+characteristic dimension. In practice the K-factor, which is not dimensionless, replaces the Strouhal number as
+the significant parameter.
+The Strouhal number, St, relates the frequency of generated vortices, f, the bluff body characteristic
+dimension, b, and the average fluid velocity, U.
+It is given by:
+St = f × (b/U), or f = St × (U/b)
+[[PAGINA 9]]
+3 Metrological characteristics
+3.1 Attainable accuracy
+3.1.1 Accuracy of ± 1 %
+A meter accuracy of ± 1 % of indicated value can be achieved under the following conditions:
+1) Minimum flowrate is determined with reference to the lower limit of the Reynolds number and to the
+sensitivity of the sensor to be used.
+2) Maximum flowrate is determined in order not to produce excessive differential pressure and cavitation.
+3) The meter is appropriately installed under the conditions mentioned in clause 5.
+3.1.2 Accuracy of ± 0.5 %
+A meter accuracy of ± 0.5 % of indicated value can be achieved under the following additional conditions:
+1) The rate between the minimum flowrate and the maximum flowrate is limited within the following range:
+a) 1 to 5 with a constant K-factor, or
+b) 1 to 10 with a temperature compensated K-factor as specified in 4.5, or
+c) 1 to 10 at any constant temperature within the limits specified for the flowrate, or
+d) wider than 1 to 5 in the case of a calculator which can utilize frequency dependant K-factors.
+2) The meter is calibrated using a fluid to be actually measured or alternatively a fluid having a similar
+Reynolds number.
+3.2 Minimum measured quantity (MMQ)
+In determining the MMQ, the following conditions should be taken into consideration:
+1) lower limit of the frequency of generated vortices,
+2) lower limit of the Reynolds number,
+3) minimum scale interval of the indicating device to be connected,
+4) attainable accuracy.
+4 Evaluation of the metrological performance of vortex meters
+4.1 The K-factor or meter accuracy shall be determined by meter calibration. The meter calibration should be
+conducted considering the conditions described in 3.1.
+4.2 In the calibration rig, the meter to be tested shall be connected with an upstream straight pipe section (with
+a flow conditioner if needed) and a downstream straight pipe section considering the conditions described in
+clause 5.
+[[PAGINA 10]]
+4.3 Calibration should be carried out at at least six flowrates (including the maximum and minimum flowrates)
+and the number of test runs at each flowrate should be at least three in order to estimate the repeatability. At
+each flowrate, the K-factor is determined as the mean value of the test runs.
+4.4 The volume of each test run should correspond to at least 1000 times the scale interval of the indicating
+device. It is recommended to take a considerably larger volume than 1000 times the scale interval at each test
+run, a
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 597)
+rences)
+Vortex meters used in measuring systems for fluids
+Compteurs à vortex utilisés dans les ensembles de mesurage de fluides
+)E(
+0102
+ORGANISATION INTERNATIONALE
+noitidE DE MÉTROLOGIE LÉGALE
+D
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+BIML, 2010-06-30
+Updated references
+OIML TC 8 updated the following references in this Publication in 2010:
+Chapter Reference Document New or complete reference
+p.4, International vocabulary of basic and general
+VIM:1993 OIML V 2-200:2010
+Terminology terms in metrology
+p.4,
+VML:1978 Vocabulary of legal metrology OIML V 1:2000
+Terminology
+Measurement of fluid flow in closed conduits -
+p.4, Flowrate measurements by means of vortex
+ISO/CD12764 ISO/TR 12764:1997
+Terminology shedding flowmeters inserted in circular cross
+section conduits running full
+[[PAGINA 3]]
+CONTENTS
+Foreword .................................................................................................................................................................3
+1 Scope ............................................................................................................................................................4
+2 Terminology.................................................................................................................................................4
+3 Metrological characteristics.........................................................................................................................8
+4 Evaluation of the metrological performance of vortex meters ...................................................................8
+5 Installation conditions..................................................................................................................................9
+6 Application notes (advantage and disadvantage)......................................................................................11
+Annex A Experimental data ..............................................................................................................................12
+[[PAGINA 4]]
+Foreword
+The International Organization of Legal Metrology
+(OIML) is a worldwide, intergovernmental
+organization whose primary aim is to harmonize the
+regulations and metrological controls applied by the
+national metrological services, or related
+organizations, of its Member States.
+The two main categories of OIML publications are:
+• International Recommendations (OIML R),
+which are model regulations that establish the
+metrological characteristics required of certain
+measuring instruments and which specify
+methods and equipment for checking their
+conformity; the OIML Member States shall
+implement these Recommendations to the greatest
+possible extent;
+• International Documents (OIML D), which are
+informative in nature and intended to improve the
+work of the metrological services.
+OIML Draft Recommendations and Documents are
+developed by technical committees or subcommittees
+which are formed by the Member States. Certain
+international and regional institutions also participate
+on a consultation basis.
+Cooperative agreements are established between
+OIML and certain institutions, such as ISO and IEC,
+with the objective of avoiding contradictory
+requirements; consequently, manufacturers and users
+of measuring instruments, test laboratories, etc. may
+apply simultaneously OIML publications and those of
+other institutions.
+International Recommendations and International
+Documents are published in French (F) and English
+(E) and are subject to periodic revision.
+This publication – reference OIML D 25 (E), edition
+1996 – was developped within the OIML technical
+committee TC 8 Measurement of quantities of fluids.
+It was approved by the International Committee of
+Legal Metrology in 1994.
+OIML publications may be obtained from the
+Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (0)1 48 78 12 82 and 42 85 27 11
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 5]]
+VORTEX METERS USED IN MEASURING SYSTEMS FOR FLUIDS
+1 Scope
+This International Document describes the general metrological characteristics and performances
+attainable by measuring systems for fluids fitted with vortex meters and specifies the installation and testing
+conditions which should be fulfilled for these performances to be actually obtained.
+Safety matters are not subject to metrological control and are therefore not dealt with in this Document.
+2 Terminology
+The general terms used in this Document are in accordance with the International vocabulary of basic and
+general terms in metrology (VIM, 1993 edition) and the Vocabulary of legal metrology (VML, 1978 edition).
+For other terms used in this Document, please refer to ISO/CD12764 Measurement of fluid flow in closed
+conduits - Flowrate measurement by means of vortex shedding flowmeters inserted in circular cross section
+conduits running full.
+2.1 Vortex meter
+A v

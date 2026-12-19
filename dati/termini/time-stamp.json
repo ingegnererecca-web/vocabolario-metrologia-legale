@@ -1,55 +1,559 @@
 {
- "id": "time-stamp",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "time stamp"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-17T23:37:32+00:00",
-   "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+  "id": "time-stamp",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "time stamp"
   },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "significato_semplice": {
-  "testo": "È un valore unico, ad esempio in secondi o una data e un'ora, che indica quando è avvenuto un fatto come una misura o un evento.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "scopo": {
-  "testo": "Serve a sapere quando è stata fatta una misura o quando è successo un evento nello strumento.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Permette di ricostruire quando sono avvenute le misure, ad esempio per controllare una bolletta.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "esempi": {
-  "voci": [
-   "Un contatore elettronico registra con la marca temporale ogni lettura dei consumi.",
-   "Il registro eventi di una bilancia riporta la marca temporale di ogni modifica dei parametri."
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"timestamp\"",
+      "pagina": 16,
+      "estratto_fonte": {
+        "prima": "ML V 1:2022, 6.02] source code computer program written in a form (programming language) that is legible and editable Note: Source code is compiled or interpreted into executable code. storage device device used for storing measurement data that are necessary to construct the measurement result Note: See Annex C for clarification regarding measurement-related terms. adapted from [OIML V 1:2022, 6.07] test item property or function of a software module that may be subject to a test Note 1: Test items are typically examined and tested as part of remote verification procedures. Note 2: Examples of potential test items include correctness of algorithms, software identity and software integrity.",
+        "definizione": "timestamp unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred",
+        "dopo": "transmission of measurement data electronic transportation of measurement data via communication lines or other means to a receiver type (pattern) evaluation conformity assessment procedure on one or more specimens of an identified type (pattern) of measuring instruments which results in an evaluation report or a certificate [OIML V 1:2022, 2.04] type-specific parameter legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control Note: Type-specific parameters are part of the legally relevant software. adapted from [OIML V 1:2022, 4.11] Example: Considering a measuring instrument intended for the dynamic measurement of liqui",
+        "posizione_caratteri": [
+          21285,
+          21460
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "timestamp unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "timestamp valore unico, ad esempio in secondi o in una stringa di data e ora che denota la data e/o l'ora in cui si è verificato un certo incidente (ad esempio la misurazione o l'evento)",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-1",
+      "riferimento": "Terminology, voce \"time stamp\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "e between two or more software modules, used to exchange data and transmit commands. [[VOCE]] software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules. [[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset.",
+        "definizione": "[[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+        "dopo": "[[VOCE]] type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software. [[VOCE]] user interface Interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules. Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, software window on a WELMEC Guide 7.1 Risk-Based Approach to Software Examination Version 2026 D31:2023 software module Software entity such as a prog",
+        "posizione_caratteri": [
+          30504,
+          30676
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "valore unico, ad esempio in secondi o una data e una stringa d'ora che denotano la data e/o l'ora in cui si è verificato un certo incidente (ad esempio la misurazione o l'evento).",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.1/WELMEC_Guide_7.1_2026__English_.pdf",
+        "sha256_documento": "bd6da985e8baa648e66b7451f57737890647652fc6a2c6a4984bda350f5fb86c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-2",
+      "riferimento": "Terminology, voce \"time stamp\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "more software modules, used to exchange data and transmit commands. 10 [[VOCE]] software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules. [[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset.",
+        "definizione": "[[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+        "dopo": "[[VOCE]] type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software. [[VOCE]] user interface Interface that enables information to be inter-changed between the user/operator and the measuring instrument or its (hardware) components or (software) modules. Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, software window on a screen including the software to generate it. WELMEC Guide 7.2 Software Guide D31:2023 software module Adapted from sub-assembly",
+        "posizione_caratteri": [
+          28756,
+          28928
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "valore unico, ad esempio in secondi o una data e una stringa d'ora che denotano la data e/o l'ora in cui si è verificato un certo incidente (ad esempio la misurazione o l'evento).",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.2/2026/WELMEC_Guide_7.2_2026__English_.pdf",
+        "sha256_documento": "4c5ce40258b21b8065685cfa499df05bba13a9e963dd181ebf3c817d83bc0d25"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-3",
+      "riferimento": "Terminology, voce \"time stamp\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "more software modules, used to exchange data and transmit commands. 10 [[VOCE]] software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules. [[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset.",
+        "definizione": "[[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+        "dopo": "[[VOCE]] type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software. [[VOCE]] user interface Interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules. Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, software window on a screen including the software to generate it. WELMEC Guide 7.3 Acceptable Solutions Version 2026 D31:2023 software module Adapted",
+        "posizione_caratteri": [
+          28686,
+          28858
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "valore unico, ad esempio in secondi o una data e una stringa d'ora che denotano la data e/o l'ora in cui si è verificato un certo incidente (ad esempio la misurazione o l'evento).",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.3/2026/WELMEC_Guide_7.3_2026__English_.pdf",
+        "sha256_documento": "fcfd2a548ff563bea8e50b39f565ca26c9712d98bff5a1d7aa693f8800d613ad"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-4",
+      "riferimento": "Terminology, voce \"time stamp\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "ore software modules, used to exchange data and transmit commands. 10 [[VOCE]] software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in re-lationship with other entities. Note: The software of measuring instruments consists of one or more software modules. [[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset.",
+        "definizione": "[[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+        "dopo": "[[VOCE]] type-specific parameter Legally relevant parameter with a value that de-pends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software. [[VOCE]] user interface Interface that enables information to be inter-changed between the user/operator and the measuring instrument or its (hardware) components or (software) modules. Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, software window on a screen including the software to generate it. WELMEC Guide 7.4 Examples of Software Examination Version 2026 D31:2023 type-spec",
+        "posizione_caratteri": [
+          26738,
+          26910
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "valore unico, ad esempio in secondi o una data e una stringa d'ora che denotano la data e/o l'ora in cui si è verificato un certo incidente (ad esempio la misurazione o l'evento).",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.4/2026/WELMEC_Guide_7.4_2026__English_.pdf",
+        "sha256_documento": "d97760f259509635658a6b98a13a090579a0cf1e6088bb5b439054e7fccd8026"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-6",
+      "riferimento": "Terminology, voce \"time stamp\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "e between two or more software modules, used to exchange data and transmit commands. [[VOCE]] software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules. [[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset.",
+        "definizione": "[[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+        "dopo": "[[VOCE]] type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software. [[VOCE]] user interface Interface that enables information to be inter-changed between the user/operator and the measuring instrument or its (hardware) components or (software) modules. Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, software window on a screen including the software to generate it. WELMEC Guide 7.6 Software Examination by Means of Risk Assessment Version 2026 D31",
+        "posizione_caratteri": [
+          28454,
+          28626
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "valore unico, ad esempio in secondi o una data e una stringa d'ora che denotano la data e/o l'ora in cui si è verificato un certo incidente (ad esempio la misurazione o l'evento).",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.6/2026/WELMEC_Guide_7.6_2026__English_.pdf",
+        "sha256_documento": "511a1ccea79af3c8726cac60ff1bc9cf99d72295ee8f42385b262bcbe8006781"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "timestamp"
-  ]
- }
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-17T23:37:32+00:00",
+      "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"timestamp\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-1 (Terminology, voce \"time stamp\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-2 (Terminology, voce \"time stamp\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-3 (Terminology, voce \"time stamp\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-4 (Terminology, voce \"time stamp\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-6 (Terminology, voce \"time stamp\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È un valore unico, ad esempio in secondi o una data e un'ora, che indica quando è avvenuto un fatto come una misura o un evento.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "scopo": {
+    "testo": "Serve a sapere quando è stata fatta una misura o quando è successo un evento nello strumento.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "importanza": {
+    "testo": "Permette di ricostruire quando sono avvenute le misure, ad esempio per controllare una bolletta.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "esempi": {
+    "voci": [
+      "Un contatore elettronico registra con la marca temporale ogni lettura dei consumi.",
+      "Il registro eventi di una bilancia riporta la marca temporale di ogni modifica dei parametri."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "timestamp"
+    ]
+  },
+  "termine_tradotto": {
+    "testo": "marca temporale",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.824,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "denota",
+          "timestamp"
+        ],
+        "solo_nella_seconda": [
+          "denotano"
+        ],
+        "termine": "time-stamp",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"timestamp\"",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.824,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "denota",
+          "timestamp"
+        ],
+        "solo_nella_seconda": [
+          "denotano"
+        ],
+        "termine": "time-stamp",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"timestamp\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.824,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "denota",
+          "timestamp"
+        ],
+        "solo_nella_seconda": [
+          "denotano"
+        ],
+        "termine": "time-stamp",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"timestamp\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.824,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "denota",
+          "timestamp"
+        ],
+        "solo_nella_seconda": [
+          "denotano"
+        ],
+        "termine": "time-stamp",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"timestamp\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.824,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "denota",
+          "timestamp"
+        ],
+        "solo_nella_seconda": [
+          "denotano"
+        ],
+        "termine": "time-stamp",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"timestamp\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "time-stamp",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"time stamp\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "time-stamp",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"time stamp\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "time-stamp",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"time stamp\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "time-stamp",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"time stamp\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "time-stamp",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"time stamp\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "time-stamp",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"time stamp\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "time-stamp",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"time stamp\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "time-stamp",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"time stamp\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "time-stamp",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"time stamp\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "time-stamp",
+        "fonte_1": "welmec-guida-7-4",
+        "riferimento_1": "Terminology, voce \"time stamp\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"time stamp\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
+  }
 }

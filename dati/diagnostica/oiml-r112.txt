@@ -1,0 +1,245 @@
+### LUNGHEZZA 49777 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+de Métrologie Légale
+INTERNATIONAL RECOMMENDATION
+High performance liquid chromatographs
+for measurement of pesticides and other toxic substances
+Chromatographes en phase liquide de haute performance pour la mesure des pesticides
+Organisation
+OIML
+et autres substances toxiques
+Internationale
+OIML R 112
+Edition 1994 (E)
+[[PAGINA 2]]
+CONTENTS
+Foreword ................................................................................................................................................... 3
+1 Scope ............................................................................................................................................. 4
+2 Terminology .................................................................................................................................. 5
+3 Description of the instrument ...................................................................................................... 7
+4 Metrological requirements ........................................................................................................... 11
+5 Technical requirements ................................................................................................................ 13
+6 Practical instructions .................................................................................................................... 14
+7 Metrological controls .................................................................................................................... 15
+References ................................................................................................................................................. 17
+Annex A References to measurement methods .................................................................................. 18
+Annex B Test conditions for HPLC detectors ..................................................................................... 19
+Annex C A performance test for an HPLC system .............................................................................. 22
+Annex D Test report format ................................................................................................................. 24
+Annex E Procedure for checking the operational readiness of an HPLC system ............................. 27
+– 2 –
+[[PAGINA 3]]
+FOREWORD
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national metrological services, or related organizations, of its Member States.
+The two main categories of OIML publications are:
+1) International Recommendations (OIMLR),which are model regulations that establish the metrological
+characteristics required of certain measuring instruments and which specify methods and equipment for
+checking their conformity; the OIML Member States shall implement these Recommendations to the
+greatest possible extent;
+2) International Documents (OIML D), which are informative in nature and intended to improve the work
+of the metrological services.
+OIML Draft Recommendations and Documents are developed by technical committees or subcommittees
+which are formed by the Member States.Certain international and regional institutions also participate on a
+consultation basis.
+Cooperative agreements are established between OIML and certain institutions, such as ISOand IEC, with
+the objective of avoiding contradictory requirements; consequently, manufacturers and users of measuring
+instruments, test laboratories, etc.may apply simultaneously OIML publications and those of other institutions.
+International Recommendations and International Documents are published in French (F) and English (E)
+and are subject to periodic revision.
+OIML publications may be obtained from the Organization's headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (1) 48 78 12 82 and 42 85 27 11
+Fax: 33 (1) 42 82 17 27
+Telex: 234 444 SVPSERVF ATTN OIML
+*
+* *
+This publication - reference OIML R112, edition 1994 (E) - was developed by the OIML subcommittee
+TC 16/SC 3 «Instruments for measuring pollutants: pesticides and other toxic substances».It was approved for
+final publication by the International Committee of Legal Metrology in 1993 and will be submitted to the
+International Conference of Legal Metrology in 1996 for formal sanction.
+– 3 –
+[[PAGINA 4]]
+HIGH PERFORMANCE LIQUID CHROMATOGRAPHS
+for MEASUREMENT of PESTICIDES
+and OTHER TOXIC SUBSTANCES
+1 Scope
+1.1 This Recommendation provides requirements for defining, testing, and verifying the
+performance of high performance liquid chromatographic (HPLC) systems when used
+for measurement of pesticides and toxic substances in carrying out pollution control
+programs and in assessing the quality of food products as mandated by national laws
+and regulations. It does not intend to exclude any other equivalent means of measurement and analysis. An HPLC system can be applied successfully in the analysis of a
+variety of sample types including ground and surface water, municipal and industrial
+effluents, workplace air, soils and sediments, plant and animal tissue, and food products [1, 2, and 3]. Sample collection and extraction techniques, which depend on the
+sample type, are required prior to analysis. Sampling techniques and measurement
+methods are beyond the scope of this Recommendation; however, some relevant measurement methods may be found in references listed in Annex A.
+Note: High performance liquid chromatography is synonymous with high pressure
+liquid chromatography.
+1.2 Metrological and technical requirements are provided for the major components of
+an HPLC system including the pump(s), injector(s), column(s), detector(s), and temperature control and data handling systems. The conditions of operation of a single in-strument, or one combined from separate components, are intended to cover the application for trace analysis.
+1.3 Four principles of separation in liquid chromatography exist: partition, adsorption,
+ion exchange, and gel permeation. Other terms are used to refer to each type. For
+many separations, however, the actual mechanism may not clearly be defined and may
+involve adsorption, partition, or a combination of both. Furthermore, the polarity of
+the stationary phase can be greater or less than the mobile phase. The separation
+method is called normal-phase HPLC when the stationary phase is more polar than the
+mobile phase, and the separation method is called reversed-phase HPLC when the
+reverse condition exists. The reversed-phase HPLC system has become the more frequently used technique for separation and analysis of organic compounds. It can separate a broad spectrum of non-ionic, ionizable, and ionic compounds. Reverse phase
+columns are usually stable and separations may be performed with good repeatability
+since the stationary phases are chemically bonded. Therefore, this Recommendation is
+intended to cover requirements of reversed-phase HPLC systems. Microbore-column,
+ion-exchange-column, and gel-permeation-column HPLC systems are not covered in
+this Recommendation.
+– 4 –
+[[PAGINA 5]]
+1.4 The detector type selected for use with an HPLC system depends generally on the
+concentration and chemical and physical properties of the sample component to be
+measured and its matrix. The following detectors are covered in this Recommendation: UV/visible spectrophotometric, fluorescence, and electrochemical.
+Note: The mass spectrometer is a highly specific and sensitive detector appropriate for
+application. It is normally coupled to the system through an appropriate inter-face and is to be covered by a separate Recommendation because of its specialized nature.
+1.5 The following are examples of compound classes that may be measured by an HPLC
+system: carbamates, pyrethroids, organophosphates, polynuclear aromatics, phenolics, isocyanates, aflatoxins, chlorophenoxy-acid herbicides, triazine herbicides, and
+amines. Some sample components may have to be converted to derivatives before
+measurement; however, an advantage of an HPLC system is that it may be used for the
+direct measurement of thermolabile compounds, compounds of low volatility, and
+strongly polar compounds without conversion to derivatives.
+1.6 Instrument performance better than the criteria prescribed for these applications
+may be achieved by optimizing the performance of each major component of the
+measuring system. In such cases, success may depend on the knowledge, skill, and ex-perience of the analyst.
+2 Terminology
+Note: References [2], [4], and [5] provide definitions of terms relevant to this Recommendation. The definition of some terms presented here, however, have been
+modified for better interpretation of this application.
+2.1 Injection device for the instrument
+The means of introducing a sample into the column.
+2.2 Column
+A tube that contains the stationary phase through which the mobile phase flows.
+2.3 Mobile phase
+The liquid (solvent) used to elute the sample components through and from the column; it may consist of a single component or a mixture of components.
+2.4 Stationary phase
+The active immobile material within the column attached to the solid support or the
+solid support itself that delays the passage of sample components by one of several
+possible processes or by a combination of such processes.
+– 5 –
+[[PAGINA 6]]
+2.5 Solid support
+The material within the column to which the stationary phase is bonded (together
+comprising the packing material) and through which the mobile phase flows. Ideally
+this material is inert. It may be characterized by the particle diameter d measured in
+p
+µm.
+2.6 Elution
+The removal of a sample component from the stationary phase by the mobile phase.
+2.7 Detector
+The device that responds to the presence of sample components eluting from the
+column.
+2.8 Noise
+A measure of variation in the detector signal; it can be divided into three components:
+Short-term noise includes all observable random variations of the detector signal
+having a frequency of the order of 10–2 Hz to 10–1 Hz (one or more cycles per minute)
+and should be measured peak to peak.
+Long-term noise includes all observable random variations of the detector signal
+with frequencies between 0.1 Hz and 1.0 Hz.
+Note: Althoug long-term noise can occur at any time during an analysis, it can be mistaken for a late-eluting peak. Earlier eluting peaks are usually sharper and less
+easily confused with long-term noise.
+Drift is the average slope of the baseline signal measured over a minimum period of
+one-half hour.
+2.9 Detection limit for the instrument
+The concentration of the sample component of interest that gives a detector output
+signal equal to three times the short-term noise.
+Note: This term is also referred to as «minimum detectability» in some references and
+manufacturer’s literature. It is sometimes defined as an output signal equal to
+some other multiple (for example, two or ten) of the noise.
+2.10 Linear range of a detector
+The range of concentrations or mass flow rates of a sample component of interest
+over which the sensitivity of the detector is constant to within 5 %. Its value is the ratio
+of the upper limit of linearity to the detection limit.
+2.11 Dynamic range of a detector
+The range of concentrations or mass flow rates of a sample component over which a
+change in sample amount produces a measurable change in the detector signal output.
+Its value is the ratio of the upper limit of detection to the detection limit.
+– 6 –
+[[PAGINA 7]]
+2.12 Sensitivity of a detector
+The output signal per unit concentration of the sample component in the mobile
+phase; it may be expressed as:
+A · F
+S = ———
+M
+where
+S= sensitivity
+A = the integrated area of the sample component
+F = the flow rate
+M = the mass of the sample component injected
+Note: An electrochemical detector of the coulombic type does not follow this equa
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 670)
+aphes en phase liquide de haute performance pour la mesure des pesticides
+Organisation
+OIML
+et autres substances toxiques
+Internationale
+OIML R 112
+Edition 1994 (E)
+[[PAGINA 2]]
+CONTENTS
+Foreword ................................................................................................................................................... 3
+1 Scope ............................................................................................................................................. 4
+2 Terminology .................................................................................................................................. 5
+3 Description of the instrument ...................................................................................................... 7
+4 Metrological requirements ........................................................................................................... 11
+5 Technical requirements ................................................................................................................ 13
+6 Practical instructions .................................................................................................................... 14
+7 Metrological controls .................................................................................................................... 15
+References ................................................................................................................................................. 17
+Annex A References to measurement methods .................................................................................. 18
+Annex B Test conditions for HPLC detectors ..................................................................................... 19
+Annex C A performance test for an HPLC system .............................................................................. 22
+Annex D Test report format ................................................................................................................. 24
+Annex E Procedure for checking the operational readiness of an HPLC system ............................. 27
+– 2 –
+[[PAGINA 3]]
+FOREWORD
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national metrological services, or related organizations, of its Member States.
+The two main categories of OIML publications are:
+1) International Recommendations (OIMLR),which are model regulations that establish the metrological
+characteristics required of certain measuring instruments and which specify methods and equipment for
+checking their conformity; the OIML Member States shall implement these Recommendations to the
+greatest possible extent;
+2) International Documents (OIML D), which are informative in nature and intended to improve the work
+of the metrological services.
+OIML Draft Recommendations and Documents are developed by technical committees or subcommittees
+which are formed by the Member States.Certain international and regional institutions also participate on a
+consultation basis.
+Cooperative agreements are established between OIML and certain institutions, such as ISOand IEC, with
+the objective of avoiding contradictory requirements; consequently, manufacturers and users of measuring
+instruments, test laboratories, etc.may apply simultaneously OIML publications and those of other institutions.
+International Recommendations and International Documents are published in French (F) and English (E)
+and are subject to periodic revision.
+OIML publications may be obtained from the Organization's headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (1) 48 78 12 82 and 42 85 27 11
+Fax: 33 (1) 42 82 17 27
+Telex: 234 444 SVPSERVF ATTN OIML
+*
+* *
+This publication - reference OIML R112, edition 1994 (E) - was developed by the OIML subcommittee
+TC 16/SC 3 «Instruments for measuring pollutants: pesticides and other toxic substances».It was approved for
+final publication by the International Committee of Legal Metrology in 1993 and will be submitted to the
+International Conference of Legal Metrology in 1996 for formal sanction.
+– 3 –
+[[PAGINA 4]]
+HIGH PERFORMANCE LIQUID CHROMATOGRAPHS
+for MEASUREMENT of PESTICIDES
+and OTHER TOXIC SUBSTANCES
+1 Scope
+1.1 This Recommendation provides requirements for defining, testing, and verifying the
+performance of high performance liquid chromatographic (HPLC) systems when used
+for measurement of pesticides and toxic substances in carrying out pollution control
+programs and in assessing the quality of food products as mandated by national laws
+and regulations. It does not intend to exclude any other equivalent means of measurement and analysis. An HPLC system can be applied successfully in the analysis of a
+variety of sample types including ground and surface water, municipal and industria

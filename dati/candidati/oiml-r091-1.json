@@ -1,0 +1,918 @@
+{
+  "fonte": "oiml-r091-1",
+  "estratto_il": "2026-12-19T12:06:47+00:00",
+  "voci": [
+    {
+      "numero": "3.3",
+      "termine": "Working principle",
+      "testo_verbatim": "3.3 Working principle Doppler-radar based speed meter speed meter emitting microwave radiation and detecting the Doppler shift of the radiation reflected by moving objects",
+      "riferimento": "voce 3.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "speed meter. moving measurement speed measurement using a moving speed meter with non-zero ego speed mobile speed meter stationary speed meter which can be moved to different locations between measurements Note 1: Stationary speed meters installed in a parked vehicle or on a parked trailer are also considered as mobile speed meters. Note 2: Portable speed meters which are used hand-held or which are (temporarily) installed on a tripod or similar temporary stand to guide the hand of the operator for a limited series of measurements are also considered as mobile speed meters. fixed speed meter stationary speed meter, permanently installed in a cabinet, on a fixed pole or a similar fixed stand",
+        "definizione": "3.3 Working principle Doppler-radar based speed meter speed meter emitting microwave radiation and detecting the Doppler shift of the radiation reflected by moving objects range-finding based speed meter speed meter emitting pulsed or modulated radiation and detecting the range (distance) from the radiation reflected by objects Note: 2D and 3D laser scanners and hand-held LIDAR speed meters are examples belonging to this category. LIDAR (Light Detection and Ranging) is a remote sensing method that determines target range and speed based on the time-of-flight of laser light pulses reflected off a target. fixed-distance speed meter speed meter incorporating two or more detection points at fixed distances and detecting the transit time of the vehicles between the detection points Note: Laser or light barriers, inductive loop detectors, and pressure-sensitive barriers are examples belonging to this category. average speed meter fixed-distance speed meter with closest detection fields separated by more than 50 m Note: Average speed meters are also referred to as section speed meters. image-based speed meter speed meter incorporating one or more video or photo cameras and determining the speed of the vehicles by image processing beam width angular span of a radiation beam in the horizontal plane Note 1: The angular span of a radiation beam in the vertical plane is referred to as vertical beam width Note 2: The beam width of a Doppler-radar based speed meter is commonly measured between half-maximum-power points (or −3dB points) on each side of the main lobe. Note 3: Beam widths can be expressed in angles or metres (at a specified distance). Angles are typically given in degrees (e.g. for Doppler-radar based speed meters) or in milliradians (mrad; e.g. for handheld LIDAR speed meters). Figure 1 shows an example. x = 1.5 m α = 1.5 mrad α d = 1000 m 𝛼𝛼 𝑥𝑥 tg� � = 2 2𝑑𝑑 Figure 1 – Illustration of a beam width of 1.5 mrad or 1.5 m at a distance of 1000 m fixed beam radiation beam emitted in a fixed angle from the speed meter scanning beam radiation beam emitted in a periodically changing angle from the speed meter detection point point on the road at which passing vehicles are detected detection field section on the road containing all possible locations of a detection point (considering the possible variation of the location of the detection point) section distance closest driving distance between entry and exit detection fields of fixed-distance speed meters hash algorithm function that converts a data string into a numeric string output of fixed length Note 1: Hash algorithms are designed to be collision-resistant, meaning that there is a very low probability that the same string would be created for different data. Note 2: Hash algorithms are used for software identification, authentication of measurements, protection of settings etc. Note 3: Typical hash algorithms are SHA-2 (256-bit hash) or stronger.",
+        "dopo": "3.4 Alignment centre line line starting from the speed meter lying in the centre of the region monitored by the speed meter (see Figure 2) Note 1: For a speed meter with a fixed beam, the centre line is in the centre of the beam. Note 2: For a speed meter with a scanning beam, the centre line is in the centre of the scanning region. reference point point on the housing of the speed meter which serves as a reference for all distance measurements to the speed meter (see Figure 2) azimuth angle of speed meter horizontal angle between the course of the road and the centre line of the speed meter (see Figure 2) Note: In other documents, the azimuth angle of speed meter is sometimes called the hor",
+        "posizione_caratteri": [
+          19965,
+          22942
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "speed meter",
+      "testo_verbatim": "speed meter instrument that measures and displays the speed of a distant vehicle within specified error limits used for traffic enforcement cases",
+      "riferimento": "Terms and definitions, voce \"speed meter\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "3.1 General",
+        "definizione": "speed meter instrument that measures and displays the speed of a distant vehicle within specified error limits used for traffic enforcement cases",
+        "dopo": "evidence file electronic file containing all relevant data related to a speed measurement standby mode mode of operation in which no speed measurements will be performed enforcement mode mode of operation in which speed measurements for traffic enforcement cases are carried out Note: The enforcement mode is the preferred mode for metrological control. test mode mode of operation in which speed measurements for test and examination purposes are carried out user interface interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules Note: Typical examples of user interfaces are switch",
+        "posizione_caratteri": [
+          13,
+          159
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "evidence file",
+      "testo_verbatim": "evidence file electronic file containing all relevant data related to a speed measurement",
+      "riferimento": "Terms and definitions, voce \"evidence file\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "3.1 General speed meter instrument that measures and displays the speed of a distant vehicle within specified error limits used for traffic enforcement cases",
+        "definizione": "evidence file electronic file containing all relevant data related to a speed measurement",
+        "dopo": "standby mode mode of operation in which no speed measurements will be performed enforcement mode mode of operation in which speed measurements for traffic enforcement cases are carried out Note: The enforcement mode is the preferred mode for metrological control. test mode mode of operation in which speed measurements for test and examination purposes are carried out user interface interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, etc. test interface software",
+        "posizione_caratteri": [
+          159,
+          249
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "standby mode",
+      "testo_verbatim": "standby mode mode of operation in which no speed measurements will be performed",
+      "riferimento": "Terms and definitions, voce \"standby mode\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "3.1 General speed meter instrument that measures and displays the speed of a distant vehicle within specified error limits used for traffic enforcement cases evidence file electronic file containing all relevant data related to a speed measurement",
+        "definizione": "standby mode mode of operation in which no speed measurements will be performed",
+        "dopo": "enforcement mode mode of operation in which speed measurements for traffic enforcement cases are carried out Note: The enforcement mode is the preferred mode for metrological control. test mode mode of operation in which speed measurements for test and examination purposes are carried out user interface interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, etc. test interface software or hardware interface from which measurement signals or data can be read or to w",
+        "posizione_caratteri": [
+          249,
+          329
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "enforcement mode",
+      "testo_verbatim": "enforcement mode mode of operation in which speed measurements for traffic enforcement cases are carried out",
+      "riferimento": "Terms and definitions, voce \"enforcement mode\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "3.1 General speed meter instrument that measures and displays the speed of a distant vehicle within specified error limits used for traffic enforcement cases evidence file electronic file containing all relevant data related to a speed measurement standby mode mode of operation in which no speed measurements will be performed",
+        "definizione": "enforcement mode mode of operation in which speed measurements for traffic enforcement cases are carried out",
+        "dopo": "Note: The enforcement mode is the preferred mode for metrological control. test mode mode of operation in which speed measurements for test and examination purposes are carried out user interface interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, etc. test interface software or hardware interface from which measurement signals or data can be read or to which measurement signals can be inserted Note: To record and analyse signals from field experiments or to ins",
+        "posizione_caratteri": [
+          329,
+          438
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "test mode",
+      "testo_verbatim": "test mode mode of operation in which speed measurements for test and examination purposes are carried out",
+      "riferimento": "Terms and definitions, voce \"test mode\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "3.1 General speed meter instrument that measures and displays the speed of a distant vehicle within specified error limits used for traffic enforcement cases evidence file electronic file containing all relevant data related to a speed measurement standby mode mode of operation in which no speed measurements will be performed enforcement mode mode of operation in which speed measurements for traffic enforcement cases are carried out Note: The enforcement mode is the preferred mode for metrological control.",
+        "definizione": "test mode mode of operation in which speed measurements for test and examination purposes are carried out",
+        "dopo": "user interface interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, etc. test interface software or hardware interface from which measurement signals or data can be read or to which measurement signals can be inserted Note: To record and analyse signals from field experiments or to insert recorded or artificial data, e.g. to support metrological control. checking facility (OIML V 1 [1], 5.07) facility that is incorporated in a measuring instrument and which enables significan",
+        "posizione_caratteri": [
+          513,
+          632
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "user interface",
+      "testo_verbatim": "user interface interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules",
+      "riferimento": "Terms and definitions, voce \"user interface\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "3.1 General speed meter instrument that measures and displays the speed of a distant vehicle within specified error limits used for traffic enforcement cases evidence file electronic file containing all relevant data related to a speed measurement standby mode mode of operation in which no speed measurements will be performed enforcement mode mode of operation in which speed measurements for traffic enforcement cases are carried out Note: The enforcement mode is the preferred mode for metrological control. test mode mode of operation in which speed measurements for test and examination purposes are carried out",
+        "definizione": "user interface interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules",
+        "dopo": "Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, etc. test interface software or hardware interface from which measurement signals or data can be read or to which measurement signals can be inserted Note: To record and analyse signals from field experiments or to insert recorded or artificial data, e.g. to support metrological control. checking facility (OIML V 1 [1], 5.07) facility that is incorporated in a measuring instrument and which enables significant faults to be detected and acted upon manual measurement speed measurement triggered by user interaction automatic measurement speed measurement triggered by the traffic situ",
+        "posizione_caratteri": [
+          632,
+          807
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "test interface",
+      "testo_verbatim": "test interface software or hardware interface from which measurement signals or data can be read or to which measurement signals can be inserted",
+      "riferimento": "Terms and definitions, voce \"test interface\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "to a speed measurement standby mode mode of operation in which no speed measurements will be performed enforcement mode mode of operation in which speed measurements for traffic enforcement cases are carried out Note: The enforcement mode is the preferred mode for metrological control. test mode mode of operation in which speed measurements for test and examination purposes are carried out user interface interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, etc.",
+        "definizione": "test interface software or hardware interface from which measurement signals or data can be read or to which measurement signals can be inserted",
+        "dopo": "Note: To record and analyse signals from field experiments or to insert recorded or artificial data, e.g. to support metrological control. checking facility (OIML V 1 [1], 5.07) facility that is incorporated in a measuring instrument and which enables significant faults to be detected and acted upon manual measurement speed measurement triggered by user interaction automatic measurement speed measurement triggered by the traffic situation without user interaction trigger line physical or virtual line segment on one or several lanes of the road at which automatic speed measurements are carried out Note 1: The trigger line is typically perpendicular to the direction of the road. Note 2: The tr",
+        "posizione_caratteri": [
+          925,
+          1070
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "checking facility",
+      "testo_verbatim": "checking facility (OIML V 1 [1], 5.07) facility that is incorporated in a measuring instrument and which enables significant faults to be detected and acted upon",
+      "riferimento": "Terms and definitions, voce \"checking facility\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "ol. test mode mode of operation in which speed measurements for test and examination purposes are carried out user interface interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, etc. test interface software or hardware interface from which measurement signals or data can be read or to which measurement signals can be inserted Note: To record and analyse signals from field experiments or to insert recorded or artificial data, e.g. to support metrological control.",
+        "definizione": "checking facility (OIML V 1 [1], 5.07) facility that is incorporated in a measuring instrument and which enables significant faults to be detected and acted upon",
+        "dopo": "manual measurement speed measurement triggered by user interaction automatic measurement speed measurement triggered by the traffic situation without user interaction trigger line physical or virtual line segment on one or several lanes of the road at which automatic speed measurements are carried out Note 1: The trigger line is typically perpendicular to the direction of the road. Note 2: The trigger line is not necessarily in the same position for every measurement. trigger distance horizontal distance along the road from the speed meter to the trigger line measurement section a straight or curved section of the road, where the measured vehicle was driving during the measurement Note 1: It",
+        "posizione_caratteri": [
+          1209,
+          1371
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "manual measurement",
+      "testo_verbatim": "manual measurement speed measurement triggered by user interaction",
+      "riferimento": "Terms and definitions, voce \"manual measurement\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "nformation to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, etc. test interface software or hardware interface from which measurement signals or data can be read or to which measurement signals can be inserted Note: To record and analyse signals from field experiments or to insert recorded or artificial data, e.g. to support metrological control. checking facility (OIML V 1 [1], 5.07) facility that is incorporated in a measuring instrument and which enables significant faults to be detected and acted upon",
+        "definizione": "manual measurement speed measurement triggered by user interaction",
+        "dopo": "automatic measurement speed measurement triggered by the traffic situation without user interaction trigger line physical or virtual line segment on one or several lanes of the road at which automatic speed measurements are carried out Note 1: The trigger line is typically perpendicular to the direction of the road. Note 2: The trigger line is not necessarily in the same position for every measurement. trigger distance horizontal distance along the road from the speed meter to the trigger line measurement section a straight or curved section of the road, where the measured vehicle was driving during the measurement Note 1: Its starting and end points are defined such that the measured speed",
+        "posizione_caratteri": [
+          1371,
+          1438
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "automatic measurement",
+      "testo_verbatim": "automatic measurement speed measurement triggered by the traffic situation without user interaction",
+      "riferimento": "Terms and definitions, voce \"automatic measurement\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "suring instrument or its (hardware) components or (software) modules Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, etc. test interface software or hardware interface from which measurement signals or data can be read or to which measurement signals can be inserted Note: To record and analyse signals from field experiments or to insert recorded or artificial data, e.g. to support metrological control. checking facility (OIML V 1 [1], 5.07) facility that is incorporated in a measuring instrument and which enables significant faults to be detected and acted upon manual measurement speed measurement triggered by user interaction",
+        "definizione": "automatic measurement speed measurement triggered by the traffic situation without user interaction",
+        "dopo": "trigger line physical or virtual line segment on one or several lanes of the road at which automatic speed measurements are carried out Note 1: The trigger line is typically perpendicular to the direction of the road. Note 2: The trigger line is not necessarily in the same position for every measurement. trigger distance horizontal distance along the road from the speed meter to the trigger line measurement section a straight or curved section of the road, where the measured vehicle was driving during the measurement Note 1: Its starting and end points are defined such that the measured speed value refers to the average speed on the measurement section. Note 2: In a manual measurement, the m",
+        "posizione_caratteri": [
+          1438,
+          1538
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "trigger line",
+      "testo_verbatim": "trigger line physical or virtual line segment on one or several lanes of the road at which automatic speed measurements are carried out",
+      "riferimento": "Terms and definitions, voce \"trigger line\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, etc. test interface software or hardware interface from which measurement signals or data can be read or to which measurement signals can be inserted Note: To record and analyse signals from field experiments or to insert recorded or artificial data, e.g. to support metrological control. checking facility (OIML V 1 [1], 5.07) facility that is incorporated in a measuring instrument and which enables significant faults to be detected and acted upon manual measurement speed measurement triggered by user interaction automatic measurement speed measurement triggered by the traffic situation without user interaction",
+        "definizione": "trigger line physical or virtual line segment on one or several lanes of the road at which automatic speed measurements are carried out",
+        "dopo": "Note 1: The trigger line is typically perpendicular to the direction of the road. Note 2: The trigger line is not necessarily in the same position for every measurement. trigger distance horizontal distance along the road from the speed meter to the trigger line measurement section a straight or curved section of the road, where the measured vehicle was driving during the measurement Note 1: Its starting and end points are defined such that the measured speed value refers to the average speed on the measurement section. Note 2: In a manual measurement, the measured vehicle drives on the measurement section after the measurement is triggered. In an automatic measurement, the measured vehicle",
+        "posizione_caratteri": [
+          1538,
+          1674
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "trigger distance",
+      "testo_verbatim": "trigger distance horizontal distance along the road from the speed meter to the trigger line",
+      "riferimento": "Terms and definitions, voce \"trigger distance\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "corded or artificial data, e.g. to support metrological control. checking facility (OIML V 1 [1], 5.07) facility that is incorporated in a measuring instrument and which enables significant faults to be detected and acted upon manual measurement speed measurement triggered by user interaction automatic measurement speed measurement triggered by the traffic situation without user interaction trigger line physical or virtual line segment on one or several lanes of the road at which automatic speed measurements are carried out Note 1: The trigger line is typically perpendicular to the direction of the road. Note 2: The trigger line is not necessarily in the same position for every measurement.",
+        "definizione": "trigger distance horizontal distance along the road from the speed meter to the trigger line",
+        "dopo": "measurement section a straight or curved section of the road, where the measured vehicle was driving during the measurement Note 1: Its starting and end points are defined such that the measured speed value refers to the average speed on the measurement section. Note 2: In a manual measurement, the measured vehicle drives on the measurement section after the measurement is triggered. In an automatic measurement, the measured vehicle exits the measurement section at the trigger line. 3.2 Mode of use ego speed speed (relative to the road surface) of the speed meter during a measurement ego speed meter instrument measuring the speed of the vehicle in which the moving speed meter is",
+        "posizione_caratteri": [
+          1844,
+          1937
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "measurement section",
+      "testo_verbatim": "measurement section a straight or curved section of the road, where the measured vehicle was driving during the measurement",
+      "riferimento": "Terms and definitions, voce \"measurement section\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "[1], 5.07) facility that is incorporated in a measuring instrument and which enables significant faults to be detected and acted upon manual measurement speed measurement triggered by user interaction automatic measurement speed measurement triggered by the traffic situation without user interaction trigger line physical or virtual line segment on one or several lanes of the road at which automatic speed measurements are carried out Note 1: The trigger line is typically perpendicular to the direction of the road. Note 2: The trigger line is not necessarily in the same position for every measurement. trigger distance horizontal distance along the road from the speed meter to the trigger line",
+        "definizione": "measurement section a straight or curved section of the road, where the measured vehicle was driving during the measurement",
+        "dopo": "Note 1: Its starting and end points are defined such that the measured speed value refers to the average speed on the measurement section. Note 2: In a manual measurement, the measured vehicle drives on the measurement section after the measurement is triggered. In an automatic measurement, the measured vehicle exits the measurement section at the trigger line. 3.2 Mode of use ego speed speed (relative to the road surface) of the speed meter during a measurement ego speed meter instrument measuring the speed of the vehicle in which the moving speed meter is installed stationary measurement speed measurement at zero ego speed, i.e. the speed meter is not moving during the measure",
+        "posizione_caratteri": [
+          1937,
+          2061
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "ego speed",
+      "testo_verbatim": "ego speed speed (relative to the road surface) of the speed meter during a measurement",
+      "riferimento": "Terms and definitions, voce \"ego speed\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": ". Note 2: The trigger line is not necessarily in the same position for every measurement. trigger distance horizontal distance along the road from the speed meter to the trigger line measurement section a straight or curved section of the road, where the measured vehicle was driving during the measurement Note 1: Its starting and end points are defined such that the measured speed value refers to the average speed on the measurement section. Note 2: In a manual measurement, the measured vehicle drives on the measurement section after the measurement is triggered. In an automatic measurement, the measured vehicle exits the measurement section at the trigger line. 3.2 Mode of use",
+        "definizione": "ego speed speed (relative to the road surface) of the speed meter during a measurement",
+        "dopo": "ego speed meter instrument measuring the speed of the vehicle in which the moving speed meter is installed stationary measurement speed measurement at zero ego speed, i.e. the speed meter is not moving during the measurement Note: In other documents, stationary measurements are sometimes called static measurements or measurements from a static point. stationary speed meter speed meter which is designed for stationary measurements and does not correct for non-zero ego speed Note: A stationary speed meter is either fixed or mobile. moving speed meter speed meter installed in a vehicle which is intended to be in motion during measurements Note: An ego speed meter is part of a moving speed meter",
+        "posizione_caratteri": [
+          2454,
+          2541
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "ego speed meter",
+      "testo_verbatim": "ego speed meter instrument measuring the speed of the vehicle in which the moving speed meter is installed",
+      "riferimento": "Terms and definitions, voce \"ego speed meter\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "t. trigger distance horizontal distance along the road from the speed meter to the trigger line measurement section a straight or curved section of the road, where the measured vehicle was driving during the measurement Note 1: Its starting and end points are defined such that the measured speed value refers to the average speed on the measurement section. Note 2: In a manual measurement, the measured vehicle drives on the measurement section after the measurement is triggered. In an automatic measurement, the measured vehicle exits the measurement section at the trigger line. 3.2 Mode of use ego speed speed (relative to the road surface) of the speed meter during a measurement",
+        "definizione": "ego speed meter instrument measuring the speed of the vehicle in which the moving speed meter is installed",
+        "dopo": "stationary measurement speed measurement at zero ego speed, i.e. the speed meter is not moving during the measurement Note: In other documents, stationary measurements are sometimes called static measurements or measurements from a static point. stationary speed meter speed meter which is designed for stationary measurements and does not correct for non-zero ego speed Note: A stationary speed meter is either fixed or mobile. moving speed meter speed meter installed in a vehicle which is intended to be in motion during measurements Note: An ego speed meter is part of a moving speed meter. moving measurement speed measurement using a moving speed meter with non-zero ego speed mobile speed mete",
+        "posizione_caratteri": [
+          2541,
+          2648
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "stationary measurement",
+      "testo_verbatim": "stationary measurement speed measurement at zero ego speed, i.e. the speed meter is not moving during the measurement",
+      "riferimento": "Terms and definitions, voce \"stationary measurement\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "section a straight or curved section of the road, where the measured vehicle was driving during the measurement Note 1: Its starting and end points are defined such that the measured speed value refers to the average speed on the measurement section. Note 2: In a manual measurement, the measured vehicle drives on the measurement section after the measurement is triggered. In an automatic measurement, the measured vehicle exits the measurement section at the trigger line. 3.2 Mode of use ego speed speed (relative to the road surface) of the speed meter during a measurement ego speed meter instrument measuring the speed of the vehicle in which the moving speed meter is installed",
+        "definizione": "stationary measurement speed measurement at zero ego speed, i.e. the speed meter is not moving during the measurement",
+        "dopo": "Note: In other documents, stationary measurements are sometimes called static measurements or measurements from a static point. stationary speed meter speed meter which is designed for stationary measurements and does not correct for non-zero ego speed Note: A stationary speed meter is either fixed or mobile. moving speed meter speed meter installed in a vehicle which is intended to be in motion during measurements Note: An ego speed meter is part of a moving speed meter. moving measurement speed measurement using a moving speed meter with non-zero ego speed mobile speed meter stationary speed meter which can be moved to different locations between measurements Note 1: Stationary speed meter",
+        "posizione_caratteri": [
+          2648,
+          2766
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "stationary speed meter",
+      "testo_verbatim": "stationary speed meter speed meter which is designed for stationary measurements and does not correct for non-zero ego speed",
+      "riferimento": "Terms and definitions, voce \"stationary speed meter\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "tion. Note 2: In a manual measurement, the measured vehicle drives on the measurement section after the measurement is triggered. In an automatic measurement, the measured vehicle exits the measurement section at the trigger line. 3.2 Mode of use ego speed speed (relative to the road surface) of the speed meter during a measurement ego speed meter instrument measuring the speed of the vehicle in which the moving speed meter is installed stationary measurement speed measurement at zero ego speed, i.e. the speed meter is not moving during the measurement Note: In other documents, stationary measurements are sometimes called static measurements or measurements from a static point.",
+        "definizione": "stationary speed meter speed meter which is designed for stationary measurements and does not correct for non-zero ego speed",
+        "dopo": "Note: A stationary speed meter is either fixed or mobile. moving speed meter speed meter installed in a vehicle which is intended to be in motion during measurements Note: An ego speed meter is part of a moving speed meter. moving measurement speed measurement using a moving speed meter with non-zero ego speed mobile speed meter stationary speed meter which can be moved to different locations between measurements Note 1: Stationary speed meters installed in a parked vehicle or on a parked trailer are also considered as mobile speed meters. Note 2: Portable speed meters which are used hand-held or which are (temporarily) installed on a tripod or similar temporary stand to guide the hand of th",
+        "posizione_caratteri": [
+          2894,
+          3019
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "moving speed meter",
+      "testo_verbatim": "moving speed meter speed meter installed in a vehicle which is intended to be in motion during measurements",
+      "riferimento": "Terms and definitions, voce \"moving speed meter\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "ts the measurement section at the trigger line. 3.2 Mode of use ego speed speed (relative to the road surface) of the speed meter during a measurement ego speed meter instrument measuring the speed of the vehicle in which the moving speed meter is installed stationary measurement speed measurement at zero ego speed, i.e. the speed meter is not moving during the measurement Note: In other documents, stationary measurements are sometimes called static measurements or measurements from a static point. stationary speed meter speed meter which is designed for stationary measurements and does not correct for non-zero ego speed Note: A stationary speed meter is either fixed or mobile.",
+        "definizione": "moving speed meter speed meter installed in a vehicle which is intended to be in motion during measurements",
+        "dopo": "Note: An ego speed meter is part of a moving speed meter. moving measurement speed measurement using a moving speed meter with non-zero ego speed mobile speed meter stationary speed meter which can be moved to different locations between measurements Note 1: Stationary speed meters installed in a parked vehicle or on a parked trailer are also considered as mobile speed meters. Note 2: Portable speed meters which are used hand-held or which are (temporarily) installed on a tripod or similar temporary stand to guide the hand of the operator for a limited series of measurements are also considered as mobile speed meters. fixed speed meter stationary speed meter, permanently installed in a cabin",
+        "posizione_caratteri": [
+          3077,
+          3185
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "moving measurement",
+      "testo_verbatim": "moving measurement speed measurement using a moving speed meter with non-zero ego speed",
+      "riferimento": "Terms and definitions, voce \"moving measurement\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "o speed meter instrument measuring the speed of the vehicle in which the moving speed meter is installed stationary measurement speed measurement at zero ego speed, i.e. the speed meter is not moving during the measurement Note: In other documents, stationary measurements are sometimes called static measurements or measurements from a static point. stationary speed meter speed meter which is designed for stationary measurements and does not correct for non-zero ego speed Note: A stationary speed meter is either fixed or mobile. moving speed meter speed meter installed in a vehicle which is intended to be in motion during measurements Note: An ego speed meter is part of a moving speed meter.",
+        "definizione": "moving measurement speed measurement using a moving speed meter with non-zero ego speed",
+        "dopo": "mobile speed meter stationary speed meter which can be moved to different locations between measurements Note 1: Stationary speed meters installed in a parked vehicle or on a parked trailer are also considered as mobile speed meters. Note 2: Portable speed meters which are used hand-held or which are (temporarily) installed on a tripod or similar temporary stand to guide the hand of the operator for a limited series of measurements are also considered as mobile speed meters. fixed speed meter stationary speed meter, permanently installed in a cabinet, on a fixed pole or a similar fixed stand 3.3 Working principle Doppler-radar based speed meter speed meter emitting microwave radiation and de",
+        "posizione_caratteri": [
+          3243,
+          3331
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "mobile speed meter",
+      "testo_verbatim": "mobile speed meter stationary speed meter which can be moved to different locations between measurements",
+      "riferimento": "Terms and definitions, voce \"mobile speed meter\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "ter is installed stationary measurement speed measurement at zero ego speed, i.e. the speed meter is not moving during the measurement Note: In other documents, stationary measurements are sometimes called static measurements or measurements from a static point. stationary speed meter speed meter which is designed for stationary measurements and does not correct for non-zero ego speed Note: A stationary speed meter is either fixed or mobile. moving speed meter speed meter installed in a vehicle which is intended to be in motion during measurements Note: An ego speed meter is part of a moving speed meter. moving measurement speed measurement using a moving speed meter with non-zero ego speed",
+        "definizione": "mobile speed meter stationary speed meter which can be moved to different locations between measurements",
+        "dopo": "Note 1: Stationary speed meters installed in a parked vehicle or on a parked trailer are also considered as mobile speed meters. Note 2: Portable speed meters which are used hand-held or which are (temporarily) installed on a tripod or similar temporary stand to guide the hand of the operator for a limited series of measurements are also considered as mobile speed meters. fixed speed meter stationary speed meter, permanently installed in a cabinet, on a fixed pole or a similar fixed stand 3.3 Working principle Doppler-radar based speed meter speed meter emitting microwave radiation and detecting the Doppler shift of the radiation reflected by moving objects range-finding based s",
+        "posizione_caratteri": [
+          3331,
+          3436
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "fixed speed meter",
+      "testo_verbatim": "fixed speed meter stationary speed meter, permanently installed in a cabinet, on a fixed pole or a similar fixed stand 3.3 Working principle Doppler-radar based speed meter speed meter emitting microwave radiation and detecting the Doppler shift of the radiation reflected by moving objects",
+      "riferimento": "Terms and definitions, voce \"fixed speed meter\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "talled in a vehicle which is intended to be in motion during measurements Note: An ego speed meter is part of a moving speed meter. moving measurement speed measurement using a moving speed meter with non-zero ego speed mobile speed meter stationary speed meter which can be moved to different locations between measurements Note 1: Stationary speed meters installed in a parked vehicle or on a parked trailer are also considered as mobile speed meters. Note 2: Portable speed meters which are used hand-held or which are (temporarily) installed on a tripod or similar temporary stand to guide the hand of the operator for a limited series of measurements are also considered as mobile speed meters.",
+        "definizione": "fixed speed meter stationary speed meter, permanently installed in a cabinet, on a fixed pole or a similar fixed stand 3.3 Working principle Doppler-radar based speed meter speed meter emitting microwave radiation and detecting the Doppler shift of the radiation reflected by moving objects",
+        "dopo": "range-finding based speed meter speed meter emitting pulsed or modulated radiation and detecting the range (distance) from the radiation reflected by objects Note: 2D and 3D laser scanners and hand-held LIDAR speed meters are examples belonging to this category. LIDAR (Light Detection and Ranging) is a remote sensing method that determines target range and speed based on the time-of-flight of laser light pulses reflected off a target. fixed-distance speed meter speed meter incorporating two or more detection points at fixed distances and detecting the transit time of the vehicles between the detection points Note: Laser or light barriers, inductive loop detectors, and pressure-sensitive barr",
+        "posizione_caratteri": [
+          3811,
+          4115
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "range-finding based speed meter",
+      "testo_verbatim": "range-finding based speed meter speed meter emitting pulsed or modulated radiation and detecting the range (distance) from the radiation reflected by objects",
+      "riferimento": "Terms and definitions, voce \"range-finding based speed meter\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "between measurements Note 1: Stationary speed meters installed in a parked vehicle or on a parked trailer are also considered as mobile speed meters. Note 2: Portable speed meters which are used hand-held or which are (temporarily) installed on a tripod or similar temporary stand to guide the hand of the operator for a limited series of measurements are also considered as mobile speed meters. fixed speed meter stationary speed meter, permanently installed in a cabinet, on a fixed pole or a similar fixed stand 3.3 Working principle Doppler-radar based speed meter speed meter emitting microwave radiation and detecting the Doppler shift of the radiation reflected by moving objects",
+        "definizione": "range-finding based speed meter speed meter emitting pulsed or modulated radiation and detecting the range (distance) from the radiation reflected by objects",
+        "dopo": "Note: 2D and 3D laser scanners and hand-held LIDAR speed meters are examples belonging to this category. LIDAR (Light Detection and Ranging) is a remote sensing method that determines target range and speed based on the time-of-flight of laser light pulses reflected off a target. fixed-distance speed meter speed meter incorporating two or more detection points at fixed distances and detecting the transit time of the vehicles between the detection points Note: Laser or light barriers, inductive loop detectors, and pressure-sensitive barriers are examples belonging to this category. average speed meter fixed-distance speed meter with closest detection fields separated by more than 50 m Note: A",
+        "posizione_caratteri": [
+          4115,
+          4273
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "fixed-distance speed meter",
+      "testo_verbatim": "fixed-distance speed meter speed meter incorporating two or more detection points at fixed distances and detecting the transit time of the vehicles between the detection points",
+      "riferimento": "Terms and definitions, voce \"fixed-distance speed meter\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "ermanently installed in a cabinet, on a fixed pole or a similar fixed stand 3.3 Working principle Doppler-radar based speed meter speed meter emitting microwave radiation and detecting the Doppler shift of the radiation reflected by moving objects range-finding based speed meter speed meter emitting pulsed or modulated radiation and detecting the range (distance) from the radiation reflected by objects Note: 2D and 3D laser scanners and hand-held LIDAR speed meters are examples belonging to this category. LIDAR (Light Detection and Ranging) is a remote sensing method that determines target range and speed based on the time-of-flight of laser light pulses reflected off a target.",
+        "definizione": "fixed-distance speed meter speed meter incorporating two or more detection points at fixed distances and detecting the transit time of the vehicles between the detection points",
+        "dopo": "Note: Laser or light barriers, inductive loop detectors, and pressure-sensitive barriers are examples belonging to this category. average speed meter fixed-distance speed meter with closest detection fields separated by more than 50 m Note: Average speed meters are also referred to as section speed meters. image-based speed meter speed meter incorporating one or more video or photo cameras and determining the speed of the vehicles by image processing beam width angular span of a radiation beam in the horizontal plane Note 1: The angular span of a radiation beam in the vertical plane is referred to as vertical beam width Note 2: The beam width of a Doppler-radar based speed meter is commonly",
+        "posizione_caratteri": [
+          4554,
+          4731
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "average speed meter",
+      "testo_verbatim": "average speed meter fixed-distance speed meter with closest detection fields separated by more than 50 m",
+      "riferimento": "Terms and definitions, voce \"average speed meter\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "itting pulsed or modulated radiation and detecting the range (distance) from the radiation reflected by objects Note: 2D and 3D laser scanners and hand-held LIDAR speed meters are examples belonging to this category. LIDAR (Light Detection and Ranging) is a remote sensing method that determines target range and speed based on the time-of-flight of laser light pulses reflected off a target. fixed-distance speed meter speed meter incorporating two or more detection points at fixed distances and detecting the transit time of the vehicles between the detection points Note: Laser or light barriers, inductive loop detectors, and pressure-sensitive barriers are examples belonging to this category.",
+        "definizione": "average speed meter fixed-distance speed meter with closest detection fields separated by more than 50 m",
+        "dopo": "Note: Average speed meters are also referred to as section speed meters. image-based speed meter speed meter incorporating one or more video or photo cameras and determining the speed of the vehicles by image processing beam width angular span of a radiation beam in the horizontal plane Note 1: The angular span of a radiation beam in the vertical plane is referred to as vertical beam width Note 2: The beam width of a Doppler-radar based speed meter is commonly measured between half-maximum-power points (or −3dB points) on each side of the main lobe. Note 3: Beam widths can be expressed in angles or metres (at a specified distance). Angles are typically given in degrees (e.g. for Doppler-rada",
+        "posizione_caratteri": [
+          4861,
+          4966
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "image-based speed meter",
+      "testo_verbatim": "image-based speed meter speed meter incorporating one or more video or photo cameras and determining the speed of the vehicles by image processing",
+      "riferimento": "Terms and definitions, voce \"image-based speed meter\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "e examples belonging to this category. LIDAR (Light Detection and Ranging) is a remote sensing method that determines target range and speed based on the time-of-flight of laser light pulses reflected off a target. fixed-distance speed meter speed meter incorporating two or more detection points at fixed distances and detecting the transit time of the vehicles between the detection points Note: Laser or light barriers, inductive loop detectors, and pressure-sensitive barriers are examples belonging to this category. average speed meter fixed-distance speed meter with closest detection fields separated by more than 50 m Note: Average speed meters are also referred to as section speed meters.",
+        "definizione": "image-based speed meter speed meter incorporating one or more video or photo cameras and determining the speed of the vehicles by image processing",
+        "dopo": "beam width angular span of a radiation beam in the horizontal plane Note 1: The angular span of a radiation beam in the vertical plane is referred to as vertical beam width Note 2: The beam width of a Doppler-radar based speed meter is commonly measured between half-maximum-power points (or −3dB points) on each side of the main lobe. Note 3: Beam widths can be expressed in angles or metres (at a specified distance). Angles are typically given in degrees (e.g. for Doppler-radar based speed meters) or in milliradians (mrad; e.g. for handheld LIDAR speed meters). Figure 1 shows an example. x = 1.5 m α = 1.5 mrad α d = 1000 m 𝛼𝛼 𝑥𝑥 tg� � = 2 2𝑑𝑑 Figure 1 – Illustration of a beam width of 1.5 mra",
+        "posizione_caratteri": [
+          5039,
+          5186
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "beam width",
+      "testo_verbatim": "beam width angular span of a radiation beam in the horizontal plane",
+      "riferimento": "Terms and definitions, voce \"beam width\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "on the time-of-flight of laser light pulses reflected off a target. fixed-distance speed meter speed meter incorporating two or more detection points at fixed distances and detecting the transit time of the vehicles between the detection points Note: Laser or light barriers, inductive loop detectors, and pressure-sensitive barriers are examples belonging to this category. average speed meter fixed-distance speed meter with closest detection fields separated by more than 50 m Note: Average speed meters are also referred to as section speed meters. image-based speed meter speed meter incorporating one or more video or photo cameras and determining the speed of the vehicles by image processing",
+        "definizione": "beam width angular span of a radiation beam in the horizontal plane",
+        "dopo": "Note 1: The angular span of a radiation beam in the vertical plane is referred to as vertical beam width Note 2: The beam width of a Doppler-radar based speed meter is commonly measured between half-maximum-power points (or −3dB points) on each side of the main lobe. Note 3: Beam widths can be expressed in angles or metres (at a specified distance). Angles are typically given in degrees (e.g. for Doppler-radar based speed meters) or in milliradians (mrad; e.g. for handheld LIDAR speed meters). Figure 1 shows an example. x = 1.5 m α = 1.5 mrad α d = 1000 m 𝛼𝛼 𝑥𝑥 tg� � = 2 2𝑑𝑑 Figure 1 – Illustration of a beam width of 1.5 mrad or 1.5 m at a distance of 1000 m fixed beam radiation beam emitted",
+        "posizione_caratteri": [
+          5186,
+          5254
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "fixed beam",
+      "testo_verbatim": "fixed beam radiation beam emitted in a fixed angle from the speed meter",
+      "riferimento": "Terms and definitions, voce \"fixed beam\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "ion beam in the horizontal plane Note 1: The angular span of a radiation beam in the vertical plane is referred to as vertical beam width Note 2: The beam width of a Doppler-radar based speed meter is commonly measured between half-maximum-power points (or −3dB points) on each side of the main lobe. Note 3: Beam widths can be expressed in angles or metres (at a specified distance). Angles are typically given in degrees (e.g. for Doppler-radar based speed meters) or in milliradians (mrad; e.g. for handheld LIDAR speed meters). Figure 1 shows an example. x = 1.5 m α = 1.5 mrad α d = 1000 m 𝛼𝛼 𝑥𝑥 tg� � = 2 2𝑑𝑑 Figure 1 – Illustration of a beam width of 1.5 mrad or 1.5 m at a distance of 1000 m",
+        "definizione": "fixed beam radiation beam emitted in a fixed angle from the speed meter",
+        "dopo": "scanning beam radiation beam emitted in a periodically changing angle from the speed meter detection point point on the road at which passing vehicles are detected detection field section on the road containing all possible locations of a detection point (considering the possible variation of the location of the detection point) section distance closest driving distance between entry and exit detection fields of fixed-distance speed meters hash algorithm function that converts a data string into a numeric string output of fixed length Note 1: Hash algorithms are designed to be collision-resistant, meaning that there is a very low probability that the same string would be created for differen",
+        "posizione_caratteri": [
+          5921,
+          6007
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "scanning beam",
+      "testo_verbatim": "scanning beam radiation beam emitted in a periodically changing angle from the speed meter",
+      "riferimento": "Terms and definitions, voce \"scanning beam\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "ertical plane is referred to as vertical beam width Note 2: The beam width of a Doppler-radar based speed meter is commonly measured between half-maximum-power points (or −3dB points) on each side of the main lobe. Note 3: Beam widths can be expressed in angles or metres (at a specified distance). Angles are typically given in degrees (e.g. for Doppler-radar based speed meters) or in milliradians (mrad; e.g. for handheld LIDAR speed meters). Figure 1 shows an example. x = 1.5 m α = 1.5 mrad α d = 1000 m 𝛼𝛼 𝑥𝑥 tg� � = 2 2𝑑𝑑 Figure 1 – Illustration of a beam width of 1.5 mrad or 1.5 m at a distance of 1000 m fixed beam radiation beam emitted in a fixed angle from the speed meter",
+        "definizione": "scanning beam radiation beam emitted in a periodically changing angle from the speed meter",
+        "dopo": "detection point point on the road at which passing vehicles are detected detection field section on the road containing all possible locations of a detection point (considering the possible variation of the location of the detection point) section distance closest driving distance between entry and exit detection fields of fixed-distance speed meters hash algorithm function that converts a data string into a numeric string output of fixed length Note 1: Hash algorithms are designed to be collision-resistant, meaning that there is a very low probability that the same string would be created for different data. Note 2: Hash algorithms are used for software identification, authentication of mea",
+        "posizione_caratteri": [
+          6007,
+          6098
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "detection point",
+      "testo_verbatim": "detection point point on the road at which passing vehicles are detected",
+      "riferimento": "Terms and definitions, voce \"detection point\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "ar based speed meter is commonly measured between half-maximum-power points (or −3dB points) on each side of the main lobe. Note 3: Beam widths can be expressed in angles or metres (at a specified distance). Angles are typically given in degrees (e.g. for Doppler-radar based speed meters) or in milliradians (mrad; e.g. for handheld LIDAR speed meters). Figure 1 shows an example. x = 1.5 m α = 1.5 mrad α d = 1000 m 𝛼𝛼 𝑥𝑥 tg� � = 2 2𝑑𝑑 Figure 1 – Illustration of a beam width of 1.5 mrad or 1.5 m at a distance of 1000 m fixed beam radiation beam emitted in a fixed angle from the speed meter scanning beam radiation beam emitted in a periodically changing angle from the speed meter",
+        "definizione": "detection point point on the road at which passing vehicles are detected",
+        "dopo": "detection field section on the road containing all possible locations of a detection point (considering the possible variation of the location of the detection point) section distance closest driving distance between entry and exit detection fields of fixed-distance speed meters hash algorithm function that converts a data string into a numeric string output of fixed length Note 1: Hash algorithms are designed to be collision-resistant, meaning that there is a very low probability that the same string would be created for different data. Note 2: Hash algorithms are used for software identification, authentication of measurements, protection of settings etc. Note 3: Typical hash algorithms ar",
+        "posizione_caratteri": [
+          6098,
+          6171
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "detection field",
+      "testo_verbatim": "detection field section on the road containing all possible locations of a detection point (considering the possible variation of the location of the detection point)",
+      "riferimento": "Terms and definitions, voce \"detection field\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "ts (or −3dB points) on each side of the main lobe. Note 3: Beam widths can be expressed in angles or metres (at a specified distance). Angles are typically given in degrees (e.g. for Doppler-radar based speed meters) or in milliradians (mrad; e.g. for handheld LIDAR speed meters). Figure 1 shows an example. x = 1.5 m α = 1.5 mrad α d = 1000 m 𝛼𝛼 𝑥𝑥 tg� � = 2 2𝑑𝑑 Figure 1 – Illustration of a beam width of 1.5 mrad or 1.5 m at a distance of 1000 m fixed beam radiation beam emitted in a fixed angle from the speed meter scanning beam radiation beam emitted in a periodically changing angle from the speed meter detection point point on the road at which passing vehicles are detected",
+        "definizione": "detection field section on the road containing all possible locations of a detection point (considering the possible variation of the location of the detection point)",
+        "dopo": "section distance closest driving distance between entry and exit detection fields of fixed-distance speed meters hash algorithm function that converts a data string into a numeric string output of fixed length Note 1: Hash algorithms are designed to be collision-resistant, meaning that there is a very low probability that the same string would be created for different data. Note 2: Hash algorithms are used for software identification, authentication of measurements, protection of settings etc. Note 3: Typical hash algorithms are SHA-2 (256-bit hash) or stronger. 3.4 Alignment centre line line starting from the speed meter lying in the centre of the region monitored by the speed meter (see Fi",
+        "posizione_caratteri": [
+          6171,
+          6338
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "section distance",
+      "testo_verbatim": "section distance closest driving distance between entry and exit detection fields of fixed-distance speed meters",
+      "riferimento": "Terms and definitions, voce \"section distance\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "grees (e.g. for Doppler-radar based speed meters) or in milliradians (mrad; e.g. for handheld LIDAR speed meters). Figure 1 shows an example. x = 1.5 m α = 1.5 mrad α d = 1000 m 𝛼𝛼 𝑥𝑥 tg� � = 2 2𝑑𝑑 Figure 1 – Illustration of a beam width of 1.5 mrad or 1.5 m at a distance of 1000 m fixed beam radiation beam emitted in a fixed angle from the speed meter scanning beam radiation beam emitted in a periodically changing angle from the speed meter detection point point on the road at which passing vehicles are detected detection field section on the road containing all possible locations of a detection point (considering the possible variation of the location of the detection point)",
+        "definizione": "section distance closest driving distance between entry and exit detection fields of fixed-distance speed meters",
+        "dopo": "hash algorithm function that converts a data string into a numeric string output of fixed length Note 1: Hash algorithms are designed to be collision-resistant, meaning that there is a very low probability that the same string would be created for different data. Note 2: Hash algorithms are used for software identification, authentication of measurements, protection of settings etc. Note 3: Typical hash algorithms are SHA-2 (256-bit hash) or stronger. 3.4 Alignment centre line line starting from the speed meter lying in the centre of the region monitored by the speed meter (see Figure 2) Note 1: For a speed meter with a fixed beam, the centre line is in the centre of the beam. Note 2: For a",
+        "posizione_caratteri": [
+          6338,
+          6451
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "hash algorithm",
+      "testo_verbatim": "hash algorithm function that converts a data string into a numeric string output of fixed length",
+      "riferimento": "Terms and definitions, voce \"hash algorithm\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": ". Figure 1 shows an example. x = 1.5 m α = 1.5 mrad α d = 1000 m 𝛼𝛼 𝑥𝑥 tg� � = 2 2𝑑𝑑 Figure 1 – Illustration of a beam width of 1.5 mrad or 1.5 m at a distance of 1000 m fixed beam radiation beam emitted in a fixed angle from the speed meter scanning beam radiation beam emitted in a periodically changing angle from the speed meter detection point point on the road at which passing vehicles are detected detection field section on the road containing all possible locations of a detection point (considering the possible variation of the location of the detection point) section distance closest driving distance between entry and exit detection fields of fixed-distance speed meters",
+        "definizione": "hash algorithm function that converts a data string into a numeric string output of fixed length",
+        "dopo": "Note 1: Hash algorithms are designed to be collision-resistant, meaning that there is a very low probability that the same string would be created for different data. Note 2: Hash algorithms are used for software identification, authentication of measurements, protection of settings etc. Note 3: Typical hash algorithms are SHA-2 (256-bit hash) or stronger. 3.4 Alignment centre line line starting from the speed meter lying in the centre of the region monitored by the speed meter (see Figure 2) Note 1: For a speed meter with a fixed beam, the centre line is in the centre of the beam. Note 2: For a speed meter with a scanning beam, the centre line is in the centre of the scanning region. refere",
+        "posizione_caratteri": [
+          6451,
+          6548
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "centre line",
+      "testo_verbatim": "centre line line starting from the speed meter lying in the centre of the region monitored by the speed meter (see Figure 2)",
+      "riferimento": "Terms and definitions, voce \"centre line\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "possible locations of a detection point (considering the possible variation of the location of the detection point) section distance closest driving distance between entry and exit detection fields of fixed-distance speed meters hash algorithm function that converts a data string into a numeric string output of fixed length Note 1: Hash algorithms are designed to be collision-resistant, meaning that there is a very low probability that the same string would be created for different data. Note 2: Hash algorithms are used for software identification, authentication of measurements, protection of settings etc. Note 3: Typical hash algorithms are SHA-2 (256-bit hash) or stronger. 3.4 Alignment",
+        "definizione": "centre line line starting from the speed meter lying in the centre of the region monitored by the speed meter (see Figure 2)",
+        "dopo": "Note 1: For a speed meter with a fixed beam, the centre line is in the centre of the beam. Note 2: For a speed meter with a scanning beam, the centre line is in the centre of the scanning region. reference point point on the housing of the speed meter which serves as a reference for all distance measurements to the speed meter (see Figure 2) azimuth angle of speed meter horizontal angle between the course of the road and the centre line of the speed meter (see Figure 2) Note: In other documents, the azimuth angle of speed meter is sometimes called the horizontal alignment angle. elevation angle of speed meter vertical angle between the road surface and the centre line of the speed meter (see",
+        "posizione_caratteri": [
+          6921,
+          7046
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "reference point",
+      "testo_verbatim": "reference point point on the housing of the speed meter which serves as a reference for all distance measurements to the speed meter (see Figure 2)",
+      "riferimento": "Terms and definitions, voce \"reference point\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "ength Note 1: Hash algorithms are designed to be collision-resistant, meaning that there is a very low probability that the same string would be created for different data. Note 2: Hash algorithms are used for software identification, authentication of measurements, protection of settings etc. Note 3: Typical hash algorithms are SHA-2 (256-bit hash) or stronger. 3.4 Alignment centre line line starting from the speed meter lying in the centre of the region monitored by the speed meter (see Figure 2) Note 1: For a speed meter with a fixed beam, the centre line is in the centre of the beam. Note 2: For a speed meter with a scanning beam, the centre line is in the centre of the scanning region.",
+        "definizione": "reference point point on the housing of the speed meter which serves as a reference for all distance measurements to the speed meter (see Figure 2)",
+        "dopo": "azimuth angle of speed meter horizontal angle between the course of the road and the centre line of the speed meter (see Figure 2) Note: In other documents, the azimuth angle of speed meter is sometimes called the horizontal alignment angle. elevation angle of speed meter vertical angle between the road surface and the centre line of the speed meter (see Figure 2) Note: In other documents, the elevation angle of speed meter is sometimes called the vertical alignment angle. side distance of speed meter horizontal distance from the reference point of the speed meter to the closest edge of the closest lane (see Figure 2; inner edge of the lane marking) height of speed meter vertic",
+        "posizione_caratteri": [
+          7242,
+          7390
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "azimuth angle of speed meter",
+      "testo_verbatim": "azimuth angle of speed meter horizontal angle between the course of the road and the centre line of the speed meter (see Figure 2)",
+      "riferimento": "Terms and definitions, voce \"azimuth angle of speed meter\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "ated for different data. Note 2: Hash algorithms are used for software identification, authentication of measurements, protection of settings etc. Note 3: Typical hash algorithms are SHA-2 (256-bit hash) or stronger. 3.4 Alignment centre line line starting from the speed meter lying in the centre of the region monitored by the speed meter (see Figure 2) Note 1: For a speed meter with a fixed beam, the centre line is in the centre of the beam. Note 2: For a speed meter with a scanning beam, the centre line is in the centre of the scanning region. reference point point on the housing of the speed meter which serves as a reference for all distance measurements to the speed meter (see Figure 2)",
+        "definizione": "azimuth angle of speed meter horizontal angle between the course of the road and the centre line of the speed meter (see Figure 2)",
+        "dopo": "Note: In other documents, the azimuth angle of speed meter is sometimes called the horizontal alignment angle. elevation angle of speed meter vertical angle between the road surface and the centre line of the speed meter (see Figure 2) Note: In other documents, the elevation angle of speed meter is sometimes called the vertical alignment angle. side distance of speed meter horizontal distance from the reference point of the speed meter to the closest edge of the closest lane (see Figure 2; inner edge of the lane marking) height of speed meter vertical distance from the reference point of the speed meter to the road surface Note 1: Figure 2 shows an illustration of several align",
+        "posizione_caratteri": [
+          7390,
+          7521
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "elevation angle of speed meter",
+      "testo_verbatim": "elevation angle of speed meter vertical angle between the road surface and the centre line of the speed meter (see Figure 2)",
+      "riferimento": "Terms and definitions, voce \"elevation angle of speed meter\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "line starting from the speed meter lying in the centre of the region monitored by the speed meter (see Figure 2) Note 1: For a speed meter with a fixed beam, the centre line is in the centre of the beam. Note 2: For a speed meter with a scanning beam, the centre line is in the centre of the scanning region. reference point point on the housing of the speed meter which serves as a reference for all distance measurements to the speed meter (see Figure 2) azimuth angle of speed meter horizontal angle between the course of the road and the centre line of the speed meter (see Figure 2) Note: In other documents, the azimuth angle of speed meter is sometimes called the horizontal alignment angle.",
+        "definizione": "elevation angle of speed meter vertical angle between the road surface and the centre line of the speed meter (see Figure 2)",
+        "dopo": "Note: In other documents, the elevation angle of speed meter is sometimes called the vertical alignment angle. side distance of speed meter horizontal distance from the reference point of the speed meter to the closest edge of the closest lane (see Figure 2; inner edge of the lane marking) height of speed meter vertical distance from the reference point of the speed meter to the road surface Note 1: Figure 2 shows an illustration of several alignment parameters of speed meters. Note 2: The reference point on the example speed meter is marked as a circle. The centre line does not necessarily start from the reference point. Note 3: The position of the reference point is determine",
+        "posizione_caratteri": [
+          7632,
+          7757
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "side distance of speed meter",
+      "testo_verbatim": "side distance of speed meter horizontal distance from the reference point of the speed meter to the closest edge of the closest lane (see Figure 2; inner edge of the lane marking)",
+      "riferimento": "Terms and definitions, voce \"side distance of speed meter\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "m, the centre line is in the centre of the scanning region. reference point point on the housing of the speed meter which serves as a reference for all distance measurements to the speed meter (see Figure 2) azimuth angle of speed meter horizontal angle between the course of the road and the centre line of the speed meter (see Figure 2) Note: In other documents, the azimuth angle of speed meter is sometimes called the horizontal alignment angle. elevation angle of speed meter vertical angle between the road surface and the centre line of the speed meter (see Figure 2) Note: In other documents, the elevation angle of speed meter is sometimes called the vertical alignment angle.",
+        "definizione": "side distance of speed meter horizontal distance from the reference point of the speed meter to the closest edge of the closest lane (see Figure 2; inner edge of the lane marking)",
+        "dopo": "height of speed meter vertical distance from the reference point of the speed meter to the road surface Note 1: Figure 2 shows an illustration of several alignment parameters of speed meters. Note 2: The reference point on the example speed meter is marked as a circle. The centre line does not necessarily start from the reference point. Note 3: The position of the reference point is determined by the manufacturer. The reference point of this illustration is an example. Top view monitored area azimuth side distance speed meter Side view speed meter monitored height area elevation Figure 2 – Illustration of several alignment parameters of speed meters (azimuth, elevation, side distance and hei",
+        "posizione_caratteri": [
+          7882,
+          8062
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "height of speed meter",
+      "testo_verbatim": "height of speed meter vertical distance from the reference point of the speed meter to the road surface",
+      "riferimento": "Terms and definitions, voce \"height of speed meter\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "speed meter (see Figure 2) azimuth angle of speed meter horizontal angle between the course of the road and the centre line of the speed meter (see Figure 2) Note: In other documents, the azimuth angle of speed meter is sometimes called the horizontal alignment angle. elevation angle of speed meter vertical angle between the road surface and the centre line of the speed meter (see Figure 2) Note: In other documents, the elevation angle of speed meter is sometimes called the vertical alignment angle. side distance of speed meter horizontal distance from the reference point of the speed meter to the closest edge of the closest lane (see Figure 2; inner edge of the lane marking)",
+        "definizione": "height of speed meter vertical distance from the reference point of the speed meter to the road surface",
+        "dopo": "Note 1: Figure 2 shows an illustration of several alignment parameters of speed meters. Note 2: The reference point on the example speed meter is marked as a circle. The centre line does not necessarily start from the reference point. Note 3: The position of the reference point is determined by the manufacturer. The reference point of this illustration is an example. Top view monitored area azimuth side distance speed meter Side view speed meter monitored height area elevation Figure 2 – Illustration of several alignment parameters of speed meters (azimuth, elevation, side distance and height) measurement angle angle between the velocity vector and the line connecting the speed meter and the",
+        "posizione_caratteri": [
+          8062,
+          8166
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "measurement angle",
+      "testo_verbatim": "measurement angle angle between the velocity vector and the line connecting the speed meter and the vehicle at the instance of the measurement",
+      "riferimento": "Terms and definitions, voce \"measurement angle\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "t of speed meter vertical distance from the reference point of the speed meter to the road surface Note 1: Figure 2 shows an illustration of several alignment parameters of speed meters. Note 2: The reference point on the example speed meter is marked as a circle. The centre line does not necessarily start from the reference point. Note 3: The position of the reference point is determined by the manufacturer. The reference point of this illustration is an example. Top view monitored area azimuth side distance speed meter Side view speed meter monitored height area elevation Figure 2 – Illustration of several alignment parameters of speed meters (azimuth, elevation, side distance and height)",
+        "definizione": "measurement angle angle between the velocity vector and the line connecting the speed meter and the vehicle at the instance of the measurement",
+        "dopo": "Note: The measurement angle has a horizontal and a vertical component. Figure 3 shows an illustration of the horizontal component of the measurement angle . 𝛼𝛼 𝑣 𝛼𝛼 𝑣m speed meter Figure 3 – Illustration of the horizontal component of the measurement angle 𝛼𝛼 angle measurement measurement of the horizontal component of the measurement angle Note: The measurement of the vertical component of the measurement angle is referred to as vertical angle measurement. cosine error measurement error due to a measurement angle which differs from the configured value, the nominal value or the value measured by the instrument Note: The name of this term comes from the fact that the component",
+        "posizione_caratteri": [
+          8767,
+          8910
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "angle measurement",
+      "testo_verbatim": "angle measurement measurement of the horizontal component of the measurement angle",
+      "riferimento": "Terms and definitions, voce \"angle measurement\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "reference point of this illustration is an example. Top view monitored area azimuth side distance speed meter Side view speed meter monitored height area elevation Figure 2 – Illustration of several alignment parameters of speed meters (azimuth, elevation, side distance and height) measurement angle angle between the velocity vector and the line connecting the speed meter and the vehicle at the instance of the measurement Note: The measurement angle has a horizontal and a vertical component. Figure 3 shows an illustration of the horizontal component of the measurement angle . 𝛼𝛼 𝑣 𝛼𝛼 𝑣m speed meter Figure 3 – Illustration of the horizontal component of the measurement angle 𝛼𝛼",
+        "definizione": "angle measurement measurement of the horizontal component of the measurement angle",
+        "dopo": "Note: The measurement of the vertical component of the measurement angle is referred to as vertical angle measurement. cosine error measurement error due to a measurement angle which differs from the configured value, the nominal value or the value measured by the instrument Note: The name of this term comes from the fact that the component of the velocity vector parallel to the line connecting the speed meter and the vehicle is given by , where the measurement angle α has in general a horizontal and a vertical component. vm = v∙cos(α) along-the-road speed meter speed meter without compensation for cosine error Note 1: A variation of measurement angle will always lead to negative cosine erro",
+        "posizione_caratteri": [
+          9184,
+          9267
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "cosine error",
+      "testo_verbatim": "cosine error measurement error due to a measurement angle which differs from the configured value, the nominal value or the value measured by the instrument",
+      "riferimento": "Terms and definitions, voce \"cosine error\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "gnment parameters of speed meters (azimuth, elevation, side distance and height) measurement angle angle between the velocity vector and the line connecting the speed meter and the vehicle at the instance of the measurement Note: The measurement angle has a horizontal and a vertical component. Figure 3 shows an illustration of the horizontal component of the measurement angle . 𝛼𝛼 𝑣 𝛼𝛼 𝑣m speed meter Figure 3 – Illustration of the horizontal component of the measurement angle 𝛼𝛼 angle measurement measurement of the horizontal component of the measurement angle Note: The measurement of the vertical component of the measurement angle is referred to as vertical angle measurement.",
+        "definizione": "cosine error measurement error due to a measurement angle which differs from the configured value, the nominal value or the value measured by the instrument",
+        "dopo": "Note: The name of this term comes from the fact that the component of the velocity vector parallel to the line connecting the speed meter and the vehicle is given by , where the measurement angle α has in general a horizontal and a vertical component. vm = v∙cos(α) along-the-road speed meter speed meter without compensation for cosine error Note 1: A variation of measurement angle will always lead to negative cosine errors (i.e. in favour of the accused driver) for this class of speed meters. Note 2: Typical examples are hand-held LIDAR speed meters and fixed-distance speed meters. across-the-road speed meter speed meter with compensation for cosine error using either a measured value of the",
+        "posizione_caratteri": [
+          9386,
+          9543
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "along-the-road speed meter",
+      "testo_verbatim": "along-the-road speed meter speed meter without compensation for cosine error",
+      "riferimento": "Terms and definitions, voce \"along-the-road speed meter\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "e 3 – Illustration of the horizontal component of the measurement angle 𝛼𝛼 angle measurement measurement of the horizontal component of the measurement angle Note: The measurement of the vertical component of the measurement angle is referred to as vertical angle measurement. cosine error measurement error due to a measurement angle which differs from the configured value, the nominal value or the value measured by the instrument Note: The name of this term comes from the fact that the component of the velocity vector parallel to the line connecting the speed meter and the vehicle is given by , where the measurement angle α has in general a horizontal and a vertical component. vm = v∙cos(α)",
+        "definizione": "along-the-road speed meter speed meter without compensation for cosine error",
+        "dopo": "Note 1: A variation of measurement angle will always lead to negative cosine errors (i.e. in favour of the accused driver) for this class of speed meters. Note 2: Typical examples are hand-held LIDAR speed meters and fixed-distance speed meters. across-the-road speed meter speed meter with compensation for cosine error using either a measured value of the measurement angle, a configured value of the expected measurement angle or a combination of the two Note 1: A variation of measurement angle can lead to negative or positive residual cosine errors for this class of speed meters. Note 2: A speed meter that is installed above the road and compensates for cosine error is also referred to as ac",
+        "posizione_caratteri": [
+          9809,
+          9886
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "across-the-road speed meter",
+      "testo_verbatim": "across-the-road speed meter speed meter with compensation for cosine error using either a measured value of the measurement angle, a configured value of the expected measurement angle or a combination of the two",
+      "riferimento": "Terms and definitions, voce \"across-the-road speed meter\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "ement angle which differs from the configured value, the nominal value or the value measured by the instrument Note: The name of this term comes from the fact that the component of the velocity vector parallel to the line connecting the speed meter and the vehicle is given by , where the measurement angle α has in general a horizontal and a vertical component. vm = v∙cos(α) along-the-road speed meter speed meter without compensation for cosine error Note 1: A variation of measurement angle will always lead to negative cosine errors (i.e. in favour of the accused driver) for this class of speed meters. Note 2: Typical examples are hand-held LIDAR speed meters and fixed-distance speed meters.",
+        "definizione": "across-the-road speed meter speed meter with compensation for cosine error using either a measured value of the measurement angle, a configured value of the expected measurement angle or a combination of the two",
+        "dopo": "Note 1: A variation of measurement angle can lead to negative or positive residual cosine errors for this class of speed meters. Note 2: A speed meter that is installed above the road and compensates for cosine error is also referred to as across-the-road speed meter, for simplicity. Note 3: Typical examples are most Doppler-radar based speed meters, 2D and 3D laser scanners and imagebased speed meters. aiming device device to orient the speed meter such that the azimuth and/or elevation are correct vehicle shape-related error measurement error due to changing target area on the measured vehicle during the measurement Note: The change can be manifold, e.g. a single step, multip",
+        "posizione_caratteri": [
+          10132,
+          10344
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "aiming device",
+      "testo_verbatim": "aiming device device to orient the speed meter such that the azimuth and/or elevation are correct",
+      "riferimento": "Terms and definitions, voce \"aiming device\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "pical examples are hand-held LIDAR speed meters and fixed-distance speed meters. across-the-road speed meter speed meter with compensation for cosine error using either a measured value of the measurement angle, a configured value of the expected measurement angle or a combination of the two Note 1: A variation of measurement angle can lead to negative or positive residual cosine errors for this class of speed meters. Note 2: A speed meter that is installed above the road and compensates for cosine error is also referred to as across-the-road speed meter, for simplicity. Note 3: Typical examples are most Doppler-radar based speed meters, 2D and 3D laser scanners and imagebased speed meters.",
+        "definizione": "aiming device device to orient the speed meter such that the azimuth and/or elevation are correct",
+        "dopo": "vehicle shape-related error measurement error due to changing target area on the measured vehicle during the measurement Note: The change can be manifold, e.g. a single step, multiple steps, or a gradual sliding. Beam changestargeton the measuredvehicle speedmeter Figure 4 – Exemplary arrangement where a vehicle shape-related error could occur target switching switching of the target from one vehicle to a different vehicle during the measurement magnifying viewfinder visual aid to magnify a target by a specified factor and to aim the measurement beam at the target Note: It is to be used with handheld speed meters. 3.5 Errors and faults error of indication / measurement error (OIML V 1 [1], 0",
+        "posizione_caratteri": [
+          10751,
+          10863
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "vehicle shape-related error",
+      "testo_verbatim": "vehicle shape-related error measurement error due to changing target area on the measured vehicle during the measurement",
+      "riferimento": "Terms and definitions, voce \"vehicle shape-related error\"",
+      "pagina": 13,
+      "estratto_fonte": {
+        "prima": "ed meter with compensation for cosine error using either a measured value of the measurement angle, a configured value of the expected measurement angle or a combination of the two Note 1: A variation of measurement angle can lead to negative or positive residual cosine errors for this class of speed meters. Note 2: A speed meter that is installed above the road and compensates for cosine error is also referred to as across-the-road speed meter, for simplicity. Note 3: Typical examples are most Doppler-radar based speed meters, 2D and 3D laser scanners and imagebased speed meters. aiming device device to orient the speed meter such that the azimuth and/or elevation are correct",
+        "definizione": "vehicle shape-related error measurement error due to changing target area on the measured vehicle during the measurement",
+        "dopo": "Note: The change can be manifold, e.g. a single step, multiple steps, or a gradual sliding. Beam changestargeton the measuredvehicle speedmeter Figure 4 – Exemplary arrangement where a vehicle shape-related error could occur target switching switching of the target from one vehicle to a different vehicle during the measurement magnifying viewfinder visual aid to magnify a target by a specified factor and to aim the measurement beam at the target Note: It is to be used with handheld speed meters. 3.5 Errors and faults error of indication / measurement error (OIML V 1 [1], 0.04) indication minus a reference quantity value maximum permissible error / MPE (OIML V 1 [1], 0.05) extreme value of er",
+        "posizione_caratteri": [
+          10863,
+          10984
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "target switching",
+      "testo_verbatim": "target switching switching of the target from one vehicle to a different vehicle during the measurement",
+      "riferimento": "Terms and definitions, voce \"target switching\"",
+      "pagina": 13,
+      "estratto_fonte": {
+        "prima": "led above the road and compensates for cosine error is also referred to as across-the-road speed meter, for simplicity. Note 3: Typical examples are most Doppler-radar based speed meters, 2D and 3D laser scanners and imagebased speed meters. aiming device device to orient the speed meter such that the azimuth and/or elevation are correct vehicle shape-related error measurement error due to changing target area on the measured vehicle during the measurement Note: The change can be manifold, e.g. a single step, multiple steps, or a gradual sliding. Beam changestargeton the measuredvehicle speedmeter Figure 4 – Exemplary arrangement where a vehicle shape-related error could occur",
+        "definizione": "target switching switching of the target from one vehicle to a different vehicle during the measurement",
+        "dopo": "magnifying viewfinder visual aid to magnify a target by a specified factor and to aim the measurement beam at the target Note: It is to be used with handheld speed meters. 3.5 Errors and faults error of indication / measurement error (OIML V 1 [1], 0.04) indication minus a reference quantity value maximum permissible error / MPE (OIML V 1 [1], 0.05) extreme value of error of indication, with respect to a known reference quantity value, permitted by specifications or regulations for a given measurement, measuring instrument, or measuring system Note: The unit of the error of indication and of the MPE can be either absolute (e.g. km/h) or relative (e.g. %). Error values in relative units given",
+        "posizione_caratteri": [
+          11209,
+          11313
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "magnifying viewfinder",
+      "testo_verbatim": "magnifying viewfinder visual aid to magnify a target by a specified factor and to aim the measurement beam at the target",
+      "riferimento": "Terms and definitions, voce \"magnifying viewfinder\"",
+      "pagina": 13,
+      "estratto_fonte": {
+        "prima": "for simplicity. Note 3: Typical examples are most Doppler-radar based speed meters, 2D and 3D laser scanners and imagebased speed meters. aiming device device to orient the speed meter such that the azimuth and/or elevation are correct vehicle shape-related error measurement error due to changing target area on the measured vehicle during the measurement Note: The change can be manifold, e.g. a single step, multiple steps, or a gradual sliding. Beam changestargeton the measuredvehicle speedmeter Figure 4 – Exemplary arrangement where a vehicle shape-related error could occur target switching switching of the target from one vehicle to a different vehicle during the measurement",
+        "definizione": "magnifying viewfinder visual aid to magnify a target by a specified factor and to aim the measurement beam at the target",
+        "dopo": "Note: It is to be used with handheld speed meters. 3.5 Errors and faults error of indication / measurement error (OIML V 1 [1], 0.04) indication minus a reference quantity value maximum permissible error / MPE (OIML V 1 [1], 0.05) extreme value of error of indication, with respect to a known reference quantity value, permitted by specifications or regulations for a given measurement, measuring instrument, or measuring system Note: The unit of the error of indication and of the MPE can be either absolute (e.g. km/h) or relative (e.g. %). Error values in relative units given in this recommendation are always relative to the absolute value of the reference (not to the value of the device under",
+        "posizione_caratteri": [
+          11313,
+          11434
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "indication minus a reference quantity value",
+      "testo_verbatim": "indication minus a reference quantity value maximum permissible error / MPE (OIML V 1 [1], 0.05) extreme value of error of indication, with respect to a known reference quantity value, permitted by specifications or regulations for a given measurement, measuring instrument, or measuring system",
+      "riferimento": "Terms and definitions, voce \"indication minus a reference quantity value\"",
+      "pagina": 13,
+      "estratto_fonte": {
+        "prima": "le shape-related error measurement error due to changing target area on the measured vehicle during the measurement Note: The change can be manifold, e.g. a single step, multiple steps, or a gradual sliding. Beam changestargeton the measuredvehicle speedmeter Figure 4 – Exemplary arrangement where a vehicle shape-related error could occur target switching switching of the target from one vehicle to a different vehicle during the measurement magnifying viewfinder visual aid to magnify a target by a specified factor and to aim the measurement beam at the target Note: It is to be used with handheld speed meters. 3.5 Errors and faults error of indication / measurement error (OIML V 1 [1], 0.04)",
+        "definizione": "indication minus a reference quantity value maximum permissible error / MPE (OIML V 1 [1], 0.05) extreme value of error of indication, with respect to a known reference quantity value, permitted by specifications or regulations for a given measurement, measuring instrument, or measuring system",
+        "dopo": "Note: The unit of the error of indication and of the MPE can be either absolute (e.g. km/h) or relative (e.g. %). Error values in relative units given in this recommendation are always relative to the absolute value of the reference (not to the value of the device under test or to any other value). intrinsic error (OIML V 1 [1], 0.06) error of indication, determined under reference conditions initial intrinsic error (OIML V 1 [1], 5.11) intrinsic error of a measuring instrument as determined prior to performance tests and durability evaluations durability error (OIML V 1 [1], 5.16) difference between the intrinsic error after a period of use and the initial intrinsic error of a measuring ins",
+        "posizione_caratteri": [
+          11568,
+          11863
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "initial intrinsic error",
+      "testo_verbatim": "initial intrinsic error (OIML V 1 [1], 5.11) intrinsic error of a measuring instrument as determined prior to performance tests and durability evaluations",
+      "riferimento": "Terms and definitions, voce \"initial intrinsic error\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "], 0.04) indication minus a reference quantity value maximum permissible error / MPE (OIML V 1 [1], 0.05) extreme value of error of indication, with respect to a known reference quantity value, permitted by specifications or regulations for a given measurement, measuring instrument, or measuring system Note: The unit of the error of indication and of the MPE can be either absolute (e.g. km/h) or relative (e.g. %). Error values in relative units given in this recommendation are always relative to the absolute value of the reference (not to the value of the device under test or to any other value). intrinsic error (OIML V 1 [1], 0.06) error of indication, determined under reference conditions",
+        "definizione": "initial intrinsic error (OIML V 1 [1], 5.11) intrinsic error of a measuring instrument as determined prior to performance tests and durability evaluations",
+        "dopo": "durability error (OIML V 1 [1], 5.16) difference between the intrinsic error after a period of use and the initial intrinsic error of a measuring instrument fault (OIML V 1 [1], 5.12) difference between the error of indication and the intrinsic error of a measuring instrument influence quantity (OIML V 1 [1], 0.07) quantity that, in a direct measurement, does not affect the quantity that is actually measured, but affects the relation between the indication and the measurement result Note: For speed meters the following quantities are examples of influence quantities: ambient temperature, measurement angle, acceleration of measured vehicle, distance and speed of other vehicles o",
+        "posizione_caratteri": [
+          12259,
+          12414
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "durability error",
+      "testo_verbatim": "durability error (OIML V 1 [1], 5.16) difference between the intrinsic error after a period of use and the initial intrinsic error of a measuring instrument",
+      "riferimento": "Terms and definitions, voce \"durability error\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "t to a known reference quantity value, permitted by specifications or regulations for a given measurement, measuring instrument, or measuring system Note: The unit of the error of indication and of the MPE can be either absolute (e.g. km/h) or relative (e.g. %). Error values in relative units given in this recommendation are always relative to the absolute value of the reference (not to the value of the device under test or to any other value). intrinsic error (OIML V 1 [1], 0.06) error of indication, determined under reference conditions initial intrinsic error (OIML V 1 [1], 5.11) intrinsic error of a measuring instrument as determined prior to performance tests and durability evaluations",
+        "definizione": "durability error (OIML V 1 [1], 5.16) difference between the intrinsic error after a period of use and the initial intrinsic error of a measuring instrument",
+        "dopo": "fault (OIML V 1 [1], 5.12) difference between the error of indication and the intrinsic error of a measuring instrument influence quantity (OIML V 1 [1], 0.07) quantity that, in a direct measurement, does not affect the quantity that is actually measured, but affects the relation between the indication and the measurement result Note: For speed meters the following quantities are examples of influence quantities: ambient temperature, measurement angle, acceleration of measured vehicle, distance and speed of other vehicles on the same or neighbouring lanes. influence factor (OIML V 1 [1], 5.18) influence quantity having a value which ranges within the rated operating conditions of a measuring",
+        "posizione_caratteri": [
+          12414,
+          12585
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "fault",
+      "testo_verbatim": "fault (OIML V 1 [1], 5.12) difference between the error of indication and the intrinsic error of a measuring instrument",
+      "riferimento": "Terms and definitions, voce \"fault\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "error of indication and of the MPE can be either absolute (e.g. km/h) or relative (e.g. %). Error values in relative units given in this recommendation are always relative to the absolute value of the reference (not to the value of the device under test or to any other value). intrinsic error (OIML V 1 [1], 0.06) error of indication, determined under reference conditions initial intrinsic error (OIML V 1 [1], 5.11) intrinsic error of a measuring instrument as determined prior to performance tests and durability evaluations durability error (OIML V 1 [1], 5.16) difference between the intrinsic error after a period of use and the initial intrinsic error of a measuring instrument",
+        "definizione": "fault (OIML V 1 [1], 5.12) difference between the error of indication and the intrinsic error of a measuring instrument",
+        "dopo": "influence quantity (OIML V 1 [1], 0.07) quantity that, in a direct measurement, does not affect the quantity that is actually measured, but affects the relation between the indication and the measurement result Note: For speed meters the following quantities are examples of influence quantities: ambient temperature, measurement angle, acceleration of measured vehicle, distance and speed of other vehicles on the same or neighbouring lanes. influence factor (OIML V 1 [1], 5.18) influence quantity having a value which ranges within the rated operating conditions of a measuring instrument disturbance (OIML V 1 [1], 5.19) influence quantity having a value within the limits specified in Part 2 of",
+        "posizione_caratteri": [
+          12585,
+          12705
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "influence quantity",
+      "testo_verbatim": "influence quantity (OIML V 1 [1], 0.07) quantity that, in a direct measurement, does not affect the quantity that is actually measured, but affects the relation between the indication and the measurement result",
+      "riferimento": "Terms and definitions, voce \"influence quantity\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "ts given in this recommendation are always relative to the absolute value of the reference (not to the value of the device under test or to any other value). intrinsic error (OIML V 1 [1], 0.06) error of indication, determined under reference conditions initial intrinsic error (OIML V 1 [1], 5.11) intrinsic error of a measuring instrument as determined prior to performance tests and durability evaluations durability error (OIML V 1 [1], 5.16) difference between the intrinsic error after a period of use and the initial intrinsic error of a measuring instrument fault (OIML V 1 [1], 5.12) difference between the error of indication and the intrinsic error of a measuring instrument",
+        "definizione": "influence quantity (OIML V 1 [1], 0.07) quantity that, in a direct measurement, does not affect the quantity that is actually measured, but affects the relation between the indication and the measurement result",
+        "dopo": "Note: For speed meters the following quantities are examples of influence quantities: ambient temperature, measurement angle, acceleration of measured vehicle, distance and speed of other vehicles on the same or neighbouring lanes. influence factor (OIML V 1 [1], 5.18) influence quantity having a value which ranges within the rated operating conditions of a measuring instrument disturbance (OIML V 1 [1], 5.19) influence quantity having a value within the limits specified in Part 2 of this Recommendation, but outside the specified rated operating conditions of the measuring instrument Note: An influence quantity is a disturbance if the rated operating conditions for that influence quantity ar",
+        "posizione_caratteri": [
+          12705,
+          12916
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "influence factor",
+      "testo_verbatim": "influence factor (OIML V 1 [1], 5.18) influence quantity having a value which ranges within the rated operating conditions of a measuring instrument",
+      "riferimento": "Terms and definitions, voce \"influence factor\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "16) difference between the intrinsic error after a period of use and the initial intrinsic error of a measuring instrument fault (OIML V 1 [1], 5.12) difference between the error of indication and the intrinsic error of a measuring instrument influence quantity (OIML V 1 [1], 0.07) quantity that, in a direct measurement, does not affect the quantity that is actually measured, but affects the relation between the indication and the measurement result Note: For speed meters the following quantities are examples of influence quantities: ambient temperature, measurement angle, acceleration of measured vehicle, distance and speed of other vehicles on the same or neighbouring lanes.",
+        "definizione": "influence factor (OIML V 1 [1], 5.18) influence quantity having a value which ranges within the rated operating conditions of a measuring instrument",
+        "dopo": "disturbance (OIML V 1 [1], 5.19) influence quantity having a value within the limits specified in Part 2 of this Recommendation, but outside the specified rated operating conditions of the measuring instrument Note: An influence quantity is a disturbance if the rated operating conditions for that influence quantity are not specified. significant fault (OIML V 1 [1], 5.14) fault exceeding the applicable fault limit value defined in clause 6.18.1 Note: See supplements in clause 6.18.2. linearity error observed error in a measurement where all influence quantities have been minimized. Note: Typically, the linearity error is determined using a simulator in the laboratory. 3.6 Abbreviations AC Al",
+        "posizione_caratteri": [
+          13148,
+          13297
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "disturbance",
+      "testo_verbatim": "disturbance (OIML V 1 [1], 5.19) influence quantity having a value within the limits specified in Part 2 of this Recommendation, but outside the specified rated operating conditions of the measuring instrument",
+      "riferimento": "Terms and definitions, voce \"disturbance\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "V 1 [1], 5.12) difference between the error of indication and the intrinsic error of a measuring instrument influence quantity (OIML V 1 [1], 0.07) quantity that, in a direct measurement, does not affect the quantity that is actually measured, but affects the relation between the indication and the measurement result Note: For speed meters the following quantities are examples of influence quantities: ambient temperature, measurement angle, acceleration of measured vehicle, distance and speed of other vehicles on the same or neighbouring lanes. influence factor (OIML V 1 [1], 5.18) influence quantity having a value which ranges within the rated operating conditions of a measuring instrument",
+        "definizione": "disturbance (OIML V 1 [1], 5.19) influence quantity having a value within the limits specified in Part 2 of this Recommendation, but outside the specified rated operating conditions of the measuring instrument",
+        "dopo": "Note: An influence quantity is a disturbance if the rated operating conditions for that influence quantity are not specified. significant fault (OIML V 1 [1], 5.14) fault exceeding the applicable fault limit value defined in clause 6.18.1 Note: See supplements in clause 6.18.2. linearity error observed error in a measurement where all influence quantities have been minimized. Note: Typically, the linearity error is determined using a simulator in the laboratory. 3.6 Abbreviations AC Alternating current DC Direct current EM Electromagnetic EUT Equipment under test FOI Field of illumination GNSS Global Navigation Satellite System IEC International Electrotechnical Commission ISO International",
+        "posizione_caratteri": [
+          13297,
+          13507
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "significant fault",
+      "testo_verbatim": "significant fault (OIML V 1 [1], 5.14) fault exceeding the applicable fault limit value defined in clause 6.18.1",
+      "riferimento": "Terms and definitions, voce \"significant fault\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "eters the following quantities are examples of influence quantities: ambient temperature, measurement angle, acceleration of measured vehicle, distance and speed of other vehicles on the same or neighbouring lanes. influence factor (OIML V 1 [1], 5.18) influence quantity having a value which ranges within the rated operating conditions of a measuring instrument disturbance (OIML V 1 [1], 5.19) influence quantity having a value within the limits specified in Part 2 of this Recommendation, but outside the specified rated operating conditions of the measuring instrument Note: An influence quantity is a disturbance if the rated operating conditions for that influence quantity are not specified.",
+        "definizione": "significant fault (OIML V 1 [1], 5.14) fault exceeding the applicable fault limit value defined in clause 6.18.1",
+        "dopo": "Note: See supplements in clause 6.18.2. linearity error observed error in a measurement where all influence quantities have been minimized. Note: Typically, the linearity error is determined using a simulator in the laboratory. 3.6 Abbreviations AC Alternating current DC Direct current EM Electromagnetic EUT Equipment under test FOI Field of illumination GNSS Global Navigation Satellite System IEC International Electrotechnical Commission ISO International Organization for Standardization LF Low frequency (band 30 kHz – 300 kHz) LIDAR Light detection and ranging MPE Maximum permissible error n/a Not applicable NSFa No significant fault shall occur after the disturbance NSFd No",
+        "posizione_caratteri": [
+          13633,
+          13746
+        ]
+      }
+    },
+    {
+      "numero": null,
+      "termine": "linearity error",
+      "testo_verbatim": "linearity error observed error in a measurement where all influence quantities have been minimized.",
+      "riferimento": "Terms and definitions, voce \"linearity error\"",
+      "pagina": 14,
+      "estratto_fonte": {
+        "prima": "nd speed of other vehicles on the same or neighbouring lanes. influence factor (OIML V 1 [1], 5.18) influence quantity having a value which ranges within the rated operating conditions of a measuring instrument disturbance (OIML V 1 [1], 5.19) influence quantity having a value within the limits specified in Part 2 of this Recommendation, but outside the specified rated operating conditions of the measuring instrument Note: An influence quantity is a disturbance if the rated operating conditions for that influence quantity are not specified. significant fault (OIML V 1 [1], 5.14) fault exceeding the applicable fault limit value defined in clause 6.18.1 Note: See supplements in clause 6.18.2.",
+        "definizione": "linearity error observed error in a measurement where all influence quantities have been minimized.",
+        "dopo": "Note: Typically, the linearity error is determined using a simulator in the laboratory. 3.6 Abbreviations AC Alternating current DC Direct current EM Electromagnetic EUT Equipment under test FOI Field of illumination GNSS Global Navigation Satellite System IEC International Electrotechnical Commission ISO International Organization for Standardization LF Low frequency (band 30 kHz – 300 kHz) LIDAR Light detection and ranging MPE Maximum permissible error n/a Not applicable NSFa No significant fault shall occur after the disturbance NSFd No significant fault shall occur during the disturbance RF Radio frequency RH Relative humidity VLF Very low frequency (band 3 kHz – 30 kHz)",
+        "posizione_caratteri": [
+          13786,
+          13886
+        ]
+      }
+    }
+  ]
+}

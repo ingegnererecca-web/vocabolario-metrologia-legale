@@ -1,0 +1,177 @@
+### LUNGHEZZA 52313 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+WELMEC 10.13
+2019
+Guide for Minimizing Fraudulent Use
+and Unintentional Misuse for Measuring
+Systems on Road Tankers
+[[PAGINA 2]]
+WELMEC 10.13, Issue 1: Guide for Minimizing Fraudulent Use and Unintentional Misuse for Measuring Systems on Road Tankers
+WELMEC is a cooperation between the legal metrology authorities of
+the Member States of the European Union and EFTA.
+This document is one of a number of Guides published by WELMEC to
+provide guidance to manufacturers of measuring instruments and to
+Notified Bodies responsible for conformity assessment of their products.
+The Guides are purely advisory and do not themselves impose any
+restrictions or additional technical requirements beyond those
+contained in relevant EU Directives.
+Alternative approaches may be acceptable, but the guidance provided
+in this document represents the considered view of WELMEC as to the
+best practice to be followed.
+Published by:
+WELMEC Secretariat
+E-mail: secretary@welmec.org
+Website: www.welmec.org
+Page 2 of 28
+[[PAGINA 3]]
+WELMEC 10.13, Issue 1: Guide for Minimizing Fraudulent Use and Unintentional Misuse for Measuring Systems on Road Tankers
+Contents
+1 Introduction ........................................................................................................................ 4
+2 Scope ................................................................................................................................ 5
+3 Definitions, abbreviations and symbols .............................................................................. 5
+4 Guidance for a safe design ................................................................................................ 6
+4.1 General construction requirements ...................................................................... 6
+4.2 Constituents of a measuring system on road tankers ........................................... 6
+4.3 Rated operating conditions .................................................................................. 8
+4.4 Elimination of air or gases .................................................................................... 8
+4.5 Gas removal pipe ................................................................................................. 8
+4.6 Bottom valves ...................................................................................................... 8
+4.7 Transfer point ....................................................................................................... 9
+4.8 Complete filling of the measuring system ............................................................. 9
+4.9 Branches and bypasses ....................................................................................... 9
+4.10 Accompanying documentation ........................................................................... 10
+4.11 Meter ................................................................................................................. 10
+4.12 Printing device and/or Memory device ............................................................... 10
+4.13 Conversion device ............................................................................................. 10
+4.14 Calculator .......................................................................................................... 10
+4.15 Checking facilities for the measuring device....................................................... 11
+5 Market surveillance .......................................................................................................... 11
+6 Bibliography ..................................................................................................................... 11
+Annex A (informative) - Technical background.......................................................................... 12
+A.1 General ..................................................................................................................... 12
+A.2 Constituents of a MS on a road tanker ...................................................................... 12
+A.3 Process logic controller (PLC) ................................................................................... 13
+A.4 Types of gas elimination devices ............................................................................... 13
+A.5 Device for the injection of additives. .......................................................................... 14
+Annex B (informative) – Trouble Shooting table ........................................................................ 21
+Page 3 of 28
+[[PAGINA 4]]
+WELMEC 10.13, Issue 1: Guide for Minimizing Fraudulent Use and Unintentional Misuse for Measuring Systems on Road Tankers
+1 Introduction
+Modern road tankers as a category of measuring systems for liquids other than water are mostly
+a combination of metrological relevant parts and functional necessary parts, such as the
+hydraulic / pneumatic pipework, that make up the measuring system. The metrologically
+relevant parts of the measuring system shall comply with the EU-type examination certificate
+(EU-TEC) and shall be certified by the manufacturer respectively by the producer.
+The number of involved parts and their complex arrangement and interaction make measuring
+systems on road tankers exposed to fraudulent use / unintentional misuse. Furthermore, due to
+the usage as a mobile measuring system and shared responsibilities the safe operation by
+minimizing the risk of unauthorized changes is an important issue. Finally, the consumer shall
+be sure, that the delivered quantity corresponds to the quantity to be paid, i.e. it is within the
+maximum permissible error (MPE) of the measuring system.
+A number of Member States have noticed cases where road tankers have been fraudulently
+misused, favouring the delivering party. So the measuring system on a road tanker, although
+complying fully with OIML R117-1 edition 2007, might have features likely to facilitate fraudulent
+use and make unintentional misuse possible.
+MID, ANNEX I - ESSENTIAL REQUIREMENT section 7.1 (“A measuring instrument shall have
+no feature likely to facilitate fraudulent use, whereas possibilities for unintentional misuse shall
+be minimal.”) commits manufacturers during the process of concept, development and
+construction of the road tankers to implement adequate measures against fraudulent
+use/unintentional misuse.
+The considerations of this Guide focus on the prevention of fraudulent use and unintentional
+misuse. It does not focus on manipulations, which can be regarded as unauthorized changes of
+hardware or software (regulations against manipulation are outside the realm of MID), but on
+the design of the measuring systems which may have features likely to facilitate fraudulent use
+and unintentional misuse.
+So, this Guide has been established to present guidance for a safe design as best practise, in
+connection with the requirements of OIML R117-1 edition 2007.
+Page 4 of 28
+[[PAGINA 5]]
+WELMEC 10.13, Issue 1: Guide for Minimizing Fraudulent Use and Unintentional Misuse for Measuring Systems on Road Tankers
+2 Scope
+This guide refers to measuring systems for liquids other than water mounted on road tankers or
+on transportable tanks for the transport and delivery of liquids of low viscosity (≤ 20 mPa·s) and
+stored at atmospheric pressure, with the exception of foaming potable liquids according to OIML
+R117-1 edition 2007 section 5.2.
+This guide is meant for the benefit of manufacturers and all other interested parties, e.g. notified
+bodies for module B, D, F, G and H1 of the MID, notifying authorities and market surveillance
+authorities.
+This guide focuses on hardware components such as additional devices, the liquid pipework
+and the control process logic. For an overview of the main components of the measuring
+systems and their functions and interactions see Annex A of this guide.
+For guidance on software at least WELMEC guide 7.2, edition 2015 is recommended.
+3 Definitions, abbreviations and symbols
+The definitions of OIML R117-1 edition 2007 apply to this guide.
+Abbreviations:
+ECID Electronic calculating-indicating device
+EU-TEC EU-Type examination certificate
+MID Measuring Instruments Directive (2014/32/EU)
+MMQ Minimum measured quantity
+mrcl Metrologically relevant communication line
+MS Measuring System
+NB Notified Body
+PLC Programmable logic controller
+The term “gas” is used as the general term for “air/gas” or for “mixtures of air and gas”
+Page 5 of 28
+[[PAGINA 6]]
+WELMEC 10.13, Issue 1: Guide for Minimizing Fraudulent Use and Unintentional Misuse for Measuring Systems on Road Tankers
+4 Guidance for a safe design
+4.1 General construction requirements
+The MS shall be designed as such to allow the control of the measuring tasks when mounted to
+the road tanker.
+4.2 Constituents of a measuring system on road tankers
+A measuring system on a road tanker typically consists of the following parts:
+• a meter
+• a gas elimination device
+• a transfer point
+• a shut-off valve
+• an electronic counter
+• a full and/or empty hose
+• a pump (optional)
+• a filter (optional)
+• hydraulic / pneumatic pipework
+The locations for sealing and markings should be arranged in such a way that they are easily
+accessible.
+All sealing shall be documented in the EU-TEC and the accompanying document of the MS.
+The constituents inside the cabinet of the road tanker should be neatly arranged, clearly visible
+and easily accessible; in order to check them they should be arranged in a sufficient distance to
+the walls of the cabinet.
+The constituents outside of the cabinet of the road tanker shall be neatly arranged, clearly visible
+and easily accessible. Confusing and hidden arrangement of the hydraulic path shall be avoided.
+Unnecessary connections to the hydraulic path should be avoided.
+The filter is used to protect the meter against parts and dirt in the liquid. The filter should have
+easy access for service and has not to be sealed. The filter has to be mounted upstream of the
+metering system. It may be combined with the gas elimination device.
+Pumped systems operating as empty hose systems shall incorporate a non-return valve to
+prevent emptying the delivery hose or the reception tank caused by reverse flow. The non-return
+valve shall be secured against disassembly.
+4.2.1 Pipework
+The pipework shall, to the extent possible, be designed so that products cannot become mixed in
+the MS.
+The MS should be designed in such a way that the varieties of setting the hydraulic paths are
+minimal.
+The pipework should be arranged in such a way that it is visible as far as possible.
+The pipework downstream of the meter shall not lead through a compartment.
+Overfill prevention devices, located at the measuring system or at the filling tank, shall not affect
+the measuring result.
+Different minimal diameters in the pipework should be avoided in order to avoid a Venturi effect.
+Page 6 of 28
+[[PAGINA 7]]
+WELMEC 10.13, Issue 1: Guide for Minimizing Fraudulent Use and Unintentional Misuse for Measuring Systems on Road Tankers
+4.2.2 Detachable couplings
+Within a measuring system, easily detachable connections are permissible only as dry break
+couplings and should only be located:
+a) at the nozzle of the full hose,
+b) between a pump on the road tanker itself and the MS mounted on the semitrailer,
+c) between the MS and a detachable supply tank on the road tanker,
+d) between the MS on the road tanker and the supply tank on a trailer.
+If case a) is present together with cases b) / c) / d), the design or the nominal size of the coupling
+in case a) should be different from the other case(s).
+4.2.3 Performance and arrangement of pumps
+Preferably, pumps should be of a not self-priming type.
+Pmax of the pump should not be higher than Pmax of the other hydraulic parts of the MS. The
+pressure of the pump should not influence the performance of the MS. If this is not fulfilled, a
+depressurization device should be provided.
+Care should be taken that the function of the used pump (reve

@@ -8,7 +8,46 @@
   "ambiti": [
     "Tassametri e trasporti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r021",
+      "riferimento": "voce 2.2.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "the instrument satisfies all or some specific requirements of this Recommendation. 2.1.4 Metrologically relevant Any device, instrument, function or software (of a taximeter) that influences the measurement result or any other primary indication is considered as metrologically relevant. 2.1.5 Legally relevant Part of a measuring instrument, device or software subject to legal control. 2.2 Construction 2.2.1 Device In this Recommendation the term “device” is used for any means by which a specific function is performed irrespective of the physical realization e.g. by a mechanism or a key initiating an operation; the device may be a small part or a major portion of an instrument.",
+        "definizione": "2.2.2 Real-time clock Device incorporated into the taximeter that tracks the current time and date.",
+        "dopo": "2.2.3 Event-counter Non-resettable counter device that increments each time device-specific parameters (2.2.8.3) are changed. The reference number of the counter at the time of initial or subsequent verification is fixed and secured by appropriate hardware or software means. 2.2.4 Distance measurement transducer Device installed in a taxi that converts the distance to be measured into pulses or digital data which are passed to the taximeter. 2.2.5 Interface Electronic, optical, radio or other hardware and software connection means that enables information to be automatically passed between several measuring instruments or devices or between several different software modules. 2.2.6 User inte",
+        "posizione_caratteri": [
+          15123,
+          15223
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.2 Real-time clock Device incorporated into the taximeter that tracks the current time and date.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Orologio in tempo reale Dispositivo incorporato nel tassametro che tiene il conto dell'ora e della data correnti.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r021-e07.pdf",
+        "sha256_documento": "57ddcbaa059c8bd39c9c5ee0fda6c41b1a1e48e0c380a0da72760bde007de309"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il dispositivo incorporato nel tassametro che tiene l'ora e la data correnti.",
     "etichetta": "spiegazione della redazione",
@@ -32,6 +71,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r021 (voce 2.2.2)"
     }
   ],
   "termine_tradotto": {

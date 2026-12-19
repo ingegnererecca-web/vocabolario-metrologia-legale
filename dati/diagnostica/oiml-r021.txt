@@ -1,0 +1,448 @@
+### LUNGHEZZA 190410 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML R 21
+R ECOMMENDATION Edition 2007 (E)
+Taximeters
+Metrological and technical requirements,
+test procedures and test report format
+Taximètres
+Exigences métrologiques et techniques, procédures d’essais
+et format du rapport d’essais
+)E(
+7002
+ORGANISATION INTERNATIONALE
+noitidE DE MÉTROLOGIE LÉGALE
+12R
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword .................................................................................................................................................................5
+1 SCOPE ...........................................................................................................................................................6
+1.1 Application .............................................................................................................................................6
+1.2 Principle of operation .............................................................................................................................6
+2 TERMINOLOGY..........................................................................................................................................6
+2.1 General ...................................................................................................................................................6
+2.2 Construction ...........................................................................................................................................7
+2.3 Metrological characteristics....................................................................................................................9
+2.4 Indications and errors ...........................................................................................................................12
+2.5 Test conditions......................................................................................................................................13
+3 METROLOGICAL REQUIREMENTS ...................................................................................................15
+3.1 Main function of the taximeter .............................................................................................................15
+3.2 Maximum permissible errors (MPE)....................................................................................................15
+3.3 Taximeter accuracy conformance over time.........................................................................................16
+3.4 Units of measurement...........................................................................................................................16
+3.5 Variations due to influence quantities ..................................................................................................16
+3.6 Taximeter constant, k............................................................................................................................16
+3.7 Real-time clock.....................................................................................................................................17
+4 TECHNICAL REQUIREMENTS.............................................................................................................17
+4.1 Suitability for use .................................................................................................................................17
+4.2 Security of operation ............................................................................................................................17
+4.3 Fare calculation ....................................................................................................................................18
+4.4 Tariff programming..............................................................................................................................19
+4.5 Operating position device.....................................................................................................................19
+4.6 Additional requirements for the operating position device...................................................................20
+4.7 Totalizers..............................................................................................................................................21
+4.8 Automatic change of tariffs ..................................................................................................................21
+4.9 Indicating and printing..........................................................................................................................21
+4.10 Data storage..........................................................................................................................................22
+4.11 Software................................................................................................................................................23
+4.12 Descriptive markings............................................................................................................................23
+4.13 Verification marks................................................................................................................................24
+4.14 Installation and test conditions .............................................................................................................25
+5 ELECTRONIC REQUIREMENTS ..........................................................................................................25
+5.1 General requirements............................................................................................................................25
+5.2 Functional requirements .......................................................................................................................26
+5.3 Examination and tests...........................................................................................................................28
+6 METROLOGICAL CONTROLS..............................................................................................................29
+6.1 General .................................................................................................................................................29
+6.2 Type approval.......................................................................................................................................29
+6.3 Initial verification .................................................................................................................................31
+6.4 Subsequent metrological control ..........................................................................................................31
+7 TEST METHOD .........................................................................................................................................32
+7.1 General .................................................................................................................................................32
+7.2 Functional tests according to the featured calculation method (A.4)....................................................32
+7.3 Visual examination (A.4.2)...................................................................................................................33
+7.4 Test report format.................................................................................................................................33
+7.5 Program of functional tests...................................................................................................................34
+[[PAGINA 4]]
+Annex A (Mandatory) Test procedures for taximeters.....................................................................................35
+A.1 Examination for type approval (6.2) .............................................................................................................35
+A.2 Examination for initial verification (6.3).......................................................................................................35
+A.3 General test requirements..............................................................................................................................35
+A.4 Functional tests (7.2).....................................................................................................................................35
+A.5 Performance tests ..........................................................................................................................................38
+Annex B (Informative) General information on the conditions for the compatibility
+between a taximeter and a distance measurement transducer.........................................................................57
+Annex C (Mandatory) Test report format.........................................................................................................59
+Bibliography.......................................................................................................................................................109
+[[PAGINA 5]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national
+metrological services, or related organizations, of its Member States. The main categories of OIML publications
+are:
+(cid:131) International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods and
+equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+(cid:131) International Documents (OIML D), which are informative in nature and which are intended to
+harmonize and improve work in the field of legal metrology;
+(cid:131) International Guides (OIML G), which are also informative in nature and which are intended to give
+guidelines for the application of certain requirements to legal metrology; and
+(cid:131) International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Technical Committees or
+Subcommittees which comprise representatives from the Member States. Certain international and regional
+institutions also participate on a consultation basis. Cooperative agreements have been established between the
+OIML and certain institutions, such as ISO and the IEC, with the objective of avoiding contradictory
+requirements. Consequently, manufacturers and users of measuring instruments, test laboratories, etc. may
+simultaneously apply OIML publications and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E) and
+translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and periodically
+commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are intended to
+provide information and advice, and are written solely from the viewpoint of their author, without the
+involvement of a Technical Committee or Subcommittee, nor that of the CIML. Thus, they do not necessarily
+represent the views of the OIML.
+This publication - reference OIML R 21, edition 2007 (E) - was developed by the OIML Technical
+Subcommittee TC 7/SC 4 Measuring instruments for road traffic. It was approved for final publication by the
+International Committee of Legal Metrology in 2007 and will be submitted to the International Conference of
+Legal Metrology in 2008 for formal sanction. This Edition supersedes the previous edition of OIML R 21
+(Edition 1973).
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Addition
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 1072)
+..................5
+1 SCOPE ...........................................................................................................................................................6
+1.1 Application .............................................................................................................................................6
+1.2 Principle of operation .............................................................................................................................6
+2 TERMINOLOGY..........................................................................................................................................6
+2.1 General ...................................................................................................................................................6
+2.2 Construction ...........................................................................................................................................7
+2.3 Metrological characteristics....................................................................................................................9
+2.4 Indications and errors ...........................................................................................................................12
+2.5 Test conditions......................................................................................................................................13
+3 METROLOGICAL REQUIREMENTS ...................................................................................................15
+3.1 Main function of the taximeter .............................................................................................................15
+3.2 Maximum permissible errors (MPE)....................................................................................................15
+3.3 Taximeter accuracy conformance over time.........................................................................................16
+3.4 Units of measurement...........................................................................................................................16
+3.5 Variations due to influence quantities ..................................................................................................16
+3.6 Taximeter constant, k............................................................................................................................16
+3.7 Real-time clock.....................................................................................................................................17
+4 TECHNICAL REQUIREMENTS.............................................................................................................17
+4.1 Suitability for use .................................................................................................................................17
+4.2 Security of operation ............................................................................................................................17
+4.3 Fare calculation ....................................................................................................................................18
+4.4 Tariff programming..............................................................................................................................19
+4.5 Operating position device.....................................................................................................................19
+4.6 Additional requirements for the operating position device...................................................................20
+4.7 Totalizers..............................................................................................................................................21
+4.8 Automatic change of tariffs ..................................................................................................................21
+4.9 Indicating and printing..........................................................................................................................21
+4.10 Data storage..........................................................................................................................................22
+4.11 Software................................................................................................................................................23
+4.12 Descriptive markings............................................................................................................................23
+4.13 Verification marks................................................................................................................................24
+4.14 Installation and test conditions .............................................................................................................25
+5 ELECTRONIC REQUIREMENTS ..........................................................................................................25
+5.1 General requi
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 143223)
+............ Temp:
+Type designation: ..................................................... Rel. h.:
+Observer: ..................................................... Date:
+Time:
+Disturbances MPE
+compliance
+Frequency Facing
+range Polarization EUT Yes No
+(MHz)
+without disturbance
+26 – 80 Vertical Front
+Right
+Left
+Rear
+Horizontal Front
+Right
+Left
+Rear
+80 - 2000 Vertical Front
+Right
+Left
+Rear
+Horizontal Front
+Right
+Left
+Rear
+Report page …..of …..
+At start At end
+°C
+%
+yyyy-mm-dd
+hh:mm:ss
+Remarks
+[[PAGINA 84]]
+OIML R 21: 2007 (E) Report page …..of …..
+Test severity
+(1)
+Frequency range: 80 MHz to 2000 MHz
+RF amplitude (50 Ω): 24 V/m
+Modulation: 80 % AM, 1 kHz, sine wave
+(1) Lower limit is 26 MHz if the test according to A.5.4.5.2 cannot be applied due to lack of
+Notes:
+I/O ports;
+(2) 24 V/m is the recommended severity level concerning electronic sub assemblies installed
+in motor vehicles (see the Automotive EMC Directive (2004/104/EC)). However, in
+accordance with national regulations a lower severity level of 12 V/m may be applied.
+Note: If EUT fails, the frequency and field strength at which this occurs must be recorded.
+Passed Failed
+Remarks:
+[[PAGINA 85]]
+C.2.6.2 Immunity to conducted electromagnetic fields test (A.5.4.5.2)
+Functional status of the instrument during and after exposure to disturbances. If the EUT fails, the frequency and field strength at which
+Application no.: ...................................................... Temp:
+Type designation: ..................................................... Rel. h.:
+Observer: ..................................................... Date:
+Time:
+MPE
+Frequency
+Level
+compliance
+Range Cable/Interface
+(Volts RMS)
+(MHz)
+Yes No
+without disturbance
+without disturbance
+without disturbance
+without disturbance
+without disturbance
+without disturbance
+this occurs must be recorded.
+Report page …..of …..
+At start At end
+°C
+%
+yyyy-mm-dd
+hh:mm:ss
+Remarks15
+[[PAGINA 86]]
+OIML R 21: 2007 (E) Report page …..of …..
+Test severity
+Frequency range: 0.15 MHz to 80 MHz
+RF amplitude (EMF): 24 V e.m.f
+Modulation: 80 % AM, 1 kHz sine wave
+Note: 24 V is the recommended severity level concerning electronic sub assemblies installed in
+motor vehicles (see the Automotive EMC Directive (2004/104/EC)). However, in
+accordance with national regulations a lower severity level of 10 V/m may be applied.
+Passed Failed
+Remarks:
+Include a description of the setup of EUT, e.g. by photos or sketches.
+Note: If the EUT fails, the frequency and field strength at which this occurs must be recorded.
+Radiated:
+Conducted:
+[[PAGINA 87]]
+OIML R 21: 2007 (E) Report page …..of …..
+C.2.6.3 Electrostatic discharges (A.5.4.6)
+At start At end
+Application no.: ...................................................... Temp: °C
+Type designation: ..................................................... Rel. h.: %
+Observer: ..................................................... Date: yyyy-mm-dd
+Time: hh:mm:ss
+Contact discharge Paint penetration
+Air discharges
+Polarity16: pos neg
+The EUT shall be in operation during the test.
+Direct application
+Discharges MPE
+compliance
+Type Test Number of Repetition Remarks17
+voltage (kV)18 discharges ≥ 10 interval (s) Yes No
+without disturbance
+Contact 2
+Contact 4
+Contact 6
+Air 8
+Indirect application (Horizontal coupling plane)
+Discharges MPE
+compliance
+Type Test Number of Repetition Remarks
+voltage (kV) discharges ≥ 10 interval (s) Yes No
+without disturbance
+Contact 2
+Contact 4
+Contact 6
+IEC 61000-4-2 specifies that the test shall be conducted with the most sensitive polarity.
+Functional status of the instrument during and after exposure to disturbances. Significant faults or the test point at which EUT failure
+occurs shall be recorded.
+6 kV is the recommended maximum level contact discharge. However, in accordance with national regulations a maximum level of 4 kV contact
+discharge may be applied.
+[[PAGINA 88]]
+Specification of test points of EUT (direct application), e.g. by photos or sketches
+Indirect application (Vertical coupling plane)
+Discharges
+Type Test Number of Repetition
+voltage (kV) discharges ≥ 10 interval(s)
+without disturbance
+Contact 2
+Contact 4
+Contact 6
+Passed Failed
+Remarks:
+a) Direct application
+Contact discharges:
+Air discharges:
+b) Indirect application
+Report page …..of …..
+MPE
+compliance
+Remarks
+Yes No
+[[PAGINA 89]]
+OIML R 21: 2007 (E) Report page …..of …..
+C.2.6.4 Function control and visual examination at ambient environmental conditions after
+electrostatic discharge test (7.2.2, A.4.4)
+Time measurement
+DC Time Number of test Indication, I Time Time signal Test pulses MPE
+voltage measuring pulses tariff
+error error %
+supply signal (Hz) (I/h)
+Actual Ref. Actual Ref. Start End Hz % pulses %
+12 V
+Distance measurement
+DC Number of test Indication, I Taximeter Distance Test pulses MPE
+Voltage pulses constant, k tariff
+error %
+supply (I/km)
+(pulses/
+Actual Ref. Start End Pulses %
+km)
+12 V
+Visible deterioration detected: Yes No
+Result: Passed Failed
+Remarks:
+[[PAGINA 90]]
+OIML R 21: 2
+
+### PRIMA OCCORRENZA DI 'n. 93' (pos 150052)
+test (7.2.2, A.4.4)
+Time measurement
+DC Time Number of test Indication, I Time Time signal Test pulses MPE
+Voltage measuring pulses tariff
+error error %
+supply signal (Hz) (I/h)
+Actual Ref. Actual Ref. Start End Hz % Pulses %
+12 V
+Distance measurement
+DC Number of test Indication, I Taximeter Distance Test pulses MPE
+Voltage pulses constant, k tariff
+error %
+supply (I/km)
+(pulses/
+Actual Ref. Start End Pulses %
+km)
+12 V
+Visible deterioration detected: Yes No
+Result: Passed Failed
+Remarks:
+[[PAGINA 93]]
+OIML R 21: 2007 (E) Report page …..of …..
+C.3 EXAMINATION OF THE CONSTRUCTION OF THE INSTRUMENT
+Use this page to indicate any description or information pertaining to the instrument, additional to that
+already contained in this report and in the accompanying national type approval or OIML Certificate.
+This may include a picture of the complete instrument, a description of its main devices, and any
+remark which could be useful for authorities responsible for the initial or subsequent verifications of
+individual instruments built according to the type. It may also include references to the manufacturer's
+description.
+Description:
+Remarks:
+[[PAGINA 94]]
+OIML R 21: 2007 (E) Report page …..of …..
+CHECKLIST
+The checklist has been developed based on the following principles.
+It is intended to serve as a summary of the results of examinations to be performed and not as a
+procedure. The items on this checklist are provided to recall the requirements specified in R 21 and they
+shall not be considered as a substitution for these requirements.
+For non-mandatory devices, the checklist provides space to indicate whether or not the device exists and,
+if appropriate, its type. A cross in the box for “present” indicates that the device exists and that it
+complies with the definition given in the terminology; when indicating that a device is non-existent, also
+check the boxes to indicate that the tests are not applicable.
+If appropriate, the results stated in this checklist may be supplemented by remarks given on additional
+pages.
+[[PAGINA 95]]
+OIML R 21: 2007 (E) Report page …..of …..
+Application no.: .............................................. Type designation: ..............................................
+R 21 Test Taximeters Passed Failed Remarks
+Clause Clause
+3 A.1 METROLOGICAL REQUIREMENTS
+3.1 Main function of the taximeter
+− Designed to measure the duration, and
+− To calculate the distance of a journey.
+Calculates and displays the fare to be paid, on the basis of the
+initial fare registered on the taximeter before distance is
+traveled and the fare incrementing with fixed intervals after
+the appertaining distance and/or time is delivered.
+3.3 Taximeter accuracy conformance over time
+Manufacturer provides documented description of taximeter
+design for accuracy conformance with the metrological
+requirements of R 21 for a period of at least one year.
+3.4 Units of measurement to be used on taximeter are:
+− Time, in seconds, minutes and hours;
+− Distance, in metres (m) or kilometres (km), or as specified
+in national regulations;
+− Fare, in accordance with national regulations.
+3.5.1 Temperature
+Minimum temperature range of 80 °C for the climatic
+environment.
+3.5.2 DC voltage supply
+12 V battery
+Other supply voltage Remarks
+3.6 Taximeter constant, k
+Taximeter constant, k is adjustable to the vehicle within the
+mpes of 3.2.1.1 (b).
+k can be displayed on the taximeter as a readily accessible
+decimal number.
+Every change of k is secured in accordance with 4.2.5.
+The use of the taximeter is not possible when the change
+registration capacity defined by the manufacturer is exceeded.
+3.7 A.1 Real-time clock
+Taximeter is equipped with a real time clock which keeps
+track of the time of the day and the date.
+Time and/or the date can be used for the automatic change of
+tariffs.
+[[PAGINA 96]]
+OIML R 21: 2007 (E) Report page …..of …..
+R 21 Test Taximeters Passed Failed Remarks
+Clause Clause
+Accuracy shall be 0.02 % of the time.
+Correction for summer and winter time is performed
+automatically and complies with the requirements of 4.2.5.
+Other corrections, automatic or manual, prevented during a
+journey, unless conducted during a verification process.
+During interruption to supply voltage, real time clock
+continues to function correctly, and retains the correct time
+and date for at least one year and in accordance with national
+regulations.
+4 A.1 TECHNICAL REQUIREMENTS
+4.1 Suitability for use
+Taximeter suits the method of operation and vehicles for which
+it is intended.
+Taximeter is of robust construction to maintain its metrological
+characteristics.
+4.2 Security of operation
+4.2.1 Fraudulent use
+No characteristics likely to facilitate fraudulent use.
+4.2.2 Accidental breakdown, maladjustment and inspection
+Effect of accidental breakdown or maladjustment is evident.
+Any malfunction shall be clearly indicated (e.g. by a
+significant fault indication or by automatic switch off).
+The absence or improper functioning of connected instruments
+s

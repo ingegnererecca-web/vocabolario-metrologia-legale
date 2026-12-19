@@ -6,7 +6,84 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-106",
+      "riferimento": "voce 3.3.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "egulations,standardsandtechnicalspecifications. [ISO/IEC 17000:2004 3.1] NOTE 1 The term ‘expectation’ in the context of a specified requirement is not related to the expectation of a random variable; see definition 3.1.5. NOTE 2 In this document, a typical specified requirement takes the form of a stated interval of permissible values of a measurable property of an item. EXAMPLE 1 A sample of industrial waste water (the item) is required to have a mass concentration of dissolved mercury (the property) of no greater than 10ng/L. EXAMPLE 2 A grocery scale (the item) is required to have an indication R (the property) in the interval [999.5g ≤ R ≤ 1000.5g] when measuring a standard 1kg weight.",
+        "definizione": "3.3.4 tolerance limit specification limit specified upper or lower bound of permissible values of a property [Adapted from ISO 3534-2:2006 3.1.3]",
+        "dopo": "3.3.5 tolerance interval interval of permissible values of a property [Adapted from ISO 10576-1:2003 3.5] ' JCGM 2012— All rights reserved 5 NOTE 1 Unless otherwise stated in a specification, the tolerance limits belong to the tolerance interval. NOTE 2 The term ‘tolerance interval’ as used in conformity assessment has a different meaning from the same term as it is used in statistics. NOTE 3 A tolerance interval is called a ‘specification zone’ in ASME B89.7.3.1:2001 [2]. 3.3.6 tolerance specified tolerance difference between upper and lower tolerance limits 3.3.7 conformance probability probability that an item fulfills a specified requirement 3.3.8 acceptance limit specified",
+        "posizione_caratteri": [
+          36959,
+          37105
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.4 tolerance limit specification limit specified upper or lower bound of permissible values of a property [Adapted from ISO 3534-2:2006 3.1.3]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "limite di tolleranza limite specificato limite superiore o inferiore di valori ammissibili di una proprietà [Adattato da ISO 3534-2:2006 3.1.3]",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf",
+        "sha256_documento": "556bf215950884a50eb670fb29e1c4540f8465809841767ef2f51f3163c179dd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g019",
+      "riferimento": "voce 2.35",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "rement accuracy closeness of agreement between a measured quantity value and a true quantity value of a measurand Note 1: The concept ‘measurement accuracy’ is not a quantity and is not given a numerical quantity value. A measurement is said to be more accurate when it offers a smaller measurement error. Note 2: The term “measurement accuracy” should not be used for measurement trueness and the term “measurement precision” should not be used for ‘measurement accuracy’, which, however, is related to both these concepts. Note 3: The term “measurement accuracy” is sometimes understood as meaning closeness of agreement between measured quantity values that are being attributed to the measurand.",
+        "definizione": "2.35 tolerance limit (JCGM 106 3.3.4) specified upper or lower bound of permissible values of a property",
+        "dopo": "2.36 tolerance (JCGM 106 3.3.5) difference between upper and lower tolerance limits 2.a Abbreviations and symbols BIPM International Bureau of Weights and Measures E I Error of Indication f EI = 1/TUR f S = 1/TAR GUM Guide to the Expression of Uncertainty in Measurement [1] IEC International Electrotechnical Commission IFCC International Federation of Clinical Chemistry ILAC International Laboratory Accreditation Cooperation ISO International Organization for Standardization IUPAC International Union of Pure and Applied Chemistry IUPAP International Union of Pure and Applied Physics IUT Instrument Under Test JCGM Joint Committee for Guides in Metrology MAA OIML Mutual Acceptanc",
+        "posizione_caratteri": [
+          27682,
+          27787
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.35 tolerance limit (JCGM 106 3.3.4) specified upper or lower bound of permissible values of a property",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "limite di tolleranza (JCGM 106 3.3.4) specificato limite superiore o inferiore di valori ammissibili di una proprietà",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g019-e17.pdf",
+        "sha256_documento": "1751fbafbd3ca3486c930479dc849659a33b2533e2d2ca95e89f09bd57922a28"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il valore più alto o più basso ammesso, stabilito per una caratteristica.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-106 (voce 3.3.4)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g019 (voce 2.35)"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -45,5 +134,39 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "limite di tolleranza",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.646,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "2006",
+          "3534",
+          "adattato",
+          "iso"
+        ],
+        "solo_nella_seconda": [
+          "106",
+          "jcgm"
+        ],
+        "termine": "tolerance-limit",
+        "fonte_1": "oiml-g001-106",
+        "riferimento_1": "voce 3.3.4",
+        "fonte_2": "oiml-g019",
+        "riferimento_2": "voce 2.35",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

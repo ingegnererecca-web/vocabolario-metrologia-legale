@@ -1,71 +1,780 @@
 {
- "id": "trasduttore-di-misura",
- "termine": "trasduttore di misura",
- "termini_altre_lingue": {
-  "en": "measuring transducer"
- },
- "sigle": [],
- "ambiti": [
-  "Principi generali",
-  "Caratteristiche degli strumenti"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È il dispositivo che trasforma la grandezza da misurare in un'altra grandezza legata alla prima da una relazione nota: per esempio la cella di carico di una bilancia, che trasforma un peso in un segnale elettrico.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve a riconoscere le parti di uno strumento che contano per la misura e sono soggette a controllo.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T10:17:13+00:00",
-   "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIML, significato e scopo; la definizione ufficiale arriva dal programma"
+  "id": "trasduttore-di-misura",
+  "termine": "trasduttore di misura",
+  "termini_altre_lingue": {
+    "en": "measuring transducer"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-17T21:17:42+00:00",
-   "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-17T21:20:31+00:00",
-   "cosa": "controllo di qualità: unite in questa scheda le schede doppie dello stesso termine (measuring-transducer-vim-3-7); i loro nomi restano come varianti"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "esempi": {
-  "voci": [
-   "In una bilancia elettronica, la cella di carico trasforma il peso appoggiato sul piatto in un segnale elettrico proporzionale: è un trasduttore di misura.",
-   "Una termocoppia che dà una tensione legata in modo noto alla temperatura del forno è un trasduttore di misura."
+  "sigle": [],
+  "ambiti": [
+    "Principi generali",
+    "Caratteristiche degli strumenti"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Se il trasduttore non dà un segnale legato in modo corretto alla grandezza, tutta la misura dello strumento è sbagliata.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "measuring transducer (VIM 3.7)",
-   "measurement transducer"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 3.7",
+      "pagina": 55,
+      "estratto_fonte": {
+        "prima": "of a displaying measuring instrument, consisting of an ordered set of marks together with any associated quantity values 3.6 (4.2) material measure measuring instrument reproducing or supplying, in a permanent manner during its use, quantities of one or more given kinds, each with an assigned quantity value EXAMPLES Standard weight, volume measure (supplying one or several quantity values, with or without a quantity-value scale), standard electric resistor, line scale (ruler), gauge block, standard signal generator, certified reference material. NOTE 1 The indication of a material measure is its assigned quantity value. NOTE 2 A material measure can be a measurement standard.",
+        "definizione": "3.7 (4.3) measuring transducer device, used in measurement, that provides an output quantity having a specified relation to the input quantity EXAMPLES Thermocouple, electric current transformer, strain gauge, pH electrode, Bourdon tube, bimetallic strip.",
+        "dopo": "3.8 (4.14) sensor element of a measuring system that is directly affected by a phenomenon, body, or substance carrying a quantity to be measured EXAMPLES Sensing coil of a platinum resistance thermometer, rotor of a turbine flow meter, Bourdon tube of a pressure gauge, float of a level-measuring instrument, photocell of a spectrometer, thermotropic liquid crystal which changes colour as a function of temperature. NOTE In some fields, the term “detector” is used for this concept. 3.9 (4.15) detector device or substance that indicates the presence of a phenomenon, body, or substance when a threshold value of an associated quantity is exceeded EXAMPLES Halogen leak detector, litmus paper. NOTE",
+        "posizione_caratteri": [
+          86178,
+          86434
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.7 (4.3) measuring transducer device, used in measurement, that provides an output quantity having a specified relation to the input quantity EXAMPLES Thermocouple, electric current transformer, strain gauge, pH electrode, Bourdon tube, bimetallic strip.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "(4.3) trasduttore di misura dispositivo, usato nella misurazione, che fornisce una grandezza d'uscita con una relazione specificata con la grandezza d'ingresso ESEMPI Termocoppia, trasformatore di corrente elettrica, estensimetro, elettrodo per pH, tubo di Bourdon, lamina bimetallica.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r049-1",
+      "riferimento": "voce 3.1.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "n\" is equivalent to the term \"conformity assessment\" in the context of application of the European Measuring Instruments Directive. 3.1. Water meter and its constituents 3.1.1. water meter instrument intended to measure, memorize, and display the volume of water passing through the measurement transducer (3.1.2) at metering conditions (3.2.11) Note 1: A water meter includes at least a measurement transducer, a calculator (including adjustment or correction devices, if present) and an indicating device. These three devices can be in different housings. Note 2: A water meter may be a combination meter (see 3.1.16). Note 3: In this Recommendation a water meter is also referred to as a “meter”.",
+        "definizione": "3.1.2. measurement transducer part of the meter that transforms the flow rate (3.3.1) or volume of water to be measured into signals which are passed to the calculator (3.1.4) and includes the sensor (3.1.3) Note: The measurement transducer may function autonomously or use an external power source and may be based on a mechanical, electrical or electronic principle.",
+        "dopo": "3.1.3. sensor element of a meter that is directly affected by a phenomenon, body or substance carrying a quantity to be measured [SOURCE: ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 3.8, [1], modified — \"meter\" replaces \"measuring system\"; original note removed; original examples removed, “Note” added.] Note: For a water meter, the sensor may be a disc, piston, wheel or turbine element, the electrodes on an electromagnetic meter, or another element. The element senses the flow rate or volume of water passing through the meter and is referred to as a \"flow sensor\" or \"volume sensor\". 3.1.4. calculator part of the meter that transforms the output signals from the measurement tr",
+        "posizione_caratteri": [
+          11866,
+          12235
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.2. measurement transducer part of the meter that transforms the flow rate (3.3.1) or volume of water to be measured into signals which are passed to the calculator (3.1.4) and includes the sensor (3.1.3)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "trasduttore di misura parte del contatore che trasforma la portata (3.3.1) o il volume di acqua da misurare in segnali trasmessi al calcolatore (3.1.4), e che comprende il sensore (3.1.3)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r049-1-e24.pdf",
+        "sha256_documento": "9b088e66996e565409c15c33457267855156cd11061e1ded0164c32c1450a0bd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.99,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r060-1",
+      "riferimento": "Terms and definitions, voce \"measuring transducer\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "which includes an analogue to digital conversion device providing a representation of the measurand value in some unprocessed digital format 3.1.3.4 digital load cell equipped with further data processing (Figure 2, A–F) analogue-active load cell which includes an analogue to digital conversion device providing a representation of the measurand value in some digital format and includes further digital processing (e.g. scaling) marking [VIML 2.19] affixing of one or more marks (For notes, refer to the VIML [3]). metrological supervision [VIML 2.03] activity of legal metrological control to check the observance of metrology laws and regulations (For notes, refer to the VIML [3]).",
+        "definizione": "measuring transducer [VIM 3.7] device, used in measurement, that provides an output quantity having a specified relation to the input quantity",
+        "dopo": "performance test test to verify whether the load cell under test is capable of performing its intended functions rated operating condition [VIM 4.9] operating condition that must be fulfilled during measurement in order that a measuring instrument or measuring system perform as designed (For notes, refer to the VIM [2]). sealing [VIML 2.20] means intended to protect the measuring instrument against any unauthorised modification, readjustment, removal of parts, software, etc. (For notes, refer to the VIML [3]). type (pattern) evaluation [VIML 2.04] conformity assessment procedure on one or more specimens of an identified type (pattern) of measuring instruments which results in an evaluation r",
+        "posizione_caratteri": [
+          2672,
+          2815
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measuring transducer [VIM 3.7] device, used in measurement, that provides an output quantity having a specified relation to the input quantity",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "misurare il trasduttore [VIM 3.7] dispositivo, utilizzato nella misura, che fornisce una quantità di uscita con una relazione specificata alla quantità di input",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r060-1-e21.pdf",
+        "sha256_documento": "33027f78c1266e5a969d8165ed2bb2a6e73c19c30b5dba9e8f3882ff63f76b5c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r137-1-2",
+      "riferimento": "voce 3.1.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "A 13]] OIML R 137-1&2:2012 (E) 3 Terminology The terminology used in this Recommendation conforms to the International Vocabulary of Basic and General Terms in Metrology (VIM) [1] and the International Vocabulary of Terms in Legal Metrology (VIML) [2]. In addition and for the purposes of this Recommendation, the following definitions apply. 3.1 Gas meter and its constituents 3.1.1 gas meter instrument intended to measure, memorize and display the quantity of gas passing the flow sensor 3.1.2 measurand (VIM 2.3) quantity intended to be measured 3.1.3 sensor (VIM 3.8) element of a measuring system that is directly affected by a phenomenon, body, or substance carrying a quantity to be measured",
+        "definizione": "3.1.4 measuring transducer (VIM 3.7) device, used in measurement, that provides an output quantity having a specified relation to the input quantity",
+        "dopo": "3.1.5 calculator part of the gas meter which receives the output signals from the measuring transducer(s) and, possibly, associated measuring instruments, transforms them and, if appropriate, stores the results in memory until they are used. In addition, the calculator may be capable of communicating both ways with ancillary devices 3.1.6 indicating or displaying device part of the gas meter which displays the measurement results, either continuously or on demand Note: A printing device, which provides an indication at the end of the measurement, is not an indicating device. 3.1.7 correction device device intended for correction of known errors as a function of e.g. flow rate, Reynolds numbe",
+        "posizione_caratteri": [
+          20726,
+          20875
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.4 measuring transducer (VIM 3.7) device, used in measurement, that provides an output quantity having a specified relation to the input quantity",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "trasduttore di misura (VIM 3.7) dispositivo, usato nella misurazione, che fornisce una grandezza in uscita in una relazione specificata con la grandezza in ingresso",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r137-1-2-e12.pdf",
+        "sha256_documento": "e33ed254c1abde7aea4dc5647dc20c59794edbc5f4480f1e2ea649d7cc2299f9"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r140",
+      "riferimento": "voce T.1.2.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "this Recommendation, the following definitions apply. Note: This terminology shall be considered as part of this Recommendation. T.1 Measuring system and its constituents T.1.1 Meter Instrument intended to measure, memorize and display the volume or mass of gas passing through the flow measuring device at metering conditions. Note: The display may be a remote indicating device. T.1.2 Flow measuring device Part of the meter that converts the volume or mass flow of the gas to be measured into signals for the calculator. It includes the sensor and the measuring transducer. T.1.2.1 Sensor (VIM 3.8) Element of a measuring instrument or measuring chain that is directly affected by the measurand.",
+        "definizione": "T.1.2.2 Measuring transducer (VIM 3.7) Device that provides an output quantity having a determined relationship to the input quantity.",
+        "dopo": "T.1.3 Calculator Part of the measuring system that receives the output signals from the flow measuring device(s) or from another calculator and possibly from the associated measuring instruments, transforms them, and, if appropriate, stores the results in memory until they are used. In addition, the calculator may be capable of transmitting and receiving data from peripheral equipment. Note: A measuring system may have one, two or more calculators, for instance a mechanical calculator to produce the volume at metering conditions and which transmits the value to a mechanical indicating device, an electronic calculator which also calculates the volume at metering conditions, associated with an",
+        "posizione_caratteri": [
+          16963,
+          17098
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.1.2.2 Measuring transducer (VIM 3.7) Device that provides an output quantity having a determined relationship to the input quantity.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Trasduttore di misura (VIM 3.7) Dispositivo che fornisce una grandezza in uscita in una relazione determinata con la grandezza in ingresso.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r140-e07.pdf",
+        "sha256_documento": "ca1ce229561613b9e825fbcb11e0c5ef95e86ab1970e2cc7f1f003d55d3bd120"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 0.11",
+      "pagina": 13,
+      "estratto_fonte": {
+        "prima": "ison of measurement results Note 1 Reference operating conditions specify intervals of values of the measurand and of the influence quantities. Note 2 In IEC 60050-300, item 311-06-02, the term “reference condition” refers to an operating condition under which the specified instrumental measurement uncertainty is the smallest possible. [OIML V 2-200:2012, 4.11] 0.10 measuring instrument device used for making measurements, alone or in conjunction with one or more supplementary devices Note 1 A measuring instrument that can be used alone is a measuring system. Note 2 A measuring instrument may be an indicating measuring instrument or a material measure. [OIML V 2-200:2012, 3.1]",
+        "definizione": "0.11 measuring transducer device, used in measurement, that provides an output quantity having a specified relation to the input quantity Example Thermocouple, electric current transformer, strain gauge, pH electrode, Bourdon tube, bimetallic strip. [OIML V 2-200:2012, 3.7]",
+        "dopo": "0.12 measuring system set of one or more measuring instruments and often other devices, including any reagent and supply, assembled and adapted to give information used to generate measured quantity values within specified intervals for quantities of specified kinds Note A measuring system may consist of only one measuring instrument. [OIML V 2-200:2012, 3.2] 0.13 scale of a displaying measuring instrument part of a displaying measuring instrument, consisting of an ordered set of marks together with any associated quantity values [OIML V 2-200:2012, 3.5] 0.14 calibration operation that, under specified conditions, in a first step, establishes a relation between the quantity val",
+        "posizione_caratteri": [
+          15871,
+          16146
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "0.11 measuring transducer device, used in measurement, that provides an output quantity having a specified relation to the input quantity",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "trasduttore di misura dispositivo, usato nella misurazione, che fornisce una grandezza in uscita in una relazione specificata con la grandezza in ingresso",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È il dispositivo che trasforma la grandezza da misurare in un'altra grandezza legata alla prima da una relazione nota: per esempio la cella di carico di una bilancia, che trasforma un peso in un segnale elettrico.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "scopo": {
+    "testo": "Serve a riconoscere le parti di uno strumento che contano per la misura e sono soggette a controllo.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T10:17:13+00:00",
+      "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIML, significato e scopo; la definizione ufficiale arriva dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-17T21:17:42+00:00",
+      "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-17T21:20:31+00:00",
+      "cosa": "controllo di qualità: unite in questa scheda le schede doppie dello stesso termine (measuring-transducer-vim-3-7); i loro nomi restano come varianti"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 3.7)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r049-1 (voce 3.1.2)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r060-1 (Terms and definitions, voce \"measuring transducer\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r137-1-2 (voce 3.1.4)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r140 (voce T.1.2.2)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 0.11)"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "esempi": {
+    "voci": [
+      "In una bilancia elettronica, la cella di carico trasforma il peso appoggiato sul piatto in un segnale elettrico proporzionale: è un trasduttore di misura.",
+      "Una termocoppia che dà una tensione legata in modo noto alla temperatura del forno è un trasduttore di misura."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "importanza": {
+    "testo": "Se il trasduttore non dà un segnale legato in modo corretto alla grandezza, tutta la misura dello strumento è sbagliata.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "measuring transducer (VIM 3.7)",
+      "measurement transducer"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.083,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "bimetallica",
+          "bourdon",
+          "corrente",
+          "dispositivo",
+          "elettrica",
+          "elettrodo",
+          "esempi",
+          "estensimetro",
+          "fornisce",
+          "grandezza",
+          "ingresso",
+          "lamina",
+          "misurazione",
+          "relazione",
+          "specificata",
+          "termocoppia",
+          "trasformatore",
+          "tubo",
+          "usato",
+          "uscita"
+        ],
+        "solo_nella_seconda": [
+          "acqua",
+          "calcolatore",
+          "comprende",
+          "contatore",
+          "misurare",
+          "parte",
+          "portata",
+          "segnali",
+          "sensore",
+          "trasforma",
+          "trasmessi",
+          "volume"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "oiml-r049-1",
+        "riferimento_2": "voce 3.1.2",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.296,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "bimetallica",
+          "bourdon",
+          "corrente",
+          "elettrica",
+          "elettrodo",
+          "esempi",
+          "estensimetro",
+          "grandezza",
+          "ingresso",
+          "lamina",
+          "misurazione",
+          "termocoppia",
+          "trasformatore",
+          "tubo",
+          "usato"
+        ],
+        "solo_nella_seconda": [
+          "input",
+          "misurare",
+          "quantita",
+          "utilizzato",
+          "vim"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "oiml-r060-1",
+        "riferimento_2": "Terms and definitions, voce \"measuring transducer\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.572,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "bimetallica",
+          "bourdon",
+          "corrente",
+          "elettrica",
+          "elettrodo",
+          "esempi",
+          "estensimetro",
+          "lamina",
+          "termocoppia",
+          "trasformatore",
+          "tubo"
+        ],
+        "solo_nella_seconda": [
+          "vim"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.4",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.431,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "bimetallica",
+          "bourdon",
+          "corrente",
+          "elettrica",
+          "elettrodo",
+          "esempi",
+          "estensimetro",
+          "lamina",
+          "misurazione",
+          "specificata",
+          "termocoppia",
+          "trasformatore",
+          "tubo",
+          "usato"
+        ],
+        "solo_nella_seconda": [
+          "determinata",
+          "vim"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.2.2",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.593,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "bimetallica",
+          "bourdon",
+          "corrente",
+          "elettrica",
+          "elettrodo",
+          "esempi",
+          "estensimetro",
+          "lamina",
+          "termocoppia",
+          "trasformatore",
+          "tubo"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 0.11",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.139,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "acqua",
+          "calcolatore",
+          "comprende",
+          "contatore",
+          "parte",
+          "portata",
+          "segnali",
+          "sensore",
+          "trasforma",
+          "trasmessi",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "dispositivo",
+          "fornisce",
+          "input",
+          "quantita",
+          "relazione",
+          "specificata",
+          "uscita",
+          "utilizzato",
+          "vim"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.2",
+        "fonte_2": "oiml-r060-1",
+        "riferimento_2": "Terms and definitions, voce \"measuring transducer\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.116,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "acqua",
+          "calcolatore",
+          "comprende",
+          "contatore",
+          "misurare",
+          "parte",
+          "portata",
+          "segnali",
+          "sensore",
+          "trasforma",
+          "trasmessi",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "dispositivo",
+          "fornisce",
+          "grandezza",
+          "ingresso",
+          "misurazione",
+          "relazione",
+          "specificata",
+          "usato",
+          "uscita",
+          "vim"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.2",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.4",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.125,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "acqua",
+          "calcolatore",
+          "comprende",
+          "contatore",
+          "misurare",
+          "parte",
+          "portata",
+          "segnali",
+          "sensore",
+          "trasforma",
+          "trasmessi",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "determinata",
+          "dispositivo",
+          "fornisce",
+          "grandezza",
+          "ingresso",
+          "relazione",
+          "uscita",
+          "vim"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.2",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.2.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.12,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "acqua",
+          "calcolatore",
+          "comprende",
+          "contatore",
+          "misurare",
+          "parte",
+          "portata",
+          "segnali",
+          "sensore",
+          "trasforma",
+          "trasmessi",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "dispositivo",
+          "fornisce",
+          "grandezza",
+          "ingresso",
+          "misurazione",
+          "relazione",
+          "specificata",
+          "usato",
+          "uscita"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.2",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 0.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.519,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "input",
+          "misurare",
+          "quantita",
+          "utilizzato"
+        ],
+        "solo_nella_seconda": [
+          "grandezza",
+          "ingresso",
+          "misurazione",
+          "usato"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "oiml-r060-1",
+        "riferimento_1": "Terms and definitions, voce \"measuring transducer\"",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.4",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.483,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "input",
+          "misurare",
+          "quantita",
+          "specificata",
+          "utilizzato"
+        ],
+        "solo_nella_seconda": [
+          "determinata",
+          "grandezza",
+          "ingresso"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "oiml-r060-1",
+        "riferimento_1": "Terms and definitions, voce \"measuring transducer\"",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.2.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.459,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "input",
+          "misurare",
+          "quantita",
+          "utilizzato",
+          "vim"
+        ],
+        "solo_nella_seconda": [
+          "grandezza",
+          "ingresso",
+          "misurazione",
+          "usato"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "oiml-r060-1",
+        "riferimento_1": "Terms and definitions, voce \"measuring transducer\"",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 0.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.763,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "misurazione",
+          "specificata",
+          "usato"
+        ],
+        "solo_nella_seconda": [
+          "determinata"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.4",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.2.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.938,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "vim"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.4",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 0.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.699,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "determinata",
+          "vim"
+        ],
+        "solo_nella_seconda": [
+          "misurazione",
+          "specificata",
+          "usato"
+        ],
+        "termine": "trasduttore-di-misura",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.2.2",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 0.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
+  }
 }

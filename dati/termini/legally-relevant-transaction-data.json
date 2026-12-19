@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.3.37",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "nal (energy) flow capability of an EVSE to measure energy flow in both directions (to the EV and from the EV) 2.3.33 positive direction only (energy) flow capability of an EVSE to measure energy flow in only one direction (from the EVSE to the EV) 2.3.34 positive (energy) flow direction of energy flow from the EVSE to the EV 2.3.35 negative (energy) flow direction of energy flow from the EV through the EVSE to the nominal supply 2.3.36 legally relevant software/hardware/data or part of the software/hardware/data of an EVSE which influences properties regulated by legal metrology, e.g. the accuracy of the measurement or the provision of transactional information to the customer",
+        "definizione": "2.3.37 legally relevant transaction data auditable data necessary to finalise a transaction",
+        "dopo": "3 Metrological requirements 3.1 Units of measurement The active electrical energy shall be expressed using one of the following symbols: Wh, kWh, MWh, GWh. 3.2 Rated operating conditions Rated operating conditions are specified in Table 1. Table 1 Rated operating conditions Condition or influence Values, ranges quantity f nom ± 2 % where f nom is to be specified by the manufacturer. Frequency(1) If the manufacturer specifies more than one nominal frequency, the rated operating conditions shall be the combination of all frequency intervals. For AC EVSE: For each U nom, 0.9 × U nom to 1.1 × U nom Voltage For DC EVSE: From lowest output voltage to highest output voltage I st is to be specified",
+        "posizione_caratteri": [
+          30351,
+          30443
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.37 legally relevant transaction data auditable data necessary to finalise a transaction",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dati di transazione legalmente rilevanti dati verificabili necessari per finalizzare una transazione",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Sono i dati, controllabili anche dopo, necessari per concludere una transazione.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.3.37)"
     }
   ],
   "esempi": {
@@ -45,5 +88,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "dati di transazione legalmente rilevanti",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

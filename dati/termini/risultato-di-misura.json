@@ -1,65 +1,2436 @@
 {
- "id": "risultato-di-misura",
- "termine": "risultato di misura",
- "termini_altre_lingue": {
-  "en": "measurement result"
- },
- "sigle": [],
- "ambiti": [
-  "Misurazione"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È l'insieme di valori attribuiti al misurando, insieme a ogni altra informazione pertinente, di solito un valore e un'incertezza.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve a ricordare che un risultato completo non è solo un numero.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T10:44:33+00:00",
-   "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+  "id": "risultato-di-misura",
+  "termine": "risultato di misura",
+  "termini_altre_lingue": {
+    "en": "measurement result"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-17T21:17:42+00:00",
-   "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "esempi": {
-  "voci": [
-   "Si pesa un sacchetto di farina: il risultato di misura è il valore trovato, per esempio 1,002 kg, insieme alla sua incertezza.",
-   "Nel certificato di taratura di un peso il laboratorio scrive il valore attribuito e l'incertezza: insieme sono il risultato di misura."
+  "sigle": [],
+  "ambiti": [
+    "Misurazione"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Un numero da solo può ingannare: sapere anche quanto è incerto aiuta a giudicare se la misura è affidabile.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "measurement re-sult"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.9",
+      "pagina": 38,
+      "estratto_fonte": {
+        "prima": "MPLE The volume of water delivered by a 50 ml pipette at 20 °C is measured by weighing the water delivered by the pipette into a beaker, taking the mass of beaker plus water minus the mass of the initially empty beaker, and correcting the mass difference for the actual water temperature using the volumic mass (mass density). NOTE 1 The Consultative Committee for Amount of Substance – Metrology in Chemistry (CCQM) uses the term “primary method of measurement” for this concept. NOTE 2 Definitions of two subordinate concepts, which could be termed “direct primary reference measurement procedure” and “ratio primary reference measurement procedure”, are given by the CCQM (5th Meeting, 1999)[43].",
+        "definizione": "2.9 (3.1) measurement result result of measurement set of quantity values being attributed to a measurand together with any other available relevant information NOTE 1 A measurement result generally contains “relevant information” about the set of quantity values, such that some may be more representative of the measurand than others. This may be expressed in the form of a probability density function (PDF). NOTE 2 A measurement result is generally expressed as a single measured quantity value and a measurement uncertainty. If the measurement uncertainty is considered to be negligible for some purpose, the measurement result may be expressed as a single measured quantity value. In many fields, this is the common way of expressing a measurement result. NOTE 3 In the traditional literature and in the previous edition of the VIM, measurement result was defined as a value attributed to a measurand and explained to mean an indication, or an uncorrected result, or a corrected result, according to the context.",
+        "dopo": "2.10 measured quantity value value of a measured quantity measured value quantity value representing a measurement result NOTE 1 For a measurement involving replicate indications, each indication can be used to provide a corresponding measured quantity value. This set of individual measured quantity values can be used to calculate a resulting measured quantity value, such as an average or median, usually with a decreased associated measurement uncertainty. NOTE 2 When the range of the true quantity values believed to represent the measurand is small compared with the measurement uncertainty, a measured quantity value can be considered to be an estimate of an essentially unique",
+        "posizione_caratteri": [
+          54549,
+          55568
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.9 (3.1) measurement result result of measurement set of quantity values being attributed to a measurand together with any other available relevant information",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "(3.1) risultato di misurazione del set di misura dei valori di quantità che vengono attribuiti ad un misuratore e insieme ad altre informazioni pertinenti disponibili",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-d010",
+      "riferimento": "voce 3.14",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ence material. Note 1: The indication of a material measure is its assigned quantity value. Note 2: A material measure can be a measurement standard. 3.13 maximum permissible measurement error (VIM3, 4.26) maximum permissible error limit of error extreme value of measurement error, with respect to a known reference quantity value, permitted by specifications or regulations for a given measurement, measuring instrument, or measuring system Note 1: Usually, the terms “maximum permissible errors” or “limits of error” are used where there are two extreme values. Note 2: The term “tolerance” should not be used to designate ‘maximum permissible error’. ILAC-G24:2022 / OIML D 10:2022",
+        "definizione": "3.14 measurement result (VIM3, 2.9) result of measurement In the context of this Document, result is defined as: set of quantity values being attributed to a measurand together with any other available relevant information Note 1: A measurement result generally contains “relevant information” about the set of quantity values, such that some may be more representative of the measurand than others. This may be expressed in the form of a probability density function (PDF). Note 2: A measurement result is generally expressed as a single measured quantity value and a measurement uncertainty. If the measurement uncertainty is considered to be negligible for some purpose, the measurement result may be expressed as a single measured quantity value. In many fields, this is the common way of expressing a measurement result. Note 3: In the traditional literature and in the previous edition of the VIM, measurement result was defined as a value attributed to a measurand and explained to mean an indication, or an uncorrected result, or a corrected result, according to the context.",
+        "dopo": "3.15 measurement standard (VIM3, 5.1) etalon realisation of the definition of a given quantity, with stated quantity value and associated measurement uncertainty, used as a reference Note: For examples and notes see VIM3, 5.1. 3.16 measurement uncertainty (VIM3, 2.26) uncertainty of measurement uncertainty non-negative parameter characterising the dispersion of the quantity values being attributed to a measurand, based on the information used Note 1: Measurement uncertainty includes components arising from systematic effects, such as components associated with corrections and the assigned quantity values of measurement standards, as well as the definitional uncertainty. Sometimes estimated s",
+        "posizione_caratteri": [
+          17538,
+          18622
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.14 measurement result (VIM3, 2.9) result of measurement In the context of this Document, result is defined as: set of quantity values being attributed to a measurand together with any other available relevant information",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "risultato di misurazione (VIM3, 2.9) Nel contesto del presente documento, il risultato è definito come: insieme di valori di quantità attribuiti ad un misuratore e insieme ad altre informazioni pertinenti disponibili",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d010-e22.pdf",
+        "sha256_documento": "02c6e424ca4c7b1c47fcd51cdff87be23f36ac3e667ab5a5da124568afa6206a"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"measurement result\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "of measurement process data include values of measurement parameters, values of connection settings or values of session parameters. Note 2: See Annex C for clarification regarding measurement-related terms. measurement process information set of values of qualitative or quantitative variables representing the measurement process Note: Measurement process information include measurement process data and measurement process metadata, see Annex C. measurement process metadata metadata related to the measurement process Note: Examples of measurement process metadata include format of the measurement parameters, format of the connection settings or format of the session parameters, see Annex C.",
+        "definizione": "measurement result set of quantity values being attributed to a measurand together with any other available relevant data",
+        "dopo": "Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction. Note 3: See Annex C for clarification regarding measurement-related terms. adapted from [V 2-200:2012, 2.9] measured quantity value metadata metadata related to the measured quantity value Note: See Annex C for clarification regarding measurement-r",
+        "posizione_caratteri": [
+          13396,
+          13518
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measurement result set of quantity values being attributed to a measurand together with any other available relevant data",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "il risultato di misurazione dell'insieme dei valori di quantità che vengono attribuiti a un misuratore e insieme ad altri dati pertinenti disponibili",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-106",
+      "riferimento": "voce 3.2.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "root of the variance [JCGM 101:2008 3.8] 3.2 Terms related to metrology 3.2.1 quantity propertyofaphenomenon,body,orsubstance,wherethepropertyhasamagnitudethatcanbeexpressedasanumber and a reference [JCGM 200:2012 1.1] ' JCGM 2012— All rights reserved 3 3.2.2 quantity value value of a quantity value number and reference together expressing magnitude of a quantity [JCGM 200:2012 1.19] 3.2.3 true quantity value true value of a quantity true value quantity value consistent with the definition of a quantity [JCGM 200:2012 2.11] 3.2.4 measurand quantity intended to be measured [JCGM 200:2012 2.3] NOTE In this document, the measurand is a measurable property of an item of interest.",
+        "definizione": "3.2.5 measurement result result of measurement set of quantity values being attributed to a measurand together with any other available relevant information NOTE A measurement result may be expressed in a number of ways, by giving, for example, (a) a measured quantity value withanassociatedmeasurementuncertainty;(b)acoverageintervalforthemeasurandwithanassociatedcoverageprobability; (c) a PDF; or (d) a numerical approximation to a PDF. [JCGM 200:2012 2.9]",
+        "dopo": "3.2.6 measured quantity value value of a measured quantity measured value quantity value representing a measurement result NOTE A measured quantity value is also known as an estimate, or best estimate, of a quantity. [JCGM 200:2012 2.10] 3.2.7 coverage interval interval containing the set of true quantity values of a measurand with a stated probability, based on the information available [JCGM 200:2012 2.36] 3.2.8 coverage probability probability that the set of true quantity values of a measurand is contained within a specified coverage interval [JCGM 200:2012 2.37] 4 ' JCGM 2012— All rights reserved 3.2.9 indication quantity provided by a measuring instrument or measuring sys",
+        "posizione_caratteri": [
+          34261,
+          34721
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.2.5 measurement result result of measurement set of quantity values being attributed to a measurand together with any other available relevant information",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "risultato della misurazione dell'insieme dei valori di quantità che vengono attribuiti ad un misuratore e ad altre informazioni pertinenti disponibili",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf",
+        "sha256_documento": "556bf215950884a50eb670fb29e1c4540f8465809841767ef2f51f3163c179dd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g019",
+      "riferimento": "voce 2.9",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "tion (VIM3 2.49) function of quantities, the value of which, when calculated using known quantity values for the input quantities in a measurement model, is a measured quantity value of the output quantity in the measurement model 2.7 measured quantity value (VIM3 2.10) quantity value representing a measurement result 2.8 measurement uncertainty (VIM3 2.26) non-negative parameter characterizing the dispersion of the quantity values being attributed to a measurand, based on the information used Note (not in VIM3): In GUM Supplement JCGM 104 [4], measurement uncertainty is described as a measure of how well the essentially unique true value of a measurand is believed to be known.",
+        "definizione": "2.9 measurement result (VIM3 2.9) set of quantity values being attributed to a measurand together with any other available relevant information",
+        "dopo": "2.10 measurement error (VIM3 2.16) measured quantity value minus a reference quantity value Note 1: The concept of ‘measurement error’ can be used both a) when there is a single reference quantity value to refer to, which occurs if a calibration is made by means of a measurement standard with a measured quantity value having a negligible measurement uncertainty or if a conventional quantity value is given, in which case the measurement error is known, and b) if a measurand is supposed to be represented by a unique true quantity value or a set of true quantity values of negligible range, in which case the measurement error is not known. Note 2: Measurement error should not be confused with pr",
+        "posizione_caratteri": [
+          15937,
+          16081
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.9 measurement result (VIM3 2.9) set of quantity values being attributed to a measurand together with any other available relevant information",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "risultato di misura (VIM3 2.9) serie di valori di quantità da attribuire a un misuratore e insieme ad altre informazioni pertinenti disponibili",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g019-e17.pdf",
+        "sha256_documento": "1751fbafbd3ca3486c930479dc849659a33b2533e2d2ca95e89f09bd57922a28"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r061-1",
+      "riferimento": "Terms and definitions, voce \"measurement result\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "ptor fill one load, or several loads combined, that make up the predetermined mass weight quantity representing the force resulting from the effect of gravity on a load Note: In OIML R 61 “weight” is preferably used for an embodiment (= material measure) of mass that is regulated in regard to its physical and metrological characteristics. weighing process of determining the mass of a load using the effect of gravity on that load weighing instrument measuring instrument used to determine the mass of a body by using the action of gravity on the body Note: According to its method of operation, a weighing instrument is classified as an automatic (3.2.1) or non-automatic instrument.",
+        "definizione": "measurement result (VIM 2.9 [1]) set of quantity values being attributed to a measurand together with any other available relevant information",
+        "dopo": "metrologically relevant device any device, module, part, component or function of an instrument that may influence the weighing result or any other primary indication that is considered to be metrologically relevant audit trail (OIML D 31 [9]) continuous data file containing a time stamped information record of events, e.g. changes in the values of the parameters of a device or software updates, or other activities that are legally relevant and which may influence the metrological characteristics 3.2 Categories of instruments automatic weighing instrument weighing instrument that operates without the intervention of an operator and following a predetermined program of automatic processes cha",
+        "posizione_caratteri": [
+          1468,
+          1611
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measurement result (VIM 2.9 [1]) set of quantity values being attributed to a measurand together with any other available relevant information",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "risultato di misura (VIM 2.9 [1]) insieme di valori di quantità che vengono attribuiti a un misuratore e insieme ad altre informazioni pertinenti disponibili",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r061-1-e17.pdf",
+        "sha256_documento": "b4d545c96d1d8fdfa39fb04c345811785059c1943c78d0274907568515c830d8"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-1",
+      "riferimento": "Terminology, voce \"measurement result\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "the essential requirements of annex I and the instrument-specific requirements of the MID and/or the essential requirements of annex I and III of the NAWID. [[VOCE]] level of risk Significance of a risk expressed in terms of the combination of consequences and their likelihood. Note: This Guide uses the terms “risk” and “level of risk” interchangeably. [[VOCE]] measuring instrument Device used for making measurements, alone or in conjunction with one or more supplementary devices. [[VOCE]] measurement data Data used during the measurement process. Note: Measurement data includes the measured quantity value, measurement result relevant data and measurement process data, see D31:2023 Annex C.",
+        "definizione": "[[VOCE]] measurement result Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+        "dopo": "WELMEC Guide 7.1 Risk-Based Approach to Software Examination Version 2026 D31:2023 interface legally relevant ISO level of risk 27005:2022 D31:2023 measuring instrument D31:2023 measurement data D31:2023 measurement result Shared boundary between two functional units, defined by various characteristics pertaining to the functions, physical interconnections, signal exchanges, and other characteristics of the units, as appropriate. Required to fulfill the essential requirements and/or having an impact on the compliance with the essential requirements of annex I and the instrument-specific requirements of the MID and/or the essential requirements of annex I and III of the NAWID.",
+        "posizione_caratteri": [
+          19778,
+          20366
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measurement result Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Risultato di misurazione Set di valori di quantità che vengono attribuiti a un misuratore e insieme ad altri dati pertinenti disponibili. Nota 1: I dati relativi al risultato di misurazione possono consistere, ad esempio, incertezze di misura, data e ora di misura, numero di misura, identificazione del sensore e nel caso in cui il calcolo dei prezzi sia parte del software, del prezzo unitario e del prezzo da pagare. Nota 2: Il risultato di misura (compreso il valore di una grandezza misurando secondo OIML V 2:200:2012) viene utilizzato per lo scopo legalmente rilevante, ad esempio la conclusione di una transazione.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.1/WELMEC_Guide_7.1_2026__English_.pdf",
+        "sha256_documento": "bd6da985e8baa648e66b7451f57737890647652fc6a2c6a4984bda350f5fb86c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.451,
+        "dubbio": true,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-2",
+      "riferimento": "Terminology, voce \"measurement re-sult\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "quirements of Annex I and the instrument-specific requirements of the MID and/or the essential requirements of Annex I and III of the NAWID. 7 [[VOCE]] level of risk Significance of a risk expressed in terms of the combination of consequences and their likelihood. Note: This Guide uses the terms “risk” and “level of risk” interchangeably. [[VOCE]] measuring in-strument Device used for making measurements, alone or in conjunction with one or more supplementary devices. [[VOCE]] measurement data Data used during the measurement process. Note: Measurement data includes the measured quantity value, measurement result relevant data and measurement process data, see D31:2023 Annex C.",
+        "definizione": "[[VOCE]] measurement re-sult Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+        "dopo": "WELMEC Guide 7.2 Software Guide ISO level of risk 27005:2022 D31:2023 measuring in-strument D31:2023 measurement data D31:2023 measurement re-sult Version 2026 Significance of a risk expressed in terms of the combination of consequences and their likelihood. Note: This Guide uses the terms “risk” and “level of risk” interchangeably. Device used for making measurements, alone or in conjunction with one or more supplementary devices. Data used during the measurement process. Note: Measurement data includes the measured quantity value, measurement result relevant data and measurement process data, see D31:2023 Annex C. Set of quantity values being attributed to a measurand togeth",
+        "posizione_caratteri": [
+          18024,
+          18613
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measurement re-sult Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Risultato di misurazione Set di valori di quantità da attribuire a un misuratore e insieme ad altri dati pertinenti disponibili. Nota 1: I dati relativi al risultato di misurazione possono consistere, ad esempio, incertezze di misura, data e ora di misura, numero di misura, identificazione del sensore e nel caso in cui il calcolo dei prezzi sia parte del software, del prezzo unitario e del prezzo da pagare. Nota 2: Il risultato di misura (compreso il valore di una grandezza misurando secondo OIML V 2:200:2012) viene utilizzato per lo scopo legalmente rilevante, ad esempio la conclusione di una transazione.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.2/2026/WELMEC_Guide_7.2_2026__English_.pdf",
+        "sha256_documento": "4c5ce40258b21b8065685cfa499df05bba13a9e963dd181ebf3c817d83bc0d25"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.97,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-3",
+      "riferimento": "Terminology, voce \"measurement result\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "the essential requirements of annex I and the instrument-specific requirements of the MID and/or the essential requirements of annex I and III of the NAWID. [[VOCE]] level of risk Significance of a risk expressed in terms of the combination of consequences and their likelihood. Note: This Guide uses the terms “risk” and “level of risk” interchangeably. [[VOCE]] measuring instrument Device used for making measurements, alone or in conjunction with one or more supplementary devices. [[VOCE]] measurement data Data used during the measurement process. Note: Measurement data include the measured quantity value, measurement result relevant data and measurement process data, see D31:2023 Annex C.",
+        "definizione": "[[VOCE]] measurement result Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+        "dopo": "WELMEC Guide 7.3 Acceptable Solutions Version 2026 legally relevant Required to fulfill the essential requirements D31:2023 interface ISO level of risk 27005:2022 D31:2023 measuring instrument D31:2023 measurement data D31:2023 measurement result Shared boundary between two functional units, defined by various characteristics pertaining to the functions, physical interconnections, signal exchanges, and other characteristics of the units, as appropriate. and/or having an impact on the compliance with the essential requirements of annex I and the instrument-specific requirements of the MID and/or the essential requirements of annex I and III of the NAWID. Significance of a risk",
+        "posizione_caratteri": [
+          17452,
+          18040
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measurement result Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Risultato di misurazione Set di valori di quantità che vengono attribuiti a un misuratore e insieme ad altri dati pertinenti disponibili. Nota 1: I dati relativi al risultato di misurazione possono consistere, ad esempio, incertezze di misura, data e ora di misura, numero di misura, identificazione del sensore e nel caso in cui il calcolo dei prezzi sia parte del software, del prezzo unitario e del prezzo da pagare. Nota 2: Il risultato di misura (compreso il valore di una grandezza misurando secondo OIML V 2:200:2012) viene utilizzato per lo scopo legalmente rilevante, ad esempio la conclusione di una transazione.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.3/2026/WELMEC_Guide_7.3_2026__English_.pdf",
+        "sha256_documento": "fcfd2a548ff563bea8e50b39f565ca26c9712d98bff5a1d7aa693f8800d613ad"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.451,
+        "dubbio": true,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-4",
+      "riferimento": "Terminology, voce \"measurement re-sult\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "he essential requirements of annex I and the instrument-specific requirements of the MID and/or the essential requirements of annex I and III of the NAWID. [[VOCE]] level of risk Significance of a risk expressed in terms of the combination of consequences and their likelihood. Note: This Guide uses the terms “risk” and “level of risk” interchangeably. [[VOCE]] measuring instrument Device used for making measurements, alone or in conjunction with one or more supplementary devices. [[VOCE]] measurement data Data used during the measurement process. Note: Measurement data includes the measured quantity value, measurement re-sult relevant data and measurement process data, see D31:2023 Annex C.",
+        "definizione": "[[VOCE]] measurement re-sult Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement un-certainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+        "dopo": "WELMEC Guide 7.4 Examples of Software Examination Version 2026 legally relevant ISO 27005:2022 level of risk D31:2023 measuring instrument D31:2023 measurement data D31:2023 measurement re-sult Required to fulfill the essential requirements and/or having an impact on the compliance with the essential requirements of annex I and the instrument-specific requirements of the MID and/or the essential requirements of annex I and III of the NAWID. Significance of a risk expressed in terms of the combination of consequences and their likelihood. Note: This Guide uses the terms “risk” and “level of risk” interchangeably. Device used for making measurements, alone or in conjunction with",
+        "posizione_caratteri": [
+          15679,
+          16269
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measurement re-sult Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement un-certainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Risultato di misurazione Set di valori di quantità da attribuire a un misuratore e insieme ad altri dati pertinenti disponibili. Nota 1: I dati relativi al risultato di misurazione possono essere costituiti, ad esempio, da una misura incerta, data e ora di misura, numero di misura, identificazione del sensore e nel caso in cui il calcolo dei prezzi sia parte del software, del prezzo unitario e del prezzo da pagare. Nota 2: Il risultato di misura (compreso il valore di una grandezza misurando secondo OIML V 2:200:2012) viene utilizzato per lo scopo legalmente rilevante, ad esempio la conclusione di una transazione.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.4/2026/WELMEC_Guide_7.4_2026__English_.pdf",
+        "sha256_documento": "d97760f259509635658a6b98a13a090579a0cf1e6088bb5b439054e7fccd8026"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.993,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-6",
+      "riferimento": "Terminology, voce \"measurement re-sult\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "he essential requirements of Annex I and the instrument-specific requirements of the MID and/or the essential requirements of Annex I and III of the NAWID. [[VOCE]] level of risk Significance of a risk expressed in terms of the combination of consequences and their likelihood. Note: This Guide uses the terms “risk” and “level of risk” interchangeably. [[VOCE]] measuring in-strument Device used for making measurements, alone or in conjunction with one or more supplementary devices. [[VOCE]] measurement data Data used during the measurement process. Note: Measurement data includes the measured quantity value, measurement result relevant data and measurement process data, see D31:2023 Annex C.",
+        "definizione": "[[VOCE]] measurement re-sult Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+        "dopo": "WELMEC Guide 7.6 Software Examination by Means of Risk Assessment Version 2026 D31:2023 interface legally relevant ISO level of risk 27005:2022 D31:2023 measuring in-strument D31:2023 measurement data D31:2023 measurement re-sult Shared boundary between two functional units, defined by various characteristics per-taining to the functions, physical interconnections, signal exchanges, and other characteristics of the units, as appropriate. Required to fulfill the essential requirements and/or having an impact on the compliance with the essential requirements of Annex I and the instrument-specific requirements of the MID and/or the essential requirements of Annex I and III of the",
+        "posizione_caratteri": [
+          17454,
+          18043
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measurement re-sult Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Risultato di misurazione Set di valori di quantità da attribuire a un misuratore e insieme ad altri dati pertinenti disponibili. Nota 1: I dati relativi al risultato di misurazione possono consistere, ad esempio, incertezze di misura, data e ora di misura, numero di misura, identificazione del sensore e nel caso in cui il calcolo dei prezzi sia parte del software, del prezzo unitario e del prezzo da pagare. Nota 2: Il risultato di misura (compreso il valore di una grandezza misurando secondo OIML V 2:200:2012) viene utilizzato per lo scopo legalmente rilevante, ad esempio la conclusione di una transazione.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.6/2026/WELMEC_Guide_7.6_2026__English_.pdf",
+        "sha256_documento": "511a1ccea79af3c8726cac60ff1bc9cf99d72295ee8f42385b262bcbe8006781"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.97,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È l'insieme di valori attribuiti al misurando, insieme a ogni altra informazione pertinente, di solito un valore e un'incertezza.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "scopo": {
+    "testo": "Serve a ricordare che un risultato completo non è solo un numero.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T10:44:33+00:00",
+      "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-17T21:17:42+00:00",
+      "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.9)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d010 (voce 3.14)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"measurement result\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-106 (voce 3.2.5)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g019 (voce 2.9)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r061-1 (Terms and definitions, voce \"measurement result\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-1 (Terminology, voce \"measurement result\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-2 (Terminology, voce \"measurement re-sult\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-3 (Terminology, voce \"measurement result\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-4 (Terminology, voce \"measurement re-sult\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-6 (Terminology, voce \"measurement re-sult\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "esempi": {
+    "voci": [
+      "Si pesa un sacchetto di farina: il risultato di misura è il valore trovato, per esempio 1,002 kg, insieme alla sua incertezza.",
+      "Nel certificato di taratura di un peso il laboratorio scrive il valore attribuito e l'incertezza: insieme sono il risultato di misura."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "importanza": {
+    "testo": "Un numero da solo può ingannare: sapere anche quanto è incerto aiuta a giudicare se la misura è affidabile.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "measurement re-sult"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.633,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "misura",
+          "set",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "contesto",
+          "definito",
+          "documento",
+          "presente",
+          "vim3"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "oiml-d010",
+        "riferimento_2": "voce 3.14",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.651,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "altre",
+          "informazioni",
+          "misura",
+          "set"
+        ],
+        "solo_nella_seconda": [
+          "altri",
+          "dati",
+          "dell"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "oiml-d31",
+        "riferimento_2": "3 Terms and definitions, voce \"measurement result\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.807,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "misura",
+          "set"
+        ],
+        "solo_nella_seconda": [
+          "dell"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.2.5",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.664,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "attribuiti",
+          "misurazione",
+          "set",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "attribuire",
+          "serie",
+          "vim3"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "oiml-g019",
+        "riferimento_2": "voce 2.9",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.829,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "misurazione",
+          "set"
+        ],
+        "solo_nella_seconda": [
+          "vim"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "oiml-r061-1",
+        "riferimento_2": "Terms and definitions, voce \"measurement result\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.268,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "informazioni"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi",
+          "prezzo"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.221,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuiti",
+          "informazioni",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.268,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "informazioni"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi",
+          "prezzo"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.218,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuiti",
+          "informazioni",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "costituiti",
+          "data",
+          "dati",
+          "esempio",
+          "essere",
+          "grandezza",
+          "identificazione",
+          "incerta",
+          "legalmente",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.221,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuiti",
+          "informazioni",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.537,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "altre",
+          "contesto",
+          "definito",
+          "documento",
+          "informazioni",
+          "presente",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "altri",
+          "dati",
+          "dell",
+          "vengono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d010",
+        "riferimento_1": "voce 3.14",
+        "fonte_2": "oiml-d31",
+        "riferimento_2": "3 Terms and definitions, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.66,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "contesto",
+          "definito",
+          "documento",
+          "presente",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "dell",
+          "vengono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d010",
+        "riferimento_1": "voce 3.14",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.2.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.586,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "attribuiti",
+          "contesto",
+          "definito",
+          "documento",
+          "misurazione",
+          "presente"
+        ],
+        "solo_nella_seconda": [
+          "attribuire",
+          "misura",
+          "serie"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d010",
+        "riferimento_1": "voce 3.14",
+        "fonte_2": "oiml-g019",
+        "riferimento_2": "voce 2.9",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.607,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "contesto",
+          "definito",
+          "documento",
+          "misurazione",
+          "presente",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "misura",
+          "vengono",
+          "vim"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d010",
+        "riferimento_1": "voce 3.14",
+        "fonte_2": "oiml-r061-1",
+        "riferimento_2": "Terms and definitions, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.197,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "contesto",
+          "definito",
+          "documento",
+          "informazioni",
+          "presente",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d010",
+        "riferimento_1": "voce 3.14",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.177,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuiti",
+          "contesto",
+          "definito",
+          "documento",
+          "informazioni",
+          "presente",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d010",
+        "riferimento_1": "voce 3.14",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.197,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "contesto",
+          "definito",
+          "documento",
+          "informazioni",
+          "presente",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d010",
+        "riferimento_1": "voce 3.14",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.174,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuiti",
+          "contesto",
+          "definito",
+          "documento",
+          "informazioni",
+          "presente",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "costituiti",
+          "data",
+          "dati",
+          "esempio",
+          "essere",
+          "grandezza",
+          "identificazione",
+          "incerta",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d010",
+        "riferimento_1": "voce 3.14",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.177,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuiti",
+          "contesto",
+          "definito",
+          "documento",
+          "informazioni",
+          "presente",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d010",
+        "riferimento_1": "voce 3.14",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.774,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "altri",
+          "dati"
+        ],
+        "solo_nella_seconda": [
+          "altre",
+          "informazioni"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.2.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.443,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "altri",
+          "attribuiti",
+          "dati",
+          "dell",
+          "misurazione",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "altre",
+          "attribuire",
+          "informazioni",
+          "misura",
+          "serie",
+          "vim3"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "oiml-g019",
+        "riferimento_2": "voce 2.9",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.622,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "altri",
+          "dati",
+          "dell",
+          "misurazione"
+        ],
+        "solo_nella_seconda": [
+          "altre",
+          "informazioni",
+          "misura",
+          "vim"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "oiml-r061-1",
+        "riferimento_2": "Terms and definitions, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.284,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "dell"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi",
+          "prezzo",
+          "relativi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.237,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "attribuiti",
+          "dell",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi",
+          "prezzo"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.284,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "dell"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi",
+          "prezzo",
+          "relativi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.233,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "attribuiti",
+          "dell",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "costituiti",
+          "data",
+          "esempio",
+          "essere",
+          "grandezza",
+          "identificazione",
+          "incerta",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.237,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "attribuiti",
+          "dell",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi",
+          "prezzo"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.572,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "attribuiti",
+          "dell",
+          "misurazione",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "attribuire",
+          "misura",
+          "serie",
+          "vim3"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g001-106",
+        "riferimento_1": "voce 3.2.5",
+        "fonte_2": "oiml-g019",
+        "riferimento_2": "voce 2.9",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.774,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "dell",
+          "misurazione"
+        ],
+        "solo_nella_seconda": [
+          "misura",
+          "vim"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g001-106",
+        "riferimento_1": "voce 3.2.5",
+        "fonte_2": "oiml-r061-1",
+        "riferimento_2": "Terms and definitions, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.221,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "dell",
+          "informazioni"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g001-106",
+        "riferimento_1": "voce 3.2.5",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.174,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuiti",
+          "dell",
+          "informazioni",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g001-106",
+        "riferimento_1": "voce 3.2.5",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.221,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "dell",
+          "informazioni"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g001-106",
+        "riferimento_1": "voce 3.2.5",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.171,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuiti",
+          "dell",
+          "informazioni",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "costituiti",
+          "data",
+          "dati",
+          "esempio",
+          "essere",
+          "grandezza",
+          "identificazione",
+          "incerta",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g001-106",
+        "riferimento_1": "voce 3.2.5",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.174,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuiti",
+          "dell",
+          "informazioni",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misura",
+          "misurando",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g001-106",
+        "riferimento_1": "voce 3.2.5",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.683,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "attribuire",
+          "serie",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "attribuiti",
+          "vengono",
+          "vim"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g019",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "oiml-r061-1",
+        "riferimento_2": "Terms and definitions, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.102,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuire",
+          "informazioni",
+          "serie",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuiti",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misurando",
+          "misurazione",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g019",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.199,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "informazioni",
+          "serie",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misurando",
+          "misurazione",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g019",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.102,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuire",
+          "informazioni",
+          "serie",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuiti",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misurando",
+          "misurazione",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g019",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.196,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "informazioni",
+          "serie",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "costituiti",
+          "data",
+          "dati",
+          "esempio",
+          "essere",
+          "grandezza",
+          "identificazione",
+          "incerta",
+          "legalmente",
+          "misurando",
+          "misurazione",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g019",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.199,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "informazioni",
+          "serie",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misurando",
+          "misurazione",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-g019",
+        "riferimento_1": "voce 2.9",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.219,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "informazioni",
+          "vim"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misurando",
+          "misurazione",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.103,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuiti",
+          "informazioni",
+          "vengono",
+          "vim"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misurando",
+          "misurazione",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.219,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "informazioni",
+          "vim"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misurando",
+          "misurazione",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono",
+          "prezzi"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.101,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuiti",
+          "informazioni",
+          "vengono",
+          "vim"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "costituiti",
+          "data",
+          "dati",
+          "esempio",
+          "essere",
+          "grandezza",
+          "identificazione",
+          "incerta",
+          "legalmente",
+          "misurando",
+          "misurazione",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.103,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altre",
+          "attribuiti",
+          "informazioni",
+          "vengono",
+          "vim"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2012",
+          "altri",
+          "attribuire",
+          "calcolo",
+          "caso",
+          "compreso",
+          "conclusione",
+          "consistere",
+          "data",
+          "dati",
+          "esempio",
+          "grandezza",
+          "identificazione",
+          "incertezze",
+          "legalmente",
+          "misurando",
+          "misurazione",
+          "nota",
+          "numero",
+          "oiml",
+          "ora",
+          "pagare",
+          "parte",
+          "possono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "Terms and definitions, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.957,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "attribuiti",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "attribuire"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "risultato-di-misura",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.891,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "attribuiti",
+          "consistere",
+          "incertezze",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "attribuire",
+          "costituiti",
+          "essere",
+          "incerta"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.957,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "attribuiti",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "attribuire"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.957,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "attribuire"
+        ],
+        "solo_nella_seconda": [
+          "attribuiti",
+          "vengono"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"measurement re-sult\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"measurement result\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.93,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "consistere",
+          "incertezze"
+        ],
+        "solo_nella_seconda": [
+          "costituiti",
+          "essere",
+          "incerta"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"measurement re-sult\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "risultato-di-misura",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"measurement re-sult\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.891,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "attribuiti",
+          "consistere",
+          "incertezze",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "attribuire",
+          "costituiti",
+          "essere",
+          "incerta"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.957,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "attribuiti",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "attribuire"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"measurement result\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.93,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "costituiti",
+          "essere",
+          "incerta"
+        ],
+        "solo_nella_seconda": [
+          "consistere",
+          "incertezze"
+        ],
+        "termine": "risultato-di-misura",
+        "fonte_1": "welmec-guida-7-4",
+        "riferimento_1": "Terminology, voce \"measurement re-sult\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"measurement re-sult\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
+  }
 }

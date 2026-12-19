@@ -1,68 +1,310 @@
 {
- "id": "totalization-device",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "totalization device"
- },
- "sigle": [],
- "ambiti": [
-  "Strumenti per pesare"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È il dispositivo che usa le informazioni del modulo di pesatura e del trasduttore di spostamento per sommare carichi parziali o integrare il carico nel tempo.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve a calcolare il totale nelle pese a nastro.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T22:55:06+00:00",
-   "cosa": "termine italiano della redazione, significato, scopo e importanza scritti dalla redazione; le definizioni ufficiali arrivano dal programma"
+  "id": "totalization-device",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "totalization device"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "termine_tradotto": {
-  "testo": "dispositivo di totalizzazione",
-  "lingua_originale": "en",
-  "etichetta": "traduzione della redazione, non ufficiale",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "importanza": {
-  "testo": "Il totale è ciò che si fattura.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "esempi": {
-  "voci": [
-   "In un totalizzatore a nastro, la parte che combina il carico misurato e la velocità del nastro per ottenere la massa trasportata è il dispositivo di totalizzazione.",
-   "In uno strumento che pesa grano a carichi successivi e li scarica in un silo, la parte che somma tutti i carichi pesati è il dispositivo di totalizzazione."
+  "sigle": [],
+  "ambiti": [
+    "Strumenti per pesare"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "totalisation device"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r050-1",
+      "riferimento": "voce 2.2.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "al entity that uses electron or hole conduction in semiconductors, gases, or in a vacuum Examples: electronic tubes, transistors, integrated circuits. 2.2.3.4 digital device electronic device that only performs digital functions and that provides a digitized output or display Examples: Printer, remote display, terminal, data storage device, personal computer. 2.2.4 belt profile correction device device capable of correcting for variations in the load applied to the load receptor by an (empty) belt during a belt revolution. The device uses software to maintain a stored profile of the (empty) belt load over a full revolution and to manage the synchronization process of the profile to the belt",
+        "definizione": "2.2.5 totalization device device that uses information supplied by the weighing module and the displacement transducer, either  to add partial loads, or  to integrate the product of the load per unit length and the speed of the belt",
+        "dopo": "2.2.6 zero-setting device device enabling the indication to be set to zero when there is no load on the load receptor Note: Usually obtained over a whole number of revolutions of the empty conveyor belt. 2.2.6.1 non automatic zero-setting device zero-setting device that requires observation and adjustment by the operator 2.2.6.2 semi-automatic zero-setting device zero-setting device that operates automatically following a manual command or that indicates the value of the adjustment required 2.2.6.3 automatic zero-setting device zero-setting device that operates automatically without the intervention of the operator after the belt has been operating empty 2.2.7 printing device d",
+        "posizione_caratteri": [
+          18372,
+          18607
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.5 totalization device device that uses information supplied by the weighing module and the displacement transducer, either  to add partial loads, or  to integrate the product of the load per unit length and the speed of the belt",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo di totalizzazione dispositivo che usa le informazioni fornite dal modulo di pesatura e dal trasduttore di spostamento per  sommare i carichi parziali, oppure  integrare il prodotto del carico per unità di lunghezza e della velocità del nastro",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r050-1-e14.pdf",
+        "sha256_documento": "d18ee16ac2733525d5e71b7ad84ad2fb7bfbb50cc24a6300ededeea702c35914"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r107-1",
+      "riferimento": "voce T.2.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "icate System for Measuring Instruments” [3]. T.2.2.2 Electronic sub-assembly Part of an electronic device employing electronic components and having a recognizable function of its own. [OIML D 11: 2004, 3.3] Examples: A/D converter, display. T.2.2.3 Electronic component Smallest physical entity that uses electron or hole conduction in semiconductors, gases, or in a vacuum. [OIML D 11: 2004, 3.4] Examples: Electronic tubes, transistors, integrated circuits. (See 3.4 of OIML D 11 [4].) T.2.2.4 Digital device Electronic device that only performs digital functions and that provides a digitized output or display. Examples: Printer, remote display, terminal, data storage device, personal computer",
+        "definizione": "T.2.3 Totalization device Device that calculates the sum of consecutive loads weighed and discharged to bulk.",
+        "dopo": "T.2.4 Zero-setting device Device for setting the indication to zero when there is no load on the load receptor. T.2.4.1 Non-automatic zero-setting device Device for setting the indication to zero by an operator. T.2.4.2 Semi-automatic zero-setting device Device for setting the indication to zero automatically following a manual command. T.2.4.3 Automatic zero-setting device Device for setting the indication to zero automatically without the intervention of an operator. T.2.4.4 Initial zero-setting device Device for setting the indication to zero automatically at the time the instrument is switched on and before it is ready for use. _______________________________________________",
+        "posizione_caratteri": [
+          18446,
+          18556
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.2.3 Totalization device Device that calculates the sum of consecutive loads weighed and discharged to bulk.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Dispositivo di totalizzazione Dispositivo che calcola la somma dei carichi consecutivi pesati e scaricati alla rinfusa.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r107-1-e07.pdf",
+        "sha256_documento": "cb55442a215d06bb37deef009ea78a837b5c08c0567ea555058905d7d154f92d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r150-1",
+      "riferimento": "voce 2.2.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "nd and orient the mass flow 2.2.1.2 force simulation platform platform designed to be loaded with standard weights for the purpose of simulating a force on the force receptor 2.2.2 conveyor equipment for transporting the product to and from the chute weigher, (e.g. a conveyor belt, auger (screw type conveyor) or other product feed mechanism) 2.2.3 electronic measuring instrument instrument intended to measure an electrical or non-electrical quantity using electronic means and/or equipped with electronic devices [OIML D 11:2013, 3.1] [3] 2.2.4 digital device device that provides a digitised output or display Examples: Printer, remote display, terminal, data storage device, personal computer.",
+        "definizione": "2.2.5 totalisation device device that uses information supplied by the force receptor to integrate over time the mass of the product passing along the force receptor",
+        "dopo": "2.2.6 zero-setting device device enabling the indication to be set to zero in the absence of any mass passing along the force receptor 2.2.6.1 non-automatic zero-setting device zero-setting device that requires observation and adjustment by the operator 2.2.6.2 semi-automatic zero-setting device zero-setting device that operates automatically following a manual command or indicates the value of the adjustment required 2.2.6.3 automatic zero-setting device zero-setting device that operates automatically without the intervention of the operator 2.2.7 printing device device to produce a printout (see 2.4.3) of the weighing results 2.2.8 module identifiable part of a measuring instrument or of a",
+        "posizione_caratteri": [
+          15177,
+          15356
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.5 totalisation device device that uses information supplied by the force receptor to integrate over time the mass of the product passing along the force receptor",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo di totalizzazione dispositivo che usa le informazioni fornite dal ricettore di forza per integrare nel tempo la massa del prodotto che passa sul ricettore di forza",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r150-1-e20.pdf",
+        "sha256_documento": "05267ce8fdff0773d2d3ce09fdfe56d2df6904a1452aa715ed992282286d6824"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È il dispositivo che usa le informazioni del modulo di pesatura e del trasduttore di spostamento per sommare carichi parziali o integrare il carico nel tempo.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "scopo": {
+    "testo": "Serve a calcolare il totale nelle pese a nastro.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T22:55:06+00:00",
+      "cosa": "termine italiano della redazione, significato, scopo e importanza scritti dalla redazione; le definizioni ufficiali arrivano dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r050-1 (voce 2.2.5)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r107-1 (voce T.2.3)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da oiml-r150-1 (voce 2.2.5)"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "termine_tradotto": {
+    "testo": "dispositivo di totalizzazione",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "importanza": {
+    "testo": "Il totale è ciò che si fattura.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "esempi": {
+    "voci": [
+      "In un totalizzatore a nastro, la parte che combina il carico misurato e la velocità del nastro per ottenere la massa trasportata è il dispositivo di totalizzazione.",
+      "In uno strumento che pesa grano a carichi successivi e li scarica in un silo, la parte che somma tutti i carichi pesati è il dispositivo di totalizzazione."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "totalisation device"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.187,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "carico",
+          "fornite",
+          "informazioni",
+          "integrare",
+          "lunghezza",
+          "modulo",
+          "nastro",
+          "oppure",
+          "parziali",
+          "pesatura",
+          "prodotto",
+          "sommare",
+          "spostamento",
+          "trasduttore",
+          "unita",
+          "usa",
+          "velocita"
+        ],
+        "solo_nella_seconda": [
+          "calcola",
+          "consecutivi",
+          "pesati",
+          "rinfusa",
+          "scaricati",
+          "somma"
+        ],
+        "termine": "totalization-device",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.5",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.362,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "carichi",
+          "carico",
+          "lunghezza",
+          "modulo",
+          "nastro",
+          "oppure",
+          "parziali",
+          "pesatura",
+          "sommare",
+          "spostamento",
+          "trasduttore",
+          "unita",
+          "velocita"
+        ],
+        "solo_nella_seconda": [
+          "forza",
+          "massa",
+          "passa",
+          "ricettore",
+          "tempo"
+        ],
+        "termine": "totalization-device",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.5",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.173,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "calcola",
+          "carichi",
+          "consecutivi",
+          "pesati",
+          "rinfusa",
+          "scaricati",
+          "somma"
+        ],
+        "solo_nella_seconda": [
+          "fornite",
+          "forza",
+          "informazioni",
+          "integrare",
+          "massa",
+          "passa",
+          "prodotto",
+          "ricettore",
+          "tempo",
+          "usa"
+        ],
+        "termine": "totalization-device",
+        "fonte_1": "oiml-r107-1",
+        "riferimento_1": "voce T.2.3",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
+  }
 }

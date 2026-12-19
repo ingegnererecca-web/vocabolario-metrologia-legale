@@ -1,0 +1,283 @@
+### LUNGHEZZA 108009 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+European Cooperation in
+Legal Metrology (WELMEC) e.V.
+Bundesallee 100
+38116 Braunschweig
+Germany
+WELMEC Guide 7.3
+Acceptable Solutions
+Version 2026
+For information:
+This Guide is made available for the Working Group Measuring Instruments
+(European Commission expert group E01349) for consideration for future referencing
+on the Europa Website.
+WELMEC WG7 welcomes any kind of feedback on the WG7 Software Guides,
+which may be sent to the WG7 SG "Evolution of Software Guides"
+(wg7@welmec.org).
+If problems are encountered during software examination due to fundamental
+changes in these Software Guides, WG7 suggests using Guide 7.2:2025 as an
+alternative for a transition period of 18 months after publication of these Guides.
+WELMEC e.V., Bundesallee 100, 38116 Braunschweig, Germany.
+Phone: +49 531 592 1980 E-mail: secretary@welmec.org www.welmec.org
+[[PAGINA 2]]
+WELMEC Guide 7.3 Acceptable Solutions Version 2026
+WELMEC e.V. is a cooperation between the legal
+metrology authorities of the Member States of the
+European Union and EFTA. This document is one of a
+number of Guides published by WELMEC e.V. to provide
+guidance to manufacturers of measuring instruments and
+to notified bodies responsible for conformity assessment
+of their products. The Guides are purely advisory and do
+not themselves impose any restrictions or additional
+technical requirements beyond those contained in
+relevant EU Directives. Alternative approaches may be
+acceptable, but the guidance provided in this document
+represents the considered view of WELMEC e.V. as to
+the best practice to be followed.
+Published by:
+WELMEC Secretariat
+E-mail: secretary@welmec.org
+Website: www.welmec.org
+2
+[[PAGINA 3]]
+WELMEC Guide 7.3 Acceptable Solutions Version 2026
+Acceptable Solutions
+Contents
+1 TERMINOLOGY ................................................................................................... 5
+1.1 ABBREVIATIONS .............................................................................................. 12
+2 HOW TO USE WELMEC SOFTWARE GUIDES ............................................... 13
+3 EXPLANATION OF SOLUTION BLOCKS ........................................................ 13
+4 ACCEPTABLE SOLUTIONS FOR CORE REQUIREMENT R1 ........................ 18
+4.1 GENERAL SOLUTIONS ...................................................................................... 18
+4.2 INADMISSIBLE INFLUENCE VIA THE OPERATING SYSTEM ....................................... 19
+4.3 INADMISSIBLE INFLUENCE BY THE MISUSE OF HARDWARE RESOURCES ................. 24
+4.4 INADMISSIBLE INFLUENCE VIA INTERFACES ......................................................... 27
+4.5 INADMISSIBLE INFLUENCE BY MAN-IN-THE-MIDDLE ATTACKS ................................. 39
+4.6 INADMISSIBLE INFLUENCE BY INCORRECT SOFTWARE IDENTIFICATION................... 44
+4.7 INADMISSIBLE INFLUENCE BY OBTAINING CONFIDENTIAL INFORMATION .................. 46
+4.8 INADMISSIBLE INFLUENCE BY MODIFICATIONS OF THE HARDWARE......................... 47
+5 ACCEPTABLE SOLUTIONS FOR CORE REQUIREMENTS R2 AND R3 ........ 48
+5.1 SOLUTION: AUDIT TRAIL (ACTIVE) ...................................................................... 48
+5.2 SOLUTION: EVENT COUNTER (ACTIVE) ............................................................... 49
+5.3 INADMISSIBLE INFLUENCE THROUGH SOFTWARE DOWNLOAD ............................... 50
+6 INSTRUMENT-SPECIFIC SOLUTIONS ............................................................. 53
+6.1 SOLUTION: FAULT RECOVERY (ACTIVE) .............................................................. 53
+6.2 SOLUTION: BACKUP FACILITY (ACTIVE) ............................................................... 53
+6.3 SOLUTION: NUMBER OF DIGITS (ACTIVE) ............................................................ 55
+6.4 SOLUTION: DISPLAY TEST (ACTIVE) ................................................................... 56
+6.5 SOLUTION: INHIBIT CUMULATIVE MEASUREMENT DATA FROM RESETTING (ACTIVE) . 57
+6.6 SOLUTION: READING OF MEASUREMENT RESULTS (ACTIVE) ................................. 57
+6.7 SOLUTION: POWER SOURCE LIFETIME FOR GAS METERS (ACTIVE) ........................ 58
+6.8 SOLUTION: TEST ELEMENT FOR GAS METERS (ACTIVE) ........................................ 59
+6.9 SOLUTION: ELECTRONIC CONVERSION DEVICE FOR GAS METERS (ACTIVE) ............ 60
+6.10 SOLUTION: DETECTING FRAUDULENT ALTERATIONS FOR TAXIMETERS (ACTIVE) ..... 61
+6.11 SOLUTION: LONG-TERM STORAGE ON POWER LOSS FOR TAXIMETERS (ACTIVE) ..... 61
+7 CURRENTLY NOT ASSIGNED SOLUTIONS ................................................... 63
+7.1 SOLUTION: NO MEASUREMENTS DURING REMOTE VERIFICATION FOR MEASURING
+INSTRUMENTS OTHER THAN UTILITY METERS (ACTIVE) .......................................... 63
+7.2 SOLUTION: PLAUSIBILITY CHECK FOR DATA FROM OUTSIDE THE SCOPE OF THE MID
+(ACTIVE) .......................................................................................................... 63
+8 REFERENCES ................................................................................................... 65
+3
+[[PAGINA 4]]
+WELMEC Guide 7.3 Acceptable Solutions Version 2026
+Foreword
+The Guide in hand contains acceptable solutions to comply with the core requirements
+of Guide 7.2, which applies to software-equipped measuring instruments under the
+scope of the Measuring Instruments Directive (MID) [1] and Non-Automatic Weighing
+Instrument Directive (NAWID) [2].
+4
+[[PAGINA 5]]
+[[VOCE]] acceptable solution
+A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. An acceptable solution provides an example of how a particular requirement may be met. It does not prejudice any other solution that also meets the requirement.
+[[VOCE]] attack vector
+Technical steps taken by an attacker to realize a threat.
+[[VOCE]] attack probability tree (AtPT)
+A graphical representation of a threat and its associated attack vectors highlighting how an attack may be subdivided into intermediate sub-goals/attacks. Note 1: The level of detail of an AtPT is chosen by the assessor. Note 2: Leaf nodes of the tree that are not divided further are referred to as elementary attacks.
+[[VOCE]] assessor
+In this Guide, assessor refers to the person(s) chosen by the manufacturer of a measuring instrument to perform the risk assessment.
+[[VOCE]] asset
+Anything that has value to the organization, and which therefore requires protection. Note 1: Assets are assigned one or more of the following security properties: availability, integrity, authenticity. Note 2: The essential requirements of the MID and NAWID must be examined to determine which assets are of value from a legal metrology perspective, see Guide 7.1. Note 3: Assets can be properties of measuring instruments which shall be protected.
+[[VOCE]] audit trail
+Continuous data containing a time stamped information record of events, e.g., changes in the values of the parameters of a measuring instrument or software updates, or other activities that are legally relevant and which are critical for the metrological characteristics.
+
+[[PAGINA 5]]
+WELMEC Guide 7.3 Acceptable Solutions Version 2026
+The terminology explained in this chapter describes the vocabulary as used in this
+Guide. References to a standard or to any other source are given if the definition is
+completely or in essential parts taken from it.
+1 Terminology
+Source Term
+Guide acceptable
+7.2:2025 solution
+attack vector
+attack
+probability tree
+(AtPT)
+assessor
+ISO/IEC asset
+27005:2022
+D31:2023 audit trail
+Definition
+A design or a principle of a software module or
+hardware unit, or of a feature that is considered to
+comply with a particular requirement. An
+acceptable solution provides an example of how
+a particular requirement may be met. It does not
+prejudice any other solution that also meets the
+requirement.
+Technical steps taken by an attacker to realize a
+threat.
+A graphical representation of a threat and its
+associated attack vectors highlighting how an
+attack may be subdivided into intermediate sub-goals/attacks.
+Note 1: The level of detail of an AtPT is chosen
+by the assessor.
+Note 2: Leaf nodes of the tree that are not
+divided further are referred to as
+elementary attacks.
+In this Guide, assessor refers to the person(s)
+chosen by the manufacturer of a measuring
+instrument to perform the risk assessment.
+Anything that has value to the organization, and
+which therefore requires protection.
+Note 1: Assets are assigned one or more of the
+following security properties: availability,
+integrity, authenticity.
+Note 2: The essential requirements of the MID
+and NAWID must be examined to
+determine which assets are of value
+from a legal metrology perspective, see
+Guide 7.1.
+Note 3: Assets can be properties of measuring
+instruments which shall be protected.
+Continuous data containing a time stamped
+information record of events, e.g., changes in the
+values of the parameters of a measuring
+instrument or software updates, or other activities
+that are legally relevant and which are critical for
+the metrological characteristics.
+5
+[[PAGINA 6]]
+[[VOCE]] authentication
+Checking of the declared or alleged identity of a user, process, or measuring instrument. Note: This may be necessary when checking that downloaded software originates from the owner of the certificate.
+[[VOCE]] authenticity
+The asset that was retrieved, received, or loaded corresponds to the same asset that was previously stored, transmitted or processed by the authorized entity. Note: The authorized entity is either the LR SW within the measuring instrument, or, when a software update is performed, the manufacturer.
+[[VOCE]] availability
+The asset can be retrieved, received, or loaded within the required time frame when necessary for its metrological purpose.
+[[VOCE]] checking facility
+Facility that is incorporated in a measuring instrument and which enables a significant defect to be detected and acted upon. Note: “Acted upon” refers to any adequate response by the measuring instrument (luminous signal, acoustic signal, prevention of the measurement process, etc.).
+[[VOCE]] communication Interface
+Physical part of an instrument that enables information to be passed between measuring instruments, components of measuring instruments or other external systems. Note 1: Communication interfaces can be wired, optical, radio, etc. communication and they are usually designed to use a specific protocol. Note 2: This definition does not include communication between software modules, see software interface.
+[[VOCE]] component
+Identifiable hardware part of an instrument that performs a specific function or functions, and that can be separately evaluated in accordance with WELMEC Guide 8.8, and the specific metrological and technical performance requirements as specified in the relevant WELMEC Guide for that component.
+
+[[PAGINA 6]]
+WELMEC Guide 7.3 Acceptable Solutions Version 2026
+Adapted communication Physical part of an instrument that enables
+D31:2023 authentication
+authenticity
+availability
+D31:2023 checking
+facility
+from Interface
+D31:2023
+Adapted component
+from
+D31:2023
+Checking of the declared or alleged identity of a
+user, process, or measuring instrument.
+Note: This may be necessary when checking
+that downloaded software originates
+from the owner of the certificate.
+The asset that was retrieved, received, or loaded
+corresponds to the same asset that was
+previously stored, transmitted or processed by the
+authorized entity.
+Note: The authorized entity is either the LR
+SW within the measuring instrument, or,
+when a software update is performed,
+the manufacturer.
+The asset can be retrieved, received, or loaded
+within the required time frame when necessary for
+its metrological purpose.
+Facility that is incorporated in a measuring
+instrument and which enables a significant defect
+to be detected and acted upon.
+Note: “Acted upon” refers to any adequate
+response by the measuring instrument
+(luminous signal, acoust
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 1783)
+ly advisory and do
+not themselves impose any restrictions or additional
+technical requirements beyond those contained in
+relevant EU Directives. Alternative approaches may be
+acceptable, but the guidance provided in this document
+represents the considered view of WELMEC e.V. as to
+the best practice to be followed.
+Published by:
+WELMEC Secretariat
+E-mail: secretary@welmec.org
+Website: www.welmec.org
+2
+[[PAGINA 3]]
+WELMEC Guide 7.3 Acceptable Solutions Version 2026
+Acceptable Solutions
+Contents
+1 TERMINOLOGY ................................................................................................... 5
+1.1 ABBREVIATIONS .............................................................................................. 12
+2 HOW TO USE WELMEC SOFTWARE GUIDES ............................................... 13
+3 EXPLANATION OF SOLUTION BLOCKS ........................................................ 13
+4 ACCEPTABLE SOLUTIONS FOR CORE REQUIREMENT R1 ........................ 18
+4.1 GENERAL SOLUTIONS ...................................................................................... 18
+4.2 INADMISSIBLE INFLUENCE VIA THE OPERATING SYSTEM ....................................... 19
+4.3 INADMISSIBLE INFLUENCE BY THE MISUSE OF HARDWARE RESOURCES ................. 24
+4.4 INADMISSIBLE INFLUENCE VIA INTERFACES ......................................................... 27
+4.5 INADMISSIBLE INFLUENCE BY MAN-IN-THE-MIDDLE ATTACKS ................................. 39
+4.6 INADMISSIBLE INFLUENCE BY INCORRECT SOFTWARE IDENTIFICATION................... 44
+4.7 INADMISSIBLE INFLUENCE BY OBTAINING CONFIDENTIAL INFORMATION .................. 46
+4.8 INADMISSIBLE INFLUENCE BY MODIFICATIONS OF THE HARDWARE......................... 47
+5 ACCEPTABLE SOLUTIONS FOR CORE REQUIREMENTS R2 AND R3 ........ 48
+5.1 SOLUTION: AUDIT TRAIL (ACTIVE) ...................................................................... 48
+5.2 SOLUTION: EVENT COUNTER (ACTIVE) ............................................................... 49
+5.3 INADMISSIBLE INFLUENCE THROUGH SOFTWARE DOWNLOAD ............................... 50
+6 INSTRUMENT-SPECIFIC SOLUTIONS ............................................................. 53
+6.1 SOLUTION: FAULT RECOVERY (ACTIVE) .............................................................. 53
+6.2 SOLUTION: BACKUP FACILITY (ACTIVE) ............................................................... 53
+6.3 SOLUTION: NUMBER OF DIGITS (ACTIVE) ............................................................ 55
+6.4 SOLUTION: DISPLAY TEST (ACTIVE) ................................................................... 56
+6.5 SOLUTION: INHIBIT CUMULATIVE MEASUREMENT DATA FROM RESETTING (ACTIVE) . 57
+6.6 SOLUTION: READING OF MEASUREMENT RESULTS (ACTIVE) ................................. 57
+6.7 SOLUTION: POWER SOURCE LIFETIME FOR GAS METERS (ACTIVE) ........................ 58
+6.8 SOLUTION: TEST ELEMENT FOR GAS METERS (ACTIVE) ........................................ 59
+6.9 SOLUTION: ELECTRONIC CONVERSION DEVICE FOR GAS METERS (ACTIVE) ............ 60
+6.10 SOLUTION: DETECTING FRAUDULENT ALTERATIONS FOR TAXIMETERS (ACTIVE) ..... 61
+6.11 SOLUTION: LONG-TERM STORAGE ON POWER LOSS FOR TAXIMETERS (ACTIVE) ..... 61
+7 CURRENTLY NOT ASSIGNED SOLUTIONS ................................................... 63
+7.1 SOLUTION: NO MEASUREMENTS DURING REMOTE VERIFICATION FOR MEASURING
+INSTRUMENTS OTHER THAN UTILITY METERS (ACTIVE) .......................................... 63
+7.2 SOLUTION: PLAUSIBILITY CHECK FOR DATA FROM OUTSIDE THE SCOPE OF THE MID
+(ACTIVE) .......................................................................................................... 63
+8 REFERENCES ................................................................................................... 65
+3
+[[PAGINA 4]]
+WELMEC Guide 7.3 Acceptable Solutions Version 2026
+Foreword
+The Guide in hand contains acceptable solutions to comply with the core requirements
+of Guide 7.2, which applies to software-equipped measuring instruments under the
+scope of the Measuring Instruments Directive (MID) [1] and Non-Automatic Weighing
+Instrument Directive (NAWID) [2].
+4
+[[PAGINA 5]]
+[[VOCE]] acceptable solution
+A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. An acceptable solution provides an example of how a particular requirement may be met. It does not prejudice any other solution that also meets the requirement.
+[[VOCE]] attack vector
+Technical steps taken by an attacker to realize a threat.
+[[VOCE]] attack probability tree (AtPT)
+A graphical representation of a threat and its associated attack vectors highlighting how an attack may be subdivided into intermediate sub-goals/attacks. Note 1: The level of detail of an AtPT is chosen by the assessor. Note 2: Leaf nodes of the tree that are not divided further are referred to as elementary attacks.
+[[VOCE]] assessor
+In this Guide, assessor refers to the person(s) chosen by t

@@ -8,7 +8,160 @@
   "ambiti": [
     "Grandezze e unità"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.3.12",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "nteger multiple of the fundamental frequency of the power input to the EVSE. The fundamental frequency is generally the nominal frequency, f nom , for AC EVSE 2.3.10 harmonic number integer number used to identify a harmonic. It is the ratio of the frequency of a harmonic to the fundamental frequency of the signal 2.3.11 distortion factor, d ratio of the RMS value of the harmonic content (obtained e.g. by subtracting its fundamental term from a non-sinusoidal alternating quantity) to the RMS value of the fundamental term. The distortion factor is usually expressed as a percentage. It is equal to the total harmonic distortion using the fundamental as the reference (denominator)",
+        "definizione": "2.3.12 power factor, PF cosine, cos φ, of the phase difference, φ, between voltage, U, and current, I, under sinusoidal and either single-phase or symmetrical three-phase conditions Note: An EVSE is only required to measure active energy. Performance is verified using a reference that can measure apparent energy and power factor.",
+        "dopo": "2.3.13 power, instantaneous rate at which energy is transported. Instantaneous power is the product of voltage and current at each instance of time p(t)=u(t)⋅i(t) where: u(t) is the instantaneous voltage i(t) is the instantaneous current p(t) is the instantaneous power t is time 2.3.14 DC ripple peak-to-peak deviation from the nominal DC signal expressed as a percentage of the nominal DC value 2.3.15 energy, active, E a instantaneous active power integrated over time 𝑇𝑇 𝐸𝐸a = � 𝑝𝑝(𝑡𝑡)⋅d𝑡𝑡 where: 0 E a is the active energy T is the total duration of the power delivery in a transaction t is time Other symbols are as defined in 2.3.13. Note: Active energy is usually expressed in kWh or MWh. Ref",
+        "posizione_caratteri": [
+          23378,
+          23710
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.12 power factor, PF cosine, cos φ, of the phase difference, φ, between voltage, U, and current, I, under sinusoidal and either single-phase or symmetrical three-phase conditions",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "fattore di potenza, PF cosene, cos φ, della differenza di fase, φ, tra tensione, U e corrente, I, sotto sinusoidale e condizioni trifase monofase o simmetriche",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r046-1-2",
+      "riferimento": "voce 2.2.14",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "al frequency of the signal, that is, 1/n times the fundamental frequency, where n is an integer greater than 1 OIML R 46-1 / R 46-2:2012 2.2.12 harmonic number integer number used to identify a harmonic Note: The harmonic number is the ratio of the frequency of a harmonic to the fundamental frequency of the signal. 2.2.13 distortion factor (d) ratio of the r.m.s. value of the harmonic content to the r.m.s. value of the fundamental term Note 1: The harmonic content is obtained e.g. by subtracting from a non-sinusoidal alternating quantity its fundamental term. Note 2: The distortion factor is usually expressed as a percentage. It is equivalent to THD, total harmonic distortion.",
+        "definizione": "2.2.14 power factor (PF) ratio of the active power to the apparent power Note: At sinusoidal and either one-phase or symmetrical three-phase conditions, the power factor = cos Φ = the cosine of the phase difference Φ between voltage U and current I.",
+        "dopo": "2.2.15 active power rate at which energy is transported Note: In an electrical system active power is measured as the time mean of the instantaneous power, which is calculated at each instant as the product of voltage and current: p(t)=u(t)⋅i(t) where: u is the instantaneous voltage, i is the instantaneous current, p is the instantaneous power. At sinusoidal conditions active power is the product of the r.m.s. values of current and voltage and the cosine of the phase angle between them, calculated for each phase. It is usually expressed in kW: P=U r.m.s ⋅I r.m.s ⋅cosΦ. 2.2.16 active energy active power integrated over time T T Note 1: E(T)=∫p(t)⋅dt =∫u(t)⋅i(t)⋅dt 0 0 where: E is the active e",
+        "posizione_caratteri": [
+          35778,
+          36028
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.14 power factor (PF) ratio of the active power to the apparent power",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "fattore di potenza (PF) rapporto tra la potenza attiva e la potenza apparente",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r046-1-2-e12.pdf",
+        "sha256_documento": "0932df7c8abd1dc7fef4c2b51e58321649804982637f96b3d81298c024113e4d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb130",
+      "riferimento": "Definitions, voce \"Power Factor (PF)\"",
+      "pagina": 128,
+      "estratto_fonte": {
+        "prima": "w or regulation, such as a public utility or municipality or electric cooperative. IV-B2.37.1.2. Electricity Metering System. An electricity metering system comprises of components functioning together to measure and register active energy, apparent energy and/or power factor. An electricity metering system may measure alternating current (AC) or direct current (DC) energy. IV-B2.37.1.3. Demand. The average rate at which a particular integrated quantity is being supplied to the load. Generally, it is indicated, recorded, or computed as the average obtained over a specified time interval. Demand is expressed in kilowatts (kW), kilovolt-amperes (kVA), kilovars (kvar), or other suitable units.",
+        "definizione": "IV-B2.37.1.4. Power Factor (PF). The ratio of the “active power” to “apparent power”, in an AC circuit. It describes the efficient use of available power.",
+        "dopo": "IV-B2.37.2. Method of Sale. All electrical energy offered for sale and sold based on the electrical energy transfer through the electric meter shall be in units specified below. (a) Active Energy: megajoules (MJ) or kilowatt-hours (kWh) 126 Handbook 130 – 2027 IV.Uniform Regulations IV-B.Uniform Regulation for the Method of Sale of Commodities (b) Apparent Energy: kilovolt-ampere hours (kVAh) (c) Demand: kilowatts (kW) or kilovolt-amperes (kVA) In addition to the fees assessed for the quantity of electrical energy sold, where permitted, fees may also be assessed for other services, such as taxes and/or fixed fees. (a) a “power factor (PF)” and (b) other services related to the",
+        "posizione_caratteri": [
+          348775,
+          348930
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "IV-B2.37.1.4. Power Factor (PF). The ratio of the “active power” to “apparent power”, in an AC circuit. It describes the efficient use of available power.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "IV-B2.37.1.4. Fattore di potenza (PF). Il rapporto tra la \"potenza attiva\" e la \"potenza apparente\" in un circuito in corrente alternata. Descrive l'uso efficiente della potenza disponibile.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.130-2027.pdf",
+        "sha256_documento": "cb9660f94d351ec9b1edb20e2defd02a41be989f95a2aa52b4b4ac9cf3fd3917"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"power factor (PF)\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "includes all associated charges involved with the transaction; and 4. providing a sales receipt. [2.20, 3.30, 3.32, 3.37, 3.39] (Added 1986) (Amended 1997, 2015, and 2019) poise. – A movable weight mounted upon or suspended from a weighbeam bar and used in combination with graduations, and frequently with notches, on the bar to indicate weight values. (A suspended poise is commonly called a “hanging poise.”) [2.20] postal scale. – A scale (usually a computing scale) designed for use to determine shipping weight or delivery charges for letters or parcels delivered by the U.S. Postal Service or private shipping companies. A weight classifier may be used as a postal scale. [2.20] (Added 1987)",
+        "definizione": "power factor (PF). – The ratio of “active power” to “apparent power” in an AC circuit. It describes the efficient use of available power. [3.40] (Added 2022)",
+        "dopo": "prepackaging scale. – A computing scale specially designed for putting up packages of random weights in advance of sale. [2.20] prescription scale. – A scale or balance adapted to weighing the ingredients of medicinal and other formulas prescribed by physicians and others and used or intended to be used in the ordinary trade of pharmacists. [2.20] pressure type (device). – A type of device designed for operation with the liquid under artificially produced pressure. [3.30, 3.31] primary indicating or recording elements. – The term “primary” is applied to those principal indicating (visual) elements and recording elements that are designed to, or may, be used by the operator in the normal comm",
+        "posizione_caratteri": [
+          94522,
+          94680
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "power factor (PF). – The ratio of “active power” to “apparent power” in an AC circuit. It describes the efficient use of available power. [3.40] (Added 2022)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "fattore di potenza (PF). – Il rapporto tra la \"potenza attiva\" e la \"potenza apparente\" in un circuito in corrente alternata. Descrive l'uso efficiente della potenza disponibile. [3.40] (Aggiunto 2022)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il rapporto tra la potenza attiva e la potenza apparente.",
     "etichetta": "spiegazione della redazione",
@@ -32,6 +185,26 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.3.12)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r046-1-2 (voce 2.2.14)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb130 (Definitions, voce \"Power Factor (PF)\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"power factor (PF)\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -55,5 +228,178 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.154,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "condizioni",
+          "corrente",
+          "cos",
+          "cosene",
+          "differenza",
+          "fase",
+          "monofase",
+          "simmetriche",
+          "sinusoidale",
+          "sotto",
+          "tensione",
+          "trifase"
+        ],
+        "solo_nella_seconda": [
+          "apparente",
+          "attiva",
+          "rapporto"
+        ],
+        "termine": "power-factor-pf",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.3.12",
+        "fonte_2": "oiml-r046-1-2",
+        "riferimento_2": "voce 2.2.14",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.169,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "condizioni",
+          "cos",
+          "cosene",
+          "differenza",
+          "fase",
+          "monofase",
+          "simmetriche",
+          "sinusoidale",
+          "sotto",
+          "tensione",
+          "trifase"
+        ],
+        "solo_nella_seconda": [
+          "alternata",
+          "apparente",
+          "attiva",
+          "circuito",
+          "descrive",
+          "disponibile",
+          "efficiente",
+          "rapporto",
+          "uso"
+        ],
+        "termine": "power-factor-pf",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.3.12",
+        "fonte_2": "us-nist-hb130",
+        "riferimento_2": "Definitions, voce \"Power Factor (PF)\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.157,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "condizioni",
+          "cos",
+          "cosene",
+          "differenza",
+          "fase",
+          "monofase",
+          "simmetriche",
+          "sinusoidale",
+          "sotto",
+          "tensione",
+          "trifase"
+        ],
+        "solo_nella_seconda": [
+          "2022",
+          "aggiunto",
+          "alternata",
+          "apparente",
+          "attiva",
+          "circuito",
+          "descrive",
+          "disponibile",
+          "efficiente",
+          "rapporto",
+          "uso"
+        ],
+        "termine": "power-factor-pf",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.3.12",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"power factor (PF)\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.527,
+        "esito": "parziale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "alternata",
+          "circuito",
+          "corrente",
+          "descrive",
+          "disponibile",
+          "efficiente",
+          "uso"
+        ],
+        "termine": "power-factor-pf",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.2.14",
+        "fonte_2": "us-nist-hb130",
+        "riferimento_2": "Definitions, voce \"Power Factor (PF)\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.47,
+        "esito": "parziale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "2022",
+          "aggiunto",
+          "alternata",
+          "circuito",
+          "corrente",
+          "descrive",
+          "disponibile",
+          "efficiente",
+          "uso"
+        ],
+        "termine": "power-factor-pf",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.2.14",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"power factor (PF)\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.897,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "2022",
+          "aggiunto"
+        ],
+        "termine": "power-factor-pf",
+        "fonte_1": "us-nist-hb130",
+        "riferimento_1": "Definitions, voce \"Power Factor (PF)\"",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"power factor (PF)\"",
+        "categoria_1": "estero",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
   }
 }

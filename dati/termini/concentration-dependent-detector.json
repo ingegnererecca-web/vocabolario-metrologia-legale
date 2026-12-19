@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r113",
+      "riferimento": "voce 3.12.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ecified limits and is expressed as the ratio of its upper limit to the detection limit. 3.11 Dynamic range The range of mass flow rates or concentrations of the sample component of inter-est over which an incremental change produces a measurable change in the de-tector output signal. Its upper limit is the highest mass flow rate or concentration at which a further increase in either flow rate or concentration will not give an observable increase in detector output signal. It is expressed as the ratio of its upper limit to the detection limit. 3.12 Sensitivity The output signal of a detector per unit mass of eluted sample components of in-terest and is either one of the following categories:",
+        "definizione": "3.12.1 Concentration-dependent detector Expressed in A · mL · g–1or V · mL · g–1, and by the equation: P · F S = ——— M where S = sensitivity P = the integrated peak area (A · s or V · s) F = the carrier gas flow rate (mL · s–1) M = mass of the sample in the carrier gas (g)",
+        "dopo": "3.12.2 Mass-flow-rate-dependent detector Expressed in A · s · g–1or V · s · g–1, and by the equation: P S = —— M where the symbols are the same as those defined in 3.12.1. 3.13 Selectivity An indication of a detector’s ability to respond to certain classes of compounds more readily and to a greater degree than to others. – 7 – 3.14 Chromatogram A record of the detector output signal versus time that has peaks corresponding to components of a sample. 3.15 Retention time The elapsed time between injection of a sample and the appearance of the maximum output peak of the component of interest. 3.16 Calibration The set of operations that establishes, under specified conditions, the r",
+        "posizione_caratteri": [
+          12816,
+          13090
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.12.1 Concentration-dependent detector Expressed in A · mL · g–1or V · mL · g–1, and by the equation: P · F S = ——— M where S = sensitivity P = the integrated peak area (A · s or V · s) F = the carrier gas flow rate (mL · s–1) M = mass of the sample in the carrier gas (g)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Rivelatore dipendente dalla concentrazione Espressa in A · mL · g–1 o V · mL · g–1, e dall'equazione: P · F S = ——— M dove S = sensibilità P = area integrata del picco (A · s o V · s) F = portata del gas di trasporto (mL · s–1) M = massa del campione nel gas di trasporto (g)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r113-e94.pdf",
+        "sha256_documento": "734cf32ac4b9ebc8f895057379a7a4f28b5a9c26b2de16291db19923f8b2a4b3"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Per un rivelatore che risponde alla concentrazione, indica come si calcola la sua sensibilità: area del picco del segnale per portata del gas di trasporto, divisa per la massa del campione.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r113 (voce 3.12.1)"
     }
   ],
   "esempi": {
@@ -46,5 +89,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Rivelatore dipendente dalla concentrazione",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

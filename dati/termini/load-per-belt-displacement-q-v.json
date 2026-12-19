@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r050-1",
+      "riferimento": "voce 2.8.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "terval used for testing W L Weigh length Fraction of the MPE applicable to a module of the instrument which is examined p i separately MPE Maximum permissible error EUT Equipment under test sf Significant fault Max Maximum capacity of the weighing instrument Min Minimum capacity of the weighing instrument U nom Nominal voltage value marked on the instrument U max Highest value of a voltage range marked on the instrument U min Lowest value of a voltage range marked on the instrument V Operating speed v min Minimum operating speed v max Maximum operating speed e.m.f Electromotive force I/O Input / output ports RF Radio frequency DC Direct current AC Alternating current 2.8 Basic relationships",
+        "definizione": "2.8.1 load per belt displacement = Q / v e.g. Q = 1 440 t/h = 400 kg/s, v = 2 m/s → Load per belt displacement = 200 kg/m",
+        "dopo": "2.8.2 load per weigh length (the load seen by the weighing module) = W L × Q / v e.g. W L = 3 m → Load per weigh length = 3 × 200 = 600 kg So, the load seen by the weighing module when operating at Q max is W L × Q max / v max , and hence Max = W L × Q max / v max 3 Metrological requirements 3.1 Accuracy classes Belt weighers are divided into four accuracy classes as follows: 0.2 0.5 1 2 3.2 Maximum permissible errors Maximum permissible errors apply to loads equal to or greater than the minimum totalized load, Σ min . 3.2.1 Maximum permissible errors for automatic weighing The maximum permissible errors for each accuracy class, positive or negative, are the applicable values i",
+        "posizione_caratteri": [
+          37460,
+          37582
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.8.1 load per belt displacement = Q / v e.g. Q = 1 440 t/h = 400 kg/s, v = 2 m/s → Load per belt displacement = 200 kg/m",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "carico per spostamento del nastro = Q / v ad esempio Q = 1 440 t/h = 400 kg/s, v = 2 m/s → carico per spostamento del nastro = 200 kg/m",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r050-1-e14.pdf",
+        "sha256_documento": "d18ee16ac2733525d5e71b7ad84ad2fb7bfbb50cc24a6300ededeea702c35914"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il carico per metro di nastro: si ottiene dividendo la portata del materiale (Q) per la velocità del nastro (v). Per esempio 400 kg/s diviso 2 m/s dà 200 kg/m.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r050-1 (voce 2.8.1)"
     }
   ],
   "esempi": {
@@ -45,5 +88,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "carico per spostamento del nastro = Q / v",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

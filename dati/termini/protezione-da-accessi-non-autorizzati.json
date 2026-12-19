@@ -8,7 +8,274 @@
   "ambiti": [
     "Software degli strumenti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"securing\"",
+      "pagina": 14,
+      "estratto_fonte": {
+        "prima": "esource allocation, task scheduling, I/O control, and data management as well such tasks as access control and security adapted from [ISO 16484-2:2004, 3.140] protective interface legally relevant software module that handles all data flow to the legally relevant software modules(s) in order to prevent inadmissible influences remote verification set of procedures to support verification of an instrument during use, potentially without a person on site sealing means intended to protect the measuring instrument against any modification, readjustment, removal of parts or software, etc. Note: This may be achieved by hardware, software or a combination of both. adapted from [OIML V 1:2022, 2.20]",
+        "definizione": "securing means preventing unauthorised access to hardware or software",
+        "dopo": "Note: This may be achieved by means of passwords. adapted from [OIML V 1:2022, 2.21] significant defect incident that has an undesirable impact on the compliance of the measuring instrument or a fault Note: Examples of significant defect include: a) deletion of the audit trail; b) inadmissible parameter changes; c) unauthorised updates; d) accidental software changes due to physical effects; e) a significant fault due to the effect of an influence quantity. snapshot static representation of a dynamic module of legally relevant software at a specific point in time that can include 1) algorithm design (e.g. topology and weights of a neural network); 2) trail of evolution of dynamic parameters",
+        "posizione_caratteri": [
+          17066,
+          17136
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "securing means preventing unauthorised access to hardware or software",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "proteggere i mezzi che impediscono l'accesso non autorizzato all'hardware o al software",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.277,
+        "dubbio": true,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 2.21",
+      "pagina": 23,
+      "estratto_fonte": {
+        "prima": "he homogeneity of the batch. Note 2 ISO 3534-2 gives the following definition: “4.1.6 sampling inspection inspection of selected items in the group under consideration” 2.19 marking affixing of one or more marks Note 1 Examples of marks include: verification, rejection, sealing and type approval marks (as described in 3.05, 3.06, and 3.07). Note 2 Verification and sealing marks may be combined. Note 3 The manufacturer may be authorized to apply other marks. 2.20 sealing means intended to protect the measuring instrument against any unauthorized modification, readjustment, removal of parts, software, etc. Note This may be achieved by hardware, software or a combination of both.",
+        "definizione": "2.21 securing means preventing unauthorized access to hardware or software",
+        "dopo": "2.22 obliteration of a verification mark cancellation of the verification mark when it has been found that the measuring instrument no longer complies with the statutory requirements 2.23 initial verification of measuring instruments utilizing the manufacturer's quality management system manufacturer’s declaration of conformity of measuring instruments to legal metrological requirements for initial verification; the declaration is permitted on condition that the manufacturer has a quality management system implemented and approved by a competent body Note 1 The national responsible body shall have in place a means for periodically validating the implementation of a manufacturer’s quality man",
+        "posizione_caratteri": [
+          27085,
+          27160
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.21 securing means preventing unauthorized access to hardware or software",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "protezione da accessi non autorizzati mezzi che impediscono l'accesso non autorizzato all'hardware o al software",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 0.986,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-1",
+      "riferimento": "Terminology, voce \"securing\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "]] risk class Class that defines the level of risk assessment based on the software protection level, software examination level and software conformity that is applicable to a category of measuring instruments. [[VOCE]] risk estimation Process to assign values to the probability and consequences of a risk. [[VOCE]] risk evaluation Process of comparing the results of risk analysis with risk criteria to determine whether the risk is acceptable or tolerable. [[VOCE]] risk identification Process of finding, recognizing and describing risks. [[VOCE]] sealing Means intended to protect the assets of a measuring instrument. Note: This may be achieved by hardware, software or a combination of both.",
+        "definizione": "[[VOCE]] securing Means of restricting access to assets; makes it impossible to change assets without proper credentials.",
+        "dopo": "[[VOCE]] software download The process of automatically transferring software to a target measuring instrument or component using any technical means from a local or distant source (e.g., exchangeable storage media, portable computer, remote computer) via arbitrary connections (e.g., direct links, networks). [[VOCE]] software examination Technical operation that consists of determining one or more characteristics of the software according to the specific procedure (e.g., analysis of technical documentation or running the program under controlled conditions). WELMEC Guide 7.1 Risk-Based Approach to Software Examination Version 2026 ISO/IEC risk analysis 27005:2022 ISO risk asse",
+        "posizione_caratteri": [
+          26743,
+          26865
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "securing Means of restricting access to assets; makes it impossible to change assets without proper credentials.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "garantire Mezzi di limitazione dell'accesso ai beni; rende impossibile modificare le attività senza le credenziali adeguate.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.1/WELMEC_Guide_7.1_2026__English_.pdf",
+        "sha256_documento": "bd6da985e8baa648e66b7451f57737890647652fc6a2c6a4984bda350f5fb86c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.952,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-2",
+      "riferimento": "Terminology, voce \"securing\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "]] risk class Class that defines the level of risk assessment based on the software protection level, software examination level and software conformity that is applicable to a category of measuring instruments. [[VOCE]] risk estimation Process to assign values to the probability and consequences of a risk. [[VOCE]] risk evaluation Process of comparing the results of risk analysis with risk criteria to determine whether the risk is acceptable or tolerable. [[VOCE]] risk identification Process of finding, recognizing and describing risks. [[VOCE]] sealing Means intended to protect the assets of a measuring instrument. Note: This may be achieved by hardware, software or a combination of both.",
+        "definizione": "[[VOCE]] securing Means of restricting access to assets; makes it impossible to change assets without proper credentials.",
+        "dopo": "[[VOCE]] software download The process of automatically transferring software to a target measuring instrument or component using any technical means from a local or distant source (e.g., exchangeable storage media, portable computer, remote computer) via arbitrary connections (e.g., direct links, networks). [[VOCE]] software examination Technical operation that consists of determining one or more characteristics of the software according to the specific procedure (e.g., analysis of technical documentation or running the program under controlled conditions). [[VOCE]] software identification Sequence of readable characters (e.g., name, version number, checksum) that represents the software or",
+        "posizione_caratteri": [
+          24692,
+          24814
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "securing Means of restricting access to assets; makes it impossible to change assets without proper credentials.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "garantire Mezzi di limitazione dell'accesso ai beni; rende impossibile modificare le attività senza le credenziali adeguate.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.2/2026/WELMEC_Guide_7.2_2026__English_.pdf",
+        "sha256_documento": "4c5ce40258b21b8065685cfa499df05bba13a9e963dd181ebf3c817d83bc0d25"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.952,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-3",
+      "riferimento": "Terminology, voce \"securing\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "]] risk class Class that defines the level of risk assessment based on the software protection level, software examination level and software conformity that is applicable to a category of measuring instruments. [[VOCE]] risk estimation Process to assign values to the probability and consequences of a risk. [[VOCE]] risk evaluation Process of comparing the results of risk analysis with risk criteria to determine whether the risk is acceptable or tolerable. [[VOCE]] risk identification Process of finding, recognizing and describing risks. [[VOCE]] sealing Means intended to protect the assets of a measuring instrument. Note: This may be achieved by hardware, software or a combination of both.",
+        "definizione": "[[VOCE]] securing Means of restricting access to assets; makes it impossible to change assets without proper credentials.",
+        "dopo": "[[VOCE]] software download The process of automatically transferring software to a target measuring instrument or component using any technical means from a local or distant source (e.g., exchangeable storage media, portable computer, remote computer) via arbitrary connections (e.g., direct links, networks). [[VOCE]] software examination Technical operation that consists of determining one or more characteristics of the software according to the specific procedure (e.g., analysis of technical documentation or running the program under controlled conditions). [[VOCE]] software identification Sequence of readable characters (e.g., name, version number, checksum) that represents the software or",
+        "posizione_caratteri": [
+          24622,
+          24744
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "securing Means of restricting access to assets; makes it impossible to change assets without proper credentials.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "garantire Mezzi di limitazione dell'accesso ai beni; rende impossibile modificare le attività senza le credenziali adeguate.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.3/2026/WELMEC_Guide_7.3_2026__English_.pdf",
+        "sha256_documento": "fcfd2a548ff563bea8e50b39f565ca26c9712d98bff5a1d7aa693f8800d613ad"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.952,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-4",
+      "riferimento": "Terminology, voce \"securing\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "]] risk class Class that defines the level of risk assessment based on the software protection level, software examination level and software conformity that is applicable to a category of measuring instruments. [[VOCE]] risk estimation Process to assign values to the probability and consequences of a risk. [[VOCE]] risk evaluation Process of comparing the results of risk analysis with risk criteria to determine whether the risk is acceptable or tolerable. [[VOCE]] risk identification Process of finding, recognizing and describing risks. [[VOCE]] sealing Means intended to protect the assets of a measuring instrument. Note: This may be achieved by hardware, software or a combination of both.",
+        "definizione": "[[VOCE]] securing Means of restricting access to assets; makes it impossible to change assets without proper credentials.",
+        "dopo": "[[VOCE]] software download The process of automatically transferring software to a target measuring instrument or component using any technical means from a local or distant source (e.g., exchangeable storage media, portable computer, remote computer) via arbitrary connections (e.g., direct links, networks). [[VOCE]] software examination Technical operation that consists of determining one or more characteristics of the software according to the specific procedure (e.g., analysis of technical documentation or running the program under controlled conditions). [[VOCE]] software identification Sequence of readable characters (e.g., name, version number, checksum) that represents the software or",
+        "posizione_caratteri": [
+          22655,
+          22777
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "securing Means of restricting access to assets; makes it impossible to change assets without proper credentials.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "garantire Mezzi di limitazione dell'accesso ai beni; rende impossibile modificare le attività senza le credenziali adeguate.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.4/2026/WELMEC_Guide_7.4_2026__English_.pdf",
+        "sha256_documento": "d97760f259509635658a6b98a13a090579a0cf1e6088bb5b439054e7fccd8026"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.952,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-6",
+      "riferimento": "Terminology, voce \"securing\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "]] risk class Class that defines the level of risk assessment based on the software protection level, software examination level and software conformity that is applicable to a category of measuring instruments. [[VOCE]] risk estimation Process to assign values to the probability and consequences of a risk. [[VOCE]] risk evaluation Process of comparing the results of risk analysis with risk criteria to determine whether the risk is acceptable or tolerable. [[VOCE]] risk identification Process of finding, recognizing and describing risks. [[VOCE]] sealing Means intended to protect the assets of a measuring instrument. Note: This may be achieved by hardware, software or a combination of both.",
+        "definizione": "[[VOCE]] securing Means of restricting access to assets; makes it impossible to change assets without proper credentials.",
+        "dopo": "[[VOCE]] software download The process of automatically transferring software to a target measuring instrument or component using any technical means from a local or distant source (e.g., exchangeable storage media, portable computer, remote computer) via arbitrary connections (e.g., direct links, networks). [[VOCE]] software examination Technical operation that consists of determining one or more characteristics of the software according to the specific procedure (e.g., analysis of technical documentation or running the program under controlled conditions). [[VOCE]] software identification Sequence of readable characters (e.g., name, version number, checksum) that represents the software or",
+        "posizione_caratteri": [
+          24434,
+          24556
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "securing Means of restricting access to assets; makes it impossible to change assets without proper credentials.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "garantire Mezzi di limitazione dell'accesso ai beni; rende impossibile modificare le attività senza le credenziali adeguate.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.6/2026/WELMEC_Guide_7.6_2026__English_.pdf",
+        "sha256_documento": "511a1ccea79af3c8726cac60ff1bc9cf99d72295ee8f42385b262bcbe8006781"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.952,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il mezzo che impedisce l'accesso non autorizzato a parti dell'apparecchio o del software.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +303,38 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"securing\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 2.21)"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-1 (Terminology, voce \"securing\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-2 (Terminology, voce \"securing\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-3 (Terminology, voce \"securing\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-4 (Terminology, voce \"securing\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-6 (Terminology, voce \"securing\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -52,5 +351,510 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.707,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "proteggere"
+        ],
+        "solo_nella_seconda": [
+          "accessi",
+          "autorizzati",
+          "protezione"
+        ],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"securing\"",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 2.21",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.148,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "autorizzato",
+          "hardware",
+          "impediscono",
+          "proteggere",
+          "software"
+        ],
+        "solo_nella_seconda": [
+          "adeguate",
+          "attivita",
+          "beni",
+          "credenziali",
+          "dell",
+          "garantire",
+          "impossibile",
+          "limitazione",
+          "modificare",
+          "rende",
+          "senza"
+        ],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.148,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "autorizzato",
+          "hardware",
+          "impediscono",
+          "proteggere",
+          "software"
+        ],
+        "solo_nella_seconda": [
+          "adeguate",
+          "attivita",
+          "beni",
+          "credenziali",
+          "dell",
+          "garantire",
+          "impossibile",
+          "limitazione",
+          "modificare",
+          "rende",
+          "senza"
+        ],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.148,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "autorizzato",
+          "hardware",
+          "impediscono",
+          "proteggere",
+          "software"
+        ],
+        "solo_nella_seconda": [
+          "adeguate",
+          "attivita",
+          "beni",
+          "credenziali",
+          "dell",
+          "garantire",
+          "impossibile",
+          "limitazione",
+          "modificare",
+          "rende",
+          "senza"
+        ],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.148,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "autorizzato",
+          "hardware",
+          "impediscono",
+          "proteggere",
+          "software"
+        ],
+        "solo_nella_seconda": [
+          "adeguate",
+          "attivita",
+          "beni",
+          "credenziali",
+          "dell",
+          "garantire",
+          "impossibile",
+          "limitazione",
+          "modificare",
+          "rende",
+          "senza"
+        ],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.148,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "autorizzato",
+          "hardware",
+          "impediscono",
+          "proteggere",
+          "software"
+        ],
+        "solo_nella_seconda": [
+          "adeguate",
+          "attivita",
+          "beni",
+          "credenziali",
+          "dell",
+          "garantire",
+          "impossibile",
+          "limitazione",
+          "modificare",
+          "rende",
+          "senza"
+        ],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.135,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accessi",
+          "all",
+          "autorizzati",
+          "autorizzato",
+          "hardware",
+          "impediscono",
+          "protezione",
+          "software"
+        ],
+        "solo_nella_seconda": [
+          "adeguate",
+          "attivita",
+          "beni",
+          "credenziali",
+          "dell",
+          "garantire",
+          "impossibile",
+          "limitazione",
+          "modificare",
+          "rende",
+          "senza"
+        ],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 2.21",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.135,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accessi",
+          "all",
+          "autorizzati",
+          "autorizzato",
+          "hardware",
+          "impediscono",
+          "protezione",
+          "software"
+        ],
+        "solo_nella_seconda": [
+          "adeguate",
+          "attivita",
+          "beni",
+          "credenziali",
+          "dell",
+          "garantire",
+          "impossibile",
+          "limitazione",
+          "modificare",
+          "rende",
+          "senza"
+        ],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 2.21",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.135,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accessi",
+          "all",
+          "autorizzati",
+          "autorizzato",
+          "hardware",
+          "impediscono",
+          "protezione",
+          "software"
+        ],
+        "solo_nella_seconda": [
+          "adeguate",
+          "attivita",
+          "beni",
+          "credenziali",
+          "dell",
+          "garantire",
+          "impossibile",
+          "limitazione",
+          "modificare",
+          "rende",
+          "senza"
+        ],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 2.21",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.135,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accessi",
+          "all",
+          "autorizzati",
+          "autorizzato",
+          "hardware",
+          "impediscono",
+          "protezione",
+          "software"
+        ],
+        "solo_nella_seconda": [
+          "adeguate",
+          "attivita",
+          "beni",
+          "credenziali",
+          "dell",
+          "garantire",
+          "impossibile",
+          "limitazione",
+          "modificare",
+          "rende",
+          "senza"
+        ],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 2.21",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.135,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accessi",
+          "all",
+          "autorizzati",
+          "autorizzato",
+          "hardware",
+          "impediscono",
+          "protezione",
+          "software"
+        ],
+        "solo_nella_seconda": [
+          "adeguate",
+          "attivita",
+          "beni",
+          "credenziali",
+          "dell",
+          "garantire",
+          "impossibile",
+          "limitazione",
+          "modificare",
+          "rende",
+          "senza"
+        ],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 2.21",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "protezione-da-accessi-non-autorizzati",
+        "fonte_1": "welmec-guida-7-4",
+        "riferimento_1": "Terminology, voce \"securing\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"securing\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
   }
 }

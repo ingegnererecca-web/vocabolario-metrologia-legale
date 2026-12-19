@@ -1,0 +1,491 @@
+### LUNGHEZZA 113672 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML R 51-2
+R ECOMMENDATION Edition 2006 (E)
+Automatic catchweighing instruments
+Part 2: Test report format
+Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique
+Partie 2: Format du rapport d'essai
+)E(
+6002
+ORGANISATION INTERNATIONALE
+noitidE
+DE MÉTROLOGIE LÉGALE
+2-15R
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+Contents
+Foreword..................................................................................................................................................................3
+INTRODUCTION ...................................................................................................................................................4
+EXPLANATORY NOTES ......................................................................................................................................5
+GENERAL INFORMATION CONCERNING THE TYPE ...................................................................................7
+IDENTIFICATION OF THE INSTRUMENT ........................................................................................................9
+TEST EQUIPMENT..............................................................................................................................................11
+CONFIGURATION FOR TEST............................................................................................................................12
+SUMMARY OF TYPE EVALUATION...............................................................................................................13
+1 WARM-UP TIME ......................................................................................................................................15
+2 RANGE OF DYNAMIC SETTING...........................................................................................................16
+3 ZERO-SETTING........................................................................................................................................17
+3.1 Modes of zero-setting .................................................................................................................................17
+3.2 Range of zero-setting..................................................................................................................................17
+3.3 Accuracy of zero-setting.............................................................................................................................18
+3.4 Stability of zero and frequency of automatic zero-setting ..........................................................................19
+4 TARE DEVICE ..........................................................................................................................................20
+4.1 Automatic operation ...................................................................................................................................20
+4.2 Non-automatic (static) operation ................................................................................................................21
+5 ECCENTRIC LOADING...........................................................................................................................23
+5.1 Eccentric test for instruments that weigh dynamically ...............................................................................23
+5.2 Eccentric test for instruments that weigh statically.....................................................................................24
+6 ALTERNATIVE OPERATING SPEEDS..................................................................................................25
+7 STABILITY OF EQUILIBRIUM ..............................................................................................................26
+8 INFLUENCE FACTORS ...........................................................................................................................27
+8.1 Pre-test for instruments that weigh statically..............................................................................................27
+8.2 Static temperatures......................................................................................................................................35
+8.3 Temperature effect on no-load indication...................................................................................................45
+8.4 Damp heat, steady state – non-condensing.................................................................................................46
+8.5 AC mains voltage variations.......................................................................................................................49
+8.6 DC mains voltage variations.......................................................................................................................51
+8.7 Battery voltage variations...........................................................................................................................54
+8.8 12 V or 24 V road vehicle battery voltage variations .................................................................................56
+8.9 Tilting .........................................................................................................................................................58
+9 DISTURBANCES ......................................................................................................................................61
+9.1 AC mains short time voltage reductions.....................................................................................................61
+9.2 Bursts (transients) on the mains voltage lines and on I/O circuits and communication lines .....................62
+9.3 Electrical surges on mains or other voltage supply lines and on I/O circuits and communication lines.....64
+9.4 Electrostatic discharges...............................................................................................................................66
+9.5 Electromagnetic susceptibility....................................................................................................................69
+9.6 Electrical transient conduction for instruments powered from road vehicle batteries ................................72
+10 SPAN STABILITY ....................................................................................................................................74
+11 EXAMINATION OF THE CONSTRUCTION OF THE INSTRUMENT ................................................83
+12 CHECKLIST ..............................................................................................................................................84
+ANNEX A – Sample test report for recording individual weights (class X instruments)......................................96
+ANNEX B – Sample test report for recording individual weights (class Y instruments)......................................98
+[[PAGINA 3]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national
+metrological services, or related organizations, of its Member States. The main categories of OIML publications
+are:
+International Recommendations (OIML R), which are model regulations that establish the metrological
+characteristics required of certain measuring instruments and which specify methods and equipment for checking
+their conformity. OIML Member States shall implement these Recommendations to the greatest possible extent;
+International Documents (OIML D), which are informative in nature and which are intended to harmonize and
+improve work in the field of legal metrology;
+International Guides (OIML G), which are also informative in nature and which are intended to give
+guidelines for the application of certain requirements to legal metrology; and
+International Basic Publications (OIML B), which define the operating rules of the various OIML structures
+and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Technical Committees or
+Subcommittees which comprise representatives from the Member States. Certain international and regional
+institutions also participate on a consultation basis. Cooperative agreements have been established between the
+OIML and certain institutions, such as ISO and the IEC, with the objective of avoiding contradictory
+requirements. Consequently, manufacturers and users of measuring instruments, test laboratories, etc. may
+simultaneously apply OIML publications and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E) and
+translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and periodically
+commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are intended to
+provide information and advice, and are written solely from the viewpoint of their author, without the
+involvement of a Technical Committee or Subcommittee, nor that of the International Conference of Legal
+Metrology. Thus, they do not necessarily represent the views of the OIML.
+This publication - reference OIML R 51-2, Edition 2006 (E) - was developed by the OIML Technical
+Subcommittee TC 9/SC 2 Automatic weighing instruments. It was approved for final publication by the
+International Committee of Legal Metrology in 2006 and will be submitted to the International Conference of
+Legal Metrology in 2008 for formal sanction. This Edition supersedes the previous edition of OIML R 51-2
+(Edition 1996).
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: +33 (0)1 48 78 12 82
+Fax: +33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 4]]
+INTRODUCTION
+This “test report format” aims at presenting, in a standardized format, the results of the various tests and
+examinations to which a type of an automatic catchweighing instrument shall be submitted with a view
+to its approval.
+The test report format consists of two parts, a “checklist” and the “test report” itself.
+The checklist is a summary of the examinations carried out on the instrument. It includes the conclusions
+of the results of the test performed, experimental or visual checks based on the requirements of Part 1.
+The words or condensed sentences aim at reminding the examiner of the requirements in R 51-1 without
+reproducing them.
+The test report is a record of the results of the tests carried out on the instrument. The “test report” forms
+have been produced based on the tests detailed in R 51-1.
+All metrology services or laboratories evaluating types of automatic catchweighing instruments
+accordingly to R 51 or to national or regional regulations based on this OIML Recommendation are
+strongly advised to use this test report format, directly or after translation into a language other than
+English or French. Its direct use in English or in French, or in both languages, is even more strongly
+recommended whenever test results may be transmitted by the country performing these tests to the
+approving authorities of another country, under bi- or multilateral cooperation agreements. In the
+framework of the OIML Certificate System for Measuring Instruments, the use of this test report format
+is mandatory.
+The “information concerning the test equipment used for type evaluation” shall cover all test equipment
+which has been used in determining the test results given in a report. The information may be a short list
+containing only essential data (name, type, reference number for purpose of traceability). For example:
+(cid:131) Verification standard
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 91271)
+requirements that are not included in this type evaluation report (tests 1-10 and checklist 12) are
+considered to be globally covered by the type approval or OIML Certificate (e.g. classification criteria
+(2.2 and 2.3), suitability for use (3.1)).
+For non-mandatory devices, the checklist provides space to indicate whether or not the device exists
+and, if appropriate, its type. A cross in the box for “present” indicates that the device exists and that it
+complies with the definition given in the terminology. When indicating that a device is “not present”,
+also check the boxes to indicate that the tests are not applicable (see p. 5).
+If appropriate, the results stated in this checklist may be supplemented by remarks given on additional
+pages.
+[[PAGINA 85]]
+OIML R 51-2: 2006 (E) Report Page …/…
+Application no.: .............................................. Type designation: ..............................................
+Requirement Test
+Catchweigher checklist Passed Failed Remarks
+(R 51-1) procedure
+2.4 Instrument fitted with auxiliary indicating device Present [ ] Not present [ ]
+Located to the right of the decimal sign
+Category Y(a) and Y(b) use of auxiliary indicating
+device limited to testing applications only
+Multi-interval instruments are not fitted with auxiliary
+indicating device
+2.5 Maximum permissible errors
+2.5.1.1 A.5.1.1 Maximum permissible errors for Category X
+Maximum permissible mean (systematic) error for
+automatic operation
+Maximum permissible standard deviation of the errors
+(random errors) for automatic operation
+2.5.1.2 A.5.1.1 Maximum permissible errors for Category Y
+Maximum and minimum capacity in automatic
+operation
+Minimum capacity
+2.6 Maximum permissible errors for influence factor tests
+A.5.1.1 Category X automatic operation
+A.5.1.2 Category X non-automatic (static) operation
+A.5.1.1 Category Y automatic operation
+A.5.1.2 Category Y non-automatic (static) operation
+A.1.4 Units of measurement Present Not present
+ct [ ] [ ]
+mg [ ] [ ]
+2.7 g [ ] [ ]
+kg [ ] [ ]
+t [ ] [ ]
+2.8 Permissible differences between results
+2.8.1 A.5.7 Effect of eccentric loading
+Maximum permissible errors in 2.5 are not exceeded
+2.8.2 A.5.10 Agreement between indicating and printing devices
+For the same load, the difference between the weighing results from any two devices
+having the same scale interval is:
+(cid:131) zero for digital indicating or printing devices;
+(cid:131) not greater than the absolute value of the MPE for
+automatic weighing for analog devices.
+[[PAGINA 86]]
+OIML R 51-2: 2006 (E) Report Page …/…
+Requirement Test
+Catchweigher checklist Passed Failed Remarks
+(R 51-1) procedure
+2.9 Influence factors
+2.9.1 A.6.2.1 Static temperature limits
+2.9.1.2 A.6.2.2 Temperature effect on no-load indication
+2.9.2 Voltage supply
+A.6.2.4 AC mains voltage
+A.6.2.5 DC mains voltage
+A.6.2.6 Battery voltage
+12 V or 24 V road vehicle battery
+2.9.3 A.6.2.8 Tilting
+Leveling device and level indicator Present [ ] Not present [ ]
+If present, fixed in a clearly visible place and
+representative for the tilt sensitive part
+Instrument not permanently installed with level
+indicator, can be set to 1 % or less, or to a limiting value
+as defined by marking on the level indicator
+Vehicle mounted or incorporated instruments comply
+with the appropriate metrological and technical
+requirements when tilted (longitudinally and
+transversely) by 10 % or less
+3 Technical requirements
+3.2 A.1.4 Security of operation
+Instrument has no characteristics likely to facilitate
+3.2.1
+fraudulent use
+Effect of accidental breakdown or maladjustment is
+3.2.2
+evident
+3.2.3 A.3.3 Dynamic setting facility Present [ ] Not present [ ]
+Access to dynamic setting automatically and non-erasably record and available
+3.2.4 Controls
+Come to rest in intended positions
+Unambiguously marked keys
+3.2.5 A.6.2.8 Tilt limiting device Present [ ] Not present [ ]
+Inhibits operation above predetermined value of tilt
+3.2.6 A.5.11 Means of securing Present [ ] Not present [ ]
+Form
+Prevents access and adjustment
+Prevents the introduction into the instrument of data that
+can influence the metrological properties of results
+Any access to secured controls or functions becomes
+automatically self-evident
+Span adjustment device Present [ ] Not present [ ]
+External influence span adjustment device practically
+impossible after securing
+3.2.7 Sorting device Present [ ] Not present [ ]
+Sub-divides loads into separate groups
+[[PAGINA 87]]
+OIML R 51-2: 2006 (E) Report Page …/…
+Requirement Test
+Catchweigher checklist Passed Failed Remarks
+(R 51-1) procedure
+3.3 Indication of weighing results
+3.3.1 Quality of reading
+Reliable, easy and unambiguous under conditions of
+use
+Overall inaccuracy of an analog device is ≤0.2 e
+Figures forming the primary indications is of a size,
+shape and clarity for reading to be easy
+Scales, numbering and printing permits the figures to be
+read by simple juxtaposition
+3.3.2 Form of the indication:
+Results contain names and symbols of the units of mass
+For any 
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 89857)
+ pertaining to the instrument, additional to that
+already contained in this report and in the accompanying national type approval or OIML Certificate.
+This may include a picture of the complete instrument, a description of its main components, and any
+remark which could be useful for authorities responsible for the initial or subsequent verifications of
+individual instruments built according to the type. It may also include references to the manufacturer
+description.
+Description:
+Remarks:
+[[PAGINA 84]]
+OIML R 51-2: 2006 (E) Report Page …/…
+12 CHECKLIST
+The checklist has been developed based on the following principles:
+(cid:131) To include requirements that cannot be tested according to tests 1-10 above, but which shall
+be checked experimentally, e.g. the operating range of the tare device (3.6.3), or visually, e.g.
+the descriptive markings (3.11);
+(cid:131) To include requirements which indicate prohibitions of some functions, e.g. semi-automatic
+zero-setting devices shall not be operable during automatic operation (3.5.3.);
+(cid:131) Not to include general requirements, e.g. suitability for use (3.1);
+This checklist is intended to serve as a summary of the results of examinations to be performed and
+not as a procedure. The items on this checklist are provided as reminders of the requirements specified
+in R 51-1 and they shall not be considered as a substitution for these requirements.
+The requirements that are not included in this type evaluation report (tests 1-10 and checklist 12) are
+considered to be globally covered by the type approval or OIML Certificate (e.g. classification criteria
+(2.2 and 2.3), suitability for use (3.1)).
+For non-mandatory devices, the checklist provides space to indicate whether or not the device exists
+and, if appropriate, its type. A cross in the box for “present” indicates that the device exists and that it
+complies with the definition given in the terminology. When indicating that a device is “not present”,
+also check the boxes to indicate that the tests are not applicable (see p. 5).
+If appropriate, the results stated in this checklist may be supplemented by remarks given on additional
+pages.
+[[PAGINA 85]]
+OIML R 51-2: 2006 (E) Report Page …/…
+Application no.: .............................................. Type designation: ..............................................
+Requirement Test
+Catchweigher checklist Passed Failed Remarks
+(R 51-1) procedure
+2.4 Instrument fitted with auxiliary indicating device Present [ ] Not present [ ]
+Located to the right of the decimal sign
+Category Y(a) and Y(b) use of auxiliary indicating
+device limited to testing applications only
+Multi-interval instruments are not fitted with auxiliary
+indicating device
+2.5 Maximum permissible errors
+2.5.1.1 A.5.1.1 Maximum permissible errors for Category X
+Maximum permissible mean (systematic) error for
+automatic operation
+Maximum permissible standard deviation of the errors
+(random errors) for automatic operation
+2.5.1.2 A.5.1.1 Maximum permissible errors for Category Y
+Maximum and minimum capacity in automatic
+operation
+Minimum capacity
+2.6 Maximum permissible errors for influence factor tests
+A.5.1.1 Category X automatic operation
+A.5.1.2 Category X non-automatic (static) operation
+A.5.1.1 Category Y automatic operation
+A.5.1.2 Category Y non-automatic (static) operation
+A.1.4 Units of measurement Present Not present
+ct [ ] [ ]
+mg [ ] [ ]
+2.7 g [ ] [ ]
+kg [ ] [ ]
+t [ ] [ ]
+2.8 Permissible differences between results
+2.8.1 A.5.7 Effect of eccentric loading
+Maximum permissible errors in 2.5 are not exceeded
+2.8.2 A.5.10 Agreement between indicating and printing devices
+For the same load, the difference between the weighing results from any two devices
+having the same scale interval is:
+(cid:131) zero for digital indicating or printing devices;
+(cid:131) not greater than the absolute value of the MPE for
+automatic weighing for analog devices.
+[[PAGINA 86]]
+OIML R 51-2: 2006 (E) Report Page …/…
+Requirement Test
+Catchweigher checklist Passed Failed Remarks
+(R 51-1) procedure
+2.9 Influence factors
+2.9.1 A.6.2.1 Static temperature limits
+2.9.1.2 A.6.2.2 Temperature effect on no-load indication
+2.9.2 Voltage supply
+A.6.2.4 AC mains voltage
+A.6.2.5 DC mains voltage
+A.6.2.6 Battery voltage
+12 V or 24 V road vehicle battery
+2.9.3 A.6.2.8 Tilting
+Leveling device and level indicator Present [ ] Not present [ ]
+If present, fixed in a clearly visible place and
+representative for the tilt sensitive part
+Instrument not permanently installed with level
+indicator, can be set to 1 % or less, or to a limiting value
+as defined by marking on the level indicator
+Vehicle mounted or incorporated instruments comply
+with the appropriate metrological and technical
+requirements when tilted (longitudinally and
+transversely) by 10 % or less
+3 Technical requirements
+3.2 A.1.4 Security of operation
+Instrument has no characteristics likely to facilitate
+3.2.1
+fraudulent use
+Effect of accidental breakdown or maladjustment is
+3.2.2
+evide
+
+### PRIMA OCCORRENZA DI 'n. 93' (pos 106136)
+.1 Markings shown in full
+Identification mark of the manufacturer
+Identification mark of the importer (if applicable)
+Serial number and type designation of the instrument
+Maximum rate of operation
+Maximum speed of load transport system (if applicable)
+Electrical supply voltage
+Electrical supply frequency
+Pneumatic/hydraulic pressure (if applicable)
+Adjustment range (referred to set point) (if applicable)
+Temperature range (when not –10 °C to +40 °C)
+Software identification (if applicable)
+[[PAGINA 93]]
+OIML R 51-2: 2006 (E) Report Page …/…
+Requirement Test
+Catchweigher checklist Passed Failed Remarks
+(R 51-1) procedure
+3.11.2 Markings shown in code
+Type approval sign
+Indication of the class of accuracy X( ) or Y( )
+Verification scale interval
+Scale interval
+Maximum capacity
+Minimum capacity
+Maximum tare additive
+Maximum tare subtractive
+3.11.3 Supplementary markings
+Any additional markings enter in remarks
+3.11.4 Presentation of descriptive markings
+Indelible and of size, shape and clarity that allows easy
+reading
+Shown in an official language in accordance with
+national legislation.
+Size, shape and clarity that allows easy reading
+Grouped together in a clearly visible place either on a
+descriptive plate or sticker fixed permanently near the
+indicating device, or on a non removable part of the
+instrument itself
+Alternatively, the descriptive markings simultaneously
+displayed by an indicator device, and
+(cid:131) at least Max, Min, e, d if d ≠ e, and X( ) or Y( )
+shown permanently in one place and displayed be
+displayed as long as the instrument is switched on
+(cid:131) the other marking may be shown on manual
+command
+(cid:131) access to reprogramming of markings is
+automatically and non-erasably recorded, and
+(cid:131) made evident by an audit trail
+In the case of a plate or sticker which is not destroyed
+when removed, a means of securing shall be provided
+Plate contains type, designation of instrument,
+manufacturer, type approval sign, electrical supply
+voltage, electrical supply frequency,
+pneumatic/hydraulic pressure
+3.12 A.1.4 Verification marks
+Place where verification marks are located cannot be
+3.12.1
+removed without damaging the marks
+Allows easy application of marks
+Visible without the instrument having to be removed
+3.12.2 Mounting
+Verification mark support ensures conservation of the
+marks
+Support is of the correct construction
+[[PAGINA 94]]
+OIML R 51-2: 2006 (E) Report Page …/…
+Requirement Test
+Catchweigher checklist Passed Failed Remarks
+(R 51-1) procedure
+4.2 Functional requirements
+4.2.1 Indicator display test
+For displays other than non-segmented displays, upon
+switch-on all relevant signs of indicating device are
+active and non-active for sufficient time to be checked
+by operator
+4.2.2 Acting upon significant faults
+Either the instrument is made inoperative
+automatically38, or
+Visual or audible indication is provided automatically
+and continues until the user takes action or the fault
+disappears
+4.2.3 Warm-up time
+No indication or transmission of weighing results
+Automatic operation is inhibited
+4.2.4 Interfaces Present [ ] Not present [ ]
+Prevents functions and measuring data to be
+inadmissibly influenced by peripheral devices or other
+connected instrument or disturbance
+Prevents the displaying of data which could be
+mistaken for a weighing result
+Not possible to introduce data or programs through
+interface suitable to falsify displayed, processed, stored
+weighing results
+Not possible to introduce data or programs through
+interface suitable to unauthorized adjustment of the
+instrument
+Transmits data relating to primary indications so that
+peripheral devices can meet requirements
+Functions performed or initiated through the interface
+meet relevant requirements of Clause 3
+4.2.5 A.5.12 Voltage supply failure:
+Metrological information retained for at least 24 hours
+Switch-over to emergency voltage supply shall not
+cause significant fault
+4.2.6 A.5.13 DC voltage variations:
+For DC mains and battery powered instruments,
+whenever voltage drops below the minimum operating
+level, the instrument either:
+(cid:131) Continues to function correctly,
+(cid:131) Shows an error message, or
+(cid:131) Is automatically put out of service
+Checked by verifying the compliance with documents [ ] or by simulating faults [ ]. This check does not duplicate the disturbance
+tests 9.1-9.6.
+[[PAGINA 95]]
+OIML R 51-2: 2006 (E) Report Page …/…
+Requirement Test
+Catchweigher checklist Passed Failed Remarks
+(R 51-1) procedure
+5.2.1 A.1.1 Type approval documentation includes:
+(cid:131) Metrological characteristics of the instrument;
+(cid:131) Standard set of specifications for the instrument;
+(cid:131) Functional description of the components and
+devices;
+(cid:131) Drawings, diagrams and general software
+information (if applicable), explaining the
+construction and operation;
+(cid:131) Any document or other evidence that the design
+and construction of the instrument complies with
+the requirements of the recommendation.
+5.2.3 E

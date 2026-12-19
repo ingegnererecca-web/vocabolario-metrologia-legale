@@ -1,45 +1,95 @@
 {
- "id": "measurement-covariance-matrix",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "measurement covariance matrix"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-18T05:30:00+00:00",
-   "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
-  }
- ],
- "significato_semplice": {
-  "testo": "È una tabella quadrata di numeri che riporta, sulla diagonale, l'incertezza al quadrato di ogni grandezza stimata e, fuori diagonale, quanto le grandezze variano insieme.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "scopo": {
-  "testo": "Serve a calcolare in modo completo l'incertezza di più grandezze stimate insieme.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "importanza": {
-  "testo": "È lo strumento matematico che evita di ignorare i legami tra le grandezze.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "esempi": {
-  "voci": [
-   "Per lunghezza e larghezza di un pezzo, la tabella riporta le due incertezze e il loro legame."
+  "id": "measurement-covariance-matrix",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "measurement covariance matrix"
+  },
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.20",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "(cid:90) ∞ (cid:90) ∞ = [ξ i −E(X i )][ξ j −E(X j )]g Xi,Xj (ξ i ,ξ j )dξ i dξ j , −∞ −∞ where g (ξ i ,ξ j ) is the joint PDF for the two random variables X i and X j Xi,Xj NOTE 1 Generalized from JCGM 101:2008 definition 3.10. NOTE 2 The covariance matrix of the random variable X is V(X), a symmetric positive semi-definite matrix of dimensionN×N containingthecovariancesCov(X i ,X j ). CertainoperationsinvolvingV(X)requirepositivedefiniteness. 3.19 correlation propertyofapairofrandomvariablesX i andX j , componentsofX havingprobabilitydensityfunctiong X (ξ), given by Cov(X i ,X j ) Corr(X i ,X j )=Corr(X j ,X i )= (cid:112) V(X i )V(X j ) NOTE Corr(X i ,X j ) is a quantity of dimension one.",
+        "definizione": "3.20 measurement covariance matrix covariance matrix symmetric positive semi-definite matrix of dimension N × N associated with an estimate of a real vector quantity of dimension N ×1, containing on its diagonal the squares of the standard uncertainties associated withtherespectivecomponentsoftheestimateofthequantity,and,initsoff-diagonalpositions,thecovariances associated with pairs of components of that estimate (cid:13)c JCGM 2011— All rights reserved 5 NOTE 1 Adapted from JCGM 101:2008 definition 3.11. NOTE 2 A covariance matrix U x of dimension N ×N associated with the estimate x of a quantity X has the representation     u(x 1 ,x 1 ) ··· u(x 1 ,x N ) u2(x 1 ) ··· u(x 1 ,x N ) . . . . U x = . .  = . .  ,  . ... .   . ... .  u(x N ,x 1 ) ··· u(x N ,x N ) u(x N ,x 1 ) ··· u2(x N ) whereu(x i ,x i )=u2(x i )isthevariance(squaredstandarduncertainty)associatedwithx i andu(x i ,x j )isthecovariance associated with x i and x j . When elements X i and X j of X are uncorrelated, u(x i ,x j )=0. NOTE 3 In GUM Supplement 1 [JCGM 101:2008], the measurement covariance matrix is termed uncertainty matrix. NOTE 4 Some numerical difficulties can occasionally arise when working with covariance matrices. For instance, a covariance matrix U x associated with a vector estimate x may not be positive definite. That possibility can be a result of the way U x has been calculated. As a consequence, the Cholesky factor of U x may not exist. The Cholesky factor is used in working numerically with U x [7]; also see annex B. Moreover, the variance associated with a linear combination of the elements of x could be negative, when otherwise it would be expected to be small and positive. In such a situation procedures exist for “repairing” U x such that the repaired covariance matrix is positive definite. As a result, the Cholesky factor would exist, and variances of such linear combinations would be positive as expected. Such a procedure is given by the following variant of that in reference [27]. Form the eigendecomposition U x =QDQ(cid:62), where Q is orthonormal and D is the diagonal matrix of eigenvalues of U x . Construct a new diagonal matrix, D(cid:48) say, whichequalsD,butwithelementsthataresmallerthand min replacedbyd min . Here,d min equalstheproductoftheunit roundoff of the computer used and the largest element of D. Subsequent calculations would use a repaired covariance matrix U(cid:48) x formed from U(cid:48) x =QD(cid:48)Q(cid:62). NOTE 5 Certain operations involving U x require positive definiteness.",
+        "dopo": "3.21 correlation matrix symmetricpositivesemi-definitematrixofdimensionN×N associatedwithanestimateofarealvectorquantity of dimension N ×1, containing the correlations associated with pairs of components of the estimate NOTE 1 A correlation matrix R x of dimension N ×N associated with the estimate x of a quantity X has the representation   r(x 1 ,x 1 ) ··· r(x 1 ,x N ) . . R x = . .  ,  . ... .  r(x N ,x 1 ) ··· r(x N ,x N ) where r(x i ,x i ) = 1 and r(x i ,x j ) is the correlation associated with x i and x j . When elements X i and X j of X are uncorrelated, r(x i ,x j )=0 . NOTE 2 Correlations are also known as correlation coefficients. NOTE 3 R x is related to U x (see 3.20) by U x",
+        "posizione_caratteri": [
+          33958,
+          36519
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.20 measurement covariance matrix covariance matrix symmetric positive semi-definite matrix of dimension N × N associated with an estimate of a real vector quantity of dimension N ×1, containing on its diagonal the squares of the standard uncertainties associated withtherespectivecomponentsoftheestimateofthequantity,and,initsoff-diagonalpositions,thecovariances associated with pairs of components of that estimate (cid:13)c JCGM 2011— All rights reserved 5",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "misura covariance matrix covariance matrix simmetrica positiva matrice semidefinita di dimensione N × N associata con una stima di una reale quantità vettoriale di dimensione N ×1, contenente sulla sua diagonale i quadrati delle incertezze standard associate ad eventualicomponentispettivi di theestimateofthequantity,e,initsoff-diagonalpositions,lecovariances associate a coppie di componenti di quella stima Tutti i diritti riservati 5",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- }
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-18T05:30:00+00:00",
+      "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.20)"
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È una tabella quadrata di numeri che riporta, sulla diagonale, l'incertezza al quadrato di ogni grandezza stimata e, fuori diagonale, quanto le grandezze variano insieme.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "scopo": {
+    "testo": "Serve a calcolare in modo completo l'incertezza di più grandezze stimate insieme.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "importanza": {
+    "testo": "È lo strumento matematico che evita di ignorare i legami tra le grandezze.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "esempi": {
+    "voci": [
+      "Per lunghezza e larghezza di un pezzo, la tabella riporta le due incertezze e il loro legame."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "termine_tradotto": {
+    "testo": "matrice di covarianza di misura",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
+  }
 }

@@ -1,58 +1,183 @@
 {
- "id": "main-scale-marks",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "Main scale marks"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "Sono le tacche della scala la cui distanza rappresenta la lunghezza totale o la lunghezza più importante della misura a tratti.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "scopo": {
-  "testo": "Servono a individuare le tacche che danno la lunghezza principale della misura.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Sono il riferimento principale quando si controlla quella misura di lunghezza.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-17T20:00:08+00:00",
-   "cosa": "significato, scopo e importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda; le definizioni ufficiali arrivano dal programma"
+  "id": "main-scale-marks",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "Main scale marks"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "esempi": {
-  "voci": [
-   "In un metro rigido da un metro, le due tacche estreme, la cui distanza è proprio un metro, sono le tacche principali."
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r035-1",
+      "riferimento": "voce 2.1.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ures used by industry in the field of mechanics or in geodesy (for example: gauge blocks, geodetic wires, precision line measures). 1.5 This Recommendation does not address safety aspects, for example the use of material measures with electronic devices in hazardous areas. Guidelines for these aspects should be followed in accordance with the applicable international, regional or national regulations, which are often detailed in standards. 2 Terminology 2.1 Metrological characteristics 2.1.1 Material measure of length Material measure provided with scale marks, the distances between which are indicated in legal units of length. 2.1.2 Nominal length Length by which the measure is designated.",
+        "definizione": "2.1.3 Principal scale marks Two scale marks, the distance between which represents the nominal length of the measure.",
+        "dopo": "2.1.4 Scale Set of all the scale marks and associated numbering. 2.1.5 Scale interval Value expressed in units of length of: (cid:131) the difference between the values corresponding to two consecutive scale marks, for analog indication; or (cid:131) the difference between two consecutive indicated values, for digital indication. 2.2 Types of measures 2.2.1 End measure Length measure which has the principal scale marks formed by two end surfaces or edges of the measure. 2.2.2 Line measure Length measure which has the principal scale marks formed by two lines, holes or marks. 2.2.3 Composite measure Length measure which has one of the principal scale marks formed by an end surfac",
+        "posizione_caratteri": [
+          11194,
+          11312
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1.3 Principal scale marks Two scale marks, the distance between which represents the nominal length of the measure.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Segni principali della scala Due segni della scala la cui distanza rappresenta la lunghezza nominale della misura.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r035-1-e07.pdf",
+        "sha256_documento": "73110ddffe871a6656a18428a039df2ee451054979b60cb0b655c3bcfe2233f1"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r098",
+      "riferimento": "voce 2.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "to calibrate length-measuring instruments and linear transducers, - ordinary measures for the adjustment of length-measuring instruments and machine tools, for direct measurements of length, and for linear displacements in machine tools and instruments. 2 Terminology 2.1 Line measure of length A measure representing one or several values of length determined by the shortest distance between the centers of two scale marks. 2.2 Nominal length of a line measure The length the measure is expected to represent in the absence of any manufacturing error. 2.3 Error of a line measure The algebraic difference between the nominal value of the length of the line measure and its conventional true value.",
+        "definizione": "2.4 Main scale marks The scale marks whose distance apart represents the total length or the most important length of the line measure.",
+        "dopo": "2.5 Single-valued line measure A line measure with two scale marks representing one value of length only. ! 3 ! 2.6 Multiple-valued line measure A line measure with a set of scale marks at intervals along its length. 2.7 Scale The whole set of scale marks with their corresponding numbering. 3 General technical requirements 3.1 Nominal lengths The recommended values for the nominal lengths in mm of line measures are: 60, 100, 150, 160, 200, 250, 300, 320, 400, 500, 630, 700, 800, 840, 910, 1 000, 1 200, 1 400, 1 500, 1 600 and 2 000. 3.2 Cross sections The prefered cross sections and dimensions of line measures are given in Table 1. Table 1 Type Cross sections Dimensions, mm Nomi",
+        "posizione_caratteri": [
+          3797,
+          3933
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.4 Main scale marks The scale marks whose distance apart represents the total length or the most important length of the line measure.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Tacche principali della scala Le tacche la cui distanza rappresenta la lunghezza totale o la lunghezza più importante della misura a tratti.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r098-e91.pdf",
+        "sha256_documento": "14069b01873bc68c21123b39faf003a94f51d814d7ea58b2184e126a8092c81f"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.997,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "Principal scale marks"
-  ]
- }
+  "significato_semplice": {
+    "testo": "Sono le tacche della scala la cui distanza rappresenta la lunghezza totale o la lunghezza più importante della misura a tratti.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "scopo": {
+    "testo": "Servono a individuare le tacche che danno la lunghezza principale della misura.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "importanza": {
+    "testo": "Sono il riferimento principale quando si controlla quella misura di lunghezza.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-17T20:00:08+00:00",
+      "cosa": "significato, scopo e importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda; le definizioni ufficiali arrivano dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r035-1 (voce 2.1.3)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r098 (voce 2.4)"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "esempi": {
+    "voci": [
+      "In un metro rigido da un metro, le due tacche estreme, la cui distanza è proprio un metro, sono le tacche principali."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "Principal scale marks"
+    ]
+  },
+  "termine_tradotto": {
+    "testo": "Tacche principali della scala",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.464,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "due",
+          "nominale",
+          "segni"
+        ],
+        "solo_nella_seconda": [
+          "importante",
+          "piu",
+          "tacche",
+          "totale",
+          "tratti"
+        ],
+        "termine": "main-scale-marks",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.1.3",
+        "fonte_2": "oiml-r098",
+        "riferimento_2": "voce 2.4",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
+  }
 }

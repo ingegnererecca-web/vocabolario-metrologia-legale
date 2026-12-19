@@ -8,7 +8,160 @@
   "ambiti": [
     "Incertezza di misura"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.37",
+      "pagina": 47,
+      "estratto_fonte": {
+        "prima": "TE 3 Expanded measurement uncertainty is termed “overall uncertainty” in paragraph 5 of Recommendation INC-1 (1980) (see the GUM) and simply “uncertainty” in IEC documents. 2.36 coverage interval interval containing the set of true quantity values of a measurand with a stated probability, based on the information available NOTE 1 A coverage interval does not need to be centred on the chosen measured quantity value (see JCGM 101:2008). NOTE 2 A coverage interval should not be termed “confidence interval” to avoid confusion with the statistical concept (see GUM:1995, 6.2.2). NOTE 3 A coverage interval can be derived from an expanded measurement uncertainty (see GUM:1995, 2.3.5).",
+        "definizione": "2.37 coverage probability probability that the set of true quantity values of a measurand is contained within a specified coverage interval NOTE 1 This definition pertains to the Uncertainty Approach as presented in the GUM. NOTE 2 The coverage probability is also termed “level of confidence” in the GUM.",
+        "dopo": "2.38 coverage factor number larger than one by which a combined standard measurement uncertainty is multiplied to obtain an expanded measurement uncertainty NOTE A coverage factor is usually symbolized k (see also GUM:1995, 2.3.6). 2.39 (6.11) calibration operation that, under specified conditions, in a first step, establishes a relation between the quantity values with measurement uncertainties provided by measurement standards and corresponding indications with associated measurement uncertainties and, in a second step, uses this information to establish a relation for obtaining a measurement result from an indication NOTE 1 A calibration may be expressed by a statement, calibration functi",
+        "posizione_caratteri": [
+          71216,
+          71522
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.37 coverage probability probability that the set of true quantity values of a measurand is contained within a specified coverage interval",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "probabilità di copertura che l'insieme di valori di quantità reali di una misura sia contenuto entro un intervallo di copertura specificato",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-101",
+      "riferimento": "voce 3.13",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "matrix or variance-covariance matrix. 4 (cid:13)c JCGM 2008— All rights reserved 3.12 coverage interval interval containing the value of a quantity with a stated probability, based on the information available NOTE 1 A coverage interval is sometimes known as a credible interval or a Bayesian interval. NOTE 2 Generally there is more than one coverage interval for a stated probability. NOTE 3 A coverage interval should not be termed ‘confidence interval’ to avoid confusion with the statistical concept [GUM:1995 6.2.2]. NOTE 4 ThisdefinitiondiffersfromthatintheVIM,3rdEdition(2008),sincetheterm‘truevalue’hasnotbeenusedinthis Supplement, for reasons given in the GUM [GUM:1995 E.5].",
+        "definizione": "3.13 coverage probability probability that the value of a quantity is contained within a specified coverage interval NOTE The coverage probability is sometimes termed “level of confidence” [GUM:1995 6.2.2].",
+        "dopo": "3.14 length of a coverage interval largest value minus smallest value in a coverage interval 3.15 probabilistically symmetric coverage interval coverageintervalforaquantitysuchthattheprobabilitythatthequantityislessthanthesmallestvalueintheinterval is equal to the probability that the quantity is greater than the largest value in the interval 3.16 shortest coverage interval coverage interval for a quantity with the shortest length among all coverage intervals for that quantity having the same coverage probability 3.17 propagation of distributions method used to determine the probability distribution for an output quantity from the probability distributions assigned to the input quantities on",
+        "posizione_caratteri": [
+          39471,
+          39678
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.13 coverage probability probability that the value of a quantity is contained within a specified coverage interval",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "probabilità di copertura che il valore di una grandezza sia contenuto entro un intervallo di copertura specificato",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-101-e08.pdf",
+        "sha256_documento": "f9d994f73441dd560d745407c7dec1635cb348570c3c8e0bba3d87babda45509"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.94,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.25",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "e information available NOTE 1 Adapted from JCGM 101:2008 definition 3.12. NOTE 2 Theprobabilisticallysymmetriccoverageintervalforascalarquantityistheintervalsuchthattheprobability thatthetruequantityvalueislessthanthesmallestvalueintheintervalisequaltotheprobabilitythatthetruequantity value is greater than the largest value in the interval [adapted from JCGM 101:2008 3.15]. NOTE 3 Theshortestcoverageintervalforaquantityistheintervalofshortestlengthamongallcoverageintervalsfor that quantity having the same coverage probability [adapted from JCGM 101:2008 3.16]. 3.24 coverage region region containing the true vector quantity value with a stated probability, based on the information available",
+        "definizione": "3.25 coverage probability probability that the true quantity value is contained within a specified coverage interval or coverage region NOTE 1 Adapted from JCGM 101:2008 definition 3.13. NOTE 2 The coverage probability is sometimes termed “level of confidence” [JCGM 100:2008 6.2.2].",
+        "dopo": "3.26 smallest coverage region coverageregionforavectorquantitywithminimum(hyper-)volumeamongallcoverageregionsforthatquantity having the same coverage probability NOTE For a single scalar quantity, the smallest coverage region is the shortest coverage interval for the quantity. For abivariatequantity,itisthecoverageregionwiththesmallestareaamongallcoverageregionsforthatquantityhaving the same coverage probability. 3.27 multivariate Gaussian distribution probabilitydistributionofarandomvariableX ofdimensionN×1havingthejointprobabilitydensityfunction (cid:18) (cid:19) 1 1 g X (ξ)= exp − (ξ−µ)(cid:62)V−1(ξ−µ) (2π)N/2[det(V)]1/2 2 NOTE µ is the expectation and V is the covariance matrix of X, wh",
+        "posizione_caratteri": [
+          39695,
+          39979
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.25 coverage probability probability that the true quantity value is contained within a specified coverage interval or coverage region",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "probabilità di copertura che il vero valore di una grandezza è contenuto all'interno di un intervallo di copertura specificato o regione di copertura",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-106",
+      "riferimento": "voce 3.2.8",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ent result may be expressed in a number of ways, by giving, for example, (a) a measured quantity value withanassociatedmeasurementuncertainty;(b)acoverageintervalforthemeasurandwithanassociatedcoverageprobability; (c) a PDF; or (d) a numerical approximation to a PDF. [JCGM 200:2012 2.9] 3.2.6 measured quantity value value of a measured quantity measured value quantity value representing a measurement result NOTE A measured quantity value is also known as an estimate, or best estimate, of a quantity. [JCGM 200:2012 2.10] 3.2.7 coverage interval interval containing the set of true quantity values of a measurand with a stated probability, based on the information available [JCGM 200:2012 2.36]",
+        "definizione": "3.2.8 coverage probability probability that the set of true quantity values of a measurand is contained within a specified coverage interval [JCGM 200:2012 2.37] 4 ' JCGM 2012— All rights reserved",
+        "dopo": "3.2.9 indication quantity provided by a measuring instrument or measuring system NOTE 1 An indication is often given as the position of a pointer for an analogue output or the displayed or printed number for a digital output. NOTE 2 An indication is also known as a reading. [Adapted from JCGM 200:2012 4.1] 3.3 Terms related to conformity assessment 3.3.1 conformity assessment activitytodeterminewhetherspecifiedrequirementsrelatingtoaproduct,process,system,personorbodyarefulfilled [Adapted from ISO/IEC 17000:2004 2.1] 3.3.2 inspection conformityassessmentbyobservationandjudgementaccompanied,asappropriate,bymeasurement,testingorgauging [Adapted from ISO 3534-2:2006 4.1.2] NOTE A measurement pe",
+        "posizione_caratteri": [
+          35133,
+          35344
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.2.8 coverage probability probability that the set of true quantity values of a measurand is contained within a specified coverage interval",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "probabilità di copertura che l'insieme di valori di quantità reali di una misura sia contenuto entro un intervallo di copertura specificato",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf",
+        "sha256_documento": "556bf215950884a50eb670fb29e1c4540f8465809841767ef2f51f3163c179dd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la probabilità che l'insieme dei valori veri stia nell'intervallo di copertura.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +189,26 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.37)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-101 (voce 3.13)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.25)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-106 (voce 3.2.8)"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -51,5 +224,150 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.598,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "insieme",
+          "misura",
+          "quantita",
+          "reali",
+          "valori"
+        ],
+        "solo_nella_seconda": [
+          "grandezza",
+          "valore"
+        ],
+        "termine": "probabilita-di-copertura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.37",
+        "fonte_2": "oiml-g001-101",
+        "riferimento_2": "voce 3.13",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.37,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "entro",
+          "insieme",
+          "misura",
+          "quantita",
+          "reali",
+          "sia",
+          "valori"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "grandezza",
+          "interno",
+          "regione",
+          "valore",
+          "vero"
+        ],
+        "termine": "probabilita-di-copertura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.37",
+        "fonte_2": "oiml-g001-102",
+        "riferimento_2": "voce 3.25",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "probabilita-di-copertura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.37",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.2.8",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.617,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "entro",
+          "sia"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "interno",
+          "regione",
+          "vero"
+        ],
+        "termine": "probabilita-di-copertura",
+        "fonte_1": "oiml-g001-101",
+        "riferimento_1": "voce 3.13",
+        "fonte_2": "oiml-g001-102",
+        "riferimento_2": "voce 3.25",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.598,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "grandezza",
+          "valore"
+        ],
+        "solo_nella_seconda": [
+          "insieme",
+          "misura",
+          "quantita",
+          "reali",
+          "valori"
+        ],
+        "termine": "probabilita-di-copertura",
+        "fonte_1": "oiml-g001-101",
+        "riferimento_1": "voce 3.13",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.2.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.37,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "grandezza",
+          "interno",
+          "regione",
+          "valore",
+          "vero"
+        ],
+        "solo_nella_seconda": [
+          "entro",
+          "insieme",
+          "misura",
+          "quantita",
+          "reali",
+          "sia",
+          "valori"
+        ],
+        "termine": "probabilita-di-copertura",
+        "fonte_1": "oiml-g001-102",
+        "riferimento_1": "voce 3.25",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.2.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

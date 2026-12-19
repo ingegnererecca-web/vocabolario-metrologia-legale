@@ -1,0 +1,130 @@
+### LUNGHEZZA 62686 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML R 46-3
+R ECOMMENDATION
+Edition 2013 (E)
+Active electrical energy meters.
+Part 3: Test report format
+Compteurs actifs d'énergie électrique.
+Partie 3: Format du rapport d’essais
+)E(
+3102
+ORGANISATION INTERNATIONALE
+noitidE
+DE MÉTROLOGIE LÉGALE
+3-64
+R
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword .................................................................................................................................................................. 5
+1 Information ...................................................................................................................................................... 6
+1.1 Meter specification ............................................................................................................................... 6
+1.2 Test values ............................................................................................................................................ 6
+2 General ............................................................................................................................................................. 7
+2.1 Requirements checklist ......................................................................................................................... 7
+2.2 Timing requirements for interval and multi-tariff meters (3.4) ............................................................ 8
+2.3 Storage period for interval and multi-tariff data (3.4) .......................................................................... 8
+2.4 Meter markings (3.5) ............................................................................................................................ 8
+3 Validation procedure (protection of metrological properties) (4.3; 3.6) .......................................................... 9
+4 Tests for maximum permissible error ............................................................................................................ 11
+4.1 Initial intrinsic error for positive and negative flow (6.2.1)................................................................ 11
+4.2 Reverse energy flow (6.2.1) ............................................................................................................... 12
+4.3 Self heating (6.2.2) ............................................................................................................................. 13
+4.4 Starting current (6.2.3)........................................................................................................................ 14
+4.5 Test of no-load condition (6.2.4) ........................................................................................................ 14
+4.6 Meter constants (6.2.5) ....................................................................................................................... 15
+5 Tests for influence quantities ......................................................................................................................... 16
+5.1 Temperature dependence (6.3.2; Table 3) .......................................................................................... 16
+5.2 Load balance (6.3.3) ........................................................................................................................... 17
+5.3 Voltage variation (6.3.4) ..................................................................................................................... 18
+5.4 Frequency variations (6.3.5) ............................................................................................................... 18
+5.5 Harmonics in voltage and current (6.3.6) ........................................................................................... 19
+5.6 Tilt (6.3.7) ........................................................................................................................................... 20
+5.7 Severe voltage variations (6.3.8) ........................................................................................................ 21
+5.8 One or two phases interrupted (6.3.9)................................................................................................. 22
+5.9 Sub-harmonics in the AC current circuit (6.3.10)............................................................................... 22
+5.10 Harmonics in the AC current circuit (6.3.11) ..................................................................................... 23
+5.11 Reversed phase sequence (any two phases interchanged) (6.3.12) ..................................................... 23
+5.12 Continuous (DC) magnetic induction of external origin (6.3.13) ....................................................... 24
+5.13 Magnetic field (AC, power frequency) of external origin (6.3.14) ..................................................... 25
+5.14 Radiated, radio frequency (RF), electromagnetic fields (6.3.15.1) ..................................................... 26
+5.15 Immunity to conducted disturbances, induced by radiofrequency fields (6.3.15.2) ........................... 27
+5.16 DC in the AC current circuit (6.3.16) ................................................................................................. 27
+5.17 High-order harmonics (6.3.17) .......................................................................................................... 28
+6 Test for disturbances ...................................................................................................................................... 29
+6.1 Critical change value (6.4.1 a); 3.3.6.2).............................................................................................. 29
+6.2 Magnetic field (AC, power frequency) of external origin (6.4.2) ....................................................... 29
+6.3 Electrostatic discharge (6.4.3) ............................................................................................................ 30
+6.4 Fast transients (6.4.4).......................................................................................................................... 31
+6.5 Voltage dips and interruptions (6.4.5) ................................................................................................ 32
+6.6 Radiated, radio frequency (RF), electromagnetic fields (6.4.6) .......................................................... 33
+6.7 Surges on AC mains power lines (6.4.7) ............................................................................................ 34
+6.8 Damped oscillatory waves immunity test (6.4.8) ............................................................................... 35
+6.9 Short-time overcurrent (6.4.9) ............................................................................................................ 36
+[[PAGINA 4]]
+6.10 Impulse voltage (6.4.10) ..................................................................................................................... 37
+6.11 Earth fault (6.4.11) ............................................................................................................................. 38
+6.12 Operation of auxiliary devices (6.4.12) .............................................................................................. 39
+6.13 Vibrations (6.4.13.1) ........................................................................................................................... 40
+6.14 Shock (6.4.13.2) ................................................................................................................................. 41
+6.15 Protection against solar radiation (6.4.14) .......................................................................................... 42
+6.16 Protection against ingress of dust (6.4.15) .......................................................................................... 43
+6.17 Extreme temperatures - Dry heat (6.4.16.1) ....................................................................................... 44
+6.18 Extreme temperatures - Cold (6.4.16.2) ............................................................................................. 45
+6.19 Damp heat, steady-state (non-condensing), for humidity class H1 (6.4.16.3) .................................... 46
+6.20 Damp heat, cyclic (condensing), for humidity class H2 and H3 (6.4.16.4) ........................................ 47
+6.21 Water test (6.4.16.5) ........................................................................................................................... 48
+6.22 Durability (6.4.17) .............................................................................................................................. 49
+[[PAGINA 5]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national
+metrological services, or related organizations, of its Member States. The main categories of OIML
+publications are:
+ International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods
+and equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+ International Documents (OIML D), which are informative in nature and which are intended to
+harmonize and improve work in the field of legal metrology;
+ International Guides (OIML G), which are also informative in nature and which are intended to
+give guidelines for the application of certain requirements to legal metrology;
+ International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems; and
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to Technical
+Committees or Subcommittees which comprise representatives from OIML Member States. Certain
+international and regional institutions also participate on a consultation basis. Cooperative agreements have
+been established between the OIML and certain institutions, such as ISO and the IEC, with the objective of
+avoiding contradictory requirements. Consequently, manufacturers and users of measuring instruments, test
+laboratories, etc. may simultaneously apply OIML publications and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E) and
+translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are
+intended to provide information and advice, and are written solely from the viewpoint of their author,
+without the involvement of a Technical Committee or Subcommittee, nor that of the CIML. Thus, they do
+not necessarily represent the views of the OIML.
+This publication - reference OIML R 46-3, edition 2013 (E) – was developed by OIML TC 12 Instruments
+for measuring electrical quantities. It was approved for final publication by the International Committee of
+Legal Metrology at its 48th meeting in Ho Chi Minh City, Viet Nam, in October 2013.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 6]]
+Direct-connected Current transformer Current and voltage transformers
+When ranges of values are specified by the manufacturer, the values used for testing shall be specified below.
+1 Information
+1.1 Meter spec

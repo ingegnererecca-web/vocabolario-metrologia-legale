@@ -1,45 +1,95 @@
 {
- "id": "joint-distribution-function",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "joint distribution function"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-18T05:30:00+00:00",
-   "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
-  }
- ],
- "significato_semplice": {
-  "testo": "È la funzione che dà, per ogni insieme di valori, la probabilità che ciascuna delle grandezze incerte sia minore o uguale al valore corrispondente.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "scopo": {
-  "testo": "Serve a descrivere insieme più grandezze incerte nel calcolo dell'incertezza di misura.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "importanza": {
-  "testo": "È la base matematica per calcolare l'incertezza quando un risultato dipende da più grandezze.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "esempi": {
-  "voci": [
-   "Per temperatura e pressione misurate insieme, dice la probabilità che entrambe stiano sotto due valori scelti."
+  "id": "joint-distribution-function",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "joint distribution function"
+  },
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.13",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "for those quantities. EXAMPLE A common instance in metrology is the following pair of measurement sub-models in the context of calibration. The first sub-model has input quantities whose measured values are provided by measurement standards and corresponding indication values, and as output quantities the parameters in a calibration function. This sub-model specifies the manner in which the output quantities are obtained from the input quantities, for example by solving a least-squares problem. The second sub-model has as input quantities the parameters in the calibration function and a quantityrealizedbyafurtherindicationvalueandasoutputquantitythequantitycorrespondingtothatinputquantity.",
+        "definizione": "3.13 joint distribution function distribution function functiongiving,foreveryvalueξ =(ξ 1 ,...,ξ N )(cid:62),theprobabilitythateachelementX i oftherandomvariable X be less than or equal to ξ i NOTE The joint distribution for the random variable X is denoted by G X (ξ), where G X (ξ)=Pr(X 1 ≤ξ 1 ,...,X N ≤ξ N ).",
+        "dopo": "3.14 joint probability density function probability density function non-negative function g X (ξ) satisfying (cid:90) ξ1 (cid:90) ξN G X (ξ)= ··· g X (z)dz N ···dz 1 −∞ −∞ 3.15 marginal probability density function forarandomvariableX i , acomponentofX havingprobabilitydensityfunctiong X (ξ), theprobabilitydensity function for X i alone: (cid:90) ∞ (cid:90) ∞ g Xi (ξ i )= ··· g X (ξ)dξ N ···dξ i+1 dξ i−1 ···dξ 1 −∞ −∞ 4 (cid:13)c JCGM 2011— All rights reserved NOTE When the components X i of X are independent, g X (ξ)=g X1 (ξ 1 )g X2 (ξ 2 )···g XN (ξ N ). 3.16 expectation property of a random variable X i , a component of X having probability density function g X (ξ), given by",
+        "posizione_caratteri": [
+          31441,
+          31755
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.13 joint distribution function distribution function functiongiving,foreveryvalueξ =(ξ 1 ,...,ξ N )(cid:62),theprobabilitythateachelementX i oftherandomvariable X be less than or equal to ξ i",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "funzione di distribuzione della funzione di distribuzione della funzione di distribuzione delle articolazioni, per ogni valoreξ =(ξ 1 ,...,ξ N )(cid:62),theprobabilitythateachelementX i oftherandomvariable X essere inferiore o uguale a",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- }
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-18T05:30:00+00:00",
+      "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.13)"
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È la funzione che dà, per ogni insieme di valori, la probabilità che ciascuna delle grandezze incerte sia minore o uguale al valore corrispondente.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "scopo": {
+    "testo": "Serve a descrivere insieme più grandezze incerte nel calcolo dell'incertezza di misura.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "importanza": {
+    "testo": "È la base matematica per calcolare l'incertezza quando un risultato dipende da più grandezze.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "esempi": {
+    "voci": [
+      "Per temperatura e pressione misurate insieme, dice la probabilità che entrambe stiano sotto due valori scelti."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "termine_tradotto": {
+    "testo": "funzione di distribuzione congiunta",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
+  }
 }

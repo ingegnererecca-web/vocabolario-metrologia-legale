@@ -9,7 +9,654 @@
   "ambiti": [
     "Software degli strumenti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "es-rd-244-2016",
+      "riferimento": "Definiciones, voce \"Parámetro específico del tipo\"",
+      "pagina": 91,
+      "estratto_fonte": {
+        "prima": "itivos externos. i) Interfaz de usuario: interfaz que constituye la parte del instrumento o sistema de medida que permite transmitir información entre un usuario y el instrumento de medida o sus componentes, como, por ejemplo, un interruptor, un teclado o un ratón. j) Interfaz protectora: interfaz entre el software legalmente relevante y el no relevante. k) Parámetro específico del dispositivo: parámetro legalmente relevante con un valor que depende de cada instrumento. Los parámetros específicos de dispositivo están compuestos por los parámetros de ajuste y los parámetros de configuración (p. ej., valor máximo, valor mínimo, unidades de medida, número de serie y otros conceptos semejantes.",
+        "definizione": "l) Parámetro específico del tipo: parámetro legalmente relevante cuyo valor es igual en todos los instrumentos de ese tipo, por ejemplo: versión del software, modelo. Los parámetros específicos del tipo forman parte del software.",
+        "dopo": "m) Parámetro legalmente relevante: parámetro de un instrumento de medida o de un subconjunto sometido a control metrológico. Se pueden distinguir los siguientes parámetros legalmente relevantes: parámetros específicos del tipo y parámetros específicos del dispositivo. n) Protección del software: método que permita asegurar la integridad del software legalmente relevante del instrumento de medida, mediante precintos físicos o lógicos. ñ) Registro de sucesos: registro que permite conservar los datos relativos a las actualizaciones de software o cambio de parámetros. Sirve como precinto lógico y como medio para supervisar éstos. o) Separación del software: separación inequívoca del software ent",
+        "posizione_caratteri": [
+          343292,
+          343522
+        ]
+      },
+      "lingua": "es",
+      "testo_verbatim": "l) Parámetro específico del tipo: parámetro legalmente relevante cuyo valor es igual en todos los instrumentos de ese tipo, por ejemplo: versión del software, modelo. Los parámetros específicos del tipo forman parte del software.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Parametro specifico del tipo: parametro legalmente rilevante il cui valore è uguale in tutti gli strumenti di quel tipo, per esempio: versione del software, modello. I parametri specifici del tipo fanno parte del software.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.boe.es/buscar/pdf/2016/BOE-A-2016-5530-consolidado.pdf",
+        "sha256_documento": "ee6f8e34b20cbad674dc70e11f3531d56508dd013a6742f4bd5137d21d33fc8f"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.995,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"type-specific parameter\"",
+      "pagina": 17,
+      "estratto_fonte": {
+        "prima": "ned and tested as part of remote verification procedures. Note 2: Examples of potential test items include correctness of algorithms, software identity and software integrity. timestamp unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred transmission of measurement data electronic transportation of measurement data via communication lines or other means to a receiver type (pattern) evaluation conformity assessment procedure on one or more specimens of an identified type (pattern) of measuring instruments which results in an evaluation report or a certificate [OIML V 1:2022, 2.04]",
+        "definizione": "type-specific parameter legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control",
+        "dopo": "Note: Type-specific parameters are part of the legally relevant software. adapted from [OIML V 1:2022, 4.11] Example: Considering a measuring instrument intended for the dynamic measurement of liquids other than water, the range of kinematic viscosities of a turbine is a type-specific parameter, determined by the type evaluation of the turbine. All the manufactured turbines of the same type use the same range of viscosity. universal device device that is not constructed for a specific purpose, but that can be adapted to a legally relevant task by software user interface interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardwa",
+        "posizione_caratteri": [
+          21809,
+          21962
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "type-specific parameter legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "parametro tipo-specifico parametro legalmente rilevante con un valore che dipende dal tipo di strumento, componente e/o modulo soggetto al controllo legale",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.995,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r021",
+      "riferimento": "voce 2.2.8.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "en, or a window on a screen including the software that generates it. 2.2.7 Protective interface Interface which only allows the introduction of data into the data processing device of the taximeter, which cannot: (cid:131) display data that are not clearly defined and which could be taken as being a measurement result; (cid:131) falsify displayed, processed or stored measurement results or primary indications; (cid:131) adjust the instrument or change any adjustment factor. 2.2.8 Software 2.2.8.1 Legally relevant software Programs, data, type-specific and device-specific parameters that belong to the taximeter, and define or fulfill functions that are subject to legal control.",
+        "definizione": "2.2.8.2 Type-specific parameter Legally relevant parameter with a value that depends on the type of taximeter only. They are fixed at type approval of the taximeter. Examples of type-specific parameters include software identification and parameters used for fare calculation and rounding.",
+        "dopo": "2.2.8.3 Device-specific parameter Legally relevant parameter that depends on the individual taximeter. Such parameters comprise adjustment and configuration parameters. They are adjustable or selectable only in a service mode of the taximeter and may be classified as those that should be secured and those that may be accessed (settable parameters). 2.2.8.4 Software identification Sequence of readable characters of software, and that is inextricably linked to the software (e.g. version number, checksum). 2.2.8.5 Software protection Securing of measuring instrument software by a hardware or software implemented seal which has to be removed, damaged or broken to obtain access to change software",
+        "posizione_caratteri": [
+          16842,
+          17132
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.8.2 Type-specific parameter Legally relevant parameter with a value that depends on the type of taximeter only. They are fixed at type approval of the taximeter. Examples of type-specific parameters include software identification and parameters used for fare calculation and rounding.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Parametro specifico del tipo Parametro legalmente rilevante il cui valore dipende solo dal tipo di tassametro. Questi parametri sono fissati all'approvazione del tipo del tassametro. Esempi di parametri specifici del tipo sono l'identificazione del software e i parametri usati per il calcolo e l'arrotondamento del prezzo.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r021-e07.pdf",
+        "sha256_documento": "57ddcbaa059c8bd39c9c5ee0fda6c41b1a1e48e0c380a0da72760bde007de309"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r050-1",
+      "riferimento": "voce 2.2.11.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ment, electronic device, or sub-assembly that is legally relevant [OIML D 31, 3.1.31] [23] Note: Examples of legally relevant software are software involved in the determination of the final results of the measurement including the decimal sign and the unit, identification of the weighing range, software identification, and load receptor identification and configuration information. 2.2.11.2 legally relevant parameter parameter of a measuring instrument (electronic) device, sub-assembly, software or a module subject to legal control Note: The following types of legally relevant parameters can be distinguished: type-specific parameters and device-specific parameters. [OIML D 31, 3.1.30] [23]",
+        "definizione": "2.2.11.3 type-specific parameter legally relevant parameter with a value that depends on the type of instrument only [VIML, 4.11] [2] Note: Type-specific parameters are part of the legally relevant software. Examples of type-specific parameters are: parameters used for weight value calculation, stability analysis or price calculation and rounding, software identification.",
+        "dopo": "2.2.11.4 device-specific parameter legally relevant parameter with a value that depends on the individual instrument [VIML, 4.12] [2] Note: Device-specific parameters comprise adjustment parameters (e.g. span adjustments or other adjustments or corrections) and configuration parameters (e.g. maximum value, minimum value, units of measurement, etc.). 2.2.11.5 software identification sequence of readable characters (e.g. version number, checksum) that is inextricably linked to the software or software module under consideration. It can be checked on an instrument whilst in use [OIML D 31, 3.1.42] [23] 2.2.11.6 software separation separation of the software in measuring instrument",
+        "posizione_caratteri": [
+          24475,
+          24850
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.11.3 type-specific parameter legally relevant parameter with a value that depends on the type of instrument only [VIML, 4.11] [2]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "parametro specifico del tipo parametro legalmente rilevante il cui valore dipende solo dal tipo di strumento [VIML, 4.11] [2]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r050-1-e14.pdf",
+        "sha256_documento": "d18ee16ac2733525d5e71b7ad84ad2fb7bfbb50cc24a6300ededeea702c35914"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r051-1",
+      "riferimento": "voce T.2.7.8.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "etc.) to operate the instrument, and a display to provide the weighing results transmitted via the digital interface of a weighing module or an analog data processing device. T.2.7.7 Digital display Either incorporated in the indicator housing or in the computer terminal housing or realized as a display in a separate housing (i.e. terminal without keys), e.g. for use in combination with a weighing module. T.2.7.8 Software T.2.7.8.1 Legally relevant parameter Parameter that belongs to the measuring instrument or device, and defines or fulfils functions which are subject to legal control. The following types of legally relevant parameter can be distinguished: type-specific and devicespecific.",
+        "definizione": "T.2.7.8.2 Type-specific parameter Legally relevant parameter with a value that depends on the type of instrument only. Type-specific parameters are part of the legally relevant software. They are fixed at type approval of the instrument. Examples of type-specific parameters are: parameters used for mass calculation, stability analysis or price calculation and rounding, software identification.",
+        "dopo": "T.2.7.8.3 Device-specific parameter Legally relevant parameter with a value that depends on the individual instrument. Such parameters comprise calibration parameters (e.g. span adjustments or corrections) and configuration parameters (e.g. maximum capacity, minimum capacity, units of measurement, etc.). They are adjustable or selectable only in a special operational mode of the instrument. They may be classified as those that should be secured (unalterable) and those that may be accessed (settable parameters) by an authorized person. T.2.7.8.4 Software identification Sequence of readable characters of software, inextricably linked to the software (e.g. version number, checksum). T.2.7.8.5 D",
+        "posizione_caratteri": [
+          20314,
+          20725
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.2.7.8.2 Type-specific parameter Legally relevant parameter with a value that depends on the type of instrument only. Type-specific parameters are part of the legally relevant software. They are fixed at type approval of the instrument.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Parametro specifico del tipo Parametro legalmente rilevante il cui valore dipende solo dal tipo di strumento. I parametri specifici del tipo fanno parte del software legalmente rilevante. Sono fissati all'approvazione del tipo dello strumento.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r051-1-e06.pdf",
+        "sha256_documento": "818f0a8d3e89010578b79080f83921cce16f14dce6a88607a791fbc87f47debd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r061-1",
+      "riferimento": "voce 3.3.6.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "epresenting a weight, that is introduced into the instrument and is intended to be applied to other weighings without determining individual tares Note: “introduced” includes procedures such as keying in, recalling from a data storage device, or inserting via an interface. software 3.3.6.1 legally relevant software (VIML, 6.10 [2]) part of the applied software that is subject to legal control 3.3.6.2 legally relevant parameter parameter of a measuring instrument, (electronic) device, sub-assembly, software or module subject to legal control Note: The following types of legally relevant parameters can be distinguished: type-specific parameters and device-specific parameters (VIML, 4.10 [2]).",
+        "definizione": "3.3.6.3 type-specific parameter (VIML 4.11 [2]) legally relevant parameter with a value that depends on the type of instrument only Note: Type-specific parameters are part of the legally relevant software. Examples of type-specific parameters are parameters used for weight value calculation, stability analysis or price calculation and rounding, software identification.",
+        "dopo": "3.3.6.4 device-specific parameter (VIML, 4.12 [2]) legally relevant parameter with a value that depends on the individual instrument 3.3.6.5 software identification (VIML, 6.01 [2]) sequence of readable characters (e.g. version number, checksum) that is inextricably linked to the software or software module under consideration Note: The software identification can be checked on an instrument whilst in use. 3.3.6.6 software separation (VIML, 6.02 [2]) separation of the software in measuring instruments which can be divided into a legally relevant part and a legally non-relevant part data storage device storage device used for keeping weighing data ready after completion of the measurement for",
+        "posizione_caratteri": [
+          20734,
+          21106
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.6.3 type-specific parameter (VIML 4.11 [2]) legally relevant parameter with a value that depends on the type of instrument only",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "parametro specifico del tipo (VIML 4.11 [2]) parametro legalmente rilevante il cui valore dipende solo dal tipo di strumento",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r061-1-e17.pdf",
+        "sha256_documento": "b4d545c96d1d8fdfa39fb04c345811785059c1943c78d0274907568515c830d8"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r076-1",
+      "riferimento": "voce T.2.8.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ly relevant software Programs, data, type-specific and device-specific parameters that belong to the measuring instrument or module, and define or fulfill functions which are subject to legal control. Examples: Final results of the measurement, i.e. gross, net and tare / preset tare value (including the decimal sign and the unit), identification of the weighing range and the load receptor (if several load receptors have been used), software identification. T.2.8.2 Legally relevant parameter Parameter of a measuring instrument or a module subject to legal control. The following types of legally relevant parameters can be distinguished: type-specific parameters and device-specific parameters.",
+        "definizione": "T.2.8.3 Type-specific parameter Legally relevant parameter with a value that depends on the type of instrument only. Type-specific parameters are part of the legally relevant software. They are fixed at type approval of the instrument. Examples: Parameters used for mass calculation, stability analysis or price calculation and rounding, software identification.",
+        "dopo": "T.2.8.4 Device-specific parameter Legally relevant parameter with a value that depends on the individual instrument. Device-specific parameters comprise calibration parameters (e.g. span adjustment or other adjustments or corrections) and configuration parameters (e.g. maximum capacity, minimum capacity, units of measurement, etc.). They are adjustable or selectable only in a special operational mode of the instrument. Device-specific parameters may be classified as those that should be secured (unalterable) and those that may be accessed (settable parameters) by an authorized person. T.2.8.5 Long-term storage of measurement data Storage used for keeping measurement data ready",
+        "posizione_caratteri": [
+          39864,
+          40227
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.2.8.3 Type-specific parameter Legally relevant parameter with a value that depends on the type of instrument only. Type-specific parameters are part of the legally relevant software. They are fixed at type approval of the instrument.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Parametro specifico del tipo Parametro legalmente rilevante il cui valore dipende solo dal tipo di strumento. I parametri specifici del tipo fanno parte del software legalmente rilevante. Sono fissati all'approvazione del tipo dello strumento.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r076-1-e06.pdf",
+        "sha256_documento": "06d9674f4f557ea053482960472db560aaedcc7665e6dabb4b4012333f3e068b"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r106-1",
+      "riferimento": "voce 0.2.8.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": " adjust the instrument or change any adjustment factor. 0.2.8 software 0.2.8.1 legally relevant software program, data, type-specific and device-specific parameters that belong to the measuring instrument or device, and define or fulfill functions that are subject to legal control examples of legally relevant software are: final results of the measurement including the decimal sign and the unit, identification of the weighing range and the load receptor(s) 0.2.8.2 legally relevant parameter parameter of a measuring instrument or a module subject to legal control the following types of legally relevant parameters can be distinguished: type-specific parameters and device-specific parameters",
+        "definizione": "0.2.8.3 type-specific parameter legally relevant parameter with a value that depends on the type of instrument only a legally relevant parameter is fixed at type evaluation of the instrument examples of type-specific parameters are: parameters used for mass calculation, stability analysis or price calculation and rounding, software identification",
+        "dopo": "0.2.8.4 device-specific parameter legally relevant parameter with a value that depends on the individual instrument such parameters comprise calibration parameters (e.g. span adjustments or corrections) and configuration parameters (e.g. maximum capacity, minimum capacity, units of measurement, etc) they are adjustable or selectable only in a special operational mode of the instrument and may be classified as those that should be secured (unalterable) and those that may be accessed (settable parameters) by an authorized person 0.2.8.5 software identification sequence of readable characters of software, and that is inextricably linked to the software (e.g. version number, checksum) [[PAGINA 1",
+        "posizione_caratteri": [
+          20813,
+          21162
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "0.2.8.3 type-specific parameter legally relevant parameter with a value that depends on the type of instrument only a legally relevant parameter is fixed at type evaluation of the instrument examples of type-specific parameters are: parameters used for mass calculation, stability analysis or price calculation and rounding, software identification",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "parametro specifico del tipo parametro legalmente rilevante il cui valore dipende solo dal tipo di strumento; un parametro legalmente rilevante è fissato alla valutazione del tipo dello strumento; esempi di parametri specifici del tipo sono: parametri usati per il calcolo della massa, l'analisi della stabilità o il calcolo e l'arrotondamento del prezzo, l'identificazione del software",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r106-1-e11.pdf",
+        "sha256_documento": "8e65cc537ef7f51c25f4bcd5660d5ef7e8cad4f56f01299c9233cc4c4717ee0d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r107-1",
+      "riferimento": "voce T.2.7.7.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "T.2.7.7 Software T.2.7.7.1 Legally relevant software Programs, data, type specific and device specific parameters that belong to the measuring instrument or module, and that define or fulfill functions which are subject to legal control. Note: Examples of legally relevant software are: final results of the weighing including the decimal sign and the unit, identification of the weighing range and the load receptor (if several load receptors have been used). T.2.7.7.2 Legally relevant parameter Parameter of a measuring instrument or a module subject to legal control. The following types of legally relevant parameters can be distinguished: type-specific parameter and device-specific parameter.",
+        "definizione": "T.2.7.7.3 Type-specific parameter Legally relevant parameter with a value that depends on the type of instrument only. Type-specific parameters are part of the legally relevant software. They are fixed at type approval of the instrument. Examples: Parameters used for weight value calculation, stability analysis or price calculation and rounding, software identification.",
+        "dopo": "T.2.7.7.4 Device-specific parameter Legally relevant parameter with a value that depends on the individual instrument. Device specific parameters comprise calibration parameters (e.g. span adjustments or other adjustments or corrections) and configuration parameters (e.g. maximum capacity, minimum capacity, units of measurement, etc.). They are adjustable or selectable only in a special operational mode of the instrument. Device specific parameters may be classified as those that should be secured (unalterable) and those that may be accessed (settable) by an authorized person. T.2.7.7.5 Software identification Sequence of readable characters of software that is inextricably linked to the sof",
+        "posizione_caratteri": [
+          22785,
+          23158
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.2.7.7.3 Type-specific parameter Legally relevant parameter with a value that depends on the type of instrument only. Type-specific parameters are part of the legally relevant software. They are fixed at type approval of the instrument.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Parametro specifico del tipo Parametro legalmente rilevante il cui valore dipende solo dal tipo di strumento. I parametri specifici del tipo fanno parte del software legalmente rilevante. Sono fissati all'approvazione del tipo dello strumento.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r107-1-e07.pdf",
+        "sha256_documento": "cb55442a215d06bb37deef009ea78a837b5c08c0567ea555058905d7d154f92d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r134-1",
+      "riferimento": "voce T.2.6.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "nstrument or device, and that define or fulfill functions which are subject to legal control. Examples of legally relevant software are: (cid:131) final results of the measurement including the decimal sign and the unit; (cid:131) identification of the weighing range and the load receptor (if several load receptors have been used). The following types of legally relevant software can be distinguished: (cid:131) type-specific; and (cid:131) device-specific. T.2.6.2 Legally relevant parameter Parameter of a measuring instrument or a module subject to legal control. The following types of legally relevant parameters can be distinguished: type-specific parameters and device-specific parameters.",
+        "definizione": "T.2.6.3 Type-specific parameter Legally relevant parameter with a value that depends on the type of instrument only. They are fixed at type approval of the instrument. Examples of type-specific parameters are: (cid:131) parameters used for weight value calculation; (cid:131) stability analysis or price calculation and rounding; (cid:131) software identification.",
+        "dopo": "T.2.6.4 Device-specific parameter Legally relevant parameter with a value that depends on the individual instrument. Such parameters comprise calibration parameters (e.g. span adjustments or corrections) and configuration parameters (e.g. maximum capacity, minimum capacity, units of measurement, etc.). They are adjustable or selectable only in a special operational mode of the instrument. They may be classified as those that should be secured (unalterable) and those that may be accessed (settable parameters) by an authorized person. T.2.6.5 Software identification Sequence of readable characters of software that is inextricably linked to the software (e.g. version number, checksum). T.2.6.6",
+        "posizione_caratteri": [
+          19884,
+          20262
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.2.6.3 Type-specific parameter Legally relevant parameter with a value that depends on the type of instrument only. They are fixed at type approval of the instrument.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Parametro specifico del tipo Parametro legalmente rilevante con un valore che dipende solo dal tipo di strumento. È fissato all'approvazione del tipo dello strumento.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r134-1-e06.pdf",
+        "sha256_documento": "0a5a4457f19edf4a85cc722239f0615c50e788e923604b3628f48b65089958a3"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r150-1",
+      "riferimento": "voce 2.2.9.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "a measuring instrument, electronic device, or sub-assembly that is legally relevant [OIML D 31, 3.1.31] [4] Note: Examples of legally relevant software are software involved in determining the final results of the measurement including the decimal sign and the unit, identifying the weighing range, software identification, and force receptor identification and configuration information. 2.2.9.2 legally relevant parameter parameter of a measuring instrument (electronic) device, sub-assembly, software or a module subject to legal control Note: The following types of legally relevant parameters can be distinguished: type-specific parameters and device-specific parameters. [VIML:2013, 4.10] [2]",
+        "definizione": "2.2.9.3 type-specific parameter legally relevant parameter with a value that depends on the type of instrument only Note: Type-specific parameters are part of the legally relevant software. [VIML:2013, 4.11] [2] Examples of type-specific parameters are: parameters used for weight (load) value calculation, stability analysis or price calculation and rounding, software identification",
+        "dopo": "2.2.9.4 device-specific parameter legally relevant parameter with a value that depends on the individual instrument Note: Device-specific parameters comprise adjustment parameters (e.g. span adjustments or other adjustments or corrections) and configuration parameters (e.g. maximum value, minimum value, units of measurement, etc.). [VIML:2013, 4.12] [2] 2.2.9.5 software identification sequence of readable characters (e.g. version number, checksum) that is inextricably linked to the software or software module under consideration. It can be checked on an instrument whilst in use [VIML:2013, 6.01] [2] 2.2.9.6 software separation separation of the software in measuring instruments which can be",
+        "posizione_caratteri": [
+          20558,
+          20943
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.9.3 type-specific parameter legally relevant parameter with a value that depends on the type of instrument only",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "parametro specifico del tipo parametro legalmente rilevante con un valore che dipende solo dal tipo di strumento",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r150-1-e20.pdf",
+        "sha256_documento": "05267ce8fdff0773d2d3ce09fdfe56d2df6904a1452aa715ed992282286d6824"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 4.11",
+      "pagina": 29,
+      "estratto_fonte": {
+        "prima": "ed requirements, in particular legal metrological requirements 4.08 legally relevant attribute of a part of a measuring instrument, a device or software subject to legal control 4.09 specimen of an approved type measuring instrument of an approved type, which on its own or together with suitable documentation, serves as a reference e.g. for checking conformity of instruments with the approved type 4.10 legally relevant parameter parameter of a measuring instrument, (electronic) device, sub-assembly, software or a module subject to legal control Note The following types of legally relevant parameters can be distinguished: type-specific parameters and device-specific parameters.",
+        "definizione": "4.11 type-specific parameter legally relevant parameter with a value that depends on the type of instrument only Note Type-specific parameters are part of the legally relevant software.",
+        "dopo": "4.12 device-specific parameter legally relevant parameter with a value that depends on the individual instrument Note Device-specific parameters comprise adjustment parameters (e.g. span adjustment or other adjustments or corrections) and configuration parameters (e.g. maximum value, minimum value, units of measurement, etc.). 4.13 approved type definitive model or family of measuring instruments permitted for legal use, the decision being confirmed by the issuing of a type approval certificate 4.14 measuring instrument acceptable for verification measuring instrument of an approved type, or one that meets statutory requirements and may be exempt from type approval 4.15 verific",
+        "posizione_caratteri": [
+          32207,
+          32393
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "4.11 type-specific parameter legally relevant parameter with a value that depends on the type of instrument only",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "parametro specifico del tipo parametro legalmente rilevante con un valore che dipende solo dal tipo di strumento",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-1",
+      "riferimento": "Terminology, voce \"type-specific parameter\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "ter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules. [[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset. [[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+        "definizione": "[[VOCE]] type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software.",
+        "dopo": "[[VOCE]] user interface Interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules. Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, software window on a WELMEC Guide 7.1 Risk-Based Approach to Software Examination Version 2026 D31:2023 software module Software entity such as a program, subroutine, D31:2023 software identification D31:2023 software interface Adapted from sub-assembly MID threat D31:2023 time stamp D31:2023 type-specific parameter D31:2023 user interface Sequence of readable characters (e.g., name,",
+        "posizione_caratteri": [
+          30676,
+          30913
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "parametro legalmente rilevante con un valore che dipende dal tipo di strumento, componente e/o modulo soggetto al controllo legale. Nota: i parametri specifici di tipo fanno parte del software legalmente rilevante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.1/WELMEC_Guide_7.1_2026__English_.pdf",
+        "sha256_documento": "bd6da985e8baa648e66b7451f57737890647652fc6a2c6a4984bda350f5fb86c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.807,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-2",
+      "riferimento": "Terminology, voce \"type-specific parameter\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "ter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules. [[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset. [[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+        "definizione": "[[VOCE]] type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software.",
+        "dopo": "[[VOCE]] user interface Interface that enables information to be inter-changed between the user/operator and the measuring instrument or its (hardware) components or (software) modules. Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, software window on a screen including the software to generate it. WELMEC Guide 7.2 Software Guide D31:2023 software module Adapted from sub-assembly MID threat D31:2023 time stamp D31:2023 type-specific parameter D31:2023 user interface Version 2026 Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may",
+        "posizione_caratteri": [
+          28928,
+          29165
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "parametro legalmente rilevante con un valore che dipende dal tipo di strumento, componente e/o modulo soggetto al controllo legale. Nota: i parametri specifici di tipo fanno parte del software legalmente rilevante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.2/2026/WELMEC_Guide_7.2_2026__English_.pdf",
+        "sha256_documento": "4c5ce40258b21b8065685cfa499df05bba13a9e963dd181ebf3c817d83bc0d25"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.807,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-3",
+      "riferimento": "Terminology, voce \"type-specific parameter\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "ter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules. [[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset. [[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+        "definizione": "[[VOCE]] type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software.",
+        "dopo": "[[VOCE]] user interface Interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules. Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, software window on a screen including the software to generate it. WELMEC Guide 7.3 Acceptable Solutions Version 2026 D31:2023 software module Adapted sub-assembly from MID threat D31:2023 time stamp D31:2023 type-specific parameter D31:2023 user interface Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that",
+        "posizione_caratteri": [
+          28858,
+          29095
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "parametro legalmente rilevante con un valore che dipende dal tipo di strumento, componente e/o modulo soggetto al controllo legale. Nota: i parametri specifici di tipo fanno parte del software legalmente rilevante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.3/2026/WELMEC_Guide_7.3_2026__English_.pdf",
+        "sha256_documento": "fcfd2a548ff563bea8e50b39f565ca26c9712d98bff5a1d7aa693f8800d613ad"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.807,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-4",
+      "riferimento": "Terminology, voce \"type-specific parameter\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "er or data set, and other objects including their data domains that may be in re-lationship with other entities. Note: The software of measuring instruments consists of one or more software modules. [[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset. [[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+        "definizione": "[[VOCE]] type-specific parameter Legally relevant parameter with a value that de-pends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software.",
+        "dopo": "[[VOCE]] user interface Interface that enables information to be inter-changed between the user/operator and the measuring instrument or its (hardware) components or (software) modules. Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, software window on a screen including the software to generate it. WELMEC Guide 7.4 Examples of Software Examination Version 2026 D31:2023 type-specific pa- Legally relevant parameter with a value that de- D31:2023 software module Adapted from sub-assembly MID threat D31:2023 time stamp rameter D31:2023 user interface Software entity such as a program, subroutine, library, parameter",
+        "posizione_caratteri": [
+          26910,
+          27148
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "type-specific parameter Legally relevant parameter with a value that de-pends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "parametro legalmente rilevante con un valore che dipende dal tipo di strumento, componente e/o modulo soggetto al controllo legale. Nota: i parametri specifici di tipo fanno parte del software legalmente rilevante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.4/2026/WELMEC_Guide_7.4_2026__English_.pdf",
+        "sha256_documento": "d97760f259509635658a6b98a13a090579a0cf1e6088bb5b439054e7fccd8026"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-6",
+      "riferimento": "Terminology, voce \"type-specific parameter\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "ter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules. [[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset. [[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred.",
+        "definizione": "[[VOCE]] type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software.",
+        "dopo": "[[VOCE]] user interface Interface that enables information to be inter-changed between the user/operator and the measuring instrument or its (hardware) components or (software) modules. Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, software window on a screen including the software to generate it. WELMEC Guide 7.6 Software Examination by Means of Risk Assessment Version 2026 D31:2023 software inter-face D31:2023 software module Adapted from sub-assembly MID threat D31:2023 time stamp D31:2023 type-specific parameter D31:2023 user interface Program code and dedicated data domain; re-ceiving, filtering, or transm",
+        "posizione_caratteri": [
+          28626,
+          28863
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are part of the legally relevant software.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "parametro legalmente rilevante con un valore che dipende dal tipo di strumento, componente e/o modulo soggetto al controllo legale. Nota: i parametri specifici di tipo fanno parte del software legalmente rilevante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.6/2026/WELMEC_Guide_7.6_2026__English_.pdf",
+        "sha256_documento": "511a1ccea79af3c8726cac60ff1bc9cf99d72295ee8f42385b262bcbe8006781"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.807,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È un parametro legalmente rilevante il cui valore dipende solo dal tipo di strumento, uguale per tutti gli esemplari.",
     "etichetta": "spiegazione della redazione",
@@ -41,6 +688,78 @@
     {
       "quando": "2026-12-18T01:55:06+00:00",
       "cosa": "controllo di qualità: agganciata la definizione nazionale «Parámetro específico del tipo» (es) a questa scheda, stesso concetto"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da es-rd-244-2016 (Definiciones, voce \"Parámetro específico del tipo\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"type-specific parameter\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r021 (voce 2.2.8.2)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r050-1 (voce 2.2.11.3)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r051-1 (voce T.2.7.8.2)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r061-1 (voce 3.3.6.3)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r076-1 (voce T.2.8.3)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r106-1 (voce 0.2.8.3)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r107-1 (voce T.2.7.7.3)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r134-1 (voce T.2.6.3)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da oiml-r150-1 (voce 2.2.9.3)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 4.11)"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-1 (Terminology, voce \"type-specific parameter\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-2 (Terminology, voce \"type-specific parameter\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-3 (Terminology, voce \"type-specific parameter\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-4 (Terminology, voce \"type-specific parameter\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-6 (Terminology, voce \"type-specific parameter\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -60,6 +779,3671 @@
   "alias_altre_lingue": {
     "es": [
       "Parámetro específico del tipo"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.309,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "esempio",
+          "fanno",
+          "modello",
+          "parametri",
+          "parte",
+          "quel",
+          "software",
+          "specifici",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "dipende",
+          "legale",
+          "modulo",
+          "soggetto",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "oiml-d31",
+        "riferimento_2": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.38,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "esempio",
+          "fanno",
+          "modello",
+          "parte",
+          "quel",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "arrotondamento",
+          "calcolo",
+          "dipende",
+          "esempi",
+          "fissati",
+          "identificazione",
+          "prezzo",
+          "questi",
+          "solo",
+          "tassametro",
+          "usati"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "oiml-r021",
+        "riferimento_2": "voce 2.2.8.2",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.372,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "esempio",
+          "fanno",
+          "modello",
+          "parametri",
+          "parte",
+          "quel",
+          "software",
+          "specifici",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "dipende",
+          "solo",
+          "strumento",
+          "viml"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "oiml-r050-1",
+        "riferimento_2": "voce 2.2.11.3",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.534,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "esempio",
+          "modello",
+          "quel",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "dipende",
+          "fissati",
+          "solo",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "oiml-r051-1",
+        "riferimento_2": "voce T.2.7.8.2",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.372,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "esempio",
+          "fanno",
+          "modello",
+          "parametri",
+          "parte",
+          "quel",
+          "software",
+          "specifici",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "dipende",
+          "solo",
+          "strumento",
+          "viml"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "oiml-r061-1",
+        "riferimento_2": "voce 3.3.6.3",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.534,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "esempio",
+          "modello",
+          "quel",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "dipende",
+          "fissati",
+          "solo",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "oiml-r076-1",
+        "riferimento_2": "voce T.2.8.3",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.359,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "esempio",
+          "fanno",
+          "modello",
+          "parte",
+          "quel",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "dipende",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "prezzo",
+          "solo",
+          "stabilita",
+          "strumento",
+          "usati",
+          "valutazione"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "oiml-r106-1",
+        "riferimento_2": "voce 0.2.8.3",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.534,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "esempio",
+          "modello",
+          "quel",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "dipende",
+          "fissati",
+          "solo",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.2.7.7.3",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.362,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "esempio",
+          "fanno",
+          "modello",
+          "parametri",
+          "parte",
+          "quel",
+          "software",
+          "specifici",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "dipende",
+          "fissato",
+          "solo",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.2.6.3",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.385,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "esempio",
+          "fanno",
+          "modello",
+          "parametri",
+          "parte",
+          "quel",
+          "software",
+          "specifici",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "dipende",
+          "solo",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.9.3",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.385,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "esempio",
+          "fanno",
+          "modello",
+          "parametri",
+          "parte",
+          "quel",
+          "software",
+          "specifici",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "dipende",
+          "solo",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.11",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.448,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "esempio",
+          "modello",
+          "quel",
+          "specifico",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "dipende",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "estero",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.448,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "esempio",
+          "modello",
+          "quel",
+          "specifico",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "dipende",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "estero",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.448,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "esempio",
+          "modello",
+          "quel",
+          "specifico",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "dipende",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "estero",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.448,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "esempio",
+          "modello",
+          "quel",
+          "specifico",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "dipende",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "estero",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.448,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "esempio",
+          "modello",
+          "quel",
+          "specifico",
+          "strumenti",
+          "tutti",
+          "uguale",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "dipende",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Parámetro específico del tipo\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "estero",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.307,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "soggetto",
+          "strumento"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissati",
+          "identificazione",
+          "parametri",
+          "prezzo",
+          "questi",
+          "software",
+          "solo",
+          "specifici",
+          "tassametro",
+          "usati"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "oiml-r021",
+        "riferimento_2": "voce 2.2.8.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.6,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "soggetto"
+        ],
+        "solo_nella_seconda": [
+          "solo",
+          "viml"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "oiml-r050-1",
+        "riferimento_2": "voce 2.2.11.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.413,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "soggetto"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "solo",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "oiml-r051-1",
+        "riferimento_2": "voce T.2.7.8.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.6,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "soggetto"
+        ],
+        "solo_nella_seconda": [
+          "solo",
+          "viml"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "oiml-r061-1",
+        "riferimento_2": "voce 3.3.6.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.413,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "soggetto"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "solo",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "oiml-r076-1",
+        "riferimento_2": "voce T.2.8.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.33,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "soggetto"
+        ],
+        "solo_nella_seconda": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "parametri",
+          "prezzo",
+          "software",
+          "solo",
+          "specifici",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "oiml-r106-1",
+        "riferimento_2": "voce 0.2.8.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.413,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "soggetto"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "solo",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.2.7.7.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.526,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "soggetto"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "fissato",
+          "solo"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.2.6.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.632,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "soggetto"
+        ],
+        "solo_nella_seconda": [
+          "solo"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.9.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.632,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "soggetto"
+        ],
+        "solo_nella_seconda": [
+          "solo"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.649,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "fanno",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.649,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "fanno",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.649,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "fanno",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.649,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "fanno",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.649,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "fanno",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.411,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissati",
+          "identificazione",
+          "parametri",
+          "prezzo",
+          "questi",
+          "software",
+          "specifici",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "strumento",
+          "viml"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "oiml-r050-1",
+        "riferimento_2": "voce 2.2.11.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.563,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "identificazione",
+          "prezzo",
+          "questi",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "fanno",
+          "parte",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "oiml-r051-1",
+        "riferimento_2": "voce T.2.7.8.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.411,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissati",
+          "identificazione",
+          "parametri",
+          "prezzo",
+          "questi",
+          "software",
+          "specifici",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "strumento",
+          "viml"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "oiml-r061-1",
+        "riferimento_2": "voce 3.3.6.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.563,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "identificazione",
+          "prezzo",
+          "questi",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "fanno",
+          "parte",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "oiml-r076-1",
+        "riferimento_2": "voce T.2.8.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.626,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "questi",
+          "tassametro"
+        ],
+        "solo_nella_seconda": [
+          "analisi",
+          "fissato",
+          "massa",
+          "stabilita",
+          "strumento",
+          "valutazione"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "oiml-r106-1",
+        "riferimento_2": "voce 0.2.8.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.563,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "identificazione",
+          "prezzo",
+          "questi",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "fanno",
+          "parte",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.2.7.7.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.497,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissati",
+          "identificazione",
+          "parametri",
+          "prezzo",
+          "questi",
+          "software",
+          "specifici",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "fissato",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.2.6.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.424,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissati",
+          "identificazione",
+          "parametri",
+          "prezzo",
+          "questi",
+          "software",
+          "specifici",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.9.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.424,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissati",
+          "identificazione",
+          "parametri",
+          "prezzo",
+          "questi",
+          "software",
+          "specifici",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.345,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissati",
+          "identificazione",
+          "prezzo",
+          "questi",
+          "solo",
+          "specifico",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parte",
+          "soggetto",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.345,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissati",
+          "identificazione",
+          "prezzo",
+          "questi",
+          "solo",
+          "specifico",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parte",
+          "soggetto",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.345,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissati",
+          "identificazione",
+          "prezzo",
+          "questi",
+          "solo",
+          "specifico",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parte",
+          "soggetto",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.345,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissati",
+          "identificazione",
+          "prezzo",
+          "questi",
+          "solo",
+          "specifico",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parte",
+          "soggetto",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.345,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissati",
+          "identificazione",
+          "prezzo",
+          "questi",
+          "solo",
+          "specifico",
+          "tassametro",
+          "usati"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parte",
+          "soggetto",
+          "strumento"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.2",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.556,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "oiml-r051-1",
+        "riferimento_2": "voce T.2.7.8.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.958,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "oiml-r061-1",
+        "riferimento_2": "voce 3.3.6.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.556,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "oiml-r076-1",
+        "riferimento_2": "voce T.2.8.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.432,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "parametri",
+          "prezzo",
+          "software",
+          "specifici",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "oiml-r106-1",
+        "riferimento_2": "voce 0.2.8.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.556,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.2.7.7.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.739,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "fissato"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.2.6.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.928,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.9.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.928,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.379,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico",
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.379,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico",
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.379,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico",
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.379,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico",
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.379,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico",
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.11.3",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.556,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "solo_nella_seconda": [
+          "viml"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.2.7.8.2",
+        "fonte_2": "oiml-r061-1",
+        "riferimento_2": "voce 3.3.6.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.2.7.8.2",
+        "fonte_2": "oiml-r076-1",
+        "riferimento_2": "voce T.2.8.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.477,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parte"
+        ],
+        "solo_nella_seconda": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "prezzo",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.2.7.8.2",
+        "fonte_2": "oiml-r106-1",
+        "riferimento_2": "voce 0.2.8.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.2.7.8.2",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.2.7.7.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.681,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "solo_nella_seconda": [
+          "fissato"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.2.7.8.2",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.2.6.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.579,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.2.7.8.2",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.9.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.579,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.2.7.8.2",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.2.7.8.2",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.2.7.8.2",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.2.7.8.2",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.2.7.8.2",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.2.7.8.2",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.556,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "voce 3.3.6.3",
+        "fonte_2": "oiml-r076-1",
+        "riferimento_2": "voce T.2.8.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.432,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "parametri",
+          "prezzo",
+          "software",
+          "specifici",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "voce 3.3.6.3",
+        "fonte_2": "oiml-r106-1",
+        "riferimento_2": "voce 0.2.8.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.556,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "voce 3.3.6.3",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.2.7.7.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.739,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "fissato"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "voce 3.3.6.3",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.2.6.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.928,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "voce 3.3.6.3",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.9.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.928,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "voce 3.3.6.3",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.379,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico",
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "voce 3.3.6.3",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.379,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico",
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "voce 3.3.6.3",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.379,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico",
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "voce 3.3.6.3",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.379,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico",
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "voce 3.3.6.3",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.379,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico",
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r061-1",
+        "riferimento_1": "voce 3.3.6.3",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.477,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parte"
+        ],
+        "solo_nella_seconda": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "prezzo",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.2.8.3",
+        "fonte_2": "oiml-r106-1",
+        "riferimento_2": "voce 0.2.8.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.2.8.3",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.2.7.7.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.681,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "solo_nella_seconda": [
+          "fissato"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.2.8.3",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.2.6.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.579,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.2.8.3",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.9.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.579,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.2.8.3",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.2.8.3",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.2.8.3",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.2.8.3",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.2.8.3",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.2.8.3",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.477,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "prezzo",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parte"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.2.8.3",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.2.7.7.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.486,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "identificazione",
+          "massa",
+          "parametri",
+          "prezzo",
+          "software",
+          "specifici",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "solo_nella_seconda": [
+          "all",
+          "approvazione"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.2.8.3",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.2.6.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.446,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "parametri",
+          "prezzo",
+          "software",
+          "specifici",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.2.8.3",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.9.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.446,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "parametri",
+          "prezzo",
+          "software",
+          "specifici",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.2.8.3",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.365,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "prezzo",
+          "solo",
+          "specifico",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parte",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.2.8.3",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.365,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "prezzo",
+          "solo",
+          "specifico",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parte",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.2.8.3",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.365,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "prezzo",
+          "solo",
+          "specifico",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parte",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.2.8.3",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.365,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "prezzo",
+          "solo",
+          "specifico",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parte",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.2.8.3",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.365,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "analisi",
+          "arrotondamento",
+          "calcolo",
+          "esempi",
+          "fissato",
+          "identificazione",
+          "massa",
+          "prezzo",
+          "solo",
+          "specifico",
+          "stabilita",
+          "usati",
+          "valutazione"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parte",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.2.8.3",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.681,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "solo_nella_seconda": [
+          "fissato"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r107-1",
+        "riferimento_1": "voce T.2.7.7.3",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.2.6.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.579,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r107-1",
+        "riferimento_1": "voce T.2.7.7.3",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.9.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.579,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fanno",
+          "fissati",
+          "parametri",
+          "parte",
+          "software",
+          "specifici"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r107-1",
+        "riferimento_1": "voce T.2.7.7.3",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r107-1",
+        "riferimento_1": "voce T.2.7.7.3",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r107-1",
+        "riferimento_1": "voce T.2.7.7.3",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r107-1",
+        "riferimento_1": "voce T.2.7.7.3",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r107-1",
+        "riferimento_1": "voce T.2.7.7.3",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.594,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissati",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "legale",
+          "modulo",
+          "nota",
+          "soggetto"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r107-1",
+        "riferimento_1": "voce T.2.7.7.3",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.782,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissato"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r134-1",
+        "riferimento_1": "voce T.2.6.3",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.9.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.782,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissato"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r134-1",
+        "riferimento_1": "voce T.2.6.3",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.368,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissato",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r134-1",
+        "riferimento_1": "voce T.2.6.3",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.368,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissato",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r134-1",
+        "riferimento_1": "voce T.2.6.3",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.368,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissato",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r134-1",
+        "riferimento_1": "voce T.2.6.3",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.368,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissato",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r134-1",
+        "riferimento_1": "voce T.2.6.3",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.368,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "approvazione",
+          "fissato",
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r134-1",
+        "riferimento_1": "voce T.2.6.3",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r150-1",
+        "riferimento_1": "voce 2.2.9.3",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.11",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.394,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r150-1",
+        "riferimento_1": "voce 2.2.9.3",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.394,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r150-1",
+        "riferimento_1": "voce 2.2.9.3",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.394,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r150-1",
+        "riferimento_1": "voce 2.2.9.3",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.394,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r150-1",
+        "riferimento_1": "voce 2.2.9.3",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.394,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-r150-1",
+        "riferimento_1": "voce 2.2.9.3",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.394,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 4.11",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.394,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 4.11",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.394,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 4.11",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.394,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 4.11",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.394,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "solo",
+          "specifico"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "controllo",
+          "fanno",
+          "legale",
+          "modulo",
+          "nota",
+          "parametri",
+          "parte",
+          "software",
+          "soggetto",
+          "specifici"
+        ],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 4.11",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "parametro-specifico-del-tipo",
+        "fonte_1": "welmec-guida-7-4",
+        "riferimento_1": "Terminology, voce \"type-specific parameter\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"type-specific parameter\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      }
     ]
   }
 }

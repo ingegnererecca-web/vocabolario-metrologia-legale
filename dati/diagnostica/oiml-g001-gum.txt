@@ -1,0 +1,496 @@
+### LUNGHEZZA 288631 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+G UIDE
+OIML G 1-GUM 6
+Edition 2020 (E)
+Guide to the expression of uncertainty in
+measurement — Part 6: Developing and using
+measurement models
+Guide pour l’expression de l’incertitude de mesure —
+Partie 6: Élaboration et utilisation des modèles
+de mesure
+)E(
+0202
+noitidE
+ORGANISATION INTERNATIONALE
+DE MÉTROLOGIE LÉGALE
+MUG-1
+G
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+OIML G 1-GUM 6:2020 (E)
+Contents
+OIML Foreword ...................................................................................................................................... 4
+Note ......................................................................................................................................................... 5
+JCGM GUM 6......................................................................................................................................... 7
+[[PAGINA 4]]
+OIML G 1-GUM 6:2020 (E)
+Foreword
+The International Organisation of Legal Metrology (OIML) is a worldwide, intergovernmental
+organisation whose primary aim is to harmonise the regulations and metrological controls applied by
+the national metrological services, or related organisations, of its Member States.
+The main categories of OIML publications are:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify
+methods and equipment for checking their conformity. OIML Member States shall implement
+these Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are intended
+to harmonise and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are intended
+to give guidelines for the application of certain requirements to legal metrology; and
+• International Basic Publications (OIML B), which define the operating rules of the various
+OIML structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from the Member States.
+Certain international and regional institutions also participate on a consultation basis. Cooperative
+agreements have been established between the OIML and certain institutions, such as ISO and the IEC,
+with the objective of avoiding contradictory requirements. Consequently, manufacturers and users of
+measuring instruments, test laboratories, etc. may simultaneously apply OIML publications and those
+of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English
+(E) and translated into French (F) and are subject to periodic revision.
+Additionally, the OIML participates in Joint Committees with other Institutions for the development of
+Vocabularies (OIML V) and Joint Guides (G) and periodically commissions legal metrology experts
+to write Expert Reports (OIML E). Expert Reports are intended to provide information and advice,
+and are written solely from the viewpoint of their author, without the involvement of a Technical
+Committee or Subcommittee, nor that of the CIML. Thus, they do not necessarily represent the views
+of the OIML.
+This publication – reference OIML G 1-GUM 6:2020 (E) – contains a reproduction of JCGM
+GUM 6:2020 that was developed by the Joint Committee for Guides in Metrology (JCGM, of which
+the OIML is a Member Organisation), and is published as an OIML Guide following the terms of the
+JCGM Charter.
+OIML Publications may be downloaded from the OIML website in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organisation’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris – France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 5]]
+OIML G 1-GUM 6:2020 (E)
+Note
+To date, the OIML has also published the following JCGM documents:
+ OIML G 1-100:2008 Evaluation of measurement data − Guide to the expression of uncertainty
+in measurement – (JCGM 100:2008)
+ OIML G 1-101:2008 Evaluation of measurement data − Supplement 1 to the “Guide to the
+expression of uncertainty in measurement − Propagation of distributions using a Monte Carlo
+method” – (JCGM 101:2008)
+ OIML G 1-102:2011 Evaluation of measurement data − Supplement 2 to the “Guide to the
+expression of uncertainty in measurement” - Extension to any number of output quantities –
+(JCGM 102:2011)
+ OIML G 1-104:2009 Evaluation of measurement data − An introduction to the “Guide to the
+expression of uncertainty in measurement” and related documents – (JCGM 102:2009)
+ OIML G 1-106:2012 Evaluation of measurement data − The role of measurement uncertainty
+in conformity assessment – (JCGM 102:2009)
+ OIML V 2-200:2012 International Vocabulary of Metrology – Basic and General Concepts and
+Associated Terms (VIM). 3rd Edition (Bilingual E/F) – (Edition 2010 with minor corrections) –
+(JCGM 200:2012)
+[[PAGINA 6]]
+
+[[PAGINA 7]]
+Guide to the expression of uncertainty in measurement
+— Part 6: Developing and using measurement models
+Guide pour l’expression de l’incertitude de mesure — Partie 6:
+Élaboration et utilisation des modèles de mesure
+JCGM GUM-6:2020
+JointCommitteeforGuidesinMetrology
+©JCGM2020–Allrightsreserved
+[[PAGINA 8]]
+ii JCGM GUM-6:2020
+Copyright of this JCGM guidance document is shared jointly by the JCGM member organizations
+(BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML).
+Copyright
+Even if electronic versions are available free of charge on the website of one or more of the JCGM
+member organizations, economic and moral copyrights related to all JCGM publications are inter-nationally protected. The JCGM does not, without its written authorisation, permit third parties
+to rewrite or re-brand issues, to sell copies to the public, or to broadcast or use on-line its publications. Equally, the JCGM also objects to distortion, augmentation or mutilation of its publications,
+including its titles, slogans and logos, and those of its member organizations.
+Official versions and translations
+The only official versions of documents are those published by the JCGM, in their original languages.
+The JCGM’s publications may be translated into languages other than those in which the documents
+were originally published by the JCGM. Permission must be obtained from the JCGM before a
+translation can be made. All translations should respect the original and official format of the
+formulae and units (without any conversion to other formulae or units), and contain the following
+statement (to be translated into the chosen language):
+All JCGM’s products are internationally protected by copyright. This translation of
+the original JCGM document has been produced with the permission of the JCGM.
+The JCGM retains full internationally protected copyright on the design and content of
+this document and on the JCGM’s titles, slogan and logos. The member organizations
+of the JCGM also retain full internationally protected right on their titles, slogans and
+logos included in the JCGM’s publications. The only official version is the document
+published by the JCGM, in the original languages.
+The JCGM does not accept any liability for the relevance, accuracy, completeness or quality of the
+information and materials offered in any translation. A copy of the translation shall be provided to
+the JCGM at the time of publication.
+Reproduction
+The JCGM’s publications may be reproduced, provided written permission has been granted by
+the JCGM. A sample of any reproduced document shall be provided to the JCGM at the time of
+reproduction and contain the following statement:
+This document is reproduced with the permission of the JCGM, which retains full
+internationally protected copyright on the design and content of this document and
+on the JCGM’s titles, slogans and logos. The member organizations of the JCGM also
+retain full internationally protected right on their titles, slogans and logos included
+in the JCGM’s publications. The only official versions are the original versions of the
+documents published by the JCGM.
+Disclaimer
+The JCGM and its member organizations have published this document to enhance access to information about metrology. They endeavor to update it on a regular basis, but cannot guarantee the
+accuracy at all times and shall not be responsible for any direct or indirect damage that may result
+from its use. Any reference to products of any kind (including but not restricted to any software,
+data or hardware) or links to websites, over which the JCGM and its member organizations have
+no control and for which they assume no responsibility, does not imply any approval, endorsement
+or recommendation by the JCGM and its member organizations.
+[[PAGINA 9]]
+JCGMGUM-6:2020 iii
+Contents
+Page
+Foreword v
+Introduction vi
+1 Scope 1
+2 Normativereferences 2
+3 Termsanddefinitions 2
+4 Conventionsandnotation 2
+5 Basicprinciples 3
+6 Specifyingthemeasurand 5
+7 Modellingthemeasurementprinciple 9
+7.1 General. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+7.2 Theoretical,empiricalandhybridmeasurementmodels . . . . . . . . . . . . . . . . . . 9
+7.3 Differentialequationmodels . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+8 Choosingtheformofthemeasurementmodel 13
+8.1 General. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+8.2 Fitnessforpurposeandapproximations . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+8.3 Representationandtransformationofmodels . . . . . . . . . . . . . . . . . . . . . . . . 16
+8.3.1 Parametrization. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+8.3.2 Re-parametrization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+8.3.3 Useinregression . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+8.3.4 Simpletransformations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+8.3.5 Non-linearrelationships . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+8.3.6 Impactonuncertainties . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+8.3.7 Explicitandimplicitformsofmeasurementmodel . . . . . . . . . . . . . . . . 22
+8.4 Multi-stagemeasurementmodels . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+8.5 Uncertaintyassociatedwithchoiceofmodel . . . . . . . . . . . . . . . . . . . . . . . . . 24
+8.6 Lossofnumericalaccuracyanditscompensation . . . . . . . . . . . . . . . . . . . . . . 24
+9 Identifyingeffectsarisingfromthemeasurement 28
+10 Extendingthebasicmodel 29
+10.1 General. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+10.2 Addingeffectstothebasicmodel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+10.3 Modellingwell-understoodeffects . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+10.4 Modellingpoorlyunderstoodeffects . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+10.5 Sharedeffects . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+10.6 Driftandothertime-dependenteffects . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+11 Statisticalmodelsusedinmetrology 39
+11.1 General. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+11.2 Observationequations. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+11.3 Specificationofstatisticalmodels . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41
+11.4 Modelsforcalibrationandanalysis. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+11.5 Modelsforhomogeneitystudies. . . . . . 
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 25249)
+to the expression of uncertainty in measurement’ — Extension to any number of output quantities. Joint Committee for Guides in Metrology, JCGM
+102:2011.
+BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP, and OIML. International vocabulary of metrology — Basic and general concepts and associated terms. Joint Committee for Guides in
+Metrology, JCGM 200:2012.
+3 Terms and definitions
+The terms and definitions of JCGM 100:2008, JCGM 101:2008, JCGM 102:2011 and JCGM
+200:2012 apply.
+ISO, IEC and IUPAC maintain terminological databases for use in standardization at the
+following addresses:
+— IEC Electropedia: available at http://www.electropedia.org
+— ISO Online Browsing Platform: available at http://www.iso.org/obp
+— IUPAC Gold Book: available at http://www.goldbook.iupac.org
+4 Conventions and notation
+4.1 The conventions and notation in JCGM 100:2008, JCGM 101:2008 and
+JCGM 102:2011 are adopted. Principal symbols used throughout the document are ex-plained in annex A. Other symbols and those appearing in examples are explained at first
+occurrence.
+4.2 Most examples in this document contain numerical values rounded to a number of
+decimal digits appropriate to the application. Because of rounding there are often numerical inconsistencies among the values presented. An instance is the correlation coefficient
+of −0.817 in the example in 8.1.6. It is obtained from the computer-held values of two
+[[PAGINA 15]]
+JCGMGUM-6:2020 3
+standard uncertainties and a covariance. If it were computed from the three presented
+values(threesignificantdecimaldigits),itsvaluecorrecttothreedecimaldigitswouldbe
+−0.822.
+4.3 Linkstonumberedsubclausesareindicatedbyunderlining.
+5 Basic principles
+5.1 Ameasurand(seeJCGM200:2012, 2.3)isinmanycasesnotmeasureddirectly, but
+is indirectly determined from other quantities (see JCGM 200:2012, 1.1) to which it is
+relatedbyameasurementmodel(seeJCGM200:2012,2.48)suchasformula(1)in5.2. The
+measurementmodelisamathematicalexpressionorasetofsuchexpressions(seeJCGM
+100:2008, 4.1.2), comprising all the quantities known to be involved in a measurement.
+It enables a value (see JCGM 200:2012, 1.19) of the measurand to be provided and an
+associatedstandarduncertaintytobeevaluated. Themeasurementmodelmaybespecified
+wholly or partly in the form of an algorithm. The quantities to which the measurand is
+related constitute the input quantities (see JCGM 200:2012, 2.50) in the measurement
+model. Themeasurandconstitutestheoutputquantity(seeJCGM200:2012,2.51).
+5.2 Manymeasurementsaremodelledbyarealfunctionalrelationship f betweenN realvaluedinputquantitiesX 1 ,...,X N andasinglereal-valuedoutputquantity(ormeasurand)
+Y intheform
+Y = f(X ,...,X ). (1)
+1 N
+This simple form is called a real explicit univariate measurement model; real since all
+quantities involved take real (rather than complex) values, explicit because a value for Y
+can be computed directly given values of X 1 ,...,X N , and univariate since Y is a single,
+scalar quantity. However, it does not apply for all measurements. A measurement model
+can be complex, involving complex-valued quantities (see JCGM 102:2011, 3.2). It can
+be implicit where a value for Y cannot be determined directly given values of X 1 ,...,X N
+(see 13.5). The measurement model can be multivariate where there is more than one
+measurand,denotedbyY 1 ,...,Y m ;forfurtherinformation,see13.4andJCGM102:2011.
+EXAMPLE Volumeofacylinder
+Thevolumeofacylinderisgivenbythemeasurementmodel
+π
+V = Ld2
+inwhichcylinderlength Landdiameterd aretheN =2inputquantities,correspondingtoX 1 and
+X 2 ,andanoutputquantityV correspondingtoY.
+5.3 The process of building a measurement model can be subdivided into the following
+steps,eachstepbeingdescribedintheindicatedclause:
+a) Selectandspecifythemeasurand(seeclause6).
+©JCGM2020–Allrightsreserved
+[[PAGINA 16]]
+4 JCGMGUM-6:2020
+b) Modelthemeasurementprinciple,thusprovidingabasicmodelforthispurpose(see
+clause7),choosinganappropriatemathematicalform(seeclauses8and11).
+c) Identifyeffectsinvolvedinthemeasurement(seeclause9).
+d) Extend the basic model as necessary to include terms accounting for these effects
+(seeclauses10and11).
+e) Assesstheresultingmeasurementmodelforadequacy(seeclause12).
+In any one instance, a number of passes through the process may be required, especially
+following step c). It may be more efficient or effective to take the steps as listed in a
+differentorder.
+5.4 Themannerinwhichameasurementmodelisusedtoobtainavalueforthemeasurand (or values for the measurands) and evaluate the associated standard uncertainty (or
+covariance matrix) depends on its mathematical form (see clause 13). JCGM 100:2008
+mainly considers explicit univariate models and applies the law of propagation of uncertainty (LPU). JCGM 102:2011 gives guidance on the use of generalizations of LPU for
+multivariate models and implicit models. For non-linear models, the use of the Monte
+CarlomethodofJCGM101:2008(univariatemeasurementmodels)andJCGM102:2011
+(multivariatemodels)isoftenmoreappropriate(seecl
+
+### PRIMA OCCORRENZA DI 'terms and definitions' (pos 25101)
+Guides in Metrology,
+JCGM 101:2008.
+BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP, and OIML. Evaluation of measurement data —
+Supplement 2 to the ‘Guide to the expression of uncertainty in measurement’ — Extension to any number of output quantities. Joint Committee for Guides in Metrology, JCGM
+102:2011.
+BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP, and OIML. International vocabulary of metrology — Basic and general concepts and associated terms. Joint Committee for Guides in
+Metrology, JCGM 200:2012.
+3 Terms and definitions
+The terms and definitions of JCGM 100:2008, JCGM 101:2008, JCGM 102:2011 and JCGM
+200:2012 apply.
+ISO, IEC and IUPAC maintain terminological databases for use in standardization at the
+following addresses:
+— IEC Electropedia: available at http://www.electropedia.org
+— ISO Online Browsing Platform: available at http://www.iso.org/obp
+— IUPAC Gold Book: available at http://www.goldbook.iupac.org
+4 Conventions and notation
+4.1 The conventions and notation in JCGM 100:2008, JCGM 101:2008 and
+JCGM 102:2011 are adopted. Principal symbols used throughout the document are ex-plained in annex A. Other symbols and those appearing in examples are explained at first
+occurrence.
+4.2 Most examples in this document contain numerical values rounded to a number of
+decimal digits appropriate to the application. Because of rounding there are often numerical inconsistencies among the values presented. An instance is the correlation coefficient
+of −0.817 in the example in 8.1.6. It is obtained from the computer-held values of two
+[[PAGINA 15]]
+JCGMGUM-6:2020 3
+standard uncertainties and a covariance. If it were computed from the three presented
+values(threesignificantdecimaldigits),itsvaluecorrecttothreedecimaldigitswouldbe
+−0.822.
+4.3 Linkstonumberedsubclausesareindicatedbyunderlining.
+5 Basic principles
+5.1 Ameasurand(seeJCGM200:2012, 2.3)isinmanycasesnotmeasureddirectly, but
+is indirectly determined from other quantities (see JCGM 200:2012, 1.1) to which it is
+relatedbyameasurementmodel(seeJCGM200:2012,2.48)suchasformula(1)in5.2. The
+measurementmodelisamathematicalexpressionorasetofsuchexpressions(seeJCGM
+100:2008, 4.1.2), comprising all the quantities known to be involved in a measurement.
+It enables a value (see JCGM 200:2012, 1.19) of the measurand to be provided and an
+associatedstandarduncertaintytobeevaluated. Themeasurementmodelmaybespecified
+wholly or partly in the form of an algorithm. The quantities to which the measurand is
+related constitute the input quantities (see JCGM 200:2012, 2.50) in the measurement
+model. Themeasurandconstitutestheoutputquantity(seeJCGM200:2012,2.51).
+5.2 Manymeasurementsaremodelledbyarealfunctionalrelationship f betweenN realvaluedinputquantitiesX 1 ,...,X N andasinglereal-valuedoutputquantity(ormeasurand)
+Y intheform
+Y = f(X ,...,X ). (1)
+1 N
+This simple form is called a real explicit univariate measurement model; real since all
+quantities involved take real (rather than complex) values, explicit because a value for Y
+can be computed directly given values of X 1 ,...,X N , and univariate since Y is a single,
+scalar quantity. However, it does not apply for all measurements. A measurement model
+can be complex, involving complex-valued quantities (see JCGM 102:2011, 3.2). It can
+be implicit where a value for Y cannot be determined directly given values of X 1 ,...,X N
+(see 13.5). The measurement model can be multivariate where there is more than one
+measurand,denotedbyY 1 ,...,Y m ;forfurtherinformation,see13.4andJCGM102:2011.
+EXAMPLE Volumeofacylinder
+Thevolumeofacylinderisgivenbythemeasurementmodel
+π
+V = Ld2
+inwhichcylinderlength Landdiameterd aretheN =2inputquantities,correspondingtoX 1 and
+X 2 ,andanoutputquantityV correspondingtoY.
+5.3 The process of building a measurement model can be subdivided into the following
+steps,eachstepbeingdescribedintheindicatedclause:
+a) Selectandspecifythemeasurand(seeclause6).
+©JCGM2020–Allrightsreserved
+[[PAGINA 16]]
+4 JCGMGUM-6:2020
+b) Modelthemeasurementprinciple,thusprovidingabasicmodelforthispurpose(see
+clause7),choosinganappropriatemathematicalform(seeclauses8and11).
+c) Identifyeffectsinvolvedinthemeasurement(seeclause9).
+d) Extend the basic model as necessary to include terms accounting for these effects
+(seeclauses10and11).
+e) Assesstheresultingmeasurementmodelforadequacy(seeclause12).
+In any one instance, a number of passes through the process may be required, especially
+following step c). It may be more efficient or effective to take the steps as listed in a
+differentorder.
+5.4 Themannerinwhichameasurementmodelisusedtoobtainavalueforthemeasurand (or values for the measurands) and evaluate the associated standard uncertainty (or
+covariance matrix) depends on its mathematical form (see clause 13). JCGM 100:2008
+mainly considers explicit univariate models and applies the law of propagation of uncertainty (LPU). JCGM 102:2011 gives guidance on the use of generalizations of LPU for
+multivariate models and implicit models. For non-linear
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 230822)
+ random variation explicity in a measurement model is to
+introduce a term representing the effect of each source of random variation or embodying
+a combination of sources of random variation. There are two broad options for including
+random variation (see C.1.2), which can be regarded as extremes of a continuum. One
+option is to associate random variation with each individual input quantity (see C.2.2).
+The other extreme is to associate all random variation with the measurand (see C.2.3).
+[[PAGINA 84]]
+72 JCGMGUM-6:2020
+C.2.2 Random variation associated with an existing input quantity
+Whenrandomvariationisassociatedwithanexistinginputquantityinthemodel,itoften
+suffices to include the random effect only in the probability distribution for that quantity.
+This extension can be as simple as increasing the variance associated with an existing
+probabilitydistribution;thenewrandomeffectisthentreatedasanadditionalcontribution
+totheuncertaintyinaparticularinputquantity. Moregenerally,anewrandomeffectcan
+be included as a new term to the model. For instance, a simple approach is to include
+an additive term with an expected value of zero and specify an appropriate probability
+distributionanditsparameters. Theexamplesinthissubclauseillustratethesetwooptions,
+startingwiththeexplicitidentificationofanewrandomeffect.
+EXAMPLE1 Addingarandomeffecttoasimplecalculationofconcentration
+Asimplemodelfortheconcentration x ofacontaminantindrinkingwateris
+I x
+x = x , (40)
+ref
+I ref
+where I x isthechromatographicpeakareaobservedforaknownvolumeofthetestmaterial, x ref
+isthe(known)concentrationofareferencesolutionand I ref isthechromatographicpeakareafor
+the same volume of the reference solution. To allow explicitly for random variation in, say, the
+observedpeakareaforthetestitem,onesimpleextensiontothemodelmightbe:
+(I +(cid:34) )
+x x
+x = x (41)
+ref
+I ref
+with
+(cid:34) ∼N(0,σ2). (42)
+x I
+This model indicates that random variation in the observed peak area is modelled as an additive
+effect on peak area with a normal distribution, centred at zero and with variance σ2. Note that
+I
+thecompletestatisticalmodel,(41)togetherwith(42),includesastatementabouttheprobability
+distribution.
+EXAMPLE2 Simplifiedinclusionofarandomeffectforanexistinginputquantity
+Example 1 in this subclause can be simplified. Instead of including the new, zero-centred term
+(cid:34) , the probability distribution can be associated directly with the peak area I . The model then
+x x
+becomes
+I x
+x = x
+ref
+I ref
+(whichappearsidenticaltotheunmodifiedmodel)with
+I x ∼N(µ I ,σ2),
+I
+where µ is the (true) mean value for the peak area. In simple cases the observed value can be
+I
+inserted into the calculation in place of the true value µ , making this representation essentially
+I
+equivalenttothestatisticalmodel(41)and(42).
+The model has been simplified for clarity. In practice, the true value for a peak area is of little
+interest. A more complete statistical model would show that the peak area I x is proportional to
+the true concentration µ of interest. If the model is rewritten in this way, it can be seen as an
+x
+implicitstatisticalmodelrequiringasolutionforµ x ,fromwhichthemodel(40)followstoagood
+approximationwhenthevariancesaresmall.
+©JCGM2020–Allrightsreserved
+[[PAGINA 85]]
+JCGM GUM-6:2020 73
+C.2.3 Random variation as an effect associated with the measurand
+C.2.3.1 It can be convenient to treat random variation as a direct effect on observed values, instead of as a set of effects on individual input quantities. Sometimes, proceeding
+in this way is a matter of modelling convenience, for instance, because it is more straightforward to study the dispersion of the observations than to examine each input quantity
+separately. In other circumstances, the dispersion of the observations is found to be greater
+than can be accounted for by the known variation in input quantities, and this excess variation needs to be taken into account in evaluating uncertainty. Both situations can be
+addressed by associating one or more sources of random variation with the measurand,
+rather than with an individual input quantity.
+EXAMPLE The effect of random variation in ambient laboratory temperature on a measured value
+Ambient laboratory temperature can influence a measurement in a number of ways including the
+introduction of a random effect. This effect could be due to random fluctuations in the laboratory temperature affecting the thermal properties of electrical detectors (noise floor, etc.) used by
+a measuring system. Such a random effect cannot easily be represented mathematically. However, laboratory experiments can be used to evaluate the uncertainty due to these random ambient
+temperature variations. For instance, if several repeated determinations are made over a suitable
+period of time (during which the laboratory temperature fluctuates in its usual way), then the set
+of determinations can be analyzed statistically and included as a component to the overall uncertainty in the measurement. Furth
+
+### PRIMA OCCORRENZA DI 'n. 93' (pos 254032)
+ correction R op and its associated
+standard uncertainty are, similarly, determined from validation data.
+A cause-and-effect diagram based on the measurement model (45) is given in figure 12 in which
+terms related to the precision of individual input quantities have been grouped together to form
+a single ‘Repeatability’ branch. Additional features in the figure include the factors affecting the
+reference solution concentration γ and additional effects on volume and mass determination.
+ref
+[[PAGINA 93]]
+JCGM GUM-6:2020 81
+NOTE Reference [63] provides further information on the additional terms appearing in figure 12
+and on other aspects of this example.
+Figure 12: Cause-and-effect diagram for amount of an organophosphorus pesticide residue in a
+foodstuff. Adapted with permission from reference [63]
+E.2 5M method
+E.2.1 Another comprehensive method is to determine the plausible error causes according to five categories, as used in [29,144], namely:
+— Machines: all effects related to the machines or measuring instruments used in the
+measurement process (trueness, repeatability, quantification, drift, linearity, hysteresis, ...),
+— Method: all effects related to the measurement method (choice of a parameter in
+the measurement procedure, coefficients of a statistical model, ...),
+— Environment (Milieu in French): all effects related to the environment (temperature,
+pressure, relative humidity, ...),
+— Material: all effects related to the item/material subject to the measurement (hardness, heterogeneity, alteration, thermal expansion coefficient, ...),
+— Manpower: all effects related to operator (ability, manual reading, ...).
+E.2.2 Sometimes, a practitioner could place an identified effect in either of two categories. The choice made has no influence on the subsequent uncertainty evaluation.
+EXAMPLE Cord cross-sectional dimension testing
+In testing the safety of toys in which cord is a constituent part, the following measurement procedure is carried out according to the European norm [66]. Whilst under a tension of (25±2)N, the
+maximum cross-sectional dimension of the cord is measured at five points approximately equally
+spaced along its length using a caliper. The usual interpretation is that ±2N is taken as the maximum permissible error (see JCGM 200:2012, 4.26), which gives the limits of the range of values
+that are allowed for the deviation from 25 N and often handled as a rectangular distribution over
+this range. The measurand is the average to the nearest 0.1 mm of these five observations as an
+approximation to the cross-sectional dimension. Figure 13 provides the corresponding Ishikawa
+diagram representing the effects that influence the measurement.
+[[PAGINA 94]]
+82 JCGM GUM-6:2020
+Figure 13: Ishikawa diagram for the case of the measurement of the cord cross-sectional dimension,
+organized as a function of the five categories Machines, Method, Environment, Material, Manpower
+E.3 Measurement System Analysis (MSA)
+E.3.1 A measuring system can be described as a collection of hardware, software, procedures and methods, human effort, environmental conditions, associated devices, as well as
+the objects that are to be measured with the system. In the practical working of the measuring system, each of the elements in this collection combine to cause variation among
+measurements of an object that would not be present if the system were perfect. A measuring system can have varying degrees of each of these elements and one or more elements
+may be dominant contributors to this variation [10].
+E.3.2 A primary goal in conducting an MSA study is to assess the several variance components that may be at play. Each element – object, instrument, operator, environment and
+measurement method (figure 14) – will have its own variance component that contributes
+to the overall variation.
+Figure 14: Measurement system analysis
+E.3.3 Statistical methods allow the variance components in MSA to be estimated. Sometimes the analyst may only be interested in one of the components, such as repeatability.
+In other cases, two or more components may be of interest. Depending on how the MSA
+study is designed, the variance components may be estimated independently or combined
+as a composite measure [10].
+[[PAGINA 95]]
+JCGMGUM-6:2020 83
+E.3.4 Cause-and-effect diagrams for use in calculating the propagation of measurement
+uncertainties based on MSA are drawn on the principle that each element of the measuring system (figure 14) is represented such as in figure 15 by one arrow or ‘bone’ in the
+corresponding‘fishbone’orIshikawadiagram.
+Figure15: Measurementsystemanalysis[32]
+©JCGM2020–Allrightsreserved
+[[PAGINA 96]]
+84 JCGMGUM-6:2020
+F Linearizing a measurement model and checking its adequacy
+F.1 This annex considers the linearization of the non-linear model (see 13.1.4) around
+theestimates x 1 ,...,x N ofX 1 ,...,X N . Thelinearizedmeasurementmodeltakestheform
+Y ≈ y+c (X −x )+···+c (X −x ), (46)
+1 1 1 N N n
+wheretheestimateof Y is
+y = f(x ,...,x )

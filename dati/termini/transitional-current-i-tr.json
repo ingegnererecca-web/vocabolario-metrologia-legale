@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.3.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "er. In this type of transaction, charges may be made based on the total energy consumed over an extended billing period 2.3 Metrological characteristics 2.3.1 current, I value of the electrical current flowing to or from the EVSE through the connection point. For AC EVSE, the value is the RMS value of the current. For DC EVSE, the value is the average value of the current 2.3.2 starting current, I st lowest value of current specified at which the EVSE must register electrical energy at unity power factor and, for poly-phase EVSE, with balanced load 2.3.3 minimum current, I min lowest value of current at which the EVSE is specified to meet the accuracy requirements of this Guide",
+        "definizione": "2.3.4 transitional current, I tr value of current at and above which the EVSE is specified to lie within the smallest maximum permissible error corresponding to the accuracy class of the EVSE",
+        "dopo": "2.3.5 maximum current, I max highest value of current at which the EVSE is specified by the manufacturer to meet the accuracy requirements of this Guide 2.3.6 voltage, U For AC EVSE: RMS value of the electrical voltage supplied to the electric vehicle at the connection point For DC EVSE: value of voltage supplied to the electric vehicle at the connection point 2.3.7 nominal voltage, U nom voltage specified by the manufacturer for normal operation of an AC EVSE. An EVSE may have multiple U nom Note: A DC EVSE has no single nominal voltage, but rather a range of voltages from U min to U max . 2.3.8 nominal output frequency, f nom frequency of the voltage (and current) specified by the manufact",
+        "posizione_caratteri": [
+          21521,
+          21713
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.4 transitional current, I tr value of current at and above which the EVSE is specified to lie within the smallest maximum permissible error corresponding to the accuracy class of the EVSE",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "corrente transitoria, valore I tr di corrente a e sopra il quale l'EVSE è specificato per risiedere all'interno del più piccolo errore massimo tollerato corrispondente alla classe di accuratezza dell'EVSE",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -18,6 +57,10 @@
     {
       "quando": "2026-12-18T01:45:05+00:00",
       "cosa": "controllo di qualità: unita la vecchia scheda transitional-current-i (stesso termine, nome cambiato quando il lettore ha pulito il nome)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.3.4)"
     }
   ],
   "significato_semplice": {
@@ -46,5 +89,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "corrente di transizione, I tr",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
   }
 }

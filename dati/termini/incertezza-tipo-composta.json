@@ -1,65 +1,437 @@
 {
- "id": "incertezza-tipo-composta",
- "termine": "incertezza tipo composta",
- "termini_altre_lingue": {
-  "en": "combined standard measurement"
- },
- "sigle": [],
- "ambiti": [
-  "Incertezza di misura"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È l'incertezza tipo ottenuta combinando le incertezze tipo di tutte le grandezze d'ingresso.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve a ottenere l'incertezza complessiva di un risultato.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T10:44:33+00:00",
-   "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+  "id": "incertezza-tipo-composta",
+  "termine": "incertezza tipo composta",
+  "termini_altre_lingue": {
+    "en": "combined standard measurement"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-17T21:17:42+00:00",
-   "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "alias_altre_lingue": {
-  "en": [
-   "combined standard measurement uncertainty",
-   "combined standard uncertainty"
-  ]
- },
- "esempi": {
-  "voci": [
-   "La misura di una densità usa massa e volume, ciascuno con la propria incertezza tipo: combinandole nel modello di misura si ottiene l'incertezza tipo composta della densità."
+  "sigle": [],
+  "ambiti": [
+    "Incertezza di misura"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Dice quanto ci si può fidare del risultato finale, tenendo conto di tutte le misure da cui dipende.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- }
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.31",
+      "pagina": 45,
+      "estratto_fonte": {
+        "prima": "ainty Type B evaluation evaluation of a component of measurement uncertainty determined by means other than a Type A evaluation of measurement uncertainty EXAMPLES Evaluation based on information — associated with authoritative published quantity values, — associated with the quantity value of a certified reference material, — obtained from a calibration certificate, — about drift, — obtained from the accuracy class of a verified measuring instrument, — obtained from limits deduced through personal experience. NOTE See also GUM:1995, 2.3.3. 2.30 standard measurement uncertainty standard uncertainty of measurement standard uncertainty measurement uncertainty expressed as a standard deviation",
+        "definizione": "2.31 combined standard measurement uncertainty combined standard uncertainty standard measurement uncertainty that is obtained using the individual standard measurement uncertainties associated with the input quantities in a measurement model NOTE In case of correlations of input quantities in a measurement model, covariances must also be taken into account when calculating the combined standard measurement uncertainty; see also GUM:1995, 2.3.4.",
+        "dopo": "2.32 relative standard measurement uncertainty standard measurement uncertainty divided by the absolute value of the measured quantity value 2.33 uncertainty budget statement of a measurement uncertainty, of the components of that measurement uncertainty, and of their calculation and combination NOTE An uncertainty budget should include the measurement model, estimates, and measurement uncertainties associated with the quantities in the measurement model, covariances, type of applied probability density functions, degrees of freedom, type of evaluation of measurement uncertainty, and any coverage factor. 2.34 target measurement uncertainty target uncertainty measurement uncertainty specified",
+        "posizione_caratteri": [
+          68880,
+          69344
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.31 combined standard measurement uncertainty combined standard uncertainty standard measurement uncertainty that is obtained using the individual standard measurement uncertainties associated with the input quantities in a measurement model",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "incertezza di misura standard combinata combinata incertezza tipo incertezza di misura che si ottiene utilizzando le singole incertezze di misura standard associate alle quantità di input in un modello di misura",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-d010",
+      "riferimento": "voce 3.7",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "Note 3: In this definition, “uncertainty” covers both ‘measurement uncertainty’ and ‘uncertainty associated with the value of a nominal property’, such as for identity and sequence. “Traceability” covers both ‘metrological traceability of a quantity value’ and ‘traceability of a nominal property value’. Note 4: Specified quantity values of certified reference materials require metrological traceability with associated measurement uncertainty (Accred. Qual. Assur.:2006). Note 5: ISO/REMCO has an analogous definition (Accred. Qual. Assur.:2006) but uses the modifiers “metrological” and “metrologically” to refer to both quantity and nominal property. ILAC-G24:2022 / OIML D 10:2022",
+        "definizione": "3.7 combined standard measurement uncertainty (VIM3, 2.31) combined standard uncertainty standard measurement uncertainty that is obtained using the individual standard measurement uncertainties associated with the input quantities in a measurement model Note: In the case of correlations of input quantities in a measurement model, covariances must also be taken into account when calculating the combined standard measurement uncertainty; see also GUM:1995, 2.3.4.",
+        "dopo": "3.8 conformity assessment body (ISO/IEC 17000, 4.6) body that performs conformity assessment activities, excluding accreditation 3.9 inspection body (ISO/IEC 17020, 3.5) body that performs inspection Note: An inspection body can be an organisation, or part of an organisation. 3.10 instrumental drift (VIM3, 4.21) continuous or incremental change over time in indication, due to changes in metrological properties of a measuring instrument Note: Instrumental drift is related neither to a change in a quantity being measured nor to a change of any recognised influence quantity. 3.11 laboratory (ISO/IEC 17025, 3.6) body that performs one or more of the following activities: ─ testing; ─ calibration",
+        "posizione_caratteri": [
+          15183,
+          15650
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.7 combined standard measurement uncertainty (VIM3, 2.31) combined standard uncertainty standard measurement uncertainty that is obtained using the individual standard measurement uncertainties associated with the input quantities in a measurement model",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "incertezza di misura standard combinata (VIM3, 2.31) incertezza tipo combinata incertezza di misura standard che si ottiene utilizzando le singole incertezze di misura standard associate alle quantità di input in un modello di misura",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d010-e22.pdf",
+        "sha256_documento": "02c6e424ca4c7b1c47fcd51cdff87be23f36ac3e667ab5a5da124568afa6206a"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-d010",
+      "riferimento": "Terms and definitions, voce \"combined standard uncertainty\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "urement uncertainty’ and ‘uncertainty associated with the value of a nominal property’, such as for identity and sequence. “Traceability” covers both ‘metrological traceability of a quantity value’ and ‘traceability of a nominal property value’. Note 4: Specified quantity values of certified reference materials require metrological traceability with associated measurement uncertainty (Accred. Qual. Assur.:2006). Note 5: ISO/REMCO has an analogous definition (Accred. Qual. Assur.:2006) but uses the modifiers “metrological” and “metrologically” to refer to both quantity and nominal property. ILAC-G24:2022 / OIML D 10:2022 3.7 combined standard measurement uncertainty (VIM3, 2.31)",
+        "definizione": "combined standard uncertainty standard measurement uncertainty that is obtained using the individual standard measurement uncertainties associated with the input quantities in a measurement model",
+        "dopo": "Note: In the case of correlations of input quantities in a measurement model, covariances must also be taken into account when calculating the combined standard measurement uncertainty; see also GUM:1995, 2.3.4. 3.8 conformity assessment body (ISO/IEC 17000, 4.6) body that performs conformity assessment activities, excluding accreditation 3.9 inspection body (ISO/IEC 17020, 3.5) body that performs inspection Note: An inspection body can be an organisation, or part of an organisation. 3.10 instrumental drift (VIM3, 4.21) continuous or incremental change over time in indication, due to changes in metrological properties of a measuring instrument Note: Instrumental drift is related neither to a",
+        "posizione_caratteri": [
+          4553,
+          4749
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "combined standard uncertainty standard measurement uncertainty that is obtained using the individual standard measurement uncertainties associated with the input quantities in a measurement model",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "incertezza tipo combinata incertezza di misura standard che si ottiene utilizzando le singole incertezze di misura standard associate ai quantitativi di input in un modello di misura",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d010-e22.pdf",
+        "sha256_documento": "02c6e424ca4c7b1c47fcd51cdff87be23f36ac3e667ab5a5da124568afa6206a"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.736,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-100",
+      "riferimento": "voce 2.3.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ver, the definitions of the most important of these terms are given here for easy reference. NOTE Further discussion related to these terms may be found as follows: for 2.3.2, see 3.3.3 and 4.2; for 2.3.3, see 3.3.3 and 4.3; for 2.3.4, see Clause 5 and Equations (10) and (13); and for 2.3.5 and 2.3.6, see Clause 6. 2.3.1 standard uncertainty uncertainty of the result of a measurement expressed as a standard deviation 2.3.2 Type A evaluation (of uncertainty) method of evaluation of uncertainty by the statistical analysis of series of observations 2.3.3 Type B evaluation (of uncertainty) method of evaluation of uncertainty by means other than the statistical analysis of series of observations",
+        "definizione": "2.3.4 combined standard uncertainty standard uncertainty of the result of a measurement when that result is obtained from the values of a number of other quantities, equal to the positive square root of a sum of terms, the terms being the variances or covariances of these other quantities weighted according to how the measurement result varies with changes in these quantities",
+        "dopo": "2.3.5 expanded uncertainty quantity defining an interval about the result of a measurement that may be expected to encompass a large fraction of the distribution of values that could reasonably be attributed to the measurand NOTE 1 The fraction may be viewed as the coverage probability or level of confidence of the interval. NOTE 2 To associate a specific level of confidence with the interval defined by the expanded uncertainty requires explicit or implicit assumptions regarding the probability distribution characterized by the measurement result and its combined standard uncertainty. The level of confidence that may be attributed to this interval can be known only to the extent to which suc",
+        "posizione_caratteri": [
+          41556,
+          41935
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.4 combined standard uncertainty standard uncertainty of the result of a measurement when that result is obtained from the values of a number of other quantities, equal to the positive square root of a sum of terms, the terms being the variances or covariances of these other quantities weighted according to how the measurement result varies with changes in these quantities",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "incertezza tipo combinata dell'incertezza del risultato di una misura quando tale risultato è ottenuto dai valori di una serie di altre quantità, pari alla radice quadrata positiva di una somma di termini, i termini sono le variazioni o le covarianze di queste altre quantità ponderate in base a come il risultato di misurazione varia con i cambiamenti in queste quantità",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-100-e08.pdf",
+        "sha256_documento": "d8c6e312057cbf34694c399a7150f4c3b252fa726a88ed62c47200cf87233f06"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È l'incertezza tipo ottenuta combinando le incertezze tipo di tutte le grandezze d'ingresso.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "scopo": {
+    "testo": "Serve a ottenere l'incertezza complessiva di un risultato.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T10:44:33+00:00",
+      "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-17T21:17:42+00:00",
+      "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.31)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d010 (voce 3.7)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d010 (Terms and definitions, voce \"combined standard uncertainty\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-100 (voce 2.3.4)"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "alias_altre_lingue": {
+    "en": [
+      "combined standard measurement uncertainty",
+      "combined standard uncertainty"
+    ]
+  },
+  "esempi": {
+    "voci": [
+      "La misura di una densità usa massa e volume, ciascuno con la propria incertezza tipo: combinandole nel modello di misura si ottiene l'incertezza tipo composta della densità."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "importanza": {
+    "testo": "Dice quanto ci si può fidare del risultato finale, tenendo conto di tutte le misure da cui dipende.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.893,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "vim3"
+        ],
+        "termine": "incertezza-tipo-composta",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.31",
+        "fonte_2": "oiml-d010",
+        "riferimento_2": "voce 3.7",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.78,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "quantita"
+        ],
+        "solo_nella_seconda": [
+          "quantitativi"
+        ],
+        "termine": "incertezza-tipo-composta",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.31",
+        "fonte_2": "oiml-d010",
+        "riferimento_2": "Terms and definitions, voce \"combined standard uncertainty\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.162,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associate",
+          "incertezze",
+          "input",
+          "modello",
+          "ottiene",
+          "singole",
+          "standard",
+          "utilizzando"
+        ],
+        "solo_nella_seconda": [
+          "altre",
+          "base",
+          "cambiamenti",
+          "covarianze",
+          "dell",
+          "misurazione",
+          "ottenuto",
+          "pari",
+          "ponderate",
+          "positiva",
+          "quadrata",
+          "quando",
+          "queste",
+          "radice",
+          "risultato",
+          "serie",
+          "somma",
+          "tale",
+          "termini",
+          "valori",
+          "varia",
+          "variazioni"
+        ],
+        "termine": "incertezza-tipo-composta",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.31",
+        "fonte_2": "oiml-g001-100",
+        "riferimento_2": "voce 2.3.4",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.81,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "quantita",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "quantitativi"
+        ],
+        "termine": "incertezza-tipo-composta",
+        "fonte_1": "oiml-d010",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "oiml-d010",
+        "riferimento_2": "Terms and definitions, voce \"combined standard uncertainty\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.175,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associate",
+          "incertezze",
+          "input",
+          "modello",
+          "ottiene",
+          "singole",
+          "standard",
+          "utilizzando",
+          "vim3"
+        ],
+        "solo_nella_seconda": [
+          "altre",
+          "base",
+          "cambiamenti",
+          "covarianze",
+          "dell",
+          "misurazione",
+          "ottenuto",
+          "pari",
+          "ponderate",
+          "positiva",
+          "quadrata",
+          "quando",
+          "queste",
+          "radice",
+          "risultato",
+          "serie",
+          "somma",
+          "tale",
+          "termini",
+          "valori",
+          "varia",
+          "variazioni"
+        ],
+        "termine": "incertezza-tipo-composta",
+        "fonte_1": "oiml-d010",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "oiml-g001-100",
+        "riferimento_2": "voce 2.3.4",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.152,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associate",
+          "incertezze",
+          "input",
+          "modello",
+          "ottiene",
+          "quantitativi",
+          "singole",
+          "standard",
+          "utilizzando"
+        ],
+        "solo_nella_seconda": [
+          "altre",
+          "base",
+          "cambiamenti",
+          "covarianze",
+          "dell",
+          "misurazione",
+          "ottenuto",
+          "pari",
+          "ponderate",
+          "positiva",
+          "quadrata",
+          "quando",
+          "quantita",
+          "queste",
+          "radice",
+          "risultato",
+          "serie",
+          "somma",
+          "tale",
+          "termini",
+          "valori",
+          "varia",
+          "variazioni"
+        ],
+        "termine": "incertezza-tipo-composta",
+        "fonte_1": "oiml-d010",
+        "riferimento_1": "Terms and definitions, voce \"combined standard uncertainty\"",
+        "fonte_2": "oiml-g001-100",
+        "riferimento_2": "voce 2.3.4",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
+  }
 }

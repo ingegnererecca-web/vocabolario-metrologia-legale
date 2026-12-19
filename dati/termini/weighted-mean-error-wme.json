@@ -6,7 +6,84 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r137-1-2",
+      "riferimento": "voce 3.2.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "r 3.2.3 cyclic volume of a gas meter (positive displacement gas meters only) volume of gas corresponding to one full revolution of the moving part(s) inside the meter (working cycle) 3.2.4 error (VIM 2.16) measured quantity value minus a reference quantity value Note: The presented VIM definition of (measurement) error is often interpreted as the definition for an absolute error. However, when expressing a parameter as a percentage or in dB this definition could also be applied to a relative error. Since in all cases in this document the errors are expressed in relative values it was decided that a separate definition for a relative error is not needed. OIML R 137-1&2:2012 (E)",
+        "definizione": "3.2.5 weighted mean error (WME) the weighted mean error (WME) within the scope of this Recommendation is defined as: n i E i ∑k i=1 Q = i WME n with = ≤ k i for Q i 0.7 Q max Q max k i ∑ i=1 Q i k i =1.4- for 0.7 Q max < Q i ≤ Q max Q max where: k i = weighting factor at the flow rate Q; i E i = the error at the flow rate Q. i",
+        "dopo": "3.2.6 intrinsic error (OIML D 11, 3.7) error determined under reference conditions 3.2.7 fault (OIML D 11, 3.9) difference between the error of indication and the intrinsic error of a measuring instrument Note 1: In practice this is the difference between the error of the meter observed during or after a test, and the error of the meter prior to this test, performed under reference conditions. Note 2: “measuring instrument” is to be interpreted as a “gas meter” within the scope of this Recommendation. 3.2.8 maximum permissible error (MPE) (VIM 4.26) extreme value of measurement error, with respect to a known reference quantity value, permitted by specifications or regulations for a given mea",
+        "posizione_caratteri": [
+          24171,
+          24500
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.2.5 weighted mean error (WME) the weighted mean error (WME) within the scope of this Recommendation is defined as: n i E i ∑k i=1 Q = i WME n with = ≤ k i for Q i 0.7 Q max Q max k i ∑ i=1 Q i k i =1.4- for 0.7 Q max < Q i ≤ Q max Q max where: k i = weighting factor at the flow rate Q; i E i = the error at the flow rate Q. i",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "errore medio ponderato (WME) l'errore medio ponderato (WME) nell'ambito di questa Raccomandazione è definito come: n i E i ∑k i=1 Q = i WME n con = ≤ k i per Q i 0.7 Q max k i ∑ i=1 Q i k i =1.4- per 0.7 Q max < Q i ≤ Q max Q max dove: k i = fattore di ponderazione al tasso di flusso Q",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r137-1-2-e12.pdf",
+        "sha256_documento": "e33ed254c1abde7aea4dc5647dc20c59794edbc5f4480f1e2ea649d7cc2299f9"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r140",
+      "riferimento": "voce T.2.20",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "pendent from each other within the instrument itself or within its checking facility; (cid:131) temporary faults resulting from momentary indication variations, but which cannot be interpreted, stored or transmitted as measurement results. T.2.18 Drift (VIM 5.16) Slow change in a metrological characteristic of a measuring instrument. T.2.19 Installation effect Any difference in performance of the metering module arising between the calibration under ideal conditions and actual conditions of use. This difference may be caused by different flow conditions due to velocity profile, perturbations, or by different working regimes (pulsation, intermittent flow, alternating flow, vibrations, etc.).",
+        "definizione": "T.2.20 Weighted mean error (WME) Weighted combination of errors of a meter or a metering module. The WME is used to adjust the error curve as close as possible to zero. The WME is calculated as follows: n ∑k i ×E i i=1 WME = n ∑k i i=1 Where: (cid:131) n greater than or equal to 6 being the number of measurements i performed at different flowrates Q; i (cid:131) k i being the weighting factors; (cid:131) E i being the error at the flowrate Q. i For each flowrate, k i = Q/Q i max , except for Q i = Q max for which the weighting factor is equal to 0.4. Note: When the specified measuring range of a metering module including only one meter is known beforehand and when this range is smaller than the maximum specified measuring range of the meter, it is recommended to determine the WME and adjust the meter over the actual operating range only and update the markings accordingly.",
+        "dopo": "T.2.21 Durability Capability of an electronic part of the measuring system to keep its performance characteristics over a period of use. T.2.22 Adjustment interval for a calorific value determining device Time interval or number of measurements between two necessary adjustments of a calorific value determining device. T.3 Tests and test conditions T.3.1 Influence quantity (VIM 2.7) Quantity that is not the measurand but which affects the result of the measurement. T.3.2 Influence factor Influence quantity having a value within the rated operating conditions of the measuring system as specified in this Recommendation. T.3.3 Disturbance Influence quantity outside the specified rated operating",
+        "posizione_caratteri": [
+          31745,
+          32645
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.2.20 Weighted mean error (WME) Weighted combination of errors of a meter or a metering module. The WME is used to adjust the error curve as close as possible to zero. The WME is calculated as follows: n ∑k i ×E i i=1 WME = n ∑k i i=1 Where: (cid:131) n greater than or equal to 6 being the number of measurements i performed at different flowrates Q; i (cid:131) k i being the weighting factors; (cid:131) E i being the error at the flowrate Q. i For each flowrate, k i = Q/Q i max , except for Q i = Q max for which the weighting factor is equal to 0.4.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Errore medio ponderato (WME) Combinazione ponderata di errori di un metro o di un modulo di misura. Il WME viene utilizzato per regolare la curva di errore il più vicino possibile a zero. Il WME è calcolato come segue: n ∑k i ×E i=1 WME = n ∑k i=1 Dove: (cid:131) n maggiore o uguale a 6 essendo il numero di misure che ho eseguito a diverse portate Q; i (cid:131) k i essendo i fattori di ponderazione; (cid:131) E i essendo l'errore al flusso Q. i Per ogni flusso, k i = Q",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r140-e07.pdf",
+        "sha256_documento": "ca1ce229561613b9e825fbcb11e0c5ef95e86ab1970e2cc7f1f003d55d3bd120"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È una media degli errori di un contatore del gas misurati a diverse portate, in cui ogni errore pesa in modo diverso a seconda della portata.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r137-1-2 (voce 3.2.5)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r140 (voce T.2.20)"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -45,5 +134,66 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "errore medio ponderato (WME)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.228,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "ambito",
+          "definito",
+          "fattore",
+          "max",
+          "nell",
+          "questa",
+          "raccomandazione",
+          "tasso"
+        ],
+        "solo_nella_seconda": [
+          "131",
+          "calcolato",
+          "cid",
+          "combinazione",
+          "curva",
+          "diverse",
+          "errori",
+          "eseguito",
+          "essendo",
+          "fattori",
+          "maggiore",
+          "metro",
+          "misura",
+          "misure",
+          "modulo",
+          "numero",
+          "piu",
+          "ponderata",
+          "portate",
+          "possibile",
+          "regolare",
+          "segue",
+          "uguale",
+          "utilizzato",
+          "vicino"
+        ],
+        "termine": "weighted-mean-error-wme",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.2.5",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.2.20",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

@@ -1,45 +1,95 @@
 {
- "id": "correlation-matrix",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "correlation matrix"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-18T05:30:00+00:00",
-   "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
-  }
- ],
- "significato_semplice": {
-  "testo": "È una tabella quadrata di numeri che dice quanto le diverse grandezze stimate insieme sono legate tra loro, coppia per coppia.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "scopo": {
-  "testo": "Serve a tenere conto dei legami tra grandezze quando si calcola l'incertezza di misura di più grandezze insieme.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "importanza": {
-  "testo": "Ignorare i legami tra grandezze può dare un'incertezza di misura sbagliata, troppo grande o troppo piccola.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "esempi": {
-  "voci": [
-   "Le stime della lunghezza e della larghezza di un pezzo misurate con lo stesso strumento sono legate: la tabella lo indica."
+  "id": "correlation-matrix",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "correlation matrix"
+  },
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.21",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "factor would exist, and variances of such linear combinations would be positive as expected. Such a procedure is given by the following variant of that in reference [27]. Form the eigendecomposition U x =QDQ(cid:62), where Q is orthonormal and D is the diagonal matrix of eigenvalues of U x . Construct a new diagonal matrix, D(cid:48) say, whichequalsD,butwithelementsthataresmallerthand min replacedbyd min . Here,d min equalstheproductoftheunit roundoff of the computer used and the largest element of D. Subsequent calculations would use a repaired covariance matrix U(cid:48) x formed from U(cid:48) x =QD(cid:48)Q(cid:62). NOTE 5 Certain operations involving U x require positive definiteness.",
+        "definizione": "3.21 correlation matrix symmetricpositivesemi-definitematrixofdimensionN×N associatedwithanestimateofarealvectorquantity of dimension N ×1, containing the correlations associated with pairs of components of the estimate NOTE 1 A correlation matrix R x of dimension N ×N associated with the estimate x of a quantity X has the representation   r(x 1 ,x 1 ) ··· r(x 1 ,x N ) . . R x = . .  ,  . ... .  r(x N ,x 1 ) ··· r(x N ,x N ) where r(x i ,x i ) = 1 and r(x i ,x j ) is the correlation associated with x i and x j . When elements X i and X j of X are uncorrelated, r(x i ,x j )=0 . NOTE 2 Correlations are also known as correlation coefficients. NOTE 3 R x is related to U x (see 3.20) by U x =D x R x D x , where D x is a diagonal matrix of dimension N ×N with diagonal elements u(x 1 ),...,u(x N ). Element (i, j) of U x is given by u(x i ,x j )=r(x i ,x j )u(x i )u(x j ). NOTE 4 AcorrelationmatrixR x ispositivedefiniteorsingular,ifandonlyifthecorrespondingcovariancematrix U x is positive definite or singular, respectively. Certain operations involving R x require positive definiteness. 6 (cid:13)c JCGM 2011— All rights reserved NOTE 5 When presenting numerical values of the off-diagonal elements of a correlation matrix, rounding to three places of decimals is often sufficient. However, if the correlation matrix is close to being singular, more decimal digits needtoberetainedinordertoavoidnumericaldifficultieswhenusingthecorrelationmatrixasinputtoanuncertainty evaluation. The number of decimal digits to be retained depends on the nature of the subsequent calculation, but as a guidecanbetakenasthenumberofdecimaldigitsneededtorepresentthesmallesteigenvalueofthecorrelationmatrix withtwosignificantdecimaldigits. Foracorrelationmatrixofdimension 2×2,theeigenvaluesλ max andλ min are1±|r|, thesmaller,λ min ,being1−|r|,wherer istheoff-diagonalelementofthematrix. Ifacorrelationmatrixisknowntobe singularpriortorounding,roundingtowardszeroreducestheriskthattheroundedmatrixisnotpositivesemi-definite.",
+        "dopo": "3.22 sensitivity matrix matrixofpartialderivativesoffirstorderforarealmeasurementmodelwithrespecttoeithertheinputquantities or the output quantities evaluated at estimates of those quantities NOTE ForN inputquantitiesandmoutputquantities,thesensitivitymatrixwithrespecttoX hasdimensionm×N and that with respect to Y has dimension m×m. 3.23 coverage interval interval containing the true quantity value with a stated probability, based on the information available NOTE 1 Adapted from JCGM 101:2008 definition 3.12. NOTE 2 Theprobabilisticallysymmetriccoverageintervalforascalarquantityistheintervalsuchthattheprobability thatthetruequantityvalueislessthanthesmallestvalueintheintervalisequaltotheprob",
+        "posizione_caratteri": [
+          36519,
+          38555
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.21 correlation matrix symmetricpositivesemi-definitematrixofdimensionN×N associatedwithanestimateofarealvectorquantity of dimension N ×1, containing the correlations associated with pairs of components of the estimate",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "correlazione matrice simmetricopositivasemi-definitematrixofdimensionN×N associata conanestimateofarealvectorquantità della dimensione N ×1, contenente le correlazioni associate a coppie di componenti della stima",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- }
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-18T05:30:00+00:00",
+      "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.21)"
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È una tabella quadrata di numeri che dice quanto le diverse grandezze stimate insieme sono legate tra loro, coppia per coppia.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "scopo": {
+    "testo": "Serve a tenere conto dei legami tra grandezze quando si calcola l'incertezza di misura di più grandezze insieme.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "importanza": {
+    "testo": "Ignorare i legami tra grandezze può dare un'incertezza di misura sbagliata, troppo grande o troppo piccola.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "esempi": {
+    "voci": [
+      "Le stime della lunghezza e della larghezza di un pezzo misurate con lo stesso strumento sono legate: la tabella lo indica."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "termine_tradotto": {
+    "testo": "matrice di correlazione",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
+  }
 }

@@ -8,7 +8,84 @@
   "ambiti": [
     "Strumenti di misura"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r129-1",
+      "riferimento": "Terms and definitions, voce \"test object\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "ment in order that a measuring instrument or measuring system perform as designed [VIM 4.9] reference conditions set of specified values of influence factors fixed to ensure valid intercomparison of results of measurements [VIM 4.11] performance ability of the measuring instrument to accomplish its intended functions 2.4 Testing terms test series of operations intended to verify the compliance of the EUT (equipment under test) with certain requirements test procedure detailed description of the tests test program description of a series of tests for a certain type of equipment performance test test intended to verify whether the EUT is able to accomplish its intended functions",
+        "definizione": "test object object whose dimensions are verified by appropriate reference standards and intended to verify the compliance of the EUT with certain metrological requirements",
+        "dopo": "2.5 Software terms The specific software terminology are as defined in OIML D 31 General requirements for software controlled measuring instruments [6].",
+        "posizione_caratteri": [
+          7858,
+          8030
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "test object object whose dimensions are verified by appropriate reference standards and intended to verify the compliance of the EUT with certain metrological requirements",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "oggetto di prova le cui dimensioni sono verificate da adeguati campione di riferimento e destinate a verificare la conformità dell'UT con determinati requisiti metrologici",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r129-1-e20.pdf",
+        "sha256_documento": "5f06d7e3c23b90d1f63585aeecf4d3d045bccec65ad97b52d05edbb2391056a7"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"test object\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "on the customer’s premises without removing the system from its mounting or by removing the EVSE for testing either on the premises or in a laboratory or shop. [3.40] (Added 2022) test amperes (TA). – The full load current (amperage) specified by the EVSE manufacturer for testing and calibration adjustment. (Example: TA 30). [3.40] (Added 2022) test chain. – A device used for simulated tests consisting of a series of rollers or wheels linked together in such a manner as to assure uniformity of weight and freedom of motion to reduce wear, with consequent loss of weight, to a minimum. [2.21] test liquid. – The liquid used during the test of a device. [3.30, 3.31, 3.34, 3.35, 3.36, 3.37, 3.38]",
+        "definizione": "test object. – An object whose dimensions are verified by appropriate reference standards and intended to verify compliance of the device under test with certain metrological requirements. [5.58]",
+        "dopo": "test puck. – A metal, plastic, or other suitable object that remains stable for the duration of the test, used as a test load to simulate a package. Pucks can be made in a variety of dimensions and have different weights to represent a wide range of package sizes. Metal versions may be covered with rubber cushions to eliminate the possibility of damage to weighing and handling equipment. The puck mass is adjusted to an accuracy specified in N.1.2. Accuracy of Test Pucks or Packages. [2.24] (Amended 2004) test train. – A train consisting of or including reference weight cars and used to test coupled-in-motion railway track scales. The reference weight cars may be placed consecut",
+        "posizione_caratteri": [
+          113110,
+          113306
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "test object. – An object whose dimensions are verified by appropriate reference standards and intended to verify compliance of the device under test with certain metrological requirements. [5.58]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "oggetto di prova. – Oggetto le cui dimensioni sono verificate con campioni di riferimento appropriati, destinato a verificare la conformità dello strumento in prova a determinati requisiti metrologici. [5.58]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È un oggetto le cui dimensioni sono verificate con campioni di riferimento adeguati, usato per provare gli strumenti multidimensionali.",
     "etichetta": "spiegazione della redazione",
@@ -32,6 +109,18 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r129-1 (Terms and definitions, voce \"test object\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"test object\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -54,5 +143,34 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.611,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "adeguati",
+          "campione",
+          "dell",
+          "destinate"
+        ],
+        "solo_nella_seconda": [
+          "appropriati",
+          "campioni",
+          "destinato",
+          "strumento"
+        ],
+        "termine": "test-object",
+        "fonte_1": "oiml-r129-1",
+        "riferimento_1": "Terms and definitions, voce \"test object\"",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"test object\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
   }
 }

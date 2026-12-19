@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d025",
+      "riferimento": "voce 2.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "asure (volume swept through the transducer), N is the number of factored pulses transmitted from the transducer, K tran is the calibration constant for the transducer, K calc is the calibration constant for the calculator/indicator, and E meter is the error of the meter. 2.5 Rangeability Flowmeter rangeability is the ratio of the maximum to minimum flowrate or Reynolds number in the range over which the meter is linear as defined in 2.3. Under certain conditions the meter is, or can be made, usable outside the linear range. As the Reynolds number decreases below the linear limit, the shedding and detection can become increasingly difficult and eventually the shedding can cease.",
+        "definizione": "2.6 Reynolds number The pipe Reynolds number is a dimensionless ratio of inertia to viscous forces which is used as a correlating parameter combining the effects of viscosity, density and pipe line velocity. It is defined as: Re = D × (U/ν) = D × U × (ρ/µ) where: D is the meter bore size, U is the average fluid velocity in the meter, ν is the kinematic viscosity, ρ is the fluid density, and µ is the absolute (dynamic) viscosity.",
+        "dopo": "2.7 Strouhal number The Strouhal number is a dimensionless parameter that is relevant to the separated flow past the bluff body(ies). It relates the measured vortex shedding frequency to the fluid velocity and the bluff body characteristic dimension. In practice the K-factor, which is not dimensionless, replaces the Strouhal number as the significant parameter. The Strouhal number, St, relates the frequency of generated vortices, f, the bluff body characteristic dimension, b, and the average fluid velocity, U. It is given by: St = f × (b/U), or f = St × (U/b) 3 Metrological characteristics 3.1 Attainable accuracy 3.1.1 Accuracy of ± 1 % A meter accuracy of ± 1 % of indicated val",
+        "posizione_caratteri": [
+          8516,
+          8949
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.6 Reynolds number The pipe Reynolds number is a dimensionless ratio of inertia to viscous forces which is used as a correlating parameter combining the effects of viscosity, density and pipe line velocity. It is defined as: Re = D × (U/ν) = D × U × (ρ/µ) where: D is the meter bore size, U is the average fluid velocity in the meter, ν is the kinematic viscosity, ρ is the fluid density, and µ is the absolute (dynamic) viscosity.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Numero di Reynolds Il numero del tubo Reynolds è un rapporto di inerzia a forze viscose che viene utilizzato come parametro di correlazione che combina gli effetti della viscosità, della densità e della velocità della linea del tubo. È definito come: Re = D × (U/ν) = D × U × (ρ/μ) dove: D è la dimensione del foro del metro, U è la velocità media del fluido nel misuratore, / è la viscosità cinematica, ρ è la densità del fluido, e μ è la viscosità assoluta (dinamica).",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d025-e10.pdf",
+        "sha256_documento": "8a5aa676abe9949cfc5d1222fb49527109c675dfe80a8a1d013cfb7a655b0683"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È un numero senza unità di misura che confronta le forze di inerzia e quelle di viscosità di un fluido in un tubo; dipende da diametro, velocità, densità e viscosità del fluido.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d025 (voce 2.6)"
     }
   ],
   "esempi": {
@@ -45,5 +88,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "numero di Reynolds",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.2.8",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ehicle to which the EVSE is connected 2.2.5 voltage circuit connections, components, wiring and cables of the EVSE which provide voltage to the electric vehicle. This includes the power source in DC EVSE (see Figure 2, from the regulated DC output up to and including the connection point) 2.2.6 auxiliary power supply any power source other than the AC mains connection which provides power to any legally relevant functionality of the EVSE 2.2.7 indicating device or display part of the EVSE that implements the client interface either continuously or on demand Note 1: An indicating device may also be used to display other relevant information. Note 2: An indicating device is local to the EVSE.",
+        "definizione": "2.2.8 register, energy accumulation received part of the system that stores the total energy received from EV over all transactions Note: This energy register is the same as the energy received accumulation register in a R 46 compliant meter.",
+        "dopo": "2.2.9 register, energy accumulation delivered part of the system that stores the total energy delivered to EV over all transactions Note: This energy register is the same as the energy delivered accumulation register in a R 46 compliant meter. 2.2.10 register, transaction energy received part of the system that stores the total energy received from EV in a single transaction Note: This energy register is not the same as the energy accumulation register in a R 46 compliant meter. 2.2.11 register, transaction energy delivered part of the system that stores the total energy delivered to EV in a single transaction Note 1: In this Guide unless otherwise noted, register shall mean the",
+        "posizione_caratteri": [
+          17496,
+          17739
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.8 register, energy accumulation received part of the system that stores the total energy received from EV over all transactions",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "registro, accumulo di energia ha ricevuto parte del sistema che memorizza l'energia totale ricevuta da EV su tutte le transazioni",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Nei sistemi di ricarica dei veicoli elettrici, è la parte che conserva il totale dell'energia ricevuta dai veicoli in tutte le transazioni.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.2.8)"
     }
   ],
   "esempi": {
@@ -45,5 +88,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "registro, accumulo di energia ricevuta",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

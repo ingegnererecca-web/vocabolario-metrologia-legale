@@ -8,7 +8,502 @@
   "ambiti": [
     "Principi generali"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.2.13",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "d from EV in a single transaction Note: This energy register is not the same as the energy accumulation register in a R 46 compliant meter. 2.2.11 register, transaction energy delivered part of the system that stores the total energy delivered to EV in a single transaction Note 1: In this Guide unless otherwise noted, register shall mean the transaction energy delivered register. Note 2: This energy register is not the same as the energy accumulation register in a R 46 compliant meter. 2.2.12 adjustment device device or function incorporated in the EVSE that allows the error curve to be shifted with a view to bringing errors (of indication) within the maximum permissible errors",
+        "definizione": "2.2.13 ancillary device device within the EVSE that is not required to be active during the transaction Note: Since the testing used in this Guide is all transactional, any device which is routinely required to be active during a transaction will have its effect tested automatically. Ancillary devices are devices which may or may not be active at any time but which are not used as part of the transactional process. Example: An EVSE might have a display which shows advertisements for a business. This would be an ancillary device.",
+        "dopo": "2.2.14 sub-assembly part of a device having a recognisable function of its own 2.2.15 transaction process of authorising, connecting to the electric vehicle, delivering/receiving energy, terminating the delivery/reception, presenting the information relevant to the process to the customer, transmitting and receiving acknowledgement of receipt of any relevant information 2.2.16 transaction types Three types of transaction are recognised. A single EVSE may participate in more than one type of transaction: 2.2.16.1 ad hoc public transaction transaction for which a recharging service is available to an end user without the need for that end user to register, conclude a written agreement, or ente",
+        "posizione_caratteri": [
+          18783,
+          19318
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.13 ancillary device device within the EVSE that is not required to be active during the transaction",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo ausiliario all'interno dell'EVSE che non è necessario essere attivi durante la transazione",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r035-1",
+      "riferimento": "voce 2.2.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "faces or edges of the measure. 2.2.2 Line measure Length measure which has the principal scale marks formed by two lines, holes or marks. 2.2.3 Composite measure Length measure which has one of the principal scale marks formed by an end surface or edge and the other by a line, hole or mark. 2.2.4 Supplementary devices Devices such as one or more fixed or movable hooks, rings, handles, tips, winding devices, and verniers intended to facilitate and extend the utility of the measure. 2.2.5 Indicating device Part of the measure which displays the measurement result either continuously or on demand. An electronic indicating device shall comprise of a sensor, transducer, calculator and indicator.",
+        "definizione": "2.2.6 Ancillary device Device intended to perform a particular function, directly involved in elaborating, transmitting or displaying results.",
+        "dopo": "2.3 Influences and reference conditions 2.3.1 Influence quantity Quantity that is not the subject of the measurement but which influences the values of the measurand or the indication of the instrument. 2.3.2 Influence factor Influence quantity having a value within the specified rated operating conditions of the instrument. 2.3.3 Disturbance Influence quantity having a value within the limits specified in this Recommendation, but outside the specified rated operating conditions of the instrument. 2.3.4 Rated operating conditions Conditions of use, giving the range of values of influence quantities for which the metrological characteristics are intended to lie within the specified maximum pe",
+        "posizione_caratteri": [
+          12469,
+          12612
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.6 Ancillary device Device intended to perform a particular function, directly involved in elaborating, transmitting or displaying results.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Dispositivo ausiliario Dispositivo destinato a svolgere una funzione particolare, direttamente coinvolto nell'elaborare, trasmettere o visualizzare i risultati.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r035-1-e07.pdf",
+        "sha256_documento": "73110ddffe871a6656a18428a039df2ee451054979b60cb0b655c3bcfe2233f1"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r035-2",
+      "riferimento": "voce 2.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "Part 2 – Test methods 1 Scope This Recommendation is applicable to the type evaluation and initial verification testing of material measures of length for general use, as defined in OIML R 35-1. This Recommendation sets out details of the test program, principles, equipment and procedures to be used for type evaluation and initial verification testing. 2 Terminology Terms conform to the International Vocabulary of Metrology - Basic and general concepts and associated terms (VIM, edition 2007) [1] and to the International Vocabulary of Terms in Legal Metrology (VIML, edition 2000) [2]. In addition, for the purpose of this Recommendation, the terms and definitions given in R 35-1 also apply.",
+        "definizione": "2.1 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying results",
+        "dopo": "2.2 disturbance influence quantity having a value within specified limits but outside the specified rated operating conditions of the measure 2.3 durability ability of the measure to maintain its performance characteristics over a period of use 2.4 equipment under test (EUT) material measure of length; also referred to as the “measure” 2.5 error (of measurement) measured quantity value minus a reference quantity value [1 (VIM 2.16)] 2.6 fault difference between the error of indication and the intrinsic error of a measure 2.7 indicating device part of the measure that indicates or displays the measuring result 2.8 influence factor influence quantity having a value within the spec",
+        "posizione_caratteri": [
+          10575,
+          10715
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying results",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo ausiliario dispositivo destinato a svolgere una funzione particolare, direttamente coinvolto nell'elaborare, trasmettere o visualizzare i risultati",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r035-2-e11.pdf",
+        "sha256_documento": "a2cebde95f8779910a7aeb99f9591f3788939095f2d76ecda7c51fb0e763c655"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r046-1-2",
+      "riferimento": "voce 2.1.19",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ansformer(s) is indicated 2.1.15 register multiplier constant with which the register reading shall be multiplied to obtain the value of the metered energy 2.1.16 meter constant value expressing the relation between the energy registered by the meter and the corresponding value of the test output 2.1.17 test output device which can be used for testing the meter, providing pulses or the means to provide pulses corresponding to the energy measured by the meter 2.1.18 adjustment device device or function incorporated in the meter that allows the error curve to be shifted with a view to bringing errors (of indication) within the maximum permissible errors OIML R 46-1 / R 46-2:2012",
+        "definizione": "2.1.19 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results [OIML V 1:2013, 5.06] Note: An ancillary device is not part of the basic metrology function of a meter.",
+        "dopo": "2.1.20 sub-assembly part of a device having a recognizable function of its own 2.2 Metrological characteristics 2.2.1 current (I) value of the electrical current flowing through the meter Note: The term “current” in this Recommendation indicates r.m.s. (root mean square) values unless otherwise specified. 2.2.2 starting current (I st ) lowest value of current specified by the manufacturer at which the meter should register electrical energy at unity power factor and, for poly-phase meters, with balanced load 2.2.3 minimum current (I min ) lowest value of current at which the meter is specified by the manufacturer to meet the accuracy requirements 2.2.4 transitional current (I tr ) value of c",
+        "posizione_caratteri": [
+          32916,
+          33175
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1.19 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo ausiliario dispositivo destinato a svolgere una funzione particolare, direttamente coinvolto nell'elaborare, trasmettere o visualizzare i risultati di misura",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r046-1-2-e12.pdf",
+        "sha256_documento": "0932df7c8abd1dc7fef4c2b51e58321649804982637f96b3d81298c024113e4d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r049-1",
+      "riferimento": "voce 3.1.8",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "the meter such that the error curve of the meter is generally shifted parallel to itself to fit in the envelope of the maximum permissible error(s) (3.2.5) Note: For the definition of the term “adjustment of a measuring system”, see ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM)3.11, [1]. 3.1.7. correction device device connected to or incorporated in the meter for automatic correction of the volume of water at metering conditions (3.2.11), by taking into account the flow rate (3.3.1) and/or the characteristics of the water to be measured and the pre-established calibration curves Note: For the definition of the term “correction”, see ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 2.53, [1].",
+        "definizione": "3.1.8. ancillary device device intended to perform a specific function, directly involved in elaborating, transmitting or displaying measured values Note 1: For the definition of “measured value”, see ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 2.10, [1]. Note 2: The main ancillary devices are: a) zero-setting device; b) price-indicating device; c) repeating indicating device; d) printing device; e) memory device; f) tariff control device; g) pre-setting device; h) self-service device; i) flow sensor movement detector (for detecting movement of the flow sensor before this is clearly visible on the indicating device); j) remote or automatic reading device (which may be incorporated permanently or added temporarily). Note 3: Depending on national regulations, ancillary devices may be subject to legal metrological control.",
+        "dopo": "3.1.9. tariff control device device that allocates measured values into different registers depending on tariff or other criteria, each register having the possibility to be read individually 3.1.10. pre-setting device device that permits the selection of the quantity of water to be measured and which automatically stops the flow of water after the selected quantity has been measured 3.1.11. associated measuring instrument instrument connected to the calculator (3.1.4) or the correction device (3.1.7) for measuring a quantity, characteristic of water, with a view to making a correction and/or a conversion 3.1.12. meter for two constant partners meter that is permanently installed and only us",
+        "posizione_caratteri": [
+          14361,
+          15209
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.8. ancillary device device intended to perform a specific function, directly involved in elaborating, transmitting or displaying measured values",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo ausiliario dispositivo destinato a svolgere una funzione specifica, direttamente coinvolto nell'elaborare, trasmettere o visualizzare i valori misurati",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r049-1-e24.pdf",
+        "sha256_documento": "9b088e66996e565409c15c33457267855156cd11061e1ded0164c32c1450a0bd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r080-1",
+      "riferimento": "voce 2.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "r the purposes of this Recommendation, the following definitions apply. 2.1 Transportable measuring tank Container, suitable for use as a volume measuring device for liquids, fixed on a truck (or on a railcar) or detachably connected to it, which may be subdivided into several measuring compartments. Note: Hereafter referred to as measuring tank or tank. 2.2 Static measuring system System that comprises a measuring tank, fitted with its ancillary and additional devices. Static measuring systems can also be utilized for measuring the quantity of the liquid in the tank such as the volume at working conditions or at base conditions. Note: Hereafter referred to as measuring system.",
+        "definizione": "2.3 Ancillary device Device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results. Examples of ancillary devices: (cid:131) zero setting device; (cid:131) repeating indicating device; (cid:131) printing device; (cid:131) memory device; (cid:131) price indicating device; (cid:131) conversion device.",
+        "dopo": "2.4 Additional device Part or device, other than an ancillary device, required to ensure correct measurement or intended to facilitate the measuring operations, or which could in any way affect the measurement. Examples of additional devices: (cid:131) manifold; (cid:131) sampling device; (cid:131) gas indicator; (cid:131) sight glass; (cid:131) filter, pump; (cid:131) gas elimination device; (cid:131) device used for the transfer point; (cid:131) anti-swirl device; (cid:131) branches or bypasses; (cid:131) valves, hoses. 2.5 Electronic part Any device, component or measuring element containing electronics. 2.6 Nominal capacity (of the tank or compartment) (V n ) Volume indicated (marked) on",
+        "posizione_caratteri": [
+          9747,
+          10117
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3 Ancillary device Device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Dispositivo ausiliario Dispositivo destinato a svolgere una funzione particolare, direttamente coinvolto nell'elaborare, trasmettere o visualizzare i risultati di misura.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r080-e09.pdf",
+        "sha256_documento": "d58bdf8f1568a70857106cb1f623e7da64fb02649bb8d8ad0dc58dd40be8e6d0"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r085-1-2",
+      "riferimento": "voce 3.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "neral Terms in Metrology (VIM) [1], to the International Vocabulary of Terms in Legal Metrology (VIML) [2], and to OIML D 11 General requirements for electronic measuring instruments [3] (see also Figure 1 in clause 4). In addition, for the purposes of this Recommendation, the definitions below apply. 3.1 Automatic level gauge (ALG) Instrument intended to measure automatically and display the level of the liquid contained in a tank with respect to a fixed reference. An automatic level gauge includes at least a liquid level sensor, a transducer, and an indicating device. 3.2 Electronic automatic level gauge Automatic level gauge using electronic means and/or equipped with electronic devices.",
+        "definizione": "3.3 Ancillary device Device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results. Examples: (cid:131) repeating indicating device; (cid:131) printing device; (cid:131) memory device; (cid:131) conversion device. Note: For the purpose of this Recommendation ancillary equipment, in so far as it is subject to metrological control, is considered to be part of the ALG.",
+        "dopo": "3.4 Liquid level sensor Element that senses the presence of the liquid surface and gives information on its level. 3.5 Transducer Device that provides an output quantity, having a determined relationship to the input quantity. 3.6 Correction sensor Sensor that measures a relevant property of the liquid and/or the medium above the liquid level for the purpose of applying a correction to the liquid level measurement. OIML R 85-1 & 2:2008 (E) 3.7 Calculator Part of the ALG that receives the output signals from the transducer and, if applicable, from ancillary devices and/or other devices, processes them and, if appropriate, stores the results in memory until they are used. In addit",
+        "posizione_caratteri": [
+          9942,
+          10380
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3 Ancillary device Device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Dispositivo ausiliario Dispositivo destinato a svolgere una funzione particolare, direttamente coinvolto nell'elaborare, trasmettere o visualizzare i risultati di misura.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r085-1-2-e08.pdf",
+        "sha256_documento": "a1581cc69278e9c43e56a3d37d101e632fa7a60160320887aafa3d7b427d9840"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r125",
+      "riferimento": "voce T.9.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "nside surface of the tank if a datum plate is not provided. T.7 Processor A device which contains all the necessary information and receives all the necessary signals from the transducers thus enabling it to calculate the mass contained in the tank as well as other quantities. It may also store information, provide checking facilities for the information and communicate with ancillary devices. T.8 Indicator A device which displays the mass calculated by the processor and other quantities. It may or may not be part of the processor. T.9 Device A part of an instrument that performs a specific function. It is usually manufactured as a separate unit and is capable of being independently tested.",
+        "definizione": "T.9.1 Ancillary device A device associated with the instrument which is intended to perform a specific function, e.g. a repeat indication device, ticket printer, card reader, data input terminal, etc.",
+        "dopo": "T.9.2 Additional device A device other than an ancillary device, required to ensure the correct metrological performance of the system, e.g. valves allowing verification of pressure transducers, atmospheric pressure balancing pipes between pressure transducers, etc. OIMLR 125: 1998 (E) T.10 Vertical cylindrical tank A tank whose horizontal cross-section is a circle and whose walls are vertical. T.11 External floating roof A tank roof which forms part of the external surfaces of the tank but which floats freely on the surface of the liquid, except at low levels when the weight of the roof is taken on its supports on the tank bottom. T.12 Internal floating roof A tank roof which f",
+        "posizione_caratteri": [
+          14460,
+          14661
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.9.1 Ancillary device A device associated with the instrument which is intended to perform a specific function, e.g. a repeat indication device, ticket printer, card reader, data input terminal, etc.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Dispositivo ausiliario Un dispositivo associato allo strumento che è destinato a svolgere una funzione specifica, ad esempio un dispositivo di indicazione ripetitiva, stampante di biglietti, lettore di schede, terminale di ingresso dati, ecc.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r125-e98.pdf",
+        "sha256_documento": "cc23c56630e5257d670e271938b446066bb83f6344c9690ea9346deb8d360d89"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r129-1",
+      "riferimento": "Terms and definitions, voce \"ancillary device\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "d dimension that is oriented 90 degrees relative to the length and width device identifiable instrument or part of an instrument or family of instruments that performs a specific function or functions [OIML D 11, 3.3 [5]] Note: A device may be a stand-alone and complete measuring instrument (for example: counter scale, electricity meter) or part of a measuring instrument (for example: printer, indicator). measuring instrument device used for making measurements, alone or in conjunction with one or more supplementary devices [VIM 3.1] Note: A measuring instrument that can be used alone is a measuring system. indicator device that displays the measured dimensions and any associated quantities",
+        "definizione": "ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results [VIML 5.06]",
+        "dopo": "Note 1: An ancillary device may or may not be subject to legal metrological control according to its function in the measuring system or to national regulations. Note 2: Main ancillary devices are: • zero-setting device; • repeating indicating device; • printing device; • memory device; • price indicating device; • totalising indicating device; • pre-setting device; • self-service device. semi-automatic instrument instrument requiring the intervention of an operator to carry out the measurements but that automatically determines the results automatic instrument instrument that measures without the intervention of an operator multi-interval instrument measuring instrument having",
+        "posizione_caratteri": [
+          1510,
+          1670
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results [VIML 5.06]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo ausiliario destinato a svolgere una funzione particolare, direttamente coinvolto nell'elaborazione, trasmissione o visualizzazione dei risultati di misura [VIML 5.06]",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r129-1-e20.pdf",
+        "sha256_documento": "5f06d7e3c23b90d1f63585aeecf4d3d045bccec65ad97b52d05edbb2391056a7"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r137-1-2",
+      "riferimento": "voce 3.1.8",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "signals from the measuring transducer(s) and, possibly, associated measuring instruments, transforms them and, if appropriate, stores the results in memory until they are used. In addition, the calculator may be capable of communicating both ways with ancillary devices 3.1.6 indicating or displaying device part of the gas meter which displays the measurement results, either continuously or on demand Note: A printing device, which provides an indication at the end of the measurement, is not an indicating device. 3.1.7 correction device device intended for correction of known errors as a function of e.g. flow rate, Reynolds number (curve linearization), or density, pressure and/or temperature",
+        "definizione": "3.1.8 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results The main ancillary devices are: a) repeating indicating device, b) printing device, c) memory device, and d) communication device. Note 1: An ancillary device is not necessarily subject to metrological control. Note 2: An ancillary device may be integrated in the gas meter. OIML R 137-1&2:2012 (E)",
+        "dopo": "3.1.9 associated measuring instrument instrument connected to the calculator or the correction device for measuring certain gas properties, for the purpose of making a correction 3.1.10 equipment under test (EUT) (part of the) gas meter and/or associated devices which is exposed to one of the tests 3.1.11 family of gas meters group of gas meters of different sizes and/or different flow rates, in which all the meters shall have the following characteristics: • the same manufacturer, • geometric similarity of the measuring part, • the same metering principle, • roughly the same ratios Q max /Q min and Q max /Q, t • the same accuracy class, • the same electronic device (see 3.5.2) for each mete",
+        "posizione_caratteri": [
+          21640,
+          22107
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.8 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results The main ancillary devices are: a) repeating indicating device, b) printing device, c) memory device, and d) communication device.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo ausiliario dispositivo destinato a svolgere una funzione particolare, direttamente coinvolto nell'elaborazione, trasmissione o visualizzazione dei risultati di misura. I principali dispositivi ausiliari sono: a) dispositivo indicatore ripetitore, b) dispositivo di stampa, c) dispositivo di memoria e d) dispositivo di comunicazione.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r137-1-2-e12.pdf",
+        "sha256_documento": "e33ed254c1abde7aea4dc5647dc20c59794edbc5f4480f1e2ea649d7cc2299f9"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r139-1",
+      "riferimento": "Terms and definitions, voce \"ancillary device\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "ceives the output signals from the transducer(s) and, possibly, from associated measuring instruments, transforms them and, if appropriate, stores the results in memory until they are used operational calculator optional part of the meter that receives the digital output signals from the metering calculator and, possibly, from associated measuring instruments, which processes them into data for the indicating device indicating device part of the measuring instrument (meter) which displays the measurement results, either continuously or on demand [OIML V 1:2013, 5.04] Note: A printing device is not an indicating device, although a printed measurement result is considered to be an indication.",
+        "definizione": "ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results",
+        "dopo": "[OIML V 1:2013, 5.06] Note 1: An ancillary device may or may not be subject to legal metrology control according to its function in the measuring system or to national regulations. Note 2: Main ancillary devices are: a) zero-setting device; b) repeating indicating device; c) printing device; d) memory device; e) price indicating device; f) totalizing indicating device; g) presetting device; h) self-service device. additional device part or a device, other than an ancillary device, required to ensure correct measurement or intended to facilitate the measuring operations, or which could in any way affect the measurement Note: Main additional devices are: a) filter; b) device used for the trans",
+        "posizione_caratteri": [
+          5755,
+          5903
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo ausiliario dispositivo destinato a svolgere una funzione particolare, direttamente coinvolto nell'elaborare, trasmettere o visualizzare i risultati di misura",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r139-1-e18.pdf",
+        "sha256_documento": "ea4772a5d73ebcc2d5c2f57b63f5003320c7a95c701381fc897d87a1b1eea3ec"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.805,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r140",
+      "riferimento": "voce T.1.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "asuring instruments, transforms them, and, if appropriate, stores the results in memory until they are used. In addition, the calculator may be capable of transmitting and receiving data from peripheral equipment. Note: A measuring system may have one, two or more calculators, for instance a mechanical calculator to produce the volume at metering conditions and which transmits the value to a mechanical indicating device, an electronic calculator which also calculates the volume at metering conditions, associated with an electronic indicating device, and another one to calculate the converted value. T.1.4 Indicating device Part of a measuring instrument that displays the measurement results.",
+        "definizione": "T.1.5 Ancillary device Device, other than the main indicating device, connected to a calculator, intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results. Main ancillary devices are: (cid:131) repeating indicating device; (cid:131) printing device; (cid:131) memory device; (cid:131) totalizing indicating device; (cid:131) conversion device. Notes: 1 An ancillary device may or may not be subject to legal metrology control according to its function in the measuring system or to national regulations. 2 An ancillary device may be integrated into the calculator, into the meter, or constitutes peripheral equipment linked to the calculator by means of an interface.",
+        "dopo": "T.1.6 Additional device Element or device, other than ancillary, required to ensure correct measurement or intended to facilitate the measuring operations, or which could in any way affect the measurement. Examples of additional devices are: (cid:131) filter; (cid:131) flow conditioning device; (cid:131) branch or by-pass line; (cid:131) valves; (cid:131) pressure reduction devices located upstream or downstream of the meter; (cid:131) sampling systems; (cid:131) piping. T.1.7 Measuring system System which comprises the metering module (see T.1.8), and all the ancillary devices and additional devices and, when appropriate, a documented provisions system ensuring the quality and the traceabil",
+        "posizione_caratteri": [
+          17973,
+          18720
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.1.5 Ancillary device Device, other than the main indicating device, connected to a calculator, intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results. Main ancillary devices are: (cid:131) repeating indicating device; (cid:131) printing device; (cid:131) memory device; (cid:131) totalizing indicating device; (cid:131) conversion device. Notes: 1 An ancillary device may or may not be subject to legal metrology control according to its function in the measuring system or to national regulations. 2 An ancillary device may be integrated into the calculator, into the meter, or constitutes peripheral equipment linked to the calculator by means of an interface.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Dispositivo ausiliario, diverso dal dispositivo principale di indicazione, connesso a un calcolatore, destinato a svolgere una funzione particolare, direttamente coinvolto nell'elaborazione, trasmissione o visualizzazione dei risultati di misura. I principali dispositivi ausiliari sono: (cid:131) che ripete il dispositivo indicante; (cid:131) dispositivo di stampa; (cid:131) dispositivo di memoria; (cid:131) totalizzando il dispositivo indicatore; (cid:131) dispositivo di conversione. Note: 1 Un dispositivo ausiliario può o non può essere soggetto al controllo della metrologia legale secondo la sua funzione nel sistema di misura o alle normative nazionali. 2 Un dispositivo ausiliario può essere integrato nel calcolatore, nel misuratore, o costituisce apparecchiature periferiche collegate al calcolatore per mezzo di un'interfaccia.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r140-e07.pdf",
+        "sha256_documento": "ca1ce229561613b9e825fbcb11e0c5ef95e86ab1970e2cc7f1f003d55d3bd120"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 5.06",
+      "pagina": 32,
+      "estratto_fonte": {
+        "prima": "priate unit, used for the classification and verification of an instrument 5.03 number of verification scale intervals quotient of the maximum capacity of a balance, “Max” and the verification scale interval, “e”: n = Max / e Note 1 This term applies to weighing instruments. Note 2 “Max” and “e” have to be in the same unit. 5.04 indicating device part of the measuring instrument which displays the measurement results either continuously or on demand Note A printing device is not an indicating device, although a printed measurement result is considered to be an indication. 5.05 primary indication indication (displayed, printed or memorized) subject to legal metrological control",
+        "definizione": "5.06 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results Note 1 An ancillary device may or may not be subject to legal metrological control according to its function in the measuring system or to national regulations. Note 2 Main ancillary devices are: • zero setting device; • repeating indicating device; • printing device; • memory device; • price indicating device; • totalizing indicating device; • pre-setting device; • self-service device.",
+        "dopo": "5.07 checking facility facility that is incorporated in a measuring instrument and which enables significant faults to be detected and acted upon Note “Acted upon” refers to any adequate response by the measuring instrument (luminous signal, acoustic signal, prevention of the measurement process, etc.). 5.08 control instrument weighing instrument used to determine the conventional value of the mass of the test load(s) Note 1 Control instruments used for testing may be • separate from the instrument being tested, or • integral, when a static weighing mode is provided by the instrument being tested. Note 2 This term is applicable for weighing instruments. 5.09 associated measurin",
+        "posizione_caratteri": [
+          34404,
+          34947
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "5.06 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo ausiliario dispositivo destinato a svolgere una funzione particolare, direttamente coinvolto nell'elaborare, trasmettere o visualizzare i risultati di misura",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È un dispositivo che svolge una funzione particolare e partecipa direttamente a elaborare, trasmettere o mostrare i risultati di misura (stampante, display ripetitore, calcolatore).",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +531,62 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.2.13)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r035-1 (voce 2.2.6)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r035-2 (voce 2.1)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r046-1-2 (voce 2.1.19)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r049-1 (voce 3.1.8)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r080-1 (voce 2.3)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r085-1-2 (voce 3.3)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r125 (voce T.9.1)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r129-1 (Terms and definitions, voce \"ancillary device\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r137-1-2 (voce 3.1.8)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r139-1 (Terms and definitions, voce \"ancillary device\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r140 (voce T.1.5)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 5.06)"
+    },
+    {
+      "quando": "2026-12-19T12:09:04+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -52,5 +603,2298 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:04+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.125,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "attivi",
+          "dell",
+          "durante",
+          "essere",
+          "evse",
+          "interno",
+          "necessario",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "coinvolto",
+          "destinato",
+          "direttamente",
+          "elaborare",
+          "funzione",
+          "nell",
+          "particolare",
+          "risultati",
+          "svolgere",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.13",
+        "fonte_2": "oiml-r035-1",
+        "riferimento_2": "voce 2.2.6",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.125,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "attivi",
+          "dell",
+          "durante",
+          "essere",
+          "evse",
+          "interno",
+          "necessario",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "coinvolto",
+          "destinato",
+          "direttamente",
+          "elaborare",
+          "funzione",
+          "nell",
+          "particolare",
+          "risultati",
+          "svolgere",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.13",
+        "fonte_2": "oiml-r035-2",
+        "riferimento_2": "voce 2.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.12,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "attivi",
+          "dell",
+          "durante",
+          "essere",
+          "evse",
+          "interno",
+          "necessario",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "coinvolto",
+          "destinato",
+          "direttamente",
+          "elaborare",
+          "funzione",
+          "misura",
+          "nell",
+          "particolare",
+          "risultati",
+          "svolgere",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.13",
+        "fonte_2": "oiml-r046-1-2",
+        "riferimento_2": "voce 2.1.19",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.12,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "attivi",
+          "dell",
+          "durante",
+          "essere",
+          "evse",
+          "interno",
+          "necessario",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "coinvolto",
+          "destinato",
+          "direttamente",
+          "elaborare",
+          "funzione",
+          "misurati",
+          "nell",
+          "specifica",
+          "svolgere",
+          "trasmettere",
+          "valori",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.13",
+        "fonte_2": "oiml-r049-1",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.12,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "attivi",
+          "dell",
+          "durante",
+          "essere",
+          "evse",
+          "interno",
+          "necessario",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "coinvolto",
+          "destinato",
+          "direttamente",
+          "elaborare",
+          "funzione",
+          "misura",
+          "nell",
+          "particolare",
+          "risultati",
+          "svolgere",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.13",
+        "fonte_2": "oiml-r080-1",
+        "riferimento_2": "voce 2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.12,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "attivi",
+          "dell",
+          "durante",
+          "essere",
+          "evse",
+          "interno",
+          "necessario",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "coinvolto",
+          "destinato",
+          "direttamente",
+          "elaborare",
+          "funzione",
+          "misura",
+          "nell",
+          "particolare",
+          "risultati",
+          "svolgere",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.13",
+        "fonte_2": "oiml-r085-1-2",
+        "riferimento_2": "voce 3.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.098,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "attivi",
+          "dell",
+          "durante",
+          "essere",
+          "evse",
+          "interno",
+          "necessario",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "associato",
+          "biglietti",
+          "dati",
+          "destinato",
+          "ecc",
+          "esempio",
+          "funzione",
+          "indicazione",
+          "ingresso",
+          "lettore",
+          "ripetitiva",
+          "schede",
+          "specifica",
+          "stampante",
+          "strumento",
+          "svolgere",
+          "terminale"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.13",
+        "fonte_2": "oiml-r125",
+        "riferimento_2": "voce T.9.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.119,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "attivi",
+          "dell",
+          "durante",
+          "essere",
+          "evse",
+          "interno",
+          "necessario",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "coinvolto",
+          "destinato",
+          "direttamente",
+          "elaborazione",
+          "funzione",
+          "misura",
+          "nell",
+          "particolare",
+          "risultati",
+          "svolgere",
+          "trasmissione",
+          "viml",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.13",
+        "fonte_2": "oiml-r129-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.085,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "attivi",
+          "dell",
+          "durante",
+          "essere",
+          "evse",
+          "interno",
+          "necessario",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "ausiliari",
+          "coinvolto",
+          "comunicazione",
+          "destinato",
+          "direttamente",
+          "dispositivi",
+          "elaborazione",
+          "funzione",
+          "indicatore",
+          "memoria",
+          "misura",
+          "nell",
+          "particolare",
+          "principali",
+          "ripetitore",
+          "risultati",
+          "stampa",
+          "svolgere",
+          "trasmissione",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.13",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.12,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "attivi",
+          "dell",
+          "durante",
+          "essere",
+          "evse",
+          "interno",
+          "necessario",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "coinvolto",
+          "destinato",
+          "direttamente",
+          "elaborare",
+          "funzione",
+          "misura",
+          "nell",
+          "particolare",
+          "risultati",
+          "svolgere",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.13",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.06,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "attivi",
+          "dell",
+          "durante",
+          "evse",
+          "interno",
+          "necessario",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "131",
+          "apparecchiature",
+          "ausiliari",
+          "calcolatore",
+          "cid",
+          "coinvolto",
+          "collegate",
+          "connesso",
+          "controllo",
+          "conversione",
+          "costituisce",
+          "destinato",
+          "direttamente",
+          "dispositivi",
+          "diverso",
+          "elaborazione",
+          "funzione",
+          "indicante",
+          "indicatore",
+          "indicazione",
+          "integrato",
+          "interfaccia",
+          "legale",
+          "memoria",
+          "metrologia"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.13",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.12,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "attivi",
+          "dell",
+          "durante",
+          "essere",
+          "evse",
+          "interno",
+          "necessario",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "coinvolto",
+          "destinato",
+          "direttamente",
+          "elaborare",
+          "funzione",
+          "misura",
+          "nell",
+          "particolare",
+          "risultati",
+          "svolgere",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.13",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.2.6",
+        "fonte_2": "oiml-r035-2",
+        "riferimento_2": "voce 2.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.947,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "misura"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.2.6",
+        "fonte_2": "oiml-r046-1-2",
+        "riferimento_2": "voce 2.1.19",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.758,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "particolare",
+          "risultati"
+        ],
+        "solo_nella_seconda": [
+          "misurati",
+          "specifica",
+          "valori"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.2.6",
+        "fonte_2": "oiml-r049-1",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.947,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "misura"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.2.6",
+        "fonte_2": "oiml-r080-1",
+        "riferimento_2": "voce 2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.947,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "misura"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.2.6",
+        "fonte_2": "oiml-r085-1-2",
+        "riferimento_2": "voce 3.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.264,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "coinvolto",
+          "direttamente",
+          "elaborare",
+          "nell",
+          "particolare",
+          "risultati",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "associato",
+          "biglietti",
+          "dati",
+          "ecc",
+          "esempio",
+          "indicazione",
+          "ingresso",
+          "lettore",
+          "ripetitiva",
+          "schede",
+          "specifica",
+          "stampante",
+          "strumento",
+          "terminale"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.2.6",
+        "fonte_2": "oiml-r125",
+        "riferimento_2": "voce T.9.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.623,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "elaborazione",
+          "misura",
+          "trasmissione",
+          "viml",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.2.6",
+        "fonte_2": "oiml-r129-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.468,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "ausiliari",
+          "comunicazione",
+          "dispositivi",
+          "elaborazione",
+          "indicatore",
+          "memoria",
+          "misura",
+          "principali",
+          "ripetitore",
+          "stampa",
+          "trasmissione",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.2.6",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.947,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "misura"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.2.6",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.215,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "131",
+          "apparecchiature",
+          "ausiliari",
+          "calcolatore",
+          "cid",
+          "collegate",
+          "connesso",
+          "controllo",
+          "conversione",
+          "costituisce",
+          "dispositivi",
+          "diverso",
+          "elaborazione",
+          "essere",
+          "indicante",
+          "indicatore",
+          "indicazione",
+          "integrato",
+          "interfaccia",
+          "legale",
+          "memoria",
+          "metrologia",
+          "mezzo",
+          "misura",
+          "misuratore"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.2.6",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.947,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "misura"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.2.6",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.947,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "misura"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.1",
+        "fonte_2": "oiml-r046-1-2",
+        "riferimento_2": "voce 2.1.19",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.758,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "particolare",
+          "risultati"
+        ],
+        "solo_nella_seconda": [
+          "misurati",
+          "specifica",
+          "valori"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.1",
+        "fonte_2": "oiml-r049-1",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.947,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "misura"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.1",
+        "fonte_2": "oiml-r080-1",
+        "riferimento_2": "voce 2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.947,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "misura"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.1",
+        "fonte_2": "oiml-r085-1-2",
+        "riferimento_2": "voce 3.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.264,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "coinvolto",
+          "direttamente",
+          "elaborare",
+          "nell",
+          "particolare",
+          "risultati",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "associato",
+          "biglietti",
+          "dati",
+          "ecc",
+          "esempio",
+          "indicazione",
+          "ingresso",
+          "lettore",
+          "ripetitiva",
+          "schede",
+          "specifica",
+          "stampante",
+          "strumento",
+          "terminale"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.1",
+        "fonte_2": "oiml-r125",
+        "riferimento_2": "voce T.9.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.623,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "elaborazione",
+          "misura",
+          "trasmissione",
+          "viml",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.1",
+        "fonte_2": "oiml-r129-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.468,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "ausiliari",
+          "comunicazione",
+          "dispositivi",
+          "elaborazione",
+          "indicatore",
+          "memoria",
+          "misura",
+          "principali",
+          "ripetitore",
+          "stampa",
+          "trasmissione",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.1",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.947,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "misura"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.1",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.215,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "131",
+          "apparecchiature",
+          "ausiliari",
+          "calcolatore",
+          "cid",
+          "collegate",
+          "connesso",
+          "controllo",
+          "conversione",
+          "costituisce",
+          "dispositivi",
+          "diverso",
+          "elaborazione",
+          "essere",
+          "indicante",
+          "indicatore",
+          "indicazione",
+          "integrato",
+          "interfaccia",
+          "legale",
+          "memoria",
+          "metrologia",
+          "mezzo",
+          "misura",
+          "misuratore"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.1",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.947,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "misura"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.1",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.724,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "misura",
+          "particolare",
+          "risultati"
+        ],
+        "solo_nella_seconda": [
+          "misurati",
+          "specifica",
+          "valori"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.1.19",
+        "fonte_2": "oiml-r049-1",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.1.19",
+        "fonte_2": "oiml-r080-1",
+        "riferimento_2": "voce 2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.1.19",
+        "fonte_2": "oiml-r085-1-2",
+        "riferimento_2": "voce 3.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.256,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "coinvolto",
+          "direttamente",
+          "elaborare",
+          "misura",
+          "nell",
+          "particolare",
+          "risultati",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "associato",
+          "biglietti",
+          "dati",
+          "ecc",
+          "esempio",
+          "indicazione",
+          "ingresso",
+          "lettore",
+          "ripetitiva",
+          "schede",
+          "specifica",
+          "stampante",
+          "strumento",
+          "terminale"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.1.19",
+        "fonte_2": "oiml-r125",
+        "riferimento_2": "voce T.9.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.672,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "elaborazione",
+          "trasmissione",
+          "viml",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.1.19",
+        "fonte_2": "oiml-r129-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.506,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "ausiliari",
+          "comunicazione",
+          "dispositivi",
+          "elaborazione",
+          "indicatore",
+          "memoria",
+          "principali",
+          "ripetitore",
+          "stampa",
+          "trasmissione",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.1.19",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.1.19",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.234,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "131",
+          "apparecchiature",
+          "ausiliari",
+          "calcolatore",
+          "cid",
+          "collegate",
+          "connesso",
+          "controllo",
+          "conversione",
+          "costituisce",
+          "dispositivi",
+          "diverso",
+          "elaborazione",
+          "essere",
+          "indicante",
+          "indicatore",
+          "indicazione",
+          "integrato",
+          "interfaccia",
+          "legale",
+          "memoria",
+          "metrologia",
+          "mezzo",
+          "misuratore",
+          "nazionali"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.1.19",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.1.19",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.724,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "misurati",
+          "specifica",
+          "valori"
+        ],
+        "solo_nella_seconda": [
+          "misura",
+          "particolare",
+          "risultati"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.8",
+        "fonte_2": "oiml-r080-1",
+        "riferimento_2": "voce 2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.724,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "misurati",
+          "specifica",
+          "valori"
+        ],
+        "solo_nella_seconda": [
+          "misura",
+          "particolare",
+          "risultati"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.8",
+        "fonte_2": "oiml-r085-1-2",
+        "riferimento_2": "voce 3.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.306,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "coinvolto",
+          "direttamente",
+          "elaborare",
+          "misurati",
+          "nell",
+          "trasmettere",
+          "valori",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "associato",
+          "biglietti",
+          "dati",
+          "ecc",
+          "esempio",
+          "indicazione",
+          "ingresso",
+          "lettore",
+          "ripetitiva",
+          "schede",
+          "stampante",
+          "strumento",
+          "terminale"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.8",
+        "fonte_2": "oiml-r125",
+        "riferimento_2": "voce T.9.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.457,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborare",
+          "misurati",
+          "specifica",
+          "trasmettere",
+          "valori",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "elaborazione",
+          "misura",
+          "particolare",
+          "risultati",
+          "trasmissione",
+          "viml",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.8",
+        "fonte_2": "oiml-r129-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.357,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "elaborare",
+          "misurati",
+          "specifica",
+          "trasmettere",
+          "valori",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "ausiliari",
+          "comunicazione",
+          "dispositivi",
+          "elaborazione",
+          "indicatore",
+          "memoria",
+          "misura",
+          "particolare",
+          "principali",
+          "ripetitore",
+          "risultati",
+          "stampa",
+          "trasmissione",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.8",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.724,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "misurati",
+          "specifica",
+          "valori"
+        ],
+        "solo_nella_seconda": [
+          "misura",
+          "particolare",
+          "risultati"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.8",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.169,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "elaborare",
+          "misurati",
+          "specifica",
+          "trasmettere",
+          "valori",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "131",
+          "apparecchiature",
+          "ausiliari",
+          "calcolatore",
+          "cid",
+          "collegate",
+          "connesso",
+          "controllo",
+          "conversione",
+          "costituisce",
+          "dispositivi",
+          "diverso",
+          "elaborazione",
+          "essere",
+          "indicante",
+          "indicatore",
+          "indicazione",
+          "integrato",
+          "interfaccia",
+          "legale",
+          "memoria",
+          "metrologia",
+          "mezzo",
+          "misura",
+          "misuratore"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.8",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.724,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "misurati",
+          "specifica",
+          "valori"
+        ],
+        "solo_nella_seconda": [
+          "misura",
+          "particolare",
+          "risultati"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.8",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.3",
+        "fonte_2": "oiml-r085-1-2",
+        "riferimento_2": "voce 3.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.256,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "coinvolto",
+          "direttamente",
+          "elaborare",
+          "misura",
+          "nell",
+          "particolare",
+          "risultati",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "associato",
+          "biglietti",
+          "dati",
+          "ecc",
+          "esempio",
+          "indicazione",
+          "ingresso",
+          "lettore",
+          "ripetitiva",
+          "schede",
+          "specifica",
+          "stampante",
+          "strumento",
+          "terminale"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.3",
+        "fonte_2": "oiml-r125",
+        "riferimento_2": "voce T.9.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.672,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "elaborazione",
+          "trasmissione",
+          "viml",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.3",
+        "fonte_2": "oiml-r129-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.506,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "ausiliari",
+          "comunicazione",
+          "dispositivi",
+          "elaborazione",
+          "indicatore",
+          "memoria",
+          "principali",
+          "ripetitore",
+          "stampa",
+          "trasmissione",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.3",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.3",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.234,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "131",
+          "apparecchiature",
+          "ausiliari",
+          "calcolatore",
+          "cid",
+          "collegate",
+          "connesso",
+          "controllo",
+          "conversione",
+          "costituisce",
+          "dispositivi",
+          "diverso",
+          "elaborazione",
+          "essere",
+          "indicante",
+          "indicatore",
+          "indicazione",
+          "integrato",
+          "interfaccia",
+          "legale",
+          "memoria",
+          "metrologia",
+          "mezzo",
+          "misuratore",
+          "nazionali"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.3",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.3",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.256,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "coinvolto",
+          "direttamente",
+          "elaborare",
+          "misura",
+          "nell",
+          "particolare",
+          "risultati",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "associato",
+          "biglietti",
+          "dati",
+          "ecc",
+          "esempio",
+          "indicazione",
+          "ingresso",
+          "lettore",
+          "ripetitiva",
+          "schede",
+          "specifica",
+          "stampante",
+          "strumento",
+          "terminale"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.3",
+        "fonte_2": "oiml-r125",
+        "riferimento_2": "voce T.9.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.672,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "elaborazione",
+          "trasmissione",
+          "viml",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.3",
+        "fonte_2": "oiml-r129-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.506,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "ausiliari",
+          "comunicazione",
+          "dispositivi",
+          "elaborazione",
+          "indicatore",
+          "memoria",
+          "principali",
+          "ripetitore",
+          "stampa",
+          "trasmissione",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.3",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.3",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.234,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "131",
+          "apparecchiature",
+          "ausiliari",
+          "calcolatore",
+          "cid",
+          "collegate",
+          "connesso",
+          "controllo",
+          "conversione",
+          "costituisce",
+          "dispositivi",
+          "diverso",
+          "elaborazione",
+          "essere",
+          "indicante",
+          "indicatore",
+          "indicazione",
+          "integrato",
+          "interfaccia",
+          "legale",
+          "memoria",
+          "metrologia",
+          "mezzo",
+          "misuratore",
+          "nazionali"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.3",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.3",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.225,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associato",
+          "biglietti",
+          "dati",
+          "ecc",
+          "esempio",
+          "indicazione",
+          "ingresso",
+          "lettore",
+          "ripetitiva",
+          "schede",
+          "specifica",
+          "stampante",
+          "strumento",
+          "terminale"
+        ],
+        "solo_nella_seconda": [
+          "coinvolto",
+          "direttamente",
+          "elaborazione",
+          "misura",
+          "nell",
+          "particolare",
+          "risultati",
+          "trasmissione",
+          "viml",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r125",
+        "riferimento_1": "voce T.9.1",
+        "fonte_2": "oiml-r129-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.215,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associato",
+          "biglietti",
+          "dati",
+          "ecc",
+          "esempio",
+          "indicazione",
+          "ingresso",
+          "lettore",
+          "ripetitiva",
+          "schede",
+          "specifica",
+          "stampante",
+          "strumento",
+          "terminale"
+        ],
+        "solo_nella_seconda": [
+          "ausiliari",
+          "coinvolto",
+          "comunicazione",
+          "direttamente",
+          "dispositivi",
+          "elaborazione",
+          "indicatore",
+          "memoria",
+          "misura",
+          "nell",
+          "particolare",
+          "principali",
+          "ripetitore",
+          "risultati",
+          "stampa",
+          "trasmissione",
+          "visualizzazione"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r125",
+        "riferimento_1": "voce T.9.1",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.256,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associato",
+          "biglietti",
+          "dati",
+          "ecc",
+          "esempio",
+          "indicazione",
+          "ingresso",
+          "lettore",
+          "ripetitiva",
+          "schede",
+          "specifica",
+          "stampante",
+          "strumento",
+          "terminale"
+        ],
+        "solo_nella_seconda": [
+          "coinvolto",
+          "direttamente",
+          "elaborare",
+          "misura",
+          "nell",
+          "particolare",
+          "risultati",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r125",
+        "riferimento_1": "voce T.9.1",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.119,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associato",
+          "biglietti",
+          "dati",
+          "ecc",
+          "esempio",
+          "ingresso",
+          "lettore",
+          "ripetitiva",
+          "schede",
+          "specifica",
+          "stampante",
+          "strumento",
+          "terminale"
+        ],
+        "solo_nella_seconda": [
+          "131",
+          "apparecchiature",
+          "ausiliari",
+          "calcolatore",
+          "cid",
+          "coinvolto",
+          "collegate",
+          "connesso",
+          "controllo",
+          "conversione",
+          "costituisce",
+          "direttamente",
+          "dispositivi",
+          "diverso",
+          "elaborazione",
+          "essere",
+          "indicante",
+          "indicatore",
+          "integrato",
+          "interfaccia",
+          "legale",
+          "memoria",
+          "metrologia",
+          "mezzo",
+          "misura"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r125",
+        "riferimento_1": "voce T.9.1",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.256,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associato",
+          "biglietti",
+          "dati",
+          "ecc",
+          "esempio",
+          "indicazione",
+          "ingresso",
+          "lettore",
+          "ripetitiva",
+          "schede",
+          "specifica",
+          "stampante",
+          "strumento",
+          "terminale"
+        ],
+        "solo_nella_seconda": [
+          "coinvolto",
+          "direttamente",
+          "elaborare",
+          "misura",
+          "nell",
+          "particolare",
+          "risultati",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r125",
+        "riferimento_1": "voce T.9.1",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.638,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "ausiliari",
+          "comunicazione",
+          "dispositivi",
+          "indicatore",
+          "memoria",
+          "principali",
+          "ripetitore",
+          "stampa"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r129-1",
+        "riferimento_1": "Terms and definitions, voce \"ancillary device\"",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.672,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborazione",
+          "trasmissione",
+          "viml",
+          "visualizzazione"
+        ],
+        "solo_nella_seconda": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r129-1",
+        "riferimento_1": "Terms and definitions, voce \"ancillary device\"",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.288,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "viml"
+        ],
+        "solo_nella_seconda": [
+          "131",
+          "apparecchiature",
+          "ausiliari",
+          "calcolatore",
+          "cid",
+          "collegate",
+          "connesso",
+          "controllo",
+          "conversione",
+          "costituisce",
+          "dispositivi",
+          "diverso",
+          "essere",
+          "indicante",
+          "indicatore",
+          "indicazione",
+          "integrato",
+          "interfaccia",
+          "legale",
+          "memoria",
+          "metrologia",
+          "mezzo",
+          "misuratore",
+          "nazionali",
+          "normative"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r129-1",
+        "riferimento_1": "Terms and definitions, voce \"ancillary device\"",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.672,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "elaborazione",
+          "trasmissione",
+          "viml",
+          "visualizzazione"
+        ],
+        "solo_nella_seconda": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r129-1",
+        "riferimento_1": "Terms and definitions, voce \"ancillary device\"",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.506,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "ausiliari",
+          "comunicazione",
+          "dispositivi",
+          "elaborazione",
+          "indicatore",
+          "memoria",
+          "principali",
+          "ripetitore",
+          "stampa",
+          "trasmissione",
+          "visualizzazione"
+        ],
+        "solo_nella_seconda": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.8",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"ancillary device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.412,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "comunicazione",
+          "ripetitore"
+        ],
+        "solo_nella_seconda": [
+          "131",
+          "apparecchiature",
+          "calcolatore",
+          "cid",
+          "collegate",
+          "connesso",
+          "controllo",
+          "conversione",
+          "costituisce",
+          "diverso",
+          "essere",
+          "indicante",
+          "indicazione",
+          "integrato",
+          "interfaccia",
+          "legale",
+          "metrologia",
+          "mezzo",
+          "misuratore",
+          "nazionali",
+          "normative",
+          "note",
+          "periferiche",
+          "principale",
+          "puo"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.8",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.506,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "ausiliari",
+          "comunicazione",
+          "dispositivi",
+          "elaborazione",
+          "indicatore",
+          "memoria",
+          "principali",
+          "ripetitore",
+          "stampa",
+          "trasmissione",
+          "visualizzazione"
+        ],
+        "solo_nella_seconda": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.8",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.234,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "solo_nella_seconda": [
+          "131",
+          "apparecchiature",
+          "ausiliari",
+          "calcolatore",
+          "cid",
+          "collegate",
+          "connesso",
+          "controllo",
+          "conversione",
+          "costituisce",
+          "dispositivi",
+          "diverso",
+          "elaborazione",
+          "essere",
+          "indicante",
+          "indicatore",
+          "indicazione",
+          "integrato",
+          "interfaccia",
+          "legale",
+          "memoria",
+          "metrologia",
+          "mezzo",
+          "misuratore",
+          "nazionali"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r139-1",
+        "riferimento_1": "Terms and definitions, voce \"ancillary device\"",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r139-1",
+        "riferimento_1": "Terms and definitions, voce \"ancillary device\"",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.234,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "131",
+          "apparecchiature",
+          "ausiliari",
+          "calcolatore",
+          "cid",
+          "collegate",
+          "connesso",
+          "controllo",
+          "conversione",
+          "costituisce",
+          "dispositivi",
+          "diverso",
+          "elaborazione",
+          "essere",
+          "indicante",
+          "indicatore",
+          "indicazione",
+          "integrato",
+          "interfaccia",
+          "legale",
+          "memoria",
+          "metrologia",
+          "mezzo",
+          "misuratore",
+          "nazionali"
+        ],
+        "solo_nella_seconda": [
+          "elaborare",
+          "trasmettere",
+          "visualizzare"
+        ],
+        "termine": "dispositivo-ausiliario",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.5",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.06",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

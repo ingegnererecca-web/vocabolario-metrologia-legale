@@ -1,0 +1,238 @@
+### LUNGHEZZA 98041 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+Evidential breath analysers
+Part 1: Metrological and technical requirements
+Amendment 2026 to R 126-1:2021 R 126-1:2021/Amendment:2026
+I NTERNATIONAL
+R ECOMMENDATION
+See also:
+INTERNATIONAL ORGANIZATION
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ........................................................................................................................................................... 4
+1 Introduction ............................................................................................................................................ 5
+2 Scope ........................................................................................................................................................ 5
+3 Terms and definitions ............................................................................................................................ 6
+3.1 General metrology and legal metrology terms .......................................................................................... 6
+3.2 Specific terms ............................................................................................................................................ 8
+3.3 Software terms ......................................................................................................................................... 10
+3.4 Abbreviations and symbols ..................................................................................................................... 12
+4 Description of the instrument .............................................................................................................. 13
+4.1 Schematic description .............................................................................................................................. 13
+4.2 Sampling and mouthpiece ....................................................................................................................... 13
+4.3 Analysis ................................................................................................................................................... 13
+4.4 Presentation and storage of the result ...................................................................................................... 13
+4.5 Measurement cycle .................................................................................................................................. 14
+5 Units of measurement and decimal sign ............................................................................................. 15
+6 Metrological requirements .................................................................................................................. 16
+6.1 Measuring range ...................................................................................................................................... 16
+6.2 Masking of low results ............................................................................................................................ 16
+6.3 Scale interval ........................................................................................................................................... 16
+6.4 Multiple indicating devices ..................................................................................................................... 16
+6.5 Durability of the EBA ............................................................................................................................. 16
+6.6 Maximum permissible errors (MPE) ....................................................................................................... 16
+6.7 Repeatability ............................................................................................................................................ 17
+6.8 Drift ......................................................................................................................................................... 17
+6.9 Memory effects ....................................................................................................................................... 18
+6.10 Operating conditions ............................................................................................................................... 19
+6.11 Disturbances and physiological influence substances ............................................................................. 20
+7 Technical requirements ....................................................................................................................... 25
+7.1 Basic technical requirements ................................................................................................................... 25
+7.2 Optional technical requirements .............................................................................................................. 30
+8 Operating instructions ......................................................................................................................... 34
+8.1 Instruction manual ................................................................................................................................... 34
+8.2 Additional instructions ............................................................................................................................ 34
+9 Inscriptions and sealing ....................................................................................................................... 35
+9.1 Inscriptions .............................................................................................................................................. 35
+9.2 Sealing ..................................................................................................................................................... 35
+Annex A Comparison table of R 126:2021 to R 126:2012 ......................................................................... 36
+Annex B Bibliography .................................................................................................................................. 44
+[[PAGINA 4]]
+Foreword
+The International Organisation of Legal Metrology (OIML) is a worldwide, intergovernmental organisation
+whose primary aim is to harmonise the regulations and metrological controls applied by the national
+metrological services, or related organisations, of its Member States.
+The main categories of OIML publications are:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods and
+equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are intended to
+harmonise and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are intended to give
+guidelines for the application of certain requirements to legal metrology; and
+• International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to Technical
+Committees or Subcommittees which comprise representatives from the Member States. Certain international
+and regional institutions also participate on a consultation basis. Cooperative agreements have been established
+between the OIML and certain institutions, such as ISO and the IEC, with the objective of avoiding
+contradictory requirements. Consequently, manufacturers and users of measuring instruments, test
+laboratories, etc. may simultaneously apply OIML publications and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E) and
+translated into French (F) and are subject to periodic revision.
+Additionally, the OIML participates in Joint Committees with other Institutions for the development of
+Vocabularies (OIML V) and Joint Guides (G) and periodically commissions legal metrology experts to write
+Expert Reports (OIML E). Expert Reports are intended to provide information and advice, and are written
+solely from the viewpoint of their author, without the involvement of a Technical Committee or Subcommittee,
+nor that of the CIML. Thus, they do not necessarily represent the views of the OIML.
+This publication - reference OIML R 126-1, edition 2021 (E) - was developed by Project Group 3 of OIML
+Technical Subcommittee TC 17/SC 7 Breath testers. It was approved for final publication by the International
+Committee of Legal Metrology at its 56th meeting in 2021 and supersedes OIML R 126-1:2012. It was
+sanctioned by the International Conference on Legal Metrology in 2021.
+OIML Publications may be downloaded from the OIML website in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organisation’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris – France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 5]]
+Part 1 - Metrological and technical requirements
+1 Introduction
+Evidential breath alcohol analysers (EBA) are used worldwide in professional applications such as law
+enforcement, traffic safety, and work safety. Test results may lead to severe consequences for everybody
+involved. Therefore, the test results must be reliable and acceptable.
+This Recommendation contains a description of the minimum technical requirements to be met for compliance
+testing for EBAs. It also contains details concerning the compliance testing and performance requirements as
+a prerequisite for approval.
+Any appropriate technology capable of providing the functionality required in this Recommendation may be
+used.
+2 Scope
+This Recommendation applies to evidential breath alcohol analysers (EBA), which are quantitative instruments
+that render a measurement result of alcohol concentration in exhaled human breath for the purpose of
+establishing compliance, for instance, with national policy for fighting against alcohol abuse and/or for the
+advancement of public safety.
+These types of instruments are referred to by some national authorities as “evidential” and serve to provide the
+principal means by which a definitive breath alcohol measurement is obtained.
+These devices are not to be confused with those that provide a preliminary result, or that do not quantitatively
+indicate a measurement result (i.e. pass/fail devices), or that do not provide a sufficiently accurate result to
+definitively establish a breath alcohol concentration (often referred to as breath alcohol “screening” devices).
+For the purpose of this Recommendation, the term “alcohol” will be used to refer to ethyl alcohol or ethanol
+in a broader context. However, when dealing with test gas compositions, the exact chemical terminology for
+each substance will be applied.
+Additionally, some national authorities may require that EBAs be equipped with special features, for example:
+• prohibiting the displaying or reporting of results that do not represent the final measurement result;
+• mandating the inclusion of a printing device;
+• prohibiting operation of the analyser in the event that no paper is detected in the printing device;
+• requiring further printed information in addition to the final measurement result;
+• requiring final measurement results to be displayed and reported in terms other than the alcohol content
+in exhaled human breath (i.e. physiological conditions such as ‰ of blood or in terms of other
+quantities).
+The purpose of this Recommendation is to enumerate the minimum metrological specifications and tests
+applicable to type approval of quantitative EBAs, recognising national differences in legal systems. It also
+gives guidan
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 11064)
+th those that provide a preliminary result, or that do not quantitatively
+indicate a measurement result (i.e. pass/fail devices), or that do not provide a sufficiently accurate result to
+definitively establish a breath alcohol concentration (often referred to as breath alcohol “screening” devices).
+For the purpose of this Recommendation, the term “alcohol” will be used to refer to ethyl alcohol or ethanol
+in a broader context. However, when dealing with test gas compositions, the exact chemical terminology for
+each substance will be applied.
+Additionally, some national authorities may require that EBAs be equipped with special features, for example:
+• prohibiting the displaying or reporting of results that do not represent the final measurement result;
+• mandating the inclusion of a printing device;
+• prohibiting operation of the analyser in the event that no paper is detected in the printing device;
+• requiring further printed information in addition to the final measurement result;
+• requiring final measurement results to be displayed and reported in terms other than the alcohol content
+in exhaled human breath (i.e. physiological conditions such as ‰ of blood or in terms of other
+quantities).
+The purpose of this Recommendation is to enumerate the minimum metrological specifications and tests
+applicable to type approval of quantitative EBAs, recognising national differences in legal systems. It also
+gives guidance for establishing metrological specifications for initial and subsequent verifications.
+The scope of this Recommendation is limited to the types of EBAs that use mouthpieces for sampling the
+breath.
+[[PAGINA 6]]
+3 Terms and definitions
+3.1 General metrology and legal metrology terms
+The basic terminology used in this Recommendation is consistent with the definitions in OIML V 2
+International Vocabulary of Metrology – Basic and General Concepts and Associated Terms, edition 2012
+(OIML V 2-200) [2] and OIML V 1 International Vocabulary of Terms in Legal Metrology, edition 2013
+(OIML V 1) [1]. For convenience, the most important definitions concerning this Recommendation are also
+given below. Additional definitions are adapted or replicated from OIML D 9:2004 [3], OIML D 11:2013 [4],
+OIML D 31:2019 [5], and OIML G 1-100:2008.
+3.1.1 measurement error (OIML V 2-200, 2.16) [2]
+measured quantity value minus a reference quantity value
+3.1.2 adjustment of a measuring system (OIML V 2-200, 3.11) [2]
+set of operations carried out on a measuring system so that it provides prescribed indications corresponding to
+given values of a quantity to be measured
+3.1.3 calibration (OIML V 2-200, 2.39) [2]
+operation that, under specified conditions, in a first step, establishes a relation between the quantity values
+with measurement uncertainties provided by measurement standards and corresponding indications with
+associated measurement uncertainties and, in a second step, uses this information to establish a relation for
+obtaining a measurement result from an indication
+3.1.4 verification of a measuring instrument (OIML V 1, 2.09) [1]
+conformity assessment procedure (other than type evaluation) which results in the affixing of a verification
+mark and/or issuing of a verification certificate
+Note: See OIML V 2-200:2012, 2.44 for more information.
+3.1.5 initial verification (OIML V 1, 2.12) [1]
+verification of a measuring instrument which has not been verified previously
+3.1.6 subsequent verification (OIML V 1, 2.13) [1]
+verification of a measuring instrument after a previous verification
+Note 1: Subsequent verification of a measuring instrument includes
+• mandatory periodic verification,
+• verification after repair, and
+• voluntary verification.
+Note 2: Subsequent verification of a measuring instrument may be carried out before expiry of the period of
+validity of a previous verification either at the request of the user (owner) or when its verification is
+declared to be no longer valid.
+3.1.7 mandatory periodic verification (OIML V 1, 2.14) [1]
+subsequent verification of a measuring instrument, carried out periodically at specified intervals according to
+the procedure laid down by the regulations
+[[PAGINA 7]]
+3.1.8 putting into service (use) (OIML D 9, 2.23) [3]
+moment of the first use by the end-user of a measuring instrument for the purposes for which it was designed
+3.1.9 being in service (use) (OIML D 9, 2.25) [3]
+operational life cycle of a measuring instrument after its putting into service, i.e. a measuring instrument in
+use, after repair, relocated, or rebuilt that may be resold
+3.1.10 disturbance (OIML V 1, 5.19) [1]
+influence quantity having a value within the limits specified in this Recommendation, but outside the specified
+rated operating conditions of the measuring instrument
+Note: An influence quantity is a disturbance if the rated operating conditions for that influence quantity are
+not specified.
+3.1.11 fault (OIML V 1, 5.12) [1]
+difference between the error of indication and the intrinsic error of a mea
+
+### PRIMA OCCORRENZA DI 'terms and definitions' (pos 762)
+
+Contents
+Foreword ........................................................................................................................................................... 4
+1 Introduction ............................................................................................................................................ 5
+2 Scope ........................................................................................................................................................ 5
+3 Terms and definitions ............................................................................................................................ 6
+3.1 General metrology and legal metrology terms .......................................................................................... 6
+3.2 Specific terms ............................................................................................................................................ 8
+3.3 Software terms ......................................................................................................................................... 10
+3.4 Abbreviations and symbols ..................................................................................................................... 12
+4 Description of the instrument .............................................................................................................. 13
+4.1 Schematic description .............................................................................................................................. 13
+4.2 Sampling and mouthpiece ....................................................................................................................... 13
+4.3 Analysis ................................................................................................................................................... 13
+4.4 Presentation and storage of the result ...................................................................................................... 13
+4.5 Measurement cycle .................................................................................................................................. 14
+5 Units of measurement and decimal sign ............................................................................................. 15
+6 Metrological requirements .................................................................................................................. 16
+6.1 Measuring range ...................................................................................................................................... 16
+6.2 Masking of low results ............................................................................................................................ 16
+6.3 Scale interval ........................................................................................................................................... 16
+6.4 Multiple indicating devices ..................................................................................................................... 16
+6.5 Durability of the EBA ............................................................................................................................. 16
+6.6 Maximum permissible errors (MPE) ....................................................................................................... 16
+6.7 Repeatability ............................................................................................................................................ 17
+6.8 Drift ......................................................................................................................................................... 17
+6.9 Memory effects ....................................................................................................................................... 18
+6.10 Operating conditions ............................................................................................................................... 19
+6.11 Disturbances and physiological influence substances ............................................................................. 20
+7 Technical requirements ....................................................................................................................... 25
+7.1 Basic technical requirements ................................................................................................................... 25
+7.2 Optional technical requirements .............................................................................................................. 30
+8 Operating instructions ......................................................................................................................... 34
+8.1 Instruction manual ................................................................................................................................... 34
+8.2 Additional instructions .....................................

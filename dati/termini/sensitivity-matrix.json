@@ -1,45 +1,95 @@
 {
- "id": "sensitivity-matrix",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "sensitivity matrix"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-18T05:30:00+00:00",
-   "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
-  }
- ],
- "significato_semplice": {
-  "testo": "È una tabella di numeri che dice quanto cambia ogni risultato quando cambia di poco ciascuna grandezza di ingresso del modello di misura.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "scopo": {
-  "testo": "Serve a capire quanto ogni incertezza di ingresso pesa sull'incertezza del risultato.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "importanza": {
-  "testo": "Indica su quali grandezze conviene lavorare per ridurre l'incertezza.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "esempi": {
-  "voci": [
-   "In un calcolo di area, dice quanto l'area cambia se la lunghezza o la larghezza cambiano di 1 mm."
+  "id": "sensitivity-matrix",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "sensitivity matrix"
+  },
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.22",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "on matrix is close to being singular, more decimal digits needtoberetainedinordertoavoidnumericaldifficultieswhenusingthecorrelationmatrixasinputtoanuncertainty evaluation. The number of decimal digits to be retained depends on the nature of the subsequent calculation, but as a guidecanbetakenasthenumberofdecimaldigitsneededtorepresentthesmallesteigenvalueofthecorrelationmatrix withtwosignificantdecimaldigits. Foracorrelationmatrixofdimension 2×2,theeigenvaluesλ max andλ min are1±|r|, thesmaller,λ min ,being1−|r|,wherer istheoff-diagonalelementofthematrix. Ifacorrelationmatrixisknowntobe singularpriortorounding,roundingtowardszeroreducestheriskthattheroundedmatrixisnotpositivesemi-definite.",
+        "definizione": "3.22 sensitivity matrix matrixofpartialderivativesoffirstorderforarealmeasurementmodelwithrespecttoeithertheinputquantities or the output quantities evaluated at estimates of those quantities NOTE ForN inputquantitiesandmoutputquantities,thesensitivitymatrixwithrespecttoX hasdimensionm×N and that with respect to Y has dimension m×m.",
+        "dopo": "3.23 coverage interval interval containing the true quantity value with a stated probability, based on the information available NOTE 1 Adapted from JCGM 101:2008 definition 3.12. NOTE 2 Theprobabilisticallysymmetriccoverageintervalforascalarquantityistheintervalsuchthattheprobability thatthetruequantityvalueislessthanthesmallestvalueintheintervalisequaltotheprobabilitythatthetruequantity value is greater than the largest value in the interval [adapted from JCGM 101:2008 3.15]. NOTE 3 Theshortestcoverageintervalforaquantityistheintervalofshortestlengthamongallcoverageintervalsfor that quantity having the same coverage probability [adapted from JCGM 101:2008 3.16]. 3.24 coverage region region",
+        "posizione_caratteri": [
+          38555,
+          38890
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.22 sensitivity matrix matrixofpartialderivativesoffirstorderforarealmeasurementmodelwithrespecttoeithertheinputquantities or the output quantities evaluated at estimates of those quantities",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "matrice della sensibilità dei derivati dipartimentali del primomodello dimisure di ordine, con il rispetto dellequantità dell'input o dei quantitativi di produzione valutati a stime di tali quantitativi",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- }
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-18T05:30:00+00:00",
+      "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.22)"
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È una tabella di numeri che dice quanto cambia ogni risultato quando cambia di poco ciascuna grandezza di ingresso del modello di misura.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "scopo": {
+    "testo": "Serve a capire quanto ogni incertezza di ingresso pesa sull'incertezza del risultato.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "importanza": {
+    "testo": "Indica su quali grandezze conviene lavorare per ridurre l'incertezza.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "esempi": {
+    "voci": [
+      "In un calcolo di area, dice quanto l'area cambia se la lunghezza o la larghezza cambiano di 1 mm."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "termine_tradotto": {
+    "testo": "matrice di sensibilità",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
+  }
 }

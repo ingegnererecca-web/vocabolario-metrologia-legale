@@ -8,7 +8,160 @@
   "ambiti": [
     "Incertezza di misura"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.36",
+      "pagina": 46,
+      "estratto_fonte": {
+        "prima": "ty target uncertainty measurement uncertainty specified as an upper limit and decided on the basis of the intended use of measurement results 2.35 expanded measurement uncertainty expanded uncertainty product of a combined standard measurement uncertainty and a factor larger than the number one NOTE 1 The factor depends upon the type of probability distribution of the output quantity in a measurement model and on the selected coverage probability. NOTE 2 The term “factor” in this definition refers to a coverage factor. NOTE 3 Expanded measurement uncertainty is termed “overall uncertainty” in paragraph 5 of Recommendation INC-1 (1980) (see the GUM) and simply “uncertainty” in IEC documents.",
+        "definizione": "2.36 coverage interval interval containing the set of true quantity values of a measurand with a stated probability, based on the information available NOTE 1 A coverage interval does not need to be centred on the chosen measured quantity value (see JCGM 101:2008). NOTE 2 A coverage interval should not be termed “confidence interval” to avoid confusion with the statistical concept (see GUM:1995, 6.2.2). NOTE 3 A coverage interval can be derived from an expanded measurement uncertainty (see GUM:1995, 2.3.5).",
+        "dopo": "2.37 coverage probability probability that the set of true quantity values of a measurand is contained within a specified coverage interval NOTE 1 This definition pertains to the Uncertainty Approach as presented in the GUM. NOTE 2 The coverage probability is also termed “level of confidence” in the GUM. 2.38 coverage factor number larger than one by which a combined standard measurement uncertainty is multiplied to obtain an expanded measurement uncertainty NOTE A coverage factor is usually symbolized k (see also GUM:1995, 2.3.6). 2.39 (6.11) calibration operation that, under specified conditions, in a first step, establishes a relation between the quantity values with measurement uncertain",
+        "posizione_caratteri": [
+          70689,
+          71216
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.36 coverage interval interval containing the set of true quantity values of a measurand with a stated probability, based on the information available",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "intervallo di copertura intervallo che contiene l'insieme dei valori veri di un misurando con una probabilità dichiarata, in base alle informazioni disponibili",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 0.991,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-101",
+      "riferimento": "voce 3.12",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "es associated with pairs of estimates NOTE 1 An uncertainty matrix U x of dimension N ×N associated with the vector estimate x of a vector quantity X has the representation  u(x 1 ,x 1 ) ··· u(x 1 ,x N )  . . U x . . = . ... . , u(x N ,x 1 ) ··· u(x N ,x N ) where u(x i ,x i ) = u2(x i ) is the variance (squared standard uncertainty) associated with x i and u(x i ,x j ) is the covariance associated with x i and x j . u(x i ,x j )=0 if elements X i and X j of X are uncorrelated. NOTE 2 Covariances are also known as mutual uncertainties. NOTE 3 An uncertainty matrix is also known as a covariance matrix or variance-covariance matrix. 4 (cid:13)c JCGM 2008— All rights reserved",
+        "definizione": "3.12 coverage interval interval containing the value of a quantity with a stated probability, based on the information available NOTE 1 A coverage interval is sometimes known as a credible interval or a Bayesian interval. NOTE 2 Generally there is more than one coverage interval for a stated probability. NOTE 3 A coverage interval should not be termed ‘confidence interval’ to avoid confusion with the statistical concept [GUM:1995 6.2.2]. NOTE 4 ThisdefinitiondiffersfromthatintheVIM,3rdEdition(2008),sincetheterm‘truevalue’hasnotbeenusedinthis Supplement, for reasons given in the GUM [GUM:1995 E.5].",
+        "dopo": "3.13 coverage probability probability that the value of a quantity is contained within a specified coverage interval NOTE The coverage probability is sometimes termed “level of confidence” [GUM:1995 6.2.2]. 3.14 length of a coverage interval largest value minus smallest value in a coverage interval 3.15 probabilistically symmetric coverage interval coverageintervalforaquantitysuchthattheprobabilitythatthequantityislessthanthesmallestvalueintheinterval is equal to the probability that the quantity is greater than the largest value in the interval 3.16 shortest coverage interval coverage interval for a quantity with the shortest length among all coverage intervals for that quantity having the",
+        "posizione_caratteri": [
+          38866,
+          39471
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.12 coverage interval interval containing the value of a quantity with a stated probability, based on the information available",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "intervallo di copertura contenente il valore di una grandezza con una probabilità dichiarata, in base alle informazioni disponibili",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-101-e08.pdf",
+        "sha256_documento": "f9d994f73441dd560d745407c7dec1635cb348570c3c8e0bba3d87babda45509"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.996,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.23",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ntthesmallesteigenvalueofthecorrelationmatrix withtwosignificantdecimaldigits. Foracorrelationmatrixofdimension 2×2,theeigenvaluesλ max andλ min are1±|r|, thesmaller,λ min ,being1−|r|,wherer istheoff-diagonalelementofthematrix. Ifacorrelationmatrixisknowntobe singularpriortorounding,roundingtowardszeroreducestheriskthattheroundedmatrixisnotpositivesemi-definite. 3.22 sensitivity matrix matrixofpartialderivativesoffirstorderforarealmeasurementmodelwithrespecttoeithertheinputquantities or the output quantities evaluated at estimates of those quantities NOTE ForN inputquantitiesandmoutputquantities,thesensitivitymatrixwithrespecttoX hasdimensionm×N and that with respect to Y has dimension m×m.",
+        "definizione": "3.23 coverage interval interval containing the true quantity value with a stated probability, based on the information available NOTE 1 Adapted from JCGM 101:2008 definition 3.12. NOTE 2 Theprobabilisticallysymmetriccoverageintervalforascalarquantityistheintervalsuchthattheprobability thatthetruequantityvalueislessthanthesmallestvalueintheintervalisequaltotheprobabilitythatthetruequantity value is greater than the largest value in the interval [adapted from JCGM 101:2008 3.15]. NOTE 3 Theshortestcoverageintervalforaquantityistheintervalofshortestlengthamongallcoverageintervalsfor that quantity having the same coverage probability [adapted from JCGM 101:2008 3.16].",
+        "dopo": "3.24 coverage region region containing the true vector quantity value with a stated probability, based on the information available 3.25 coverage probability probability that the true quantity value is contained within a specified coverage interval or coverage region NOTE 1 Adapted from JCGM 101:2008 definition 3.13. NOTE 2 The coverage probability is sometimes termed “level of confidence” [JCGM 100:2008 6.2.2]. 3.26 smallest coverage region coverageregionforavectorquantitywithminimum(hyper-)volumeamongallcoverageregionsforthatquantity having the same coverage probability NOTE For a single scalar quantity, the smallest coverage region is the shortest coverage interval for the quantity. For a",
+        "posizione_caratteri": [
+          38890,
+          39563
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.23 coverage interval interval containing the true quantity value with a stated probability, based on the information available",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "intervallo di copertura contenente il vero valore di una grandezza con una probabilità dichiarata, in base alle informazioni disponibili",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.992,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-106",
+      "riferimento": "voce 3.2.7",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": ". 3.2.5 measurement result result of measurement set of quantity values being attributed to a measurand together with any other available relevant information NOTE A measurement result may be expressed in a number of ways, by giving, for example, (a) a measured quantity value withanassociatedmeasurementuncertainty;(b)acoverageintervalforthemeasurandwithanassociatedcoverageprobability; (c) a PDF; or (d) a numerical approximation to a PDF. [JCGM 200:2012 2.9] 3.2.6 measured quantity value value of a measured quantity measured value quantity value representing a measurement result NOTE A measured quantity value is also known as an estimate, or best estimate, of a quantity. [JCGM 200:2012 2.10]",
+        "definizione": "3.2.7 coverage interval interval containing the set of true quantity values of a measurand with a stated probability, based on the information available [JCGM 200:2012 2.36]",
+        "dopo": "3.2.8 coverage probability probability that the set of true quantity values of a measurand is contained within a specified coverage interval [JCGM 200:2012 2.37] 4 ' JCGM 2012— All rights reserved 3.2.9 indication quantity provided by a measuring instrument or measuring system NOTE 1 An indication is often given as the position of a pointer for an analogue output or the displayed or printed number for a digital output. NOTE 2 An indication is also known as a reading. [Adapted from JCGM 200:2012 4.1] 3.3 Terms related to conformity assessment 3.3.1 conformity assessment activitytodeterminewhetherspecifiedrequirementsrelatingtoaproduct,process,system,personorbodyarefulfilled [Ada",
+        "posizione_caratteri": [
+          34959,
+          35133
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.2.7 coverage interval interval containing the set of true quantity values of a measurand with a stated probability, based on the information available",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "intervallo di copertura intervallo che contiene l'insieme dei valori veri di un misurando con una probabilità dichiarata, in base alle informazioni disponibili",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf",
+        "sha256_documento": "556bf215950884a50eb670fb29e1c4540f8465809841767ef2f51f3163c179dd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È l'intervallo che contiene l'insieme dei valori veri del misurando con una probabilità dichiarata.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +189,26 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.36)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-101 (voce 3.12)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.23)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-106 (voce 3.2.7)"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -51,5 +224,138 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.538,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "contiene",
+          "insieme",
+          "misurando",
+          "valori",
+          "veri"
+        ],
+        "solo_nella_seconda": [
+          "contenente",
+          "grandezza",
+          "valore"
+        ],
+        "termine": "intervallo-di-copertura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.36",
+        "fonte_2": "oiml-g001-101",
+        "riferimento_2": "voce 3.12",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.51,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "contiene",
+          "insieme",
+          "misurando",
+          "valori",
+          "veri"
+        ],
+        "solo_nella_seconda": [
+          "contenente",
+          "grandezza",
+          "valore",
+          "vero"
+        ],
+        "termine": "intervallo-di-copertura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.36",
+        "fonte_2": "oiml-g001-102",
+        "riferimento_2": "voce 3.23",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "intervallo-di-copertura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.36",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.2.7",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.931,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "vero"
+        ],
+        "termine": "intervallo-di-copertura",
+        "fonte_1": "oiml-g001-101",
+        "riferimento_1": "voce 3.12",
+        "fonte_2": "oiml-g001-102",
+        "riferimento_2": "voce 3.23",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.538,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "contenente",
+          "grandezza",
+          "valore"
+        ],
+        "solo_nella_seconda": [
+          "contiene",
+          "insieme",
+          "misurando",
+          "valori",
+          "veri"
+        ],
+        "termine": "intervallo-di-copertura",
+        "fonte_1": "oiml-g001-101",
+        "riferimento_1": "voce 3.12",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.2.7",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.51,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "contenente",
+          "grandezza",
+          "valore",
+          "vero"
+        ],
+        "solo_nella_seconda": [
+          "contiene",
+          "insieme",
+          "misurando",
+          "valori",
+          "veri"
+        ],
+        "termine": "intervallo-di-copertura",
+        "fonte_1": "oiml-g001-102",
+        "riferimento_1": "voce 3.23",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.2.7",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

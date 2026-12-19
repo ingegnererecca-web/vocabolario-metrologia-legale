@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r060-1",
+      "riferimento": "Terms and definitions, voce \"fault detection output\"",
+      "pagina": 13,
+      "estratto_fonte": {
+        "prima": "is attributed to the load cell alone Note: This value is used in determining the MPE (see 3.7.10). durability error [VIML 5.16] difference between the intrinsic error after a period of use and the initial intrinsic error of a measuring instrument expanded uncertainty quantity defining an interval about the result of a measurement that may be expected to encompass a large fraction of the distribution of values that could reasonably be attributed to the measurand (OIML G 1-100 Guide to the Expression of Uncertainty in Measurement) [7] fault [VIML 5.12] difference between the error of indication and the intrinsic error of a measuring instrument (For notes, refer to the VIML [3]).",
+        "definizione": "fault detection output electrical representation issued by the load cell indicating that a fault condition exists",
+        "dopo": "hysteresis error difference in load cell output readings for the same applied force between the reading obtained by increasing the load from minimum load (D min ), and the reading obtained by decreasing the load from maximum load (D max ) initial intrinsic error [VIML 5.11] intrinsic error of a measuring instrument as determined prior to performance tests and durability evaluations load cell intrinsic error error resulting from a load cell, determined under reference conditions maximum permissible error (MPE) [VIM 4.26] extreme value of measurement error, with respect to a known reference quantity value, permitted by specifications or regulations for a given measurement, measuring instrument",
+        "posizione_caratteri": [
+          10094,
+          10208
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "fault detection output electrical representation issued by the load cell indicating that a fault condition exists",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "rilevamento guasto uscita rappresentazione elettrica rilasciata dalla cella di carico che indica che esiste una condizione di guasto",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r060-1-e21.pdf",
+        "sha256_documento": "33027f78c1266e5a969d8165ed2bb2a6e73c19c30b5dba9e8f3882ff63f76b5c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.982,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T23:37:32+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r060-1 (Terms and definitions, voce \"fault detection output\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "uscita di rilevamento del guasto",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

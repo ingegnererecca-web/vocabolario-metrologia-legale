@@ -8,7 +8,46 @@
   "ambiti": [
     "Energia e contatori"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r049-1",
+      "riferimento": "voce 3.3.10",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "er can withstand permanently, within its rated operating condition(s) (3.4.4), without deterioration of its metrological performance Note: mAT is the lower of the rated operating conditions for temperature. 3.3.8. maximum admissible temperature MAT maximum water temperature that a meter can withstand permanently, within its rated operating condition(s) (3.4.4), without deterioration of its metrological performance Note: MAT is the upper of the rated operating conditions for temperature. 3.3.9. maximum admissible pressure MAP maximum internal pressure that a meter can withstand permanently, within its rated operating condition(s) (3.4.4), without deterioration of its metrological performance",
+        "definizione": "3.3.10. working temperature T w water temperature in the pipe measured upstream of the meter",
+        "dopo": "3.3.11. working pressure p w average water pressure (gauge) in the pipe measured upstream and downstream of the meter 3.3.12. pressure loss Δp irrecoverable decrease in pressure, at a given flow rate (3.3.1), caused by the presence of the meter in the pipeline 3.3.13. test flow rate mean flow rate (3.3.1) during a test, calculated from the indications of a calibrated reference device 3.3.14. nominal diameter DN alphanumeric designation of size for components of a pipework system, which is used for reference purposes Note 1: The nominal diameter is expressed by the letters DN followed by a dimensionless whole number which is indirectly related to the physical size, in millimetre",
+        "posizione_caratteri": [
+          25184,
+          25277
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.10. working temperature T w water temperature in the pipe measured upstream of the meter",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "temperatura di esercizio T w temperatura dell'acqua nella tubazione misurata a monte del contatore",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r049-1-e24.pdf",
+        "sha256_documento": "9b088e66996e565409c15c33457267855156cd11061e1ded0164c32c1450a0bd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la temperatura dell'acqua nella tubazione, misurata a monte del contatore.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-17T21:20:31+00:00",
       "cosa": "controllo di qualità: unite in questa scheda le schede doppie dello stesso termine (working-temperature-t); i loro nomi restano come varianti"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r049-1 (voce 3.3.10)"
     }
   ],
   "termine_tradotto": {

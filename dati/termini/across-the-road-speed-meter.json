@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r091-1",
+      "riferimento": "Terms and definitions, voce \"across-the-road speed meter\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "ement angle which differs from the configured value, the nominal value or the value measured by the instrument Note: The name of this term comes from the fact that the component of the velocity vector parallel to the line connecting the speed meter and the vehicle is given by , where the measurement angle α has in general a horizontal and a vertical component. vm = v∙cos(α) along-the-road speed meter speed meter without compensation for cosine error Note 1: A variation of measurement angle will always lead to negative cosine errors (i.e. in favour of the accused driver) for this class of speed meters. Note 2: Typical examples are hand-held LIDAR speed meters and fixed-distance speed meters.",
+        "definizione": "across-the-road speed meter speed meter with compensation for cosine error using either a measured value of the measurement angle, a configured value of the expected measurement angle or a combination of the two",
+        "dopo": "Note 1: A variation of measurement angle can lead to negative or positive residual cosine errors for this class of speed meters. Note 2: A speed meter that is installed above the road and compensates for cosine error is also referred to as across-the-road speed meter, for simplicity. Note 3: Typical examples are most Doppler-radar based speed meters, 2D and 3D laser scanners and imagebased speed meters. aiming device device to orient the speed meter such that the azimuth and/or elevation are correct vehicle shape-related error measurement error due to changing target area on the measured vehicle during the measurement Note: The change can be manifold, e.g. a single step, multip",
+        "posizione_caratteri": [
+          10132,
+          10344
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "across-the-road speed meter speed meter with compensation for cosine error using either a measured value of the measurement angle, a configured value of the expected measurement angle or a combination of the two",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "misuratore di velocità del misuratore di velocità su strada con compensazione per errore di coseno utilizzando un valore misurato dell'angolo di misura, un valore configurato dell'angolo di misura previsto o una combinazione dei due",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:01+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r091-1-e25.pdf",
+        "sha256_documento": "664f4a2609aab93762dbbba2b1bb4136e68a9549a1dd3cd0609bc736c3cc781e"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T23:37:32+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r091-1 (Terms and definitions, voce \"across-the-road speed meter\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "misuratore di velocità trasversale alla strada",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

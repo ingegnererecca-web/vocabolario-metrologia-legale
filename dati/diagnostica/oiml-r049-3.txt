@@ -1,0 +1,510 @@
+### LUNGHEZZA 107113 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML R 49-3
+R ECOMMENDATION
+Edition 2024 (E)
+Water meters for cold potable water and hot water.
+Part 3: Test report format
+Compteurs d’eau potable froide et d‘eau chaude.
+Partie 3: Format du rapport d’essai
+)E(
+4202
+ORGANISATION INTERNATIONALE
+noitidE
+DE MÉTROLOGIE LÉGALE
+3-94
+R
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ............................................................................................................................................................ 4
+Introduction ........................................................................................................................................................ 5
+A Test report format .................................................................................................................................... 6
+A.1 Explanatory notes .................................................................................................................... 6
+A.2 Identification of the instrument ............................................................................................... 8
+A.3 General information concerning the type .............................................................................. 11
+A.4 Information concerning the test equipment used for test ...................................................... 13
+A.5 Selection of sample(s) ........................................................................................................... 14
+A.6 Adjustments or modifications ............................................................................................... 15
+A.7 Summary of type evaluation tests ......................................................................................... 16
+1 Scope ......................................................................................................................................................... 18
+2 Normative references ............................................................................................................................ 18
+3 Terms, definitions, symbols, and abbreviated terms ..................................................................... 18
+4 Type evaluation report ......................................................................................................................... 19
+4.1 Model submitted ................................................................................................................... 19
+4.2 General information concerning the test equipment ............................................................. 34
+4.3 Type evaluation tests (for all water meters) .......................................................................... 35
+4.4 Type evaluation tests (for electronic water meters and mechanical water meters with
+electronic components) ......................................................................................................... 77
+5 Initial verification report .................................................................................................................. 124
+5.1 General ................................................................................................................................ 124
+5.2 Information concerning the EUT verified ........................................................................... 124
+5.3 Initial verification test report (OIML R 49-2:2024, Clause 10) .......................................... 125
+ANNEX A (Mandatory) List of documents concerning the type (OIML R 49-1:2024, 7.2.9)... 132
+ANNEX B (Informative) Comparison table .......................................................................................... 133
+[[PAGINA 4]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental
+organisation whose primary aim is to harmonise the regulations and metrological controls applied by
+the national metrological services, or related organisations, of its Member States. The main categories
+of OIML publications are:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify
+methods and equipment for checking their conformity. OIML Member States shall implement
+these Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are intended
+to harmonise and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are intended
+to give guidelines for the application of certain requirements to legal metrology;
+• International Basic Publications (OIML B), which define the operating rules of the various
+OIML structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from OIML Member States.
+Certain international and regional institutions also participate on a consultation basis. Cooperative
+agreements have been established between the OIML and certain institutions, such as ISO and the IEC,
+with the objective of avoiding contradictory requirements. Consequently, manufacturers and users of
+measuring instruments, test laboratories, etc. may simultaneously apply OIML publications and those
+of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English
+(E) and translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports
+are intended to provide information and advice, and are written solely from the viewpoint of their
+author, without the involvement of a Technical Committee or Subcommittee, nor that of the CIML.
+Thus, they do not necessarily represent the views of the OIML.
+This edition of OIML R 49-3 is the equivalent to the corresponding edition of ISO 4064-3, and was
+developed by OIML TC 8/SC 5/p5. OIML R 49-3 was approved for final publication by the
+International Committee of Legal Metrology at its 59th meeting in 2024. It supersedes the previous
+version of OIML R 49 dated 2013 and will be submitted to the International Conference on Legal
+Metrology in 2025 for formal sanction.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: +33 1 48 78 12 82
+Fax: +33 1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 5]]
+Introduction
+The “Test report format”, the subject of OIML R 49-3, aims at presenting, in a standardised format, the
+results of the various tests and examinations to which a type of a [insert instrument type, e.g. non-automatic weighing instrument] shall be submitted with a view to its approval.
+The “Test report” is a record of the results of the tests carried out on the instrument. The “test report”
+forms have been produced based on the tests detailed in the performance test procedures (OIML
+R 49-2).
+The “information concerning the test equipment used for type evaluation” shall cover all test equipment
+which has been used in determining the test results given in a report. The information may be a short
+list containing essential data (name, type, reference number for purpose of traceability). For example:
+• Verification standards (accuracy or accuracy class, and no.);
+• Simulator for testing of modules (name, type, traceability and no.);
+• Climatic test and static temperature chamber (name, type and no.);
+• Electrical tests, bursts (name of the instrument, type and no.);
+• Description of the procedure of field calibration for the electromagnetic susceptibility test.
+All metrology services or laboratories evaluating types of water meters for cold potable water and hot
+water according to OIML R 49-1 and R 49-2 or to national or regional regulations based on OIML
+R 49-1 and R 49-2 are strongly advised to use this “Test report format”, directly or after translation into
+a language other than English or French. Its direct use in English or in French, or in both languages, is
+even more strongly recommended whenever test results may be transmitted by the country performing
+these tests to the approving authorities of another country, under bi- or multi-lateral cooperation
+agreements. In the framework of the OIML Certification System (OIML-CS), use of the “Test report
+format” is mandatory.
+Clause 4 shows the required format of a type evaluation report for a complete or combined water meter.
+[[PAGINA 6]]
+A Test report format
+A.1 Explanatory notes
+For the purposes of this Recommendation, the terms and definitions given in OIML R 49-1 apply.
+Some symbols and abbreviated terms used in the tables are as follows.
++ pass
+− fail
+n/a not applicable
+EUT equipment under test
+H horizontal
+MAP maximum admissible pressure
+MAT maximum admissible temperature
+MPE maximum permissible error
+V vertical
+[[PAGINA 7]]
+Explanatory notes (continued)
+The name(s) or symbol(s) of the unit(s) used to express test results shall be specified in each form.
+For each test, the “SUMMARY OF TYPE
+P = Passed
+EVALUATION” and the “CHECKLIST” shall be P F
+F = Failed
+completed according to this example:
+when the instrument has passed the test: ×
+when the instrument has failed the test: ×
+when the test is not applicable: – –
+The white spaces in boxes in the headings of the Report should always be filled according to the
+following example:
+At start At end
+Temp.: 20.5 21.1 °C
+Rel. h.: %
+Date: 2022-01-29 2022-01-30 yyyy-mm-dd
+Time: 16:00:05 16:30:25 hh:mm:ss
+Bar. pres.: hPa
+Where Temp. = temperature
+Rel. h. = relative humidity
+“Date” in the test reports refers to the date on which the test was performed.
+Section numbers in brackets refer to the corresponding subclauses of other parts of OIML R 49.
+[[PAGINA 8]]
+Application no.: ………………………....... Type designation: …...……………………….......
+A.2 Identification of the instrument
+Identification no.: ………………………....... Manufacturer:
+Software version: ……………………….......
+Report date: ……………………….......
+Documentation from the manufacturer
+(Record as necessary to identify the equipment under test)
+Drawing number or software
+System or module name
+reference
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+Simulator documentation
+Drawing number or software
+System or module name
+reference
+....................................... ................................................
+....................................... ................................................
+....................................... ................................................
+....................................... ................................................
+…...……………………….......
+Issue
+Serial no.
+level
+............ .....
+
+### PRIMA OCCORRENZA DI 'terms and definitions' (pos 9020)
+commended whenever test results may be transmitted by the country performing
+these tests to the approving authorities of another country, under bi- or multi-lateral cooperation
+agreements. In the framework of the OIML Certification System (OIML-CS), use of the “Test report
+format” is mandatory.
+Clause 4 shows the required format of a type evaluation report for a complete or combined water meter.
+[[PAGINA 6]]
+A Test report format
+A.1 Explanatory notes
+For the purposes of this Recommendation, the terms and definitions given in OIML R 49-1 apply.
+Some symbols and abbreviated terms used in the tables are as follows.
++ pass
+− fail
+n/a not applicable
+EUT equipment under test
+H horizontal
+MAP maximum admissible pressure
+MAT maximum admissible temperature
+MPE maximum permissible error
+V vertical
+[[PAGINA 7]]
+Explanatory notes (continued)
+The name(s) or symbol(s) of the unit(s) used to express test results shall be specified in each form.
+For each test, the “SUMMARY OF TYPE
+P = Passed
+EVALUATION” and the “CHECKLIST” shall be P F
+F = Failed
+completed according to this example:
+when the instrument has passed the test: ×
+when the instrument has failed the test: ×
+when the test is not applicable: – –
+The white spaces in boxes in the headings of the Report should always be filled according to the
+following example:
+At start At end
+Temp.: 20.5 21.1 °C
+Rel. h.: %
+Date: 2022-01-29 2022-01-30 yyyy-mm-dd
+Time: 16:00:05 16:30:25 hh:mm:ss
+Bar. pres.: hPa
+Where Temp. = temperature
+Rel. h. = relative humidity
+“Date” in the test reports refers to the date on which the test was performed.
+Section numbers in brackets refer to the corresponding subclauses of other parts of OIML R 49.
+[[PAGINA 8]]
+Application no.: ………………………....... Type designation: …...……………………….......
+A.2 Identification of the instrument
+Identification no.: ………………………....... Manufacturer:
+Software version: ……………………….......
+Report date: ……………………….......
+Documentation from the manufacturer
+(Record as necessary to identify the equipment under test)
+Drawing number or software
+System or module name
+reference
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+......................................... ...............................................
+Simulator documentation
+Drawing number or software
+System or module name
+reference
+....................................... ................................................
+....................................... ................................................
+....................................... ................................................
+....................................... ................................................
+…...……………………….......
+Issue
+Serial no.
+level
+............ ................................
+............. ................................
+............. ................................
+............. ................................
+............. ................................
+............. ................................
+............. ................................
+............. ................................
+............. ................................
+............. ................................
+Issue
+Serial no.
+level
+............ .................................
+............ .................................
+............ .................................
+............ .................................
+[[PAGINA 9]]
+Application no.: ………………………....... Type designation:…...……………………….......
+(Simulator description and drawings, block diagram, etc. should be attached to the report if available).
+Identification of the instrument (continued)
+Identification no.: ……………………….......
+…...……………………….......
+Software version: ……………………….......
+Report date: ……………………….......
+Simulator function (summary)
+Manufacturer:
+[[PAGINA 10]]
+Identification of the instrument (continued)
+Description or other information pertaining to identification of the instrument:
+(attach photograph here if available)
+[[PAGINA 11]]
+A.3 General information concerning the type
+Application no.: …...………………....... Type designation: …...………………….......
+Identification no.: …...………………....... Manufacturer: …...………………….......
+Software version: …...……………....... Address: …...………………….......
+Report date: ….
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 67762)
+al error Eb ficant functionvolum volu fault ing
+e me correctly
+V i V a E m E m2)
+−
+E m1)
+m3 m3 % % % %
+— — — —
+yes no
+[[PAGINA 83]]
+Requirements
+Requirement 1: If the flow axis is vertical, the flow direction (from bottom to top or from top to bottom) shall be given.
+Requirement 2: If the flow axis is horizontal and the meter has an indicating device which is integral with the body of the meter, the location of the
+indicating device (at the side or at the top of the meter) shall be given.
+[[PAGINA 84]]
+4.4.4 Power supply variation (OIML R 49-2:2024, 8.5)
+4.4.4.1 General
+Table 56
+Test method: Gravimetric/volumetric
+Volume measures/weighbridge used — m3 or kg:
+Water conductivity (electromagnetic induction meters only) — S/cm:
+Length of straight pipe before meter (or manifold) — mm:
+Length of straight pipe after meter (or manifold) — mm:
+Nominal diameter DN of pipe before and after meter (or manifold) — mm:
+Describe flow straightener installation if used:
+[[PAGINA 85]]
+4.4.4.2 Meters powered by direct AC (single phase) or AC/DC converters, mains power supply (OIML R 49-2:2024, 8.5.2)
+Meter serial no.:
+Orientation (V, H, other):
+Flow direction (see Requirement 1):
+Location of indicating device (see Requirement 2):
+Table 57
+Application U i Actual or simulated flow Working pressure Working Initial Final Indicated Actual Meter MP
+conditions rate temperature reading reading volume volume error Ea
+p w
+(single
+T w V i (i) V i (j) V i V a E m
+voltage)
+V m3/h MPa (bar) °C m3 m3 m3 m3 % %
+U nom + 10 %
+f nom + 2 %
+U nom − 15 %
+f nom − 2 %
+Comments:
+a)
+For a complete water meter this is the maximum permissible error as defined in OIML R 49-1:2024, 4.2.2 or 4.2.3 according to the accuracy class of the meter. If the EUT is a
+separable part of a water meter, the MPE shall be defined by the manufacturer (OIML R 49-2:2024, 9.4).
+Requirements
+Requirement 1: If the flow axis is vertical, the flow direction (from bottom to top or from top to bottom) shall be given.
+Requirement 2: If the flow axis is horizontal and the meter has an indicating device which is integral with the body of the meter, the location of the
+indicating device (at the side or at the top of the meter) shall be given.
+[[PAGINA 86]]
+4.4.4.3 Meters powered by primary batteries or by external DC voltage (OIML R 49-2:2024, 8.5.3)
+Meter serial no.:
+Orientation (V, H, other):
+Flow direction (see Requirement 1):
+Location of indicating device (see Requirement 2):
+Table 58
+Application U i Actual or Working Working Initial Final Indicated Actual Meter MPE
+a
+conditions (single simulated flow pressure temperature reading reading volume volume error
+voltage) rate
+p w T w V i (i) V i (j) V i V a E m
+V m3/h MPa (bar) °C m3 m3 m3 m3 % %
+U max
+U min
+Comments:
+a)
+For a complete water meter this is the maximum permissible error as defined in OIML R 49-1:2024, 4.2.2 or 4.2.3 according to the accuracy class of the meter. If the EUT is a
+separable part of a water meter, the MPE shall be defined by the manufacturer (OIML R 49-2:2024, 9.4).
+Requirements
+Requirement 1: If the flow axis is vertical, the flow direction (from bottom to top or from top to bottom) shall be given.
+Requirement 2: If the flow axis is horizontal and the meter has an indicating device which is integral with the body of the meter, the location of the
+indicating device (at the side or at the top of the meter) shall be given.
+[[PAGINA 87]]
+4.4.5 Vibration (random) (OIML R 49-2:2024, 8.6)
+Table 59
+Test method: Gravimetric/volumetric
+Volume measures/weighbridge used — m3 or kg:
+Water conductivity (electromagnetic induction meters only) — S/cm:
+Length of straight pipe before meter (or manifold) — mm:
+Length of straight pipe after meter (or manifold) — mm:
+Nominal diameter DN of pipe before and after meter (or manifold) — mm:
+Describe flow straightener installation if used:
+[[PAGINA 88]]
+Environmental class:
+Meter serial no.:
+Orientation (V, H, other):
+Flow direction (see Requirement 1):
+Location of indicating device (see Requirement 2):
+Table 60
+Application Actual or Working Working Initial Final Indicated Actu Meter MPEa Fault Signifi- EUT
+conditions simulated pressure temperature reading reading volume al error cant functioning
+flow rate volu fault correctly
+me
+Q ( ) p w T w V i (i) V i (j) V i V a E m E m2) −
+E m1)
+m3/h MPa (bar) °C m3 m3 m3 m3 % % % %
+Reference conditions
+1) Before vibrations
+— — — —
+Apply random vibrations to the EUT, over the frequency range 10 Hz to 150 Hz, in three mutually perpendicular axes, for a period of at least 2 min per axis. Total
+RMS level: 7 m.s−2. ASD level at 10 Hz to 20 Hz = 1 m2.s−3 and at 20 Hz to 150 Hz = −3 dB/octave.
+2) After vibrations yes no
+Comments:
+a)
+For a complete water meter this is the maximum permissible error as defined in OIML R 49-1:2024, 4.2.2 or 4.2.3 according to the accuracy class of the meter. If the EUT is a
+separable part of a water meter, the MPE shall be defined by the manufacturer (OIML R 49-2:2024, 9.4).
+Requirements
+Requirement 1: If the flow axis is
+
+### PRIMA OCCORRENZA DI 'n. 93' (pos 76523)
+defined by the manufacturer (OIML R 49-2:2024, 9.4).
+b)
+The significant fault is equal to half the MPE in the upper flow rate zone.
+Requirements
+Requirement 1: If the flow axis is vertical, the flow direction (from bottom to top or from top to bottom) shall be given.
+Requirement 2: If the flow axis is horizontal and the meter has an indicating device which is integral with the body of the meter, the location of the
+indicating device (at the side or at the top of the meter) shall be given.
+[[PAGINA 93]]
+4.4.8 Bursts on signal lines (OIML R 49-2:2024, 8.9)
+Table 65
+Test method: Gravimetric/volumetric
+Volume measures/weighbridge used — m3 or kg:
+Water conductivity (electromagnetic induction meters only) — S/cm:
+Length of straight pipe before meter (or manifold) — mm:
+Length of straight pipe after meter (or manifold) — mm:
+Nominal diameter DN of pipe before and after meter (or manifold) — mm:
+Describe flow straightener installation if used:
+[[PAGINA 94]]
+Meters containing electronics and provided with I/O and communication ports (including its external cables)
+Meter serial no.:
+Orientation (V, H, other):
+Flow direction (see Requirement 1):
+Location of indicating device (see Requirement 2):
+Table 66
+Application Actual or Working Working Initial Final Indicated Actual Meter MPEa Fault Significant EUT
+conditions simulated pressure temperature reading reading volume volume error faultb functioning
+flow rate correctly
+Q ( ) p w T w V i (i) V i (j) V i V a E m E m2) −
+E m1)
+m3/h MPa (bar) °C m3 m3 m3 m3 % % % %
+Reference conditions
+1) Before burst
+— — — —
+Each spike shall have an amplitude (positive or negative) of 0.5 kV for environmental class E1 instruments, or 1 kV for environmental class E2 instruments (see
+OIML R 49-2:2024, 8.1.3), phased randomly, with a rise time of 5 ns and a half amplitude duration of 50 ns.
+2) After burst yes no
+Comments:
+a)
+For a complete water meter this is the maximum permissible error as defined in OIML R 49-1:2024, 4.2.2 or 4.2.3 according to the accuracy class of the meter. If the EUT is a
+separable part of a water meter, the MPE shall be defined by the manufacturer (OIML R 49-2:2024, 9.4).
+b)
+The significant fault is equal to half the MPE in the upper flow rate zone.
+Requirements
+Requirement 1: If the flow axis is vertical, the flow direction (from bottom to top or from top to bottom) shall be given.
+Requirement 2: If the flow axis is horizontal and the meter has an indicating device which is integral with the body of the meter, the location of the
+indicating device (at the side or at the top of the meter) shall be given.
+[[PAGINA 95]]
+4.4.9 Bursts (transients) on AC and DC mains (OIML R 49-2:2024, 8.10)
+Table 67
+Test method: Gravimetric/volumetric
+Volume measures/weighbridge used — m3 or kg:
+Water conductivity (electromagnetic induction meters only) — S/cm:
+Length of straight pipe before meter (or manifold) — mm:
+Length of straight pipe after meter (or manifold) — mm:
+Nominal diameter DN of pipe before and after meter (or manifold) — mm:
+Describe flow straightener installation if used:
+[[PAGINA 96]]
+Meters powered by direct AC (single-phase) mains power supply
+Meter serial no.:
+Orientation (V, H, other):
+Flow direction (see Requirement 1):
+Location of indicating device (see Requirement 2):
+Table 68
+Application Actual or Working Working Initial Final Indicated Actual Meter MPEa Fault Significant EUT
+conditions simulated pressure temperature reading reading volume volume error faultb functioning
+flow rate correctly
+Q ( ) p w T w V i (i) V i (j) V i V a E m E m2) −
+E m1 )
+m3/h MPa (bar) °C m3 m3 m3 m3 % % % %
+Reference conditions
+1) Before burst With no significant noise in mains supply.
+— — — —
+2) After burst Randomly phased bursts (electromagnetic environment, E 1 — 1 000 V peak amplitude electromagnetic environment, E 2 — 2 000 V peak
+amplitude) applied asynchronously in asymmetrical mode (common mode).
+yes no
+Comments:
+a)
+For a complete water meter this is the maximum permissible error as defined in OIML R 49-1:2024, 4.2.2 or 4.2.3 according to the accuracy class of the meter. If the EUT is a
+separable part of a water meter, the MPE shall be defined by the manufacturer (OIML R 49-2:2024, 9.4).
+b)
+The significant fault is equal to half the MPE in the upper flow rate zone.
+Requirements
+Requirement 1: If the flow axis is vertical, the flow direction (from bottom to top or from top to bottom) shall be given.
+Requirement 2: If the flow axis is horizontal and the meter has an indicating device which is integral with the body of the meter, the location of the
+indicating device (at the side or at the top of the meter) shall be given.
+[[PAGINA 97]]
+4.4.10 Electrostatic discharge (OIML R 49-2:2024, 8.11)
+Table 69
+Test method: Gravimetric/volumetric
+Volume measures/weighbridge used — m3 or kg:
+Water conductivity (electromagnetic induction meters only) — S/cm:
+Length of straight pipe before meter (or manifold) — mm:
+Length of straight pipe after meter (or manifold) — mm:
+Nominal diameter DN o

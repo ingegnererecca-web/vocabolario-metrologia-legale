@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d011",
+      "riferimento": "voce 3.23",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "1 test procedure detailed description of the test operations 3.21.2 test program description of a series of tests for certain types of equipment [VIML 5.20] 3.21.3 test level required (simulated) influence quantity value for performing the test 3.21.4 performance test test intended to verify whether the EUT is able to accomplish its intended functions [VIML 5.21] 3.21.5 durability test test intended to verify whether the EUT is able to maintain its performance characteristics over a period of use [VIML 5.22] 3.22 mains power mains primary external source of electrical power for an instrument, including all sub-assemblies Examples: Public or local power grid (AC or DC) or external generator.",
+        "definizione": "3.23 power converter part of an instrument that converts the voltage from the mains power to a voltage suitable for use by other parts of the instrument",
+        "dopo": "3.24 stand-alone battery non-rechargeable battery or rechargeable battery which shall be (re)charged only when not connected to the EUT 3.25 auxiliary battery battery that is  mounted in, or connected to, an instrument that can be powered by the mains power as well, and  capable of supplying power to the complete instrument for a reasonable period of time 3.26 back-up battery battery that is intended to maintain power supply for specific functions of an instrument in the absence of the primary power supply Example: To preserve stored data. 3.27 specimen instrument, device or module subjected to testing, examination or study and representing a population 3.28 measurement uncertainty uncerta",
+        "posizione_caratteri": [
+          31820,
+          31987
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.23 power converter part of an instrument that converts the voltage from the mains power to a voltage suitable for use by other parts of the instrument",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "convertitore di potenza parte di uno strumento che converte la tensione dalla potenza di rete ad una tensione adatta per l'uso da altre parti dello strumento",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d011-e26.pdf",
+        "sha256_documento": "e10d1e1a39153218e240a3cd212bd93d50ffc71b4ac1ae46d5a22aa8735bc912"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T23:37:32+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d011 (voce 3.23)"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "convertitore di potenza",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
   }
 }

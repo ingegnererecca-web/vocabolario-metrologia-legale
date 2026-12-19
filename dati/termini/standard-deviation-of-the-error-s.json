@@ -10,7 +10,46 @@
     "Errori e tolleranze",
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r051-1",
+      "riferimento": "voce T.4.3.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "error of digital indication Difference between the indication and the result the instrument would give with analog indication. T.4.3.3 Intrinsic error [VIM:1993 5.24 [1]] Error of an instrument, determined under reference conditions. T.4.3.4 Initial intrinsic error Intrinsic error of an instrument, as determined prior to the performance and span stability tests. T.4.3.5 Mean (systematic) error, x Mean value of the error (of indication) for a number of consecutive automatic weighings of a load, or similar loads, passed over the load receptor, expressed mathematically as: n ∑x i i=1 x= n where: x = error of a load indication, x = mean of the errors, and n = number of weighings.",
+        "definizione": "T.4.3.6 Standard deviation of the error, s Standard deviation of the error (of indication) for a number of consecutive automatic weighings of a load, or similar loads, passed over the load receptor, expressed mathematically as: n ( x i −x )2 ∑ i−1 s= n−1",
+        "dopo": "T.4.3.7 Maximum permissible error, MPE [VIM:1993, 5.21 [1]] Extreme value of an error permitted by specifications, regulations, etc. for a given instrument. T.4.3.8 Fault Difference between the error of indication of an instrument and the intrinsic error. Note: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic instrument. T.4.3.9 Significant fault Fault greater than the verification scale interval, e. A significant fault does not include: (cid:131) faults arising from simultaneous and mutually independent causes in the instrument or in its checking facility; (cid:131) faults that imply it is impossible to perform a measurement; (c",
+        "posizione_caratteri": [
+          33242,
+          33497
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.4.3.6 Standard deviation of the error, s Standard deviation of the error (of indication) for a number of consecutive automatic weighings of a load, or similar loads, passed over the load receptor, expressed mathematically as: n ( x i −x )2 ∑ i−1 s= n−1",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Deviazione standard dell'errore, s Deviazione standard dell'errore (di indicazione) per un certo numero di pesature automatiche consecutive di un carico, o carichi simili, passati sopra il ricettore del carico, espresso matematicamente come: n ( x i −x )2 ∑ i−1 s= n−1",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r051-1-e06.pdf",
+        "sha256_documento": "818f0a8d3e89010578b79080f83921cce16f14dce6a88607a791fbc87f47debd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Deviazione standard degli errori di indicazione di più pesate automatiche consecutive: dice quanto gli errori si sparpagliano intorno alla media.",
     "etichetta": "spiegazione della redazione",
@@ -34,6 +73,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r051-1 (voce T.4.3.6)"
     }
   ],
   "importanza": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Deviazione standard dell'errore, s",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

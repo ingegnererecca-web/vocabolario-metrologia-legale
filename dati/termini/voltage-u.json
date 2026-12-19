@@ -6,7 +6,84 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.3.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "value is the average value of the current 2.3.2 starting current, I st lowest value of current specified at which the EVSE must register electrical energy at unity power factor and, for poly-phase EVSE, with balanced load 2.3.3 minimum current, I min lowest value of current at which the EVSE is specified to meet the accuracy requirements of this Guide 2.3.4 transitional current, I tr value of current at and above which the EVSE is specified to lie within the smallest maximum permissible error corresponding to the accuracy class of the EVSE 2.3.5 maximum current, I max highest value of current at which the EVSE is specified by the manufacturer to meet the accuracy requirements of this Guide",
+        "definizione": "2.3.6 voltage, U For AC EVSE: RMS value of the electrical voltage supplied to the electric vehicle at the connection point For DC EVSE: value of voltage supplied to the electric vehicle at the connection point",
+        "dopo": "2.3.7 nominal voltage, U nom voltage specified by the manufacturer for normal operation of an AC EVSE. An EVSE may have multiple U nom Note: A DC EVSE has no single nominal voltage, but rather a range of voltages from U min to U max . 2.3.8 nominal output frequency, f nom frequency of the voltage (and current) specified by the manufacturer for the outpower of the EVSE Note 1: For AC EVSE, the frequency of the power supplied to the EVSE and the power the EVSE supplies to the vehicle are the same. Note 2: For DC EVSE, f nom is 0 Hz. 2.3.9 harmonic part of a signal that has a frequency that is an integer multiple of the fundamental frequency of the power input to the EVSE. The fundamental frequ",
+        "posizione_caratteri": [
+          21866,
+          22076
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.6 voltage, U For AC EVSE: RMS value of the electrical voltage supplied to the electric vehicle at the connection point For DC EVSE: value of voltage supplied to the electric vehicle at the connection point",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "tensione, U Per AC EVSE: Valore RMS della tensione elettrica fornita al veicolo elettrico al punto di connessione Per DC EVSE: valore di tensione fornito al veicolo elettrico al punto di connessione",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r046-1-2",
+      "riferimento": "voce 2.2.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "starting current (I st ) lowest value of current specified by the manufacturer at which the meter should register electrical energy at unity power factor and, for poly-phase meters, with balanced load 2.2.3 minimum current (I min ) lowest value of current at which the meter is specified by the manufacturer to meet the accuracy requirements 2.2.4 transitional current (I tr ) value of current at and above which the meter is specified by the manufacturer to lie within the smallest maximum permissible error corresponding to the accuracy class of the meter 2.2.5 maximum current (I max ) highest value of current at which the meter is specified by the manufacturer to meet the accuracy requirements",
+        "definizione": "2.2.6 voltage (U) value of the electrical voltage supplied to the meter Note: The term “voltage” in this Recommendation indicates r.m.s. (root mean square) values unless otherwise specified.",
+        "dopo": "2.2.7 nominal voltage (U nom ) voltage specified by the manufacturer for normal operation of the meter Note: Meters designed for operation across a range of voltages may have several nominal voltage values. 2.2.8 frequency (f) frequency of the voltage (and current) supplied to the meter 2.2.9 nominal frequency (f nom ) frequency of the voltage (and current) specified by the manufacturer for normal operation of the meter 2.2.10 harmonic part of a signal that has a frequency that is an integer multiple of the fundamental frequency of the signal Note: The fundamental frequency is generally the nominal frequency (f nom ) 2.2.11 sub-harmonic frequency that is an integer fraction of the fundamenta",
+        "posizione_caratteri": [
+          34188,
+          34379
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.6 voltage (U) value of the electrical voltage supplied to the meter",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "tensione (U) valore della tensione elettrica fornita al contatore",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r046-1-2-e12.pdf",
+        "sha256_documento": "0932df7c8abd1dc7fef4c2b51e58321649804982637f96b3d81298c024113e4d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il valore della tensione elettrica fornita: al veicolo elettrico nel punto di collegamento, oppure al contatore di energia elettrica.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.3.6)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r046-1-2 (voce 2.2.6)"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -46,5 +135,41 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "tensione, U",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.367,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "connessione",
+          "elettrico",
+          "evse",
+          "fornito",
+          "punto",
+          "rms",
+          "veicolo"
+        ],
+        "solo_nella_seconda": [
+          "contatore"
+        ],
+        "termine": "voltage-u",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.3.6",
+        "fonte_2": "oiml-r046-1-2",
+        "riferimento_2": "voce 2.2.6",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

@@ -1,0 +1,180 @@
+### LUNGHEZZA 26867 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+European Cooperation in
+Legal Metrology (WELMEC) e. V.
+Bundesallee 100
+38116 Braunschweig
+Germany
+WELMEC Guide 8.10
+Measuring Instruments Directive
+(2014/32/EU)
+Guide to sampling plans for
+statistical verification of conformity
+according to Modules F and F1
+Version 2024
+For information:
+This Guide is made available for the Working Group Measuring Instruments
+(European Commission expert group E01349) for consideration for future
+referencing on the Europa Website.
+WELMEC e.V., Bundesallee 100, 38116 Braunschweig, Germany.
+Phone: +49 531 592 1980 E-mail: secretary@welmec.org www.welmec.org
+[[PAGINA 2]]
+WELMEC Guide 8.10: 2024 Guide to sampling plans for statistical verification of conformity according to Modules F and F1
+WELMEC e.V. is a cooperation between the legal metrology
+authorities of the Member States of the European Union and
+EFTA. This document is one of a number of Guides published by
+WELMEC e.V. to provide guidance to manufacturers of
+measuring instruments and to notified bodies responsible for
+conformity assessment of their products. The Guides are purely
+advisory and do not themselves impose any restrictions or
+additional technical requirements beyond those contained in
+relevant EU Directives. Alternative approaches may be
+acceptable, but the guidance provided in this document
+represents the considered view of WELMEC e.V as to the best
+practice to be followed.
+Published by:
+WELMEC Secretariat
+E-mail: secretary@welmec.org
+Website: www.welmec.org
+2
+[[PAGINA 3]]
+WELMEC Guide 8.10: 2024 Guide to sampling plans for statistical verification of conformity according to Modules F and F1
+1. General
+Several conformity assessment modules listed in Annex II of the Measuring Instruments Directive
+2014/32/EU (MID) allow for statistical verification of conformity, either implicitly (modules A, C, D, D1,
+E, E1, H, and H1) or explicitly (modules A2, C2, F and F1). All of these modules except F and F1 leave
+the choice of statistical methods entirely to the manufacturer or notified body, who can find
+appropriate sampling plans in, e.g., international standards such as the ISO series 2859 “Sampling
+procedures for inspection by attributes” [1] or 3951 “Sampling procedures for inspection by variables”
+[2]. The modules F and F1, however, specify under number 5.3 and 6.4, respectively, the following
+requirements for statistical testing:
+The statistical control will be based on attributes. The sampling system shall ensure:
+(a) a level of quality corresponding to a probability of acceptance of 95 %, with a non-conformity of less than 1 %;
+(b) a limit quality corresponding to a probability of acceptance of 5 %, with a non-conformity of less than 7 %.
+At present, WELMEC is not aware of standards containing sampling plans that are adapted to this
+combination of requirements. Moreover, the wording of the two conditions (a) and (b) has to be
+interpreted and cast in precise mathematical terms before one can decide whether existing sampling
+plans are admissible or before one can compute new plans.
+This Guide is intended to support notified bodies wishing to evaluate existing or develop new sampling
+plans for the statistical conformity assessment in modules F and F1; this revised version takes into
+account recent research [3], [4]. Generally, the Guide adheres to the notations and definitions of ISO
+3534 “Statistics – Vocabulary and symbols“ [5], [6]. Section 2 recalls basic principles and definitions of
+statistical acceptance sampling for inspection by attributes, as relevant in the context of MID modules
+F and F1. Sections 3 and 4 interpret the above MID conditions and outline a general method to evaluate
+existing or compute new sampling plans that are admissible for modules F and F1. Sections 5 and 6
+explain how to generate optimal, single-sampling plans, and provide an example for a simplified
+scheme.
+2. Acceptance sampling for inspection by attributes – basic principles, terms
+and definitions
+2.1 Basic principles of acceptance sampling and sampling plans
+1. In modules F and F1, the examinations and tests to verify the conformity of the measuring
+instruments […] shall be carried out, at the choice of the manufacturer, either by examination and
+testing of every instrument, or by examination and testing of the measuring instruments on a
+statistical basis (see reference [7]).
+3
+[[PAGINA 4]]
+WELMEC Guide 8.10: 2024 Guide to sampling plans for statistical verification of conformity according to Modules F and F1
+2. For a statistical verification of conformity, the manufacturer shall take all measures necessary so
+that the manufacturing process ensures the homogeneity of each lot produced, and shall present
+his measuring instruments for verification in the form of homogeneous lots. [7]
+3. Each presented lot constitutes a population (i.e. totality of items under consideration) of known,
+finite size: 𝑁 ∈ℕ = {1,2,…}.
+4. Each item or unit (i.e. measuring instrument) of the lot, if examined and tested, is found to be
+either conforming or not conforming with the applicable requirements of the MID. The property
+“conforming/non-conforming” is the basic attribute at the basis of statistical control; equivalent
+notations include “1/0”, “pass/fail”, “true/false”.
+Note: This basic, final attribute generally encompasses the conformance with several individual
+requirements, some of which may be qualitative (e.g., presence of markings and inscriptions) while
+others may be quantitative (e.g., compliance with maximum permissible errors). For each
+inspected unit, all these individual attributes are combined by the logical (Boolean) operation AND
+into the final attribute; in other words, only if a measuring instrument conforms with all applicable
+requirements, it is found conforming on the whole.
+5. The number 𝑀 of non-conforming units, 0 ≤ 𝑀 ≤ 𝑁, determines the quality level 𝑝 = 𝑀/𝑁 (rate
+of non-conforming units) of the given lot, termed “non-conformity” by the MID. The possible
+values of the quality level 𝑝 = 𝑀/𝑁 are 0 = 0/𝑁, 1/𝑁, 2/𝑁,…, 𝑁/𝑁 = 1 . The best possible quality
+corresponds to 𝑀 = 0 non-conforming units, or 𝑝 = 0. The worst possible quality level is reached
+if all 𝑀 = 𝑁 units are non-conforming, or 𝑝 = 1.
+Note: Before inspection, the number 𝑀 of non-conforming units in the lot under consideration and
+thus its quality level 𝑝 are unknown.
+6. By inspecting all 𝑁 units of the lot (100 % inspection), the number 𝑀 of non-conforming units and
+the quality level 𝑝 = 𝑀/𝑁 can be determined with certainty. However, 100 % inspection is often
+neither practical nor economical and sometimes impossible, for instance when testing is
+destructive.
+7. The goal of statistical sampling is to obtain as much information as needed from a subset of 𝑛 units
+(0< 𝑛 ≤ 𝑁) taken from the lot, the sample. In MID modules F and F1, the sample shall be taken
+at random from the lot under consideration. Let 𝑘 denote the number of non-conforming units
+found in the sample, 0 ≤ 𝑘 ≤ min(𝑀,𝑛). The ratio 𝑘/𝑛 found from the sample is an estimate for
+the unknown quality level 𝑝 = 𝑀/𝑁 of the entire lot.
+8. Acceptance sampling is defined as a process of sampling after which decisions are made to accept
+or not to accept a lot based on sample results (see 1.3.17 in [6]). If one fixes in advance the decision
+rule to accept the lot whenever the number of non-conforming units in the sample is 𝑘 ≤ 𝑐 and to
+reject the lot whenever 𝑘 > 𝑐, then the pair (𝑛,𝑐) with this decision rule defines a single-sampling
+plan. The number 𝑐 (with 0 ≤ 𝑐 ≤ 𝑛) is the acceptance number, the number 𝑑 = 𝑐+1 is the
+rejection number.
+9. Double-sampling plans and, more generally, multiple-sampling plans combine several samples to
+be drawn consecutively from the same lot, with acceptance and rejection numbers (with values
+larger than 𝑐+1) at each stage; a multi-index notation:
+4
+[[PAGINA 5]]
+WELMEC Guide 8.10: 2024 Guide to sampling plans for statistical verification of conformity according to Modules F and F1
+(𝑛,𝑐,𝑑)= ((𝑛 1 ,𝑛 2 ,…,𝑛 𝑓 ),(𝑐 1 ,𝑐 2 ,…,𝑐 𝑓 ),(𝑑 1 ,𝑑 2 ,…,𝑑 𝑓 )) (1)
+can be used. At the final stage f, the rejection number is 𝑑 𝑓 = 𝑐 𝑓 +1 in order to arrive at a definite
+decision to accept or not accept the lot. In the preceding stages 1 ≤ 𝑗 ≤ 𝑓−1, the lot is accepted
+immediately if the total number of non-conforming units is 𝑘 ≤ 𝑐 𝑗 , the lot is rejected immediately
+if 𝑘 ≥ 𝑑 𝑗 , and in the intermediate case 𝑐 𝑗 < 𝑘 < 𝑑 𝑗 (with 𝑑 𝑗 > 𝑐 𝑗 +1) one proceeds to the next
+stage by drawing and testing the required number of supplementary items, until the final decision
+is reached.
+10. Statistical sampling can become particularly advantageous for large lots (𝑁 ≫ 1) when only a
+much smaller sample (𝑛 ≪ 𝑁) needs to be inspected. The disadvantage is that the limited sample
+data only allow to estimate the true quality level of the lot, falling short of certainty as soon as 𝑛 <
+𝑁. Therefore, conformity decisions for the entire lot based on statistical sampling can only be
+probabilistic in nature and come with error rates or risks that should be quantified in advance.
+2.2 Acceptance sampling risks, acceptance probability, operating characteristic
+11. Acceptance sampling plans are often evaluated at (or near) two predefined quality levels:
+- Limiting quality (LQ): insufficient quality level for the consumer, with a low probability of
+acceptance in a sampling inspection that is intolerable for the manufacturer (after 4.6.13 in
+[6])
+- Acceptance quality limit (AQL): sufficient quality level for the consumer, with a high
+probability of acceptance in a sampling inspection that is tolerable for the manufacturer (after
+4.6.15 in [6])
+12. The probability of acceptance of a lot with quality level LQ, i.e. the risk that the sampling inspection
+arrives at the wrong decision to accept a lot with insufficient quality, is the consumer’s risk.
+Conversely, the probability of wrongly rejecting a lot of sufficient quality at the AQL is the
+manufacturer’s risk. (after 4.6.2 and 4.6.4. in [6])
+13. 𝑃 𝑎𝑐 = 𝑃 𝑎𝑐 (𝑝;𝑁,𝑛,𝑐,𝑑) denotes the probability of acceptance of a given lot with size 𝑁 and quality
+level 𝑝 under the sampling plan (𝑛,𝑐,𝑑). The probability of rejection (i.e. non-acceptance) is 1−
+𝑃 𝑎𝑐 .
+14. The acceptance probability of a single-sampling plan of size 𝑛 with acceptance number 𝑐 (and
+rejection number 𝑑 = 𝑐+1) is given by the cumulative distribution function
+𝑐
+𝑃 ac (𝑐;𝑛,𝑝,𝑁) = ∑𝑃(𝑘;𝑛,𝑝,𝑁) = 𝑃(0;𝑛,𝑝,𝑁)+𝑃(1;𝑛,𝑝,𝑁)+⋯+𝑃(𝑐;𝑛,𝑝,𝑁) (2)
+𝑘=0
+of the probability mass function 𝑃(𝑘;𝑛,𝑝,𝑁), i.e. the probability to find k non-conforming units in
+a sample of size 𝑛 drawn from a lot of size 𝑁 with quality level 𝑝.
+Note: This guide follows a frequentist interpretation of probability. An alternative would be the
+Bayesian (degree of belief) interpretation [8].
+5
+[[PAGINA 6]]
+WELMEC Guide 8.10: 2024 Guide to sampling plans for statistical verification of conformity according to Modules F and F1
+15. If each unit of a sample has the same probability 𝑝 to be non-conforming (e.g., drawn from a
+continuous process with quality level 𝑝 ∈[0,1], then the number 𝑘 of non-conforming units found
+in a sample of size 𝑛 is a random variable, 0 ≤ 𝑘 ≤ 𝑛, with binomial distribution:
+𝑛
+𝑃(𝑘;𝑛,𝑝) = ( )𝑝𝑘(1−𝑝)𝑛−𝑘. (3)
+𝑘
+Here, (𝑛)= 𝑛!/(𝑘!(𝑛−𝑘!)) is the binomial coefficient, i.e. the number of combinations, or
+𝑘
+different choices of 𝑘 elements among 𝑛 elements. As a probability mass function, 𝑃(𝑘;𝑛,𝑝) is
+normalised to unity:
+𝑛
+∑𝑃(𝑘;𝑛,𝑝) = 𝑃(0;𝑛,𝑝)+𝑃(1;𝑛,𝑝)+⋯+𝑃(𝑛;𝑛,𝑝) =1. (4)
+𝑘=0
+16. The acceptance probability plotted as function of the (unknown) quality level 𝑝 is known as the
+operating characteristic (OC) and permits to visualize the performance of the sampling plan.
+Note: For finite-size lots with discrete quality levels 𝑝 = 𝑀/𝑁, also the operating characteristic is
+a set of discrete points. Only for very large lots (𝑁 →∞) or a series of lots produced in a continuous
+process, the acceptance probability can be meaningfully evaluated at any value of 𝑝, and the
+operating characteristic becomes a continuous curve.
+17. If the

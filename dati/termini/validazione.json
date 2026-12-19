@@ -1,66 +1,296 @@
 {
- "id": "validazione",
- "termine": "validazione",
- "termini_altre_lingue": {
-  "en": "validation",
-  "es": "Validación"
- },
- "sigle": [],
- "ambiti": [
-  "Taratura e riferibilità"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È la verifica in cui i requisiti specificati sono adeguati a un uso previsto.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve a dire che un metodo è adatto allo scopo, non solo conforme a una specifica.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T10:44:33+00:00",
-   "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+  "id": "validazione",
+  "termine": "validazione",
+  "termini_altre_lingue": {
+    "en": "validation",
+    "es": "Validación"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-17T21:17:42+00:00",
-   "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "esempi": {
-  "voci": [
-   "Un laboratorio dimostra con prove che il suo metodo per misurare l'umidità del grano è adatto alla compravendita dei cereali: è una validazione.",
-   "Si controlla che un termometro, oltre a rispettare le sue specifiche, sia adatto a misurare la temperatura di un frigorifero alimentare: è una validazione."
+  "sigle": [],
+  "ambiti": [
+    "Taratura e riferibilità"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Garantisce che un metodo non solo rispetti una specifica, ma sia davvero adatto all'uso per cui viene impiegato.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "es": [
-   "Validación"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "es-rd-244-2016",
+      "riferimento": "Definiciones, voce \"Validación\"",
+      "pagina": 91,
+      "estratto_fonte": {
+        "prima": "nto se considera legalmente relevante. p) Software legalmente relevante: programas informáticos, datos, registros y parámetros pertenecientes a un instrumento de medida o subconjunto que definen o satisfacen funciones que están sujetas a control metrológico. Estas funciones son aquellas que contribuyen al cálculo de los valores de medida o que afecten a éste o que contribuyan a funciones auxiliares, tales como: 1.º visualización, almacenamiento y seguridad de los datos y registros legalmente relevantes, 2.º identificación del software, 3.º actualización del software, 4.º transmisión, recepción y verificación de datos metrológicamente relevantes, 5.º impresión de datos legalmente relevantes.",
+        "definizione": "q) Validación: confirmación del cumplimiento de los requisitos particulares para el uso previsto mediante el examen y la aportación de evidencias objetivas.",
+        "dopo": "Artículo 3. Generalidades. 1. En instrumentos que estén sometidos a control metrológico del Estado, la presentación de un resultado de medida deberá ser clara e inequívoca y será generada por un software sometido a control metrológico. 2. El software del instrumento de medida estará diseñado de forma que permita evaluar fácilmente su conformidad, o bien el fabricante aportará los medios que faciliten dicha actividad de evaluación. El software estará diseñado de forma que no admita perturbaciones, ni de otros programas informáticos ni de otras interfaces o subconjuntos. Si el software utilizado para mostrar o imprimir los datos almacenados legalmente relevantes no está integrado en el instrum",
+        "posizione_caratteri": [
+          345027,
+          345184
+        ]
+      },
+      "lingua": "es",
+      "testo_verbatim": "q) Validación: confirmación del cumplimiento de los requisitos particulares para el uso previsto mediante el examen y la aportación de evidencias objetivas.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Validazione: conferma del rispetto dei requisiti particolari per l'uso previsto mediante l'esame e la fornitura di prove oggettive.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.boe.es/buscar/pdf/2016/BOE-A-2016-5530-consolidado.pdf",
+        "sha256_documento": "ee6f8e34b20cbad674dc70e11f3531d56508dd013a6742f4bd5137d21d33fc8f"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.45",
+      "pagina": 50,
+      "estratto_fonte": {
+        "prima": "consideration. NOTE 2 The item may be, e.g. a process, measurement procedure, material, compound, or measuring system. NOTE 3 The specified requirements may be, e.g. that a manufacturer's specifications are met. NOTE 4 Verification in legal metrology, as defined in VIML[53], and in conformity assessment in general, pertains to the examination and marking and/or issuing of a verification certificate for a measuring system. NOTE 5 Verification should not be confused with calibration. Not every verification is a validation. NOTE 6 In chemistry, verification of the identity of the entity involved, or of activity, requires a description of the structure or properties of that entity or activity.",
+        "definizione": "2.45 validation verification, where the specified requirements are adequate for an intended use EXAMPLE A measurement procedure, ordinarily used for the measurement of mass concentration of nitrogen in water, may be validated also for measurement of mass concentration of nitrogen in human serum.",
+        "dopo": "2.46 metrological comparability of measurement results metrological comparability comparability of measurement results, for quantities of a given kind, that are metrologically traceable to the same reference EXAMPLE Measurement results, for the distances between the Earth and the Moon, and between Paris and London, are metrologically comparable when they are both metrologically traceable to the same measurement unit, for instance the metre. NOTE 1 See Note 1 to 2.41 metrological traceability. NOTE 2 Metrological comparability of measurement results does not necessitate that the measured quantity values and associated measurement uncertainties compared be of the same order of ma",
+        "posizione_caratteri": [
+          78234,
+          78531
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.45 validation verification, where the specified requirements are adequate for an intended use",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "validazione verifica in cui i requisiti specificati sono adeguati per un uso previsto",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 0.066,
+        "dubbio": true,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-d027",
+      "riferimento": "voce 2.14",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "9000:2000, 3.7.4] Document specifying the quality management systemof an organization. Note: Quality manuals can vary in detail and format to suit the size and complexity of an individual organization. 2.13 Quality plan [ISO 9000:2000, 3.7.5] Document specifying which procedures and associated resources shall be applied by whom and when to a specific project, product, process or contract. Note 1: These procedures generally include those referring to quality management processes and to product realization processes. Note 2: A quality plan often makes reference to parts of the quality manual or to procedure documents. Note 3: A quality plan is generally one of the results of quality planning.",
+        "definizione": "2.14 Validation [ISO 9000:2000, 3.8.5] Confirmation, through the provision of objective evidence, that the requirements for a specific intended use or application have been fulfilled. Note 1: The term “validated” is used to designate the corresponding status. Note 2: The use conditions for validation can be real or simulated.",
+        "dopo": "2.15 Audit [ISO 9000:2000, 3.9.1] systematic, independent and documented process for obtaining audit evidence and evaluating it objectively to determine the extent to which audit criteria are fulfilled. Note: Internal audits, sometimes called “first-party audits”, are conducted by, or on behalf of, the organization itself for internal purposes and can form the basis of an organization’s self-declaration of conformity. External audits include what are generally termed “second-” or “third-party audits”. Second-part audits are conducted by parties having an interest in the organization, such as customers, or by other persons on their behalf. Third-party audits are conducted by external independ",
+        "posizione_caratteri": [
+          12479,
+          12807
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.14 Validation [ISO 9000:2000, 3.8.5] Confirmation, through the provision of objective evidence, that the requirements for a specific intended use or application have been fulfilled.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Convalida [ISO 9000:2000, 3.8.5] Conferma, attraverso la fornitura di prove oggettive, che i requisiti per un uso o una domanda specifici destinati sono stati soddisfatti.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d027-e01.pdf",
+        "sha256_documento": "a47fb292ddcee3b6c30e2a1cb05bc5eb2eb83281e83060bdc56148a08ce23a75"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È la verifica in cui i requisiti specificati sono adeguati a un uso previsto.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "scopo": {
+    "testo": "Serve a dire che un metodo è adatto allo scopo, non solo conforme a una specifica.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T10:44:33+00:00",
+      "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-17T21:17:42+00:00",
+      "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da es-rd-244-2016 (Definiciones, voce \"Validación\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.45)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d027 (voce 2.14)"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "esempi": {
+    "voci": [
+      "Un laboratorio dimostra con prove che il suo metodo per misurare l'umidità del grano è adatto alla compravendita dei cereali: è una validazione.",
+      "Si controlla che un termometro, oltre a rispettare le sue specifiche, sia adatto a misurare la temperatura di un frigorifero alimentare: è una validazione."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "importanza": {
+    "testo": "Garantisce che un metodo non solo rispetti una specifica, ma sia davvero adatto all'uso per cui viene impiegato.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "es": [
+      "Validación"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.344,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "conferma",
+          "esame",
+          "fornitura",
+          "mediante",
+          "oggettive",
+          "particolari",
+          "prove",
+          "rispetto"
+        ],
+        "solo_nella_seconda": [
+          "adeguati",
+          "specificati",
+          "verifica"
+        ],
+        "termine": "validazione",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Validación\"",
+        "fonte_2": "jcgm-200-2012",
+        "riferimento_2": "voce 2.45",
+        "categoria_1": "estero",
+        "categoria_2": "jcgm",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.279,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "esame",
+          "mediante",
+          "particolari",
+          "previsto",
+          "rispetto",
+          "validazione"
+        ],
+        "solo_nella_seconda": [
+          "2000",
+          "9000",
+          "attraverso",
+          "convalida",
+          "destinati",
+          "domanda",
+          "iso",
+          "soddisfatti",
+          "specifici",
+          "stati"
+        ],
+        "termine": "validazione",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Validación\"",
+        "fonte_2": "oiml-d027",
+        "riferimento_2": "voce 2.14",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.135,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "adeguati",
+          "previsto",
+          "specificati",
+          "validazione",
+          "verifica"
+        ],
+        "solo_nella_seconda": [
+          "2000",
+          "9000",
+          "attraverso",
+          "conferma",
+          "convalida",
+          "destinati",
+          "domanda",
+          "fornitura",
+          "iso",
+          "oggettive",
+          "prove",
+          "soddisfatti",
+          "specifici",
+          "stati"
+        ],
+        "termine": "validazione",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.45",
+        "fonte_2": "oiml-d027",
+        "riferimento_2": "voce 2.14",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
+  }
 }

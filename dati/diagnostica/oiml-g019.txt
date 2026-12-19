@@ -1,0 +1,334 @@
+### LUNGHEZZA 163021 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+G UIDE
+OIML G 19
+Edition 2017 (E)
+The role of measurement uncertainty in conformity
+assessment decisions in legal metrology
+Le rôle de l’incertitude de mesure dans les décisions pour l’évaluation
+de la conformité en métrologie légale
+)E(
+7102
+ORGANISATION INTERNATIONALE
+noitidE DE
+MÉTROLOGIE LÉGALE
+G
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ................................................................................................................................................................. 5
+1 Scope and objectives ............................................................................................................................... 6
+2 Terms and definitions .............................................................................................................................. 8
+3 Introduction ........................................................................................................................................... 16
+3.1 Characterization of measuring instruments and systems ......................................................................... 16
+3.2 Conformity decisions using measurement uncertainty ............................................................................ 16
+3.3 Error versus uncertainty .......................................................................................................................... 17
+3.4 Verification incorporating measurement uncertainty .............................................................................. 17
+3.5 MPEs and measurement uncertainty ....................................................................................................... 17
+4 Basic considerations pertaining to conformity testing decisions and measurement uncertainty ........... 18
+5 Conformity testing decisions that explicitly incorporate measurement uncertainty .............................. 20
+5.1 Probability density function (PDF) ......................................................................................................... 22
+5.2 Probability of conformity ........................................................................................................................ 24
+5.3 “Risks” and “decision rules” associated with conformity decisions ....................................................... 26
+6 Conformity testing decisions that do not explicitly incorporate measurement uncertainty ................... 32
+7 Taking measurement uncertainty into account when establishing maximum permissible errors
+(MPEs) and accuracy classes ................................................................................................................. 35
+8 Options and suggested text pertaining to “measurement uncertainty” that should be considered for
+inclusion in OIML Recommendations and other OIML publications ................................................... 36
+8.1 Incorporating measurement uncertainty for laboratory testing ................................................................ 36
+8.2 Calculating measurement uncertainty ..................................................................................................... 37
+8.3 Specifying MPEs and MPUs ................................................................................................................... 38
+8.4 Specifying acceptable levels of risk ........................................................................................................ 38
+8.5 Specifying uncertainty of error of indication when not using shared risk ............................................... 39
+8.6 Complexity of assessing uncertainty of error of indication ..................................................................... 39
+8.7 Recording measurement uncertainty in OIML test reports for type evaluation ...................................... 40
+8.8 Providing guidance on using measurement uncertainty for periodic verification ................................... 40
+9 References ............................................................................................................................................. 41
+Annex A Coexistence of “measurement error” and “measurement uncertainty” in legal metrology
+(relationship between calibration and verification) ............................................................................... 44
+Annex B Use of the standard normal distribution table (Z-table) ......................................................................... 52
+Annex C Example of assessing measurement uncertainty of error of indication .................................................. 57
+Annex D Example of risk assessment incorporating measurement uncertainty.................................................... 64
+Annex E Measurement Capability Index (C m ) ..................................................................................................... 70
+Annex F Establishing measurement uncertainty to use with conformity tested measuring
+instruments and systems ........................................................................................................................ 72
+[[PAGINA 4]]
+
+[[PAGINA 5]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental
+organization whose primary aim is to harmonize the regulations and metrological controls applied by
+the national metrological services, or related organizations, of its Member States.
+The main categories of OIML publications are:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify
+methods and equipment for checking their conformity. OIML Member States shall implement
+these Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are
+intended to harmonize and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are
+intended to give guidelines for the application of certain requirements to legal metrology; and
+• International Basic Publications (OIML B), which define the operating rules of the various
+OIML structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from the Member States.
+Certain international and regional institutions also participate on a consultation basis. Cooperative
+agreements have been established between the OIML and certain institutions, such as ISO and the
+IEC, with the objective of avoiding contradictory requirements. Consequently, manufacturers and
+users of measuring instruments, test laboratories, etc. may simultaneously apply OIML publications
+and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English
+(E) and translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert
+Reports are intended to provide information and advice, and are written solely from the viewpoint of
+their author, without the involvement of a Technical Committee or Subcommittee, nor that of the
+CIML. Thus, they do not necessarily represent the views of the OIML.
+This publication – reference OIML G 19, edition 2017 (E) – was developed by Project Group 2 of
+OIML Technical Subcommittee TC 3/SC 5 New Guide: Expression of uncertainty in measurement in
+legal metrology applications. It was approved for final publication by the President of the
+International Committee of Legal Metrology (CIML) in February 2017.
+OIML Publications may be downloaded from the OIML website in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris – France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 6]]
+1 Scope and objectives
+The scope of this OIML Guide is to provide guidance to OIML Secretariats and Conveners and to
+members of OIML Technical Committees, Subcommittees and Project Groups, on incorporating the
+concept of “measurement uncertainty” into OIML Recommendations and other OIML publications
+used for legal metrology purposes. It is assumed that the reader has at least a general familiarity with
+the concepts presented in the Guide to the Expression of Uncertainty in Measurement [1] (hereafter
+denoted by GUM), and possibly also with the concepts in its Supplements [2][3][4][5]. It is
+anticipated that this Guide will eventually become an OIML Document; as such, its contents will need
+to be incorporated, as appropriate, in OIML Recommendations and Documents. However, this initial
+version is presented as an OIML Guide in order to give OIML Technical Committees, Subcommittees
+and Project Groups additional time to consider the contents and how they can be incorporated into the
+Recommendations and Documents for which they are responsible.
+The main objective of this OIML Guide is to provide guidance on incorporating text into OIML
+publications that describes when and how to take measurement uncertainty into account in conformity
+assessment by inspection, that is, when determining whether an entity (product, process, system,
+person or body) meets relevant standards or fulfils specified requirements. A particular focus is on
+conformity assessment of measuring instruments (or systems), especially when using measured
+values, obtained during the testing or verification of the measuring instruments or systems, as the
+basis for making pass-fail decisions in legal metrology. The role of measurement uncertainty for other
+important entities subject to conformity assessment in legal metrology, such as prepackages (as a
+prototype for more general product conformity assessment), and more generally for entities of all
+kinds, is dealt with elsewhere.
+Practical procedures to incorporate this OIML Guide into other OIML publications are proposed in
+clause 8.
+The proposals include providing and referencing information on how to assess the possible “risks” of
+erroneous conformity decisions. Such risks arise unavoidably from the measurement uncertainty
+associated with the measured values obtained during testing or verification of a measuring instrument
+or system. That is, measurement uncertainty in a test result – an apparent product dispersion arising
+from limited measurement quality – can be a concern in conformity assessment by inspection since if
+it is not accounted for it can lead to incorrect estimates of the consequences of entity error and
+increase the risk of making incorrect decisions, such as failing a conforming entity or passing a non-conforming entity when the test result is close to a tolerance limit.
+This Guide also elaborates on the difference between “error” and “uncertainty” in a way that
+demonstrates how both concepts (and terms) are important in legal metrology. This Guide also
+provides guidelines and examples for the determination and expression of measurement uncertainty in
+legal metrology applications, consistent with the GUM and its Supplements.
+The guidance provided in this Guide is intended to be applicable for both the type evaluation and
+verification of measuring instruments used in legal metrology. However, recognizing that in many
+cases the determination of measurement uncertainty can be a difficult, time-consuming and therefore
+expensive activity, guidance is also given on how the explicit determination of measurement
+uncertainty can be acceptably simplified or even avoided in certain measurement scenarios, such as
+v
+
+### ATTORNO A '2.26' (pos 21340)
+ (VIM3 4.9)
+operating condition that must be fulfilled during measurement in order that a measuring instrument or
+measuring system perform as designed
+2.25
+conformity assessment (VIML A.1)
+demonstration that specified requirements relating to a product, process, system, person or body are
+fulfilled
+2.26
+type (pattern) evaluation (VIML 2.04)
+conformity assessment procedure on one or more specimens of an identified type (pattern) of
+measuring instruments which results in an evaluation report and/or an evaluation certificate
+2.27
+verification (VIM3 2.44)
+provision of objective evidence that a given item fulfils specified requirements
+2.28
+verification of a measuring instrument (VIML 2.09)
+conformity assessment procedure (other than type evaluation) which results in the affixing of a
+verification mark and/or issuing of a verification certificate
+[[PAGINA 12]]
+2.29
+calibration (VIM3 2.39)
+operation that, under specified conditions, in a first step, establishes a relation between the quantity
+values with measurement uncertainties provided by measurement standards and corresponding
+indications with associated measurement uncertainties and, in a second step, uses this information
+to establish a relation for obtaining a measurement result from an indication
+2.30
+inspection (VIML A.11)
+examination of a product design, product, process or installation and determination of its conformity
+with specific requirements or, on the basis of professional judgment, with general requirements
+Note: Inspection of a process may include inspection of persons, facilities, technology and
+methodology.
+2.31
+metrology (VIM3 2.2)
+science of measurement and its application
+Metrology includes all theoretical and practical aspects of measurement, whatever the measurement
+uncertainty and field of application.
+2.32
+legal metrology (VIML 0.01)
+practice and process of applying statutory and regulatory structure and enforcement to metrology.
+Note 1: The scope of legal metrology may be different from country to country.
+Note 2: Legal metrology includes
+• setting up legal requirements,
+• control/conformity assessment of regulated products and regulated activities,
+• supervision of regulated products and of regulated activities, and
+• providing the necessary infrastructure for the traceability of regulated measurements and
+measuring instruments to SI or national standards.
+Note 3: There are also regulations outside the area of legal metrology pertaining to the accuracy and
+correctness of measurement methods.
+2.33
+measurement standard (VIM3 5.1)
+etalon
+realization of the definition of a given quantity, with stated quantity value and associated
+measurement uncertainty, used as a reference
+Example 1 1 kg mass measurement standard with an associated standard measurement
+uncertainty of 3 µg.
+Example 2 100 Ω measurement standard resistor with an associated standard measurement
+uncertainty of 1 µΩ.
+[[PAGINA 13]]
+Example 3 Caesium frequency standard with a relative standard measurement uncertaint
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 83408)
+inty can and should be incorporated into conformity
+decisions that are associated with the Recommendation (see clause 5). Suggested text (in
+italics):
+“XX Measurement uncertainty
+The evaluation and use of measurement uncertainty have become important and essential
+elements in all aspects of metrology, including legal metrology. The OIML Guide G 19 on
+“The role of measurement uncertainty in conformity assessment decisions in legal
+metrology” should be consulted for a general understanding of the terminology and concepts
+related to measurement uncertainty, and for guidance on how to assess and use measurement
+uncertainty.
+Measurement uncertainty shall be considered in all aspects of measurement and conformity
+assessment decisions associated with the type evaluation or other laboratory testing of this
+OIML Recommendation. Guidance is provided in xxx. Each test comprises measurements
+applying harmonized test setups for the verification of compliance with requirements.
+Measurement uncertainty is an attribute of each measurement. The uncertainty associated
+with a test method shall be taken into account in the decision on the applicability of the test
+method.
+Measurement results that are reported during laboratory testing of a measuring
+instrument/system shall include a measured value along with its associated measurement
+uncertainty. Exceptions include those cases where individual measured values are obtained
+for the purpose of assessing a component of measurement uncertainty associated with the
+repeatability or reproducibility of the measuring instrument/system and/or testing procedure,
+in which case a measurement uncertainty is instead associated with the mean value of the
+individual measured values, or where it is determined that a component of measurement
+uncertainty is not significant in a particular measurement application (this should be so
+noted)”.
+[[PAGINA 37]]
+8.2 Calculating measurement uncertainty
+Individual OIML Recommendations should provide guidance, as appropriate, on calculating
+measurement uncertainty for the measurement model(s) appropriate to the type of
+instrument(s), testing systems and processes covered in the Recommendation (see examples
+in Annex C). Examples of such guidance are given in the seven steps below. In general,
+guidance should be provided on the following:
+• (Step 1) Describe the instrument under test (IUT), along with the measuring system
+that will be used for performing the test(s). Include in the description all quantities
+that can affect the measuring instrument, all influence quantities that can affect the
+measuring instrument/system, and specify the conditions (if any) at which the
+(influence) quantities will be maintained during the testing, or the range(s) that the
+(influence) quantities shall remain within during the testing (e.g. rated operating
+conditions and/or reference operating conditions of both the measuring
+instrument/system and IUT).
+• (Step 2) Identify all of the different kinds of tests that will need to be performed for
+the type evaluation and/or verification in the laboratory. Based on the description in
+Step 1, develop a mathematical model of the measurement (as in Equation 4.2) to be
+used for performing each kind of test. Each model shall ultimately provide an
+expression for the ‘error of indication’, and also include an expression for the standard
+measurement uncertainty to be associated with each measured error of indication
+(unless repeated measurements of error of indication are to be obtained, in which case
+the mean value of the error of indication is to be presented, along with an associated
+standard measurement uncertainty that incorporates a component obtained from the
+repeated measurements; see Step 5 below);
+• (Step 3) Calculate the associated standard measurement uncertainty (u S ) of the
+measurement standard or system;
+• (Step 4) Calculate a standard measurement uncertainty (u) I associated with the
+indicated value of the measurand (including components due to indicator resolution
+and/or random fluctuation);
+• (Step 5) Calculate a standard measurement uncertainty (u rep ) associated with the
+repeatability or reproducibility of the measuring instrument/system and/or testing
+procedure;
+• (Step 6) Calculate a standard measurement uncertainty (u roc ) if the indication of the
+measuring instrument is found to vary when the instrument is operated over its range
+of rated operating conditions for a fixed input to the instrument. (Note that this
+component of measurement uncertainty is sometimes explicitly considered to be part
+of the measurement uncertainty of the error of indication, but is sometimes considered
+to be incorporated by convention into the MPE, so care should be taken in specifying
+what convention is being used [36]);
+[[PAGINA 38]]
+• (Step 7) Combine all of these components of measurement uncertainty (using the
+methodology of [1][2][3][4][5]) in order to calculate a combined standard
+measurement uncertainty (u E I ) associated with the 
+
+### PRIMA OCCORRENZA DI 'terms and definitions' (pos 731)
+étrologie légale
+)E(
+7102
+ORGANISATION INTERNATIONALE
+noitidE DE
+MÉTROLOGIE LÉGALE
+G
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ................................................................................................................................................................. 5
+1 Scope and objectives ............................................................................................................................... 6
+2 Terms and definitions .............................................................................................................................. 8
+3 Introduction ........................................................................................................................................... 16
+3.1 Characterization of measuring instruments and systems ......................................................................... 16
+3.2 Conformity decisions using measurement uncertainty ............................................................................ 16
+3.3 Error versus uncertainty .......................................................................................................................... 17
+3.4 Verification incorporating measurement uncertainty .............................................................................. 17
+3.5 MPEs and measurement uncertainty ....................................................................................................... 17
+4 Basic considerations pertaining to conformity testing decisions and measurement uncertainty ........... 18
+5 Conformity testing decisions that explicitly incorporate measurement uncertainty .............................. 20
+5.1 Probability density function (PDF) ......................................................................................................... 22
+5.2 Probability of conformity ........................................................................................................................ 24
+5.3 “Risks” and “decision rules” associated with conformity decisions ....................................................... 26
+6 Conformity testing decisions that do not explicitly incorporate measurement uncertainty ................... 32
+7 Taking measurement uncertainty into account when establishing maximum permissible errors
+(MPEs) and accuracy classes ................................................................................................................. 35
+8 Options and suggested text pertaining to “measurement uncertainty” that should be considered for
+inclusion in OIML Recommendations and other OIML publications ................................................... 36
+8.1 Incorporating measurement uncertainty for laboratory testing ................................................................ 36
+8.2 Calculating measurement uncertainty ..................................................................................................... 37
+8.3 Specifying MPEs and MPUs ................................................................................................................... 38
+8.4 Specifying acceptable levels of risk ........................................................................................................ 38
+8.5 Specifying uncertainty of error of indication when not using shared risk ............................................... 39
+8.6 Complexity of assessing uncertainty of error of indication ..................................................................... 39
+8.7 Recording measurement uncertainty in OIML test reports for type evaluation ...................................... 40
+8.8 Providing guidance on using measurement uncertainty for periodic verification ................................... 40
+9 References ............................................................................................................................................. 41
+Annex A Coexistence of “measurement error” and “measurement uncertainty” in legal metrology
+(relationship between calibration and verification) ............................................................................... 44
+Annex B Use of the standard normal distribution table (Z-table) ......................................................................... 52
+Annex C Example of assessing measurement uncertainty of error of indication .................................................. 57
+Annex D Example of risk assessment incorporating measurement uncertainty.................................................... 64
+Annex E Measurement Capability Index (C m ) ..................................................................................................... 70
+Annex F Establishing measurement uncertainty to use with conformity tested measuring
+instruments and systems ........................................................................................................................ 72
+[[PAGINA 4]]
+
+[[

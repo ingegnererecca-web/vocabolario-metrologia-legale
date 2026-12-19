@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-101",
+      "riferimento": "voce 3.11",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "positive square root [V(X)]1/2 of the variance 3.9 moment of order r expectation of the rth power of a random variable, namely Z ∞ E(Xr)= ξrg X (ξ)dξ −∞ NOTE 1 The central moment of order r is the expectation of the random variable Z =[X−E(X)]r. NOTE 2 The expectation E(X) is the first moment. The variance V(X) is the central moment of order 2. 3.10 covariance property of a pair of random variables, which, for two continuous random variables X 1 and X 2 characterized by a joint (multivariate) PDF g X (ξ), where X =(X 1 ,X 2 )> and ξ =(ξ 1 ,ξ 2 )>, is given by Z ∞ Z ∞ Cov(X 1 ,X 2 )= [ξ 1 −E(X 1 )][ξ 2 −E(X 2 )]g X (ξ)dξ 1 dξ 2 −∞ −∞ NOTE Not all pairs of random variables have a covariance.",
+        "definizione": "3.11 uncertainty matrix matrix of dimension N ×N, containing on its diagonal the squares of the standard uncertainties associated with estimates of the components of an N-dimensional vector quantity, and in its off-diagonal positions the covariances associated with pairs of estimates NOTE 1 An uncertainty matrix U x of dimension N ×N associated with the vector estimate x of a vector quantity X has the representation  u(x 1 ,x 1 ) ··· u(x 1 ,x N )  . . U x . . = . ... . , u(x N ,x 1 ) ··· u(x N ,x N ) where u(x i ,x i ) = u2(x i ) is the variance (squared standard uncertainty) associated with x i and u(x i ,x j ) is the covariance associated with x i and x j . u(x i ,x j )=0 if elements X i and X j of X are uncorrelated. NOTE 2 Covariances are also known as mutual uncertainties. NOTE 3 An uncertainty matrix is also known as a covariance matrix or variance-covariance matrix. 4 (cid:13)c JCGM 2008— All rights reserved",
+        "dopo": "3.12 coverage interval interval containing the value of a quantity with a stated probability, based on the information available NOTE 1 A coverage interval is sometimes known as a credible interval or a Bayesian interval. NOTE 2 Generally there is more than one coverage interval for a stated probability. NOTE 3 A coverage interval should not be termed ‘confidence interval’ to avoid confusion with the statistical concept [GUM:1995 6.2.2]. NOTE 4 ThisdefinitiondiffersfromthatintheVIM,3rdEdition(2008),sincetheterm‘truevalue’hasnotbeenusedinthis Supplement, for reasons given in the GUM [GUM:1995 E.5]. 3.13 coverage probability probability that the value of a quantity is contained within a specif",
+        "posizione_caratteri": [
+          37919,
+          38866
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.11 uncertainty matrix matrix of dimension N ×N, containing on its diagonal the squares of the standard uncertainties associated with estimates of the components of an N-dimensional vector quantity, and in its off-diagonal positions the covariances associated with pairs of estimates",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "matrice di incertezza di dimensione N ×N, contenente sulla sua diagonale i quadrati delle incertezze standard associate a stime dei componenti di una quantità di vettore N-dimensionale, e nelle sue posizioni off-diagonali le covarianze associate a coppie di stime",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-101-e08.pdf",
+        "sha256_documento": "f9d994f73441dd560d745407c7dec1635cb348570c3c8e0bba3d87babda45509"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È una tabella quadrata di numeri che raccoglie le incertezze di una grandezza formata da più componenti: sulla diagonale ci sono i quadrati delle incertezze tipo, fuori diagonale le covarianze tra coppie di stime.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-101 (voce 3.11)"
     }
   ],
   "esempi": {
@@ -45,5 +88,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "matrice d'incertezza",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

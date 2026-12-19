@@ -8,7 +8,84 @@
   "ambiti": [
     "Strumenti di misura"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r021",
+      "riferimento": "voce 2.3.1.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ge on the instrument or external storage device used for keeping measurement data ready after completion of the measurement for subsequent legally relevant purposes. 2.2.9 Taxi identification number Numbers and/or letters identifying the taxi or the national registration number specified for the taxi. 2.2.10 Printing device (printer) Device used to produce hardcopies (printouts) of the measurement results. 2.2.11 Operating position device Device to switch the taximeter into specific operating positions (see 2.3.3). The operating position device may, for example, consist of specific keys and switches for specific functions. 2.3 Metrological characteristics 2.3.1 Measurement data",
+        "definizione": "2.3.1.1 Fare Monetary amount calculated, indicated and displayed as a fare by the taximeter, due for a taxi journey based on a fixed initial fee (excluding any supplementary charges) and/or the length and/or the duration of the journey.",
+        "dopo": "2.3.1.1.1 Supplementary charges Additional monetary amount for an extra service, entered on manual command, suitably identified, indicated and displayed separately from the fare in “Hired” (occupied) and in “Stopped” (To Pay) operating positions, with the possibility to temporarily add to the fare and display the total value of the fare including the supplementary charge at the end of the journey. 2.3.1.1.2 Initial hire fee (or initial charge) First increment of fare indication upon activation of the taximeter. 2.3.1.1.3 Fare increment step Smallest amount of money by which the fare may be incremented in equal steps in “Hired” (Occupied) operating position in accordance with the national reg",
+        "posizione_caratteri": [
+          18742,
+          18979
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.1.1 Fare Monetary amount calculated, indicated and displayed as a fare by the taximeter, due for a taxi journey based on a fixed initial fee (excluding any supplementary charges) and/or the length and/or the duration of the journey.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Prezzo della corsa Importo in denaro calcolato, indicato e visualizzato come prezzo dal tassametro, dovuto per una corsa in taxi in base a un importo iniziale fisso (esclusi eventuali supplementi) e/o alla lunghezza e/o alla durata della corsa.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r021-e07.pdf",
+        "sha256_documento": "57ddcbaa059c8bd39c9c5ee0fda6c41b1a1e48e0c380a0da72760bde007de309"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"fare\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "scale interval (e), following a manual command. [2.20] (Added 2024) extras. – Charges to be paid by a passenger in addition to the fare, including any charge at a flat rate for the transportation of passengers in excess of a stated number and any charge for the transportation of baggage. [5.54] face. – That side of a taximeter on which passenger charges are indicated. [5.54] face. – That portion of a computing-type pump or dispenser which displays the actual computation of price per unit, delivered quantity, and total sale price. In the case of some electronic displays, this may not be an integral part of the pump or dispenser. [3.30, 3.32, 3.37, 3.39, and 3.40] (Added 1987) (Amended 2022)",
+        "definizione": "fare. – That portion of the charge for the hire of a vehicle that is automatically calculated by a taximeter through the operation of the distance and/or time mechanism. [5.54]",
+        "dopo": "farm milk tank. – A unit for measuring milk or other fluid dairy product, comprising a combination of (1) a stationary or portable tank, whether or not equipped with means for cooling its contents, (2) means for reading the level of liquid in the tank, such as a removable gauge rod or a surface gauge, and (3) a chart for converting level-of-liquid readings to volume; or such a unit in which readings are made on a gauge rod or surface gauge directly in terms of volume. Each compartment of a subdivided tank shall, for purposes of this code, be construed to be a “farm milk tank.” [4.43] feeding mechanism. – The means for depositing material to be weighed on the belt conveyor. [2.21] ft3/h. – Cu",
+        "posizione_caratteri": [
+          60466,
+          60643
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "fare. – That portion of the charge for the hire of a vehicle that is automatically calculated by a taximeter through the operation of the distance and/or time mechanism. [5.54]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "tariffa. – La parte dell'importo per il noleggio di un veicolo calcolata automaticamente da un tassametro con il funzionamento del meccanismo a distanza e/o a tempo. [5.54]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.929,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la somma di denaro calcolata, indicata e mostrata dal tassametro per una corsa, in base a una quota fissa iniziale e/o alla distanza e/o alla durata.",
     "etichetta": "spiegazione della redazione",
@@ -32,6 +109,18 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r021 (voce 2.3.1.1)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"fare\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -54,5 +143,53 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.092,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "base",
+          "calcolato",
+          "corsa",
+          "denaro",
+          "dovuto",
+          "durata",
+          "esclusi",
+          "eventuali",
+          "fisso",
+          "indicato",
+          "iniziale",
+          "lunghezza",
+          "prezzo",
+          "supplementi",
+          "taxi",
+          "visualizzato"
+        ],
+        "solo_nella_seconda": [
+          "automaticamente",
+          "calcolata",
+          "dell",
+          "distanza",
+          "funzionamento",
+          "meccanismo",
+          "noleggio",
+          "parte",
+          "tariffa",
+          "tempo",
+          "veicolo"
+        ],
+        "termine": "fare",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.3.1.1",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"fare\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
   }
 }

@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "welmec-guida-2-3",
+      "riferimento": "voce 2.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "n Table 1. 8 Figure 3: Schematic representation of the legally relevant software comprising legally relevant program parts (functions) and data Table 1: Examples of legally relevant functions and data Functions / data Type weight calculation TF, TP stability analysis TF, TP price calculation TF, TP rounding algorithm for price TF, TP span (sensitivity) DP corrections for non-linearity DP (TP) Max, Min, e, d DP (TP) units of measurement (eg. g, kg) DP (TP) weight value as displayed (rounded to multiples VV of e) tare, preset tare VV unit price, price to pay VV weight value in internal resolution VV status signals (eg. zero indication, VV stability of equilibrium) 9",
+        "definizione": "2.2 Changes of software Unintentional changes Changes of program parts or data subject to legal control that are unintentionally performed by the user of the instrument. Intentional changes with common software tools Changes of the legally relevant software that are performed using functions of its own or software tools and know-how commonly available to the general public. Intentional changes with special software tools Manipulation or simulation of the legally relevant software that is performed using software tools and know-how not commonly available to the general public.",
+        "dopo": "2.3 Protection of software Protected software Software, including type- and device-specific parameters, a change of which either is not possible or is detected and made evident, e.g by an audit trail. Audit trail („Footprint“) An electronic count and/or information record of the changes to the device-specific parameters. An audit trail can be realised eg. as an ‘Event counter’ or as an ‘Event logger’. Event counter A non-resettable counter that increments once each time a special operational mode of the instrument is entered and one or more changes are made to device-specific parameters. Event logger A file containing a series of records where each record contains the number from the event c",
+        "posizione_caratteri": [
+          15643,
+          16226
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2 Changes of software Unintentional changes Changes of program parts or data subject to legal control that are unintentionally performed by the user of the instrument. Intentional changes with common software tools Changes of the legally relevant software that are performed using functions of its own or software tools and know-how commonly available to the general public. Intentional changes with special software tools Manipulation or simulation of the legally relevant software that is performed using software tools and know-how not commonly available to the general public.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Modifiche del software Modifiche non intenzionali: modifiche di parti di programma o di dati soggetti a controllo legale eseguite in modo non intenzionale dall'utilizzatore dello strumento. Modifiche intenzionali con strumenti software comuni: modifiche del software legalmente rilevante eseguite usando sue funzioni o strumenti software e conoscenze comunemente disponibili al pubblico. Modifiche intenzionali con strumenti software speciali: manipolazione o simulazione del software legalmente rilevante eseguita usando strumenti software e conoscenze non comunemente disponibili al pubblico.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/2.3/WELMEC_Guide_2.3_v2005_Issue_3.pdf",
+        "sha256_documento": "ec2ec10226f0fcf29ae438e8240a32b170a5eea4539f3d9dcc8715df179f94ed"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Sono i cambiamenti del software sotto controllo legale. Possono essere non voluti, fatti per sbaglio dall'utente; voluti con strumenti comuni, alla portata di tutti; voluti con strumenti speciali, che solo pochi hanno, per manipolare o simulare il software.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-2-3 (voce 2.2)"
     }
   ],
   "esempi": {
@@ -46,5 +89,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Modifiche del software",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

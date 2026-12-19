@@ -8,7 +8,46 @@
   "ambiti": [
     "Errori e tolleranze"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.17",
+      "pagina": 41,
+      "estratto_fonte": {
+        "prima": "ent error measured quantity value minus a reference quantity value NOTE 1 The concept of ‘measurement error’ can be used both a) when there is a single reference quantity value to refer to, which occurs if a calibration is made by means of a measurement standard with a measured quantity value having a negligible measurement uncertainty or if a conventional quantity value is given, in which case the measurement error is known, and b) if a measurand is supposed to be represented by a unique true quantity value or a set of true quantity values of negligible range, in which case the measurement error is not known. NOTE 2 Measurement error should not be confused with production error or mistake.",
+        "definizione": "2.17 (3.14) systematic measurement error systematic error of measurement systematic error component of measurement error that in replicate measurements remains constant or varies in a predictable manner NOTE 1 A reference quantity value for a systematic measurement error is a true quantity value, or a measured quantity value of a measurement standard of negligible measurement uncertainty, or a conventional quantity value. NOTE 2 Systematic measurement error, and its causes, can be known or unknown. A correction can be applied to compensate for a known systematic measurement error. NOTE 3 Systematic measurement error equals measurement error minus random measurement error.",
+        "dopo": "2.18 measurement bias bias estimate of a systematic measurement error 2.19 (3.13) random measurement error random error of measurement random error component of measurement error that in replicate measurements varies in an unpredictable manner NOTE 1 A reference quantity value for a random measurement error is the average that would ensue from an infinite number of replicate measurements of the same measurand. NOTE 2 Random measurement errors of a set of replicate measurements form a distribution that can be summarized by its expectation, which is generally assumed to be zero, and its variance. NOTE 3 Random measurement error equals measurement error minus systematic measurement error. 2.20",
+        "posizione_caratteri": [
+          61806,
+          62501
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.17 (3.14) systematic measurement error systematic error of measurement systematic error component of measurement error that in replicate measurements remains constant or varies in a predictable manner",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "(3.14) errore sistematico di misura errore sistematico della misurazione errore sistematico componente dell'errore di misura che, in misurazioni ripetute, resta costante o varia in modo prevedibile",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la parte dell'errore che resta costante, o varia in modo prevedibile, ripetendo le misure.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.17)"
     }
   ],
   "esempi": {

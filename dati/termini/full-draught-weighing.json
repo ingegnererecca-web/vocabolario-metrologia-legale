@@ -8,7 +8,84 @@
   "ambiti": [
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r106-1",
+      "riferimento": "voce 0.3.1.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ompletion of the measurement for subsequent indication, data transfer, totalizing, etc 0.2.10 zero-setting device device for setting the indication to zero when there is no load on the load receptor 0.2.10.1 non-automatic zero-setting device zero-setting device that must be operated manually 0.2.10.2 semi-automatic zero-setting device zero-setting device that operates automatically following a manual command 0.2.10.3 automatic zero-setting device zero-setting device that operates automatically and without the intervention of an operator 0.2.10.4 zero-tracking device device for maintaining the zero indication within certain limits automatically 0.3 metrological characteristics 0.3.1 weighing",
+        "definizione": "0.3.1.1 full-draught weighing determining the mass of a wagon that is entirely supported on the load receptor(s)",
+        "dopo": "0.3.1.2 partial weighing determining the mass of a wagon in two or more parts (i.e. axle or bogie partial weighing) successively on the same load receptor 0.3.1.2.1 axle partial weighing weighing a wagon for each axle weight on the same load receptor the results are automatically added to indicate the wagon weight 0.3.1.2.2 bogie partial weighing weighing a wagon for each bogie weight on the same load receptor the results are automatically added to indicate the wagon weight 0.3.1.3 weighing-in-motion (WIM) determining the mass of railway vehicles that are in motion 0.3.1.3.1 uncoupled wagon weighing determining the mass of wagons that travel independently across the load recept",
+        "posizione_caratteri": [
+          22872,
+          22985
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "0.3.1.1 full-draught weighing determining the mass of a wagon that is entirely supported on the load receptor(s)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "pesatura a pieno appoggio determinazione della massa di un carro interamente sostenuto dal ricettore o dai ricettori del carico",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r106-1-e11.pdf",
+        "sha256_documento": "8e65cc537ef7f51c25f4bcd5660d5ef7e8cad4f56f01299c9233cc4c4717ee0d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r134-1",
+      "riferimento": "voce T.3.1.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "trument or change any adjustment factor. T.2.10 Ancillary devices T.2.10.1 Zero-setting device Device for setting the indication to zero when there is no load on the load receptor. T.2.10.2 Non-automatic zero-setting device Zero-setting device that must be operated manually. T.2.10.3 Semi-automatic zero-setting device Zero-setting device that operates automatically following a manual command. T.2.10.4 Automatic zero-setting device Zero-setting device that operates automatically and without the intervention of an operator. T.2.10.5 Zero-tracking device Device for maintaining the zero indication within certain limits automatically. T.3 METROLOGICAL CHARACTERISTICS T.3.1 Weighing",
+        "definizione": "T.3.1.1 Full-draught weighing Determining the mass of a vehicle that is entirely supported on the load receptor.",
+        "dopo": "T.3.1.2 Partial weighing Weighing a vehicle in two or more parts successively on the same load receptor. T.3.1.3 Weighing-in-motion (WIM) Process of determining the vehicle mass, the axle load, and if applicable, the axle-group load of a moving vehicle (i.e. a vehicle crossing over the load receptor of the weighing instrument) by measurement and analysis of the dynamic vehicle tyre forces. T.3.1.4 Static weighing Weighing vehicles or test loads that are stationary. T.3.1.5 Vehicle mass (VM) Total mass of the vehicle combination including all connected components. T.3.1.6 Axle Axis comprising two or more wheel assemblies with centers of rotation lying approximately on a common axis extending",
+        "posizione_caratteri": [
+          22556,
+          22669
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.1.1 Full-draught weighing Determining the mass of a vehicle that is entirely supported on the load receptor.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Pesatura a veicolo intero Determinazione della massa di un veicolo interamente sostenuto dal ricettore del carico.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r134-1-e06.pdf",
+        "sha256_documento": "0a5a4457f19edf4a85cc722239f0615c50e788e923604b3628f48b65089958a3"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la determinazione della massa di un vagone interamente appoggiato sul ricettore di carico.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-18T01:49:13+00:00",
       "cosa": "controllo di qualità: esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r106-1 (voce 0.3.1.1)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r134-1 (voce T.3.1.1)"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -59,5 +148,32 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-18"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.603,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "appoggio",
+          "carro",
+          "pieno",
+          "ricettori"
+        ],
+        "solo_nella_seconda": [
+          "intero",
+          "veicolo"
+        ],
+        "termine": "full-draught-weighing",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.3.1.1",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.3.1.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"test item\"",
+      "pagina": 16,
+      "estratto_fonte": {
+        "prima": "eal. Note: See 6.2.3.5. adapted from [OIML V 1:2022, 6.04] software separation separation of the software in measuring instruments, which can be divided into legally relevant module(s) and legally non-relevant module(s) Note: These module(s) communicate via a software interface. adapted from [OIML V 1:2022, 6.02] source code computer program written in a form (programming language) that is legible and editable Note: Source code is compiled or interpreted into executable code. storage device device used for storing measurement data that are necessary to construct the measurement result Note: See Annex C for clarification regarding measurement-related terms. adapted from [OIML V 1:2022, 6.07]",
+        "definizione": "test item property or function of a software module that may be subject to a test",
+        "dopo": "Note 1: Test items are typically examined and tested as part of remote verification procedures. Note 2: Examples of potential test items include correctness of algorithms, software identity and software integrity. timestamp unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred transmission of measurement data electronic transportation of measurement data via communication lines or other means to a receiver type (pattern) evaluation conformity assessment procedure on one or more specimens of an identified type (pattern) of measuring instruments which results in an evaluation report o",
+        "posizione_caratteri": [
+          20989,
+          21071
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "test item property or function of a software module that may be subject to a test",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "testare la proprietà o la funzione di un modulo software che può essere soggetto a un test",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"test item\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "elemento di prova",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

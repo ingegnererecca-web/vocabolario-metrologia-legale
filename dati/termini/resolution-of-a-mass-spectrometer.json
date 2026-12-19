@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r083",
+      "riferimento": "voce 3.10",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "and corresponding intensities of these ratios. 3.9 Detection limit Minimum amount of a specific compound which, when injected into the gas chromatograph, produces a signal-to-noise ratio of at least 3 for a characteristic base peak of that compound depending on the mode of ionization and over a specified mass range. Note: Some compounds do not give a molecular ion, but all amenable compounds have a base peak in their spectra; the base peak is the most intense or abundant ion in a mass spectrum. ____________________________________________________________________________________________ ____________________________________________________________________________________________",
+        "definizione": "3.10 Resolution of a mass spectrometer The method of calculating instrument resolution is dependent on the instrument’s ion analyzer. Two common methods for determining the ratio of m to ∆m (m/∆m) are:  m is the mass of a component comprising the first peak of a doublet, and ∆m is the difference in the mass of the two peaks. The doublet shall be separated by a valley, the value of which shall not exceed 10 % of the value of the highest peak (m/∆m is constant (sector type)).  m is the mass of a sample component within a peak and ∆m is the full width at half maximum (FWHM) of the peak (∆m is constant, (quadrupole type)). Thus m/∆m decreases as mass decreases. With this type of instrument unit resolution, one can separate each mass from the next integer mass, i.e. one can distinguish mass 50 from mass 51, and distinguish mass 1000 from mass 1001.",
+        "dopo": "3.11 Repeatability Closeness of agreement between results of successive measurements of the same measurand carried out under the same conditions and within a relative short period of time. Note: Such conditions include the following: method of measurement, operator, measuring instrument, location, and environmental conditions. 3.12 Working range Range of concentrations of a component of interest in solution that can be measured with a repeatability within specified limits. 3.13 Symbols for quantities used in this Recommendation m = mass of an ion in unified atomic mass units, u (or amu in some references), and z = number of elementary charges on an ion. 4 Description of the instrument 4.1 Ge",
+        "posizione_caratteri": [
+          10609,
+          11467
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.10 Resolution of a mass spectrometer The method of calculating instrument resolution is dependent on the instrument’s ion analyzer. Two common methods for determining the ratio of m to ∆m (m/∆m) are:  m is the mass of a component comprising the first peak of a doublet, and ∆m is the difference in the mass of the two peaks. The doublet shall be separated by a valley, the value of which shall not exceed 10 % of the value of the highest peak (m/∆m is constant (sector type)).  m is the mass of a sample component within a peak and ∆m is the full width at half maximum (FWHM) of the peak (∆m is constant, (quadrupole type)). Thus m/∆m decreases as mass decreases. With this type of instrument unit resolution, one can separate each mass from the next integer mass, i.e. one can distinguish mass 50 from mass 51, and distinguish mass 1000 from mass 1001.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Risoluzione di uno spettrometro di massa Il metodo di calcolo della risoluzione dello strumento dipende dall'analizzatore di ioni dello strumento. Due metodi comuni per determinare il rapporto tra m e ∆m (m/∆m) sono:  m è la massa di un componente che forma il primo picco di un doppietto, e ∆m è la differenza di massa dei due picchi. Il doppietto deve essere separato da una valle il cui valore non deve superare il 10 % del valore del picco più alto (m/∆m è costante (tipo a settore)).  m è la massa di un componente del campione all'interno di un picco e ∆m è la larghezza totale a metà altezza (FWHM) del picco (∆m è costante, (tipo a quadrupolo)). Quindi m/∆m diminuisce al diminuire della massa. Con questo tipo di strumento a risoluzione unitaria si può separare ogni massa dalla massa intera successiva, cioè si può distinguere la massa 50 dalla massa 51, e la massa 1000 dalla massa 1001.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r083-e06.pdf",
+        "sha256_documento": "14eed7148f82f8436292e821332abc347ae5e40bb85c227a3f8bbf1760d3641c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la capacità di uno spettrometro di massa di distinguere due picchi vicini; si esprime come rapporto tra la massa e la piccola differenza di massa che lo strumento riesce a separare, calcolato in modi diversi secondo il tipo di analizzatore.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r083 (voce 3.10)"
     }
   ],
   "esempi": {
@@ -45,5 +88,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Risoluzione di uno spettrometro di massa",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

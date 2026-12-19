@@ -1,0 +1,297 @@
+### LUNGHEZZA 51315 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML R 60-1
+R ECOMMENDATION Edition 2021 (E)
+Metrological regulation for load cells
+Part 1: Metrological and technical requirements
+Réglementation métrologique des cellules de pesée
+Partie 1 : Exigences métrologiques et techniques
+)E(
+1202
+ORGANISATION INTERNATIONALE
+noitidE
+DE MÉTROLOGIE LÉGALE
+1-06
+R
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ................................................................................................................................................ 4
+1 Introduction ................................................................................................................................ 5
+2 Scope ............................................................................................................................................ 5
+3 Terminology (Terms and definitions) ....................................................................................... 7
+General definitions ........................................................................................................ 7
+Categories of load cells ................................................................................................. 9
+Construction of load cells (see sections 1 and 2.1) ....................................................... 9
+Metrological characteristics of a load cell ..................................................................... 9
+Range, capacity and output terms ............................................................................... 10
+Illustration of certain definitions ................................................................................. 11
+Measurement and error terms ...................................................................................... 12
+Influences and reference conditions ............................................................................ 14
+Abbreviations .............................................................................................................. 15
+4 Description of load cells ............................................................................................................ 16
+5 Metrological requirements ....................................................................................................... 16
+Principle of load cell classification ............................................................................. 16
+Measuring ranges ........................................................................................................ 18
+Maximum permissible measurement errors ................................................................ 19
+Repeatability error ....................................................................................................... 19
+Permissible variation of results under reference conditions ........................................ 20
+Influence quantities (Rated operating conditions) ....................................................... 20
+Requirements for analogue-active and digital load cells ............................................. 22
+6 Technical requirements ............................................................................................................ 24
+Software ...................................................................................................................... 24
+Inscriptions and presentation of load cell information ................................................ 24
+[[PAGINA 4]]
+Foreword
+The International Organisation of Legal Metrology (OIML) is a worldwide, intergovernmental
+organisation whose primary aim is to harmonise the regulations and metrological controls applied by
+the national metrological services, or related organisations, of its Member States. The main categories
+of OIML publications are:
+ International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify
+methods and equipment for checking their conformity. OIML Member States shall implement
+these Recommendations to the greatest possible extent;
+ International Documents (OIML D), which are informative in nature and which are intended
+to harmonise and improve work in the field of legal metrology;
+ International Guides (OIML G), which are also informative in nature and which are intended
+to give guidelines for the application of certain requirements to legal metrology; and
+ International Basic Publications (OIML B), which define the operating rules of the various
+OIML structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from OIML Member States.
+Certain international and regional institutions also participate on a consultation basis. Cooperative
+agreements have been established between the OIML and certain institutions, such as ISO and the IEC,
+with the objective of avoiding contradictory requirements. Consequently, manufacturers and users of
+measuring instruments, test laboratories, etc. may simultaneously apply OIML publications and those
+of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English
+(E) and translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports
+are intended to provide information and advice, and are written solely from the viewpoint of their
+author, without the involvement of a Technical Committee or Subcommittee, nor that of the CIML.
+Thus, they do not necessarily represent the views of the OIML.
+This publication – reference OIML R 60-1:2021 – is an updated edition (developed by the OIML
+Certification System Management Committee) of OIML R 60-1:2017 (developed by Project Group 1
+of OIML Technical Committee TC 9 Instruments for measuring mass and density). This updated edition
+consolidates the Amendment (2019-12-23) to R 60:2017, and includes other editorial and minor
+technical changes. It was approved for final publication by the International Committee of Legal
+Metrology at its 56th meeting in October 2021 and was sanctioned by the 16th International Conference
+on Legal Metrology in 2021. It supersedes the previous edition of R 60 dated 2017.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organisation’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 5]]
+Part 1 - Metrological and technical requirements
+1 Introduction
+Load cells comprise a distinct element or module within other complex instruments; they do not produce
+distinct quantitative values that are inherently identified or associated with denominations or units. The
+data that can be extracted from a load cell is simply a measurement of change in the output of the load
+cell in relation to the input. This relative change must be converted by other elements or modules within
+an instrument into values that are meaningful measurements which can then be used to identify a
+quantity.
+Although strain gauge technology was a primary focus in the initial development of R 60, it is to be
+understood that load cells that operate using other principles may also be evaluated under this
+Recommendation.
+2 Scope
+This Recommendation prescribes the principal metrological static requirements and static
+evaluation procedures for load cells used in the determination of conformity to this Recommendation.
+It is intended to provide authorities with uniform means for determining the metrological characteristics
+of load cells used in measuring instruments that are subjected to metrological controls.
+It is acknowledged that test procedures found in OIML R 60-2 are useful in the evaluation of load cells
+that are currently in service (i.e. primarily of the strain gauge design) however, there may be variations
+in designs for load cells that will require additional or modified test procedures to appropriately evaluate
+them. These additional test procedures may be annexed when necessary.
+Except where otherwise specified, these requirements apply regardless of the technology or operating
+principle employed. The requirements and evaluation procedures in this Recommendation have been
+drafted to be non-specific with regard to load cell design and their operating principles.
+This Recommendation utilises the principle that several measurement errors shall be considered
+together when applying load cell performance characteristics to the permitted error envelope. Thus, it
+is not considered appropriate to specify individual errors for given characteristics (e.g. non-linearity,
+hysteresis, effects of influence factors), but rather to consider the total error envelope allowed for a load
+cell as the limiting factor. The use of an error envelope allows the balancing of the individual
+contributions to the total error of measurement while still achieving the intended final result.
+Note: The error envelope may be defined as the boundary of the combined individual errors (see
+Table 4) as a function of the force introduced by the applied load (expressed in mass units)
+over the measuring range. The combined error determined may be positive or negative and
+include the effects of non-linearity, hysteresis and temperature.
+“Weighing modules” as noted in OIML R 76 [1], T.2.2.7 (see R 60, Annex A, A.2.1), are not
+covered by this Recommendation. Weighing instruments that include load cells and which give an
+indication of mass are the subjects of separate Recommendations. While digital load cells may be
+covered under this Recommendation, a load cell that produces an output consisting of more than digital
+“raw counts” is not covered. In the illustration from OIML R 76 below, the scope of R 60 would not
+extend beyond module #3.
+[[PAGINA 6]]
+6 Peripheral
+devices
+Key(s) or
+keyboard to
+Printer
+operate
+2 3 4 5
+M e c h a n i c a l
+A n a l o g u e t o D a t a F u r t h e r d a t a
+a n d e le c t r i c a l Analo g u e load Se c o n d a r y
+p r o c e s s i n g P r i m a r y
+c o n n e c t i n g d i g i t a l p r o c e s s i n g
+c e ll d is p l a y
+e l e m e n t s ( e . g . , t a r e , d i s pl a y
+c o n v e r t e r ( s c a l i n g )
+price
+Data storage
+device
+Analogue Digital Weighing Net, gross, tare
+signal “ r a w v a lu e a n d o th er
+va l u e s ” Other
+(i n m a s s p r im a ry
+(counts) units) peripheral
+indication
+(e.g. price) devices
+From OIML R 76:
+Definition of typical modules within a weighing system (other combinations are possible).
+Figure 1 - Typical components in a weighing instrument
+A B C D E F
+Mechanical Passive analogue Active analogue signal Digital data
+Force conversion Analogue / digital
+part of the load cell signal processing processing processing
+(e.g. strain
+(force introduction) (linearization) (amplification) conversion (scaling)
+gauges)
+Analogue signal Digital signal
+Analogue passive load cell A – C
+Analogue active load cell A – D
+Digital load cell A – E
+Digital load cell with data processing A – F
+Analogue load cells and digital load cells without data processing are within scope of OIML R 60.
+Figure 2 - Characterisation of load cell capabilities
+[[PAGINA 7]]
+3 Terminology (Terms and definitions)
+The terms most frequently used in the load cell field and their definitions are given below (see 3.6 for
+an illustration of certain definitions). The terminology used in this Recommendation conforms to OIML
+V 2-200 International Vocabulary of Metrology - Basic and General Concepts and Associated Terms
+(VIM) [2], to OIML V 1 International 
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 875)
+ETROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ................................................................................................................................................ 4
+1 Introduction ................................................................................................................................ 5
+2 Scope ............................................................................................................................................ 5
+3 Terminology (Terms and definitions) ....................................................................................... 7
+General definitions ........................................................................................................ 7
+Categories of load cells ................................................................................................. 9
+Construction of load cells (see sections 1 and 2.1) ....................................................... 9
+Metrological characteristics of a load cell ..................................................................... 9
+Range, capacity and output terms ............................................................................... 10
+Illustration of certain definitions ................................................................................. 11
+Measurement and error terms ...................................................................................... 12
+Influences and reference conditions ............................................................................ 14
+Abbreviations .............................................................................................................. 15
+4 Description of load cells ............................................................................................................ 16
+5 Metrological requirements ....................................................................................................... 16
+Principle of load cell classification ............................................................................. 16
+Measuring ranges ........................................................................................................ 18
+Maximum permissible measurement errors ................................................................ 19
+Repeatability error ....................................................................................................... 19
+Permissible variation of results under reference conditions ........................................ 20
+Influence quantities (Rated operating conditions) ....................................................... 20
+Requirements for analogue-active and digital load cells ............................................. 22
+6 Technical requirements ............................................................................................................ 24
+Software ...................................................................................................................... 24
+Inscriptions and presentation of load cell information ................................................ 24
+[[PAGINA 4]]
+Foreword
+The International Organisation of Legal Metrology (OIML) is a worldwide, intergovernmental
+organisation whose primary aim is to harmonise the regulations and metrological controls applied by
+the national metrological services, or related organisations, of its Member States. The main categories
+of OIML publications are:
+ International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify
+methods and equipment for checking their conformity. OIML Member States shall implement
+these Recommendations to the greatest possible extent;
+ International Documents (OIML D), which are informative in nature and which are intended
+to harmonise and improve work in the field of legal metrology;
+ International Guides (OIML G), which are also informative in nature and which are intended
+to give guidelines for the application of certain requirements to legal metrology; and
+ International Basic Publications (OIML B), which define the operating rules of the various
+OIML structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from OIML Member States.
+Certain international and regional institutions also participate on a consultation basis. Cooperative
+agreements have been established between the OIML and certain institutions, such as ISO and the IEC,
+with the objective of avoiding contradictory requirements. Consequently, manufacturers and users of
+measuring instruments, test laboratories, etc. may simultaneously apply OIML publications and those
+of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English
+(E) and translated into
+
+### PRIMA OCCORRENZA DI 'terms and definitions' (pos 888)
+GINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ................................................................................................................................................ 4
+1 Introduction ................................................................................................................................ 5
+2 Scope ............................................................................................................................................ 5
+3 Terminology (Terms and definitions) ....................................................................................... 7
+General definitions ........................................................................................................ 7
+Categories of load cells ................................................................................................. 9
+Construction of load cells (see sections 1 and 2.1) ....................................................... 9
+Metrological characteristics of a load cell ..................................................................... 9
+Range, capacity and output terms ............................................................................... 10
+Illustration of certain definitions ................................................................................. 11
+Measurement and error terms ...................................................................................... 12
+Influences and reference conditions ............................................................................ 14
+Abbreviations .............................................................................................................. 15
+4 Description of load cells ............................................................................................................ 16
+5 Metrological requirements ....................................................................................................... 16
+Principle of load cell classification ............................................................................. 16
+Measuring ranges ........................................................................................................ 18
+Maximum permissible measurement errors ................................................................ 19
+Repeatability error ....................................................................................................... 19
+Permissible variation of results under reference conditions ........................................ 20
+Influence quantities (Rated operating conditions) ....................................................... 20
+Requirements for analogue-active and digital load cells ............................................. 22
+6 Technical requirements ............................................................................................................ 24
+Software ...................................................................................................................... 24
+Inscriptions and presentation of load cell information ................................................ 24
+[[PAGINA 4]]
+Foreword
+The International Organisation of Legal Metrology (OIML) is a worldwide, intergovernmental
+organisation whose primary aim is to harmonise the regulations and metrological controls applied by
+the national metrological services, or related organisations, of its Member States. The main categories
+of OIML publications are:
+ International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify
+methods and equipment for checking their conformity. OIML Member States shall implement
+these Recommendations to the greatest possible extent;
+ International Documents (OIML D), which are informative in nature and which are intended
+to harmonise and improve work in the field of legal metrology;
+ International Guides (OIML G), which are also informative in nature and which are intended
+to give guidelines for the application of certain requirements to legal metrology; and
+ International Basic Publications (OIML B), which define the operating rules of the various
+OIML structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from OIML Member States.
+Certain international and regional institutions also participate on a consultation basis. Cooperative
+agreements have been established between the OIML and certain institutions, such as ISO and the IEC,
+with the objective of avoiding contradictory requirements. Consequently, manufacturers and users of
+measuring instruments, test laboratories, etc. may simultaneously apply OIML publications and those
+of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English
+(E) and translated into French (F) a

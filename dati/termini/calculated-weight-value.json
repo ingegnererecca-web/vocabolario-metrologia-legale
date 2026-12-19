@@ -9,7 +9,46 @@
   "ambiti": [
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r076-1",
+      "riferimento": "voce T.5.3.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "tare device in operation. T.5.2.2 Net value, N Indication of the weight value of a load placed on an instrument after operation of a tare device. T.5.2.3 Tare value, T Weight value of a load, determined by a tare weighing device. T.5.3 Other weight values T.5.3.1 Preset tare value, PT Numerical value, representing a weight, that is introduced into the instrument and is intended to be applied to other weighings without determining individual tares. “Introduced” includes procedures such as: keying in, recalling from a data storage device, or inserting via an interface. T.5.3.2 Calculated net value Value of the difference between a measured weight value (gross or net) and a preset tare value.",
+        "definizione": "T.5.3.3 Calculated weight value Calculated sum or difference of more than one measured weight value and/or calculated net value.",
+        "dopo": "T.5.4 Reading T.5.4.1 Reading by simple juxtaposition Reading of the weighing result by simple juxtaposition of consecutive figures giving the weighing result, without the need of calculation. T.5.4.2 Overall inaccuracy of reading On an instrument with analog indication, this is equal to the standard deviation of the same indication, the reading of which is carried out under normal conditions of use by several observers. It is customary to make at least ten readings of the result. T.5.4.3 Rounding error of digital indication Difference between the indication and the result the instrument would give with analog indication. T.5.4.4 Minimum reading distance Shortest distance that",
+        "posizione_caratteri": [
+          47761,
+          47890
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.5.3.3 Calculated weight value Calculated sum or difference of more than one measured weight value and/or calculated net value.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Valore di peso calcolato Somma o differenza calcolata di più valori di peso misurati e/o di valori netti calcolati.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r076-1-e06.pdf",
+        "sha256_documento": "06d9674f4f557ea053482960472db560aaedcc7665e6dabb4b4012333f3e068b"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Valore di peso ottenuto con un calcolo (somma o differenza) a partire da più valori misurati o da valori netti, non da una sola pesata.",
     "etichetta": "spiegazione della redazione",
@@ -33,6 +72,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r076-1 (voce T.5.3.3)"
     }
   ],
   "importanza": {
@@ -48,5 +91,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Valore di peso calcolato",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

@@ -6,7 +6,236 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"software module\"",
+      "pagina": 15,
+      "estratto_fonte": {
+        "prima": "c procedure (e.g. analysis of technical documentation or running the program under controlled conditions) software identification sequence of readable characters (e.g., name, version number, checksum) that represents the software or software module under consideration Note: Software identification can be checked on an instrument whilst in use, see 6.2.1. software interface program code and dedicated data domain; receiving, filtering, or transmitting data between software modules Note 1: A software interface is not necessarily legally relevant. Note 2: A software interface is an interface between two or more software modules, used to exchange data and transmit commands. [OIML V 1:2022, 6.03]",
+        "definizione": "software module software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities",
+        "dopo": "Note: The software of measuring instruments consists of one or more software modules. software protection protection of measuring instrument or component software or data domain by a hardware or software implemented seal with the intention of making an intervention impossible or evident Examples: 1) A hardware seal on a measuring instrument’s housing needs to be removed, damaged or broken to obtain access to change software. 2) A software seal in a measuring instrument records events, i.e. either a non-resettable counter is incremented each time an event occurs, see 3.2.21, or a data file, containing timestamped information, records the event, see 3.2.1. 3) The interface of a m",
+        "posizione_caratteri": [
+          19264,
+          19454
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "software module software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "entità software del modulo software come un programma, subroutine, libreria, parametro o set di dati, e altri oggetti compresi i loro domini di dati che possono essere in relazione con altre entità",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-1",
+      "riferimento": "Terminology, voce \"software module\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "edure (e.g., analysis of technical documentation or running the program under controlled conditions). 11 [[VOCE]] software identification Sequence of readable characters (e.g., name, version number, checksum) that represents the software or software module under consideration. Note: Software identification can be checked on an instrument whilst in use. [[VOCE]] software interface Program code and dedicated data domain; receiving, filtering, or transmitting data between software modules. Note 1: A software interface is not necessarily legally relevant. Note 2: A software interface is an interface between two or more software modules, used to exchange data and transmit commands.",
+        "definizione": "[[VOCE]] software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules.",
+        "dopo": "[[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset. [[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred. [[VOCE]] type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are p",
+        "posizione_caratteri": [
+          29889,
+          30175
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "entità software come un programma, subroutine, libreria, parametro o set di dati, e altri oggetti, compresi i loro domini di dati che possono essere in relazione con altre entità. Nota: Il software degli strumenti di misura è costituito da uno o più moduli software.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.1/WELMEC_Guide_7.1_2026__English_.pdf",
+        "sha256_documento": "bd6da985e8baa648e66b7451f57737890647652fc6a2c6a4984bda350f5fb86c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-2",
+      "riferimento": "Terminology, voce \"software module\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "aracteristics of the software according to the specific procedure (e.g., analysis of technical documentation or running the program under controlled conditions). Sequence of readable characters (e.g., name, version number, checksum) that represents the software or software module under consideration. Note: Software identification can be checked on an instrument whilst in use. Program code and dedicated data domain; re-ceiving, filtering, or transmitting data between software modules. Note 1: A software interface is not necessarily legally relevant. Note 2: A software interface is an interface between two or more software modules, used to exchange data and transmit commands. 10",
+        "definizione": "[[VOCE]] software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules.",
+        "dopo": "[[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset. [[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred. [[VOCE]] type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are p",
+        "posizione_caratteri": [
+          28141,
+          28427
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "entità software come un programma, subroutine, libreria, parametro o set di dati, e altri oggetti, compresi i loro domini di dati che possono essere in relazione con altre entità. Nota: Il software degli strumenti di misura è costituito da uno o più moduli software.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.2/2026/WELMEC_Guide_7.2_2026__English_.pdf",
+        "sha256_documento": "4c5ce40258b21b8065685cfa499df05bba13a9e963dd181ebf3c817d83bc0d25"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-3",
+      "riferimento": "Terminology, voce \"software module\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "haracteristics of the software according to the specific procedure (e.g., analysis of technical documentation or running the program under controlled conditions). Sequence of readable characters (e.g., name, version number, checksum) that represents the software or software module under consideration. Note: Software identification can be checked on an instrument whilst in use. Program code and dedicated data domain; receiving, filtering, or transmitting data between software modules. Note 1: A software interface is not necessarily legally relevant. Note 2: A software interface is an interface between two or more software modules, used to exchange data and transmit commands. 10",
+        "definizione": "[[VOCE]] software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules.",
+        "dopo": "[[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset. [[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred. [[VOCE]] type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are p",
+        "posizione_caratteri": [
+          28071,
+          28357
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "entità software come un programma, subroutine, libreria, parametro o set di dati, e altri oggetti, compresi i loro domini di dati che possono essere in relazione con altre entità. Nota: Il software degli strumenti di misura è costituito da uno o più moduli software.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.3/2026/WELMEC_Guide_7.3_2026__English_.pdf",
+        "sha256_documento": "fcfd2a548ff563bea8e50b39f565ca26c9712d98bff5a1d7aa693f8800d613ad"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-4",
+      "riferimento": "Terminology, voce \"software module\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "aracteristics of the software according to the specific procedure (e.g., analysis of technical documentation or running the program under controlled conditions). Sequence of readable characters (e.g., name, version number, checksum) that represents the software or software module under consideration. Note: Software identification can be checked on an instrument whilst in use. Program code and dedicated data domain; re-ceiving, filtering, or transmitting data between software modules. Note 1: A software interface is not necessarily legally relevant. Note 2: A software interface is an interface between two or more software modules, used to exchange data and transmit commands. 10",
+        "definizione": "[[VOCE]] software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in re-lationship with other entities. Note: The software of measuring instruments consists of one or more software modules.",
+        "dopo": "[[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset. [[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred. [[VOCE]] type-specific parameter Legally relevant parameter with a value that de-pends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are",
+        "posizione_caratteri": [
+          26122,
+          26409
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in re-lationship with other entities. Note: The software of measuring instruments consists of one or more software modules.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "entità software come un programma, subroutine, libreria, parametro o set di dati, e altri oggetti, compresi i loro domini di dati che possono essere in relazione con altre entità. Nota: Il software degli strumenti di misura è costituito da uno o più moduli software.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.4/2026/WELMEC_Guide_7.4_2026__English_.pdf",
+        "sha256_documento": "d97760f259509635658a6b98a13a090579a0cf1e6088bb5b439054e7fccd8026"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-6",
+      "riferimento": "Terminology, voce \"software module\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "according to the specific procedure (e.g., analysis of technical documentation or running the program under controlled conditions). Sequence of readable characters (e.g., name, version number, checksum) that represents the software or software module under consideration. Note: Software identification can be checked on an instrument whilst in use. 10 [[VOCE]] software inter-face Program code and dedicated data domain; re-ceiving, filtering, or transmitting data between software modules. Note 1: A software interface is not necessarily legally relevant. Note 2: A software interface is an interface between two or more software modules, used to exchange data and transmit commands.",
+        "definizione": "[[VOCE]] software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules.",
+        "dopo": "[[VOCE]] sub-assembly A hardware device (hardware unit) that functions independently and makes up a measuring instrument together with other sub-assemblies (or a measuring instrument) with which it is compatible. [[VOCE]] threat An unwanted event that may lead to the invalidation of one or more security properties of an asset. [[VOCE]] time stamp Unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred. [[VOCE]] type-specific parameter Legally relevant parameter with a value that depends on the type of instrument, component and/or module subject to legal control. Note: Type-specific parameters are p",
+        "posizione_caratteri": [
+          27839,
+          28125
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "software module Software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities. Note: The software of measuring instruments consists of one or more software modules.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "entità software come un programma, subroutine, libreria, parametro o set di dati, e altri oggetti, compresi i loro domini di dati che possono essere in relazione con altre entità. Nota: Il software degli strumenti di misura è costituito da uno o più moduli software.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.6/2026/WELMEC_Guide_7.6_2026__English_.pdf",
+        "sha256_documento": "511a1ccea79af3c8726cac60ff1bc9cf99d72295ee8f42385b262bcbe8006781"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +243,34 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"software module\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-1 (Terminology, voce \"software module\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-2 (Terminology, voce \"software module\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-3 (Terminology, voce \"software module\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-4 (Terminology, voce \"software module\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-6 (Terminology, voce \"software module\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "significato_semplice": {
@@ -42,5 +299,272 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "modulo software",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.75,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "modulo"
+        ],
+        "solo_nella_seconda": [
+          "costituito",
+          "misura",
+          "moduli",
+          "nota",
+          "piu",
+          "strumenti"
+        ],
+        "termine": "software-module",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.75,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "modulo"
+        ],
+        "solo_nella_seconda": [
+          "costituito",
+          "misura",
+          "moduli",
+          "nota",
+          "piu",
+          "strumenti"
+        ],
+        "termine": "software-module",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.75,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "modulo"
+        ],
+        "solo_nella_seconda": [
+          "costituito",
+          "misura",
+          "moduli",
+          "nota",
+          "piu",
+          "strumenti"
+        ],
+        "termine": "software-module",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.75,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "modulo"
+        ],
+        "solo_nella_seconda": [
+          "costituito",
+          "misura",
+          "moduli",
+          "nota",
+          "piu",
+          "strumenti"
+        ],
+        "termine": "software-module",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.75,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "modulo"
+        ],
+        "solo_nella_seconda": [
+          "costituito",
+          "misura",
+          "moduli",
+          "nota",
+          "piu",
+          "strumenti"
+        ],
+        "termine": "software-module",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "software-module",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "software-module",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "software-module",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "software-module",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "software-module",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "software-module",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "software-module",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "software-module",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "software-module",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "software-module",
+        "fonte_1": "welmec-guida-7-4",
+        "riferimento_1": "Terminology, voce \"software module\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"software module\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
   }
 }

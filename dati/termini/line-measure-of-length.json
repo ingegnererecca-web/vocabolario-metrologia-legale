@@ -1,58 +1,188 @@
 {
- "id": "line-measure-of-length",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "Line measure of length"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È una misura che rappresenta uno o più valori di lunghezza, dati dalla distanza più breve tra i centri di due tacche della scala.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "scopo": {
-  "testo": "Serve a riprodurre lunghezze note per mezzo di tacche su una scala.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Permette di confrontare e controllare lunghezze con un riferimento fisico.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-17T20:00:08+00:00",
-   "cosa": "significato, scopo e importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda; le definizioni ufficiali arrivano dal programma"
+  "id": "line-measure-of-length",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "Line measure of length"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "esempi": {
-  "voci": [
-   "Un nastro metrico da sarta: ogni lunghezza è data dalla distanza tra i centri di due tacche della scala."
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r035-1",
+      "riferimento": "voce 2.2.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ted in legal units of length. 2.1.2 Nominal length Length by which the measure is designated. 2.1.3 Principal scale marks Two scale marks, the distance between which represents the nominal length of the measure. 2.1.4 Scale Set of all the scale marks and associated numbering. 2.1.5 Scale interval Value expressed in units of length of: (cid:131) the difference between the values corresponding to two consecutive scale marks, for analog indication; or (cid:131) the difference between two consecutive indicated values, for digital indication. 2.2 Types of measures 2.2.1 End measure Length measure which has the principal scale marks formed by two end surfaces or edges of the measure.",
+        "definizione": "2.2.2 Line measure Length measure which has the principal scale marks formed by two lines, holes or marks.",
+        "dopo": "2.2.3 Composite measure Length measure which has one of the principal scale marks formed by an end surface or edge and the other by a line, hole or mark. 2.2.4 Supplementary devices Devices such as one or more fixed or movable hooks, rings, handles, tips, winding devices, and verniers intended to facilitate and extend the utility of the measure. 2.2.5 Indicating device Part of the measure which displays the measurement result either continuously or on demand. An electronic indicating device shall comprise of a sensor, transducer, calculator and indicator. 2.2.6 Ancillary device Device intended to perform a particular function, directly involved in elaborating, transmitting or displaying resu",
+        "posizione_caratteri": [
+          11800,
+          11907
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.2 Line measure Length measure which has the principal scale marks formed by two lines, holes or marks.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Misura a tratti Misura di lunghezza i cui segni principali della scala sono formati da due linee, fori o segni.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r035-1-e07.pdf",
+        "sha256_documento": "73110ddffe871a6656a18428a039df2ee451054979b60cb0b655c3bcfe2233f1"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.926,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r098",
+      "riferimento": "voce 2.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "e measures\" or \"measures\". The Recommendation specifies the main technical requirements for the fabrication of line measures, and the metrological requirements applicable to them. According to the International System of Units, SI, the base unit of length is the metre (symbol: m). High-precision line measures are intended to be used as: - reference standards, to transfer the unit of length to line measures of lower accuracy, and to calibrate length-measuring instruments and linear transducers, - ordinary measures for the adjustment of length-measuring instruments and machine tools, for direct measurements of length, and for linear displacements in machine tools and instruments. 2 Terminology",
+        "definizione": "2.1 Line measure of length A measure representing one or several values of length determined by the shortest distance between the centers of two scale marks.",
+        "dopo": "2.2 Nominal length of a line measure The length the measure is expected to represent in the absence of any manufacturing error. 2.3 Error of a line measure The algebraic difference between the nominal value of the length of the line measure and its conventional true value. 2.4 Main scale marks The scale marks whose distance apart represents the total length or the most important length of the line measure. 2.5 Single-valued line measure A line measure with two scale marks representing one value of length only. ! 3 ! 2.6 Multiple-valued line measure A line measure with a set of scale marks at intervals along its length. 2.7 Scale The whole set of scale marks with their correspond",
+        "posizione_caratteri": [
+          3364,
+          3523
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1 Line measure of length A measure representing one or several values of length determined by the shortest distance between the centers of two scale marks.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Misura di lunghezza a tratti Misura che rappresenta uno o più valori di lunghezza determinati dalla distanza più breve tra i centri di due tacche della scala.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r098-e91.pdf",
+        "sha256_documento": "14069b01873bc68c21123b39faf003a94f51d814d7ea58b2184e126a8092c81f"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.978,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "Line measure"
-  ]
- }
+  "significato_semplice": {
+    "testo": "È una misura che rappresenta uno o più valori di lunghezza, dati dalla distanza più breve tra i centri di due tacche della scala.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "scopo": {
+    "testo": "Serve a riprodurre lunghezze note per mezzo di tacche su una scala.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "importanza": {
+    "testo": "Permette di confrontare e controllare lunghezze con un riferimento fisico.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-17T20:00:08+00:00",
+      "cosa": "significato, scopo e importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda; le definizioni ufficiali arrivano dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r035-1 (voce 2.2.2)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r098 (voce 2.1)"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "esempi": {
+    "voci": [
+      "Un nastro metrico da sarta: ogni lunghezza è data dalla distanza tra i centri di due tacche della scala."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "Line measure"
+    ]
+  },
+  "termine_tradotto": {
+    "testo": "Misura di lunghezza a tratti",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.317,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "fori",
+          "formati",
+          "linee",
+          "principali",
+          "segni"
+        ],
+        "solo_nella_seconda": [
+          "breve",
+          "centri",
+          "determinati",
+          "distanza",
+          "piu",
+          "rappresenta",
+          "tacche",
+          "valori"
+        ],
+        "termine": "line-measure-of-length",
+        "fonte_1": "oiml-r035-1",
+        "riferimento_1": "voce 2.2.2",
+        "fonte_2": "oiml-r098",
+        "riferimento_2": "voce 2.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
+  }
 }

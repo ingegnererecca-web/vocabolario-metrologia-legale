@@ -8,7 +8,84 @@
   "ambiti": [
     "Errori e tolleranze"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008",
+      "riferimento": "Annex B, voce \"experimental standard deviation\"",
+      "pagina": 48,
+      "estratto_fonte": {
+        "prima": "3.6] B.2.16 reproducibility (of results of measurements) closeness of the agreement between the results of measurements of the same measurand carried out under changed conditions of measurement NOTE 1 A valid statement of reproducibility requires specification of the conditions changed. NOTE 2 The changed conditions may include: — principle of measurement — method of measurement — observer — measuring instrument — reference standard — location — conditions of use — time. NOTE 3 Reproducibility may be expressed quantitatively in terms of the dispersion characteristics of the results. NOTE 4 Results are here usually understood to be corrected results. [VIM:1993, definition 3.7]",
+        "definizione": "B.2.17 experimental standard deviation for a series of n measurements of the same measurand, the quantity s(q ) characterizing the dispersion of the k results and given by the formula: n ( q − q )2 ∑ j j=1 s ( q ) = k n−1 q being the result of the kth measurement and q being the arithmetic mean of the n results considered k NOTE 1 Considering the series of n values as a sample of a distribution, q is an unbiased estimate of the mean µ, q and s2(q k ) is an unbiased estimate of the variance σ2, of that distribution. NOTE 2 The expression s(q k ) n is an estimate of the standard deviation of the distribution of q and is called the experimental standard deviation of the mean. NOTE 3 “Experimental standard deviation of the mean” is sometimes incorrectly called standard error of the mean. NOTE 4 Adapted from VIM:1993, definition 3.8. Guide Comment: Some of the symbols used in the VIM have been changed in order to achieve consistency with the notation used in 4.2 of this Guide.",
+        "dopo": "B.2.18 uncertainty (of measurement) parameter, associated with the result of a measurement, that characterizes the dispersion of the values that could reasonably be attributed to the measurand NOTE 1 The parameter may be, for example, a standard deviation (or a given multiple of it), or the half-width of an interval having a stated level of confidence. NOTE 2 Uncertainty of measurement comprises, in general, many components. Some of these components may be evaluated from the statistical distribution of the results of series of measurements and can be characterized by experimental standard deviations. The other components, which can also be characterized by standard deviations, are evaluated",
+        "posizione_caratteri": [
+          8873,
+          9860
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "B.2.17 experimental standard deviation for a series of n measurements of the same measurand, the quantity s(q ) characterizing the dispersion of the k results and given by the formula: n ( q − q )2 ∑ j j=1 s ( q ) = k n−1 q being the result of the kth measurement and q being the arithmetic mean of the n results considered k NOTE 1 Considering the series of n values as a sample of a distribution, q is an unbiased estimate of the mean µ, q and s2(q k ) is an unbiased estimate of the variance σ2, of that distribution. NOTE 2 The expression s(q k ) n is an estimate of the standard deviation of the distribution of q and is called the experimental standard deviation of the mean. NOTE 3 “Experimental standard deviation of the mean” is sometimes incorrectly called standard error of the mean. NOTE 4 Adapted from VIM:1993, definition 3.8. Guide Comment: Some of the symbols used in the VIM have been changed in order to achieve consistency with the notation used in 4.2 of this Guide.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "B.2.17 deviazione standard sperimentale per una serie di n misurazioni della stessa misurando, la quantità s(q σ) che caratterizza la dispersione dei risultati k e data dalla formula: n ( q − q )2 ∑ j=1 s ( q ) = k n−1 q è il risultato della misura kth e q è la media arithμmetic dei risultati n considerati k NOTA 2 L'espressione s(q k ) n è una stima della deviazione standard della distribuzione di q ed è chiamata deviazione standard sperimentale della media. NOTA 3 \"Esperimentale deviazione standard del mezzo\" è talvolta erroneamente chiamato errore standard del mezzo. NOTA 4 Adattata da VIM:1993, definizione 3.8. Commento Guida: Alcuni dei simboli utilizzati nel VIM sono stati modificati per raggiungere la coerenza con la notazione utilizzata in 4.2 di questa Guida.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r126-1",
+      "riferimento": "voce 3.1.17",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "error of a measuring instrument 3.1.12 fault limit (OIML V 1, 5.12) [1] value specified in this Recommendation delimiting non-significant faults 3.1.13 significant fault (OIML V 1, 5.14) [1] fault exceeding the applicable fault limit Note: Significant faults are only relevant to electronic measuring systems. 3.1.14 significant defect event that has an impact on the properties or functions of the measuring instrument or a fault 3.1.15 intrinsic error (adapted from OIML V 1, 0.06) [1] error of a measuring instrument, determined under reference conditions 3.1.16 initial intrinsic error intrinsic error of a measuring instrument as determined prior to performance tests and durability evaluations",
+        "definizione": "3.1.17 experimental standard deviation (OIML G 1-100, 4.22) [6] for a series of n measurements of the same measurand, the quantity s(q) k characterising the dispersion of the results and given by the formula: 𝑛𝑛 2 ∑𝑗𝑗=1(𝑞𝑞𝑗𝑗 − 𝑞𝑞�) 𝑠𝑠 (𝑞𝑞𝑘𝑘)= � with: q k being the result of the kth measurement and arithmetic mean of the n results considered. be𝑛𝑛in−g 1the",
+        "dopo": "3.1.18 measurement precision (OIML V 2-200, 2.𝑞𝑞�15) [2] closeness of agreement between indications or measured quantity values obtained by replicate measurements on the same or similar objects under specified conditions 3.1.19 measurement repeatability (OIML V 2-200, 2.21) [2] measurement precision under a set of repeatability conditions of measurement 3.1.20 repeatability condition of measurement (OIML V 2-200, 2.20) [2] condition of measurement, out of a set of conditions, that includes the same measurement procedure, same operators, same measuring system, same operating conditions and same location, and replicate measurements on the same or similar objects over a short perio",
+        "posizione_caratteri": [
+          16250,
+          16608
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.17 experimental standard deviation (OIML G 1-100, 4.22) [6] for a series of n measurements of the same measurand, the quantity s(q) k characterising the dispersion of the results and given by the formula: 𝑛𝑛 2 ∑𝑗𝑗=1(𝑞𝑞𝑗𝑗 − 𝑞𝑞�) 𝑠𝑠 (𝑞𝑞𝑘𝑘)= � with: q k being the result of the kth measurement and arithmetic mean of the n results considered. be𝑛𝑛in−g 1the",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "deviazione standard sperimentale (OIML G 1-100, 4.22) [6] per una serie di n misurazioni della stessa misurando, la quantità s(q) k che caratterizza la dispersione dei risultati e data dalla formula: nn 2 ∑j=1(qqjj − qq) ss (qqkk)= con: q k è il risultato della misura kth e dei risultati aritmi. 1",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r126-1-e21_update26.pdf",
+        "sha256_documento": "559f0278751a0aa342820fb50523775e654eae39e444869e5c3c282841cd5994"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Per una serie di n misure dello stesso misurando, è la grandezza s(q) che caratterizza la dispersione dei risultati, data dalla formula della radice della somma dei quadrati degli scarti dalla media divisa per n−1.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-17T21:20:31+00:00",
       "cosa": "controllo di qualità: unite in questa scheda le schede doppie dello stesso termine (experimental-standard-deviation-oiml-g-1-100-4-22-6); i loro nomi restano come varianti"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008 (Annex B, voce \"experimental standard deviation\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r126-1 (voce 3.1.17)"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -62,6 +151,57 @@
   "alias_altre_lingue": {
     "en": [
       "experimental standard deviation (OIML G 1-100, 4.22) [6]"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.356,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "1993",
+          "adattata",
+          "alcuni",
+          "arith",
+          "chiamata",
+          "chiamato",
+          "coerenza",
+          "commento",
+          "considerati",
+          "definizione",
+          "distribuzione",
+          "erroneamente",
+          "errore",
+          "esperimentale",
+          "espressione",
+          "guida",
+          "media",
+          "metic",
+          "mezzo",
+          "modificati",
+          "nota",
+          "notazione",
+          "questa",
+          "raggiungere",
+          "simboli"
+        ],
+        "solo_nella_seconda": [
+          "100",
+          "aritmi",
+          "oiml",
+          "qqjj",
+          "qqkk"
+        ],
+        "termine": "experimental-standard-deviation",
+        "fonte_1": "jcgm-100-2008",
+        "riferimento_1": "Annex B, voce \"experimental standard deviation\"",
+        "fonte_2": "oiml-r126-1",
+        "riferimento_2": "voce 3.1.17",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
     ]
   }
 }

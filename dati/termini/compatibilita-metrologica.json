@@ -8,7 +8,46 @@
   "ambiti": [
     "Taratura e riferibilità"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.47",
+      "pagina": 51,
+      "estratto_fonte": {
+        "prima": "ological comparability of measurement results metrological comparability comparability of measurement results, for quantities of a given kind, that are metrologically traceable to the same reference EXAMPLE Measurement results, for the distances between the Earth and the Moon, and between Paris and London, are metrologically comparable when they are both metrologically traceable to the same measurement unit, for instance the metre. NOTE 1 See Note 1 to 2.41 metrological traceability. NOTE 2 Metrological comparability of measurement results does not necessitate that the measured quantity values and associated measurement uncertainties compared be of the same order of magnitude.",
+        "definizione": "2.47 metrological compatibility of measurement results metrological compatibility property of a set of measurement results for a specified measurand, such that the absolute value of the difference of any pair of measured quantity values from two different measurement results is smaller than some chosen multiple of the standard measurement uncertainty of that difference NOTE 1 Metrological compatibility of measurement results replaces the traditional concept of ‘staying within the error’, as it represents the criterion for deciding whether two measurement results refer to the same measurand or not. If in a set of measurements of a measurand, thought to be constant, a measurement result is not compatible with the others, either the measurement was not correct (e.g. its measurement uncertainty was assessed as being too small) or the measured quantity changed between measurements. NOTE 2 Correlation between the measurements influences metrological compatibility of measurement results. If the measurements are completely uncorrelated, the standard measurement uncertainty of their difference is equal to the root mean square sum of their standard measurement uncertainties, while it is lower for positive covariance or higher for negative covariance.",
+        "dopo": "2.48 measurement model model of measurement model mathematical relation among all quantities known to be involved in a measurement NOTE 1 A general form of a measurement model is the equation h(Y, X 1 , …, X n ) = 0, where Y, the output quantity in the measurement model, is the measurand, the quantity value of which is to be inferred from information about input quantities in the measurement model X , …, X . 1 n NOTE 2 In more complex cases where there are two or more output quantities in a measurement model, the measurement model consists of more than one equation. 2.49 measurement function function of quantities, the value of which, when calculated using known quantity values",
+        "posizione_caratteri": [
+          79240,
+          80501
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.47 metrological compatibility of measurement results metrological compatibility property of a set of measurement results for a specified measurand, such that the absolute value of the difference of any pair of measured quantity values from two different measurement results is smaller than some chosen multiple of the standard measurement uncertainty of that difference",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "compatibilità metrologica dei risultati di misura compatibilità metrologica proprietà di un insieme di risultati di misura per un misurando specificato, tale che il valore assoluto della differenza di qualsiasi coppia di valori misurati della grandezza provenienti da due diversi risultati di misura è minore di un multiplo prescelto dell'incertezza tipo di tale differenza",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la proprietà di risultati di misura per cui la differenza tra i valori è minore di un multiplo dell'incertezza della differenza.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T23:37:32+00:00",
       "cosa": "controllo di qualità: importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.47)"
     }
   ],
   "alias_altre_lingue": {

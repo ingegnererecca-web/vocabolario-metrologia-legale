@@ -22,7 +22,198 @@
   "ambiti": [
     "Errori e incertezza"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008-annex-c",
+      "riferimento": "Annex C, voce \"expectation (of a random variable or of a probability distribution)\"",
+      "pagina": 53,
+      "estratto_fonte": {
+        "prima": "< X <x+dx ) [ISO 3534-1:1993, definition 1.5] C.2.6 probability mass function a function giving, for each value x of a discrete random variable X, the probability p that the random variable i i equals x: i p =Pr ( X = x ) i i [ISO 3534-1:1993, definition 1.6] C.2.7 parameter a quantity used in describing the probability distribution of a random variable [ISO 3534-1:1993, definition 1.12] C.2.8 correlation the relationship between two or several random variables within a distribution of two or more random variables NOTE Most statistical measures of correlation measure only the degree of linear relationship. [ISO 3534-1:1993, definition 1.13] 40 © JCGM 2008 – All rights reserved",
+        "definizione": "C.2.9 expectation (of a random variable or of a probability distribution) expected value mean 1) For a discrete random variable X taking the values x with the probabilities p, the expectation, if it exists, is i i µ= E ( X ) x =∑p i i the sum being extended over all the values x which can be taken by X. i 2) For a continuous random variable X having the probability density function f(x), the expectation, if it exists, is µ= E ( X ) = ( x ) dx ∫xf the integral being extended over the interval(s) of variation of X. [ISO 3534-1:1993, definition 1.18]",
+        "dopo": "C.2.10 centred random variable a random variable the expectation of which equals zero NOTE If the random variable X has an expectation equal to µ, the corresponding centred random variable is (X − µ). [ISO 3534-1:1993, definition 1.21] C.2.11 variance (of a random variable or of a probability distribution) the expectation of the square of the centred random variable [ISO 3534-1:1993, definition 1.21 (C.2.10)]: 2 σ2 =V ( X ) = E ⎡X −E ( X ) ⎤ { } ⎣ ⎦ [ISO 3534-1:1993, definition 1.22] C.2.12 standard deviation (of a random variable or of a probability distribution) the positive square root of the variance: σ= V ( X ) [ISO 3534-1:1993, definition 1.23] C.2.13 2) central moment of order q in a",
+        "posizione_caratteri": [
+          2893,
+          3447
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "C.2.9 expectation (of a random variable or of a probability distribution) expected value mean 1) For a discrete random variable X taking the values x with the probabilities p, the expectation, if it exists, is i i µ= E ( X ) x =∑p i i the sum being extended over all the values x which can be taken by X. i 2) For a continuous random variable X having the probability density function f(x), the expectation, if it exists, is µ= E ( X ) = ( x ) dx ∫xf the integral being extended over the interval(s) of variation of X. [ISO 3534-1:1993, definition 1.18]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "L'aspettativa di C.2.9 (di una variabile casuale o di una distribuzione di probabilità) significa il valore atteso 1) Per una variabile casuale discreta X che prende i valori x con le probabilità p, l'aspettativa, se esiste, è i μ= E (X ) x = amministrap i i la somma è estesa su tutti i valori x che possono essere presi da X. i 2) Per una variabile casuale continua X con la funzione di densità di probabilità f(x)",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "jcgm-100-2008-annex-c",
+      "riferimento": "Annex C, voce \"Expectation\"",
+      "pagina": 57,
+      "estratto_fonte": {
+        "prima": "at least a specified proportion of the population 44 © JCGM 2008 – All rights reserved NOTE 1 When both limits are defined by statistics, the interval is two-sided. When one of the two limits is not finite or consists of the boundary of the variable, the interval is one-sided. NOTE 2 Also called “statistical tolerance interval”. This term should not be used because it may cause confusion with “tolerance interval” which is defined in ISO 3534-2:1993. [ISO 3534-1:1993, definition 2.61] C.2.31 degrees of freedom in general, the number of terms in a sum minus the number of constraints on the terms of the sum [ISO 3534-1:1993, definition 2.85] C.3 Elaboration of terms and concepts",
+        "definizione": "C.3.1 Expectation The expectation of a function g(z) over a probability density function p(z) of the random variable z is defined by E⎡g ( z ) ⎤ = ( z ) p ( z ) dz ⎣ ⎦ ∫g where, from the definition of p(z), = 1. The expectation of the random variable z, denoted by µ , and ∫p(z)dz z which is also termed the expected value or the mean of z, is given by µ ≡ E ( z ) = p ( z ) dz z ∫z It is estimated statistically by z, the arithmetic mean or average of n independent observations z of the i random variable z, the probability density function of which is p(z): n 1 z = ∑z i n i=1",
+        "dopo": "C.3.2 Variance The variance of a random variable is the expectation of its quadratic deviation about its expectation. Thus the variance of random variable z with probability density function p(z) is given by σ2( z ) = ( z−µ )2 p ( z ) dz z ∫ where µ is the expectation of z. The variance σ2(z) may be estimated by z n 1 s 2( z ) = ( z −z )2 i ∑ j n−1 j=1 where n 1 z = ∑z i n i=1 and the z are n independent observations of z. i NOTE 1 The factor n − 1 in the expression for s2(z) arises from the correlation between z and z and reflects the fact i i that there are only n − 1 independent items in the set {z −z}. i NOTE 2 If the expectation µ of z is known, the variance may be estimat",
+        "posizione_caratteri": [
+          11814,
+          12394
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "C.3.1 Expectation The expectation of a function g(z) over a probability density function p(z) of the random variable z is defined by E⎡g ( z ) ⎤ = ( z ) p ( z ) dz ⎣ ⎦ ∫g where, from the definition of p(z), = 1. The expectation of the random variable z, denoted by µ , and ∫p(z)dz z which is also termed the expected value or the mean of z, is given by µ ≡ E ( z ) = p ( z ) dz z ∫z It is estimated statistically by z, the arithmetic mean or average of n independent observations z of the i random variable z, the probability density function of which is p(z): n 1 z = ∑z i n i=1",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "C.3.1 Aspettativa L'aspettativa di una funzione g(z) su una funzione di densità di probabilità p(z) della variabile casuale z è definita da E⎡g ( z ) ⎤ = ( z ) p ( z ) dz ⎣ ∫g dove, dalla definizione di p(z), = 1. L'aspettativa della variabile casuale z, denotata da μ , e ∫p(z)dz z che viene anche definito il valore atteso o il mezzo di z, è data da μ ≡ E ( z ) = p ( z ) dz z ∫z Si stima statisticamente da z, il mezzo aritmetico o la media di n osservazioni indipendenti z della variabile i casuale z, la cui funzione di densità di probabilità è p(z): n 1 z = ∑z i n i=1",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-101",
+      "riferimento": "voce 3.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ution probability distribution of a continuous random variable X having the probability density function \" # (cid:18) (cid:19)2 1 1 ξ−µ g X (ξ)= √ exp − , σ 2π 2 σ for −∞<ξ <+∞ NOTE µ is the expectation and σ is the standard deviation of X. [Adapted from ISO 3534-1:1993 1.37; GUM:1995 C.2.14] NOTE The normal distribution is also known as a Gaussian distribution. 3.5 t-distribution probability distribution of a continuous random variable X having the probability density function (cid:18) Γ((ν+1)/2) ξ2(cid:19)−(ν+1)/2 g X (ξ)= √ 1+ , πνΓ(ν/2) ν for −∞<ξ <+∞, with parameter ν, a positive integer, the degrees of freedom of the distribution, where Z ∞ Γ(z)= tz−1e−tdt, z >0, is the gamma function",
+        "definizione": "3.6 expectation property of a random variable, which, for a continuous random variable X characterized by a PDF g X (ξ), is given by Z ∞ E(X)= ξg X (ξ)dξ −∞ NOTE 1 Not all random variables have an expectation. (cid:13)c JCGM 2008— All rights reserved 3 NOTE 2 The expectation of the random variable Z =F(X), for a given function F(X), is Z ∞ E(Z)=E(F(X))= F(ξ)g X (ξ)dξ. −∞",
+        "dopo": "3.7 variance property of a random variable, which, for a continuous random variable X characterized by a PDF g X (ξ), is given by Z ∞ V(X)= [ξ−E(X)]2g X (ξ)dξ −∞ NOTE Not all random variables have a variance. 3.8 standard deviation positive square root [V(X)]1/2 of the variance 3.9 moment of order r expectation of the rth power of a random variable, namely Z ∞ E(Xr)= ξrg X (ξ)dξ −∞ NOTE 1 The central moment of order r is the expectation of the random variable Z =[X−E(X)]r. NOTE 2 The expectation E(X) is the first moment. The variance V(X) is the central moment of order 2. 3.10 covariance property of a pair of random variables, which, for two continuous random variables X 1 and X 2 characteri",
+        "posizione_caratteri": [
+          36600,
+          36988
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.6 expectation property of a random variable, which, for a continuous random variable X characterized by a PDF g X (ξ), is given by Z ∞ E(X)= ξg X (ξ)dξ −∞",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "proprietà di attesa di una variabile casuale, che, per una variabile casuale costante X caratterizzata da un PDF g X (ξ), è data da Z ∞ E(X)= ξg X (ξ)dξ −∞",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-101-e08.pdf",
+        "sha256_documento": "f9d994f73441dd560d745407c7dec1635cb348570c3c8e0bba3d87babda45509"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.16",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "i NOTE The joint distribution for the random variable X is denoted by G X (ξ), where G X (ξ)=Pr(X 1 ≤ξ 1 ,...,X N ≤ξ N ). 3.14 joint probability density function probability density function non-negative function g X (ξ) satisfying (cid:90) ξ1 (cid:90) ξN G X (ξ)= ··· g X (z)dz N ···dz 1 −∞ −∞ 3.15 marginal probability density function forarandomvariableX i , acomponentofX havingprobabilitydensityfunctiong X (ξ), theprobabilitydensity function for X i alone: (cid:90) ∞ (cid:90) ∞ g Xi (ξ i )= ··· g X (ξ)dξ N ···dξ i+1 dξ i−1 ···dξ 1 −∞ −∞ 4 (cid:13)c JCGM 2011— All rights reserved NOTE When the components X i of X are independent, g X (ξ)=g X1 (ξ 1 )g X2 (ξ 2 )···g XN (ξ N ).",
+        "definizione": "3.16 expectation property of a random variable X i , a component of X having probability density function g X (ξ), given by (cid:90) ∞ (cid:90) ∞ (cid:90) ∞ E(X i )= ··· ξ i g X (ξ)dξ N ···dξ 1 = ξ i g Xi (ξ i )dξ i −∞ −∞ −∞ NOTE 1 Generalized from JCGM 101:2008 definition 3.6. NOTE 2 The expectation of the random variable X is E(X)=(E(X 1 ),...,E(X N ))(cid:62), a matrix of dimension N ×1.",
+        "dopo": "3.17 variance property of a random variable X i , a component of X having probability density function g X (ξ), given by (cid:90) ∞ (cid:90) ∞ (cid:90) ∞ V(X i )= ··· [ξ i −E(X i )]2g X (ξ)dξ N ···dξ 1 = [ξ i −E(X i )]2g Xi (ξ i )dξ i −∞ −∞ −∞ NOTE Generalized from JCGM 101:2008 definition 3.7. 3.18 covariance propertyofapairofrandomvariablesX i andX j , componentsofX havingprobabilitydensityfunctiong X (ξ), given by (cid:90) ∞ (cid:90) ∞ Cov(X i ,X j )=Cov(X j ,X i )= ··· [ξ i −E(X i )][ξ j −E(X j )]g X (ξ)dξ N ···dξ 1 −∞ −∞ (cid:90) ∞ (cid:90) ∞ = [ξ i −E(X i )][ξ j −E(X j )]g Xi,Xj (ξ i ,ξ j )dξ i dξ j , −∞ −∞ where g (ξ i ,ξ j ) is the joint PDF for the two random variables X i and X j X",
+        "posizione_caratteri": [
+          32332,
+          32726
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.16 expectation property of a random variable X i , a component of X having probability density function g X (ξ), given by (cid:90) ∞ (cid:90) ∞ (cid:90) ∞ E(X i )= ··· ξ i g X (ξ)dξ N ···dξ 1 = ξ i g Xi (ξ i )dξ i −∞ −∞ −∞",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "proprietà di attesa di una variabile casuale X i , un componente di X con funzione di densità di probabilità g X (ξ), data da (cid:90) ∞ (cid:90) ∞ (cid:90) ∞ E(X i )= ··· ξ i g X (ξ)dξ N ····dξ 1 = ξ i g Xi (ξ i )dξ i −∞ −∞",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-106",
+      "riferimento": "voce 3.1.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": ": G X (ξ)=Pr(X ≤ξ) [JCGM 101:2008 3.2] 3.1.3 probability density function PDF derivative, when it exists, of the distribution function g X (ξ)=dG X (ξ)/dξ NOTE g X (ξ)dξ is the ‘probability element’ g X (ξ)dξ=Pr(ξ<X <ξ+dξ). [Adapted from JCGM 101:2008 3.3] 2 ' JCGM 2012— All rights reserved 3.1.4 normal distribution probability distribution of a continuous random variable X having the probability density function (cid:34) (cid:35) (cid:18) (cid:19)2 1 1 ξ−µ g X (ξ)= √ exp − , σ 2π 2 σ for −∞<ξ <+∞ NOTE 1 µ is the expectation (see 3.1.5) and σ is the standard deviation (see 3.1.7) of X. NOTE 2 The normal distribution is also known as a Gaussian distribution. [JCGM 101:2008 3.4]",
+        "definizione": "3.1.5 expectation for a continuous random variable X characterized by a PDF g X (ξ), (cid:90) ∞ E(X)= ξg X (ξ)dξ −∞ NOTE 1 The expectation is also known as the mean. NOTE 2 Not all random variables have an expectation. NOTE 3 The expectation of the random variable Z =F(X), for a given function F(X), is (cid:90) ∞ E(Z)=E(F(X))= F(ξ)g X (ξ)dξ −∞ [JCGM 101:2008 3.6]",
+        "dopo": "3.1.6 variance for a continuous random variable X characterized by a PDF g X (ξ), (cid:90) ∞ V(X)= [ξ−E(X)]2g X (ξ)dξ −∞ NOTE Not all random variables have a variance. [JCGM 101:2008 3.7] 3.1.7 standard deviation positive square root of the variance [JCGM 101:2008 3.8] 3.2 Terms related to metrology 3.2.1 quantity propertyofaphenomenon,body,orsubstance,wherethepropertyhasamagnitudethatcanbeexpressedasanumber and a reference [JCGM 200:2012 1.1] ' JCGM 2012— All rights reserved 3 3.2.2 quantity value value of a quantity value number and reference together expressing magnitude of a quantity [JCGM 200:2012 1.19] 3.2.3 true quantity value true value of a quantity true value quantity",
+        "posizione_caratteri": [
+          32967,
+          33333
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.5 expectation for a continuous random variable X characterized by a PDF g X (ξ), (cid:90) ∞ E(X)= ξg X (ξ)dξ −∞",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "aspettativa per una variabile casuale costante X caratterizzata da un PDF g X (ξ), (cid:90) ∞ E(X)= ξg X (ξ)dξ −∞",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf",
+        "sha256_documento": "556bf215950884a50eb670fb29e1c4540f8465809841767ef2f51f3163c179dd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la media teorica di una variabile casuale: la somma dei valori possibili pesati con le loro probabilità.",
     "etichetta": "spiegazione della redazione",
@@ -52,6 +243,30 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008-annex-c (Annex C, voce \"expectation (of a random variable or of a probability distribution)\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008-annex-c (Annex C, voce \"Expectation\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-101 (voce 3.6)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.16)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-106 (voce 3.1.5)"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -62,5 +277,360 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.27,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "amministrap",
+          "continua",
+          "discreta",
+          "distribuzione",
+          "esiste",
+          "essere",
+          "estesa",
+          "possono",
+          "prende",
+          "presi",
+          "significa",
+          "somma",
+          "tutti",
+          "valori"
+        ],
+        "solo_nella_seconda": [
+          "aritmetico",
+          "data",
+          "definita",
+          "definito",
+          "definizione",
+          "denotata",
+          "dove",
+          "indipendenti",
+          "media",
+          "mezzo",
+          "osservazioni",
+          "statisticamente",
+          "stima",
+          "viene"
+        ],
+        "termine": "valore-atteso",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"expectation (of a random variable or of a probability distribution)\"",
+        "fonte_2": "jcgm-100-2008-annex-c",
+        "riferimento_2": "Annex C, voce \"Expectation\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "jcgm",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.136,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "amministrap",
+          "aspettativa",
+          "atteso",
+          "continua",
+          "densita",
+          "discreta",
+          "distribuzione",
+          "esiste",
+          "essere",
+          "estesa",
+          "funzione",
+          "possono",
+          "prende",
+          "presi",
+          "probabilita",
+          "significa",
+          "somma",
+          "tutti",
+          "valore",
+          "valori"
+        ],
+        "solo_nella_seconda": [
+          "attesa",
+          "caratterizzata",
+          "costante",
+          "data",
+          "pdf",
+          "proprieta"
+        ],
+        "termine": "valore-atteso",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"expectation (of a random variable or of a probability distribution)\"",
+        "fonte_2": "oiml-g001-101",
+        "riferimento_2": "voce 3.6",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.212,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "amministrap",
+          "aspettativa",
+          "atteso",
+          "continua",
+          "discreta",
+          "distribuzione",
+          "esiste",
+          "essere",
+          "estesa",
+          "possono",
+          "prende",
+          "presi",
+          "significa",
+          "somma",
+          "tutti",
+          "valore",
+          "valori"
+        ],
+        "solo_nella_seconda": [
+          "attesa",
+          "cid",
+          "componente",
+          "data",
+          "proprieta"
+        ],
+        "termine": "valore-atteso",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"expectation (of a random variable or of a probability distribution)\"",
+        "fonte_2": "oiml-g001-102",
+        "riferimento_2": "voce 3.16",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.139,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "amministrap",
+          "atteso",
+          "continua",
+          "densita",
+          "discreta",
+          "distribuzione",
+          "esiste",
+          "essere",
+          "estesa",
+          "funzione",
+          "possono",
+          "prende",
+          "presi",
+          "probabilita",
+          "significa",
+          "somma",
+          "tutti",
+          "valore",
+          "valori"
+        ],
+        "solo_nella_seconda": [
+          "caratterizzata",
+          "cid",
+          "costante",
+          "pdf"
+        ],
+        "termine": "valore-atteso",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"expectation (of a random variable or of a probability distribution)\"",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.1.5",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.172,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aritmetico",
+          "aspettativa",
+          "atteso",
+          "definita",
+          "definito",
+          "definizione",
+          "denotata",
+          "densita",
+          "dove",
+          "funzione",
+          "indipendenti",
+          "media",
+          "mezzo",
+          "osservazioni",
+          "probabilita",
+          "statisticamente",
+          "stima",
+          "valore",
+          "viene"
+        ],
+        "solo_nella_seconda": [
+          "attesa",
+          "caratterizzata",
+          "costante",
+          "pdf",
+          "proprieta"
+        ],
+        "termine": "valore-atteso",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"Expectation\"",
+        "fonte_2": "oiml-g001-101",
+        "riferimento_2": "voce 3.6",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.204,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aritmetico",
+          "aspettativa",
+          "atteso",
+          "definita",
+          "definito",
+          "definizione",
+          "denotata",
+          "dove",
+          "indipendenti",
+          "media",
+          "mezzo",
+          "osservazioni",
+          "statisticamente",
+          "stima",
+          "valore",
+          "viene"
+        ],
+        "solo_nella_seconda": [
+          "attesa",
+          "cid",
+          "componente",
+          "proprieta"
+        ],
+        "termine": "valore-atteso",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"Expectation\"",
+        "fonte_2": "oiml-g001-102",
+        "riferimento_2": "voce 3.16",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.133,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aritmetico",
+          "atteso",
+          "data",
+          "definita",
+          "definito",
+          "definizione",
+          "denotata",
+          "densita",
+          "dove",
+          "funzione",
+          "indipendenti",
+          "media",
+          "mezzo",
+          "osservazioni",
+          "probabilita",
+          "statisticamente",
+          "stima",
+          "valore",
+          "viene"
+        ],
+        "solo_nella_seconda": [
+          "caratterizzata",
+          "cid",
+          "costante",
+          "pdf"
+        ],
+        "termine": "valore-atteso",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"Expectation\"",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.1.5",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.42,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "caratterizzata",
+          "costante",
+          "pdf"
+        ],
+        "solo_nella_seconda": [
+          "cid",
+          "componente",
+          "densita",
+          "funzione",
+          "probabilita"
+        ],
+        "termine": "valore-atteso",
+        "fonte_1": "oiml-g001-101",
+        "riferimento_1": "voce 3.6",
+        "fonte_2": "oiml-g001-102",
+        "riferimento_2": "voce 3.16",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.544,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "attesa",
+          "data",
+          "proprieta"
+        ],
+        "solo_nella_seconda": [
+          "aspettativa",
+          "cid"
+        ],
+        "termine": "valore-atteso",
+        "fonte_1": "oiml-g001-101",
+        "riferimento_1": "voce 3.6",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.265,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "attesa",
+          "componente",
+          "data",
+          "densita",
+          "funzione",
+          "probabilita",
+          "proprieta"
+        ],
+        "solo_nella_seconda": [
+          "aspettativa",
+          "caratterizzata",
+          "costante",
+          "pdf"
+        ],
+        "termine": "valore-atteso",
+        "fonte_1": "oiml-g001-102",
+        "riferimento_1": "voce 3.16",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

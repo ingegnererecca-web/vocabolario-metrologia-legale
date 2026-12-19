@@ -1,45 +1,95 @@
 {
- "id": "smallest-coverage-region",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "smallest coverage region"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-18T05:30:00+00:00",
-   "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
-  }
- ],
- "significato_semplice": {
-  "testo": "Tra tutte le zone che contengono i valori possibili di più grandezze con la stessa probabilità, è quella più piccola.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "scopo": {
-  "testo": "Serve a dare il risultato di più grandezze insieme nel modo più stretto possibile.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "importanza": {
-  "testo": "Una zona più piccola dà un'informazione più precisa sul risultato, a parità di fiducia.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "esempi": {
-  "voci": [
-   "Per due grandezze misurate insieme, è l'ellisse più piccola che le contiene con il 95 % di probabilità."
+  "id": "smallest-coverage-region",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "smallest coverage region"
+  },
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.26",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ty value is greater than the largest value in the interval [adapted from JCGM 101:2008 3.15]. NOTE 3 Theshortestcoverageintervalforaquantityistheintervalofshortestlengthamongallcoverageintervalsfor that quantity having the same coverage probability [adapted from JCGM 101:2008 3.16]. 3.24 coverage region region containing the true vector quantity value with a stated probability, based on the information available 3.25 coverage probability probability that the true quantity value is contained within a specified coverage interval or coverage region NOTE 1 Adapted from JCGM 101:2008 definition 3.13. NOTE 2 The coverage probability is sometimes termed “level of confidence” [JCGM 100:2008 6.2.2].",
+        "definizione": "3.26 smallest coverage region coverageregionforavectorquantitywithminimum(hyper-)volumeamongallcoverageregionsforthatquantity having the same coverage probability NOTE For a single scalar quantity, the smallest coverage region is the shortest coverage interval for the quantity. For abivariatequantity,itisthecoverageregionwiththesmallestareaamongallcoverageregionsforthatquantityhaving the same coverage probability.",
+        "dopo": "3.27 multivariate Gaussian distribution probabilitydistributionofarandomvariableX ofdimensionN×1havingthejointprobabilitydensityfunction (cid:18) (cid:19) 1 1 g X (ξ)= exp − (ξ−µ)(cid:62)V−1(ξ−µ) (2π)N/2[det(V)]1/2 2 NOTE µ is the expectation and V is the covariance matrix of X, which must be positive definite. (cid:13)c JCGM 2011— All rights reserved 7 3.28 multivariate t-distribution probabilitydistributionofarandomvariableX ofdimensionN×1havingthejointprobabilitydensityfunction (cid:20) (cid:21)−(ν+N)/2 Γ(ν+N) 1 1 g X (ξ)= × 1+ (ξ−µ)(cid:62)V−1(ξ−µ) , Γ(ν)(πν)N/2 [det(V)]1/2 ν with parameters µ, V and ν, where V is symmetric positive definite and (cid:90) ∞ Γ(z)= tz−1e−tdt,",
+        "posizione_caratteri": [
+          39979,
+          40397
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.26 smallest coverage region coverageregionforavectorquantitywithminimum(hyper-)volumeamongallcoverageregionsforthatquantity having the same coverage probability",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "regione di copertura più piccola regione di coperturaperquantitàattraversaleconminimo(iper-)volumeamongallcoverageregionsperchelaquantità abbia la stessa probabilità di copertura",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- }
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-18T05:30:00+00:00",
+      "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.26)"
+    }
+  ],
+  "significato_semplice": {
+    "testo": "Tra tutte le zone che contengono i valori possibili di più grandezze con la stessa probabilità, è quella più piccola.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "scopo": {
+    "testo": "Serve a dare il risultato di più grandezze insieme nel modo più stretto possibile.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "importanza": {
+    "testo": "Una zona più piccola dà un'informazione più precisa sul risultato, a parità di fiducia.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "esempi": {
+    "voci": [
+      "Per due grandezze misurate insieme, è l'ellisse più piccola che le contiene con il 95 % di probabilità."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "termine_tradotto": {
+    "testo": "regione di copertura più piccola",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
+  }
 }

@@ -1,65 +1,1468 @@
 {
- "id": "condizioni-di-base",
- "termine": "condizioni di base",
- "termini_altre_lingue": {
-  "en": "base conditions"
- },
- "sigle": [],
- "ambiti": [
-  "Strumenti di misura"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "Sono le condizioni di temperatura e pressione (per esempio 15 °C e pressione atmosferica normale) a cui si riporta la quantità di gas o di liquido misurata.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "scopo": {
-  "testo": "Servono a confrontare quantità misurate in momenti e luoghi diversi: un gas occupa più spazio quando è caldo, quindi il volume va convertito.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-17",
-   "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+  "id": "condizioni-di-base",
+  "termine": "condizioni di base",
+  "termini_altre_lingue": {
+    "en": "base conditions"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "nome scritto con l'iniziale minuscola come nei vocabolari («Condizioni di base» nel titolo della fonte)"
-  }
- ],
- "importanza": {
-  "testo": "Senza condizioni di base uguali per tutti, due contatori darebbero volumi diversi per la stessa quantità di gas: il prezzo non sarebbe equo.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "esempi": {
-  "voci": [
-   "Un contatore del gas misura il volume alla pressione e temperatura del tubo; il volume viene poi convertito a pressione e temperatura stabilite, che sono le condizioni di base.",
-   "Al deposito, il volume di gasolio misurato a 25 °C viene convertito al volume che avrebbe alla temperatura di base."
+  "sigle": [],
+  "ambiti": [
+    "Strumenti di misura"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "base conditions"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r080-1",
+      "riferimento": "voce 2.41",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "dit card voucher, signing a delivery order, etc. The parties interested in a transaction may be the parties themselves or their representatives (for example: the employee in a filling station, the driver of a tanker). 2.39 Reference position Position for the discharge (or loading) of the measuring tank in accordance with the design drawing. It is the basis for the inclination correction function. The zero point of the inclination represents the zero point for both (longitudinal and transversal) inclinations. 2.40 Working conditions Conditions under which the volume of liquid is to be measured, at the point of measurement (example: temperature, viscosity, position of the tank).",
+        "definizione": "2.41 Base conditions Specified conditions under which the measured volume of liquid is converted (example: temperature, density, pressure).",
+        "dopo": "2.42 Liquid detector Device intended to detect the presence of liquid in the pipework or the tank and to check, before startup and after stopping, that all or part of the measuring system is either filled completely with liquid (full hose measuring systems) or completely empty of liquid (empty hose measuring system). Note: A liquid detector may also be used for high level detection. 2.43 Liquid indicator Device to indicate the presence of liquid in the pipework (e.g. sight glass). 2.44 Minimum measured quantity MMQ (V min ) Smallest volume of liquid for which the measurement is metrologically acceptable for the tank or individually for each of its compartments. It shall be specified only for",
+        "posizione_caratteri": [
+          18220,
+          18360
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.41 Base conditions Specified conditions under which the measured volume of liquid is converted (example: temperature, density, pressure).",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Condizioni di base Condizioni specifiche in cui il volume misurato di liquido viene convertito (esempio: temperatura, densità, pressione).",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r080-e09.pdf",
+        "sha256_documento": "d58bdf8f1568a70857106cb1f623e7da64fb02649bb8d8ad0dc58dd40be8e6d0"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r125",
+      "riferimento": "voce T.32",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ce An influence quantity having a value within the limits specified in this Recommendation, but outside the specified rated operating conditions of the measuring instrument. Note: An influence quantity is a disturbance if for that influence quantity the rated operating conditions are not specified. T.30 Rated operating conditions Conditions of use giving the range of values of in-fluence quantities for which the metrological characteristics are intended to lie within the specified maximum permissible errors (adapted from VIM 5.5). T.31 Reference conditions A set of specified values of influence factors fixed to ensure valid intercomparisons of results of measurements (adapted from VIM 5.7).",
+        "definizione": "T.32 Base conditions The specified conditions to which a measured quantity is converted, e.g. base temperature and base pressure. Note: The values chosen as base conditions should preferably be 15 °C or 20 °C and 101325Pa.",
+        "dopo": "T.33 Performance The ability of the measuring instrument to accomplish its intended functions. CHECKING TERMS T.34 Checking facility A facility that is incorporated in a measuring instrument which enables significant faults to be detected and acted upon. OIMLR 125: 1998 (E) Note: “Acted upon” refers to any adequate response by the measuring instrument (luminous or acoustic signal, prevention of the measurement process, etc.). T.34.1 Automatic checking facility A checking facility operating without the intervention of an operator. T.34.1.1 Permanent automatic checking facility (TypeP) An automatic checking facility operating at each measurement cycle. T.34.1.2 Intermittent automa",
+        "posizione_caratteri": [
+          20288,
+          20511
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.32 Base conditions The specified conditions to which a measured quantity is converted, e.g. base temperature and base pressure.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Condizioni di base Le condizioni specifiche a cui si converte una quantità misurata, ad esempio la temperatura di base e la pressione di base.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r125-e98.pdf",
+        "sha256_documento": "cc23c56630e5257d670e271938b446066bb83f6344c9690ea9346deb8d360d89"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.983,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r137-1-2",
+      "riferimento": "voce 3.2.19",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "reproducibility of error reproducibility under reference conditions and changing the flow rate between the measurements 3.2.16 operating conditions conditions of the gas (temperature, pressure and gas composition) at which the quantity of gas is measured 3.2.17 rated operating conditions conditions of use giving the range of values of the measurand and the influence quantities, for which the errors of the gas meter are required to be within the limits of the maximum permissible error 3.2.18 reference conditions set of reference values, or reference ranges of influence quantities, prescribed for testing the performance of a gas meter, or for the intercomparison of the results of measurements",
+        "definizione": "3.2.19 base conditions conditions to which the measured volume of gas is converted (examples: base temperature and base pressure) Note: Operating and base conditions relate to the volume of gas to be measured or indicated only and should not be confused with “rated operating conditions” and “reference conditions” (VIM 4.9 and 4.11) which refer to influence quantities.",
+        "dopo": "3.2.20 test element (of an indicating device) device to enable precise reading of the measured gas quantity 3.2.21 resolution (of a displaying device) (VIM 4.15) smallest difference between displayed indications that can be meaningfully distinguished Note: For a digital device, this is the change in the indication when the least significant digit changes by one step. For an analogue device, this is half the difference between subsequent scale marks. 3.2.22 (instrumental) drift (VIM 4.21) continuous or incremental change over time in indication, due to changes in the metrological properties of a measuring instrument 3.3 Operating conditions Note: For the definition of operating conditions, se",
+        "posizione_caratteri": [
+          26938,
+          27309
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.2.19 base conditions conditions to which the measured volume of gas is converted (examples: base temperature and base pressure)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "condizioni di base condizioni a cui si converte il volume di gas misurato (esempi: temperatura di base e pressione di base)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r137-1-2-e12.pdf",
+        "sha256_documento": "e33ed254c1abde7aea4dc5647dc20c59794edbc5f4480f1e2ea649d7cc2299f9"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r140",
+      "riferimento": "voce T.1.14",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "etering conditions into a volume at base conditions or into a mass by taking into account the gas characteristics (i.e. pressure, temperature, composition, density) measured using associated measuring instruments or stored in a memory. The quotient of the volume at base conditions or of the mass to the volume at metering conditions is referred to as the “conversion factor”. T.1.12.2 Energy conversion device Device which automatically multiplies the volume at base conditions or the mass by the representative calorific value of the gas. T.1.13 Metering conditions Conditions of the gas at which the quantity is measured at the point of measurement (temperature and pressure of the measured gas).",
+        "definizione": "T.1.14 Base conditions Specified conditions to which the measured quantities of gas are converted. Note: The terms “reference conditions” are frequently used instead of “base conditions”.",
+        "dopo": "T.1.15 (Gross) Calorific value (adapted from ISO 6976) Amount of heat which would be released by the complete combustion in air of a specified quantity of gas, in such a way that the pressure at which the reaction takes place remains constant, and all the products of combustion are returned to the same specified temperature as that of the reactants, all of these products being in the gaseous state except for water formed by combustion, which is condensed to the liquid state at this specified temperature. Notes: 1 In the following parts of this Recommendation, calorific value is used for gross calorific value. 2 The condensation enthalpy and combustion enthalpy depend directly u",
+        "posizione_caratteri": [
+          22131,
+          22319
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.1.14 Base conditions Specified conditions to which the measured quantities of gas are converted.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Condizioni di base Condizioni specificate a cui si convertono le quantità di gas misurate.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r140-e07.pdf",
+        "sha256_documento": "ca1ce229561613b9e825fbcb11e0c5ef95e86ab1970e2cc7f1f003d55d3bd120"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2004-22",
+      "riferimento": "Allegato MI-002, Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ano i requisiti in materia di errore massimo tollerato. Portata massima (Qmax) La portata massima in cui il contatore del gas fornisce indicazioni che soddisfano i requisiti in materia di errore massimo tollerato. Portata di transizione (Qt) La portata di transizione è il valore della portata che si situa tra la portata massima e la portata minima, e in cui il campo di portata è diviso in due zone, la \"zona superiore\" e la \"zona inferiore\". A ciascuna zona corrisponde un errore massimo tollerato caratteristico. Portata di sovraccarico (Qr) La portata di sovraccarico è la portata più elevata in presenza della quale il contatore può funzionare per un breve periodo di tempo senza deteriorarsi.",
+        "definizione": "Condizioni di base Le condizioni specifiche in cui si converte la quantità di fluido misurata.",
+        "dopo": "PARTE I - REQUISITI SPECIFICI DEI CONTATORI DEL GAS 1. Condizioni di funzionamento nominali Il fabbricante deve specificare le condizioni di funzionamento nominali dello strumento, tenendo conto dei seguenti elementi: 1.1. Il campo di portata del gas deve almeno soddisfare le seguenti condizioni: >SPAZIO PER TABELLA> 1.2. L'intervallo di temperatura del gas, con un intervallo minimo di 40 °C. 1.3. Le condizioni relative al gas combustibile Lo strumento dev'essere progettato per la gamma di gas e per l'intervallo di pressioni di erogazione nel paese di destinazione. In particolare, il fabbricante deve indicare: - la famiglia o gruppo cui appartiene il gas; - la pressione massima di funzionam",
+        "posizione_caratteri": [
+          155534,
+          155628
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Condizioni di base Le condizioni specifiche in cui si converte la quantità di fluido misurata.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cd0e3be7-1aad-490a-bec8-704c00c50208.0008.01/DOC_1",
+        "sha256_documento": "9d5907e486244ccf238bb2ae9f860e48ff77e879b941b17121a16c990cdfeda2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2004-22",
+      "riferimento": "Allegato MI-005, Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "r misurare le quantità caratteristiche del liquido, allo scopo di fare una correzione e/o una conversione. Dispositivo di conversione La parte del calcolatore che, tenendo conto delle caratteristiche del liquido (temperatura, densità ecc.) misurate mediante strumenti di misura associati, ovvero immagazzinate in una memoria, converte automaticamente: - in un volume in condizioni di base e/o in una massa la quantità del liquido misurato alle condizioni di misura, oppure - in un volume alle condizioni di misura e/o in un volume e alle condizioni di base la massa del liquido misurato alle condizioni di misura. Nota: Un dispositivo di conversione include i relativi strumenti di misura associati.",
+        "definizione": "Condizioni di base Le condizioni specifiche in cui è convertita la quantità di liquido misurata alle condizioni di misura.",
+        "dopo": "Sistema di misurazione Sistema che include il misuratore stesso e tutti i dispositivi necessari a garantire una corretta misurazione o intesi ad agevolare le operazioni di misurazione. Distributore di carburante Un sistema di misura per il rifornimento di carburante di veicoli a motore, piccole imbarcazioni e piccoli aeromobili. Sistema self-service Il sistema che consente al cliente di fare uso di un sistema di misura per ottenere liquidi per il proprio uso personale. Dispositivo self-service Lo specifico dispositivo che è parte di un sistema self-service e consente a uno o più sistemi di misura di funzionare nel sistema self-service. Quantità minima misurata (QMM) La quantità minima misur",
+        "posizione_caratteri": [
+          180184,
+          180306
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Condizioni di base Le condizioni specifiche in cui è convertita la quantità di liquido misurata alle condizioni di misura.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cd0e3be7-1aad-490a-bec8-704c00c50208.0008.01/DOC_1",
+        "sha256_documento": "9d5907e486244ccf238bb2ae9f860e48ff77e879b941b17121a16c990cdfeda2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2014-32",
+      "riferimento": "Allegato IV (MI-002), Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "Portata massima (Q max ) La portata massima in cui il contatore del gas fornisce indicazioni che soddisfano i requisiti in materia di errore massimo tollerato. Portata di transizione (Q t ) La portata di transizione è il valore della portata che si situa tra la portata massima e la portata minima, e in cui il campo di portata è diviso in due zone, la «zona superiore» e la «zona inferiore». A ciascuna zona corrisponde un errore massimo tollerato caratteristico. Portata di sovraccarico (Q r ) La portata di sovraccarico è la portata più elevata in presenza della quale il contatore può funzionare per un breve periodo di tempo senza deteriorarsi.",
+        "definizione": "Condizioni di base Le condizioni specifiche in cui si converte la quantità di fluido misurata.",
+        "dopo": "PARTE I REQUISITI SPECIFICI DEI CONTATORI DEL GAS 1. Condizioni di funzionamento nominali Il fabbricante deve specificare le condizioni di funzionamento nominali dello strumento, tenendo conto dei seguenti elementi: 1.1. Il campo di portata del gas deve almeno soddisfare le seguenti condizioni: Classe Q max /Q min Q max /Q t Q r /Q max 1,5 ≥ 150 ≥ 10 1,2 1,0 ≥ 20 ≥ 5 1,2 1.2. L’intervallo di temperatura del gas, con un intervallo minimo di 40 °C. 1.3. Le condizioni relative al gas combustibile Lo strumento deve essere progettato per la gamma d",
+        "posizione_caratteri": [
+          237657,
+          237757
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Condizioni di base Le condizioni specifiche in cui si converte la quantità di fluido misurata.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cb24c6ac-b723-11e3-86f9-01aa75ed71a1.0013.03/DOC_1",
+        "sha256_documento": "7734864d31c366c955f10fce5f964e50d91c4db8b6e5ae6fc557f4797d4601e4"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2014-32",
+      "riferimento": "Allegato VII (MI-005), Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ione e/o una conversione. Dispositivo di conversione La parte del calcolatore che, tenendo conto delle caratteristiche del liquido (temperatura, densità ecc.) misurate mediante strumenti di misura associati, o immagazzinate in una memoria, converte automaticamente: — in un volume in condizioni di base e/o in una massa la quantità del liquido misurato alle condizioni di misura, oppure — in un volume alle condizioni di misura e/o in un volume e alle condizioni di base la massa del liquido misurato alle condizioni di misura. Nota: Un dispositivo di conversione include i relativi strumenti di misura associati.",
+        "definizione": "Condizioni di base Le condizioni specifiche in cui è convertita la quantità di liquido misurata alle condizioni di misura.",
+        "dopo": "Sistema di misurazione Sistema che include il misuratore stesso e tutti i dispositivi necessari a garantire una corretta misurazione o intesi ad agevolare le operazioni di misurazione. Distributore di carburante Un sistema di misura per il rifornimento di carburante di veicoli a motore, piccole imbarcazioni e piccoli aeromobili. Sistema self-service Il sistema che consente al cliente di fare uso di un sistema di misura per ottenere liquidi per il proprio uso personale. Dispositivo self-service Lo specifico dispositivo che è parte di un sistema self-service e consente a uno o più sistemi di misura di funzionare nel sistema self-",
+        "posizione_caratteri": [
+          269926,
+          270054
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Condizioni di base Le condizioni specifiche in cui è convertita la quantità di liquido misurata alle condizioni di misura.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cb24c6ac-b723-11e3-86f9-01aa75ed71a1.0013.03/DOC_1",
+        "sha256_documento": "7734864d31c366c955f10fce5f964e50d91c4db8b6e5ae6fc557f4797d4601e4"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-10-4",
+      "riferimento": "Terms and definitions, voce \"base conditions\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "ing systems, e in particular such as those mentioned in T.1.1 through T.1.5 of OIML R117. f Electronic sub-assembly e part of an electronic device, employing electronic components and having a recognizable r of its own. (T.5.2 OIML R117) Electronic component rA The smallest physical entity which uses electron or hole conduction in semiconductors, gases, or in a vacuum (T.5.3 OIML R117). ofunction Conversion device F A device which automatically converts: 6 WELMEC WG 10 WELMEC 10.4 Issue 1 (cid:131) the volume measured at metering conditions into a volume at base conditions, or into a mass (cid:131) and/or the measured mass into volume at metering conditions and/or the volume at",
+        "definizione": "base conditions, by taking account of the characteristics of the liquid (temperature, pressure, density, relative density...) measured using associated measuring instruments, or stored in a memory. Conversion Factor The quotient of the volume at base conditions, or of the mass, to the volume at y conditions is referred to as \"conversion factor\" (T.1.12 of OIML R117). l Metering conditions / Measuring conditions n The conditions of the liquid of which the volume is to be measured, at the point of measurement (example: temperature and pressure of the measured (OIML meterinog R117, T.1.13) Base conditions (OIML R117, T1.14) s The specified conditions to which the measured volume of is converted (example: base temperature and base pressure). liquide). Notes: s 1) Metering and base conditions (which refer only to the volume of liquid to be measured or indicated) should not be confused with the “rated conditions” and “reference conditions” which apply to influence liquido 2) The values chosen as base conditions should preferably be 15 °C or 20 °C, and 101325 Pa. p orperating Test and Examination Report (in OIML called Test Report) A document showing that the part of measuring quantitiesu. system in question has been subjected to the applicable tests and examinations given in OIML R117. p Testing An activity during which the applicable performance tests are carried out and deviations / errors of the equipment under test are determined, in comparison with traceable standards. e As a result of testing, a Test Report can be issued. c Examination An activity during which: n (cid:131) the is verified to be in accordance with the applicable requirements, and e (cid:131) equipment is verified to be constructed in accordance with the documentation r by the manufacturer, and (cid:131) the equipment is verified to be constructed in accordance with the applicable",
+        "dopo": "edocumentation (e.g. equipped with a clearly readable display, properly operating thfe software, checking facilities, markings, etc.) Typically a checklist can be filled out as a result of an examination. eprovided Evaluation rrequirements An activity where it is verified that the equipment submitted for evaluation meets the applicable requirements. Evaluation can include the study of examination results and/or the study of test results. r Upon successful completion of an evaluation a Type Approval Certificate / Evaluation Certificate can be issued. o F 7 WELMEC WG 10 WELMEC 10.4 Issue 1 Type (pattern) evaluation systematic examination and testing of the performance of one or mo",
+        "posizione_caratteri": [
+          2093,
+          3971
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "base conditions, by taking account of the characteristics of the liquid (temperature, pressure, density, relative density...) measured using associated measuring instruments, or stored in a memory. Conversion Factor The quotient of the volume at base conditions, or of the mass, to the volume at y conditions is referred to as \"conversion factor\" (T.1.12 of OIML R117). l Metering conditions / Measuring conditions n The conditions of the liquid of which the volume is to be measured, at the point of measurement (example: temperature and pressure of the measured (OIML meterinog R117, T.1.13) Base conditions (OIML R117, T1.14) s The specified conditions to which the measured volume of is converted (example: base temperature and base pressure). liquide). Notes: s 1) Metering and base conditions (which refer only to the volume of liquid to be measured or indicated) should not be confused with the “rated conditions” and “reference conditions” which apply to influence liquido 2) The values chosen as base conditions should preferably be 15 °C or 20 °C, and 101325 Pa. p orperating Test and Examination Report (in OIML called Test Report) A document showing that the part of measuring quantitiesu. system in question has been subjected to the applicable tests and examinations given in OIML R117. p Testing An activity during which the applicable performance tests are carried out and deviations / errors of the equipment under test are determined, in comparison with traceable standards. e As a result of testing, a Test Report can be issued. c Examination An activity during which: n (cid:131) the is verified to be in accordance with the applicable requirements, and e (cid:131) equipment is verified to be constructed in accordance with the documentation r by the manufacturer, and (cid:131) the equipment is verified to be constructed in accordance with the applicable",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "condizioni di base, tenendo conto delle caratteristiche del liquido (temperatura, pressione, densità, densità relativa...) misurato utilizzando strumenti di misura associati, o memorizzato in una memoria. Fattore di conversione Il quoziente del volume a condizioni di base, o della massa, al volume a condizioni y è indicato come \"fattore di conversione\" (T.1.12 di OIML R117). l Condizioni di misurazione / Condizioni di misura n Le condizioni del liquido di cui il volume deve essere misurato, al punto di misura (esempio: temperatura e pressione della misura (OIML meterinog R117, T.1.13) Condizioni di base (OIML R117, T1.14) s Le condizioni specificate a cui il volume misurato viene convertito (esempio: temperatura di base e pressione di base). liquido). Note: s 1) Le condizioni di misurazione e di base (che si riferiscono solo al volume di liquido da misurare o indicato) non devono essere confuse con le “condizioni di classificazione” e “condizioni di riferimento” che si applicano all’influenza liquido 2) I valori scelti come condizioni di base dovrebbero essere preferibilmente 15 °C o 20 °C, e 101325 Pa. p orperating Test and Examination Report (in OIML chiamato Test Report) Un documento che mostra che la parte di misura quantitàu. Il sistema in questione è stato sottoposto alle prove e agli esami applicabili effettuati nell'UIML R117. p Testing Un'attività durante la quale vengono effettuati i prova di funzionamento applicabili e sono determinate deviazioni / errori dell'apparecchiatura in prova, in confronto agli standard tracciabili. E Come risultato di test, un rapporto di prova può essere rilasciato. c Esame Un'attività durante la quale: n (cid:131) si verifica che sia conforme ai requisiti applicabili, ed e (cid:131) apparecchiature sono verificate per essere costruite in conformità con la documentazione r dal fabbricante, e (cid:131) l'apparecchiatura è verificata per essere costruita in conformità con la applicabile",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/10.4/Withdrawn_10.4_Testing_of_Electronic_Calculators_with_Conversion_Function_and_Devices.pdf",
+        "sha256_documento": "ee9d9e4e6c2a0e0848cf008cf7787cb44cc9febdf8a7d0aa33ca69e9fea2fb95"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.148,
+        "dubbio": true,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "Sono le condizioni di temperatura e pressione (per esempio 15 °C e pressione atmosferica normale) a cui si riporta la quantità di gas o di liquido misurata.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "scopo": {
+    "testo": "Servono a confrontare quantità misurate in momenti e luoghi diversi: un gas occupa più spazio quando è caldo, quindi il volume va convertito.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-17",
+      "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "nome scritto con l'iniziale minuscola come nei vocabolari («Condizioni di base» nel titolo della fonte)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r080-1 (voce 2.41)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r125 (voce T.32)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r137-1-2 (voce 3.2.19)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r140 (voce T.1.14)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da ue-2004-22 (Allegato MI-002, Definizioni)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da ue-2004-22 (Allegato MI-005, Definizioni)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da ue-2014-32 (Allegato IV (MI-002), Definizioni)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da ue-2014-32 (Allegato VII (MI-005), Definizioni)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-10-4 (Terms and definitions, voce \"base conditions\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:04+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "importanza": {
+    "testo": "Senza condizioni di base uguali per tutti, due contatori darebbero volumi diversi per la stessa quantità di gas: il prezzo non sarebbe equo.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "esempi": {
+    "voci": [
+      "Un contatore del gas misura il volume alla pressione e temperatura del tubo; il volume viene poi convertito a pressione e temperatura stabilite, che sono le condizioni di base.",
+      "Al deposito, il volume di gasolio misurato a 25 °C viene convertito al volume che avrebbe alla temperatura di base."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "base conditions"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:04+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.48,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "convertito",
+          "densita",
+          "liquido",
+          "misurato",
+          "viene",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "converte",
+          "misurata",
+          "quantita"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.41",
+        "fonte_2": "oiml-r125",
+        "riferimento_2": "voce T.32",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.48,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "convertito",
+          "densita",
+          "esempio",
+          "liquido",
+          "specifiche",
+          "viene"
+        ],
+        "solo_nella_seconda": [
+          "converte",
+          "esempi",
+          "gas"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.41",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.2.19",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.202,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "convertito",
+          "densita",
+          "esempio",
+          "liquido",
+          "misurato",
+          "pressione",
+          "specifiche",
+          "temperatura",
+          "viene",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "convertono",
+          "gas",
+          "misurate",
+          "quantita",
+          "specificate"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.41",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.14",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.284,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "convertito",
+          "densita",
+          "esempio",
+          "liquido",
+          "misurato",
+          "pressione",
+          "temperatura",
+          "viene",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "converte",
+          "fluido",
+          "misurata",
+          "quantita"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.41",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-002, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.342,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "convertito",
+          "densita",
+          "esempio",
+          "misurato",
+          "pressione",
+          "temperatura",
+          "viene",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "convertita",
+          "misura",
+          "misurata",
+          "quantita"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.41",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-005, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.284,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "convertito",
+          "densita",
+          "esempio",
+          "liquido",
+          "misurato",
+          "pressione",
+          "temperatura",
+          "viene",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "converte",
+          "fluido",
+          "misurata",
+          "quantita"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.41",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato IV (MI-002), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.342,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "convertito",
+          "densita",
+          "esempio",
+          "misurato",
+          "pressione",
+          "temperatura",
+          "viene",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "convertita",
+          "misura",
+          "misurata",
+          "quantita"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.41",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.106,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "specifiche"
+        ],
+        "solo_nella_seconda": [
+          "101325",
+          "131",
+          "all",
+          "apparecchiatura",
+          "apparecchiature",
+          "applicabile",
+          "applicabili",
+          "applicano",
+          "associati",
+          "attivita",
+          "caratteristiche",
+          "chiamato",
+          "cid",
+          "classificazione",
+          "conforme",
+          "conformita",
+          "confronto",
+          "confuse",
+          "conto",
+          "conversione",
+          "costruita",
+          "costruite",
+          "dell",
+          "determinate",
+          "deve"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r080-1",
+        "riferimento_1": "voce 2.41",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "Terms and definitions, voce \"base conditions\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.526,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "esempio",
+          "misurata",
+          "quantita",
+          "specifiche"
+        ],
+        "solo_nella_seconda": [
+          "esempi",
+          "gas",
+          "misurato",
+          "volume"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r125",
+        "riferimento_1": "voce T.32",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.2.19",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.315,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "converte",
+          "esempio",
+          "misurata",
+          "pressione",
+          "specifiche",
+          "temperatura"
+        ],
+        "solo_nella_seconda": [
+          "convertono",
+          "gas",
+          "misurate",
+          "specificate"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r125",
+        "riferimento_1": "voce T.32",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.14",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.65,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "esempio",
+          "pressione",
+          "temperatura"
+        ],
+        "solo_nella_seconda": [
+          "fluido"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r125",
+        "riferimento_1": "voce T.32",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-002, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.481,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "converte",
+          "esempio",
+          "pressione",
+          "temperatura"
+        ],
+        "solo_nella_seconda": [
+          "convertita",
+          "liquido",
+          "misura"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r125",
+        "riferimento_1": "voce T.32",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-005, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.65,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "esempio",
+          "pressione",
+          "temperatura"
+        ],
+        "solo_nella_seconda": [
+          "fluido"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r125",
+        "riferimento_1": "voce T.32",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato IV (MI-002), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.481,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "converte",
+          "esempio",
+          "pressione",
+          "temperatura"
+        ],
+        "solo_nella_seconda": [
+          "convertita",
+          "liquido",
+          "misura"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r125",
+        "riferimento_1": "voce T.32",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.066,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "converte",
+          "misurata",
+          "quantita",
+          "specifiche"
+        ],
+        "solo_nella_seconda": [
+          "101325",
+          "131",
+          "all",
+          "apparecchiatura",
+          "apparecchiature",
+          "applicabile",
+          "applicabili",
+          "applicano",
+          "associati",
+          "attivita",
+          "caratteristiche",
+          "chiamato",
+          "cid",
+          "classificazione",
+          "conforme",
+          "conformita",
+          "confronto",
+          "confuse",
+          "conto",
+          "conversione",
+          "convertito",
+          "costruita",
+          "costruite",
+          "dell",
+          "densita"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r125",
+        "riferimento_1": "voce T.32",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "Terms and definitions, voce \"base conditions\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.315,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "converte",
+          "esempi",
+          "misurato",
+          "pressione",
+          "temperatura",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "convertono",
+          "misurate",
+          "quantita",
+          "specificate"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.2.19",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.14",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.315,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "esempi",
+          "gas",
+          "misurato",
+          "pressione",
+          "temperatura",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "fluido",
+          "misurata",
+          "quantita",
+          "specifiche"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.2.19",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-002, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.203,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "converte",
+          "esempi",
+          "gas",
+          "misurato",
+          "pressione",
+          "temperatura",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "convertita",
+          "liquido",
+          "misura",
+          "misurata",
+          "quantita",
+          "specifiche"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.2.19",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-005, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.315,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "esempi",
+          "gas",
+          "misurato",
+          "pressione",
+          "temperatura",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "fluido",
+          "misurata",
+          "quantita",
+          "specifiche"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.2.19",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato IV (MI-002), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.203,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "converte",
+          "esempi",
+          "gas",
+          "misurato",
+          "pressione",
+          "temperatura",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "convertita",
+          "liquido",
+          "misura",
+          "misurata",
+          "quantita",
+          "specifiche"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.2.19",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.077,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "converte",
+          "esempi",
+          "gas"
+        ],
+        "solo_nella_seconda": [
+          "101325",
+          "131",
+          "all",
+          "apparecchiatura",
+          "apparecchiature",
+          "applicabile",
+          "applicabili",
+          "applicano",
+          "associati",
+          "attivita",
+          "caratteristiche",
+          "chiamato",
+          "cid",
+          "classificazione",
+          "conforme",
+          "conformita",
+          "confronto",
+          "confuse",
+          "conto",
+          "conversione",
+          "convertito",
+          "costruita",
+          "costruite",
+          "dell",
+          "densita"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.2.19",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "Terms and definitions, voce \"base conditions\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.386,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "convertono",
+          "gas",
+          "misurate",
+          "specificate"
+        ],
+        "solo_nella_seconda": [
+          "converte",
+          "fluido",
+          "misurata",
+          "specifiche"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.14",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-002, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.347,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "convertono",
+          "gas",
+          "misurate",
+          "specificate"
+        ],
+        "solo_nella_seconda": [
+          "convertita",
+          "liquido",
+          "misura",
+          "misurata",
+          "specifiche"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.14",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-005, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.386,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "convertono",
+          "gas",
+          "misurate",
+          "specificate"
+        ],
+        "solo_nella_seconda": [
+          "converte",
+          "fluido",
+          "misurata",
+          "specifiche"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.14",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato IV (MI-002), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.347,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "convertono",
+          "gas",
+          "misurate",
+          "specificate"
+        ],
+        "solo_nella_seconda": [
+          "convertita",
+          "liquido",
+          "misura",
+          "misurata",
+          "specifiche"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.14",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.036,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "convertono",
+          "gas",
+          "misurate",
+          "quantita"
+        ],
+        "solo_nella_seconda": [
+          "101325",
+          "131",
+          "all",
+          "apparecchiatura",
+          "apparecchiature",
+          "applicabile",
+          "applicabili",
+          "applicano",
+          "associati",
+          "attivita",
+          "caratteristiche",
+          "chiamato",
+          "cid",
+          "classificazione",
+          "conforme",
+          "conformita",
+          "confronto",
+          "confuse",
+          "conto",
+          "conversione",
+          "convertito",
+          "costruita",
+          "costruite",
+          "dell",
+          "densita"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.14",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "Terms and definitions, voce \"base conditions\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.583,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "converte",
+          "fluido"
+        ],
+        "solo_nella_seconda": [
+          "convertita",
+          "liquido",
+          "misura"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-002, Definizioni",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-005, Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "condizioni-di-base",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-002, Definizioni",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato IV (MI-002), Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.583,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "converte",
+          "fluido"
+        ],
+        "solo_nella_seconda": [
+          "convertita",
+          "liquido",
+          "misura"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-002, Definizioni",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.026,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "converte",
+          "fluido",
+          "misurata",
+          "quantita",
+          "specifiche"
+        ],
+        "solo_nella_seconda": [
+          "101325",
+          "131",
+          "all",
+          "apparecchiatura",
+          "apparecchiature",
+          "applicabile",
+          "applicabili",
+          "applicano",
+          "associati",
+          "attivita",
+          "caratteristiche",
+          "chiamato",
+          "cid",
+          "classificazione",
+          "conforme",
+          "conformita",
+          "confronto",
+          "confuse",
+          "conto",
+          "conversione",
+          "convertito",
+          "costruita",
+          "costruite",
+          "dell",
+          "densita"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-002, Definizioni",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "Terms and definitions, voce \"base conditions\"",
+        "categoria_1": "ue",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.583,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "convertita",
+          "liquido",
+          "misura"
+        ],
+        "solo_nella_seconda": [
+          "converte",
+          "fluido"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-005, Definizioni",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato IV (MI-002), Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "condizioni-di-base",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-005, Definizioni",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.046,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "convertita",
+          "misurata",
+          "quantita",
+          "specifiche"
+        ],
+        "solo_nella_seconda": [
+          "101325",
+          "131",
+          "all",
+          "apparecchiatura",
+          "apparecchiature",
+          "applicabile",
+          "applicabili",
+          "applicano",
+          "associati",
+          "attivita",
+          "caratteristiche",
+          "chiamato",
+          "cid",
+          "classificazione",
+          "conforme",
+          "conformita",
+          "confronto",
+          "confuse",
+          "conto",
+          "conversione",
+          "convertito",
+          "costruita",
+          "costruite",
+          "dell",
+          "densita"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-005, Definizioni",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "Terms and definitions, voce \"base conditions\"",
+        "categoria_1": "ue",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.583,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "converte",
+          "fluido"
+        ],
+        "solo_nella_seconda": [
+          "convertita",
+          "liquido",
+          "misura"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "ue-2014-32",
+        "riferimento_1": "Allegato IV (MI-002), Definizioni",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.026,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "converte",
+          "fluido",
+          "misurata",
+          "quantita",
+          "specifiche"
+        ],
+        "solo_nella_seconda": [
+          "101325",
+          "131",
+          "all",
+          "apparecchiatura",
+          "apparecchiature",
+          "applicabile",
+          "applicabili",
+          "applicano",
+          "associati",
+          "attivita",
+          "caratteristiche",
+          "chiamato",
+          "cid",
+          "classificazione",
+          "conforme",
+          "conformita",
+          "confronto",
+          "confuse",
+          "conto",
+          "conversione",
+          "convertito",
+          "costruita",
+          "costruite",
+          "dell",
+          "densita"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "ue-2014-32",
+        "riferimento_1": "Allegato IV (MI-002), Definizioni",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "Terms and definitions, voce \"base conditions\"",
+        "categoria_1": "ue",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.046,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "convertita",
+          "misurata",
+          "quantita",
+          "specifiche"
+        ],
+        "solo_nella_seconda": [
+          "101325",
+          "131",
+          "all",
+          "apparecchiatura",
+          "apparecchiature",
+          "applicabile",
+          "applicabili",
+          "applicano",
+          "associati",
+          "attivita",
+          "caratteristiche",
+          "chiamato",
+          "cid",
+          "classificazione",
+          "conforme",
+          "conformita",
+          "confronto",
+          "confuse",
+          "conto",
+          "conversione",
+          "convertito",
+          "costruita",
+          "costruite",
+          "dell",
+          "densita"
+        ],
+        "termine": "condizioni-di-base",
+        "fonte_1": "ue-2014-32",
+        "riferimento_1": "Allegato VII (MI-005), Definizioni",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "Terms and definitions, voce \"base conditions\"",
+        "categoria_1": "ue",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
+  }
 }

@@ -1,0 +1,516 @@
+### LUNGHEZZA 107322 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML R 107-2
+R ECOMMENDATION Edition 2007 (E)
+Discontinuous totalizing automatic weighing
+instruments (totalizing hopper weighers)
+Part 2: Test report format
+Instruments de pesage totalisateurs discontinus à fonctionnement automatique
+(peseuses totalisatrices à trémie)
+Partie 2: Format du rapport d'essai
+)E(
+7002
+ORGANISATION INTERNATIONALE
+noitidE
+DE MÉTROLOGIE LÉGALE
+2-701R
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+_______________________________________________________________________________________________
+Contents
+Foreword ............................................................................................................................................................4
+Introduction........................................................................................................................................................5
+Type evaluation report .......................................................................................................................................6
+Explanatory notes...............................................................................................................................................6
+General information concerning the type...........................................................................................................8
+Identification of the instrument........................................................................................................................10
+Test equipment.................................................................................................................................................12
+Configuration for test .......................................................................................................................................13
+Summary of type evaluation ............................................................................................................................14
+1 Zero-setting device ..................................................................................................................................16
+2 Warm-up time..........................................................................................................................................18
+3 Stability of equilibrium for static weighing.............................................................................................19
+4 Influence factors ......................................................................................................................................20
+4.1 Static temperatures ..................................................................................................................................20
+4.2 Temperature effect on no-load indication................................................................................................30
+4.3 Damp heat, steady state (non-condensing) ..............................................................................................31
+4.4 Mains power voltage variations test ........................................................................................................37
+5 Disturbances ............................................................................................................................................39
+5.1 AC mains voltage dips and short interruptions........................................................................................39
+5.2 Bursts (transients) on mains power lines and on signal and communication lines..................................41
+5.3 Electrical surges on mains power lines and on I/O signal and communication lines..............................46
+5.4 Electrostatic discharge.............................................................................................................................51
+5.5 Immunity to electromagnetic fields..........................................................................................................57
+5.6 Electrical transient conduction for instruments powered by road vehicle batteries ................................64
+6 Span stability ...........................................................................................................................................68
+7 Material tests ...........................................................................................................................................74
+7.1 Material testing (separate verification method).......................................................................................74
+7.2 Material testing (integral verification method)........................................................................................76
+8 Examination of the construction of the instrument..................................................................................82
+9 Checklist..................................................................................................................................................83
+R 107-2 page 3
+[[PAGINA 4]]
+_______________________________________________________________________________________________
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national
+metrological services, or related organizations, of its Member States. The main categories of OIML
+publications are:
+(cid:131) International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics, required of certain measuring instruments and which specify methods
+and equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+(cid:131) International Documents (OIML D), which are informative in nature and which are intended to
+harmonize and improve work in the field of legal metrology;
+(cid:131) International Guides (OIML G), which are also informative in nature and which are intended to
+give guidelines for the application of certain requirements to legal metrology; and
+(cid:131) International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Technical Committees or
+Subcommittees which comprise representatives from the Member States. Certain international and regional
+institutions also participate on a consultation basis. Cooperative agreements have been established between
+the OIML and certain institutions, such as ISO and the IEC, with the objective of avoiding contradictory
+requirements. Consequently, manufacturers and users of measuring instruments, test laboratories, etc. may
+simultaneously apply OIML publications and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E) and
+translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are
+intended to provide information and advice, and are written solely from the viewpoint of their author, without
+the involvement of a Technical Committee or Subcommittee, nor that of the CIML. Thus, they do not
+necessarily represent the views of the OIML.
+This publication – reference OIML R 107-2, Edition 2007 – was developed by Technical Subcommittee
+TC 9/SC 2. It was approved for final publication by the International Committee of Legal Metrology in 2007
+and supersedes the previous edition dated 1997.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: +33 (0)1 48 78 12 82
+Fax: +33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+R 107-2 page 4
+[[PAGINA 5]]
+_______________________________________________________________________________________________
+Introduction
+This “Test report format” aims at presenting, in a standardized format, the results of the various tests and
+examinations to which a type of a totalizing automatic weighing instrument shall be submitted with a view
+to its approval.
+The test report format consists of two parts, a “checklist” and the “test report” itself.
+The checklist is a summary of the examinations carried out on the instrument. It includes the conclusions of
+the results of the test performed, experimental or visual checks based on the requirements of Part 1. The
+words or condensed sentences aim at reminding the examiner of the requirements in OIML R 107-1 without
+reproducing them.
+The test report is a record of the results of the tests carried out on the instrument. The “test report” forms
+have been produced based on the tests detailed in OIML R 107-1:2007.
+All metrology services or laboratories evaluating types of totalizing automatic weighing instruments
+according to R 107 or to national or regional regulations based on this OIML Recommendation are strongly
+advised to use this test report format, directly or after translation into a language other than English or
+French. Its direct use in English or in French, or in both languages, is even more strongly recommended
+whenever test results may be transmitted by the country performing these tests to the approving authorities
+of another country, under bi- or multilateral cooperation agreements. In the framework of the OIML
+Certificate System for Measuring Instruments, use of this test report format is mandatory.
+The “information concerning the test equipment used for type evaluation” shall cover all test equipment
+which has been used in determining the test results given in a report. The information may be a short list
+containing only essential data (name, type, reference number for purpose of traceability). For example:
+(cid:131) Verification standards (accuracy, or accuracy class, and no.);
+(cid:131) Simulator for testing of modules (name, type, traceability and no.);
+(cid:131) Climatic test and static temperature chamber (name, type and no.);
+(cid:131) Electrical tests, bursts (name of the instrument, type and no.);
+(cid:131) Description of the procedure of field calibration for the test of immunity to radiated electromagnetic
+fields.
+Note concerning the numbering of the following pages:
+In addition to a sequential numbering: “R 107-2 page …” at the bottom of the pages of this publication, a
+special place is left at the top of each page (starting with the following page) for numbering the pages of
+reports established following this model; in particular, some tests (e.g. metrological performance tests) shall
+be repeated several times, each test being reported individually on a separate page following the relevant
+format; in the same way, a multiple range instrument shall be tested separately for each range and a separate
+form (including the general information form) shall be filled out for each range. For a given report, it is
+advisable to complete the sequential numbering of each page by the indication of the total number of pages
+of the report.
+R 107-2 page 5
+[[PAGINA 6]]
+Report page ..... / ..... OIML R 107-2:2007 (E)
+________________________________________________________________________________________________
+DISCONTINUOUS TOTALIZING AUTOMATIC WEIGHING INSTRUMENTS
+(TOTALIZING HOPPER WEIGHERS)
+Type evaluation report
+Explanatory notes
+The name(s) or symbol(s) of the unit(s) used to express test results shall be specified in each form.
+For each test, the “summary of type evaluation” and the “checklist” shall be completed according to this
+example:
+Passed Failed
+When the instrument has passed the test: X
+W
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 80121)
+as a summary of the results of examinations to be performed and not as a procedure. The items on
+this checklist are provided to recall the requirements specified in R 107-1:2007 and shall not be considered as a substitution for these
+requirements.
+For non-mandatory devices, the checklist provides space to indicate whether or not the device exists and, if appropriate, its type. A
+cross in the box for “present” indicates that the device exists and that it complies with the definition given in the terminology; when
+indicating that a device is “not present”, also check the boxes to indicate that the tests are not applicable (see page 6).
+If appropriate, the results stated in this checklist may be supplemented by remarks given on additional pages.
+Application no.: Type designation:
+Requirement Test
+Totalizing hopper weigher checklist Passed Failed Remarks
+(R 107-1) procedure
+Metrological requirements
+2.2.1 A.5.1 Maximum permissible errors
+Maximum permissible errors for automatic weighing
+for each class for loads not less than Σ min :
+(cid:131) do not exceed values in Table 1 rounded to the
+nearest d t
+2.2.2 A.7 Maximum permissible errors for influence factor tests:
+(cid:131) do not exceed values in Table 2,
+(cid:131) accuracy of rounding errors at least 0.2 d t
+2.3 Observe Form of the scale interval: 1 × 10k, 2 × 10k or 5 × 10k Note
+2.4 Observe Totalization scale interval: 0.01 % ≤ d t ≤ 0.1 % of Max Note
+2.5 Observe Minimum totalized load:
+Σ min ≥ Min
+Σ min ≥ 1000 d t for class 0.2, or
+400 d t for class 0.5, or
+200 d t for class 1, or
+100 d t for class 2
+2.6 A.6.2 Agreement between multiple indicating devices
+For a given load, the difference between the weighing results from any two devices having same scale
+interval is:
+(cid:131) not greater than the absolute value of the maximum
+Observe permissible errors for automatic weighing for analog
+devices.
+(cid:131) zero for digital displaying and printing devices.
+2.7 A.7.3 Influence factors
+2.7.1.1 A.7.3.1 Static temperatures
+2.7.1.2 Temperature effect on no-load indication
+2.7.2 Mains power:
+A.7.3.4 AC mains voltage variations
+A.7.3.5 DC mains voltage variations
+A.7.3.6 Battery voltage variations (DC)
+A.7.3.7 12 V or 24 V road vehicle battery voltage variations
+R 107-2 page 83
+[[PAGINA 84]]
+Report page ..... / ..... OIML R 107-2:2007 (E)
+________________________________________________________________________________________________
+Requirement Test
+Totalizing hopper weigher checklist Passed Failed Remarks
+(R 107-1) procedure
+2.8 Observe Units of measurement:
+gram (g), kilogram (kg), tonne (t)
+3 Technical requirements
+3.1 Observe Suitability for use: design to suit intended materials
+and usage, and robust construction to maintain its
+metrological characteristics
+3.2 Observe Security of operation
+3.2.1 No characteristics likely to facilitate fraudulent use
+3.2.2 Effect of accidental breakdown or maladjustment is
+evident
+3.2.3 Operation unaffected by incomplete discharge
+3.2.4 Effects of variation in the quantity of the load ≥ Lim is
+evident
+3.2.5 Inhibition of usage at loads: > Max;
+< Min;
+3.2.6 Observe Use as a non-automatic weighing instrument:
+Complies with the requirements of OIML R 76-1:2006
+Non-automatic weighing instruments
+3.2.7 A.6.3 Operational adjustments
+Adjustment prevented in automatic mode, except
+during tests in accordance with 3.2.5 and 6.3 of
+R 107-1
+3.2.8 Observe Controls
+Controls come to rest in intended positions and
+unambiguously marked keys
+3.2.9 Observe Dust extraction
+Shall not affect measurement
+3.2.10 A.6.1 Stable equilibrium
+Under continuous or temporary disturbance of stable equilibrium:
+(cid:131) printed or stored weighing values show no more
+than two adjacent; with one of them being the final
+weight value;
+(cid:131) for zero operations, correct operation according to
+3.8.1 of R 107-1 is achievable
+3.2.11 Observe Interlocks
+Prevent or indicate operation outside specified working conditions for:
+(cid:131) minimum operating voltage (2.7.2)
+(cid:131) maximum safe load (3.2.4)
+(cid:131) zero-setting (3.8.3)
+(cid:131) automatic operation (3.2.5)
+3.3 A.6.4 Securing of components and pre-set controls
+3.3.1 Observe Instrument, modules, devices and controls:
+Fitted with a securing means, or
+Enclosed;
+R 107-2 page 84
+[[PAGINA 85]]
+Report page ..... / ..... OIML R 107-2:2007 (E)
+________________________________________________________________________________________________
+Requirement Test
+Totalizing hopper weigher checklist Passed Failed Remarks
+(R 107-1) procedure
+If enclosed, the enclosure is sealed
+Seals are easily accessible
+Legally relevant parameters protected by hardware or
+software means
+Securing provided on all parts of the measuring system
+which cannot be materially protected in any other way
+against operations liable to affect the measurement
+accuracy
+National regulations may specify the securing that is
+needed
+3.3.2 Observe Means of security:
+Hardware and/or software means of security to restrict
+access to authorised persons only
+Rec
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 81886)
+ter than the absolute value of the maximum
+Observe permissible errors for automatic weighing for analog
+devices.
+(cid:131) zero for digital displaying and printing devices.
+2.7 A.7.3 Influence factors
+2.7.1.1 A.7.3.1 Static temperatures
+2.7.1.2 Temperature effect on no-load indication
+2.7.2 Mains power:
+A.7.3.4 AC mains voltage variations
+A.7.3.5 DC mains voltage variations
+A.7.3.6 Battery voltage variations (DC)
+A.7.3.7 12 V or 24 V road vehicle battery voltage variations
+R 107-2 page 83
+[[PAGINA 84]]
+Report page ..... / ..... OIML R 107-2:2007 (E)
+________________________________________________________________________________________________
+Requirement Test
+Totalizing hopper weigher checklist Passed Failed Remarks
+(R 107-1) procedure
+2.8 Observe Units of measurement:
+gram (g), kilogram (kg), tonne (t)
+3 Technical requirements
+3.1 Observe Suitability for use: design to suit intended materials
+and usage, and robust construction to maintain its
+metrological characteristics
+3.2 Observe Security of operation
+3.2.1 No characteristics likely to facilitate fraudulent use
+3.2.2 Effect of accidental breakdown or maladjustment is
+evident
+3.2.3 Operation unaffected by incomplete discharge
+3.2.4 Effects of variation in the quantity of the load ≥ Lim is
+evident
+3.2.5 Inhibition of usage at loads: > Max;
+< Min;
+3.2.6 Observe Use as a non-automatic weighing instrument:
+Complies with the requirements of OIML R 76-1:2006
+Non-automatic weighing instruments
+3.2.7 A.6.3 Operational adjustments
+Adjustment prevented in automatic mode, except
+during tests in accordance with 3.2.5 and 6.3 of
+R 107-1
+3.2.8 Observe Controls
+Controls come to rest in intended positions and
+unambiguously marked keys
+3.2.9 Observe Dust extraction
+Shall not affect measurement
+3.2.10 A.6.1 Stable equilibrium
+Under continuous or temporary disturbance of stable equilibrium:
+(cid:131) printed or stored weighing values show no more
+than two adjacent; with one of them being the final
+weight value;
+(cid:131) for zero operations, correct operation according to
+3.8.1 of R 107-1 is achievable
+3.2.11 Observe Interlocks
+Prevent or indicate operation outside specified working conditions for:
+(cid:131) minimum operating voltage (2.7.2)
+(cid:131) maximum safe load (3.2.4)
+(cid:131) zero-setting (3.8.3)
+(cid:131) automatic operation (3.2.5)
+3.3 A.6.4 Securing of components and pre-set controls
+3.3.1 Observe Instrument, modules, devices and controls:
+Fitted with a securing means, or
+Enclosed;
+R 107-2 page 84
+[[PAGINA 85]]
+Report page ..... / ..... OIML R 107-2:2007 (E)
+________________________________________________________________________________________________
+Requirement Test
+Totalizing hopper weigher checklist Passed Failed Remarks
+(R 107-1) procedure
+If enclosed, the enclosure is sealed
+Seals are easily accessible
+Legally relevant parameters protected by hardware or
+software means
+Securing provided on all parts of the measuring system
+which cannot be materially protected in any other way
+against operations liable to affect the measurement
+accuracy
+National regulations may specify the securing that is
+needed
+3.3.2 Observe Means of security:
+Hardware and/or software means of security to restrict
+access to authorised persons only
+Records of interventions including the date and a
+means of identifying the authorised person making the
+intervention (see a) above):
+(cid:131) can be memorised, accessed and displayed;
+(cid:131) traceability of the interventions is assured for at least
+the period of time in between periodical
+verifications depending on national regulations
+Records may not be overwritten, and if the storage
+capacities for records is exhausted, no further
+intervention shall be possible without breaking a
+physical seal
+Software functions secured against intentional,
+unintentional and accidental changes in accordance
+with 3.6 of R 107-1
+Transmission of legally relevant data via interfaces
+secured against intentional, unintentional and
+accidental changes according to 4.2.6.2 of R 107-1
+Securing possibilities available in an instrument shall
+be such that separate securing of the settings may be
+possible
+Stored measurement data is secured against intentional,
+unintentional and accidental changes in accordance
+with 3.5 of R 107-1
+3.4 A.6.5 Indication and recording of weighing results
+Observe Devices included with the instruments
+Principal totalization indicating device Present [ ] Not present [ ]
+Supplementary totalization indicating device Present [ ] Not present [ ]
+Partial totalization indicating device Present [ ] Not present [ ]
+Data storage device Present [ ] Not present [ ]
+Printer Present [ ] Not present [ ]
+3.4.1 Observe Quality of indication
+Reliable, easy and unambiguous under normal
+conditions
+Overall inaccuracy of an analogue device < 0.2 d t
+R 107-2 page 85
+[[PAGINA 86]]
+Report page ..... / ..... OIML R 107-2:2007 (E)
+________________________________________________________________________________________________
+Requirement Test
+Totalizing hopper w
+
+### PRIMA OCCORRENZA DI 'n. 93' (pos 102180)
+5.1.1
+(cid:131) Integral verification method as in A.5.1.2
+5.1.2.4 Simulation tests
+Influence quantities shall be applied during simulation tests
+in a manner that will reveal an alteration in accordance with:
+(cid:131) R 107-1, 2.7 for all instruments; and
+(cid:131) R 107-1, 4, for electronic instruments
+5.1.4 Modules
+Examination and separate test of modules of an instrument or system according to:
+Modules to be examined separately defined and
+submitted by the manufacturer
+R 107-2 page 92
+[[PAGINA 93]]
+Report page ..... / ..... OIML R 107-2:2007 (E)
+________________________________________________________________________________________________
+Requirement Test
+Totalizing hopper weigher checklist Passed Failed Remarks
+(R 107-1) procedure
+The error limits applicable to a module which is
+examined separately apportioned in accordance with
+requirements in 5.1.4.1 of R 107-1
+5.2 Initial verification
+Instruments shall comply with R 107-1, 2 (except 2.7)
+and 3 for any product(s) for which they are intended Confirm
+and when operated under normal weighing conditions
+5.2.1 General requirements
+Tests shall be carried out, in-situ, with the instrument
+fully assembled and fixed in the position in which it is
+intended to be used. Instrument installed such that the Confirm
+weighing operation will be the same whether for the
+purposes of testing or for normal weighing operation
+5.2.2 Operational tests
+Instruments subjected to in-site material tests in accordance with:
+Separate verification method as in A.5.1.1
+Integral verification method as in A.5.1.2
+Instruments used in static weighing in accordance with
+the integral verification method in A.5.1.2 shall comply
+with the requirements of 3.2.6
+5.2.3 Conformity
+Conformity to the approved type and/or this
+Recommendation shall cover:
+compliance with the appropriate maximum permissible
+Confirm
+errors in 2.2.1
+correct functioning of all devices, e.g. interlocks,
+Confirm
+indicating and recording devices
+construction material and design, as far as they are of
+Confirm
+metrological relevance
+if appropriate a list of the tests performed Confirm
+6 Test methods
+6.1 General test procedure
+In-situ material tests shall be carried out as follows:
+In accordance with the descriptive markings Confirm
+Under the rated operating conditions for the instrument Confirm
+Not less than three material tests shall be conducted,
+one at maximum capacity, Max, one at minimum
+Confirm
+capacity, Min, and one close to the minimum totalized
+load, Σ min , marked on the instrument
+With test load(s) that is representative of the range and
+type of products for which the instrument is likely to be Confirm
+used or product(s) for which the instrument is intended
+Each test shall be conducted at the maximum rate of
+Confirm
+weighing cycles per hour
+Minimum of five weighing cycles per material test
+Note
+shall be conducted
+R 107-2 page 93
+[[PAGINA 94]]
+Report page ..... / ..... OIML R 107-2:2007 (E)
+________________________________________________________________________________________________
+Requirement Test
+Totalizing hopper weigher checklist Passed Failed Remarks
+(R 107-1) procedure
+Equipment near the instrument, including conveyors,
+dust collection systems, etc. that are in use when the
+Note
+instrument is in normal operation, shall be in use
+during the tests
+If the instrument can divert weighed material through
+alternative discharge facilities the test program shall be
+Note
+performed for each alternative unless weigh hopper is
+not affected, for example, by different air flow
+6.2 Control instruments and test standards
+6.2.1 A.5.1.1 Separate control instrument
+Error and uncertainty of a separate control instrument
+verified at any time other than immediately prior to the
+weighing tests shall be less than one-fifth of the
+maximum permissible error for automatic weighing in
+2.2.1
+6.2.2 A.5.1.2 Integral control instrument
+Combined error and uncertainty of the integral control
+instrument shall be less than one-third of the maximum Note mpe
+permissible error in 2.2.1
+Integral control instrument provided with an
+appropriate scale interval, and complies with the Confirm
+requirements of 3.2.6 and A.5.1.2
+When load receptor cannot be loaded with sufficient
+standard weights, instrument shall be subjected to
+material tests by the separate verification method. In Note method
+which case an appropriate control instrument shall be
+available
+6.2.4 Standard weights
+Reference standard weights or masses used for type
+examination or verification comply with the
+metrological requirements of OIML R 111:2004
+Error of the additional weights used to determine the
+Confirm
+rounding error of the control instrument shall not
+exceed one-fifth of the maximum permissible errors of
+the instrument to be verified for the load, as specified
+in R 107-1, 2.2.2 for initial verification
+6.3 A.5.1.2.3 Interruption of the automatic operation
+Integral control instrument uses a test-stop program as
+part of the automatic weighing program to
+automatically interrupt 

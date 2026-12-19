@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r087",
+      "riferimento": "voce 2.1.15",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "fter use of the product (e.g. curdling of yoghurt or honey). 2.1.13 random sampling sampling procedure where prepackages to be included in a sample are chosen randomly from the inspection lot (i.e. each prepackage in the inspection lot has an equal probability of being selected to be included in the sample) Note: This is also referred to as “sampling without replacement”. 2.1.14 sample set of prepackages taken at random from an inspection lot to be inspected to determine conformance with specified criteria for purposes of making decisions concerning acceptance or rejection of the entire inspection lot Note: Lower case letters are used as symbols related to the sample in this Recommendation.",
+        "definizione": "2.1.15 sample correction factor (SCF) The factor calculated using a) the Student’s t inverse cumulative distribution function (t p, n-1 ) with p as the probability equivalent to 0.005 and (n–1) as the degrees of freedom, and b) a finite population correction factor (N–n)/(N–1) with n as the sample size and N as the inspection lot size −t 0.005 , n−1 SCF = n(N −1) (N −n) Note 1: SCF always has a positive sign because t p, n-1 has a negative sign for p = 0.005. Note 2: See Annex F, F.3 for the statistical background to SCF.",
+        "dopo": "2.1.16 sample size number of prepackages taken from an inspection lot and included in a sample Note: The symbol “n” is used to designate the sample size. 2.1.17 tolerable deficiency permitted deficiency in the quantity of product in a prepackage Note 1: The symbol “T” is used to designate tolerable deficiency. Note 2: Tolerable deficiency is sometimes referred to as the tolerable negative error, limits of error or tolerances. Note 3: By convention T is a positive number but, in use it represents a negative value of quantity, or negative error. 2.2 Acronyms and symbols AGM Actual Gross Mass which is equivalent to the actual mass of the prepackage (Annex A). ATM Average Tare Mass",
+        "posizione_caratteri": [
+          19314,
+          19842
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1.15 sample correction factor (SCF) The factor calculated using a) the Student’s t inverse cumulative distribution function (t p, n-1 ) with p as the probability equivalent to 0.005 and (n–1) as the degrees of freedom, and b) a finite population correction factor (N–n)/(N–1) with n as the sample size and N as the inspection lot size −t 0.005 , n−1 SCF = n(N −1) (N −n)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "fattore di correzione del campione (SCF) Il fattore calcolato utilizzando a) la funzione di distribuzione cumulativa inversa dello studente (t p, n-1 ) con p come probabilità equivalente a 0.005 e (n–1) come gradi di libertà, e b) un fattore di correzione della popolazione finito (N–n)/(N–1) con n come dimensione del campione e N come dimensione del lotto di ispezione −t 0.005 , n−1 SCF = n(N −1) (N −1)",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r087-e16.pdf",
+        "sha256_documento": "226860bcd4540fb405c0f63e74e7da32cb7491e01a0b6f4eda4df15d20705a2f"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È un fattore calcolato con la distribuzione t di Student e con una correzione per popolazione finita, che tiene conto della dimensione del campione e del lotto controllato.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r087 (voce 2.1.15)"
     }
   ],
   "esempi": {
@@ -45,5 +88,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "fattore di correzione del campione (SCF)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

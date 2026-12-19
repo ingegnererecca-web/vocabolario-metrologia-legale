@@ -1,0 +1,199 @@
+### LUNGHEZZA 23004 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+WELMEC Guide 10.10
+Testing Guide on Evaluation of
+Version 2026
+Phone: +49 531 592 1980 E-mail: secretary@welmec.org www.welmec.org
+Purely Digital
+WELMEC e.V., Bundesallee 100, 38116 Braunschweig, Germany.
+European Cooperation in
+Legal Metrology (WELMEC)
+e. V. Bundesallee 100 38116
+Braunschweig Germany
+Parts
+[[PAGINA 2]]
+WELMEC Guide 10.10: 2026 Guide on Evaluation of Purely Digital Parts
+WELMEC is a cooperation between the legal metrology authorities of
+the Member States of the European Union and EFTA.
+This document is one of a number of Guides published by WELMEC to
+provide guidance to manufacturers of measuring instruments and to
+Notified Bodies responsible for conformity assessment of their products.
+The Guides are purely advisory and do not themselves impose any
+restrictions or additional technical requirements beyond those
+contained in relevant EU Directives.
+Alternative approaches may be acceptable, but the guidance provided
+in this document represents the considered view of WELMEC as to the
+best practice to be followed.
+Published by:
+WELMEC Secretariat
+E-mail: secretary@welmec.org
+Website: www.welmec.org
+Page 2 of 13
+[[PAGINA 3]]
+WELMEC Guide 10.10: 2026 Guide on Evaluation of Purely Digital Parts
+Contents
+1 Introduction .......................................................................................................................... 4
+2 Scope .................................................................................................................................. 5
+3 Definitions, abbreviations and symbols ............................................................................... 6
+4 Special cases of purely digital parts .................................................................................... 7
+4.1 Combinations ........................................................................................................ 7
+4.2 Simple recipient printer .......................................................................................... 7
+4.3 SSD ....................................................................................................................... 7
+5 Evaluation procedure of the PDP ........................................................................................ 8
+5.1 Application ............................................................................................................. 8
+5.2 Test requirements ................................................................................................. 8
+5.3 Evaluation .............................................................................................................. 9
+6 Certificates ........................................................................................................................ 11
+6.1 EC or PC ............................................................................................................. 11
+6.2 TEC ..................................................................................................................... 11
+6.3 Revision of certificates ........................................................................................ 12
+Page 3 of 13
+[[PAGINA 4]]
+WELMEC Guide 10.10: 2026 Guide on Evaluation of Purely Digital Parts
+1 Introduction
+Measuring systems for liquids other than water (MI) are often constructed from typical parts, such
+as gas separators, measurement transducers, electronic calculating / indicating devices,
+conversion devices and ancillary devices, produced by different Original Equipment
+Manufacturers (OEMs), in this document referred to as “producers”.
+This document provides guidance on the evaluation of purely digital parts of a measuring system.
+Note: WELMEC guide 8.8 provides guidance on the general and administrative aspects of the
+voluntary system of modular evaluation of a measuring instrument.
+Page 4 of 13
+[[PAGINA 5]]
+WELMEC Guide 10.10: 2026 Guide on Evaluation of Purely Digital Parts
+2 Scope
+This guide covers devices as specified by OIML R117-1, edition 2019 and purely digital parts as
+specified by this guide; both categories are named purely digital parts hereafter.
+This guide only covers separate purely digital parts used in measuring instruments for liquids
+other than water.
+• By separate is meant that the part under evaluation has its own housing and power supply.
+• By purely digital is meant that the electronic part only performs digital functions and provides
+a digitized output or display.
+§ The fact that the purely digital part should only “perform digital functions” means that the
+part does not have analogue inputs and does not include time dependant data
+acquisition for the measurement and thus that the disconnection of the part during the
+measurement does not impact the measurement results.
+§ The fact that disconnection of the part should not impact the measurement results
+means that the necessary checking facilities should ensure that:
+o any failure, stop, power interrupt or accident will make software resuming routine to
+check that any engaged action before such event had the expected termination it
+was seeking, or that no further action will be allowed to take place till remedy has
+been brought;
+o data chain integrity is secured by making sure that any information used upstream by
+a software module is kept retrievable till proper completion of expected actions
+engaged by the software module.
+The purely digital part can only be evaluated according to this guide under the following
+conditions:
+• The part is defined in OIML R117-1, edition 2019 and there exist requirements for this part
+in this guide, or the relevant requirements of OIML R117-1, edition 2019 can be applied to
+the part;
+• The hardware of the part bears the CE-mark according to at least the EMC directive.
+If during evaluation it is established that not all of the checking facilities are present then an EC
+or PC under this guide cannot be issued.
+Even if modular evaluation is used, the manufacturer shall apply for a conformity assessment
+procedure for the complete measuring instrument.
+It should be noted that it is the responsibility of the manufacturer of the complete instrument to be
+able to demonstrate the conformity to all applicable requirements of the MID even in case the
+modular evaluation is used.
+The part shall bear the CE marking according to European directives other than the MID and the
+EC or PC number, but it cannot bear the supplementary metrology marking and Notified Body
+number relating to the MID.
+Only a complete measuring instrument (or sub-assembly if foreseen in the MID) may bear the
+supplementary metrology marking and Notified Body number relating to the declaration of
+conformity to the MID.
+Page 5 of 13
+[[PAGINA 6]]
+WELMEC Guide 10.10: 2026 Guide on Evaluation of Purely Digital Parts
+3 Definitions, abbreviations and symbols
+The definitions of OIML R117-1, edition 2019 apply to this guide together with the definitions given
+in WELMEC guide 8.8.
+Abbreviations:
+MI Measuring instrument for liquids other than water (under Annex VII (MI-005) of the MID)
+Part A part of a MI which performs a specific function and can be evaluated separately. This
+also includes devices, modules, software and peripherals, for example but not limited
+to: printers, data storage devices and personal computers
+PDP Purely Digital Part
+SSD Self-service device(s), a SSD can be a particular PDP
+MID Measuring Instruments Directive (2014/32/EU)
+NB Notified Body
+TEC Type- or Design examination certificate
+EC Evaluation Certificate as defined in WELMEC guide 8.8
+PC Parts Certificate as defined in WELMEC guide 8.8
+R117-1 OIML R117-1, edition 2019
+Page 6 of 13
+[[PAGINA 7]]
+WELMEC Guide 10.10: 2026 Guide on Evaluation of Purely Digital Parts
+4 Special cases of purely digital parts
+4.1 Combinations
+The device of a measuring system for liquids other than water could, on request of the producer
+and/or the manufacturer, be separated in an “analogue and time dependant” part and a digital
+part provided that both the “analogue and time dependant” part and the digital part perform a
+specific function and do not share the power-supply or housing and can be evaluated separately.
+• For example the conversion device could be separated into “analogue and time dependant”
+part, namely the associated measuring instruments which give a digital output (for example:
+average temperature), and a digital part, namely the PC with software that convert the
+actual measurement value into a converted value.
+Together, the associated measuring instruments with the PC make up the conversion device
+as defined under T.c.4 of OIML R117, Edition 2019.
+• For example the calculator could be separated into an “analogue and time dependant”
+“metering” calculator with a digital output and a purely digital “operational” calculator that
+process the digital outputs of the “metering” calculator, stores the results in memory until
+they are used.
+Together, the “metering” calculator part and the “operational” calculator part make up the
+Calculator as defined under T.c.1 of OIML R117, Edition 2019.
+Other combinations are possible provided the conditions above are met.
+4.2 Simple recipient printer
+By exception, any simple recipient printing device that:
+• bears the CE marking of conformity to the applicable directives, i.e. EMC and LV directive,
+and
+• is not capable of transmitting any data or instructions towards the MI, SSD or PDP other
+than to release a printout or to check for correct data transmission, and
+• cannot modify or further process the measuring result other than needed to produce a printout, and
+• complies with the applicable requirements of article 3.4 and 4.3.5 of OIML R117-1, edition
+2019
+may be connected to a MI, SSD or PDP without a EC or PC provided that a statement to that
+extent is included in the TEC.
+4.3 SSD
+Special deviations of technical requirements from R117-1 are allowed for SSD: see 3.9.
+Page 7 of 13
+[[PAGINA 8]]
+WELMEC Guide 10.10: 2026 Guide on Evaluation of Purely Digital Parts
+5 Evaluation procedure of the PDP
+For evaluation the following procedure should be followed.
+5.1 Application
+There shall be a written application from the producer of the PDP for an EC or PC. The application
+shall contain the following:
+• Producers name and address;
+• A declaration that the PDP cannot be disturbed or fraudulently manipulated through its
+interfaces ;
+• A declaration that the producer is aware of his obligations as specified in WELMEC guide
+8.8, specifically related to the availability of the technical documentation;
+• Complete technical documentation in accordance with article 18 of the MID, for example but
+not limited to:
+o General description of type, and explanations necessary to understand the functioning
+of the PDP;
+o Manufacturing procedures to ensure consistent production;
+o List of descriptions and characteristic data of all components, such as but not limited to:
+§ Interfaces;
+§ Indicating devices;
+§ Printing devices;
+§ Data storage devices.
+o List and description of the checking facilities of the PDP;
+o Software description, communication protocols, means for securing the software;
+o Information concerning special cases, such as but not limited to:
+§ Special operating conditions;
+§ Reaction of the PDP to significant faults;
+§ Functioning of the PDP after switch on.
+o A declaration of conformity stating that the hardware of the PDP complies with the
+relevant parts of the applicable directives, in particular with the EMC directive.
+5.2 Test requirements
+5.2.1 Requirement concerning the technical documentation
+The technical documentation shall be in accordance with article 18 of the MID.
+5.2.2 Technical requirements
+The PDP shall comply with the technical requirements, where applicable, according to R117-1
+unless satisfying the allowed deviations from R117-1 as given below.
+Allowed deviation from OIML R117-1: see 3.9.3.1.1.
+SSD’s for unattended delivery need to be equipped with at least one of the following:
+• a printing de

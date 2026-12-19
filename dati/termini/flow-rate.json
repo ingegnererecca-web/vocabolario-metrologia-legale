@@ -9,7 +9,84 @@
     "Grandezze e unità",
     "Energia e contatori"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r049-1",
+      "riferimento": "voce 3.3.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ter pressure. 3.2.12. first element of an indicating device element which, in an indicating device (3.1.5) comprising several elements, carries the graduated scale with the verification scale interval 3.2.13. verification scale interval lowest value scale division of the first element of an indicating device (3.2.12) 3.2.14. resolution of a displaying device smallest difference between displayed indications that can be meaningfully distinguished [SOURCE: ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 4.15, [1], modified – “Note 1” added] Note: For a digital indicating device, this is the change in the indication when the least significant digit changes by one step. 3.3. Operating conditions",
+        "definizione": "3.3.1. flow rate Q Q = dV/dt where V is actual volume (3.2.1) and t is the time taken for this volume to pass through the meter Note: ISO 4006:1991 [3], 4.1.2 prefers the use of the symbol q V for this quantity, but Q is used in this Recommendation as it is well established in the industry.",
+        "dopo": "3.3.2. permanent flow rate Q 3 highest flow rate (3.3.1) within the rated operating condition(s) (3.4.4) at which the meter is to operate within the maximum permissible error(s) (3.2.5) Note: In this Recommendation, flow rate is expressed in m3/h. See 4.1.3. 3.3.3. overload flow rate Q 4 highest flow rate (3.3.1) at which the meter is to operate for a short period of time, within the maximum permissible error(s) (3.2.5), while maintaining its metrological performance when it is subsequently operating within the rated operating condition(s) (3.4.4) Note: the definition of short period of time can vary between economies and/or applications, but for example 2 hours in a 24 hours period. [[PAGIN",
+        "posizione_caratteri": [
+          22785,
+          23077
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.1. flow rate Q Q = dV/dt where V is actual volume (3.2.1) and t is the time taken for this volume to pass through the meter",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "portata Q Q = dV/dt dove V è il volume effettivo (3.2.1) e t è il tempo impiegato da questo volume per passare attraverso il contatore",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r049-1-e24.pdf",
+        "sha256_documento": "9b088e66996e565409c15c33457267855156cd11061e1ded0164c32c1450a0bd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r137-1-2",
+      "riferimento": "voce 3.3.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "t element (of an indicating device) device to enable precise reading of the measured gas quantity 3.2.21 resolution (of a displaying device) (VIM 4.15) smallest difference between displayed indications that can be meaningfully distinguished Note: For a digital device, this is the change in the indication when the least significant digit changes by one step. For an analogue device, this is half the difference between subsequent scale marks. 3.2.22 (instrumental) drift (VIM 4.21) continuous or incremental change over time in indication, due to changes in the metrological properties of a measuring instrument 3.3 Operating conditions Note: For the definition of operating conditions, see 3.2.16.",
+        "definizione": "3.3.1 flow rate, Q quotient of the actual quantity of gas passing through the gas meter and the time taken for this quantity to pass through the gas meter",
+        "dopo": "3.3.2 maximum flow rate, Q max highest flow rate at which a gas meter is required to operate within the limits of its maximum permissible error, whilst operated within its rated operating conditions 3.3.3 minimum flow rate, Q min lowest flow rate at which a gas meter is required to operate within the limits of its maximum permissible error, whilst operated within its rated operating conditions OIML R 137-1&2:2012 (E) 3.3.4 transitional flow rate, Q t flow rate which occurs between the maximum flow rate Q max and the minimum flow rate Q min that divides the flow rate range into two zones, the “upper zone” and the “lower zone”, each characterized by its own maximum permissible er",
+        "posizione_caratteri": [
+          28019,
+          28174
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.1 flow rate, Q quotient of the actual quantity of gas passing through the gas meter and the time taken for this quantity to pass through the gas meter",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "portata, Q quoziente tra la quantità effettiva di gas che passa attraverso il contatore di gas e il tempo impiegato da questa quantità per passare attraverso il contatore di gas",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r137-1-2-e12.pdf",
+        "sha256_documento": "e33ed254c1abde7aea4dc5647dc20c59794edbc5f4480f1e2ea649d7cc2299f9"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il quoziente tra il volume effettivo che passa attraverso il contatore e il tempo impiegato (Q = dV/dt).",
     "etichetta": "spiegazione della redazione",
@@ -41,6 +118,18 @@
     {
       "quando": "2026-12-17T21:20:31+00:00",
       "cosa": "controllo di qualità: unite in questa scheda le schede doppie dello stesso termine (flow-rate-q); i loro nomi restano come varianti"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r049-1 (voce 3.3.1)"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r137-1-2 (voce 3.3.1)"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -67,6 +156,37 @@
   "alias_altre_lingue": {
     "en": [
       "flow rate, Q"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.402,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "dove",
+          "effettivo",
+          "questo",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "effettiva",
+          "gas",
+          "passa",
+          "quantita",
+          "questa",
+          "quoziente"
+        ],
+        "termine": "flow-rate",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.3.1",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.3.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
     ]
   }
 }

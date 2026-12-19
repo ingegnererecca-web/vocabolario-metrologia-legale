@@ -8,7 +8,46 @@
   "ambiti": [
     "Incertezza di misura"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.27",
+      "pagina": 44,
+      "estratto_fonte": {
+        "prima": "e of these may be evaluated by Type A evaluation of measurement uncertainty from the statistical distribution of the quantity values from series of measurements and can be characterized by standard deviations. The other components, which may be evaluated by Type B evaluation of measurement uncertainty, can also be characterized by standard deviations, evaluated from probability density functions based on experience or other information. NOTE 4 In general, for a given set of information, it is understood that the measurement uncertainty is associated with a stated quantity value attributed to the measurand. A modification of this value results in a modification of the associated uncertainty.",
+        "definizione": "2.27 definitional uncertainty component of measurement uncertainty resulting from the finite amount of detail in the definition of a measurand NOTE 1 Definitional uncertainty is the practical minimum measurement uncertainty achievable in any measurement of a given measurand. NOTE 2 Any change in the descriptive detail leads to another definitional uncertainty. NOTE 3 In the GUM:1995, D.3.4, and in IEC 60359, the concept ‘definitional uncertainty’ is termed “intrinsic uncertainty”.",
+        "dopo": "2.28 Type A evaluation of measurement uncertainty Type A evaluation evaluation of a component of measurement uncertainty by a statistical analysis of measured quantity values obtained under defined measurement conditions NOTE 1 For various types of measurement conditions, see repeatability condition of measurement, inter-mediate precision condition of measurement, and reproducibility condition of measurement. NOTE 2 For information about statistical analysis, see e.g.the GUM:1995. NOTE 3 See also GUM:1995, 2.3.2, ISO 5725, ISO 13528, ISO/TS 21748, ISO 21749. 2.29 Type B evaluation of measurement uncertainty Type B evaluation evaluation of a component of measurement uncertainty determined by",
+        "posizione_caratteri": [
+          67071,
+          67571
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.27 definitional uncertainty component of measurement uncertainty resulting from the finite amount of detail in the definition of a measurand",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "incertezza definizionale componente dell'incertezza di misura che deriva dalla quantità finita di dettagli nella definizione di un misurando",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la parte di incertezza che viene dal fatto che il misurando stesso è definito con dettaglio limitato.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.27)"
     }
   ],
   "esempi": {

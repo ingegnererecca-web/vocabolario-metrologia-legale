@@ -8,7 +8,46 @@
   "ambiti": [
     "Incertezza di misura"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.29",
+      "pagina": 45,
+      "estratto_fonte": {
+        "prima": "TE 3 In the GUM:1995, D.3.4, and in IEC 60359, the concept ‘definitional uncertainty’ is termed “intrinsic uncertainty”. 2.28 Type A evaluation of measurement uncertainty Type A evaluation evaluation of a component of measurement uncertainty by a statistical analysis of measured quantity values obtained under defined measurement conditions NOTE 1 For various types of measurement conditions, see repeatability condition of measurement, inter-mediate precision condition of measurement, and reproducibility condition of measurement. NOTE 2 For information about statistical analysis, see e.g.the GUM:1995. NOTE 3 See also GUM:1995, 2.3.2, ISO 5725, ISO 13528, ISO/TS 21748, ISO 21749.",
+        "definizione": "2.29 Type B evaluation of measurement uncertainty Type B evaluation evaluation of a component of measurement uncertainty determined by means other than a Type A evaluation of measurement uncertainty EXAMPLES Evaluation based on information — associated with authoritative published quantity values, — associated with the quantity value of a certified reference material, — obtained from a calibration certificate, — about drift, — obtained from the accuracy class of a verified measuring instrument, — obtained from limits deduced through personal experience. NOTE See also GUM:1995, 2.3.3.",
+        "dopo": "2.30 standard measurement uncertainty standard uncertainty of measurement standard uncertainty measurement uncertainty expressed as a standard deviation 2.31 combined standard measurement uncertainty combined standard uncertainty standard measurement uncertainty that is obtained using the individual standard measurement uncertainties associated with the input quantities in a measurement model NOTE In case of correlations of input quantities in a measurement model, covariances must also be taken into account when calculating the combined standard measurement uncertainty; see also GUM:1995, 2.3.4. 2.32 relative standard measurement uncertainty standard measurement uncertainty div",
+        "posizione_caratteri": [
+          68136,
+          68727
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.29 Type B evaluation of measurement uncertainty Type B evaluation evaluation of a component of measurement uncertainty determined by means other than a Type A evaluation of measurement uncertainty EXAMPLES Evaluation based on information — associated with authoritative published quantity values, — associated with the quantity value of a certified reference material, — obtained from a calibration certificate, — about drift, — obtained from the accuracy class of a verified measuring instrument, — obtained from limits deduced through personal experience.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Valutazione di tipo B dell'incertezza di misura Valutazione di tipo B valutazione di una componente dell'incertezza di misura determinata con mezzi diversi da una valutazione di tipo A dell'incertezza di misura ESEMPI Valutazione basata su informazioni — associate a valori di grandezze pubblicati da fonti autorevoli, — associate al valore di un materiale di riferimento certificato, — ottenute da un certificato di taratura, — sulla deriva, — ottenute dalla classe di accuratezza di uno strumento di misura verificato, — ottenute da limiti dedotti dall'esperienza personale.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 0.982,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la valutazione dell'incertezza con mezzi diversi dalla statistica: certificati, specifiche, esperienza.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.29)"
     }
   ],
   "alias_altre_lingue": {

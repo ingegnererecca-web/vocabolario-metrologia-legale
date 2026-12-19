@@ -8,7 +8,46 @@
   "ambiti": [
     "Energia e contatori"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r049-1",
+      "riferimento": "voce 3.3.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "or a digital indicating device, this is the change in the indication when the least significant digit changes by one step. 3.3. Operating conditions 3.3.1. flow rate Q Q = dV/dt where V is actual volume (3.2.1) and t is the time taken for this volume to pass through the meter Note: ISO 4006:1991 [3], 4.1.2 prefers the use of the symbol q V for this quantity, but Q is used in this Recommendation as it is well established in the industry. 3.3.2. permanent flow rate Q 3 highest flow rate (3.3.1) within the rated operating condition(s) (3.4.4) at which the meter is to operate within the maximum permissible error(s) (3.2.5) Note: In this Recommendation, flow rate is expressed in m3/h. See 4.1.3.",
+        "definizione": "3.3.3. overload flow rate Q 4 highest flow rate (3.3.1) at which the meter is to operate for a short period of time, within the maximum permissible error(s) (3.2.5), while maintaining its metrological performance when it is subsequently operating within the rated operating condition(s) (3.4.4) Note: the definition of short period of time can vary between economies and/or applications, but for example 2 hours in a 24 hours period.",
+        "dopo": "3.3.4. transitional flow rate Q 2 flow rate (3.3.1) between the permanent flow rate (3.3.2) and the minimum flow rate (3.3.5) that divides the flow rate range into two zones, the upper flow rate zone and the lower flow rate zone, each characterized by its own maximum permissible error(s) (3.2.5) 3.3.5. minimum flow rate Q 1 lowest flow rate (3.3.1) at which the meter is to operate within the maximum permissible error(s) (3.2.5) 3.3.6. combination meter changeover flow rate Q x flow rate (3.3.1) at which the flow in the larger meter stops with decreasing flow rate (Q x1 ) or starts with increasing flow rate (Q x2 ) 3.3.7. minimum admissible temperature mAT minimum water temperature that a met",
+        "posizione_caratteri": [
+          23336,
+          23784
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.3. overload flow rate Q 4 highest flow rate (3.3.1) at which the meter is to operate for a short period of time, within the maximum permissible error(s) (3.2.5), while maintaining its metrological performance when it is subsequently operating within the rated operating condition(s) (3.4.4)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "tasso di flusso di sovraccarico Q 4 più alto tasso di flusso (3.3.1) a cui il misuratore deve operare per un breve periodo di tempo, entro il massimo errore ammissibile (3.2.5), pur mantenendo le sue prestazioni metrologiche quando è successivamente operativo all'interno delle condizioni operative nominale (s) (3.4.4)",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r049-1-e24.pdf",
+        "sha256_documento": "9b088e66996e565409c15c33457267855156cd11061e1ded0164c32c1450a0bd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la portata più alta alla quale il contatore d'acqua deve funzionare per un breve periodo senza deteriorarsi.",
     "etichetta": "spiegazione della redazione",
@@ -32,6 +71,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r049-1 (voce 3.3.3)"
     }
   ],
   "termine_tradotto": {

@@ -1,64 +1,464 @@
 {
- "id": "tassametro",
- "termine": "tassametro",
- "termini_altre_lingue": {
-  "en": "Taximeter"
- },
- "sigle": [],
- "ambiti": [
-  "Strumenti di misura"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "Dispositivo che, insieme a un generatore di segnale collegato alle ruote, forma uno strumento di misura che calcola la durata e la distanza della corsa e il prezzo da pagare.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "scopo": {
-  "testo": "Serve a far pagare le corse in taxi in base a tempo e distanza misurati.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-17",
-   "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+  "id": "tassametro",
+  "termine": "tassametro",
+  "termini_altre_lingue": {
+    "en": "Taximeter"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "nome scritto con l'iniziale minuscola come nei vocabolari («Tassametro» nel titolo della fonte)"
-  }
- ],
- "importanza": {
-  "testo": "Regolato dalla MID (allegato MI-007): il cliente non può controllare da solo la distanza percorsa, si fida dello strumento.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "esempi": {
-  "voci": [
-   "Il dispositivo sul cruscotto del taxi che, con il segnale del generatore collegato al veicolo, misura il tempo, calcola la distanza e mostra quanto pagare è il tassametro."
+  "sigle": [],
+  "ambiti": [
+    "Strumenti di misura"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "Taximeter"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r021",
+      "riferimento": "voce 2.1.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "nal. Together with the time measuring signal the taximeter calculates the fare, totalizes, displays and possibly records the results due for a taxi journey based on specified tariffs and/or the length and/or the duration of the journey. 2 TERMINOLOGY The terminology used in this Recommendation conforms to the International Vocabulary of Basic and General Terms in Metrology [1], the International Vocabulary of Terms in Legal Metrology [2], the OIML Certificate System for Measuring Instruments [3], and the OIML International Document General requirements for Electronic Measuring Instruments [4]. In addition, for the purposes of this Recommendation, the following definitions apply. 2.1 General",
+        "definizione": "2.1.1 Taximeter Instrument intended to measure duration and distance on the basis of a signal delivered by a distance measurement transducer, and to calculate and indicate the fare to be paid on the basis of the measured distance and/or duration.",
+        "dopo": "2.1.2 Taxi Vehicle, typically a car controlled by a driver, that takes passengers on a journey in exchange for a fare. 2.1.3 Metrological authority Legal entity (i.e. the verification, issuing authority, accredited body, etc), designated or formally accepted by the government to be responsible for ascertaining that the instrument satisfies all or some specific requirements of this Recommendation. 2.1.4 Metrologically relevant Any device, instrument, function or software (of a taximeter) that influences the measurement result or any other primary indication is considered as metrologically relevant. 2.1.5 Legally relevant Part of a measuring instrument, device or software subject",
+        "posizione_caratteri": [
+          13860,
+          14107
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1.1 Taximeter Instrument intended to measure duration and distance on the basis of a signal delivered by a distance measurement transducer, and to calculate and indicate the fare to be paid on the basis of the measured distance and/or duration.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Tassametro Strumento destinato a misurare durata e distanza in base a un segnale fornito da un trasduttore di misura della distanza, e a calcolare e indicare il prezzo da pagare in base alla distanza e/o alla durata misurate.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r021-e07.pdf",
+        "sha256_documento": "57ddcbaa059c8bd39c9c5ee0fda6c41b1a1e48e0c380a0da72760bde007de309"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2004-22",
+      "riferimento": "Allegato MI-007, Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "a elettromagnetica 5.1. L'errore massimo tollerato prodotto da un fattore di influenza è indicato nella tabella 11. Tabella 11 >SPAZIO PER TABELLA> 5.2. Il valore di variazione critico prodotto da un'interferenza elettromagnetica è pari a una divisione. (1) GU L 42 del 15.2.1975, pag. 1. Direttiva modificata da ultimo dalla direttiva 89/676/CEE (GU L 398 del 30.12.1989, pag. 18). (2) GU L 46 del 21.2.1976, pag. 1. Direttiva modificata da ultimo dall'accordo SEE. ALLEGATO MI-007 TASSAMETRI Ai tassametri si applicano i requisiti pertinenti dell'allegato 1, i requisiti specifici di cui al presente allegato e le procedure di accertamento di conformità elencate nel presente allegato. DEFINIZIONI",
+        "definizione": "Tassametro Un dispositivo che funziona insieme ad un generatore di segnale(1) per produrre uno strumento di misura. Il dispositivo misura la durata, calcola la distanza sulla base di un segnale emesso dal generatore di segnale di distanza. Inoltre esso calcola e visualizza l'importo da corrispondere per la corsa (prezzo della corsa) sulla base della distanza calcolata e/o della durata della corsa.",
+        "dopo": "Prezzo della corsa Importo totale dovuto per la corsa sulla base di una tariffa iniziale e/o della lunghezza e/o della durata del percorso. Il prezzo della corsa non include eventuali supplementi per servizi extra. Velocità trasversale Valore ottenuto dividendo un valore di tariffa in base al tempo per il valore applicabile di tariffa in base alla distanza. Modo di calcolo normale S (applicazione singola della tariffa) Calcolo del prezzo della corsa basato sull'applicazione della tariffa in base alla durata al di sotto della velocità trasversale e sull'applicazione della tariffa in base alla distanza al di sopra della velocità trasversale. Modo di calcolo normale D (applicazione doppia dell",
+        "posizione_caratteri": [
+          209544,
+          209944
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Tassametro Un dispositivo che funziona insieme ad un generatore di segnale(1) per produrre uno strumento di misura. Il dispositivo misura la durata, calcola la distanza sulla base di un segnale emesso dal generatore di segnale di distanza. Inoltre esso calcola e visualizza l'importo da corrispondere per la corsa (prezzo della corsa) sulla base della distanza calcolata e/o della durata della corsa.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cd0e3be7-1aad-490a-bec8-704c00c50208.0008.01/DOC_1",
+        "sha256_documento": "9d5907e486244ccf238bb2ae9f860e48ff77e879b941b17121a16c990cdfeda2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "uk-mir-2016",
+      "riferimento": "regulation 2, voce \"taximeter\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "expressions are to be construed accordingly; “ regulated measuring instrument ” means an instrument of the kind referred to in regulation 3(2); “ relevant conformity assessment procedure ” means, in relation to a particular [ F36 regulated ] measuring instrument, a conformity assessment procedure specified in [ F37 Schedules 1C to 1J ] as being applicable to that instrument; “ relevant economic operator ” means, in relation to a [ F38 regulated ] measuring instrument, an economic operator with obligations in respect of that [ F38 regulated ] measuring instrument under Part 2; [ F39 “re-qualification mark” means a marking in the form set out in paragraph 2 of Schedule A1; ] F40 ...",
+        "definizione": "“ taximeter ” means a device that works together with a signal generator to make a [ F41 regulated ] measuring instrument with the device measuring duration, calculating distance on the basis of a signal delivered by the distance signal generator and calculating and displaying the fare to be paid for a trip on the basis of the calculated distance or the measured duration of the trip, or both;",
+        "dopo": "“ technical documentation ” means documentation prepared in accordance with Chapter 2 of Part 4; “ technical specification ” means a document that prescribes technical requirements to be fulfilled by a [ F42 regulated ] measuring instrument; F43 ... [ F44 “ type examination certificate ” means a type examination certificate issued by an approved body in accordance with Module B in Schedule 1B; ] [ F44 “ UK marking ” means the marking in the form set out in Annex 2 of RAMS; ] [ F44 “ UK national accreditation body ” means the body appointed by the Secretary of State in accordance with Article 4 of RAMS; ] F45 ... F46 ... F47 ... “ water meter ” means an instrument designed to measure,",
+        "posizione_caratteri": [
+          14187,
+          14585
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "“ taximeter ” means a device that works together with a signal generator to make a [ F41 regulated ] measuring instrument with the device measuring duration, calculating distance on the basis of a signal delivered by the distance signal generator and calculating and displaying the fare to be paid for a trip on the basis of the calculated distance or the measured duration of the trip, or both;",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "\" tassametro \" indica un dispositivo che funziona insieme a un generatore di segnali per formare uno strumento di misura [ F41 regolamentato ]; il dispositivo misura la durata, calcola la distanza in base a un segnale fornito dal generatore del segnale di distanza e calcola e visualizza il prezzo da pagare per una corsa in base alla distanza calcolata o alla durata misurata della corsa, o a entrambe;",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.legislation.gov.uk/uksi/2016/1153/regulation/2/data.htm",
+        "sha256_documento": "ad28f4054ae7f583c2de885e0f2e4f24f17b03a830bdc77a1ac4897c7d9328bf"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"taximeter\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ovide sufficient tension in a conveyor belt so that the belt will be positively driven by the drive pulley. – A counter-weighted take-up consists of a pulley free to move in either the vertical or horizontal direction with dead weights applied to the pulley shaft to provide the tension required. [2.21] tare mechanism. – A mechanism (including a tare bar) designed for determining or balancing out the weight of packaging material, containers, vehicles, or other materials that are not intended to be included in net weight determinations. [2.20] tare-weighbeam elements. – The combination of a tare bar and its fractional bar, or a tare bar alone if no fractional bar is associated with it. [2.20]",
+        "definizione": "taximeter. – A device that automatically calculates, at a predetermined rate or rates, and indicates the charge for hire of a vehicle. [5.54]",
+        "dopo": "test accuracy – in-service. – The device accuracy determined by a test made during the period that the system is in service. It may be made on the customer’s premises without removing the system from its mounting or by removing the EVSE for testing either on the premises or in a laboratory or shop. [3.40] (Added 2022) test amperes (TA). – The full load current (amperage) specified by the EVSE manufacturer for testing and calibration adjustment. (Example: TA 30). [3.40] (Added 2022) test chain. – A device used for simulated tests consisting of a series of rollers or wheels linked together in such a manner as to assure uniformity of weight and freedom of motion to reduce wear, with consequent",
+        "posizione_caratteri": [
+          112128,
+          112270
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "taximeter. – A device that automatically calculates, at a predetermined rate or rates, and indicates the charge for hire of a vehicle. [5.54]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "tassametro. – Strumento che calcola automaticamente, in base a una o più tariffe predeterminate, e indica l'importo per il noleggio di un veicolo. [5.54]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "Dispositivo che, insieme a un generatore di segnale collegato alle ruote, forma uno strumento di misura che calcola la durata e la distanza della corsa e il prezzo da pagare.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "scopo": {
+    "testo": "Serve a far pagare le corse in taxi in base a tempo e distanza misurati.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-17",
+      "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "nome scritto con l'iniziale minuscola come nei vocabolari («Tassametro» nel titolo della fonte)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-r021 (voce 2.1.1)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da ue-2004-22 (Allegato MI-007, Definizioni)"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da uk-mir-2016 (regulation 2, voce \"taximeter\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"taximeter\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:06+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "importanza": {
+    "testo": "Regolato dalla MID (allegato MI-007): il cliente non può controllare da solo la distanza percorsa, si fida dello strumento.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "esempi": {
+    "voci": [
+      "Il dispositivo sul cruscotto del taxi che, con il segnale del generatore collegato al veicolo, misura il tempo, calcola la distanza e mostra quanto pagare è il tassametro."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "Taximeter"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:06+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.337,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "calcolare",
+          "destinato",
+          "fornito",
+          "indicare",
+          "misurare",
+          "misurate",
+          "pagare",
+          "trasduttore"
+        ],
+        "solo_nella_seconda": [
+          "calcola",
+          "calcolata",
+          "corrispondere",
+          "corsa",
+          "dispositivo",
+          "emesso",
+          "esso",
+          "funziona",
+          "generatore",
+          "importo",
+          "inoltre",
+          "insieme",
+          "produrre",
+          "visualizza"
+        ],
+        "termine": "tassametro",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.1.1",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-007, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.398,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "calcolare",
+          "destinato",
+          "indicare",
+          "misurare",
+          "misurate",
+          "trasduttore"
+        ],
+        "solo_nella_seconda": [
+          "calcola",
+          "calcolata",
+          "corsa",
+          "dispositivo",
+          "entrambe",
+          "f41",
+          "formare",
+          "funziona",
+          "generatore",
+          "indica",
+          "insieme",
+          "misurata",
+          "regolamentato",
+          "segnali",
+          "visualizza"
+        ],
+        "termine": "tassametro",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.1.1",
+        "fonte_2": "uk-mir-2016",
+        "riferimento_2": "regulation 2, voce \"taximeter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.154,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "calcolare",
+          "destinato",
+          "distanza",
+          "durata",
+          "fornito",
+          "indicare",
+          "misura",
+          "misurare",
+          "misurate",
+          "pagare",
+          "prezzo",
+          "segnale",
+          "trasduttore"
+        ],
+        "solo_nella_seconda": [
+          "automaticamente",
+          "calcola",
+          "importo",
+          "indica",
+          "noleggio",
+          "piu",
+          "predeterminate",
+          "tariffe",
+          "veicolo"
+        ],
+        "termine": "tassametro",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.1.1",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"taximeter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.635,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "corrispondere",
+          "emesso",
+          "esso",
+          "importo",
+          "inoltre",
+          "produrre"
+        ],
+        "solo_nella_seconda": [
+          "entrambe",
+          "f41",
+          "formare",
+          "fornito",
+          "indica",
+          "misurata",
+          "pagare",
+          "regolamentato",
+          "segnali"
+        ],
+        "termine": "tassametro",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-007, Definizioni",
+        "fonte_2": "uk-mir-2016",
+        "riferimento_2": "regulation 2, voce \"taximeter\"",
+        "categoria_1": "ue",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.195,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "calcolata",
+          "corrispondere",
+          "corsa",
+          "dispositivo",
+          "distanza",
+          "durata",
+          "emesso",
+          "esso",
+          "funziona",
+          "generatore",
+          "inoltre",
+          "insieme",
+          "misura",
+          "prezzo",
+          "produrre",
+          "segnale",
+          "visualizza"
+        ],
+        "solo_nella_seconda": [
+          "automaticamente",
+          "indica",
+          "noleggio",
+          "piu",
+          "predeterminate",
+          "tariffe",
+          "veicolo"
+        ],
+        "termine": "tassametro",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-007, Definizioni",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"taximeter\"",
+        "categoria_1": "ue",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.121,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "calcolata",
+          "corsa",
+          "dispositivo",
+          "distanza",
+          "durata",
+          "entrambe",
+          "f41",
+          "formare",
+          "fornito",
+          "funziona",
+          "generatore",
+          "insieme",
+          "misura",
+          "misurata",
+          "pagare",
+          "prezzo",
+          "regolamentato",
+          "segnale",
+          "segnali",
+          "visualizza"
+        ],
+        "solo_nella_seconda": [
+          "automaticamente",
+          "importo",
+          "noleggio",
+          "piu",
+          "predeterminate",
+          "tariffe",
+          "veicolo"
+        ],
+        "termine": "tassametro",
+        "fonte_1": "uk-mir-2016",
+        "riferimento_1": "regulation 2, voce \"taximeter\"",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"taximeter\"",
+        "categoria_1": "estero",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
+  }
 }

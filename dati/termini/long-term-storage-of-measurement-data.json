@@ -10,7 +10,46 @@
     "Software degli strumenti",
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r076-1",
+      "riferimento": "voce T.2.8.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "s calculation, stability analysis or price calculation and rounding, software identification. T.2.8.4 Device-specific parameter Legally relevant parameter with a value that depends on the individual instrument. Device-specific parameters comprise calibration parameters (e.g. span adjustment or other adjustments or corrections) and configuration parameters (e.g. maximum capacity, minimum capacity, units of measurement, etc.). They are adjustable or selectable only in a special operational mode of the instrument. Device-specific parameters may be classified as those that should be secured (unalterable) and those that may be accessed (settable parameters) by an authorized person.",
+        "definizione": "T.2.8.5 Long-term storage of measurement data Storage used for keeping measurement data ready after completion of the measurement for later legally relevant purposes (e.g. conclusion of a trading transaction at a later date, when the customer is not present for the determination of the amount, or for special applications identified and legislated by the state).",
+        "dopo": "T.2.8.6 Software identification Sequence of readable characters of software that is inextricably linked to the software (e.g. version number, checksum). T.2.8.7 Software separation Unambiguous separation of software into legally relevant software and non-legally relevant software. If no software separation exists, the whole software is to be considered as legally relevant. T.2.9 Metrologically relevant Any device, module, part, component or function of a weighing instrument that may influence the weighing result or any other primary indication is considered as metrologically relevant. T.3 Metrological characteristics of an instrument T.3.1 Weighing capacity T.3.1.1 Maximum capacity (Max) Max",
+        "posizione_caratteri": [
+          40833,
+          41197
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.2.8.5 Long-term storage of measurement data Storage used for keeping measurement data ready after completion of the measurement for later legally relevant purposes (e.g. conclusion of a trading transaction at a later date, when the customer is not present for the determination of the amount, or for special applications identified and legislated by the state).",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Conservazione a lungo termine dei dati di misura Memoria usata per conservare disponibili i dati di misura, dopo il termine della misurazione, per successivi scopi legalmente rilevanti (ad esempio conclusione di una transazione commerciale in una data successiva, quando il cliente non è presente alla determinazione della quantità, o per applicazioni speciali individuate e regolate per legge dallo Stato).",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r076-1-e06.pdf",
+        "sha256_documento": "06d9674f4f557ea053482960472db560aaedcc7665e6dabb4b4012333f3e068b"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Memoria in cui i risultati di pesatura restano disponibili dopo la misurazione per usi legali successivi, per esempio una vendita conclusa più tardi senza il cliente presente.",
     "etichetta": "spiegazione della redazione",
@@ -34,6 +73,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r076-1 (voce T.2.8.5)"
     }
   ],
   "importanza": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Conservazione a lungo termine dei dati di misura",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

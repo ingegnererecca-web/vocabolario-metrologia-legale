@@ -16,7 +16,46 @@
   "ambiti": [
     "Errori e incertezza"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008-annex-c",
+      "riferimento": "Annex C, voce \"centred random variable\"",
+      "pagina": 53,
+      "estratto_fonte": {
+        "prima": "correlation measure only the degree of linear relationship. [ISO 3534-1:1993, definition 1.13] 40 © JCGM 2008 – All rights reserved C.2.9 expectation (of a random variable or of a probability distribution) expected value mean 1) For a discrete random variable X taking the values x with the probabilities p, the expectation, if it exists, is i i µ= E ( X ) x =∑p i i the sum being extended over all the values x which can be taken by X. i 2) For a continuous random variable X having the probability density function f(x), the expectation, if it exists, is µ= E ( X ) = ( x ) dx ∫xf the integral being extended over the interval(s) of variation of X. [ISO 3534-1:1993, definition 1.18]",
+        "definizione": "C.2.10 centred random variable a random variable the expectation of which equals zero NOTE If the random variable X has an expectation equal to µ, the corresponding centred random variable is (X − µ). [ISO 3534-1:1993, definition 1.21]",
+        "dopo": "C.2.11 variance (of a random variable or of a probability distribution) the expectation of the square of the centred random variable [ISO 3534-1:1993, definition 1.21 (C.2.10)]: 2 σ2 =V ( X ) = E ⎡X −E ( X ) ⎤ { } ⎣ ⎦ [ISO 3534-1:1993, definition 1.22] C.2.12 standard deviation (of a random variable or of a probability distribution) the positive square root of the variance: σ= V ( X ) [ISO 3534-1:1993, definition 1.23] C.2.13 2) central moment of order q in a univariate distribution, the expectation of the qth power of the centred random variable (X − µ): E ⎡( X −µ )q⎤ ⎢⎣ ⎥⎦ NOTE The central moment of order 2 is the variance [ISO 3534-1:1993, definition 1.22 (C.2.11)] of the random variable",
+        "posizione_caratteri": [
+          3447,
+          3683
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "C.2.10 centred random variable a random variable the expectation of which equals zero NOTE If the random variable X has an expectation equal to µ, the corresponding centred random variable is (X − µ). [ISO 3534-1:1993, definition 1.21]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "C.2.10 ha incentrato variabile casuale una variabile casuale la cui aspettativa è pari a zero NOTA Se la variabile casuale X ha un'aspettativa pari a μ, la variabile casuale centrata corrispondente è (X − μ). [ISO 3534-1:1993, definizione 1.21]",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:04+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.992,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Variabile casuale a cui è stato tolto il suo valore atteso, così che il nuovo valore atteso sia zero.",
     "etichetta": "spiegazione della redazione",
@@ -46,6 +85,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008-annex-c (Annex C, voce \"centred random variable\")"
     }
   ],
   "esempi": {

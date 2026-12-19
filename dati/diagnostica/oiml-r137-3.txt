@@ -1,0 +1,266 @@
+### LUNGHEZZA 77176 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL OIML R 137-3
+ECOMMENDATION Edition 2014 (E)
+R
+Gas meters
+Part 3: Test report format
+Compteurs de gaz
+Partie 3: Format du rapport d’essai
+)E(
+4102
+ORGANISATION INTERNATIONALE
+noitidE
+DE MÉTROLOGIE LÉGALE
+3-731
+R
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword.................................................................................................................................................. 5
+1 Introduction ...................................................................................................................................... 6
+2 Applicability of this report format ................................................................................................... 6
+3 Guidance for the application of the test report format ..................................................................... 7
+4 Evaluation report ........................................................................................................................ 7
+A References of the authority responsible for this report ............................................................. 11
+B Synopsis of the results of the examination and tests ................................................................ 11
+C Summary of the results of the examination and tests ............................................................... 12
+C.1 Examinations .................................................................................................................. 12
+C.2 Performance tests ........................................................................................................... 13
+D General information .................................................................................................................. 14
+D.1 Manufacturer .................................................................................................................. 14
+D.2 Applicant ........................................................................................................................ 14
+D.3 Testing laboratories involved in the tests ....................................................................... 15
+D.4 General information concerning the type ....................................................................... 16
+D.5 Adjustments and modifications ...................................................................................... 17
+D.6 Additional information concerning the type ................................................................... 17
+D.7 Results of previous tests that were taken into account ................................................... 17
+D.8 Information concerning the test equipment used for the type evaluation ....................... 17
+E Examination .............................................................................................................................. 18
+E.1 Requirements checklist ................................................................................................... 18
+E.2 Software requirements checklist..................................................................................... 22
+F Performance tests ...................................................................................................................... 24
+F.1 Error (12.6.1) .................................................................................................................. 25
+F.2 Reproducibility (12.6.2) ................................................................................................. 26
+F.3 Repeatability (12.6.3) ..................................................................................................... 26
+F.4 Orientation (12.6.4) ........................................................................................................ 27
+F.5 Flow direction (12.6.5) ................................................................................................... 28
+F.6 Working pressure (12.6.6) .............................................................................................. 29
+F.7 Temperature (12.6.7) ...................................................................................................... 30
+F.8 Flow disturbance (12.6.8) ............................................................................................... 32
+F.9 Durability (12.6.9) .......................................................................................................... 34
+F.10 Drive shaft (torque) (12.6.10) ......................................................................................... 35
+F.11 Overload flow (12.6.11) ................................................................................................. 35
+F.12 Different gases (12.6.12) ................................................................................................ 36
+F.13 Vibrations and shocks (12.6.13) ..................................................................................... 37
+F.14 Interchangeable components (12.6.14)........................................................................... 38
+F.15 Electronics (12.6.15) ...................................................................................................... 39
+F.15.1 Dry heat (A.4.1.1)........................................................................................................... 39
+F.15.2 Cold (A.4.1.2) ................................................................................................................. 40
+F.15.3 Damp heat, steady-state (non-condensing) (A.4.2.1) ..................................................... 41
+F.15.4 Damp heat, cyclic (condensing) (A.4.2.2) ...................................................................... 42
+F.15.5 Vibration (random) (A.5.1) ............................................................................................ 43
+F.15.6 Mechanical shock (A.5.2) .............................................................................................. 44
+F.15.7 Radiated, RF, electromagnetic fields (A.6.1.1) .............................................................. 45
+F.15.8 Conducted radio-frequency fields (A.6.1.2) ................................................................... 46
+F.15.9 Electrostatic discharge (A.6.2) ....................................................................................... 47
+F.15.10 Bursts (transients) on signal, data and control lines (A.6.3) ........................................... 48
+F.15.11 Surges on signal, data and control lines (A.6.4) ............................................................. 49
+Page 3 of 59
+[[PAGINA 4]]
+F.15.12 DC mains voltage variation (A.7.1) .............................................................................. 50
+F.15.13 AC mains voltage variation (A.7.2) .............................................................................. 51
+F.15.14 AC mains voltage dips and short interruptions (A.7.3) ................................................. 52
+F.15.15 Voltage dips, short interruptions and voltage variations on DC mains power (A.7.4) .. 53
+F.15.16 Bursts (transients) on AC and DC mains (A.7.5) .......................................................... 55
+F.15.17 Surges on AC and DC mains (A.7.6) ............................................................................ 56
+F.15.18 Ripple on DC mains power (A.7.7) ................................................................................ 57
+F.15.19 Low voltage of internal battery (not connected to the mains power) (A.8) ................... 58
+F.16 Influences from ancillary devices (12.6.16) ................................................................... 59
+Page 4 of 59
+[[PAGINA 5]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national
+metrological services, or related organizations, of its Member States. The main categories of OIML
+publications are:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods
+and equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are intended to
+harmonize and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are intended to
+give guidelines for the application of certain requirements to legal metrology; and
+• International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to Technical
+Committees or Subcommittees which comprise representatives from the Member States. Certain
+international and regional institutions also participate on a consultation basis. Cooperative agreements have
+been established between the OIML and certain institutions, such as ISO and the IEC, with the objective of
+avoiding contradictory requirements. Consequently, manufacturers and users of measuring instruments, test
+laboratories, etc. may simultaneously apply OIML publications and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E) and
+translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are
+intended to provide information and advice, and are written solely from the viewpoint of their author,
+without the involvement of a Technical Committee or Subcommittee, nor that of the CIML. Thus, they do
+not necessarily represent the views of the OIML.
+This publication - referenced OIML R 137-3, Edition 2014 - was developed by the Technical Subcommittee
+TC 8/SC 7 Gas metering. It was approved for final publication by the International Committee of Legal
+Metrology in 2014 and will be submitted to the International Conference of Legal Metrology in 2016 for
+formal sanction.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+Page 5 of 59
+[[PAGINA 6]]
+OIML R 137Gas meters.
+Part 3: Test report format
+1 Introduction
+Part 3 of this Recommendation describes the type evaluation report format (hereafter called the “report
+format”) applicable to any kind of gas measuring instruments (gas meters) independent of its technology. It
+presents a standardized format for recording the results of the various tests and examinations, described in
+Part 2 of OIML R 137-1 & -2:2012, to which a type of a gas meter shall be submitted with a view to its
+approval based on this OIML Recommendation.
+The use of this report, as is, or translated into a different language is recommended to all metrology services
+or laboratories evaluating and/or testing types of gas meters according to OIML R 137-1 & -2:2012, or to
+national or regional regulations based on this Recommendation. If this Recommendation is translated, it is
+highly recommended to leave the structure and the numbering of the clauses unchanged, in order to facilitate
+the interpretation of most of the contents even for those readers that are not able to easily interpret the
+applied language.
+The report format, in the practical application, shall as a minimum contain claus
+
+### ATTORNO A '0.05' (pos 43264)
+/-
+Determination of the cyclic volume (6.4.2):
+Specimen number ..
+Measured cyclic volume Nominal cyclic volume Limit Result
+[dm3] [dm3] [%] +/-
+Determination of the value of the pulse generator (6.4.3):
+Specimen number ..
+Measured value Nominal value Limit Result
+[pulses / m3] [pulses / m3] [%] +/-
+0.05
+Passed Yes
+*)
+volumetric units)
+Page 25 of 59
+Report page ... of ...
+Temperature during the test (°C): .. ± ..
+Average Limit Result
+error (MPE)
+6 [%] [%] +/-
+No
+[[PAGINA 26]]
+The reproducibility of the gas meter is determined at different flow rates.
+The repeatability of the gas meter is determined at different flow rates.
+Report number ................... OIML R 137-3:2014
+F.2 Reproducibility (12.6.2)
+Observer:
+Date:
+Type of gas :
+Pressure during the test :
+Specimen number ..
+Flow Error [%]
+rate
+[m3/h] 1 2 3 4 5
+Passed Yes
+F.3 Repeatability (12.6.3)
+Observer:
+Date:
+Type of gas :
+Pressure during the test :
+Specimen number ..
+Flow Error [%] Maximum Limit
+rate difference (⅓ MPE)
+[m3/h] 1 2 3 [%] [%]
+Q max
+Q t
+Q min
+Passed Yes
+Page 26 of 59
+Report page ... of ...
+Temperature during the test (°C): .. ± ..
+Maximum Limit Result
+difference (⅓ MPE)
+6 [%] [%] +/-
+No
+Temperature during the test (°C): .. ± ..
+Result
++/-
+No
+[[PAGINA 27]]
+Report number ................... OIML R 137-3:2014 Report page ... of ...
+F.4 Orientation (12.6.4)
+Observer: Temperature during the test (°C): .. ± ..
+Date:
+The error of the gas meter is determined at different orientations of the gas meter, as stated in the table
+below.
+Type of gas :
+Pressure during the test :
+Specimen number ..
+Flow rate Error [%] Limit (MPE) Result
+[m3/h] Horizontal Vertical up Vertical down [%] +/-
+Specimen number ..
+Limit (WME) Result
+Horizontal Vertical up Vertical down [%] +/-
+WME [%]
+Intermediate adjustments are necessary to meet the requirements:
+Mark to be applied:
+Passed Yes No
+Page 27 of 59
+[[PAGINA 28]]
+The error of the gas meter is determined at different flow directions, as stated in the table below.
+Intermediate adjustments are necessary to meet the requirements:
+Report number ................... OIML R 137-3:2014
+F.5 Flow direction (12.6.5)
+Observer:
+Date:
+Type of gas :
+Pressure during the test :
+Specimen number ..
+Flow Error [%] Limit Result
+rate Normal flow Reverse flow (MPE)
+[m3/h] direction direction [%] +/-
+Specimen number ..
+Limit
+Normal flow Reverse flow Result
+(WME)
+direction direction [%] +/-
+WME [%]
+Mark to be applied:
+Passed Yes
+Page 28 of 59
+Report page ... of ...
+Temperature during the test (°C): .. ± ..
+No
+[[PAGINA 29]]
+The error of the gas meter is determined at different operating pressures, as stated in the table below.
+Flow Error [%] Limit Result
+Intermediate adjustments are necessary to meet the requirements:
+Report number ................... OIML R 137-3:2014
+F.6 Working pressure (12.6.6)
+Observer:
+Date:
+Type of gas :
+Specimen number ..
+rate (MPE)
+[m3/h] at …. bar at …. bar [%] +/-
+Specified range(s) of operating pressure:
+Passed Yes
+Page 29 of 59
+Report page ... of ...
+T

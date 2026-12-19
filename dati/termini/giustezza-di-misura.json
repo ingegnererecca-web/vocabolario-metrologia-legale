@@ -1,65 +1,196 @@
 {
- "id": "giustezza-di-misura",
- "termine": "giustezza di misura",
- "termini_altre_lingue": {
-  "en": "measurement trueness",
-  "de": "Messrichtigkeit"
- },
- "sigle": [],
- "ambiti": [
-  "Errori e tolleranze"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È il grado di concordanza tra la media di molte misure ripetute e un valore di riferimento.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve a parlare degli errori sistematici.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T10:44:33+00:00",
-   "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+  "id": "giustezza-di-misura",
+  "termine": "giustezza di misura",
+  "termini_altre_lingue": {
+    "en": "measurement trueness",
+    "de": "Messrichtigkeit"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-17T21:17:42+00:00",
-   "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "esempi": {
-  "voci": [
-   "Si pesa molte volte un campione da 1 kg: se la media dei risultati è molto vicina a 1 kg, lo strumento per pesare ha una buona giustezza."
+  "sigle": [],
+  "ambiti": [
+    "Errori e tolleranze"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Uno strumento con poca giustezza sbaglia in media sempre nello stesso verso, a danno di una delle parti.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "de": [
-   "Messrichtigkeit"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "de-messeg",
+      "riferimento": "§ 3, voce \"Messrichtigkeit\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "essrichtigkeit zu gewährleisten und die Messergebnisse, soweit diese im Messgerät gespeichert werden, unverändert zu erhalten, 13. Messgeräte sind alle Geräte oder Systeme von Geräten mit einer Messfunktion einschließlich Maßverkörperungen, die jeweils zur Verwendung im geschäftlichen oder amtlichen Verkehr oder zur Durchführung von Messungen im öffentlichen Interesse bestimmt sind, 14. sonstiges Messgerät ist jedes Gerät oder System von Geräten mit einer Messfunktion, das weder zur Verwendung im geschäftlichen oder amtlichen Verkehr noch zur Durchführung von Messungen im öffentlichen Interesse bestimmt ist, 15. Messgröße ist die physikalische Größe, die durch eine Messung zu bestimmen ist,",
+        "definizione": "16. Messrichtigkeit ist die Eigenschaft eines Messgeräts, bei bestimmungsgemäßer Verwendung richtige Messergebnisse zu ermitteln,",
+        "dopo": "17. nicht rückwirkungsfreie Schnittstelle ist eine Anschlussmöglichkeit an einem Messgerät, über die Messwerte eines Messgeräts verfälscht werden können oder Funktionen ausgelöst werden können, die einen Messwert verfälschen, 18. Notifizierung ist die Mitteilung der anerkennenden Stelle an die Europäische Kommission und die übrigen Mitgliedstaaten der Europäischen Union, dass eine Konformitätsbewertungsstelle Konformitätsbewertungsaufgaben bei Messgeräten vornimmt, auf die Rechtsvorschriften der Europäischen Union anwendbar sind, in denen eine derartige Mitteilung vorgeschrieben ist, - Seite 6 von 34 - Ein Service des Bundesministeriums der Justiz sowie des Bundesamts für Justiz",
+        "posizione_caratteri": [
+          12742,
+          12872
+        ]
+      },
+      "lingua": "de",
+      "testo_verbatim": "16. Messrichtigkeit ist die Eigenschaft eines Messgeräts, bei bestimmungsgemäßer Verwendung richtige Messergebnisse zu ermitteln,",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "La precisione di misurazione è di proprietà di uno strumento di misura per ottenere risultati di misura corretti quando utilizzato come previsto;",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.gesetze-im-internet.de/messeg/MessEG.pdf",
+        "sha256_documento": "266fb86f827294007f7015f514b5eceecb9bbf92813979e3f7775643c02c24e2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.14",
+      "pagina": 40,
+      "estratto_fonte": {
+        "prima": "y accuracy of measurement accuracy closeness of agreement between a measured quantity value and a true quantity value of a measurand NOTE 1 The concept ‘measurement accuracy’ is not a quantity and is not given a numerical quantity value. A measurement is said to be more accurate when it offers a smaller measurement error. NOTE 2 The term “measurement accuracy” should not be used for measurement trueness and the term “measurement precision” should not be used for ‘measurement accuracy’, which, however, is related to both these concepts. NOTE 3 ‘Measurement accuracy’ is sometimes under-stood as closeness of agreement between measured quantity values that are being attributed to the measurand.",
+        "definizione": "2.14 measurement trueness trueness of measurement trueness closeness of agreement between the average of an infinite number of replicate measured quantity values and a reference quantity value NOTE 1 Measurement trueness is not a quantity and thus cannot be expressed numerically, but measures for closeness of agreement are given in ISO 5725. NOTE 2 Measurement trueness is inversely related to systematic measurement error, but is not related to random measurement error. NOTE 3 “Measurement accuracy” should not be used for ‘measurement trueness’.",
+        "dopo": "2.15 measurement precision precision closeness of agreement between indications or measured quantity values obtained by replicate measurements on the same or similar objects under specified conditions NOTE 1 Measurement precision is usually expressed numerically by measures of imprecision, such as standard deviation, variance, or coefficient of variation under the specified conditions of measurement. NOTE 2 The ‘specified conditions’ can be, for example, repeatability conditions of measurement, intermediate precision conditions of measurement, or reproducibility conditions of measurement (see ISO 5725-1:1994). NOTE 3 Measurement precision is used to define measurement repeatability, intermed",
+        "posizione_caratteri": [
+          59642,
+          60207
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.14 measurement trueness trueness of measurement trueness closeness of agreement between the average of an infinite number of replicate measured quantity values and a reference quantity value",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "giustezza di misura giustezza della misurazione giustezza grado di concordanza tra la media di un numero infinito di valori misurati ripetuti della grandezza e un valore di riferimento della grandezza",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È il grado di concordanza tra la media di molte misure ripetute e un valore di riferimento.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "scopo": {
+    "testo": "Serve a parlare degli errori sistematici.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T10:44:33+00:00",
+      "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-17T21:17:42+00:00",
+      "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da de-messeg (§ 3, voce \"Messrichtigkeit\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:48+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.14)"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "esempi": {
+    "voci": [
+      "Si pesa molte volte un campione da 1 kg: se la media dei risultati è molto vicina a 1 kg, lo strumento per pesare ha una buona giustezza."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "importanza": {
+    "testo": "Uno strumento con poca giustezza sbaglia in media sempre nello stesso verso, a danno di una delle parti.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "de": [
+      "Messrichtigkeit"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.078,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "corretti",
+          "ottenere",
+          "precisione",
+          "previsto",
+          "proprieta",
+          "quando",
+          "risultati",
+          "strumento",
+          "utilizzato"
+        ],
+        "solo_nella_seconda": [
+          "concordanza",
+          "giustezza",
+          "grado",
+          "grandezza",
+          "infinito",
+          "media",
+          "misurati",
+          "numero",
+          "riferimento",
+          "ripetuti",
+          "valore",
+          "valori"
+        ],
+        "termine": "giustezza-di-misura",
+        "fonte_1": "de-messeg",
+        "riferimento_1": "§ 3, voce \"Messrichtigkeit\"",
+        "fonte_2": "jcgm-200-2012",
+        "riferimento_2": "voce 2.14",
+        "categoria_1": "estero",
+        "categoria_2": "jcgm",
+        "verificate": true
+      }
+    ]
+  }
 }

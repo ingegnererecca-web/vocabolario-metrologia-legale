@@ -6,7 +6,84 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-101",
+      "riferimento": "voce 3.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "whole set of values of the random variable equals 1. [Adapted from ISO 3534-1:1993 1.3; GUM:1995 C.2.3] NOTE 1 Aprobabilitydistributionistermedunivariatewhenitrelatestoasingle(scalar)randomvariable,andmultivariate whenitrelatestoavectorofrandomvariables. Amultivariateprobabilitydistributionisalsodescribedasajointdistribution. NOTE 2 A probability distribution can take the form of a distribution function or a probability density function. 2 (cid:13)c JCGM 2008— All rights reserved 3.2 distribution function function giving, for every value ξ, the probability that the random variable X be less than or equal to ξ: G X (ξ)=Pr(X ≤ξ) [Adapted from ISO 3534-1:1993 1.4; GUM:1995 C.2.4]",
+        "definizione": "3.3 probability density function derivative, when it exists, of the distribution function g X (ξ)=dG X (ξ)/dξ NOTE g X (ξ)dξ is the “probability element” g X (ξ)dξ=Pr(ξ<X <ξ+dξ). [Adapted from ISO 3534-1:1993 1.5; GUM:1995 C.2.5]",
+        "dopo": "3.4 normal distribution probability distribution of a continuous random variable X having the probability density function \" # (cid:18) (cid:19)2 1 1 ξ−µ g X (ξ)= √ exp − , σ 2π 2 σ for −∞<ξ <+∞ NOTE µ is the expectation and σ is the standard deviation of X. [Adapted from ISO 3534-1:1993 1.37; GUM:1995 C.2.14] NOTE The normal distribution is also known as a Gaussian distribution. 3.5 t-distribution probability distribution of a continuous random variable X having the probability density function (cid:18) Γ((ν+1)/2) ξ2(cid:19)−(ν+1)/2 g X (ξ)= √ 1+ , πνΓ(ν/2) ν for −∞<ξ <+∞, with parameter ν, a positive integer, the degrees of freedom of the distribution, where Z ∞ Γ(z)= tz−1e−tdt, z >0, is t",
+        "posizione_caratteri": [
+          35652,
+          35882
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3 probability density function derivative, when it exists, of the distribution function g X (ξ)=dG X (ξ)/dξ",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "funzione di densità di probabilità derivata, quando esiste, della funzione di distribuzione g X (ξ)=dG X (ξ)/dξ",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-101-e08.pdf",
+        "sha256_documento": "f9d994f73441dd560d745407c7dec1635cb348570c3c8e0bba3d87babda45509"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-106",
+      "riferimento": "voce 3.1.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "in contrast with JCGM 200:2012. NOTE Citations of the form [JCGM 101:2008 3.4] are to the indicated (sub)clauses of the cited reference. 3.1 Terms related to probability 3.1.1 probability distribution distribution probability measure induced by a random variable NOTE There are numerous, equivalent mathematical representations of a distribution, including distribution function (see clause 3.1.2), probability density function, if it exists (see clause 3.1.3), and characteristic function. [Adapted from ISO 3534-1:2006 2.11] 3.1.2 distribution function function giving, for every value ξ, the probability that the random variable X be less than or equal to ξ: G X (ξ)=Pr(X ≤ξ) [JCGM 101:2008 3.2]",
+        "definizione": "3.1.3 probability density function PDF derivative, when it exists, of the distribution function g X (ξ)=dG X (ξ)/dξ NOTE g X (ξ)dξ is the ‘probability element’ g X (ξ)dξ=Pr(ξ<X <ξ+dξ). [Adapted from JCGM 101:2008 3.3] 2 ' JCGM 2012— All rights reserved",
+        "dopo": "3.1.4 normal distribution probability distribution of a continuous random variable X having the probability density function (cid:34) (cid:35) (cid:18) (cid:19)2 1 1 ξ−µ g X (ξ)= √ exp − , σ 2π 2 σ for −∞<ξ <+∞ NOTE 1 µ is the expectation (see 3.1.5) and σ is the standard deviation (see 3.1.7) of X. NOTE 2 The normal distribution is also known as a Gaussian distribution. [JCGM 101:2008 3.4] 3.1.5 expectation for a continuous random variable X characterized by a PDF g X (ξ), (cid:90) ∞ E(X)= ξg X (ξ)dξ −∞ NOTE 1 The expectation is also known as the mean. NOTE 2 Not all random variables have an expectation. NOTE 3 The expectation of the random variable Z =F(X), for a given function F(X), is (c",
+        "posizione_caratteri": [
+          32306,
+          32573
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.3 probability density function PDF derivative, when it exists, of the distribution function g X (ξ)=dG X (ξ)/dξ",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "funzione di densità di probabilità PDF derivato, quando esiste, della funzione di distribuzione g X (ξ)=dG X (ξ)/dξ",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf",
+        "sha256_documento": "556bf215950884a50eb670fb29e1c4540f8465809841767ef2f51f3163c179dd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È una funzione matematica che si ottiene dalla funzione di distribuzione, quando è possibile farlo, e descrive come la probabilità si distribuisce tra i possibili valori di una grandezza.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-101 (voce 3.3)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-106 (voce 3.1.3)"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -45,5 +134,36 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "funzione di densità di probabilità",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.745,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "derivata"
+        ],
+        "solo_nella_seconda": [
+          "derivato",
+          "pdf"
+        ],
+        "termine": "probability-density-function",
+        "fonte_1": "oiml-g001-101",
+        "riferimento_1": "voce 3.3",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.1.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

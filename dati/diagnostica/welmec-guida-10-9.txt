@@ -1,0 +1,197 @@
+### LUNGHEZZA 61566 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+WELMEC 10.9
+Issue 1
+May 2014
+WELMEC
+European Cooperation in Legal Metrology
+Guide on evaluating purely digital
+ancillary devices (MI-005)
+Page 1 of 12
+[[PAGINA 2]]
+WELMEC 10.9, Issue 1: Guide on evaluating purely digital ancillary devices (MI-005)
+WELMEC
+European Cooperation in Legal Metrology
+WELMEC is a cooperation between the legal metrology authorities of
+the Member States of the European Union and EFTA.
+This document is one of a number of Guides published by WELMEC
+to provide guidance to manufacturers of measuring instruments and to
+Notified Bodies responsible for conformity assessment of their
+products.
+The Guides are purely advisory and do not themselves impose any
+restrictions or additional technical requirements beyond those
+contained in relevant EU Directives.
+Alternative approaches may be acceptable, but the guidance provided
+in this document represents the considered view of WELMEC as to the
+best practice to be followed.
+Published by:
+WELMEC Secretariat
+E-mail: secretary@welmec.org
+Website: www.welmec.org
+Page 2 of 12
+[[PAGINA 3]]
+WELMEC 10.9, Issue 1: Guide on evaluating purely digital ancillary devices (MI-005)
+Contents
+1 Introduction ........................................................................................................................ 4
+2 Scope ................................................................................................................................ 4
+3 Definitions, abbreviations and symbols .............................................................................. 5
+4 Conditions of use of this guide ........................................................................................... 5
+5 Ancillary device ................................................................................................................. 6
+5.1 Simple recipient printers....................................................................................... 7
+5.2 Hardware ............................................................................................................. 7
+6 Evaluation of the DAD ....................................................................................................... 8
+6.1 Application ........................................................................................................... 8
+6.2 Test requirements ................................................................................................ 9
+6.3 Evaluation .......................................................................................................... 10
+7 Certificates ...................................................................................................................... 11
+7.1 EC or PC ........................................................................................................... 11
+7.2 TEC ................................................................................................................... 11
+7.3 Wording in the TEC of the MI ............................................................................. 12
+Annex A: Evaluation report .................................................................................................. 1
+A.1 General information concerning the evaluation set-up ......................................... 2
+A.2 Scope .................................................................................................................. 4
+A.3 Conclusion of the evaluation ................................................................................ 5
+A.4 Checklist for DAD................................................................................................. 6
+A.5 Software tests .................................................................................................... 15
+Annex B: EC or PC ............................................................................................................. 1
+B.1 General information on the xxx device ................................................................. 2
+B.2 Conditions of use ................................................................................................. 2
+B.3 Interface board and Protocols .............................................................................. 2
+B.4 Software description ............................................................................................ 2
+B.5 Markings .............................................................................................................. 3
+B.6 Evaluations carried out for this Evaluation or Part Certificate ............................... 4
+Page 3 of 12
+[[PAGINA 4]]
+WELMEC 10.9, Issue 1: Guide on evaluating purely digital ancillary devices (MI-005)
+1 Introduction
+Measuring instruments for liquids other than water (MI) are often constructed from typical parts,
+such as gas separators, measurement transducers, electronic calculating / indicating devices and
+ancillary devices, produced by different Original Equipment Manufacturers (OEMs), in this
+document referred to as “producers”.
+This document provides guidance on the evaluation of purely digital ancillary devices other than
+self-service devices for fuel dispensers that takes no part in the measuring chain of the measuring
+instrument.
+Note: WELMEC guide 8.8 provides guidance on the general and administrative aspects of the
+voluntary system of modular evaluation of measuring instrument.
+2 Scope
+This guide only covers separate purely digital ancillary devices used in measuring instruments for
+liquids other than water, which are not a self-service device1 for use with fuel dispensers and
+takes no part in the determination of the measuring value of the MI. This excludes for example
+but not limited to, calculator/indicator and conversion devices2.
+By purely digital is meant that the electronic device only performs digital functions and provides a
+digitized output or display.
+The fact that the digital ancillary device should only “perform digital functions” means that the
+device does not have analogue inputs and does not include time dependant data acquisition for
+the measurement and thus that the disconnection of the device during the measurement does not
+impact the measurement results.
+1
+The purely digital self-service device for fuel dispensers is covered by WELMEC guide 10.7
+2
+Electronic Calculators with Conversion Function and Conversion Devices are covered by WELMEC guide 10.4
+Page 4 of 12
+[[PAGINA 5]]
+WELMEC 10.9, Issue 1: Guide on evaluating purely digital ancillary devices (MI-005)
+3 Definitions, abbreviations and symbols
+The definitions of OIML R 117-1, edition 2007 apply to this guide together with the definitions
+given in WELMEC guide 8.8.
+Abbreviations:
+DAD Digital ancillary device (i.e. purely digital ancillary device)
+SSD Self-service device
+TEC Type-examination certificate
+NB Notified Body
+MI Measuring instrument for liquids other than water (under MI-005)
+EC Evaluation Certificate as defined in WELMEC guide 8.8
+PC Part Certificate as defined in WELMEC guide 8.8
+MID directive 2004/22/EC of the European Parliament and of the Council of 31 March
+2004 on measuring instruments
+4 Conditions of use of this guide
+Even if modular evaluation is used, the manufacturer shall apply for a conformity assessment
+procedure for the complete measuring instrument.
+It should be noted that it is the responsibility of the manufacturer of the complete instrument to be
+able to demonstrate the conformity to all applicable requirements of the MID even in case the
+modular evaluation is used.
+A device incorporated in the same housing of an additional device or ancillary device shall be
+tested together with the additional or ancillary device.
+The part shall bear the CE marking according to Directives other than the MID and after evaluation
+the EC or PC number, but it cannot bear the supplementary metrology marking and Notified Body
+number relating to the MID.
+Only a complete measuring instrument or sub-assembly if foreseen by the MID (although not
+applicable for MI-005) can bear the supplementary metrology marking and Notified Body number
+relating to conformity to the MID.
+Page 5 of 12
+[[PAGINA 6]]
+WELMEC 10.9, Issue 1: Guide on evaluating purely digital ancillary devices (MI-005)
+5 Ancillary device
+An ancillary device is a device intended to perform a particular function, directly involved in
+elaborating, transmitting or indicating3 measurement results4.
+Main ancillary devices5 are:
+• zero-setting device,
+• repeating indicating device,
+• printing device,
+• memory device,
+• price indicating device,
+• totalizing indicating device,
+• correction device,
+• pre-setting device
+• self service devices for applications other than fuel dispensers.
+It should be noted that if the ancillary device is incorporated in the same housing as the additional
+– or ancillary device it should be tested together with that additional – or ancillary device.
+If the hardware of the DAD:
+• bears a CE marking showing conformity to for example the EMC directive
+• does not include the power supply for the MI and
+• is equipped with the necessary checking facilities, as referred to in this guide, no tests
+need to be performed on the hardware of the DAD except in the case where those tests
+are needed to fulfil the checks in the checklist.
+3
+The indication may be a display or hard copy
+4
+See T.a.6 Ancillary device of OIML R 117-1, edition 2007.
+5
+Self-service devices for fuel dispensers are not covered by this guide. Self-service devices for fuel dispensers are
+covered by WELMEC guide 10.7.
+Page 6 of 12
+[[PAGINA 7]]
+WELMEC 10.9, Issue 1: Guide on evaluating purely digital ancillary devices (MI-005)
+5.1 Simple recipient printers
+Any simple recipient printing device that:
+• bears the CE marking of conformity to the applicable directives, i.e. EMC and LV
+directive, and
+• is not capable of transmitting any data or instructions towards the MI, SSD or DAD other
+than to release a printout or to check for correct data transmission, and
+• cannot modify or further process the measuring result other than needed to produce a
+print-out, and
+• complies with the applicable requirements of article 3.4 and 4.3.5 of OIML R 117-1,
+edition 2007
+may be connected to a MI, SSD or DAD without a EC or PC provided that a statement to that
+extent is included in the TEC.
+5.2 Hardware
+If a DAD is made of hardware6 with a CE mark of conformity to at least the requirement(s) of the
+EMC directive, the software of the DAD needs only to be evaluated with one type of hardware.
+When the software complies with the applicable requirements the EC or PC can state that any
+hardware may be used, provided that the hardware has a CE mark of conformity to at least the
+requirement(s) of the EMC directive.
+6
+This includes all types of hardware, for example but not limited to special for purpose computers or universal
+computer systems.
+Page 7 of 12
+[[PAGINA 8]]
+WELMEC 10.9, Issue 1: Guide on evaluating purely digital ancillary devices (MI-005)
+6 Evaluation of the DAD
+Any simple recipient printing device, see 5.1 of this guide, may be connected to a MI, or SSD or
+DAD without a EC or PC, provided that a statement to that extent is included in the TEC and that
+the simple recipient printer meets the requirements of 5.1 of this guide.
+6.1 Application
+There shall be a written application from the producer of the DAD for an EC or PC. The application
+shall contain the following:
+• Producer’s name and address;
+• A declaration that the DAD cannot be disturbed or fraudulently manipulated through the
+interface of the DAD;
+• A declaration that the producer is aware of his obligations as specified in WELMEC
+guide 8.8, specifically related to the availability of the technical documentation;
+• Complete technical documentation in accordance with article 10 of the MID, for example
+but not limited to:
+o General description of type, and explanations necessary to understand the
+functioning of the DAD;
+o List of descriptions and characteristic data of al

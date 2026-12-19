@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"dynamic module of legally relevant software\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "y Note 1: For digital signing, a public key system is used in general, i.e., a pair of keys where only one needs to be kept private/secret; the other may be public. Note 2: The private key is used when software or data are secured. The public key is used when software or data are verified before use. Note 3: The verifying instance may require a cryptographic certificate of the securing instance (see 3.2.9) to be sure of the authenticity of the public key. Note 4: A digital signature provides nonrepudiation: the signee cannot deny signing the software or data. durability ability of the measuring instrument to maintain its performance characteristics over a period of use [OIML V 1:2022, 5.15]",
+        "definizione": "dynamic module of legally relevant software software module whose functional behaviour depends on predefined device-specific parameters that may change over time during use",
+        "dopo": "Note: Such dynamic modules may incorporate or utilise machine learning or artificial intelligence characteristics and processes. electronic measuring instrument measuring instrument intended to measure an electrical or non-electrical quantity using electronic means and/or equipped with electronic parts Note: For the purpose of this Document, auxiliary equipment, provided that it is subject to metrological control, is considered to be part of the measuring instrument. [OIML D 11:2013, 3.1] error of indication indication minus a reference quantity value Note: This reference value is sometimes referred to as a (conventional) true quantity value. See, however, also OIML V 2-200:2012, 2.12, Note",
+        "posizione_caratteri": [
+          5205,
+          5378
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "dynamic module of legally relevant software software module whose functional behaviour depends on predefined device-specific parameters that may change over time during use",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "modulo dinamico del modulo software legalmente rilevante il cui comportamento funzionale dipende da parametri specifici del dispositivo predefiniti che possono cambiare nel tempo durante l'uso",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.02,
+        "dubbio": true,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"dynamic module of legally relevant software\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "modulo dinamico del software legalmente rilevante",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
   }
 }

@@ -1,0 +1,321 @@
+### LUNGHEZZA 36334 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+WELMEC 2.5
+(Issue 2)
+WELMEC
+European cooperation in legal metrology
+Guide for modular approach and testing of
+PCs and other digital peripheral devices
+(Non-automatic Weighing Instruments)
+September 2000
+[[PAGINA 2]]
+WELMEC
+European cooperation in legal metrology
+WELMEC is a cooperation between the legal metrology
+authorities of the Member States of the European Union
+and EFTA. This document is one of a number of Guides
+published by WELMEC to provide guidance to
+manufacturers of measuring instruments and to notified
+bodies responsible for conformity assessment of their
+products. The Guides are purely advisory and do not
+themselves impose any restrictions or additional technical
+requirements beyond those contained in relevant EC
+Directives. Alternative approaches may be acceptable, but
+the guidance provided in this document represents the
+considered view of WELMEC as to the best practice to be
+followed.
+Published by:
+WELMEC Secretariat
+NWML
+Stanton Avenue
+Teddington
+TW11 0JZ
+United Kingdom
+Tel: +44 20 8943 7216
+Fax: +44 20 8943 7270
+E-mail: welmec@nwml.gov.uk
+Website: www.welmec.org
+[[PAGINA 3]]
+Table of Contents
+1 INTRODUCTION 2
+2 DEFINITIONS 3
+2.1 Module 3
+2.2 Peripheral 3
+2.3 Interface 3
+2.4 Non-automatic weighing instrument (NAWI) 4
+2.5 Weighing system under legal control 4
+2.6 Weighing system 4
+2.7 Type approval certificate (TAC) 4
+2.8 Test certificate (TC) 5
+2.9 Test report (TR) 5
+2.10 Categories of instrument according to essential requirements 5
+3 GENERAL PRINCIPLES 5
+3.1 Submission to essential requirements 5
+3.2 Apportioning of errors and compatibility 6
+3.3 Tests and examinations 6
+3.4 Securing 7
+3.5 Documents 7
+3.6 Marking 8
+3.7 Identification of software on EPROM 8
+3.8 General acceptance in TAC 8
+4 GUIDANCE FOR PRINTERS 9
+4.1 Simple recipient printer 9
+4.2 Other printers (not “simple recipient”) 9
+5 GUIDANCE FOR PCs 9
+5.1 PCs as peripheral 9
+5.2 PCs as modules 9
+6 GUIDANCE FOR DATA STORAGE DEVICE (DSD) 10
+6.1 The DSD must have a storage capacity 10
+6.2 The data stored must contain all relevant informations 10
+6.3 The data stored must be protected against 11
+6.4 The data stored according to Section 6.2 must be capable of being
+identified 11
+6.5 The relevant data according to Section 6.2, which are used for 1.2 a)
+use, must be stored automatically 11
+6.6 Stored data sets which are to be verified by means of the identification
+must be displayed or printed on a device subject to legal control 12
+ANNEX 1: WEIGHING SYSTEM 13
+ANNEX 2: EXAMPLES OF COMBINATIONS OF MODULES 14
+ANNEX 3: CATEGORIES OF NAWI 15
+ANNEX 4: EXAMPLES OF NAWIs 17
+1
+[[PAGINA 4]]
+Guide for modular approach and
+testing of PCs and digital peripheral devices
+(NAWI)
+1 INTRODUCTION
+General considerations
+The European Standard on NAWI: EN 45501 contains the metrological and technical
+requirements for NAWI subject to legal metrological control that provide presumption of
+conformity to the essential requirements of Directive 90/384/EEC.
+EN 45501, which is identical to the OIML recommendation R76 in content, has introduced
+the concept of modular approach. Subject to agreement between the manufacturer and the
+notified body for EC type examination, modules may be defined and examined separately
+(see 8.1 of EN 45501).
+The general principle for combining the contribution of each of the modules to the error of
+the complete instrument and the limiting values for a module’s contribution are presented in
+3.5.4 of EN 45501 which also gives an acceptable solution with the example of a classical
+combination of modules already well experienced at the time of the preparation of OIML R76
+and EN 45501.
+Furthermore WELMEC WG2 has already produced two guides concerning modules which
+were not covered in detail by EN 45501 or any OIML recommendation: indicator and POS
+device.
+A problem with the modular approach identified by WELMEC is that there is now a need to
+treat in a harmonised way other types of construction where different technologies are
+involved.
+More and more modules and devices are digital devices and some devices can be regarded
+as modules or peripheral equipment. Many modules and peripherals available from the
+market or already covered by a test certificate, or listed in a type approval certificate
+delivered by a notified body, are quite different from the examples presented by EN 45501.
+In some cases there is also a need for general acceptance of some types of modules or
+peripherals in the wording of a type approval certificate.
+This guide is intended to provide notified bodies with general principles and some already
+accepted solutions.
+Scope
+This guide is a general guide on modular approach for NAWI which will be a basis for all
+other guides on modules and peripherals of NAWIs. Specific guides, like the already
+existing 2.1, 2.2, 2.3 and 2.4 WELMEC documents give more details on requirements and
+tests applying to specific modules. This guide also treats the simple cases for which it was
+not considered necessary to develop a complete specific guide.
+This guide is based on the EN 45501 standard, but in this guide and in other WELMEC
+guides some possible addition or deviation generally accepted by members of WELMEC
+could also be presented.
+2
+[[PAGINA 5]]
+This guide was developed for and applies to non-automatic weighing instruments but could
+serve as a basis for further discussion for other instruments. It has therefore been drafted to
+be coherent with the general document WELMEC 7.
+2 DEFINITIONS
+The following definitions apply to this guide but also to other WELMEC guides
+concerning NAWIs.
+Note: for a better understanding of the definitions below, refer to the drawing in
+Annex 1.
+2.1 Module
+As mentioned in the opening section “General considerations”, the term module is
+introduced in 8.1 of EN 45501 with respect to the application for type examination.
+According to the terminology (T.2.2) of EN 45501 a module is a part of the instrument which
+performs a specific function, it can be tested separately and it is subject to specified partial
+error limits. On the basis of this terminology the following specified definition has been
+developed by WELMEC.
+A module is a part of the NAWI that is necessary for obtaining the weighing result and any
+primary indication related to it1. A module is capable of being tested separately and of
+having partial error limits p i assigned to it. (See requirements concerning p i in Section 3.2 of
+this guide.)
+A device connected to a NAWI via a non-protective interface is regarded as a module. The
+connection needs to be secured and if nothing is connected to it the interface itself needs to
+be secured.
+Examples of modules of a NAWI: load cell, indicator, display, price-computing POS device,
+software, “weighing module” (here we mean “digitally working instrument including
+mechanical structures but without display” which is therefore not a NAWI).
+2.2 Peripheral
+A peripheral is an additional device to the NAWI, connected externally or built in, which
+repeats or further processes the weighing result and/or any primary indication without
+changing the original characteristics as specified in the TAC (see 2.7 below) of the NAWI.
+A peripheral shall be connected to the instrument via a protective interface (see 2.3 below).
+Examples of peripherals of a NAWI: printers, supplementary display, alibi printer, alibi data
+storage device, personal computer (PC), non-price-computing POS device which receives all
+primary indications from the NAWI and only prints them on a ticket.
+2.3 Interface
+Section 5.3.6 of EN 45501 deals with interfaces. The adjective “protective” has been used
+by notified bodies and manufacturers to describe an interface which is in conformity with
+5.3.6.1 only and sometimes in conformity with both 5.3.6.1 and 5.3.6.3.
+1
+See definition of primary indication in T1.3.1 and Section 4.14 and 4.15 of EN 45501.
+3
+[[PAGINA 6]]
+In fact, EN 45501 describes two types of protection and the combination of the two is
+possible:
+- protection detailed in Section 5.3.6.1 of EN 45501: the interface prevents
+introduction into the instrument of unauthorised data, parameters and instructions
+- protection according to Section 5.3.6.3 of EN 45501 which covers the manner data
+related to primary indications are transmitted to a peripheral device under legal
+control.
+The drawing in Annex 1 of this guide shows where interfaces are in conformity with both
+5.3.6.1 and 5.6.3.3 or in conformity with 5.3.6.1 only.
+2.4 Non-automatic weighing instrument (NAWI)
+In addition to the definition T.1.1 of EN 45501 the following definition applies:
+A NAWI consists of all the modules necessary for obtaining the weighing result and any
+primary indication related to it.
+2.5 Weighing system under legal control
+The modules and some peripherals together make the weighing system under legal
+control which can also be connected to other peripherals not subject to the essential
+requirements2 and bearing the red label3.
+2.6 Weighing system
+The NAWI and all peripheral devices make the weighing system.
+2.7 Type approval certificate (TAC)
+A TAC specifies the modules and peripherals that the legally controlled weighing system
+comprises. It states the characteristics of the NAWI and the peripherals foreseen according
+to the essential requirements of Directive 90/384/CEE.
+Note: The characteristics according to the essential requirements include the type of
+instrument, see the 3 categories defined below. A positive statement in the TAC states if the
+instrument was examined according to the specific essential requirements Nos. 14 and 15 of
+Directive 90/384 (direct sales to the public and price labelling instrument).
+A TAC may make reference to test certificates (TC) and test report (TR) and state under
+which conditions peripherals with a TC or TR may be connected to the NAWI or modules
+with a TC or TR may be chosen or exchanged.
+Devices with a TR are not eligible for general acceptance which is possible for devices with a
+TC.
+A statement in a TAC may also allow4 the connection of any peripheral having passed
+examination according to WELMEC 2 issue 2 para 3.2. (See details in 3.3 of this
+document.)
+2
+For the extent of the legal control refer to requirements for submission to essential requirements and
+3.1 of this guide
+3
+Directive 90/384 Art 12 and Annex IV
+4
+See WELMEC 2 issue 2 page 7 para 3.2 last sentence
+4
+[[PAGINA 7]]
+2.8 Test Certificate (TC)
+TCs are tools to facilitate the type examination work. They deal with modules of, or
+peripherals to, a NAWI. In order to receive a TC, modules and peripherals must be in
+conformity not only with the essential requirements of Directive 90/384 but with the specific
+requirements contained in EN 45501 and the applicable WELMEC guides as a means of
+harmonised interpretation of existing regulations.
+TCs are tools to allow, under the wording of a TAC, to connect a peripheral to a NAWI or to
+include a module in a NAWI.
+In order to avoid legal problems the owner of a TC must clearly state his agreement that the
+TC number can be quoted in a TAC. The ownership of a TC is the property of the applicant.
+2.9 Test Report (TR)
+For modules or peripherals which do not comply fully with EN 45501 and the applicable
+WELMEC guides but were tested and examined according to the essential requirements
+Test Reports (TR) may be issued to facilitate work on TACs.
+Devices with a TR are however not eligible for general acceptance which is possible for
+peripheral/modules with a TC.
+The TR shall describe the solution (different from EN 45501 and WELMEC guide but
+accepted by the notified body under its own responsibility) adopted to fulfil the essential
+requirements.
+In order to avoid legal problems, the owner of a TR must clearly state his agreement that the
+TR can be used by a manufacturer of NAWIs and a notified body for type examination. The
+ownership of a TR is the property of the applicant.
+2.10 Categories of instruments according to essential requirements
+In practice the essential requirements define 3 basic ty
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 5853)
+ for other instruments. It has therefore been drafted to
+be coherent with the general document WELMEC 7.
+2 DEFINITIONS
+The following definitions apply to this guide but also to other WELMEC guides
+concerning NAWIs.
+Note: for a better understanding of the definitions below, refer to the drawing in
+Annex 1.
+2.1 Module
+As mentioned in the opening section “General considerations”, the term module is
+introduced in 8.1 of EN 45501 with respect to the application for type examination.
+According to the terminology (T.2.2) of EN 45501 a module is a part of the instrument which
+performs a specific function, it can be tested separately and it is subject to specified partial
+error limits. On the basis of this terminology the following specified definition has been
+developed by WELMEC.
+A module is a part of the NAWI that is necessary for obtaining the weighing result and any
+primary indication related to it1. A module is capable of being tested separately and of
+having partial error limits p i assigned to it. (See requirements concerning p i in Section 3.2 of
+this guide.)
+A device connected to a NAWI via a non-protective interface is regarded as a module. The
+connection needs to be secured and if nothing is connected to it the interface itself needs to
+be secured.
+Examples of modules of a NAWI: load cell, indicator, display, price-computing POS device,
+software, “weighing module” (here we mean “digitally working instrument including
+mechanical structures but without display” which is therefore not a NAWI).
+2.2 Peripheral
+A peripheral is an additional device to the NAWI, connected externally or built in, which
+repeats or further processes the weighing result and/or any primary indication without
+changing the original characteristics as specified in the TAC (see 2.7 below) of the NAWI.
+A peripheral shall be connected to the instrument via a protective interface (see 2.3 below).
+Examples of peripherals of a NAWI: printers, supplementary display, alibi printer, alibi data
+storage device, personal computer (PC), non-price-computing POS device which receives all
+primary indications from the NAWI and only prints them on a ticket.
+2.3 Interface
+Section 5.3.6 of EN 45501 deals with interfaces. The adjective “protective” has been used
+by notified bodies and manufacturers to describe an interface which is in conformity with
+5.3.6.1 only and sometimes in conformity with both 5.3.6.1 and 5.3.6.3.
+1
+See definition of primary indication in T1.3.1 and Section 4.14 and 4.15 of EN 45501.
+3
+[[PAGINA 6]]
+In fact, EN 45501 describes two types of protection and the combination of the two is
+possible:
+- protection detailed in Section 5.3.6.1 of EN 45501: the interface prevents
+introduction into the instrument of unauthorised data, parameters and instructions
+- protection according to Section 5.3.6.3 of EN 45501 which covers the manner data
+related to primary indications are transmitted to a peripheral device under legal
+control.
+The drawing in Annex 1 of this guide shows where interfaces are in conformity with both
+5.3.6.1 and 5.6.3.3 or in conformity with 5.3.6.1 only.
+2.4 Non-automatic weighing instrument (NAWI)
+In addition to the definition T.1.1 of EN 45501 the following definition applies:
+A NAWI consists of all the modules necessary for obtaining the weighing result and any
+primary indication related to it.
+2.5 Weighing system under legal control
+The modules and some peripherals together make the weighing system under legal
+control which can also be connected to other peripherals not subject to the essential
+requirements2 and bearing the red label3.
+2.6 Weighing system
+The NAWI and all peripheral devices make the weighing system.
+2.7 Type approval certificate (TAC)
+A TAC specifies the modules and peripherals that the legally controlled weighing system
+comprises. It states the characteristics of the NAWI and the peripherals foreseen according
+to the essential requirements of Directive 90/384/CEE.
+Note: The characteristics according to the essential requirements include the type of
+instrument, see the 3 categories defined below. A positive statement in the TAC states if the
+instrument was examined according to the specific essential requirements Nos. 14 and 15 of
+Directive 90/384 (direct sales to the public and price labelling instrument).
+A TAC may make reference to test certificates (TC) and test report (TR) and state under
+which conditions peripherals with a TC or TR may be connected to the NAWI or modules
+with a TC or TR may be chosen or exchanged.
+Devices with a TR are not eligible for general acceptance which is possible for devices with a
+TC.
+A statement in a TAC may also allow4 the connection of any peripheral having passed
+examination according to WELMEC 2 issue 2 para 3.2. (See details in 3.3 of this
+document.)
+2
+For the extent of the legal control refer to requirements for submission to essential requirements and
+3.1 of this guide
+3
+Directive 90/384 Art 12 and Annex IV
+4
+See WELMEC 2 issue 2 page 7 para 3.2 last sentence
+4
+[[PA

@@ -6,7 +6,84 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"measurement result relevant data\"",
+      "pagina": 13,
+      "estratto_fonte": {
+        "prima": "lt relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction. Note 3: See Annex C for clarification regarding measurement-related terms. adapted from [V 2-200:2012, 2.9] measured quantity value metadata metadata related to the measured quantity value Note: See Annex C for clarification regarding measurement-related terms.",
+        "definizione": "measurement result relevant data data used during the process of constructing the measurement result",
+        "dopo": "Note: Examples of measurement result relevant data include digital number or analogue value originating from a sensor or measuring instrument ID, in cases where it is part of the measurement result, see Annex C. measurement result relevant metadata metadata related to the construction of the measurement result Note: Examples of measurement result relevant metadata include format of the digital number or analogue value originating from a sensor, format of the measured quantity value according to V 2:200:2012 or format of the measuring instrument ID, in cases where it is part of the measurement result, see Annex C. measurement result relevant information set of values of qualitative or quantit",
+        "posizione_caratteri": [
+          14246,
+          14347
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measurement result relevant data data used during the process of constructing the measurement result",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "risultati di misurazione dati rilevanti utilizzati durante il processo di costruzione del risultato di misurazione",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-1",
+      "riferimento": "Terms and definitions, voce \"measurement result relevant data\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "al exchanges, and other characteristics of the units, as appropriate. Required to fulfill the essential requirements and/or having an impact on the compliance with the essential requirements of annex I and the instrument-specific requirements of the MID and/or the essential requirements of annex I and III of the NAWID. Significance of a risk expressed in terms of the combination of consequences and their likelihood. Note: This Guide uses the terms “risk” and “level of risk” interchangeably. Device used for making measurements, alone or in conjunction with one or more supplementary devices. Data used during the measurement process. Note: Measurement data includes the measured quantity value,",
+        "definizione": "measurement result relevant data and measurement process data, see D31:2023 Annex C. Set of quantity values being attributed to a measurand together with any other available relevant data.",
+        "dopo": "Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction. 9 [[VOCE]] operating system A collection of software, and firmware elements that control the execution of computer programs and provide services such as computer resource allocation, job control, input/output control, file manage",
+        "posizione_caratteri": [
+          11756,
+          11945
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measurement result relevant data and measurement process data, see D31:2023 Annex C. Set of quantity values being attributed to a measurand together with any other available relevant data.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "i dati relativi e i dati relativi del processo di misurazione, vedi D31:2023 Allegato C. L'insieme dei valori di quantità sono attribuiti a un misuratore e insieme ad altri dati pertinenti disponibili.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.1/WELMEC_Guide_7.1_2026__English_.pdf",
+        "sha256_documento": "bd6da985e8baa648e66b7451f57737890647652fc6a2c6a4984bda350f5fb86c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +91,18 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"measurement result relevant data\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:52+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-1 (Terms and definitions, voce \"measurement result relevant data\")"
+    },
+    {
+      "quando": "2026-12-19T12:09:05+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "significato_semplice": {
@@ -42,5 +131,52 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "dati rilevanti per il risultato di misura",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:05+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.135,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "costruzione",
+          "durante",
+          "rilevanti",
+          "risultati",
+          "risultato",
+          "utilizzati"
+        ],
+        "solo_nella_seconda": [
+          "2023",
+          "allegato",
+          "altri",
+          "attribuiti",
+          "d31",
+          "disponibili",
+          "insieme",
+          "misuratore",
+          "pertinenti",
+          "quantita",
+          "relativi",
+          "valori",
+          "vedi"
+        ],
+        "termine": "measurement-result-relevant-data",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"measurement result relevant data\"",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terms and definitions, voce \"measurement result relevant data\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
   }
 }

@@ -1,45 +1,95 @@
 {
- "id": "marginal-probability-density-function",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "marginal probability density function"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-18T05:30:00+00:00",
-   "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
-  }
- ],
- "significato_semplice": {
-  "testo": "Quando si hanno più grandezze incerte insieme, è la funzione che descrive come si distribuiscono i valori di una sola di esse, presa da sola.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "scopo": {
-  "testo": "Serve a ricavare l'incertezza di una singola grandezza partendo dalla descrizione di tutte insieme.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "importanza": {
-  "testo": "Permette di dare un risultato chiaro per ogni grandezza misurata.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "esempi": {
-  "voci": [
-   "Da temperatura e pressione descritte insieme si ricava la distribuzione della sola temperatura."
+  "id": "marginal-probability-density-function",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "marginal probability density function"
+  },
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.15",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ares problem. The second sub-model has as input quantities the parameters in the calibration function and a quantityrealizedbyafurtherindicationvalueandasoutputquantitythequantitycorrespondingtothatinputquantity. 3.13 joint distribution function distribution function functiongiving,foreveryvalueξ =(ξ 1 ,...,ξ N )(cid:62),theprobabilitythateachelementX i oftherandomvariable X be less than or equal to ξ i NOTE The joint distribution for the random variable X is denoted by G X (ξ), where G X (ξ)=Pr(X 1 ≤ξ 1 ,...,X N ≤ξ N ). 3.14 joint probability density function probability density function non-negative function g X (ξ) satisfying (cid:90) ξ1 (cid:90) ξN G X (ξ)= ··· g X (z)dz N ···dz 1 −∞ −∞",
+        "definizione": "3.15 marginal probability density function forarandomvariableX i , acomponentofX havingprobabilitydensityfunctiong X (ξ), theprobabilitydensity function for X i alone: (cid:90) ∞ (cid:90) ∞ g Xi (ξ i )= ··· g X (ξ)dξ N ···dξ i+1 dξ i−1 ···dξ 1 −∞ −∞ 4 (cid:13)c JCGM 2011— All rights reserved NOTE When the components X i of X are independent, g X (ξ)=g X1 (ξ 1 )g X2 (ξ 2 )···g XN (ξ N ).",
+        "dopo": "3.16 expectation property of a random variable X i , a component of X having probability density function g X (ξ), given by (cid:90) ∞ (cid:90) ∞ (cid:90) ∞ E(X i )= ··· ξ i g X (ξ)dξ N ···dξ 1 = ξ i g Xi (ξ i )dξ i −∞ −∞ −∞ NOTE 1 Generalized from JCGM 101:2008 definition 3.6. NOTE 2 The expectation of the random variable X is E(X)=(E(X 1 ),...,E(X N ))(cid:62), a matrix of dimension N ×1. 3.17 variance property of a random variable X i , a component of X having probability density function g X (ξ), given by (cid:90) ∞ (cid:90) ∞ (cid:90) ∞ V(X i )= ··· [ξ i −E(X i )]2g X (ξ)dξ N ···dξ 1 = [ξ i −E(X i )]2g Xi (ξ i )dξ i −∞ −∞ −∞ NOTE Generalized from JCGM 101:2008 definition 3.7. 3.18 covar",
+        "posizione_caratteri": [
+          31928,
+          32332
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.15 marginal probability density function forarandomvariableX i , acomponentofX havingprobabilitydensityfunctiong X (ξ), theprobabilitydensity function for X i alone: (cid:90) ∞ (cid:90) ∞ g Xi (ξ i )= ··· g X (ξ)dξ N ···dξ i+1 dξ i−1 ···dξ 1 −∞ −∞ 4 (cid:13)c JCGM 2011— All rights reserved",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "funzione di densità di probabilità marginale perarandomvariableX i , acomponentofX conprobabilitydensityfunctiong X (ξ), la funzione di prossimità per X i soli: (cid:90) ∞ (cid:90) ∞ g Xi (ξ i )= ·· g X (ξ)dξ i+1 dξ i1−13·d Tutti i diritti riservati",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:03+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.997,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- }
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-18T05:30:00+00:00",
+      "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.15)"
+    }
+  ],
+  "significato_semplice": {
+    "testo": "Quando si hanno più grandezze incerte insieme, è la funzione che descrive come si distribuiscono i valori di una sola di esse, presa da sola.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "scopo": {
+    "testo": "Serve a ricavare l'incertezza di una singola grandezza partendo dalla descrizione di tutte insieme.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "importanza": {
+    "testo": "Permette di dare un risultato chiaro per ogni grandezza misurata.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "esempi": {
+    "voci": [
+      "Da temperatura e pressione descritte insieme si ricava la distribuzione della sola temperatura."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "termine_tradotto": {
+    "testo": "funzione di densità di probabilità marginale",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-19"
+  }
 }

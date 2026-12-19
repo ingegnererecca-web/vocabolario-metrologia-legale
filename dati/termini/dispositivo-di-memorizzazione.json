@@ -8,7 +8,84 @@
   "ambiti": [
     "Software degli strumenti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"storage device\"",
+      "pagina": 16,
+      "estratto_fonte": {
+        "prima": "ining timestamped information, records the event, see 3.2.1. 3) The interface of a measuring instrument is physically sealed, so that accessing that interface can only be achieved by breaking, removing or damaging the seal. Note: See 6.2.3.5. adapted from [OIML V 1:2022, 6.04] software separation separation of the software in measuring instruments, which can be divided into legally relevant module(s) and legally non-relevant module(s) Note: These module(s) communicate via a software interface. adapted from [OIML V 1:2022, 6.02] source code computer program written in a form (programming language) that is legible and editable Note: Source code is compiled or interpreted into executable code.",
+        "definizione": "storage device device used for storing measurement data that are necessary to construct the measurement result",
+        "dopo": "Note: See Annex C for clarification regarding measurement-related terms. adapted from [OIML V 1:2022, 6.07] test item property or function of a software module that may be subject to a test Note 1: Test items are typically examined and tested as part of remote verification procedures. Note 2: Examples of potential test items include correctness of algorithms, software identity and software integrity. timestamp unique value, e.g. in seconds or a date and time string denoting the date and/or time at which a certain incident (e.g. measurement or event) occurred transmission of measurement data electronic transportation of measurement data via communication lines or other means to",
+        "posizione_caratteri": [
+          20770,
+          20881
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "storage device device used for storing measurement data that are necessary to construct the measurement result",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo di archiviazione utilizzato per la memorizzazione dei dati di misura necessari per la costruzione del risultato di misura",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.902,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 6.07",
+      "pagina": 38,
+      "estratto_fonte": {
+        "prima": "Note A software interface is not necessarily legally relevant. 6.04 software protection protection of measuring instrument software or data domain by a hardware or software implemented seal Note The seal must be removed, damaged or broken to obtain access to change software. 6.05 audit trail continuous data file containing a time stamped information record of events, e.g. changes in the values of the parameters of a device or software updates, or other activities that are legally relevant and which may influence the metrological characteristics 6.06 event action in which a modification of a measuring instrument parameter, adjustment factor or update of software module is made",
+        "definizione": "6.07 storage device device used for storing measurement data after completion of the measurement and keeping it available for later legally relevant purposes (e.g. the conclusion of a commercial transaction)",
+        "dopo": "6.08 user interface interface that enables information to be interchanged between the operator and the measuring instrument or its hardware or software components, e.g. switches, keyboard, mouse, display, monitor, printer, touch-screen, software window on a screen including the software that generates it Annex A Terms relating to conformity assessment (Normative) A.1 conformity assessment demonstration that specified requirements are fulfilled Note 1 to entry: The process of conformity assessment as described in the functional approach in Annex A [ISO/IEC 17000:2020] can have a negative outcome, i.e. demonstrating that the specified requirements are not fulfilled. Note 2 to ent",
+        "posizione_caratteri": [
+          41231,
+          41439
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "6.07 storage device device used for storing measurement data after completion of the measurement and keeping it available for later legally relevant purposes (e.g. the conclusion of a commercial transaction)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo di memorizzazione dispositivo usato per memorizzare i dati di misura dopo la fine della misurazione e tenerli disponibili per successivi scopi legalmente rilevanti (ad es. la conclusione di una transazione commerciale)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il dispositivo che conserva i dati di misura dopo la misura, per un uso successivo.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:49+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"storage device\")"
+    },
+    {
+      "quando": "2026-12-19T12:06:51+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 6.07)"
+    },
+    {
+      "quando": "2026-12-19T12:09:04+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -51,5 +140,45 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-19T12:09:04+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.225,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "archiviazione",
+          "costruzione",
+          "necessari",
+          "risultato",
+          "utilizzato"
+        ],
+        "solo_nella_seconda": [
+          "commerciale",
+          "conclusione",
+          "disponibili",
+          "dopo",
+          "fine",
+          "legalmente",
+          "memorizzare",
+          "misurazione",
+          "rilevanti",
+          "scopi",
+          "successivi",
+          "tenerli",
+          "transazione",
+          "usato"
+        ],
+        "termine": "dispositivo-di-memorizzazione",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"storage device\"",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 6.07",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

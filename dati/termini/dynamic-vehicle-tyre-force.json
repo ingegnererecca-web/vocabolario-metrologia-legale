@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r134-1",
+      "riferimento": "voce T.3.1.13",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "mendation, if no criteria for defining various axle-groups have been specified (T.3.1.7), all recorded axle loads (6.9) shall be considered as single-axle loads. T.3.1.10 Static reference single-axle load Single-axle load of known conventional true value determined statically (T.6.1) for a two-axle rigid vehicle. T.3.1.11 Axle-group load Sum of all axle loads in a defined group of axles; a fraction of the vehicle mass imposed on the axlegroup at the time of weighing. Note: The criteria for defining various axle-groups may be set by national regulations. T.3.1.12 Tyre load Portion of the vehicle mass imposed upon the tyre at the time of weighing, expressed in the units of mass.",
+        "definizione": "T.3.1.13 Dynamic vehicle tyre force Component of the time-varying force applied perpendicularly to the road surface by the tyre(s) on a wheel of a moving vehicle. In addition to the action of gravity, this force can also include dynamic effects of other influences on the moving vehicle.",
+        "dopo": "T.3.1.14 Wheel load Sum of the tyre loads on all tyres included in the wheel assembly on one end of an axle; a wheel assembly may have a single tyre or dual tyres. T.3.2 Capacity T.3.2.1 Maximum capacity (Max) Maximum weighing-in-motion capacity of the load receptor without totalizing. T.3.2.2 Minimum capacity (Min) Value of the load below which the weighing-in-motion results before totalizing may be subject to an excessive relative error. T.3.2.3 Weighing range Range between the minimum and maximum capacities. T.3.3 Scale interval, d Value expressed in units of mass for weighing-in-motion that is the difference between two consecutive indicated or printed values. T.3.3.1 Scale interval for",
+        "posizione_caratteri": [
+          24611,
+          24899
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.1.13 Dynamic vehicle tyre force Component of the time-varying force applied perpendicularly to the road surface by the tyre(s) on a wheel of a moving vehicle. In addition to the action of gravity, this force can also include dynamic effects of other influences on the moving vehicle.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Forza dinamica del pneumatico del veicolo Componente della forza variabile nel tempo applicata perpendicolarmente alla superficie stradale dal pneumatico (o dai pneumatici) di una ruota di un veicolo in movimento. Oltre all'azione della gravità, questa forza può comprendere anche effetti dinamici di altre influenze sul veicolo in movimento.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-19"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-19T12:09:02+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r134-1-e06.pdf",
+        "sha256_documento": "0a5a4457f19edf4a85cc722239f0615c50e788e923604b3628f48b65089958a3"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-19T12:07:16+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la forza, variabile nel tempo, che lo pneumatico di una ruota di un veicolo in movimento esercita in verticale sulla strada; oltre al peso comprende gli effetti del moto.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-19T12:06:50+00:00",
+      "cosa": "aggiunta definizione da oiml-r134-1 (voce T.3.1.13)"
     }
   ],
   "esempi": {
@@ -45,5 +88,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Forza dinamica dello pneumatico del veicolo",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-19"
   }
 }

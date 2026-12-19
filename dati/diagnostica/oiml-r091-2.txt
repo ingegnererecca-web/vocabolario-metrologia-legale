@@ -1,0 +1,138 @@
+### LUNGHEZZA 45465 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML R 91-2:2025(en)
+R ECOMMENDATION
+Traffic speed meters
+Part 2: Test procedures
+INTERNATIONAL ORGANIZATION
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Contents ..................................................................................................................................................... 3
+F oreword.................................................................................................................................................... 5
+1 Introduction ....................................................................................................................................... 6
+2 Test program ...................................................................................................................................... 6
+3 Requirements from OIML R 91-1 ..................................................................................................... 6
+4 Metrological field test ........................................................................................................................ 6
+4.1 General conditions .................................................................................................................. 6
+4.2 Choice of test sites .................................................................................................................. 6
+4.3 Traffic condition during measurement ................................................................................... 7
+4.4 Number of measurements ....................................................................................................... 7
+4.5 Reference speed meter ............................................................................................................ 7
+4.6 Maximum permissible error ................................................................................................... 7
+4.7 Statistical analysis of errors (optional) ................................................................................... 8
+4.8 Assignment to image evidence ............................................................................................... 8
+4.9 Testing at speeds above the legal limit up to the maximum specified speed .......................... 8
+5 Metrological laboratory tests by traffic simulation ............................................................................ 8
+5.1 General conditions .................................................................................................................. 8
+5.2 Characteristics of the traffic simulator ................................................................................... 8
+5.3 Dynamic performance test ...................................................................................................... 9
+5.4 Speed linearity test ............................................................................................................... 10
+5.5 Distance linearity test ........................................................................................................... 10
+5.6 Angle linearity test ............................................................................................................... 10
+6 Influence factor and disturbance tests .............................................................................................. 10
+6.1 Evaluation method ................................................................................................................ 11
+6.2 Reference conditions ............................................................................................................ 12
+6.3 Traffic simulation during influence factor and disturbance .................................................. 13
+6.4 Additional guidance on carrying out the tests ...................................................................... 13
+6.5 Acceleration test ................................................................................................................... 13
+6.6 Further influence quantity tests ............................................................................................ 14
+6.7 Installation and alignment of sensor and camera .................................................................. 14
+7 Tests specific to certain categories of speed meters......................................................................... 14
+7.1 Doppler-radar based speed meters ........................................................................................ 14
+7.2 Range-finding based speed meters ....................................................................................... 14
+7.3 Average speed meters ........................................................................................................... 14
+7.4 Fixed-distance speed meters ................................................................................................. 15
+7.5 Image based speed meters .................................................................................................... 15
+7.6 Across-the-road speed meters ............................................................................................... 15
+7.7 Moving speed meters ............................................................................................................ 15
+7.7.1 Moving metrological field test ............................................................................... 15
+7.7.2 Metrological field test of the ego speed meter ....................................................... 15
+7.7.3 Traffic simulation for moving speed meters .......................................................... 16
+[[PAGINA 4]]
+8 Software examinations ..................................................................................................................... 16
+8.1 Software evaluation methods................................................................................................ 16
+8.2 Software examination level .................................................................................................. 16
+8.3 Evaluation requirements and method ................................................................................... 16
+8.3.1 General requirements [mandatory] ........................................................................ 16
+8.3.2 Software protection [mandatory] ........................................................................... 16
+8.3.3 Support of hardware features [mandatory] ............................................................ 17
+8.3.4 Specification and separation of legally relevant parts and specification of
+interfaces [optional] ............................................................................................... 17
+8.3.5 Maintenance and re-configuration [optional] ......................................................... 18
+9 Bibliography .................................................................................................................................... 18
+[[PAGINA 5]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national
+metrological services, or related organizations, of its Member States. The main categories of OIML
+publications are:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods and
+equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are intended to
+harmonize and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are intended to give
+guidelines for the application of certain requirements to legal metrology; and
+• International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Technical Committees or
+Subcommittees which comprise representatives from the Member States. Certain international and regional
+institutions also participate on a consultation basis. Cooperative agreements have been established between the
+OIML and certain institutions, such as ISO and the IEC, with the objective of avoiding contradictory
+requirements. Consequently, manufacturers and users of measuring instruments, test laboratories, etc. may
+simultaneously apply OIML publications and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E) and
+translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are
+intended to provide information and advice, and are written solely from the viewpoint of their author, without
+the involvement of a Technical Committee or Subcommittee, nor that of the International Committee of Legal
+Metrology. Thus, they do not necessarily represent the views of the OIML.
+This publication – reference OIML R 91-2, Edition 2025 – was developed by Project Group 3 of OIML
+Technical Subcommittee TC 7/SC 4 Measuring instruments for road traffic. It was approved for final
+publication by the International Committee of Legal Metrology at its 60th meeting in October 2025. It
+supersedes the previous edition of OIML R 91 dated 1990.
+There was also a change of title of the publication from “Radar equipment for the measurement of the speed
+of vehicles” to “Traffic speed meters” to make the publication as general as is possible regarding the different
+technologies implemented in the measuring principle.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris – France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 6]]
+1 Introduction
+This OIML Recommendation R 91-2 covers the preparation of the test program, selection of test procedures
+and setting of test levels for speed meters.
+This Recommendation is used for the type evaluation of speed meters.
+2 Test program
+The test program shall be prepared to prove that the speed meter or its parts fulfil general, performance and
+durability requirements from OIML R 91-1 for type evaluation.
+The test program shall first determine which test procedures are necessary and which test levels shall apply.
+It shall cover:
+a. Requirements from OIML R 91-1.
+b. Influence factors and disturbance tests according to OIML D 11 [1], and
+c. Software tests according to OIML D 31 [2].
+3 Requirements from OIML R 91-1
+Metrological requirements are stated in OIML R 91-1, clause 6 and technical requirements are stated in OIML
+R 91-1, clause 7.
+4 Metrological field test
+4.1 General conditions
+This test is for stationary speed meters and for moving speed meters in stationary mode. The metrological field
+test for moving speed meters in moving mode is described in 7.7.1.
+All conditions shall be within rated operating conditions of the EUT and of the reference speed meter.
+Installation of the EUT shall be done according to the user manual.
+Tests shall contain conditions to test minimum, typical and maximum distances from the EUT to the measured
+vehicles. If intervals of alignment parameters (azimuth, elevation, side distance and height) are specified by
+the manufacturer at least three different installation conditions shall be tested.
+If the EUT can be 
