@@ -106,3 +106,31 @@ Articolo 2
 """
     v = _voci(testo)
     assert set(v) == {"condizione standard di pressione", "condizione standard di temperatura"}
+
+
+def test_tivg_termine_seguito_da_e_virgola():
+    # «• componente CMP i è, per ciascun ambito…»: dopo "è" viene una virgola
+    testo = """Articolo 1
+Definizioni
+1.1 Ai fini del presente provvedimento si applicano le seguenti definizioni:
+• cliente finale è il consumatore che acquista gas per uso proprio;
+• componente CMP i è, per ciascun ambito gas diversi, la componente, espressa in euro/GJ, a copertura dei costi di approvvigionamento e di altri costi relativi alla fornitura di gas diversi;
+Articolo 2
+"""
+    v = _voci(testo)
+    assert "componente CMP i" in v
+    assert v["cliente finale"]["testo_verbatim"] == "• cliente finale è il consumatore che acquista gas per uso proprio;"
+
+
+def test_tiqc_lettera_senza_virgoletta_di_apertura():
+    # nel TIQC la voce yy) non ha la virgoletta d'apertura: non deve finire dentro la voce xx)
+    testo = """Articolo 2
+Definizioni
+2.1 Ai fini del presente provvedimento, si applicano le seguenti definizioni:
+xx) “voltura” è, in relazione al singolo punto di prelievo, la cessazione del contratto di trasporto con un cliente e la contestuale stipula del contratto con un nuovo cliente, senza disalimentazione del punto di prelievo stesso;
+yy) conferma della richiesta della verifica dei distacchi settimanali dell’impianto di produzione” è l’accettazione da parte del cliente finale o del produttore degli oneri previsti dal presente provvedimento.
+TITOLO 2 – INDICATORI DI QUALITÀ COMMERCIALE
+"""
+    v = _voci(testo)
+    assert v["voltura"]["testo_verbatim"].endswith("senza disalimentazione del punto di prelievo stesso;")
+    assert v["conferma della richiesta della verifica dei distacchi settimanali dell’impianto di produzione"]["riferimento"] == "Articolo 2, comma 2.1, lettera yy)"

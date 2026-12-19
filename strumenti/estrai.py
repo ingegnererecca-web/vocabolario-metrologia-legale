@@ -855,7 +855,7 @@ _VOCE_ARERA = re.compile(
     # «“data di messa a disposizione” è:», «“codice di rintracciabilità” codice comunicato …»
     r"(?:[\"“«]([^\"”»\n•]{2,120}?(?:\n[^\"”»\n•]{1,80}?)?)[\"”»]"
     # senza virgolette il termine finisce ai due punti o a "è"/"sono" (anche alla riga dopo, se il termine va a capo)
-    r"|([^\n:•“”\"«»]{2,120}?(?:\n[ \t]*[^\n:•“”\"«»]{1,60}?)?)[ \t]*(?=:|[ \t]+(?:è|sono)[ \t\n:]))"
+    r"|([^\n:•“”\"«»]{2,120}?(?:\n[ \t]*[^\n:•“”\"«»]{1,60}?)?)[ \t]*[”\"»]?(?=:|[ \t]+(?:è|sono)[ \t\n:,]))"
 )
 # Dopo l'ultima voce l'elenco finisce al comma seguente («1.3 Ai fini …»), a un titolo, a una sezione o al segno «--*--» (TIVG)
 _FINE_ELENCO_ARERA = re.compile(r"(?m)[ \t]*-{2}\*-{2}|^[ \t]*(?:\d{1,3}\.\d{1,3}(?:\.\d+)?[ \t]+\S|TITOLO\b|Titolo\b|SEZIONE\b|PARTE\b|Parte\b|CAPO\b)")
@@ -885,6 +885,16 @@ def _sezioni_definizioni_arera(testo: str):
         yield f"Articolo {n}", m.end(), (fine.start() if fine else len(testo))
 
 
+def _lettera_successiva_arera(lettera: str) -> re.Pattern:
+    """Riga che inizia con la lettera che viene dopo (x → y, z → aa, xx → yy) o con la stessa lettera -bis/-ter…"""
+    base = re.match(r"[a-z]+", re.sub(r"\s+", "", lettera)).group(0)
+    if base[-1] == "z":
+        succ = "a" * (len(base) + 1)
+    else:
+        succ = "".join(chr(ord(c) + 1) for c in base)
+    return re.compile(r"(?m)^[ \t]*(?:" + succ + r"|" + base + r"\s*-\s*[a-z]+)\s*\)[ \t]")
+
+
 def arera_definizioni(testo: str, fonte: dict) -> list[dict]:
     """Delibere e testi integrati ARERA: voci a lettera o a pallino dentro gli articoli "Definizioni"."""
     risultati = []
@@ -896,6 +906,12 @@ def arera_definizioni(testo: str, fonte: dict) -> list[dict]:
             m_fine = _FINE_ELENCO_ARERA.search(blocco, v.end(), fine_voce)
             if m_fine:
                 fine_voce = m_fine.start()
+            if v.group(1):
+                # la lettera successiva chiude la voce anche se il suo termine non ha le virgolette
+                # (TIQC 2026: «yy) conferma della richiesta … ” è» senza virgoletta d'apertura)
+                m_succ = _lettera_successiva_arera(v.group(1)).search(blocco, v.end(), fine_voce)
+                if m_succ:
+                    fine_voce = m_succ.start()
             termine = _pulisci(v.group(2) or v.group(3) or "").strip(" ,;.")
             if not termine or (not v.group(2) and len(termine.split()) > 14) or _NON_E_UN_TERMINE.search(termine) or _TERMINE_PREPOSIZIONE.match(termine):
                 continue
