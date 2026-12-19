@@ -857,8 +857,8 @@ _VOCE_ARERA = re.compile(
     # senza virgolette il termine finisce ai due punti o a "è"/"sono" (anche alla riga dopo, se il termine va a capo)
     r"|([^\n:•“”\"«»]{2,120}?(?:\n[ \t]*[^\n:•“”\"«»]{1,60}?)?)[ \t]*(?=:|[ \t]+(?:è|sono)[ \t\n:]))"
 )
-# Dopo l'ultima voce l'elenco finisce al comma seguente («1.3 Ai fini …»), a un titolo o a una sezione
-_FINE_ELENCO_ARERA = re.compile(r"(?m)^[ \t]*(?:\d{1,3}\.\d{1,3}(?:\.\d+)?[ \t]+\S|TITOLO\b|Titolo\b|SEZIONE\b|PARTE\b|Parte\b|CAPO\b)")
+# Dopo l'ultima voce l'elenco finisce al comma seguente («1.3 Ai fini …»), a un titolo, a una sezione o al segno «--*--» (TIVG)
+_FINE_ELENCO_ARERA = re.compile(r"(?m)[ \t]*-{2}\*-{2}|^[ \t]*(?:\d{1,3}\.\d{1,3}(?:\.\d+)?[ \t]+\S|TITOLO\b|Titolo\b|SEZIONE\b|PARTE\b|Parte\b|CAPO\b)")
 # Le voci che danno solo il nome breve di un altro atto («legge n. 481/95 è la legge 14 novembre 1995, n. 481»,
 # «TIT è il Testo integrato …», «RTDG è la Parte II del TUDG …») sono rimandi, non termini: non entrano nel vocabolario
 _ATTO_CITATO = re.compile(r"^(?:legge|decreto|d\.\s?lgs|d\.\s?p\.\s?r|deliberazione|delibera|direttiva|regolamento)\b.*\d", re.I)
