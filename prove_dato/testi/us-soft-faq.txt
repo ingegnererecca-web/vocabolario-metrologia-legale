@@ -1,0 +1,199 @@
+ 
+ Software Controlled Instruments in Legal Metrology FAQs | NIST 
+ Skip to main content
+ An official website of the United States government
+ Here’s how you know
+ Here’s how you know 
+ Official websites use .gov 
+ A .gov website belongs to an official government organization in the United States.
+ Secure .gov websites use HTTPS 
+ A lock ( 
+ Lock 
+ A locked padlock 
+) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites.
+ https://www.nist.gov/pml/owm/faqs/software-controlled-instruments-legal-metrology-faqs
+ Search NIST 
+ Menu 
+ Close 
+ Publications 
+ What We Do 
+ All Topics 
+ Advanced communications 
+ Bioscience 
+ Buildings and construction 
+ Chemistry 
+ Cybersecurity and Privacy 
+ Electronics 
+ Energy 
+ Environment 
+ Fire 
+ Forensic science 
+ Health 
+ Information technology 
+ Infrastructure 
+ Manufacturing 
+ Materials 
+ Mathematics and statistics 
+ Metrology 
+ Nanotechnology 
+ Neutron research 
+ Performance excellence 
+ Physics 
+ Public safety 
+ Quantum information science 
+ Resilience 
+ Standards 
+ Super intelligence 
+ Transportation 
+ Labs & Major Programs 
+ Laboratories 
+ Communications Technology Laboratory 
+ Engineering Laboratory 
+ Information Technology Laboratory 
+ Material Measurement Laboratory 
+ Physical Measurement Laboratory 
+ User Facilities 
+ NIST Center for Neutron Research 
+ CNST NanoFab 
+ Research Test Beds 
+ Research Projects 
+ Tools & Instruments 
+ Major Programs 
+ CHIPS for America Initiative 
+ Congressionally Identified Project Program (CIPP) 
+ Manufacturing Extension Partnership (MEP) 
+ Manufacturing USA 
+ Office of Advanced Manufacturing 
+ Technology Partnerships Office 
+ Services & Resources 
+ Measurements and Standards 
+ Calibration Services 
+ Laboratory Accreditation (NVLAP) 
+ Quality System 
+ Standard Reference Materials (SRMs) 
+ Standard Reference Instruments (SRIs) 
+ Standards.gov 
+ Time Services 
+ Office of Weights and Measures 
+ Software 
+ Data 
+ Chemistry WebBook 
+ National Vulnerability Database 
+ Physical Reference Data 
+ Standard Reference Data (SRD) 
+ Storefront 
+ License & Patents 
+ Computer Security Resource Center (CSRC) 
+ NIST Research Library 
+ News & Events 
+ News 
+ Events 
+ Blogs 
+ NIST In Focus 
+ Feature Stories 
+ Awards 
+ Video Gallery 
+ Image Gallery 
+ Media Contacts 
+ About NIST 
+ About Us 
+ Leadership 
+ Organization Structure 
+ Budget & Planning 
+ Contact Us 
+ Visit 
+ Careers 
+ Student programs 
+ Work with NIST 
+ History 
+ NIST Digital Archives 
+ NIST Museum 
+ NIST and the Nobel 
+ Educational Resources 
+ Physical Measurement Laboratory 
+ Office of Weights and Measures 
+ OWM Frequently Asked Questions (FAQs) 
+ Previous 
+ Menu
+ Next 
+ Cannabis FAQs 
+ E-Commerce FAQs 
+ Electric Vehicle Fueling FAQs 
+ Hydrogen Vehicle Fueling FAQs 
+ International Legal Metrology FAQs 
+ NIST Handbooks FAQs 
+ NIST OWM and NCWM Roles FAQs 
+ Net Contents of Packaged Goods FAQs 
+ OWM Training FAQs 
+ Packaging and Labeling Requirements FAQs 
+ Price Verification FAQs 
+ Railroad Weight Standards FAQs 
+ Software Controlled Instruments in Legal Metrology FAQs 
+ State Laboratory Program and NVLAP Accreditation FAQs 
+ U.S. Metrication FAQs 
+ Weighing and Scales FAQs 
+ Software Controlled Instruments in Legal Metrology FAQs
+ What is the purpose of software requirements and software evaluation?
+ The main purpose of software evaluation is to detect vulnerabilities in the instrument that can be exploited to commit fraud or cause undetected corruption of measurement data. Software requirements help limit such vulnerabilities.
+ Where can one find security requirements for software-controlled weighing and measuring instruments?
+ Instruments for the U.S. Market need to comply with NTEP Publication 14 on Software. This Publication is freely available at the NCWM website .
+ Instruments That Require OIML Certification must comply with the applicable OIML Recommendation . Generally, when revised, OIML Recommendations are updated to reflect the most recent software requirements as published in OIML D 31 . All OIML publications are made available free of charge.
+ EU Non-Automatic Weighing Instruments (NAWI) intended for the EU market must comply with the requirements in EN 45501:2015 (or OIML R 76:2006 ), although Notified Bodies tend to also apply parts of WELMEC Guide 7.2 . OIML R 76 is almost identical to EN45501. However, the OIML recommendation is available free of charge, while EN45501 is not.
+ EU Automatic Weighing Instruments and Measuring Instruments must comply with the applicable standard (applicable OIML recommendation), as well as the software requirements outlined in WELMEC Guide 7.2 . This Guide is available free of charge.
+ What are the main principles of the requirements for software in weighing and measuring instruments?
+ Identification of the software: Every change must lead to a new version number.
+ Traceability: Registration of authorized changes in the software and parameters.
+ Integrity: Detection of unauthorized changes, intentional (fraud) or unintentional (corruption), in software, parameters, and measurement data.
+ Authenticity: Check authenticity during software updates and communication between components (hardware or software).
+ Robustness: Against external influence on the measurement due to lack of resources (e.g., bandwidth), interference, or obstruction (e.g., disconnection).
+ What are the basic implementation strategies for proper software protection in weighing and measuring instruments?
+ Check for changes: The software checks for changes in the software itself, the metrologically relevant parameters, and the measurement data (stored or transmitted). A common method is the use of checksums.
+ Software separation: Separate the software parts that manage the legally relevant functions of the instrument from the remaining software.
+ Protective interfaces: Non-defined commands shall be ignored and have no influence. Applicable to user interfaces, communication interfaces, and interfaces to other software or software modules.
+ Controlled software updates: Automated download process that checks the authenticity of the new software, checks the integrity of the downloaded file, and registers successful and unsuccessful update attempts. Regular updates are recommended to fix bugs and maintain the instrument's security.
+ Priority and resources: The measurement process has top priority, and where applicable, measures are taken against spoofing of the measurement indication, transmission delays, and unavailability of system components (e.g., full data storage or loss of communication).
+ Configuration of the operating system: Protected boot process, protected user profiles, proper passwords, and an audit trail over the applicable components of the configuration file.
+ Can software protection be evaluated on an instrument in service?
+ No. The software security of an instrument should be evaluated during type evaluation, which involves reviewing the manufacturer’s documentation and conducting attack tests with software tools to identify vulnerabilities. In many cases, such evaluation also requires the instrument to be unsealed.
+ If the software security has been found in order during type evaluation, then the inspection in the field can be limited to a check of:
+ the software version
+ the condition of the seal(s)
+ the hardware for signs of manipulation
+ some spot checks of the functionality
+ Can software robustness be tested through performance tests?
+ No. Performance tests assess the accuracy of the measurements, while software evaluations identify vulnerabilities that can be exploited to commit fraud or cause undetected corruption of measurement data.
+ Return to OWM FAQs 
+ Metrology and Weights and measures 
+ Created February 11, 2026, Updated March 6, 2026
+ Railroad Weight Standards FAQs 
+ State Laboratory Program and NVLAP Accreditation FAQs 
+ Was this page helpful?
+ HEADQUARTERS
+ 100 Bureau Drive
+ Gaithersburg, MD 20899
+ 301-975-2000 
+ Webmaster | Contact Us | Our Other Offices 
+ X.com 
+ Facebook 
+ LinkedIn 
+ Instagram 
+ YouTube 
+ Giphy 
+ RSS Feed 
+ Mailing List 
+ How are we doing?
+ Feedback 
+ Site Privacy 
+ Accessibility 
+ Privacy Program 
+ Copyright & Disclaimers 
+ Vulnerability Disclosure 
+ No Fear Act Policy 
+ FOIA 
+ Environmental Policy 
+ Scientific Integrity 
+ Information Quality Standards 
+ Commerce.gov 
+ Science.gov 
+ USA.gov 
+ Vote.gov 

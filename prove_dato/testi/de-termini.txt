@@ -1,0 +1,218 @@
+                               Arbeitsgruppe 8.51 „Metrologische Software“                                   Stand: 27. Mai 2020
+
+
+
+                               Terminologie und Glossar für Merkblätter
+                               1 Einleitung
+                               Die Merkblätter der Arbeitsgruppe 8.51 „Metrologische Software“ der Physikalisch-Technischen
+                               Bundesanstalt enthalten Begriffe, die in ihrer jeweils unter Abschnitt 2 beschriebenen Bedeutung
+                               benutzt werden. Die genannten Definitionen basieren auf den nachfolgenden genannten Gesetzen
+                               und Verordnungen:
+
+                               •   WELMEC 7.2, 2015 Softwareleitfaden (WELMEC 7.2) [1]
+                               •   WELMEC 8.1, Guide on terms and definitions in MID and their relation to terms defined in other
+                                   international metrologically relevant documents (WELMEC 8.1) [2]
+                               •   Mess- und Eichgesetz (MessEG) [3]
+                               •   Mess- und Eichverordnung (MessEV) [4]
+                               •   Messgeräterichtlinie (MID) [5]
+                               •   OIML D31: General requirements for software controlled measuring instruments (OIML D31) [6]
+                               •   International vocabulary of metrology – Basic and general concepts and associated terms (VIM)
+                                   [7]
+
+                               2 Terminologie und Begriffe
+                               In den Spalten „Begriff/Term“ ist in Anlehnung an das internationale Vokabular im gesetzlichen
+                               Messwesen [7] der jeweils verwendende Begriff fett markiert, Synonyme stehen ggf. darunter.
+
+                                   Begriff             Term                  Definition                     Definition
+                                   (deutsch)         (English)                (deutsch)                      (English)
+                               Baumuster         type pattern       Prüfung eines für die          examination of a specimen,
+                                                 production type    geplante Produktion            representative of the
+                                                                    repräsentativen Musters des    production envisaged, of the
+                                                                    vollständigen Messgerätes      complete measuring
+                                                                    (Baumuster)                    instrument (production type)
+                                                                    (MID Anhang II, Modul B, Nr.   (MID Annex II Module B No.
+                                                                    2.a) [5]                       2.a) [5]
+
+                                                                    Ein für die geplante
+
+
+
+
+PTB-8.51-MB00-Termini-DE-V01
+                                                                    Produktion repräsentatives
+                                                                    Muster des betreffenden
+                                                                    Messgerätes
+                                                                    (MessEV) [4]
+
+
+
+
+                                                                                                                           1 von 4
+                                                           Terminologie und Glossar für Merkblätter
+
+                                   Begriff           Term                   Definition                     Definition
+                                  (deutsch)         (English)                (deutsch)                       (English)
+                               Messgerätebau-   type of            Bauart eines Messgeräts ist
+                               art              measuring          die endgültige Ausführung
+                               Bauart           instrument         eines Exemplars des
+                                                type               betreffenden
+                                                                   Messgerätetyps
+                                                                   (MessEG, §3 Nr. 3) [3]
+
+                                                                   Endgültige Ausführung oder     [Approved type]
+                                                                   Familie von Messgeräten,       definitive model or family of
+                                                                   deren Verwendung für           measuring instruments
+                                                                   rechtlich relevante Zwecke     permitted for legal use, the
+                                                                   zulässig ist, wobei diese      decision being confirmed by
+                                                                   Entscheidung durch eine        the issuing of a type approval
+                                                                   Zulassungsbescheinigung        certificate
+                                                                   bestätigt wird                 (VIM, 4.5) [7]; (WELMEC 8.1)
+                                                                   (VIM, 4.5) [7]; (WELMEC 8.1)   [2]
+                                                                   [2]
+                               Softwareteil     software part      Sammlung von                   collection of software
+                                                                   Softwaremodulen                modules
+                                                                   ANMERKUNG: In der              NOTE: In the software
+                                                                   Softwarestruktur eines         structure of a measuring
+                                                                   Messgeräts kann es folgende    instrument there can be:
+                                                                   Software-Teile geben:          • legally relevant software
+                                                                   • rechtlich relevanter              part
+                                                                       Softwareteil               • legally non-relevant
+                                                                   • rechtlich nicht relevanter        software part
+                                                                       Softwareteil
+                                                                   Anmerkung: Wird sinngemäß
+                                                                   im OIML D31 [6] verwendet.
+                               Softwaremodul    software           Softwareentität wie bspw.      software entity such as a
+                                                module             ein Programm, eine             program, subroutine, library,
+                                                                   Subroutine, eine Bibliothek,   parameter or data set, and
+                                                                   ein Parameter oder             other objects including their
+                                                                   Datensatz sowie andere         data domains that may be in
+                                                                   Objekte inklusive ihrer        relationship with other
+                                                                   Datendomäne, die einer         entities
+                                                                   Beziehung zu anderen           NOTE: The software of
+                                                                   Entitäten stehen können        measuring instruments
+                                                                   ANMERKUNG: Die Software        consists of one or more
+                                                                   eines Messgeräts besteht aus   software modules.
+                                                                   einem oder mehreren            (OIML D31, 3.1.50) [6]
+                                                                   Softwaremodulen
+
+
+
+
+PTB-8.51-MB00-Termini-DE-V01
+                                                                   (OIML D31, 3.1.50) [6]
+
+
+
+
+                                                                                                                           2 von 4
+                                                             Terminologie und Glossar für Merkblätter
+
+                                   Begriff            Term                    Definition                       Definition
+                                  (deutsch)          (English)                 (deutsch)                        (English)
+                               Gebrauchsan-      operation           Dokument mit detaillierten       document giving detailed
+                               weisung           manual              Informationen dazu, wie ein      information about how the
+                               Gebrauchsanlei-   operating           Messgerät betrieben werden       measuring instrument should
+                               tung              manual              sollte                           be operated.
+                               Bedienungsan-     instruction         ANMERKUNG: Im Gegensatz          NOTE: In contrast to the MID
+                               leitung           manual              zur MID [5] spricht die          [5], MessEV [4] does not use
+                                                                     MessEV [4] an dieser Stelle      the term operation manual,
+                                                                     nicht von der                    but refers to documents to be
+                                                                     Gebrauchsanweisung,              supplied for an instrument
+                                                                     sondern von dem Messgerät
+                                                                     beizufügenden Unterlagen.
+                                                                     ANMERKUNG: Das Dokument
+                                                                     welches dem Verwender zur
+                                                                     Verfügung gestellt wird.
+                               Softwarestruk-    software            Anordnung von                    arrangement of and relations
+                               tur               structure           Softwareteilen bzw.              between the software parts
+                               Softwarearchi-                        Verbindungen zwischen
+                               tektur                                Softwareteilen
+                               Messdaten         measurement         Daten, die während des           data used during the
+                                                 data                Messprozesses verwendet          measurement process
+                                                                     werden                           NOTE 1: Measurement data
+                                                                     ANMERKUNG 1: Messdaten           includes measurement result
+                                                                     enthalten für das                relevant data and
+                                                                     Messergebnis relevante           measurement process data
+                                                                     Messdaten und                    (OIML D31, 3.1.31) [6]
+                                                                     Messprozessdaten
+                                                                     (OIML D31, 3.1.31) [6]
+
+                                                                     Messwerte, die von               Measurement values
+                                                                     Messgeräten erzeugt oder         generated or processed by
+                                                                     verarbeitet werden und mit       measuring instruments and
+                                                                     physikalischen Einheiten         accompanied by physical
+                                                                     oder anderen regelmäßig mit      units and other information,
+                                                                     ihnen verbundenen                e.g. time stamps, that is
+                                                                     Informationen, z.B.              connected to them on regular
+                                                                     Zeitstempeln, begleitet          basis that characterize them
+                                                                     werden, die sie                  metrological.
+                                                                     metrologisch                     (WELMEC 7.2, Terminology)
+                                                                     charakterisieren.                [1]
+                                                                     (WELMEC 7.2, Begriffe) [1]
+                               Bereitstellung    making              „Bereitstellung auf dem          ‘making available on the
+                               auf dem Markt     available on the    Markt“: jede entgeltliche        market’ means any supply of
+
+
+
+
+PTB-8.51-MB00-Termini-DE-V01
+                                                 market              oder unentgeltliche Abgabe       a measuring instrument for
+                                                                     eines Messgeräts zum             distribution or use on the
+                                                                     Vertrieb oder zur                Union market in the course of
+                                                                     Verwendung auf dem               a commercial activity,
+                                                                     Unionsmarkt im Rahmen            whether in return for
+                                                                     einer Geschäftstätigkeit         payment or free of charge;
+                                                                     (MID, Artikel 4, Absatz 5) [5]   (MID, article 4, paragraph 5)
+                                                                                                      [5]
+
+                                                                                                                              3 von 4
+                                                           Terminologie und Glossar für Merkblätter
+
+                                   Begriff            Term                    Definition                      Definition
+                                  (deutsch)          (English)                 (deutsch)                       (English)
+                               Inbetriebnahme    putting into use   „Inbetriebnahme“: die erste      putting into use’ means the
+                                                                    Nutzung eines für den            first use of a measuring
+                                                                    Endnutzer bestimmten             instrument intended for the
+                                                                    Messgeräts für den               end-user for the purposes for
+                                                                    beabsichtigten Zweck             which it was intended
+                                                                    (MID, Artikel 4, Absatz 7) [5]   (MID, article 4, paragraph 7)
+                                                                                                     [5]
+                               Inverkehr-        Placing on the     „Inverkehrbringen“: die          ‘placing on the market’
+                               bringen           market             erstmalige Bereitstellung        means the first making
+                                                                    eines Messgeräts auf dem         available of a measuring
+                                                                    Unionsmarkt                      instrument on the Union
+                                                                    (MID, Artikel 4, Absatz 6) [5]   market
+                                                                                                     (MID, article 4, paragraph 6)
+                                                                                                     [5]
+
+                               3 Referenzen
+                               [1] WELMEC 7.2, 2015 Softwareleitfaden (Europäische Messgeräterichtlinie 2014/32/EU), WELMEC,
+                                   2015
+                               [2] WELMEC 8.1, Guide on terms and definitions in MID and their relation to terms defined in other
+                                   international metrologically relevant documents, Ausgabe 1, WELMEC, Juni 2006
+                               [3] Gesetz über das Inverkehrbringen und die Bereitstellung von Messgeräten auf dem Markt, ihre
+                                   Verwendung und Eichung sowie über Fertigpackungen (Mess- und Eichgesetz – MessEG),
+                                   Bundesgesetzblatt, Jahrgang 2013 Teil 1 Nr. 43, Juli 2013, zuletzt geändert am 11. April 2016
+                               [4] Verordnung über das Inverkehrbringen und die Bereitstellung von Messgeräten auf dem Markt
+                                   sowie über ihre Verwendung und Eichung (Mess- und Eichverordnung – MessEV),
+                                   Bundesgesetzblatt, Jahrgang 2014 Teil 1 Nr. 58, Dezember 2014, zuletzt geändert am 11. August
+                                   2017
+                               [5] Richtlinie 2014/32/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur
+                                   Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von
+                                   Messgeräten auf dem Markt (Neufassung), Amtsblatt der Europäischen Union, L 96/149, 29.
+                                   März 2014
+                               [6] OIML D31: General requirements for software controlled measuring instruments, Ausgabe 2008
+                                   (E), International Organization of Legal Metrology (OIML), 2008
+                               [7] International vocabulary of metrology – Basic and general concepts and associated terms (VIM),
+                                   Ausgabe 3, JCGM 200-2012 (E/F), Bureau International des Poids et Mesures, 2012
+
+
+
+
+PTB-8.51-MB00-Termini-DE-V01
+
+
+
+
+                                                                                                                             4 von 4
+
