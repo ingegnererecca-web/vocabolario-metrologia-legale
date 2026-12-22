@@ -1045,7 +1045,21 @@ def glossario_titoli(testo: str, fonte: dict) -> list[dict]:
     return risultati
 
 
+def voce_unica(testo: str, fonte: dict) -> list[dict]:
+    """Documento da cui si legge una voce sola: il ritaglio della fonte comincia dal termine e finisce al termine
+    seguente, quindi la definizione è tutto il ritaglio (note comprese), parola per parola.
+    Il nome del termine è in "termine_unico" (PTB-A 12.x «Messdaten:», Measurement Canada «Measurement data»)."""
+    corpo = _pulisci(testo)
+    termine = fonte.get("termine_unico") or ""
+    if not termine or termine.lower() not in corpo[:len(termine) + 20].lower():
+        return []
+    return [{"numero": None, "termine": termine, "testo_verbatim": corpo,
+             "riferimento": f"{fonte.get('sezione', 'definizioni')}, voce \"{termine}\"",
+             "pagina": fonte.get("_pagina") or _pagina_di(testo, 0), "estratto_fonte": _estratto(testo, 0, len(testo))}]
+
+
 ESTRATTORI = {
+    "voce_unica": voce_unica,
     "glossario_titoli": glossario_titoli,
     "arera_definizioni": arera_definizioni,
     "unita_oiml_definizioni": unita_oiml_definizioni,
@@ -1171,7 +1185,12 @@ def estrai_tutto() -> None:
             # Una Gazzetta Ufficiale contiene più atti: si tiene solo quello della fonte.
             # Se non si trovano con certezza inizio e fine dell'atto, NON si estrae nulla:
             # meglio zero definizioni che definizioni attribuite all'atto sbagliato.
+            intero = testo
             testo = ritaglia(testo, rit)
+            if testo and fonte.get("estrattore") == "voce_unica":
+                # il ritaglio comincia sulla riga del termine: la pagina si conta sul documento intero
+                dove = intero.rfind(testo)
+                fonte = {**fonte, "_pagina": _pagina_di(intero, dove + len(testo) - len(testo.lstrip()))}
             if testo is None:
                 print(f"!!   {id_fonte}: inizio o fine dell'atto non trovati nel documento, nessuna estrazione")
                 scrivi_json(CANDIDATI / f"{id_fonte}.json", {"fonte": id_fonte, "estratto_il": adesso(), "voci": [], "errore": "ritaglio dell'atto non riuscito"})

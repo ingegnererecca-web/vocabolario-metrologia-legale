@@ -67,6 +67,8 @@ def impronta_lettura(fonte: dict) -> str:
     base = {k: fonte.get(k) for k in _CAMPI_LETTURA if fonte.get(k) is not None}
     # versione del lettore: si alza quando cambia il modo di leggere i PDF, così la cache si rinnova
     base["versione_lettura"] = _VERSIONE_LETTURA
+    if fonte.get("lingua_originale") == "de":
+        base["trattino_tedesco"] = 1  # «Mess-⏎und Eichrecht»: rilette le sole fonti tedesche
     return hashlib.sha256(_json.dumps(base, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
 
 
@@ -367,6 +369,9 @@ _PREFISSI_CON_TRATTINO = re.compile(
 )
 
 
+_CONGIUNZIONE_TEDESCA = re.compile(r"(?:und|oder|bzw|sowie)\b")
+
+
 def ricuci_sillabe(testo: str) -> str:
     """Parola spezzata a fine riga dal PDF ("mo-⏎tivi" → "motivi", richiesta di Maurizio del 17/12/2026).
 
@@ -375,6 +380,8 @@ def ricuci_sillabe(testo: str) -> str:
     """
     def unisci(m):
         prima, dopo = m.group(1), m.group(2)
+        if _CONGIUNZIONE_TEDESCA.match(testo, m.start(2)):  # «Mess- und Eichrecht»: il trattino sta per la parola comune
+            return prima + "- " + dopo
         if _PREFISSI_CON_TRATTINO.search(prima):
             return prima + "-" + dopo
         return prima + dopo

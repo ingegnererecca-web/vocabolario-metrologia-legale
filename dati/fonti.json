@@ -558,7 +558,10 @@
       "url_verificato": false,
       "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
       "id": "in-lma-2009",
-      "righe_di_servizio": ["^1\\. 1st April, 2011, vide notification No\\.", "^II, Sec\\. 3\\(ii\\)\\.$"],
+      "righe_di_servizio": [
+        "^1\\. 1st April, 2011, vide notification No\\.",
+        "^II, Sec\\. 3\\(ii\\)\\.$"
+      ],
       "ente": "India (Parlamento)",
       "titolo": "The Legal Metrology Act, 2009 (No. 1 of 2010), section 2 (Definitions)",
       "edizione": "testo su indiacode.nic.in",
@@ -582,7 +585,9 @@
       "url_verificato": false,
       "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
       "id": "za-lma-2014",
-      "righe_di_servizio": ["^\\d{1,2}$"],
+      "righe_di_servizio": [
+        "^\\d{1,2}$"
+      ],
       "ente": "Sudafrica (Parlamento)",
       "titolo": "Legal Metrology Act, 2014 (Act No. 9 of 2014), section 1 (Definitions)",
       "edizione": "Government Gazette n. 37661 del 19 maggio 2014",
@@ -615,7 +620,9 @@
       "stile": "codice_punto",
       "sezione": "Definitions",
       "controllo_contenuto": "Uniform Weights and Measures Law",
-      "righe_di_servizio": ["^I[IV]I?[-.][A-G]?[.]? ?Uniform [A-Z].{5,90}$"],
+      "righe_di_servizio": [
+        "^I[IV]I?[-.][A-G]?[.]? ?Uniform [A-Z].{5,90}$"
+      ],
       "scarta_testo_ruotato": true,
       "nota": "18/12/2026: scarta_testo_ruotato perché l'avviso verticale \"This publication is available free of charge from https://doi.org/…\" esce capovolto e si incolla ai nomi delle voci (\"eerf convex curve\")."
     },
@@ -840,7 +847,14 @@
       "url_verificato": false,
       "diritti": "JCGM/BIPM: documento liberamente scaricabile; testo riportato come citazione con fonte",
       "id": "jcgm-100-2008",
-      "righe_di_servizio": ["^_{20,}$", "^\\* Footnote to the 2008 version:$", "^The ISO 31 series is under revision as a series of", "^already been published\\.\\)$", "^The third edition of the vocabulary was published in 2008, under the title JCGM 200:2008", "^metrology — Basic and general concepts and associated terms \\(VIM\\)\\.$"],
+      "righe_di_servizio": [
+        "^_{20,}$",
+        "^\\* Footnote to the 2008 version:$",
+        "^The ISO 31 series is under revision as a series of",
+        "^already been published\\.\\)$",
+        "^The third edition of the vocabulary was published in 2008, under the title JCGM 200:2008",
+        "^metrology — Basic and general concepts and associated terms \\(VIM\\)\\.$"
+      ],
       "ente": "JCGM (BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP, OIML)",
       "titolo": "JCGM 100:2008 - Evaluation of measurement data - Guide to the expression of uncertainty in measurement (GUM), Annex B definizioni",
       "edizione": "2008 (con correzioni 2010)",
@@ -1560,6 +1574,409 @@
       "in_vigore": true,
       "url_verificato": false,
       "tolleranza_spazi": 1.5
+    },
+    {
+      "id": "de-ptb-a-12-02",
+      "ente": "PTB - Physikalisch-Technische Bundesanstalt (istituto nazionale di metrologia della Germania)",
+      "titolo": "PTB-A 12.02 - Rotlichtüberwachungsanlagen",
+      "edizione": "giugno 2024",
+      "lingua_originale": "de",
+      "url": "https://oar.ptb.de/files/download/681c53ee53218de84f08e92c",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: documento pubblicato da un istituto pubblico di metrologia; testo riportato come citazione con fonte",
+      "controllo_contenuto": "PTB-A",
+      "sezione": "Begriffsbestimmungen",
+      "termine_unico": "Messdaten",
+      "ritaglio": {
+        "da": "(?m)^\\s*Messdaten:",
+        "a": "(?m)^\\s*(?:Messeinheit|Mess- und Auswer|Messende)\\b"
+      },
+      "colonna_unica": true,
+      "senza_tabelle": true,
+      "righe_di_servizio": [
+        "^Seite \\d+ von \\d+.*$",
+        "^\\s*\\d{1,3}\\s*$",
+        "^PTB-A 12\\.\\d\\d.*$",
+        "^https?://doi\\.org/\\S+.*$"
+      ]
+    },
+    {
+      "id": "de-ptb-a-12-03",
+      "ente": "PTB - Physikalisch-Technische Bundesanstalt (istituto nazionale di metrologia della Germania)",
+      "titolo": "PTB-A 12.03 - Verkehrs-Kontrollsysteme (stationär, transportabel)",
+      "edizione": "ottobre 2019",
+      "lingua_originale": "de",
+      "url": "https://oar.ptb.de/files/download/681c524e53218de84f08e7c2",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: documento pubblicato da un istituto pubblico di metrologia; testo riportato come citazione con fonte",
+      "controllo_contenuto": "PTB-A",
+      "sezione": "Begriffsbestimmungen",
+      "termine_unico": "Messdaten",
+      "ritaglio": {
+        "da": "(?m)^\\s*Messdaten:",
+        "a": "(?m)^\\s*(?:Messeinheit|Mess- und Auswer|Messende)\\b"
+      },
+      "colonna_unica": true,
+      "senza_tabelle": true,
+      "righe_di_servizio": [
+        "^Seite \\d+ von \\d+.*$",
+        "^\\s*\\d{1,3}\\s*$",
+        "^PTB-A 12\\.\\d\\d.*$",
+        "^https?://doi\\.org/\\S+.*$"
+      ]
+    },
+    {
+      "id": "de-ptb-a-12-06",
+      "ente": "PTB - Physikalisch-Technische Bundesanstalt (istituto nazionale di metrologia della Germania)",
+      "titolo": "PTB-A 12.06 - Laserhandmessgeräte",
+      "edizione": "maggio 2022",
+      "lingua_originale": "de",
+      "url": "https://www.ptb.de/cms/fileadmin/internet/fachabteilungen/abteilung_1/1.3_kinematik/1.31/PTB-Anforderungen/PTB-A_12.06_2022-05_510.20220624.pdf",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: documento pubblicato da un istituto pubblico di metrologia; testo riportato come citazione con fonte",
+      "controllo_contenuto": "PTB-A",
+      "sezione": "Begriffsbestimmungen",
+      "termine_unico": "Messdaten",
+      "ritaglio": {
+        "da": "(?m)^\\s*Messdaten:",
+        "a": "(?m)^\\s*(?:Messeinheit|Mess- und Auswer|Messende)\\b"
+      },
+      "colonna_unica": true,
+      "senza_tabelle": true,
+      "righe_di_servizio": [
+        "^Seite \\d+ von \\d+.*$",
+        "^\\s*\\d{1,3}\\s*$",
+        "^PTB-A 12\\.\\d\\d.*$",
+        "^https?://doi\\.org/\\S+.*$"
+      ]
+    },
+    {
+      "id": "de-ptb-a-12-07",
+      "ente": "PTB - Physikalisch-Technische Bundesanstalt (istituto nazionale di metrologia della Germania)",
+      "titolo": "PTB-A 12.07 - Weg-Zeit-Messgeräte mit Helligkeitssensoren",
+      "edizione": "luglio 2022",
+      "lingua_originale": "de",
+      "url": "https://www.ptb.de/cms/fileadmin/internet/fachabteilungen/abteilung_1/1.3_kinematik/1.31/PTB-Anforderungen/PTB-A_12.07_2022-07_510.20220920.pdf",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: documento pubblicato da un istituto pubblico di metrologia; testo riportato come citazione con fonte",
+      "controllo_contenuto": "PTB-A",
+      "sezione": "Begriffsbestimmungen",
+      "termine_unico": "Messdaten",
+      "ritaglio": {
+        "da": "(?m)^\\s*Messdaten:",
+        "a": "(?m)^\\s*(?:Messeinheit|Mess- und Auswer|Messende)\\b"
+      },
+      "colonna_unica": true,
+      "senza_tabelle": true,
+      "righe_di_servizio": [
+        "^Seite \\d+ von \\d+.*$",
+        "^\\s*\\d{1,3}\\s*$",
+        "^PTB-A 12\\.\\d\\d.*$",
+        "^https?://doi\\.org/\\S+.*$"
+      ]
+    },
+    {
+      "id": "de-ptb-a-12-08",
+      "ente": "PTB - Physikalisch-Technische Bundesanstalt (istituto nazionale di metrologia della Germania)",
+      "titolo": "PTB-A 12.08 - Weg-Zeit-Messgeräte mit Induktionsschleifen",
+      "edizione": "aprile 2024",
+      "lingua_originale": "de",
+      "url": "https://oar.ptb.de/files/download/681c53e053218de84f08e91d",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: documento pubblicato da un istituto pubblico di metrologia; testo riportato come citazione con fonte",
+      "controllo_contenuto": "PTB-A",
+      "sezione": "Begriffsbestimmungen",
+      "termine_unico": "Messdaten",
+      "ritaglio": {
+        "da": "(?m)^\\s*Messdaten:",
+        "a": "(?m)^\\s*(?:Messeinheit|Mess- und Auswer|Messende)\\b"
+      },
+      "colonna_unica": true,
+      "senza_tabelle": true,
+      "righe_di_servizio": [
+        "^Seite \\d+ von \\d+.*$",
+        "^\\s*\\d{1,3}\\s*$",
+        "^PTB-A 12\\.\\d\\d.*$",
+        "^https?://doi\\.org/\\S+.*$"
+      ]
+    },
+    {
+      "id": "de-ptb-a-12-09",
+      "ente": "PTB - Physikalisch-Technische Bundesanstalt (istituto nazionale di metrologia della Germania)",
+      "titolo": "PTB-A 12.09 - Weg-Zeit-Messgeräte mit Drucksensoren",
+      "edizione": "novembre 2019",
+      "lingua_originale": "de",
+      "url": "https://www.ptb.de/cms/fileadmin/internet/fachabteilungen/abteilung_1/1.3_kinematik/1.31/PTB-Anforderungen/PTB-A_12.09_Drucksensoren_510.20200127D.pdf",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: documento pubblicato da un istituto pubblico di metrologia; testo riportato come citazione con fonte",
+      "controllo_contenuto": "PTB-A",
+      "sezione": "Begriffsbestimmungen",
+      "termine_unico": "Messdaten",
+      "ritaglio": {
+        "da": "(?m)^\\s*Messdaten:",
+        "a": "(?m)^\\s*(?:Messeinheit|Mess- und Auswer|Messende)\\b"
+      },
+      "colonna_unica": true,
+      "senza_tabelle": true,
+      "righe_di_servizio": [
+        "^Seite \\d+ von \\d+.*$",
+        "^\\s*\\d{1,3}\\s*$",
+        "^PTB-A 12\\.\\d\\d.*$",
+        "^https?://doi\\.org/\\S+.*$"
+      ]
+    },
+    {
+      "id": "de-ptb-a-12-14",
+      "ente": "PTB - Physikalisch-Technische Bundesanstalt (istituto nazionale di metrologia della Germania)",
+      "titolo": "PTB-A 12.14 - Laserhandmessgeräte für Wasserfahrzeuge",
+      "edizione": "maggio 2022",
+      "lingua_originale": "de",
+      "url": "https://oar.ptb.de/files/download/681c537d53218de84f08e891",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: documento pubblicato da un istituto pubblico di metrologia; testo riportato come citazione con fonte",
+      "controllo_contenuto": "PTB-A",
+      "sezione": "Begriffsbestimmungen",
+      "termine_unico": "Messdaten",
+      "ritaglio": {
+        "da": "(?m)^\\s*Messdaten:",
+        "a": "(?m)^\\s*(?:Messeinheit|Mess- und Auswer|Messende)\\b"
+      },
+      "colonna_unica": true,
+      "senza_tabelle": true,
+      "righe_di_servizio": [
+        "^Seite \\d+ von \\d+.*$",
+        "^\\s*\\d{1,3}\\s*$",
+        "^PTB-A 12\\.\\d\\d.*$",
+        "^https?://doi\\.org/\\S+.*$"
+      ]
+    },
+    {
+      "id": "de-ptb-a-12-15",
+      "ente": "PTB - Physikalisch-Technische Bundesanstalt (istituto nazionale di metrologia della Germania)",
+      "titolo": "PTB-A 12.15 - Video-Uhren (stationär, semistationär, transportabel)",
+      "edizione": "luglio 2025",
+      "lingua_originale": "de",
+      "url": "https://oar.ptb.de/files/download/688b2e3476c686d02a048f16",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "libero: documento pubblicato da un istituto pubblico di metrologia; testo riportato come citazione con fonte",
+      "controllo_contenuto": "PTB-A",
+      "sezione": "Begriffsbestimmungen",
+      "termine_unico": "Messdaten",
+      "ritaglio": {
+        "da": "(?m)^\\s*Messdaten:",
+        "a": "(?m)^\\s*(?:Messeinheit|Mess- und Auswer|Messende)\\b"
+      },
+      "colonna_unica": true,
+      "senza_tabelle": true,
+      "righe_di_servizio": [
+        "^Seite \\d+ von \\d+.*$",
+        "^\\s*\\d{1,3}\\s*$",
+        "^PTB-A 12\\.\\d\\d.*$",
+        "^https?://doi\\.org/\\S+.*$"
+      ]
+    },
+    {
+      "id": "welmec-7-2-2023-de",
+      "ente": "WELMEC - Cooperazione europea in metrologia legale",
+      "titolo": "WELMEC Leitfaden 7.2 - Softwareleitfaden (versione tedesca)",
+      "edizione": "2023",
+      "lingua_originale": "de",
+      "url": "https://www.welmec.org/welmec/documents/guides/7.2/2023/WELMEC_Guide_7.2_2023__GErman_translation_.pdf",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "WELMEC: documento pubblicato liberamente; testo riportato come citazione con fonte",
+      "controllo_contenuto": "Softwareleitfaden",
+      "sezione": "Terminologie",
+      "termine_unico": "Messdaten",
+      "ritaglio": {
+        "da": "(?m)^\\s*Messdaten \\(measurement data\\):",
+        "a": "(?m)^\\s*(?:Messfehler|Messabweichung|Mess\\w+|Metadaten\\w*)(?: \\([^)\\n]*\\))?:"
+      },
+      "righe_di_servizio": [
+        "^\\s*\\d{1,3}\\s*$",
+        "^WELMEC (?:Guide|Leitfaden) 7\\.2.*$"
+      ]
+    },
+    {
+      "id": "cz-unmz-welmec-7-2-2025",
+      "ente": "ÚNMZ - Úřad pro technickou normalizaci, metrologii a státní zkušebnictví (ufficio statale ceco di metrologia)",
+      "titolo": "WELMEC Guide 7.2 - Softwarová příručka (traduzione ceca pubblicata da ÚNMZ)",
+      "edizione": "2025",
+      "lingua_originale": "cs",
+      "url": "https://unmz.gov.cz/wp-content/uploads/welmec-guide-7-2-2025-cz.pdf",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "WELMEC: documento pubblicato liberamente; testo riportato come citazione con fonte",
+      "controllo_contenuto": "Softwarová",
+      "sezione": "Terminologie",
+      "termine_unico": "Měřicí data",
+      "ritaglio": {
+        "da": "(?m)^\\s*Měřicí data \\(Measurement data\\):",
+        "a": "(?m)^\\s*Metadata o měření \\("
+      },
+      "righe_di_servizio": [
+        "^\\s*\\d{1,3}\\s*$",
+        "^WELMEC (?:Guide|Leitfaden) 7\\.2.*$"
+      ]
+    },
+    {
+      "id": "ru-coomet-oiml-d31-2019",
+      "ente": "COOMET - cooperazione metrologica euro-asiatica (traduzione coordinata da VNIIMS, Russia)",
+      "titolo": "OIML D 31:2019 - Общие требования к средствам измерений с программным управлением (traduzione russa, che si dichiara non ufficiale)",
+      "edizione": "OIML D 31 edizione 2019, traduzione 2023",
+      "lingua_originale": "ru",
+      "url": "https://www.oiml.org/en/publications/other-language-translations/russian/coomet/oiml-d31-2019-ru-2023.pdf",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "OIML: documento pubblicato liberamente; testo riportato come citazione con fonte",
+      "controllo_contenuto": "КООМЕТ",
+      "sezione": "3.1.31",
+      "termine_unico": "Измерительные данные",
+      "ritaglio": {
+        "da": "(?m)^\\s*3\\.1\\.31\\s+Измерительные данные",
+        "a": "(?m)^\\s*3\\.1\\.32\\b"
+      },
+      "righe_di_servizio": [
+        "^\\s*\\d{1,3}\\s*$"
+      ]
+    },
+    {
+      "id": "uz-nim-oiml-d31-2019",
+      "ente": "Istituto nazionale di metrologia dell'Uzbekistan (nim.uz)",
+      "titolo": "OIML D 31:2019 - Общие требования к программно-управляемым средствам измерений (edizione in russo)",
+      "edizione": "OIML D 31 edizione 2019",
+      "lingua_originale": "ru",
+      "url": "https://nim.uz/wp-content/uploads/2023/07/OIML-D-31-R-2019.pdf",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": false,
+      "diritti": "OIML: documento pubblicato liberamente; testo riportato come citazione con fonte",
+      "controllo_contenuto": "OIML",
+      "sezione": "3.1.31",
+      "termine_unico": "Измерительные данные",
+      "ritaglio": {
+        "da": "(?m)^\\s*3\\.1\\.31\\s+Измерительные данные",
+        "a": "(?m)^\\s*3\\.1\\.32\\b"
+      },
+      "righe_di_servizio": [
+        "^\\s*\\d{1,3}\\s*$",
+        "^OIML D 31.*$"
+      ]
+    },
+    {
+      "id": "ca-mc-software-en",
+      "ente": "Measurement Canada / Mesures Canada (metrologia legale del Canada)",
+      "titolo": "Requirements for the evaluation of software in software-controlled measuring devices",
+      "edizione": "bozza in consultazione, non definitiva (data di emissione non ancora indicata)",
+      "lingua_originale": "en",
+      "url": "https://ised-isde.canada.ca/site/measurement-canada/en/consultations/requirements-evaluation-software-software-controlled-measuring-devices",
+      "url_alternativi": [
+        "https://ised-isde.canada.ca/site/measurement-canada/en/requirements-evaluation-software-software-controlled-measuring-devices"
+      ],
+      "formato": "html",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": false,
+      "url_verificato": false,
+      "diritti": "libero: documento di un ente pubblico, riproducibile citando la fonte",
+      "controllo_contenuto": "Measurement data",
+      "sezione": "Terminology",
+      "termine_unico": "Measurement data",
+      "ritaglio": {
+        "da": "(?m)^\\s*Measurement data\\s*$",
+        "a": "(?m)^\\s*Measurement result\\s*$"
+      }
+    },
+    {
+      "id": "ca-mc-software-fr",
+      "ente": "Measurement Canada / Mesures Canada (metrologia legale del Canada)",
+      "titolo": "Exigences pour l'évaluation des logiciels des appareils de mesure commandés par logiciel (versione francese)",
+      "edizione": "bozza in consultazione, non definitiva (data di emissione non ancora indicata)",
+      "lingua_originale": "fr",
+      "url": "https://ised-isde.canada.ca/site/mesures-canada/fr/consultations/requirements-for-the-evaluation-of-software-in-software-controlled-measuring-devices",
+      "url_alternativi": [],
+      "formato": "html",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": false,
+      "url_verificato": false,
+      "diritti": "libero: documento di un ente pubblico, riproducibile citando la fonte",
+      "controllo_contenuto": "données de mesure",
+      "sezione": "Terminologie",
+      "termine_unico": "données de mesure",
+      "ritaglio": {
+        "da": "(?m)^\\s*données de mesure\\s*$",
+        "a": "(?m)^\\s*Durabilité\\s*$"
+      }
     }
   ]
 }
