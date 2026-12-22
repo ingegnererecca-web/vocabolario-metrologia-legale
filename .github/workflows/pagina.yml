@@ -43,6 +43,7 @@ jobs:
           if git cat-file -e origin/aggiornamento-automatico:sito/vocabolario.js 2>/dev/null; then
             git show origin/aggiornamento-automatico:sito/vocabolario.js > /tmp/pagina/vocabolario.js
             git show origin/aggiornamento-automatico:sito/vocabolario.json > /tmp/pagina/vocabolario.json
+            for f in confronti.js versione.json; do git show origin/aggiornamento-automatico:sito/$f > /tmp/pagina/$f 2>/dev/null || rm -f /tmp/pagina/$f; done
             git show origin/aggiornamento-automatico:sito/index.html > /tmp/pagina/index_ramo.html || true
             # riquadri della fonte (ritagli dei documenti originali): li usa anche la copia su recca.info
             git archive origin/aggiornamento-automatico sito/ritagli 2>/dev/null | tar -x -C /tmp && mv /tmp/sito/ritagli /tmp/pagina/ritagli || echo "nessun ritaglio ancora"

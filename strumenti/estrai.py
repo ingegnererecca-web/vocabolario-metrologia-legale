@@ -40,6 +40,35 @@ def _pulisci(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+# Titolo di capitolo o di gruppo rimasto in coda all'ultima voce prima del titolo ("CAPO II⏎ACCREDITAMENTO",
+# "4. Classification of measuring instruments", "PERFORMANCE TERMS", "SECCIÓN 3⏎NORMALIZACIÓN", "Section III-B4. …"):
+# non è parte della definizione (regola 4: né una parola in meno né una in più della fonte)
+_TITOLO_IN_CODA = re.compile(
+    r"(?m)^[ \t]*(?:(?:CAPO|Capo|CAP[IÍ]TULO|SECCI[OÓ]N|SEZIONE|CHAPTER|TITOLO|T[IÍ]TULO)[ \t\xa0]+[A-Z]{0,2}\d*[A-Z]*\b[^\n;]{0,120}$"
+    r"|Section[ \t]+[IVX]+-[A-Z]\d+(?:\.\d+)?\."
+    r"|Figure[ \t]+\d+[ \t]*$"
+    r"|(?:[A-Z][ \t]*\n[ \t]*)?Fig\.[ \t]+\d+[ \t]+[A-Z][a-z]"  # didascalia di un disegno
+    r"|\d{1,2}\.\d{1,2}\.[ \t]+[A-Z][a-z]+(?:[ \t]+[a-z]+){1,6}[ \t]*$(?=\n[A-Z])"  # «4.2. Permitted weighing instruments⏎A weighing…»
+    r"|\d{1,2}\.[ \t]+[A-Z][a-z]+(?:[ \t]+[a-z]+){2,8}[ \t]*$(?=\s*\Z))")
+_RIGA_MAIUSCOLA_IN_CODA = re.compile(r"(?<=[.;:)\]a-z])[ \t]*\n[ \t]*(?:\d{1,2}[ \t]+)?[A-ZÀ-Ý]{4,}(?:[ \t,&’'-]+[A-ZÀ-Ý]{2,}){1,8}[ \t]*\s*\Z")
+
+
+def _senza_titoli_in_coda(corpo: str) -> str:
+    """Toglie il titolo che segue l'ultima voce di un gruppo. Lavora sulle righe del documento, prima che
+    gli a capo spariscano; la prima riga (il termine) non si tocca mai."""
+    prima = corpo.find("\n", 1)
+    if prima < 0:
+        return corpo
+    for m in _TITOLO_IN_CODA.finditer(corpo, prima + 1):
+        # se prima c'è una parentesi ancora aperta è un rimando dentro la frase («(see NIST Handbook 130, UPLR⏎Section IV-A6. …)»)
+        if corpo.count("(", 0, m.start()) <= corpo.count(")", 0, m.start()):
+            corpo = corpo[:m.start()]
+            break
+    pulito = re.sub(r"\[\[PAGINA \d+\]\]\s*\Z", "", corpo)
+    m = _RIGA_MAIUSCOLA_IN_CODA.search(pulito, prima)
+    return pulito[:m.start()] if m else corpo
+
+
 _NUM_ART = r"([A-Z]?\d+(?:\s*-?\s*(?:bis|ter|quater|quinquies))?)"
 _TIT_PAR = r"\s*\.?\s*\(\s*[^)\n]{2,80}\)\s*\.?\s*(?:—|-|–)?"
 ART_TITOLO = re.compile(
@@ -103,7 +132,7 @@ def atto_ue_definizioni(testo: str, fonte: dict) -> list[dict]:
             risultati.append({
                 "numero": v.group(1),
                 "termine": _pulisci(v.group(2)),
-                "testo_verbatim": _pulisci(blocco[v.start():fine_voce]),
+                "testo_verbatim": _pulisci(_senza_titoli_in_coda(blocco[v.start():fine_voce].lstrip())),
                 "riferimento": f"{articolo}, punto {v.group(1)}",
                 "pagina": None,
                 "estratto_fonte": _estratto(testo, inizio + v.start(), inizio + fine_voce),
@@ -233,7 +262,7 @@ def atto_it_definizioni(testo: str, fonte: dict) -> list[dict]:
             risultati.append({
                 "numero": re.sub(r"\s+", "", v.group(1)),
                 "termine": termine,
-                "testo_verbatim": _pulisci(blocco[v.start():fine_voce]),
+                "testo_verbatim": _pulisci(_senza_titoli_in_coda(blocco[v.start():fine_voce].lstrip())),
                 "riferimento": f"{articolo}, lettera {re.sub(r'\\s+', '', v.group(1))})",
                 "pagina": None,
                 "estratto_fonte": _estratto(testo, inizio + v.start(), inizio + fine_voce),
@@ -258,7 +287,7 @@ def vocabolario_numerato(testo: str, fonte: dict) -> list[dict]:
         corpo = testo[v.start():fine_voce]
         # La voce finisce dove cominciano note, esempi o rimandi: quelli restano nell'estratto
         corpo = re.split(r"(?m)^\s*(NOTE|Note|NOTA|EXAMPLE|Example|ESEMPIO|Esempio|\[OIML|\[JCGM|\[ISO|\[IEC)\b", corpo)[0]
-        definizione = _pulisci(corpo)
+        definizione = _pulisci(_senza_titoli_in_coda(corpo))
         if len(definizione) < 15:
             continue
         # Termine spezzato su due righe ("metrological compatibility of" / "measurement results", VIM 2.47):
@@ -321,8 +350,15 @@ def terminologia_oiml(testo: str, fonte: dict) -> list[dict]:
         return m2.start() if m2 else fine_capitolo
 
     spezzoni = []
+    ultimo = 0
     for i, m in enumerate(capitoli):
         if re.search(r"(?i)terminolog|\bterms\b|definition", m.group(2)):
+            # un capitolo «2 Terminology 3.2 …» che viene dopo il capitolo 3 è una riga della tabella delle revisioni
+            # in fondo al documento (R 126-1), non un secondo capitolo di definizioni
+            if m.group(1).isdigit():
+                if spezzoni and int(m.group(1)) < ultimo:
+                    continue
+                ultimo = int(m.group(1))
             fine = capitoli[i + 1].start() if i + 1 < len(capitoli) else len(testo)
             spezzoni.append((m.end(), fine_sezione(m.end(), fine)))
     if not spezzoni:
@@ -515,7 +551,7 @@ def _voci_sezione(testo: str, inizio_sez: int, fine_sez: int) -> list[dict]:
         fine_voce = voci[j + 1].start() if j + 1 < len(voci) else len(sezione)
         corpo = sezione[v.end():fine_voce]
         corpo = re.split(r"(?m)^\s*(NOTE|Note|NOTA|EXAMPLE|Example|Examples|ESEMPIO|Esempio|\[OIML|\[JCGM|\[ISO|\[IEC)\b", corpo)[0]
-        definizione = _pulisci(corpo)
+        definizione = _pulisci(_senza_titoli_in_coda(corpo))
         if len(definizione) < 15:  # sottotitoli come "T.1 General definitions"
             continue
         if sembra_un_requisito(definizione):
@@ -537,14 +573,13 @@ def glossario_alfabetico(testo: str, fonte: dict) -> list[dict]:
     """Glossari alfabetici come l'Appendix D del NIST Handbook 44:
     'termine. – definizione [riferimenti]' con il termine a inizio riga; la voce dura fino alla voce dopo.
     I titoli di lettera (una riga con la sola lettera) e le intestazioni di pagina non sono voci."""
-    testo = re.sub(r"(?m)^\s*[A-Z]\s*$\n?", "", testo)  # titoli di lettera (A, B, C...)
-    voce = re.compile(r"(?m)^([A-Za-z][^\n]{0,90}?)\.\s*[–—-]\s+(?=\S)")
+    voce = re.compile(r"(?m)^[“\"]?([A-Za-z][^\n]{0,90}?)\.\s*[–—-]\s+(?=\S)")
     voci = list(voce.finditer(testo))
     risultati = []
     for j, v in enumerate(voci):
         fine = voci[j + 1].start() if j + 1 < len(voci) else len(testo)
-        corpo = testo[v.start():fine]
-        termine = _pulisci(v.group(1))
+        corpo = re.sub(r"(?:\n[ \t]*(?:[A-Z]|\[\[PAGINA \d+\]\])?[ \t]*)+\Z", "", testo[v.start():fine])  # titolo di lettera (A, B, C...)
+        termine = _pulisci(re.sub(r"[“”\"]", "", v.group(1)))
         if len(termine) < 2 or len(_pulisci(corpo)) < 20:
             continue
         risultati.append({
@@ -584,15 +619,19 @@ def _sezioni_definizioni_generiche(testo: str, fonte: dict) -> list[tuple[str, i
 
 # Stile «"termine" means ...» delle leggi di lingua inglese (Regno Unito, Canada, India, Sudafrica, Australia)
 _VOCE_VIRGOLETTE = re.compile(
-    r"(?m)^\s*(?:\(?[a-z]{1,3}\)|\(\d{1,3}\))?\s*(?:[“\"]|‘‘|‘)\s*([^”\"’]{2,100}?)\s*(?:[”\"]|’’|’)\s*(?=,|\s+or\s+[“\"‘]|\s*(?:means|includes|has|in relation|shall|is|are|refers|does not)\b)"
+    r"(?m)^\s*(?:\(?[a-z]{1,3}\)|\(\d{1,3}\))?\s*(?:[“\"]|‘‘|‘)\s*([^”\"’]{2,100}?)\s*(?:[”\"]|’’|’)\s*(?=,|\s+or\s+[“\"‘]|\s*(?:means|includes|has|in relation|shall|is|are|refers|does not|with its grammatical variations)\b"
+    r"|\s*[—–]\s*\([a-z]\)\s*(?:means|includes)\b)"  # legge sudafricana: «‘‘measuring instrument’’—⏎(a) means any…»
     r"|^\s*([a-z][\w\s()/,'’-]{1,60}?)\s*\n\s*(?=(?:means|includes|has the (?:same )?meaning)\b)"
     # testo integrale canadese (laws-lois.justice.gc.ca): «dealer means any person…», «measure, when used as a verb, includes…»
     r"|^([a-z][\w ()/'’-]{1,60}?)(?:, when used as an? (?:verb|noun)[^\n]{0,40}?)? (?=(?:means|includes)\b)"
 )
 # Stile «1. Termine: definizione» / «a. termine: definizione» / «1° terme : définition» (tedesco, olandese, svizzero, spagnolo, francese)
 # Dopo una lettera può esserci il numero di una nota a piè di pagina ("a. 9 strumento di misurazione:" su Fedlex)
+# Real Decreto spagnolo: le lettere comprendono «ñ)» e «añ)», e dopo «termine» può venire una parentesi o una virgola
+# («Modificación» (de un instrumento de medida): …; «Organismo autorizado…», entidad…)
 _VOCE_ELENCO = re.compile(
-    r"(?m)^\s*(?:([a-z]{1,2})\s*[.)°]\s*(?:\d{1,2}\s+)?|(\d{1,3}|[ivx]{1,5})\s*[.)°]\s*)\n?\s*[„«\"“‘]?([^:„“«»\"”\n]{2,100}?)[“»\"”’]?\s*:"
+    r"(?m)^\s*(?:([a-zñ]{1,2})\s*[.)°]\s*(?:\d{1,2}\s+)?|(\d{1,3}|[ivx]{1,5})\s*[.)°]\s*)\n?\s*"
+    r"(?:«([^»\n]{2,100})»(?:\s*\([^)\n]{2,60}\)\s*:|\s*,)|[„«\"“‘]?([^:„“«»\"”\n]{2,100}?)[“»\"”’]?\s*:)"
 )
 # Stile «III-A1.1. Termine. – definizione» / «1.1. Term. - definition» dei manuali NIST (Handbook 130)
 _VOCE_NUMERO_TRATTINO = re.compile(r"(?m)^\s*(?:[A-Z]{1,4}-)?[A-Z]?\d+(?:\.\d+)*\.?\s+([A-Z][^\n]{1,90}?)\.\s*[–—-]\s+(?=\S)")
@@ -669,6 +708,14 @@ def _definizione_breve_chiara(resto: str) -> bool:
     return len("".join(parole)) >= 12 and any(p in _PAROLE_GRAMMATICALI for p in parole)
 
 
+def _senza_codice(testo: str) -> str:
+    return re.sub(r"\W+", "", re.sub(r"^[IVX]+-[A-Z]\d*(?:\.\d+)+", "", testo)).lower()
+
+
+def _senza_lettera(testo: str) -> str:
+    return _senza_codice(re.sub(r"^[a-zñ]{1,3}\)", "", testo))
+
+
 def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
     """Lettore generale per leggi e manuali in varie lingue. La fonte può indicare lo stile
     (virgolette, elenco, numero_trattino); se non lo indica si prova ogni stile e si tiene quello che trova più voci.
@@ -727,7 +774,19 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
                 m_fine = re.compile(r"\n[ \t]*\n|\n\[\[").search(blocco, v.end(), fine)
                 if m_fine:
                     fine = m_fine.start()
-            corpo = _pulisci(blocco[v.start():fine].replace("[[VOCE]]", ""))
+            intero = blocco[v.start():fine]
+            # leggi inglesi, australiane, sudafricane: il comma seguente ("(2) For the purposes of this section…")
+            # non fa parte dell'ultima voce dell'elenco
+            m_comma = re.search(r"\n[ \t]*(?:\d{0,2}[ \t]*\.?[ \t]*[—–-]?[ \t]*)?\((?:[2-9]|1\d|1A)\)\s+[A-Z]", intero)
+            if m_comma and m_comma.start() > 20 and "(1)" not in intero[:m_comma.start()] and "virgolette" in (richiesti or ["virgolette"]):
+                # e nemmeno la parentesi di modifica che apre il comma seguente («[ F49 (1A) …», leggi britanniche)
+                intero = re.sub(r"\[\s*F\d+\s*\Z", "", intero[:m_comma.start()])
+            if "virgolette" in (richiesti or ["virgolette"]):
+                intero = re.sub(r"\n\s*\d{1,3}\.\s*\Z", "", intero)  # numero dell'articolo seguente, da solo su una riga
+            inizio = len(intero) - len(intero.lstrip())
+            corpo = _pulisci(_senza_titoli_in_coda(intero[inizio:]).replace("[[VOCE]]", ""))
+            if re.search(r"\bEMC-\d+\.\d+ (?:Amended|Added)\b", corpo):  # tabella delle modifiche in fondo al NIST HB 130
+                continue
             if len(termine) < 2 or len(corpo) < len(termine) + 10 or len(termine) > 100 or len(termine.split()) > 12 or sembra_un_requisito(corpo[len(termine):].lstrip(" :\"”»")):
                 continue
             risultati.append({
@@ -745,6 +804,17 @@ def definizioni_generiche(testo: str, fonte: dict) -> list[dict]:
     per_termine: dict = {}
     for r in risultati:
         k = r["termine"].lower()
+        codice = re.match(r"[IVX]+-[A-Z]\d*(?:\.\d+)+", r["testo_verbatim"])
+        if codice and k in per_termine and _senza_codice(per_termine[k]["testo_verbatim"]) != _senza_codice(r["testo_verbatim"]):
+            # NIST Handbook 130: ogni regolamento modello ha il suo elenco («Package» in III-A1.7 e in IV-A2.1):
+            # sono definizioni diverse e restano tutte, con il numero della sezione nel riferimento
+            r["riferimento"] = f"{fonte.get('sezione', 'definizioni')}, {codice.group(0)}, voce \"{r['termine']}\""
+            k = f"{k} {codice.group(0)}"
+        lettera = re.match(r"([a-zñ]{1,3})\)", r["testo_verbatim"])
+        if fonte.get("tieni_omonimi") and lettera and k in per_termine and _senza_lettera(per_termine[k]["testo_verbatim"]) != _senza_lettera(r["testo_verbatim"]):
+            # decreto spagnolo: «Mensurando» è definito all'articolo 2 e, con altre parole, nell'allegato
+            r["riferimento"] = f"{fonte.get('sezione', 'definizioni')} (secondo elenco), lettera {lettera.group(1)}), voce \"{r['termine']}\""
+            k = f"{k} {lettera.group(1)}"
         if k not in per_termine or len(r["testo_verbatim"]) > len(per_termine[k]["testo_verbatim"]):
             per_termine[k] = r
     return list(per_termine.values())
@@ -925,7 +995,7 @@ def arera_definizioni(testo: str, fonte: dict) -> list[dict]:
             risultati.append({
                 "numero": lettera,
                 "termine": termine,
-                "testo_verbatim": _pulisci(blocco[v.start():fine_voce]),
+                "testo_verbatim": _pulisci(_senza_titoli_in_coda(blocco[v.start():fine_voce].lstrip())),
                 "riferimento": riferimento,
                 "pagina": _pagina_di(testo, inizio + v.start()),
                 "estratto_fonte": _estratto(testo, inizio + v.start(), inizio + fine_voce),
@@ -941,7 +1011,39 @@ def arera_definizioni(testo: str, fonte: dict) -> list[dict]:
     return list(per_termine.values())
 
 
+def glossario_titoli(testo: str, fonte: dict) -> list[dict]:
+    """Glossario senza numeri né tabella (WELMEC 10.4): il termine sta da solo su una riga e la definizione comincia
+    alla riga dopo con un articolo («Conversion Factor⏎The quotient of…») o con le parole di fonte["altri_inizi"].
+    La sezione va da fonte["inizio"] a fonte["fine"]; fonte["fine_voce"] chiude una voce prima di un commento."""
+    a = re.search(fonte["inizio"], testo)
+    if not a:
+        return []
+    b = re.compile(fonte["fine"]).search(testo, a.end())
+    sezione = testo[a.end():b.start() if b else len(testo)]
+    voce = re.compile(r"(?m)^(?!Notes?\b)([A-Z][^\n:]{2,74}[^\n.,;:])[ \t]*\n(?=(?:An?|The)[ ][a-z]"
+                      + (f"|{fonte['altri_inizi']}" if fonte.get("altri_inizi") else "") + ")")
+    voci = [v for v in voce.finditer(sezione)
+            if re.search(r"(?:^|[.)\]:]|\]\])\s*\Z", sezione[max(0, v.start() - 80):v.start()])]
+    risultati = []
+    for j, v in enumerate(voci):
+        fine = voci[j + 1].start() if j + 1 < len(voci) else len(sezione)
+        corpo = re.split(r"(?m)^\s*(?:NOTE\b|Notes?\b" + (f"|{fonte['fine_voce']}" if fonte.get("fine_voce") else "") + ")", sezione[v.start():fine])[0]
+        corpo = re.sub(r"\[\[PAGINA \d+\]\]", "", corpo)
+        termine = _pulisci(re.sub(r"\s*\((?:OIML|in OIML)[^)]*\)", "", v.group(1)))
+        risultati.append({
+            "numero": None,
+            "termine": termine,
+            "testo_verbatim": _pulisci(corpo),
+            "titolo_ammesso": True,  # nel glossario anche «Examination» è un termine definito, non un titolo di servizio
+            "riferimento": f"{fonte.get('sezione', 'Definitions')}, voce \"{termine}\"",
+            "pagina": _pagina_di(testo, a.end() + v.start()),
+            "estratto_fonte": _estratto(testo, a.end() + v.start(), a.end() + v.start() + len(corpo)),
+        })
+    return risultati
+
+
 ESTRATTORI = {
+    "glossario_titoli": glossario_titoli,
     "arera_definizioni": arera_definizioni,
     "unita_oiml_definizioni": unita_oiml_definizioni,
     "unita_ue_definizioni": unita_ue_definizioni,
@@ -1027,7 +1129,7 @@ def definizione_chiara(voce: dict) -> bool:
     testo = (voce.get("testo_verbatim") or "").strip()
     if not termine or not testo:
         return False
-    if re.sub(r"[^a-z ]", "", termine.lower()).strip() in _TITOLI_DI_SERVIZIO:
+    if re.sub(r"[^a-z ]", "", termine.lower()).strip() in _TITOLI_DI_SERVIZIO and not voce.get("titolo_ammesso"):
         return False
     if _frammento_di_frase(termine):
         return False

@@ -195,6 +195,7 @@
         "^—\\s*\\d+\\s*—?$",
         "^\\d{1,2}-\\d{1,2}-\\d{4}\\s+GAZZETTA UFFICIALE.*$",
         "^.*REPUBBLICA ITALIANA\\s+Serie generale\\s*-\\s*n\\.\\s*\\d+$",
+        "^ˆ\\s*\\d+\\s*ˆ$",
         "^\\d{1,3}$"
       ],
       "legature": true,
@@ -557,6 +558,7 @@
       "url_verificato": false,
       "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
       "id": "in-lma-2009",
+      "righe_di_servizio": ["^1\\. 1st April, 2011, vide notification No\\.", "^II, Sec\\. 3\\(ii\\)\\.$"],
       "ente": "India (Parlamento)",
       "titolo": "The Legal Metrology Act, 2009 (No. 1 of 2010), section 2 (Definitions)",
       "edizione": "testo su indiacode.nic.in",
@@ -580,6 +582,7 @@
       "url_verificato": false,
       "diritti": "libero: atto ufficiale di un ente pubblico, riproducibile citando la fonte",
       "id": "za-lma-2014",
+      "righe_di_servizio": ["^\\d{1,2}$"],
       "ente": "Sudafrica (Parlamento)",
       "titolo": "Legal Metrology Act, 2014 (Act No. 9 of 2014), section 1 (Definitions)",
       "edizione": "Government Gazette n. 37661 del 19 maggio 2014",
@@ -589,6 +592,7 @@
         "https://www.gov.za/sites/default/files/gcis_document/201409/37661gon385.pdf"
       ],
       "stile": "virgolette",
+      "numeri_di_riga": true,
       "sezione": "section 1",
       "scarta_pagine": "Mulayo wa Muelo wa|Mulayo wa Mulauli",
       "controllo_contenuto": "Legal Metrology"
@@ -611,6 +615,7 @@
       "stile": "codice_punto",
       "sezione": "Definitions",
       "controllo_contenuto": "Uniform Weights and Measures Law",
+      "righe_di_servizio": ["^I[IV]I?[-.][A-G]?[.]? ?Uniform [A-Z].{5,90}$"],
       "scarta_testo_ruotato": true,
       "nota": "18/12/2026: scarta_testo_ruotato perché l'avviso verticale \"This publication is available free of charge from https://doi.org/…\" esce capovolto e si incolla ai nomi delle voci (\"eerf convex curve\")."
     },
@@ -675,6 +680,7 @@
         "https://www.boe.es/eli/es/rd/2016/06/03/244/con"
       ],
       "stile": "elenco",
+      "tieni_omonimi": true,
       "sezione": "Definiciones",
       "controllo_contenuto": "Metrología",
       "righe_di_servizio": [
@@ -834,6 +840,7 @@
       "url_verificato": false,
       "diritti": "JCGM/BIPM: documento liberamente scaricabile; testo riportato come citazione con fonte",
       "id": "jcgm-100-2008",
+      "righe_di_servizio": ["^_{20,}$", "^\\* Footnote to the 2008 version:$", "^The ISO 31 series is under revision as a series of", "^already been published\\.\\)$", "^The third edition of the vocabulary was published in 2008, under the title JCGM 200:2008", "^metrology — Basic and general concepts and associated terms \\(VIM\\)\\.$"],
       "ente": "JCGM (BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP, OIML)",
       "titolo": "JCGM 100:2008 - Evaluation of measurement data - Guide to the expression of uncertainty in measurement (GUM), Annex B definizioni",
       "edizione": "2008 (con correzioni 2010)",
@@ -990,6 +997,7 @@
         "^—\\s*\\d+\\s*—?$",
         "^\\d{1,2}-\\d{1,2}-\\d{4}\\s+GAZZETTA UFFICIALE.*$",
         "^.*REPUBBLICA ITALIANA\\s+Serie generale\\s*-\\s*n\\.\\s*\\d+$",
+        "^ˆ\\s*\\d+\\s*ˆ$",
         "^\\d{1,3}$"
       ],
       "legature": true,
@@ -1504,6 +1512,30 @@
         "^\\s*Allegato [A-Z]\\s*$",
         "^\\s*-?\\s*\\d{1,3}\\s*-?\\s*$"
       ]
+    },
+    {
+      "id": "welmec-guida-10-4",
+      "ente": "WELMEC - Cooperazione europea in metrologia legale",
+      "titolo": "WELMEC Guide 10.4 (2006)",
+      "edizione": "2006",
+      "categoria": "guida",
+      "lingua_originale": "en",
+      "testo_ufficiale_italiano": false,
+      "url": "https://www.welmec.org/welmec/documents/guides/10.4/Withdrawn_10.4_Testing_of_Electronic_Calculators_with_Conversion_Function_and_Devices.pdf",
+      "url_alternativi": [],
+      "url_pagina": "https://www.welmec.org/guides-and-publications/guides/",
+      "formato": "pdf",
+      "colonne": 1,
+      "estrattore": "glossario_titoli",
+      "nota": "22/12/2026: guida ritirata, con «For reference purposes only» in diagonale su ogni pagina: il lettore ora toglie quella scritta. I termini stanno da soli su una riga, senza numero.",
+      "diritti": "da chiarire: guida WELMEC; breve citazione con fonte",
+      "in_vigore": true,
+      "url_verificato": false,
+      "sezione": "2 Definitions, abbreviations and symbols",
+      "inizio": "(?m)^2 Definitions, abbreviations and symbols[ \\t]*$",
+      "fine": "(?m)^Applied symbols",
+      "altri_inizi": "systematic examination|Instruments connected|Devices, connected|Class of accuracy",
+      "fine_voce": "The proposed approach"
     }
   ]
 }

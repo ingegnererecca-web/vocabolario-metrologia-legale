@@ -228,3 +228,16 @@ personale). Ogni 10 minuti il flusso impara.yml copia le correzioni nuove in dat
 giro che riaddestra la rete riusando i documenti già scaricati. Le segnalazioni GitHub (correzioni.yml) restano valide.
 Sotto la ricerca, dopo "N termini trovati su N", resta un solo collegamento: "Considerazioni della RETE NEURALE" (apre la vista #rete). I collegamenti a GitHub, Novità e ⚙ GitHub sono tolti dalla pagina (richiesta di Maurizio, 17/12 20:59).
 - 17/12/2026 sera (Maurizio: "ancora non c'è dato di misura, perché?"): singolare e plurale contano uguale ("dato" trova "dati", "bilance" trova "bilancia"); le varianti registrate nella scheda (alias_altre_lingue, alias) valgono come nome del termine; il termine con il nome uguale a quanto scritto va in cima all'elenco.
+
+## Regola 41 - Verificatore indipendente (22/12/2026, Maurizio: "ottimizza il vocabolario con un verificatore indipendente. se ci sono errori correggi")
+Dopo ogni giro strumenti/verificatore_indipendente.py ricontrolla tutto il vocabolario senza usare il codice che lo costruisce: legge
+le prove archiviate con un altro programma (pdftotext), ricalcola l'impronta di ogni prova e cerca ogni definizione nel documento.
+- Esiti: identica; stesse lettere (cambiano solo gli spazi); altro ordine (stesse parole, impaginazione a colonne); parole diverse.
+- Errori gravi (il giro li scrive nel registro e vanno guardati prima di pubblicare): impronta sbagliata, parole diverse, parole vietate nella pagina.
+- Segnala inoltre: simboli illeggibili, intestazioni di pagina, parole incollate, titoli in coda, traduzioni o spiegazioni mancanti.
+- Il rapporto è dati/rapporto_verificatore.json. Un errore si corregge nel lettore, mai a mano nel testo ufficiale.
+- La pagina si apre con un file leggero (strumenti/alleggerisci.py): i confronti tra fonti stanno in sito/confronti.js e si caricano solo
+  quando si apre una scheda; sito/versione.json dice alla pagina quale versione dei dati usare.
+- Campi nuovi di dati/fonti.json: numeri_di_riga (toglie i numeri di riga del margine), tieni_omonimi (stesso termine definito in due
+  articoli), estrattore glossario_titoli con inizio, fine, altri_inizi, fine_voce (glossari senza numeri, WELMEC 10.4).
+- Se cambia il lettore si aumenta _VERSIONE_LETTURA in scarica_fonti.py, e per le definizioni cambiate si aggiorna la traduzione.

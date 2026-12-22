@@ -21,6 +21,7 @@ from bs4 import BeautifulSoup
 
 from comune import (CACHE, DATI, REGISTRO_SCARICAMENTI, adesso, carica_fonti, file_cache,
                     file_testo, impronta, leggi_json, scrivi_json)
+from simboli import correggi_pagina
 
 INTESTAZIONI = {
     "User-Agent": "VocabolarioMetrologiaLegale/1.0 (programma di verifica delle fonti; https://github.com/ingegnererecca-web/vocabolario-metrologia-legale)",
@@ -53,10 +54,10 @@ _RIGHE_DI_SERVIZIO_COMUNI = [
 ]
 
 
-_CAMPI_LETTURA = ("colonne", "colonna_unica", "senza_tabelle", "lingue_colonne", "tolleranza_spazi", "scarta_testo_ruotato", "legature", "righe_di_servizio", "formato", "ricuci_sillabe", "scarta_pagine")
+_CAMPI_LETTURA = ("colonne", "colonna_unica", "senza_tabelle", "lingue_colonne", "tolleranza_spazi", "scarta_testo_ruotato", "legature", "righe_di_servizio", "formato", "ricuci_sillabe", "scarta_pagine", "numeri_di_riga")
 
 
-_VERSIONE_LETTURA = 5  # 4: colonne riconosciute da sole in ogni PDF; 2: scarto dei caratteri inclinati (filigrana diagonale della Gazzetta 2007); 3: sillabe ricucite in tutti i PDF
+_VERSIONE_LETTURA = 6  # 6: simboli rimessi come stampati, intestazioni ripetute tolte, parole incollate divise; 4: colonne riconosciute da sole in ogni PDF; 2: scarto dei caratteri inclinati (filigrana diagonale della Gazzetta 2007); 3: sillabe ricucite in tutti i PDF
 
 
 def impronta_lettura(fonte: dict) -> str:
@@ -67,6 +68,92 @@ def impronta_lettura(fonte: dict) -> str:
     # versione del lettore: si alza quando cambia il modo di leggere i PDF, così la cache si rinnova
     base["versione_lettura"] = _VERSIONE_LETTURA
     return hashlib.sha256(_json.dumps(base, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
+
+
+def _riga_mascherata(testo: str) -> str:
+    return re.sub(r"\d+", "#", re.sub(r"\s+", "", testo))
+
+
+def _righe_ai_margini(pagina) -> list[tuple[str, float, float]]:
+    """Le righe stampate nel margine alto e basso della pagina (un decimo dell'altezza ciascuno):
+    testo con i numeri mascherati, bordo superiore e inferiore."""
+    alto, basso = pagina.height * 0.10, pagina.height * 0.90
+    dentro = [c for c in pagina.chars if c["bottom"] <= alto or c["top"] >= basso]
+    righe: list[list] = []
+    for c in sorted((c for c in dentro if (c.get("text") or "").strip()), key=lambda c: (c["bottom"], c["x0"])):
+        if righe and abs(c["bottom"] - righe[-1][0]["bottom"]) <= 2.5:
+            righe[-1].append(c)
+        else:
+            righe.append([c])
+    return [(_riga_mascherata("".join(c["text"] for c in sorted(r, key=lambda c: c["x0"]))),
+             min(c["top"] for c in r), max(c["bottom"] for c in r)) for r in righe]
+
+
+def intestazioni_ripetute(margini: list[list[tuple[str, float, float]]]) -> set[str]:
+    """Intestazioni e piè di pagina: righe dei margini che tornano uguali (a parte i numeri) su almeno tre pagine
+    e almeno una pagina su dieci ("OIML R 125: 1998 (E)", "17-3-2007 Supplemento ordinario alla GAZZETTA UFFICIALE…",
+    "Handbook 44 – 2026 Appendix D", "- 7 -"). Sono impaginazione, non testo: lasciate lì finirebbero in mezzo alle definizioni.
+    Le righe corte di sole parole ("Note", "Term Definition") e i numeri di voce ("3.12") non si toccano."""
+    from collections import Counter
+    quante = Counter(r for pagina in margini for r in {m[0] for m in pagina})
+    soglia = max(3, len(margini) * 0.10)
+    ripetute = set()
+    for riga, n in quante.items():
+        lettere = len(re.findall(r"[^\W\d_]", riga))
+        if n < soglia or "#.#" in riga and lettere < 4 or re.search(r"(?i)term.*definition", riga):
+            continue
+        if lettere >= 8 or (lettere >= 4 and "#" in riga) or (lettere == 0 and "#" in riga and n >= len(margini) * 0.4):
+            ripetute.add(riga)
+    return ripetute
+
+
+def _senza_intestazioni(pagina, margini, ripetute: set[str]):
+    fasce = [(su, giu) for riga, su, giu in margini if riga in ripetute]
+    if not fasce:
+        return pagina
+    alto, basso = pagina.height * 0.10, pagina.height * 0.90
+    return pagina.filter(lambda o: o.get("object_type") != "char" or not (o["bottom"] <= alto or o["top"] >= basso)
+                         or not any(su - 1 <= o["top"] and o["bottom"] <= giu + 1 for su, giu in fasce))
+
+
+_SCRITTA_DI_TRAVERSO = re.compile(r"(?i)reference ?purposes? ?only|withdrawn|superseded|obsolete")
+
+
+def _senza_scritta_di_traverso(pagina):
+    """Le guide WELMEC ritirate hanno «Withdrawn - for reference purposes only» stampato in diagonale su ogni pagina:
+    le sue lettere finirebbero dentro le parole («measurinug», «meterinog»). Si tolgono solo le lettere davvero ruotate
+    (non il corsivo, che è solo inclinato) e solo se insieme formano quella scritta."""
+    def ruotata(o):
+        m = o.get("matrix") or (1, 0, 0, 1, 0, 0)
+        return o.get("object_type") == "char" and abs(m[1]) > 0.05 and abs(m[2]) > 0.05
+    scritta = re.sub(r"\s+", " ", "".join(c["text"] for c in pagina.chars if ruotata(c)))
+    return pagina.filter(lambda o: not ruotata(o)) if _SCRITTA_DI_TRAVERSO.search(scritta) else pagina
+
+
+_LEGATURE = {"ﬀ": "ff", "ﬃ": "ffi", "ﬄ": "ffl", "ﬁ": "fi", "ﬂ": "fl", "ﬅ": "st", "ﬆ": "st"}
+
+
+def _dividi_parole_incollate(riga: list) -> list[str]:
+    """Riga con parole incollate ("propertyofapairofrandomvariables", OIML G 1-102): se una parola è lunghissima
+    si rilegge tutta la riga guardando lo spazio bianco tra una lettera e l'altra (più di un settimo del corpo)."""
+    incollata = any(re.search(r"[a-zà-ÿ]{20,}", w["text"]) for w in riga)
+    nuove = []
+    for w in riga:
+        pezzi, pezzo, prima = [], "", None
+        for c in w.get("chars") or []:
+            if prima is not None:
+                corpo = max(c.get("size") or 10, prima.get("size") or 10)
+                # anche in una riga normale: tra due caratteri diversi ("b" corsivo e "and" tondo, "14th" e "CGPM")
+                # lo spazio stretto è uno spazio vero
+                cambia = c.get("fontname") != prima.get("fontname") or abs((c.get("size") or 0) - (prima.get("size") or 0)) > 1
+                lettere = c["text"].isalpha() and prima["text"].isalnum()
+                if c["x0"] - prima["x1"] > 0.14 * corpo and (incollata or (cambia and lettere)):
+                    pezzi.append(pezzo)
+                    pezzo = ""
+            pezzo += _LEGATURE.get(c["text"], c["text"])
+            prima = c
+        nuove.extend([*pezzi, pezzo] if pezzi else [w["text"]])
+    return nuove
 
 
 def _divisione_colonne(pagina) -> float:
@@ -108,7 +195,7 @@ def _carattere_dritto(c) -> bool:
     return abs(m[1]) < 0.01 and abs(m[2]) < 0.01 and bool(c.get("upright", True))
 
 
-def _testo_due_colonne_stessa_lingua(pagina, tolleranza_spazi: float = 3, scarta_ruotato: bool = False) -> str:
+def _testo_due_colonne_stessa_lingua(pagina, tolleranza_spazi: float = 3, scarta_ruotato: bool = False, numeri_di_riga: bool = False) -> str:
     """Pagina a due colonne nella stessa lingua (Gazzetta Ufficiale).
 
     Prima si decide se la pagina è davvero a due colonne: lo è se tra le parole di sinistra
@@ -126,20 +213,29 @@ def _testo_due_colonne_stessa_lingua(pagina, tolleranza_spazi: float = 3, scarta
         # ("T Definizioni", "1. Z Ai fini", "dCella"). pdfplumber le considera "dritte" perché
         # l'inclinazione non è di 90 gradi: si guardano i termini di rotazione della matrice.
         pagina = pagina.filter(lambda o: o.get("object_type") != "char" or _carattere_dritto(o))
-    parole = pagina.extract_words(keep_blank_chars=False, use_text_flow=False, x_tolerance=tolleranza_spazi) or []
+    parole = pagina.extract_words(keep_blank_chars=False, use_text_flow=False, x_tolerance=tolleranza_spazi, return_chars=True) or []
+    if tolleranza_spazi == 3 and _parole_incollate(" ".join(w["text"] for w in parole)):
+        # alcuni PDF (JCGM 102, GUM 6, legge sudafricana) hanno spazi strettissimi: con la tolleranza normale le parole
+        # escono incollate ("forarandomvariableX"); si rilegge la pagina con una tolleranza più fine
+        parole = pagina.extract_words(keep_blank_chars=False, use_text_flow=False, x_tolerance=1.5, return_chars=True) or parole
     if not parole:
         return ""
+    if numeri_di_riga:
+        # legge sudafricana: ogni cinque righe il margine porta il numero della riga (5, 10, 15…), che non è testo
+        bordo = sorted(w["x1"] for w in parole if not w["text"].isdigit())
+        bordo = bordo[int(len(bordo) * 0.98) - 1] if bordo else pagina.width
+        parole = [w for w in parole if not (w["text"].isdigit() and int(w["text"]) % 5 == 0 and w["x0"] > bordo)]
     meta = _divisione_colonne(pagina)
     righe = _righe_per_linea_di_base(parole)
     sinistre = sorted(w["x1"] for w in parole if w["x1"] <= meta)
     destre = sorted(w["x0"] for w in parole if w["x0"] >= meta)
     if len(sinistre) < 10 or len(destre) < 10:
-        return "\n".join(" ".join(w["text"] for w in ws) for ws in righe)
+        return "\n".join(" ".join(_dividi_parole_incollate(ws)) for ws in righe)
     bordo_sx = sinistre[int(len(sinistre) * 0.98) - 1]
     bordo_dx = destre[int(len(destre) * 0.02)]
     striscia = bordo_dx - bordo_sx
     if striscia < 6:  # nessuna striscia bianca: pagina a tutta larghezza
-        return "\n".join(" ".join(w["text"] for w in ws) for ws in righe)
+        return "\n".join(" ".join(_dividi_parole_incollate(ws)) for ws in righe)
     # Controprova: in una pagina davvero a due colonne quasi nessuna riga di testo attraversa la striscia;
     # in una pagina a tutta larghezza la maggior parte delle righe la attraversa (anche se per caso uno spazio
     # tra due parole cade lì). Senza questa prova le pagine a tutta larghezza con margini irregolari
@@ -148,7 +244,7 @@ def _testo_due_colonne_stessa_lingua(pagina, tolleranza_spazi: float = 3, scarta
     if len(righe_di_testo) >= 6:
         non_attraversano = sum(1 for ws in righe_di_testo if not any(w["x0"] < meta < w["x1"] for w in ws))
         if non_attraversano < 0.9 * len(righe_di_testo):
-            return "\n".join(" ".join(w["text"] for w in ws) for ws in righe)
+            return "\n".join(" ".join(_dividi_parole_incollate(ws)) for ws in righe)
     # una parola "entra" nella striscia solo se la occupa per più di un quarto
     dentro_sx, dentro_dx = bordo_sx + striscia * 0.25, bordo_dx - striscia * 0.25
     intere, sx, dx = [], [], []
@@ -158,12 +254,12 @@ def _testo_due_colonne_stessa_lingua(pagina, tolleranza_spazi: float = 3, scarta
         a_cavallo = [w for w in ws if w["x0"] < meta < w["x1"]]
         nella_striscia = [w for w in ws if (dentro_sx < w["x1"] < bordo_dx) or (bordo_sx < w["x0"] < dentro_dx)]
         if a_cavallo or nella_striscia:
-            intere.append(" ".join(w["text"] for w in ws))
+            intere.append(" ".join(_dividi_parole_incollate(ws)))
         else:
             if a_sinistra:
-                sx.append(" ".join(w["text"] for w in a_sinistra))
+                sx.append(" ".join(_dividi_parole_incollate(a_sinistra)))
             if a_destra:
-                dx.append(" ".join(w["text"] for w in a_destra))
+                dx.append(" ".join(_dividi_parole_incollate(a_destra)))
     return "\n".join(intere + sx + dx)
 
 
@@ -217,7 +313,17 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
     sinistra, destra = [], []
     tabella_aperta = False
     with pdfplumber.open(io.BytesIO(contenuto)) as pdf:
+        margini = [_righe_ai_margini(correggi_pagina(p)) for p in pdf.pages]
+        ripetute = intestazioni_ripetute(margini)
+        sp = re.compile(fonte["scarta_pagine"]) if fonte.get("scarta_pagine") else None
         for n, pagina in enumerate(pdf.pages, start=1):
+            # pagine da scartare per intero (legge sudafricana: le pagine in tshivenda si alternano a quelle inglesi
+            # e si riconoscono dall'intestazione, quindi si guardano prima di toglierla);
+            # il segno [[PAGINA n]] resta, così la numerazione non cambia
+            if sp and sp.search(pagina.extract_text() or ""):
+                sinistra.append(f"\n[[PAGINA {n}]]\n")
+                continue
+            pagina = _senza_scritta_di_traverso(_senza_intestazioni(pagina, margini[n - 1], ripetute))
             if not fonte.get("senza_tabelle"):
                 righe_tabella, tabella_aperta = _righe_tabella_termini(pagina, tabella_aperta)
                 if righe_tabella:
@@ -235,19 +341,10 @@ def testo_da_pdf(contenuto: bytes, fonte: dict | None = None) -> str:
                 # pagina per pagina (molti PDF OIML, es. D 2 e R 136-1, sono a due colonne senza che il registro lo dica);
                 # una pagina a tutta larghezza resta intera. "colonna_unica": true nel registro spegne il riconoscimento.
                 tolleranza = float(fonte.get("tolleranza_spazi", 3))
-                testo_pagina = _testo_due_colonne_stessa_lingua(pagina, tolleranza, bool(fonte.get("scarta_testo_ruotato")))
-                if _parole_incollate(testo_pagina) and "tolleranza_spazi" not in fonte:
-                    # alcuni PDF (JCGM 102, GUM 6) hanno spazi strettissimi: con la tolleranza normale le parole
-                    # escono incollate ("forarandomvariableX"); si rilegge la pagina con una tolleranza più fine
-                    testo_pagina = _testo_due_colonne_stessa_lingua(pagina, 1.5, bool(fonte.get("scarta_testo_ruotato")))
+                testo_pagina = _testo_due_colonne_stessa_lingua(pagina, tolleranza, bool(fonte.get("scarta_testo_ruotato")), bool(fonte.get("numeri_di_riga")))
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + testo_pagina)
             else:
                 sinistra.append(f"\n[[PAGINA {n}]]\n" + (pagina.extract_text() or ""))
-    if fonte.get("scarta_pagine"):
-        # pagine da scartare per intero (legge sudafricana: le pagine in tshivenda si alternano a quelle inglesi);
-        # il segno [[PAGINA n]] resta, così la numerazione non cambia
-        sp = re.compile(fonte["scarta_pagine"])
-        sinistra = [p if not sp.search(p) else p.split("\n", 2)[0] + "\n" + p.split("\n", 2)[1] + "\n" for p in sinistra]
     if colonne == 2 and fonte.get("lingue_colonne"):
         # bilingue: tutta la colonna sinistra (prima lingua), poi tutta la destra
         testo = "".join(sinistra) + "\n[[COLONNA DESTRA]]\n" + "".join(destra)

@@ -88,6 +88,12 @@ jobs:
         run: python strumenti/novita.py --precedente /tmp/vocabolario_precedente.json
       - name: "Riquadro della fonte: ritaglio del documento originale con la definizione evidenziata"
         run: python strumenti/ritagli.py || echo "ritagli non riusciti, la pagina mostra solo il collegamento alla fonte"
+      - name: File leggeri per la pagina (la pagina scarica 8 MB e non più 60)
+        run: python strumenti/alleggerisci.py
+      - name: Verificatore indipendente (rilegge le prove archiviate con un altro programma, dati/rapporto_verificatore.json)
+        run: |
+          sudo apt-get install -y -q poppler-utils > /dev/null || echo "poppler già presente o non installabile"
+          python strumenti/verificatore_indipendente.py || echo "verificatore: ci sono definizioni da guardare, vedi il rapporto"
       - name: Assaggi dei testi per la messa a punto degli estrattori
         run: python strumenti/diagnostica.py
       - name: Controllo di copertura (nessun termine definito deve mancare, regola di Maurizio del 17/12)
@@ -98,7 +104,7 @@ jobs:
         run: |
           git config user.name "vocabolario-bot"
           git config user.email "vocabolario-bot@users.noreply.github.com"
-          git add dati/fonti_caricate dati/termini dati/candidati dati/diagnostica dati/rete dati/traduzioni.json dati/dubbi_traduzione.json dati/lingue_traduzione.json dati/novita.json dati/archivio.json dati/fonti_scoperte.json dati/rapporto_verifica.json dati/rapporto_copertura.json dati/rapporto_qualita.json dati/qualita_non_termini.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/vocabolario.json sito/ritagli
+          git add dati/fonti_caricate dati/termini dati/candidati dati/diagnostica dati/rete dati/traduzioni.json dati/dubbi_traduzione.json dati/lingue_traduzione.json dati/novita.json dati/archivio.json dati/fonti_scoperte.json dati/rapporto_verifica.json dati/rapporto_copertura.json dati/rapporto_qualita.json dati/rapporto_verificatore.json dati/qualita_non_termini.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/confronti.js sito/versione.json sito/vocabolario.json sito/ritagli
           if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
           git commit -m "Aggiornamento automatico: fonti, candidati, verifica, incongruenze"
           if ! git push --force origin HEAD:aggiornamento-automatico; then

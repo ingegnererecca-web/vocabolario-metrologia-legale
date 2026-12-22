@@ -90,9 +90,6 @@
   .estratto .intest { font-family: system-ui, sans-serif; font-size:.8rem; color:var(--grigio); margin-bottom:8px; }
   button.estr { font-size:.85rem; padding:6px 12px; border-radius:6px; border:1px solid var(--blu2); background:#fff; color:var(--blu2); cursor:pointer; margin-top:8px; }
   button.estr:hover { background:#e9f0fa; }
-  .github { margin-top:18px; padding-top:12px; border-top:1px solid var(--bordo); font-size:.9rem; }
-  .github a { display:inline-block; margin:4px 8px 4px 0; padding:6px 12px; border:1px solid var(--bordo); border-radius:6px; color:var(--blu2); text-decoration:none; background:#fff; }
-  .github a:hover { background:#e9f0fa; }
   .identiche { margin-top:8px; padding-top:8px; border-top:1px dashed var(--bordo); }
   .elenco .orig { color:var(--grigio); font-weight:normal; font-size:.85em; }
   .git { border:1px solid var(--bordo); border-radius:8px; padding:10px 14px; margin-bottom:12px; background:#fff; font-size:.9rem; }
@@ -191,17 +188,6 @@
     </select>
   </div>
   <div class="conteggio"><span id="conteggio"></span> · <a href="#rete">Considerazioni della RETE NEURALE</a></div>
-  <div class="git" id="gitPannello" hidden>
-    <div id="gitStato">Leggo lo stato dell'ultimo giro…</div>
-    <div class="riga"><button type="button" id="gitAvvia">▶ Avvia un giro di aggiornamento adesso</button>
-      <span class="vuoto">Scarica le fonti, rilegge le definizioni, riaddestra la rete. Serve la chiave.</span></div>
-    <div class="riga"><label for="gitToken">Chiave personale GitHub (facoltativa):</label>
-      <input id="gitToken" type="password" placeholder="github_pat_… (permesso: Actions in scrittura su questo repository)" autocomplete="off">
-      <button type="button" id="gitSalva">Salva</button></div>
-    <div class="vuoto">I pulsanti Giusta/Sbagliata non hanno bisogno della chiave: la correzione parte da sola e la rete la impara alla lezione successiva. La chiave serve solo per avviare un giro completo a mano e resta solo nel suo navigatore.
-      Chiave: <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com → Settings → Developer settings → Fine-grained tokens</a>.</div>
-    <div id="gitEsito" class="esito"></div>
-  </div>
   <div class="griglia">
     <nav class="elenco" id="elenco" aria-label="Elenco dei termini"></nav>
     <article class="scheda" id="scheda"><p class="vuoto">Scelga un termine dall'elenco o scriva nella casella di ricerca.</p></article>
@@ -209,7 +195,7 @@
 </main>
 <footer>
   "Definizione ufficiale" = testo copiato dalla fonte, senza modifiche. "Spiegazione della redazione" = testo scritto per aiutare a capire, non ha valore di legge.<br>
-  <span id="generato"></span> · <span id="origine"></span>
+  <span id="generato"></span> <span id="origine"></span>
 </footer>
 <script src="vocabolario.js"></script>
 <script src="disegni.js"></script>
@@ -217,12 +203,10 @@
 <script>
 (function () {
   "use strict";
-  var PROPRIETARIO = "ingegnererecca-web", NOME_REPO = "vocabolario-metrologia-legale", RAMO_DATI = "aggiornamento-automatico";
-  var REPO = "https:" + "//github.com/" + PROPRIETARIO + "/" + NOME_REPO;
-  var API = "https:" + "//api.github.com/repos/" + PROPRIETARIO + "/" + NOME_REPO;
-  var DATI_VIVI = "https:" + "//raw.githubusercontent.com/" + PROPRIETARIO + "/" + NOME_REPO + "/" + RAMO_DATI + "/sito/vocabolario.json";
+  var PROPRIETARIO = "ingegnererecca-web", NOME_REPO = "vocabolario-metrologia-legale";
+  var PAGINA_DATI = "https:" + "//" + PROPRIETARIO + ".github.io/" + NOME_REPO + "/";  // copia che si aggiorna da sola a ogni giro
+  var BASE_DATI = "";
   var $ = function (id) { return document.getElementById(id); };
-  var G = { token: localStorage.getItem("vocabolario_token") || "" };
 
   function avvia(V, origine) {
   var NOMI_LINGUA = { it:"italiano", en:"inglese", fr:"francese", de:"tedesco", es:"spagnolo", pt:"portoghese", ru:"russo", zh:"cinese", ja:"giapponese", nl:"olandese", pl:"polacco", hr:"croato", sv:"svedese", da:"danese", fi:"finlandese", cs:"ceco", sk:"slovacco", sl:"sloveno", hu:"ungherese", ro:"rumeno", el:"greco", bg:"bulgaro", af:"afrikaans", ko:"coreano", ar:"arabo", tr:"turco" };
@@ -512,7 +496,8 @@
     h += d.testo_ufficiale_italiano ? '<span class="etichetta neutro">testo ufficiale italiano</span>'
                                     : '<span class="etichetta neutro">testo originale in ' + esc(NOMI_LINGUA[d.lingua] || d.lingua || "?") + '</span>';
     if (f.in_vigore === false) h += '<span class="etichetta no">non in vigore</span>';
-    if (d.citazione) h += '<span class="etichetta neutro" title="' + esc(d.citazione) + '">citazione con fonte (art. 70 l. 633/1941)</span>';
+    var cit = d.citazione || (V.fonti[d.fonte_id] || {}).citazione;
+    if (cit) h += '<span class="etichetta neutro" title="' + esc(cit) + '">citazione con fonte (art. 70 l. 633/1941)</span>';
     if (d.testo_ufficiale_italiano) {
       if (d.testo_verbatim) h += '<div class="verbatim">' + evidenzia(d.testo_verbatim, q) + '</div>';
       else h += '<div class="vuoto">' + esc(d.testo_nascosto_motivo || "Testo non disponibile.") + '</div>';
@@ -543,7 +528,7 @@
       var k = "estr-" + Math.random().toString(36).slice(2, 9);
       h += '<button class="estr" type="button" data-apre="' + k + '">📄 Mostra l\'estratto della fonte originale</button>';
       h += '<div class="estratto" id="' + k + '"><div class="intest">Estratto copiato dal documento scaricato' +
-           (d.pagina ? ', pag. ' + esc(d.pagina) : '') + (d.verifica && d.verifica.sha256_documento ? ' · impronta SHA-256 ' + esc(d.verifica.sha256_documento.slice(0, 12)) + '…' : '') +
+           (d.pagina ? ', pag. ' + esc(d.pagina) : '') + (d.impronta ? ' · impronta SHA-256 ' + esc(d.impronta) + '…' : '') +
            '. La parte evidenziata è la definizione; prima e dopo c\'è il testo che la circonda nel documento.</div>' +
            (e.prima ? '…' + esc(e.prima) + ' ' : '') + '<span class="def">' + esc(e.definizione) + '</span>' + (e.dopo ? ' ' + esc(e.dopo) + '…' : '') + '</div>';
     } else {
@@ -554,8 +539,8 @@
     return h;
   }
 
-  // Correzione con un clic: la pagina la manda da sola al sito (correzione.php), senza aprire GitHub.
-  // Ogni 10 minuti GitHub la raccoglie, la scrive in dati/correzioni.jsonl e fa ripartire la lezione della rete.
+  // Correzione con un clic: la pagina la manda da sola al sito (correzione.php), con un clic.
+  // Ogni 10 minuti il programma la raccoglie, la scrive in dati/correzioni.jsonl e fa ripartire la lezione della rete.
   function correzione(esito, scheda, fonteId, riferimento, termine, testo, nomeFonte) {
     var c = { esito: esito, scheda: scheda || null, fonte_id: fonteId, riferimento: riferimento, termine: termine || "", testo: testo || "", fonte: nomeFonte || fonteId };
     CORR.push(c);
@@ -563,13 +548,30 @@
     return '<a href="#" class="' + (fatto ? "fatto" : "") + '" data-correzione="' + (CORR.length - 1) + '">' + (esito === "giusta" ? "👍 Giusta" : "👎 Sbagliata") + (fatto ? " ✔" : "") + '</a>';
   }
 
-  // Prova archiviata: il documento originale conservato in una release GitHub con la sua impronta SHA-256
+  // Prova archiviata: il documento originale conservato nell'archivio delle prove con la sua impronta SHA-256
   function prova(fonteId, breve) {
     var a = (V.archivio || {})[fonteId];
     if (!a || !a.url_prova) return breve ? '' : '<br><span class="vuoto">Prova archiviata: non ancora disponibile (arriva con il prossimo giro).</span>';
     var testo = '📎 ' + (breve ? 'prova' : 'Prova archiviata: ' + esc((a.formato || "file").toUpperCase()) + ' scaricato il ' + esc((a.quando || "").slice(0, 10)) +
       ', impronta SHA-256 ' + esc((a.sha256 || "").slice(0, 16)) + '…');
-    return (breve ? ' · ' : '<br>') + '<a href="' + esc(a.url_prova) + '" target="_blank" rel="noopener" title="Copia del documento originale conservata nell\'archivio GitHub, impronta SHA-256 ' + esc(a.sha256 || "") + '">' + testo + '</a>';
+    return (breve ? ' · ' : '<br>') + '<a href="' + esc(a.url_prova) + '" target="_blank" rel="noopener" title="Copia del documento originale conservata nell\'archivio delle prove, impronta SHA-256 ' + esc(a.sha256 || "") + '">' + testo + '</a>';
+  }
+
+  /* il confronto parola per parola si scarica solo quando si apre il suo pannello */
+  function riempiConfronti(box) {
+    confronti(function (tutti) {
+      var inc = tutti && tutti[box.getAttribute("data-confronti")];
+      if (!inc) { box.textContent = "Confronto non disponibile in questo momento: riprovi tra poco."; return; }
+      var ETI = { uguale: ["ok", "uguali"], parziale: ["no", "in parte diverse"], diversa: ["no", "diverse"], rimando: ["neutro", "una rimanda all'altra"] };
+      box.className = "";
+      box.innerHTML = inc.map(function (c) {
+          var e = ETI[c.esito] || ["neutro", c.esito];
+          return '<div style="margin-bottom:8px"><span class="etichetta ' + e[0] + '">' + e[1] + (c.somiglianza == null ? '' : ' (' + Math.round(c.somiglianza * 100) + '% simili)') + '</span> ' +
+            esc(c.fonte_1) + ' (' + esc(c.riferimento_1) + ') ↔ ' + esc(c.fonte_2) + ' (' + esc(c.riferimento_2) + ')' +
+            (c.solo_nella_prima && c.solo_nella_prima.length ? '<br><small>Solo nella prima: <i>' + esc(c.solo_nella_prima.join(", ")) + '</i></small>' : '') +
+            (c.solo_nella_seconda && c.solo_nella_seconda.length ? '<br><small>Solo nella seconda: <i>' + esc(c.solo_nella_seconda.join(", ")) + '</i></small>' : '') + '</div>';
+        }).join("");
+    });
   }
 
   function giudizio(s, d) {
@@ -719,18 +721,9 @@
       if (dis) pannello("dis", "Disegno e formula", dis);
     }
     if (s.differenze_tra_fonti) pannello("diff", "Differenze tra le fonti", spiegazione(s.differenze_tra_fonti.testo ? s.differenze_tra_fonti : { testo: s.differenze_tra_fonti }));
-    var inc = s.incongruenze_rilevate && s.incongruenze_rilevate.confronti;
-    if (inc && inc.length) {
-      var ETI = { uguale: ["ok", "uguali"], parziale: ["no", "in parte diverse"], diversa: ["no", "diverse"], rimando: ["neutro", "una rimanda all'altra"] };
-      var diverse = inc.filter(function (c) { return c.esito !== "uguale"; }).length;
-      pannello("conf", "Confronto tra le fonti", '<div class="box" style="margin-bottom:10px">' + (diverse ? 'Le fonti dicono cose in parte diverse (' + diverse + ' su ' + inc.length + ' confronti).' : 'Le fonti dicono la stessa cosa (' + inc.length + ' confronti).') + '</div>' +
-        inc.map(function (c) {
-          var e = ETI[c.esito] || ["neutro", c.esito];
-          return '<div style="margin-bottom:8px"><span class="etichetta ' + e[0] + '">' + e[1] + (c.somiglianza == null ? '' : ' (' + Math.round(c.somiglianza * 100) + '% simili)') + '</span> ' +
-            esc(c.fonte_1) + ' (' + esc(c.riferimento_1) + ') ↔ ' + esc(c.fonte_2) + ' (' + esc(c.riferimento_2) + ')' +
-            (c.solo_nella_prima && c.solo_nella_prima.length ? '<br><small>Solo nella prima: <i>' + esc(c.solo_nella_prima.join(", ")) + '</i></small>' : '') +
-            (c.solo_nella_seconda && c.solo_nella_seconda.length ? '<br><small>Solo nella seconda: <i>' + esc(c.solo_nella_seconda.join(", ")) + '</i></small>' : '') + '</div>';
-        }).join(""));
+    var nc = s.confronti;
+    if (nc && nc.quanti) {
+      pannello("conf", "Confronto tra le fonti", '<div class="box" style="margin-bottom:10px">' + (nc.diversi ? 'Le fonti dicono cose in parte diverse (' + nc.diversi + ' su ' + nc.quanti + ' confronti).' : 'Le fonti dicono la stessa cosa (' + nc.quanti + ' confronti).') + '</div><div data-confronti="' + esc(s.id) + '" class="vuoto">Carico il confronto parola per parola…</div>');
     }
     if ((s.termini_collegati || []).length) pannello("coll", "Termini collegati", '<div>' + s.termini_collegati.map(function (t) {
       return '<a href="#termine/' + encodeURIComponent(t) + '">' + esc(t) + '</a>'; }).join(" · ") + '</div>');
@@ -754,14 +747,6 @@
     des += '</div>';
     h += '<div class="sg">' + sin + '<div class="sg-graffa" aria-hidden="true"><svg></svg></div>' + des + '</div>';
     h += Object.keys(P).map(function (k) { return '<div class="sg-pannello" id="pan-' + k + '" data-titolo="' + esc(P[k].titolo) + '" hidden>' + P[k].html + '</div>'; }).join("");
-    var titolo = encodeURIComponent("[" + nomeTermine(s) + "] ");
-    var corpo = encodeURIComponent("Scheda: " + location.href + "\nFile: dati/termini/" + s.id + ".json\n\nChe cosa non va o che cosa propone (con la fonte esatta):\n");
-    h += '<div class="github"><b>Collabora su GitHub:</b> ' +
-      '<a href="' + REPO + '/issues/new?title=' + titolo + encodeURIComponent("segnalazione") + '&body=' + corpo + '&labels=segnalazione" target="_blank" rel="noopener">Segnala un errore</a>' +
-      '<a href="' + REPO + '/issues/new?title=' + titolo + encodeURIComponent("nuova fonte") + '&body=' + corpo + '&labels=fonte" target="_blank" rel="noopener">Proponi un\'altra fonte</a>' +
-      '<a href="' + REPO + '/edit/main/dati/termini/' + encodeURIComponent(s.id) + '.json" target="_blank" rel="noopener">Modifica la scheda</a>' +
-      '<a href="' + REPO + '/blob/main/dati/termini/' + encodeURIComponent(s.id) + '.json" target="_blank" rel="noopener">Vedi il file della scheda</a>' +
-      '<a href="' + REPO + '/commits/main/dati/termini/' + encodeURIComponent(s.id) + '.json" target="_blank" rel="noopener">Storia delle modifiche</a></div>';
     if (window.matchMedia && window.matchMedia("(max-width: 820px)").matches) {
       h = '<a class="torna" href="#" id="torna">← Torna all\'elenco</a>' + h;
     }
@@ -794,6 +779,7 @@
     var corpo = dlg.querySelector(".finestra-corpo"); corpo.innerHTML = "";
     pannelloAperto = { pan: pan, posto: pan.parentNode, dopo: pan.nextSibling };
     pan.hidden = false; corpo.appendChild(pan);
+    var daRiempire = pan.querySelector("[data-confronti].vuoto"); if (daRiempire) riempiConfronti(daRiempire);
     if (dlg.showModal) { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute("open", "");
   }
   function rimettiPannello() {
@@ -958,40 +944,7 @@
   daIndirizzo();
   }  // fine di avvia()
 
-  // ---- Interazione con GitHub -------------------------------------------------------
-  // Senza chiave: la pagina legge i dati pubblici (ultimo giro, dati vivi) e apre GitHub per le correzioni.
-  // Con una chiave personale (fine-grained token con permessi Actions: write e Issues: write su questo repository),
-  // salvata solo nel navigatore, la pagina avvia un giro e manda le correzioni senza uscire.
-  function chiama(percorso, metodo, corpo) {
-    var opz = { method: metodo || "GET", headers: { "Accept": "application/vnd.github+json" } };
-    if (G.token) opz.headers["Authorization"] = "Bearer " + G.token;
-    if (corpo) { opz.headers["Content-Type"] = "application/json"; opz.body = JSON.stringify(corpo); }
-    return fetch(API + percorso, opz).then(function (r) {
-      if (r.status === 204) return {};
-      return r.json().then(function (j) { if (!r.ok) throw new Error(j.message || ("HTTP " + r.status)); return j; });
-    });
-  }
-  function dici(msg, ok) { var e = $("gitEsito"); e.textContent = msg; e.className = "esito " + (ok ? "ok" : "no"); }
-  function statoGiro() {
-    chiama("/actions/workflows/aggiorna.yml/runs?per_page=1").then(function (j) {
-      var r = (j.workflow_runs || [])[0];
-      if (!r) { $("gitStato").textContent = "Nessun giro ancora eseguito."; return; }
-      var STATI = { success: "riuscito ✔", failure: "fallito ✖", cancelled: "annullato", in_progress: "in corso…", queued: "in coda…" };
-      var st = STATI[r.conclusion || r.status] || (r.conclusion || r.status);
-      $("gitStato").innerHTML = "Ultimo giro automatico: <b>" + esc(st) + "</b> (" + esc(r.created_at.slice(0, 16).replace("T", " ")) + " UTC) · " +
-        '<a href="' + esc(r.html_url) + '" target="_blank" rel="noopener">dettagli</a>';
-      if (r.status !== "completed") setTimeout(statoGiro, 30000);
-    }).catch(function (e) { $("gitStato").textContent = "Stato del giro non leggibile: " + e.message; });
-  }
-  function avviaGiro() {
-    if (!G.token) { dici("Serve la chiave personale (campo qui sopra) per avviare un giro.", false); return; }
-    dici("Avvio in corso…", true);
-    chiama("/actions/workflows/aggiorna.yml/dispatches", "POST", { ref: "main" }).then(function () {
-      dici("Giro avviato: tra 15-40 minuti i dati nuovi saranno sul ramo " + RAMO_DATI + ". Ricarichi la pagina.", true);
-      setTimeout(statoGiro, 5000);
-    }).catch(function (e) { dici("Non riuscito: " + e.message, false); });
-  }
-  // Correzione: si manda al ricevitore del sito, senza chiave e senza aprire GitHub.
+  // Correzione: si manda al ricevitore del sito, con un clic.
   // Se il sito non risponde, la correzione resta in coda in questo navigatore e riparte da sola.
   var CORR = [];
   var RICEVITORE = "https:" + "//www.recca.info/vocabolario/correzione.php";
@@ -1033,27 +986,34 @@
     });
   });
   svuotaCoda();
-  function pannelloGit() {
-    $("gitToken").value = G.token;
-    $("gitSalva").onclick = function () {
-      G.token = $("gitToken").value.trim();
-      if (G.token) localStorage.setItem("vocabolario_token", G.token); else localStorage.removeItem("vocabolario_token");
-      dici(G.token ? "Chiave salvata solo in questo navigatore." : "Chiave tolta.", true);
-    };
-    $("gitAvvia").onclick = avviaGiro;
-    if ($("gitApri")) $("gitApri").onclick = function () { $("gitPannello").hidden = !$("gitPannello").hidden; return false; };
-    statoGiro();
+  // ---- Caricamento: i termini accanto alla pagina si vedono subito; solo se esiste una versione più nuova si prende quella
+  function carica(indirizzo, fatto) {
+    var e = document.createElement("script");
+    e.src = indirizzo; e.async = true;
+    e.onload = function () { fatto(true); }; e.onerror = function () { fatto(false); };
+    document.head.appendChild(e);
   }
-
-  // ---- Caricamento: prima i dati vivi da GitHub, altrimenti il file accanto alla pagina ----
-  pannelloGit();
+  function quandoPronta(fai) { if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fai); else fai(); }
+  var confrontiPronti = null;
+  function confronti(poi) {
+    if (confrontiPronti) return poi(confrontiPronti);
+    carica(BASE_DATI + "confronti.js", function (ok) { if (ok && window.CONFRONTI) confrontiPronti = window.CONFRONTI.schede; poi(confrontiPronti); });
+  }
   var locali = window.VOCABOLARIO || { fonti: {}, schede: [] };
-  fetch(DATI_VIVI, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-    .then(function (vivi) {
-      if (vivi && vivi.schede && (!locali.generato_il || vivi.generato_il >= locali.generato_il)) avvia(vivi, "dati letti ora da GitHub (ramo " + RAMO_DATI + ")");
-      else avvia(locali, "dati del file accanto alla pagina");
-    })
-    .catch(function () { avvia(locali, "dati del file accanto alla pagina (GitHub non raggiungibile)"); });
+  if (/github\.io$/.test(location.hostname)) quandoPronta(function () { avvia(locali, ""); });
+  else {
+    var partito = false;
+    var parti = function (V, nota) { if (!partito) { partito = true; quandoPronta(function () { avvia(V, nota); }); } };
+    var attesa = setTimeout(function () { parti(locali, ""); }, 2500);
+    fetch(PAGINA_DATI + "versione.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (v) {
+        clearTimeout(attesa);
+        if (partito) return;
+        if (!v.generato_il || (locali.generato_il && v.generato_il <= locali.generato_il)) return parti(locali, "");
+        carica(PAGINA_DATI + "vocabolario.js", function (ok) { if (ok) BASE_DATI = PAGINA_DATI; parti(ok ? window.VOCABOLARIO : locali, ""); });
+      })
+      .catch(function () { clearTimeout(attesa); parti(locali, ""); });
+  }
 })();
 </script>
 <dialog id="finestra" class="finestra">
