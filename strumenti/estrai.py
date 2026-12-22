@@ -1045,7 +1045,21 @@ def glossario_titoli(testo: str, fonte: dict) -> list[dict]:
     return risultati
 
 
+def voce_unica(testo: str, fonte: dict) -> list[dict]:
+    """Documento da cui si legge una voce sola: il ritaglio della fonte comincia dal termine e finisce al termine
+    seguente, quindi la definizione è tutto il ritaglio (note comprese), parola per parola.
+    Il nome del termine è in "termine_unico" (PTB-A 12.x «Messdaten:», Measurement Canada «Measurement data»)."""
+    corpo = _pulisci(testo)
+    termine = fonte.get("termine_unico") or ""
+    if not termine or termine.lower() not in corpo[:len(termine) + 20].lower():
+        return []
+    return [{"numero": None, "termine": termine, "testo_verbatim": corpo,
+             "riferimento": f"{fonte.get('sezione', 'definizioni')}, voce \"{termine}\"",
+             "pagina": fonte.get("_pagina") or _pagina_di(testo, 0), "estratto_fonte": _estratto(testo, 0, len(testo))}]
+
+
 ESTRATTORI = {
+    "voce_unica": voce_unica,
     "glossario_titoli": glossario_titoli,
     "arera_definizioni": arera_definizioni,
     "unita_oiml_definizioni": unita_oiml_definizioni,
