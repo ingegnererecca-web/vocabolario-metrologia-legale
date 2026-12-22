@@ -1977,6 +1977,52 @@
         "da": "(?m)^\\s*données de mesure\\s*$",
         "a": "(?m)^\\s*Durabilité\\s*$"
       }
+    },
+    {
+      "id": "no-sodir-maaleteknisk-ordliste",
+      "ente": "Sodir - Sokkeldirektoratet (autorità norvegese per il petrolio, competente per il regolamento sulle misure fiscali)",
+      "titolo": "Veileder til måleforskriften, vedlegg 1 - Måleteknisk ordliste",
+      "edizione": "testo pubblicato sul sito di Sodir, consultato il 22/12/2026",
+      "lingua_originale": "no",
+      "url": "https://www.sodir.no/4995a6/globalassets/1-sodir/regelverk/veiledninger/veileder-til-maaleforskriften-vedlegg-1-maaleteknisk-ordliste.pdf",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": true,
+      "diritti": "documento pubblico dell'autorità norvegese; testo riportato come citazione con fonte",
+      "controllo_contenuto": "rdliste",
+      "sezione": "Måleteknisk ordliste",
+      "termine_unico": "Måledata",
+      "ritaglio": {
+        "da": "(?m)^\\s*Måledata\\b[, ]",
+        "a": "(?m)^\\s*Måle(?!data)\\w+"
+      }
+    },
+    {
+      "id": "no-sodir-metrological-glossary",
+      "ente": "Sodir - Sokkeldirektoratet (autorità norvegese per il petrolio, competente per il regolamento sulle misure fiscali)",
+      "titolo": "Guidelines to the Measurement Regulation, Appendix 1 - Metrological glossary",
+      "edizione": "testo pubblicato sul sito di Sodir, consultato il 22/12/2026",
+      "lingua_originale": "en",
+      "url": "https://www.sodir.no/globalassets/1-sodir/regelverk/veiledninger/guidelines-to-the-measurement-regulation-appendix-1-metrological-glossary.pdf",
+      "url_alternativi": [],
+      "formato": "pdf",
+      "categoria": "estero",
+      "testo_ufficiale_italiano": false,
+      "estrattore": "voce_unica",
+      "in_vigore": true,
+      "url_verificato": true,
+      "diritti": "documento pubblico dell'autorità norvegese; testo riportato come citazione con fonte",
+      "controllo_contenuto": "lossary",
+      "sezione": "Metrological glossary",
+      "termine_unico": "Measurement data",
+      "ritaglio": {
+        "da": "(?m)^\\s*Measurement data, ",
+        "a": "(?m)^\\s*Measurement error\\b"
+      }
     }
   ]
 }
