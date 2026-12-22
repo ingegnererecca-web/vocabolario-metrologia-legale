@@ -209,7 +209,7 @@
   var $ = function (id) { return document.getElementById(id); };
 
   function avvia(V, origine) {
-  var NOMI_LINGUA = { it:"italiano", no:"norvegese", en:"inglese", fr:"francese", de:"tedesco", es:"spagnolo", pt:"portoghese", ru:"russo", zh:"cinese", ja:"giapponese", nl:"olandese", pl:"polacco", hr:"croato", sv:"svedese", da:"danese", fi:"finlandese", cs:"ceco", no:"norvegese", sk:"slovacco", sl:"sloveno", hu:"ungherese", ro:"rumeno", el:"greco", bg:"bulgaro", af:"afrikaans", ko:"coreano", ar:"arabo", tr:"turco" };
+  var NOMI_LINGUA = { it:"italiano", no:"norvegese", en:"inglese", fr:"francese", de:"tedesco", es:"spagnolo", pt:"portoghese", ru:"russo", zh:"cinese", ja:"giapponese", nl:"olandese", pl:"polacco", hr:"croato", sv:"svedese", da:"danese", fi:"finlandese", cs:"ceco", sk:"slovacco", sl:"sloveno", hu:"ungherese", ro:"rumeno", el:"greco", bg:"bulgaro", af:"afrikaans", ko:"coreano", ar:"arabo", tr:"turco" };
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
     return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]; }); }
