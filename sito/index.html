@@ -692,7 +692,8 @@
       return '<div class="sg-def" style="margin-bottom:8px"><span class="sg-num">' + (i + 1) + '</span><span class="eq">' + esc(nomeTermine(s)) + ' =</span> ' +
         (t ? '«' + evidenzia(t, q) + '»' : '<span class="vuoto">testo in italiano non ancora disponibile</span>') + '<br>' +
         (d.testo_ufficiale_italiano ? '<span class="etichetta neutro">testo ufficiale in italiano</span>' : '<span class="etichetta no">traduzione italiana non ufficiale</span>') +
-        (d.stato === "verificato" ? '' : '<span class="etichetta no">⚠ da verificare</span>') +
+        (/^bozza in consultazione/.test((V.fonti[d.fonte_id] || {}).edizione || '') ? '<span class="etichetta no">proposta in consultazione, non definitiva</span>' : '') +
+          (d.stato === "verificato" ? '' : '<span class="etichetta no">⚠ da verificare</span>') +
         '<span class="piccolo">' + linkFonte(d.fonte_id, d.riferimento, d) +
         (d.fonti_identiche || []).map(function (x) { return '; stesso testo in ' + linkFonte(x.fonte_id, x.riferimento, null); }).join('') + '</span></div>';
     }
@@ -830,7 +831,7 @@
     if (!testo.trim()) { box.innerHTML = ""; return; }
     if (!r.length) { box.innerHTML = '<span class="vuoto">Nessun termine contiene queste parole. Provi con una parola sola, o apra il vocabolario completo per cercare anche dentro le definizioni.</span>'; return; }
     var esatti = r.filter(function (x) { return x.esatto; });
-    var visti = {}; r = r.filter(function (x) { var k = piano(nomeTermine(x.s)).trim(); if (visti[k]) return false; visti[k] = 1; return true; });
+    var visti = {}; r = r.filter(function (x) { var k = piano(nomeTermine(x.s)).trim(); if (visti[k]) return false; stessoNome(x.s).forEach(function (z) { visti[piano(nomeTermine(z)).trim()] = 1; }); visti[k] = 1; return true; });
     esatti = r.filter(function (x) { return x.esatto; });
     if (apriSeSicuro && (esatti.length === 1 || r.length === 1)) { location.hash = "#nazioni/" + encodeURIComponent((esatti[0] || r[0]).s.id); return; }
     box.innerHTML = '<span class="domanda">' + (apriSeSicuro ? 'Quale di questi termini cerca?' : 'Termini trovati:') + '</span>' +
@@ -887,6 +888,7 @@
         return (vi === MOSTRATE ? '<details class="pn-altre"><summary>' + (G.voci.length - MOSTRATE === 1 ? "Mostra l'altra definizione di " : 'Mostra le altre ' + (G.voci.length - MOSTRATE) + ' definizioni di ') + esc(G.g.nome.split(" - ")[0].split(" (")[0]) + '</summary>' : '') +
           '<div class="pn-def"><div class="testo">' + (t ? '«' + esc(t) + '»' : '<span class="vuoto">testo in italiano non ancora disponibile</span>') + '</div>' +
           (ita ? '<span class="etichetta neutro">testo ufficiale in italiano</span>' : '<span class="etichetta no">traduzione italiana non ufficiale</span>') +
+          (/^bozza in consultazione/.test((V.fonti[d.fonte_id] || {}).edizione || '') ? '<span class="etichetta no">proposta in consultazione, non definitiva</span>' : '') +
           (d.stato === "verificato" ? '' : '<span class="etichetta no">⚠ da verificare</span>') +
           (v.identico ? '<span class="etichetta neutro">stesso testo, parola per parola, di ' + esc(((V.fonti[v.identico] || {}).titolo || v.identico).split(" - ")[0]) + '</span>' : '') +
           '<div class="fonte">Fonte: ' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener" title="' + esc(nomeIntero(f, v.fid, v.rif)) + '">' + esc(breve) + '</a>'
