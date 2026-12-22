@@ -22,19 +22,30 @@ def esamina(nome, t):
         # solo righe che sembrano voci: la parola è all'inizio della riga (dopo numero o virgolette)
         if m and m.start() - (len(r) - len(r.lstrip())) <= 28 and i - ult > 2 and n < 45:
             fuori.append(f"  [{i}] " + " / ".join(x.strip()[:260] for x in righe[max(0, i-1):i+4])); ult = i; n += 1
-esiti = []
-for riga in (D / "indirizzi.txt").read_text().splitlines():
-    if not riga.strip(): continue
+
+from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor
+def esamina_uno(nome, t):
+    fuori.clear(); esamina(nome, t); return "\n".join(fuori)
+def rete(riga):
     nome, url = riga.split(None, 1); p = pathlib.Path("/tmp/doc_" + nome)
-    r = subprocess.run(["curl", "-sSL", "-m", "90", "--retry", "1", "-A", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126 Safari/537.36", "-o", str(p), "-w", "%{http_code} %{content_type} %{size_download}", url.strip()], capture_output=True, text=True)
-    esiti.append(f"{nome} {r.stdout} {r.stderr.strip()[:120]}")
+    r = subprocess.run(["curl", "-sSL", "-m", "45", "-A", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126 Safari/537.36", "-o", str(p), "-w", "%{http_code} %{content_type} %{size_download}", url.strip()], capture_output=True, text=True)
+    return nome, f"{nome} {r.stdout} {r.stderr.strip()[:120]}"
+def leggi(nome, p, salva):
     try:
-        t = testo(p); (T / (nome + ".txt")).write_text(t[:3_000_000]); esamina(nome, t)
-    except Exception as e: esiti.append(f"   errore {nome}: {e!r}")
-(D / "esiti.txt").write_text("\n".join(esiti)); (D / "trovati.txt").write_text("\n".join(fuori))
-fuori.clear()
-for p in sorted(pathlib.Path("dati/cache").rglob("*")):
-    if p.is_file() and p.stat().st_size < 80_000_000 and p.suffix in (".txt", ".pdf", ".html"):
-        try: esamina(str(p), testo(p) if p.suffix != ".txt" else p.read_text(errors="replace"))
-        except Exception as e: fuori.append(f"errore {p} {e!r}")
-(D / "trovati_archivio.txt").write_text("\n".join(fuori))
+        t = testo(p) if p.suffix != ".txt" else p.read_text(errors="replace")
+        if salva: (T / (nome + ".txt")).write_text(t[:3_000_000])
+        return esamina_uno(nome, t)
+    except Exception as e: return f"errore {nome} {e!r}"
+if __name__ == "__main__":
+    if sys.argv[1] == "rete":
+        righe = [r for r in (D / "indirizzi.txt").read_text().splitlines() if r.strip()]
+        with ThreadPoolExecutor(16) as ex: es = list(ex.map(rete, righe))
+        (D / "esiti.txt").write_text("\n".join(e for _, e in es)); voci = [(n, pathlib.Path("/tmp/doc_" + n), True) for n, _ in es]; out = "trovati.txt"
+    else:
+        # in archivio si legge il testo già estratto, se c'è
+        c = [p for p in sorted(pathlib.Path("dati/cache").rglob("*")) if p.is_file() and p.stat().st_size < 60_000_000]
+        print(collections.Counter(p.suffix for p in c))
+        c = [p for p in c if p.suffix == ".txt"] or [p for p in c if p.suffix in (".pdf", ".html")]
+        voci = [(str(p), p, False) for p in c]; out = "trovati_archivio.txt"
+    with ProcessPoolExecutor(4) as ex: res = list(ex.map(leggi, *zip(*voci)))
+    (D / out).write_text("\n".join(res))

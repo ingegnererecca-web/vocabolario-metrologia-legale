@@ -8,6 +8,11 @@ permissions:
 jobs:
   cerca:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [rete, archivio]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache/restore@v4
@@ -16,9 +21,10 @@ jobs:
           key: documenti-nessuno
           restore-keys: documenti-
       - run: sudo apt-get install -y -q poppler-utils
-      - run: python3 prove_dato/cerca.py
+      - run: timeout 420 python3 prove_dato/cerca.py ${{ matrix.parte }}
       - run: |
           git config user.name "aggiornamento automatico"
           git config user.email "actions@users.noreply.github.com"
           git add -f prove_dato
-          git commit -m "Risultati della ricerca «dato di misura»" && git push
+          git commit -m "Risultati della ricerca «dato di misura»" 
+          for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 5; done
