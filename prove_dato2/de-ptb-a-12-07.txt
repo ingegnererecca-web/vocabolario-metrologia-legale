@@ -1,0 +1,904 @@
+
+[[PAGINA 1]]
+Physikalisch-Technische Bundesanstalt Juli 2022
+Nationales Metrologieinstitut
+PTB-Anforderungen
+Messgrößen im öffentlichen Verkehr zur amtlichen Überwachung
+Weg-Zeit-Messgeräte mit Helligkeitssensoren
+(stationär, semistationär, transportabel)
+[[PAGINA 2]]
+Diese PTB-Anforderungen behandeln folgende Messgeräte nach § 1 Absatz 1 Nummer 12 Buchstabe a der Mess- und Eichverordnung zur Bestimmung von Messgrößen
+im öffentlichen Verkehr zur amtlichen Überwachung: Weg-Zeit-Messgeräte mit Helligkeitssensoren (stationär, semistationär, transportabel).
+Diese PTB-Anforderungen enthalten Anforderungen zu technischen Spezifikationen und
+Verwendungspflichten für Weg-Zeit-Messgeräte mit Helligkeitssensoren. Sie wurden
+von der PTB unter Beteiligung der betroffenen Kreise erstellt. Diese PTB-Anforderungen
+bestehen aus zwei Teilen.
+Der erste Teil behandelt Regeln und technische Spezifikationen für Weg-Zeit-Messgeräte mit Helligkeitssensoren, um die wesentlichen Anforderungen an diese Messgeräte
+nach § 6 des Mess- und Eichgesetzes1 i. V. m. § 7 der Mess- und Eichverordnung2 zu
+konkretisieren.
+Der zweite Teil behandelt Regeln und Erkenntnisse zur näheren Bestimmung der Pflichten von Personen, die Weg-Zeit-Messgeräte mit Helligkeitssensoren oder deren Messwerte verwenden, nach §§ 31 und 33 Mess- und Eichgesetz und §§ 22 und 23 Messund Eichverordnung.
+Diese PTB-Anforderungen (PTB-A) ersetzen die bisherigen PTB-A 12.07 der Ausgabe
+10/2019.
+__________
+1 MessEG vom 25. Juli 2013 (BGBl. I S. 2722, 2723), in der zum Zeitpunkt der Veröffentlichung
+dieser PTB-Anforderungen geltenden Fassung.
+2 MessEV vom 11. Dezember 2014 (BGBl. I S. 2010, 2011), in der zum Zeitpunkt der Veröffentlichung dieser PTB-Anforderungen geltenden Fassung.
+Diese Veröffentlichung steht unter der Lizenz CC BY-ND 3.0 DE
+"Creative Commons Namensnennung - Keine Bearbeitungen 3.0 Deutschland",
+siehe http://creativecommons.org/licenses/by-nd/3.0/de/legalcode.
+Diese Lizenz erlaubt die Weiterverbreitung - auch kommerziell -, solange dies ohne Veränderungen und vollständig mit Quellenangabe und derselben CC-Lizenz geschieht.
+Eine Kurzübersicht der Lizenzbedeutung ist zu erreichen über
+http://creativecommons.org/licenses/by-nd/3.0/de
+Zitiervorschlag für die Quellenangabe:
+PTB-Anforderungen 12.07 „Weg-Zeit-Messgeräte mit Helligkeitssensoren (stationär,
+semistationär, transportabel)“ (07/2022).
+Physikalisch-Technische Bundesanstalt, Braunschweig und Berlin.
+[[PAGINA 3]]
+Inhalt
+I Begriffsbestimmungen ............................................................................................ 3
+II Anwendungsbereich, Zweck und Funktionen ....................................................... 7
+Teil 1: Konkretisierung der wesentlichen Anforderungen an das Messgerät,
+Kennzeichnung und Aufschriften ............................................................... 9
+1.1 Fehlergrenzen und Umgebungsbedingungen ................................................. 9
+Fehlergrenzen ................................................................................................ 9
+Umgebungsbedingungen ............................................................................... 9
+1.1.2.1 Klimatische Umgebungsbedingungen ............................................................ 9
+1.1.2.2 Mechanische Umgebungsbedingungen ........................................................ 10
+1.1.2.3 Elektromagnetische Umgebungsbedingungen ............................................. 10
+1.1.2.4 Weitere Einflussgrößen ................................................................................ 10
+1.2 Reproduzierbarkeit der Messergebnisse ...................................................... 11
+1.3 Wiederholbarkeit der Messergebnisse.......................................................... 11
+1.4 Ansprechschwelle und Empfindlichkeit des Messgeräts ............................... 11
+1.5 Messbeständigkeit........................................................................................ 11
+1.6 Einfluss eines Defekts auf die Genauigkeit der Messergebnisse .................. 11
+1.7 Eignung des Messgeräts .............................................................................. 12
+Erschweren betrügerischer Nutzung und Falschbedienung .......................... 12
+Eignung für beabsichtigte Nutzung ............................................................... 12
+Versorgungsmessgeräte: einseitige Messabweichung ................................. 14
+Unempfindlichkeit gegenüber kleinen Messgrößenschwankungen ............... 14
+Robustheit .................................................................................................... 14
+Kontrollierbarkeit der Messvorgänge (Marktüberwachung) ........................... 14
+Software-Identifikation und Unbeeinflussbarkeit durch andere Software ...... 14
+1.8 Schutz gegen Verfälschungen ...................................................................... 15
+Anschluss von Zusatzeinrichtungen; rückwirkungsfreie Schnittstellen .......... 15
+Sicherung vor Eingriffen; Nachweisbarkeit eines Eingriffs ............................ 15
+Kennzeichnung und Sicherung der Software; Nachweisbarkeit eventueller
+Eingriffe ........................................................................................................ 15
+Schutz von Messdaten und Software gegen Verfälschung ........................... 15
+Versorgungsmessgeräte: keine Rücksetzbarkeit der Sichtanzeige ............... 16
+1.9 Anzeige des Messergebnisses ..................................................................... 16
+Sichtanzeige oder Ausdruck des Ergebnisses und Ausnahmen ................... 16
+Anzeige klar und eindeutig; zusätzliche Anzeigen ........................................ 17
+Ausdruck gut lesbar und unauslöschlich ....................................................... 17
+Direktverkauf ................................................................................................ 17
+Versorgungsmessgeräte: Anzeige ................................................................ 17
+[[PAGINA 4]]
+1.10 Weiterverarbeitung von Daten zum Abschluss des Geschäftsvorgangs ....... 17
+1.11 Konformitätsbewertung ................................................................................ 18
+1.12 Kennzeichnung und Aufschriften .................................................................. 18
+Teil 2: Verwendungspflichten ............................................................................... 19
+2.1 Verkehrsfehlergrenzen (§ 22 Absatz 2 MessEV) .......................................... 19
+2.2 Rückführung der Messwerte auf bestimmungsgemäß verwendete
+Messgeräte (§ 33 Absatz 1 und 2 MessEG) ................................................. 19
+2.3 Sicherstellung der Eignung für die vorgesehenen Umgebungsbedingungen
+(§ 23 Absatz 1 Nummer 1 Buchstabe b MessEV) ......................................... 19
+2.4 Sicherstellung des Einsatzes innerhalb des zulässigen Messbereichs
+(§ 23 Absatz 1 Nummer 1 Buchstabe c MessEV) ......................................... 19
+2.5 Aufstellung, Anschluss, Handhabung und Wartung
+(§ 23 Absatz 1 Nummer 2 MessEV) ............................................................. 19
+Quellenverzeichnis ................................................................................................... 21
+: Tabelle zur elektromagnetischen Verträglichkeit (EMV) ..................... 23
+: Anforderungen an das Messprotokoll .................................................. 28
+[[PAGINA 5]]
+I Begriffsbestimmungen
+Abfließender Verkehr: Messsituation, bei welcher der Verkehr aus Sicht der Sensoreinheit von rechts in die Messbasis hineinfährt.
+Abtastfehler: Der Abtastfehler ist ein durch die Karosserieform bedingter
+Messfehler, der durch vertikal versetzte Teile der Fahrzeugkontur entsteht.
+Ankommender Ver- Messsituation, bei welcher der Verkehr aus Sicht der Senkehr: soreinheit von links in die Messbasis hineinfährt.
+Anzeigeeinheit: Funktionale Baueinheit des Messgerätes zur mess- und
+eichrechtlich relevanten Darstellung der Falldatei nach erfolgter Prüfung auf Integrität (Unversehrtheit) und Authentizität (Ursprung).
+Bedieneinheit: Funktionale Baueinheit des Messgerätes zur Steuerung
+und Einstellung verschiedenartiger Messgerätefunktionen.
+Bedienungsanlei- Siehe Gebrauchsanweisung.
+tung:
+Betroffener: Führer des Fahrzeugs, dessen Geschwindigkeit den
+Bildauslösegrenzwert überschritten hat.
+Bildauslöse- Geschwindigkeitswert, ab dem Weg-Zeit-Messgeräte mit
+grenzwert: Helligkeitssensoren ein Bilddokument erstellen und zusammen mit anderen Daten in einer Falldatei ablegen.
+Bilddokument: Bildsequenz, Einzelbild oder mehrere Einzelbilder.
+Bildsequenz: Folge von Einzelbildern mit einem festen Aufnahmetakt.
+Dokumentationsein- Funktionale Baueinheit des Messgerätes zur Erstellung
+heit: von Bilddokumenten für die Gewährleistung der Zuordnungssicherheit.
+Ergänzende Doku- Optionale Baueinheit des Messgerätes für die erweiterte
+mentationseinheit: Dokumentation (z. B. Fahrer- oder Kennzeichenerkennung).
+Falldatei: Digital signierte Zusammenstellung von Messdaten und
+Bilddokument.
+Fotolinie: Eine gedachte Linie quer zur überwachten Fahrtrichtung
+und parallel zur Blickrichtung der Helligkeitssensoren.
+Ungefähr an der gedachten Fotolinie befindet sich zum
+Zeitpunkt der Fotoauslösung die Front des gemessenen
+Fahrzeugs, unabhängig von der gefahrenen Geschwindigkeit.
+Fotolinienbild: Ein mit der Dokumentationseinheit des Messgerätes unmittelbar vor Messbeginn gefertigtes Foto zur Dokumentation
+der Lage der Fotolinie.
+[[PAGINA 6]]
+Fotoposition: Position des gemessenen Fahrzeugs zu dem Zeitpunkt, an
+dem die Dokumentationseinheit auslöst.
+Gebrauchsanleitung: Siehe Gebrauchsanweisung.
+Gebrauchsanwei- Die Gebrauchsanweisung beinhaltet alle Informationen
+sung: und Anweisungen zur bestimmungsgemäßen Verwendung
+des Messgerätes. Der Verwender muss diese Informationen berücksichtigen und sämtliche Anweisungen einhalten.
+Deshalb werden der im MessEG verwendete Begriff der
+Gebrauchsanleitung und der in der MessEV verwendete
+Begriff der Bedienungsanleitung präzisiert und die Benennung Gebrauchsanweisung verwendet.
+Helligkeitssensoren: Gesamtheit, der für die Bildung des Geschwindigkeitsmesswertes verwendeten Sensoren, die auf Änderungen
+des Umgebungslichtes reagieren, z. B. Helligkeitsdifferenzsensoren.
+Hersteller: Inhaber der Baumusterprüfbescheinigung (Konkretisierung
+von § 2 Abs. 6 MessEG).
+Messbasis: Fahrbahnbereich zwischen dem ersten und dem letzten für
+die Geschwindigkeitsmessung verwendeten Helligkeitssensor.
+Messbeginn: Zeitpunkt, zu dem der Verwender die Überwachung startet,
+nachdem er das Messgerät entsprechend den Vorgaben in
+der Gebrauchsanweisung eingerichtet hat.
+Messbeständigkeit: Eigenschaft eines Messgerätes, während der gesamten
+Nutzungsdauer Messrichtigkeit zu gewährleisten und die
+Messergebnisse, soweit diese im Messgerät gespeichert
+werden, unverändert zu erhalten.
+Messdaten: Mess- und eichrechtlich relevante Messgröße
+(„geeichte Messgröße“):
+Messgröße, die im Anwendungsbereich des Mess- und
+Eichrechts verwendet wird und deren Messwert mit einem
+Messgerät ermittelt wird, das die Anforderungen des Messund Eichrechts erfüllt.
+Ergänzende Daten:
+Zusätzliche Informationen in der Falldatei, die über die
+geeichte Messgröße und Bilddokumente hinausgehen und
+die im Rahmen der Baumusterprüfung geprüft werden
+(z. B. Fahrtrichtung).
+Hilfsgröße:
+Zusätzliche Information in der Falldatei, die über die
+geeichte Messgröße und Bilddokumente hinausgeht und
+die im Rahmen der Baumusterprüfung nicht geprüft wird.
+[[PAGINA 7]]
+Messeinheit: Funktionale Baueinheit des Messgerätes zur Bestimmung
+und Speicherung der mess- und eichrechtlich relevanten
+Messgrößen.
+Messende: Zeitpunkt, zu dem der Verwender die Überwachung beendet hat.
+Messgeräte für den Messgeräte für den semistationären Einsatz sind für den
+semistationären Ein- Messeinsatz an unterschiedlichen Standorten ausgelegt,
+satz: wobei im Unterschied zum transportablen Einsatz schärfere Anforderungen an Funktions- und Speicherprüfungen
+gestellt werden.
+Messgeräte für den Messgeräte für den stationären Einsatz sind für den Messstationären Einsatz: einsatz an einem fest ausgewählten Standort ausgelegt,
+der für die Gültigkeitsdauer der Eichung unverändert bleibt.
+Messgeräte für den Messgeräte für den transportablen Einsatz sind für den
+transportablen Ein- Messeinsatz an unterschiedlichen Standorten ausgelegt.
+satz:
+Messreihe: Menge der Falldateien, die zwischen Messbeginn und
+Messende erstellt wurden.
+Messrichtigkeit: Eigenschaft eines Messgerätes, bei bestimmungsgemäßer
+Verwendung richtige Messergebnisse zu ermitteln.
+Messstellen-Erstinbe- Vom Hersteller für die Erstinbetriebnahme erstelltes Dokutriebnahmeprotokoll: ment, welches wichtige Daten zum stationären Messgerät
+und der zugehörigen Messstelle enthält.
+Referenzauswerte- Auswerteprogramm, das die Signatur einer Falldatei prüft
+programm: und anschließend in der Falldatei enthaltene Daten anzeigt. Das Referenzauswerteprogramm wird im Rahmen
+der Baumusterprüfung geprüft.
+Seitenabstand: Seitlicher Abstand des abgetasteten Teiles der Fahrzeugkontur zu den Helligkeitssensoren.
+Spezifizierter Temperaturbereich, für den die Bauteile ausgelegt sind.
+Temperaturbereich:
+Umgebungs- Mindestumfang des Temperaturbereichs der Umgebung,
+temperaturbereich: in dem Weg-Zeit-Messgeräte mit Helligkeitssensoren ordnungsgemäß arbeiten müssen.
+Verkehrssituation: Fahrzeug des Betroffenen einschließlich Umfeld (andere
+Fahrzeuge, bauliche Einrichtungen etc.), soweit das Umfeld bedingt durch die Bauart des Messgerätes Einfluss auf
+die Messwertbildung oder die Zuordnung des Messwertes
+zum Fahrzeug des Betroffenen haben könnte.
+Zulässige Höchstge- Verbindlicher Grenzwert für die Geschwindigkeit eines
+schwindigkeit: Fahrzeugs, der nicht überschritten werden darf.
+[[PAGINA 8]]
+Zuordnungs- Gewährleistung der zweifelsfreien Zuordnung des
+sicherheit: Geschwindigkeitsmesswertes (geeichte Messgröße)
+zum Fahrzeug des Betroffenen.
+[[PAGINA 9]]
+II Anwendungsbereich, Zweck und Funktionen
+Weg-Zeit-Messgeräte mit Helligkeitssensoren sind Messgeräte, die für die amtliche Verkehrsüberwachung die Geschwindigkeit von Fahrzeugen mit Hilfe von Helligkeits- oder
+Helligkeitsdifferenzsignalen bestimmen.
+Im weiteren Text werden Weg-Zeit-Messgeräte mit Helligkeitssensoren auch verkürzt
+Weg-Zeit-Messgeräte genannt. Der Begriff „Helligkeit“ beinhaltet zur sprachlichen Vereinfachung im Folgenden auch „Helligkeitsdifferenz“.
+Die Messgeräte können für drei verschiedene Einsatzarten ausgelegt sein (siehe I):
+• Stationär
+• Semistationär
+• Transportabel.
+Bei den Weg-Zeit-Messgeräten mit Helligkeitssensoren handelt es sich um passiv arbeitende Geräte, die nach dem Lichtempfängerprinzip arbeiten. Die Helligkeitssensoren
+sind nacheinander in festgelegten Abständen installiert. Die Sensoren können unterschiedliche Funktionen haben: Ein Teil der Sensoren wird vom Gerät für die Geschwindigkeitsmessung genutzt, während ggf. andere Sensoren, andere Sensorarten, andere
+Auswertemethoden oder Kombinationen davon für die Seitenabstandsmessung zum
+Fahrzeug verwendet werden können.
+Weg-Zeit-Messgeräte mit Helligkeitssensoren ermöglichen die Geschwindigkeitsmessung vom Fahrbahnrand aus. Fährt ein Fahrzeug durch die Messbasis des Messgerätes,
+bilden die Helligkeitssensoren jeweils ein Helligkeitssignal (Helligkeitssignalverlauf) und
+ermöglichen insgesamt die Darstellung des Helligkeitsprofiles des gesamten Fahrzeugs.
+Die einzelnen Helligkeitssignale sind durch den Abstand der Helligkeitssensoren zeitlich
+zueinander verschoben. Durch geeignete mathematische Operationen, z. B. eine Korrelationsanalyse, werden die Helligkeitssignale in Deckung gebracht. Aus der zeitlichen
+Verschiebung der Helligkeitssignale, bei der die größtmögliche Deckung vorliegt, und
+dem bekannten Abstand der Helligkeitssensoren wird die Geschwindigkeit des Fahrzeugs ermittelt.
+Weg-Zeit-Messgeräte mit Helligkeitssensoren umfassen funktional folgende messtechnisch relevante Baueinheiten:
+• Messeinheit (mit Helligkeitssensoren für die Geschwindigkeitsmessung und ggf. anderen Sensorarten für die Seitenabstandsbestimmung)
+• Dokumentationseinheit (optional)
+• Bedieneinheit
+• Anzeigeeinheit.
+Die Messeinheit ermittelt mit Hilfe der Helligkeitssensoren den Geschwindigkeitsmesswert eines vorbeifahrenden Fahrzeugs.
+Überschreitet der Messwert einen zuvor vom Verwender ausgewählten Bildauslösegrenzwert, erfasst die Dokumentationseinheit die entsprechende Verkehrssituation mit
+einem digitalen Bilddokument. Die von der Dokumentationseinheit erfasste Verkehrssituation wird zusammen mit dem zugehörigen Messwert in einer Falldatei abgelegt. Die
+im Weg-Zeit-Messgerät abgelegten Falldateien können anschließend abgerufen, angezeigt und ausgewertet werden.
+Mit Hilfe der Bedieneinheit können z. B. Datum, Uhrzeit und Bildauslösegrenzwerte eingestellt werden.
+[[PAGINA 10]]
+Zur Darstellung des Geschwindigkeitsmesswertes zusammen mit der zugehörigen Verkehrssituation muss das Weg-Zeit-Messgerät mit einer Anzeigeeinheit (z. B. ein PC mit
+dem Referenzauswerteprogramm) ausgestattet sein.
+Beim Einsatz von Weg-Zeit-Messgeräten mit Helligkeitssensoren sind zwei Auswertemöglichkeiten zu unterscheiden:
+• durch polizeiliche Anhaltekräfte
+• Auswertezentrale.
+Bei der Auswertemöglichkeit durch polizeiliche Anhaltekräfte werden Fahrzeuge nach
+Geschwindigkeitsüberschreitungen aus dem fließenden Verkehr angehalten, um dem
+Betroffenen den Messwert vorzuwerfen und gegebenenfalls die Ordnungswidrigkeit un-mittelbar vor Ort zu ahnden. Bei der Auswertemöglichkeit mit einer Auswertezentrale
+werden Falldateien in die Auswertezentrale übertragen. Bei beiden Auswertemöglichkeiten muss die Auswertung der in den Falldateien gespeicherten Informationen unter Verwendung der mess- und eichrechtlich relevanten Anzeigeeinheit vorgenommen werden.
+Es gibt die Möglichkeit, Weg-Zeit-Messgeräte mit Helligkeitssensoren an Wechselverkehrszeichenanlagen anzubinden. Das vorliegende Dokument regelt keine Anforderungen an diese Funktionalität. Die Anbindung an Wechselverkehrszeichenanlagen wird in
+den PTB-Anforderungen 12.12 geregelt.
+Zu Weg-Zeit-Messgeräten mit Helligkeitssensoren gehört eine Gebrauchsanweisung.
+Sie ist integraler Bestandteil des Geschwindigkeitsmessgerätes. In dieser Gebrauchsanweisung müssen alle Festlegungen getroffen werden, welche die Einhaltung der Fehlergrenzen und die korrekte Messwertzuordnung gewährleisten.
+[[PAGINA 11]]
+Teil 1: Konkretisierung der wesentlichen Anforderungen an
+das Messgerät, Kennzeichnung und Aufschriften
+1.1 Fehlergrenzen und Umgebungsbedingungen
+Die Fehlergrenzen aus diesen PTB-Anforderungen müssen beim Befolgen der in der
+Gebrauchsanweisung getroffenen Anweisungen eingehalten werden, das heißt, der Betrag der Abweichung der geeichten Messgröße (Geschwindigkeitsmesswert) vom wahren Wert muss kleiner oder gleich dem Betrag der Fehlergrenzen sein.
+Fehlergrenzen
+Fehlergrenzen bei der betrieblichen Prüfung im Straßenverkehr
+Die bei der betrieblichen Prüfung eingesetzten Weg-Zeit-Messgeräte müssen die folgenden Fehlergrenzen einhalten:
+• ±3 km/h bei Messwerten bis 100 km/h
+• ±3 % bei Messwerten oberhalb 100 km/h.
+Dabei muss eine statistische Sicherheit von mindestens 5 Standardabweichungen erreicht werden:
+| |−|∆     |
+Hier bezeichnen den Betrag der Fehlergrenzen und den Betrag der mittleren
+≥ 5.
+Messwertabweichung des zu bewertend en Weg-Zeit-Messgerätes von der Referenz.
+Die Größe ist di|e  |Standardabweichung der Messwertabw|∆   e     ic|hungen des zu bewertenden Weg-Zeit-Messgerätes vom Referenzwert.
+ 
+Der Geschwindigkeitsmesswert muss auch bei Beschleunigungs- und Abbremsvorgängen innerhalb der entsprechenden Fehlergrenzen liegen. Weg-Zeit-Messgeräte müssen
+auch bei geringfügigen Beschleunigungen (mindestens ±1,5 m/s²) in der Lage sein, einen gültigen Geschwindigkeitsmesswert in der Mehrzahl der Fälle auszugeben.
+Eine automatische Annullation von Messungen ist zulässig.
+Fehlergrenzen bei der Einspeisung synthetischer oder simulierter Signale (Labor)
+Werden Weg-Zeit-Messgeräte durch Einspeisung synthetischer oder simulierter Signale
+geprüft, gelten für den Geschwindigkeitsmesswert folgende Fehlergrenzen:
+• ±1 km/h bei Messwerten bis 150 km/h
+• ±2 km/h bei Messwerten größer als 150 km/h.
+Ergänzend zu Nr. 1.1.1 siehe auch Nr. 1.5 Messbeständigkeit.
+Umgebungsbedingungen
+Die Fehlergrenzen und die Zuordnungssicherheit müssen unter den im Folgenden beschriebenen Umgebungsbedingungen eingehalten werden.
+1.1.2.1 Klimatische Umgebungsbedingungen
+Außerhalb der vorgegebenen Bereiche dürfen Weg-Zeit-Messgeräte in einen Modus
+übergehen, in dem keine weiteren Messungen möglich sind.
+Lagertemperatur
+Weg-Zeit-Messgeräte müssen auch nach Lagerung bei −25 °C und nach Lagerung bei
+70 °C (gemäß OIML D 11 (2013), Tabelle 7, Prüfschärfegrad 3 und Tabelle 6, Prüfschärfegrad 4) ordnungsgemäß arbeiten.
+[[PAGINA 12]]
+Relative Feuchte der Umgebungsluft
+Weg-Zeit-Messgeräte müssen bei Betrieb und Lagerung unempfindlich sein gegenüber
+der relativen Feuchte der Umgebungsluft (gemäß OIML R 91 (1990), A.2).
+Temperaturüberwachung
+Durch eine geräteinterne Temperaturüberwachung für Bauteile ist sicherzustellen, dass
+Weg-Zeit-Messgeräte ein Unter- oder Überschreiten des spezifizierten Temperaturbereichs automatisch erkennen und weitere Messungen blockieren. Hierbei ist auch ein
+Abschalten zulässig. Erreicht die Temperatur wieder den spezifizierten Bereich, muss
+das Gerät erst die in Funktionsprüfung und Speicherprüfung (siehe Nr. 1.6) beschriebenen Prüfungen durchlaufen haben, bevor weitere Messungen möglich sind.
+Die verwendeten Bauteile müssen für den spezifizierten Temperaturbereich geeignet
+sein. Dieser darf größer als der angegebene Umgebungstemperaturbereich sein.
+Umgebungstemperaturbereich
+Weg-Zeit-Messgeräte müssen in einem Umgebungstemperaturbereich von mindestens
+−20 °C bis 50 °C ordnungsgemäß arbeiten.
+1.1.2.2 Mechanische Umgebungsbedingungen
+Weg-Zeit-Messgeräte müssen qualitativ gut und solide gebaut sein. Die verwendeten
+Werkstoffe müssen ausreichende Festigkeit und Stabilität gewährleisten.
+Weg-Zeit-Messgeräte müssen auch nach mechanischen Stößen (gemäß OIML D 11
+(2013), Tabelle 17, Prüfschärfegrad 2) ordnungsgemäß arbeiten.
+1.1.2.3 Elektromagnetische Umgebungsbedingungen
+Weg-Zeit-Messgeräte müssen auch beim Vorhandensein elektromagnetischer Einflussgrößen ordnungsgemäß arbeiten.
+Die Detektion elektromagnetischer Einflussgrößen mit automatischem Übergang der
+Weg-Zeit-Messgeräte in einen Modus, in dem keine weiteren Messungen möglich sind,
+ist zulässig. Werden keine elektromagnetischen Einflussgrößen vom Gerät mehr detektiert, muss das Gerät erst die in Funktionsprüfung und Speicherprüfung (siehe Nr. 1.6)
+beschriebenen Prüfungen durchlaufen haben, bevor weitere Messungen möglich sind.
+Für eine Übersicht über die jeweiligen Prüfschärfegrade siehe Anhang A: Tabelle zur
+elektromagnetischen Verträglichkeit (EMV).
+1.1.2.4 Weitere Einflussgrößen
+Fremdkörperschutz
+Die Teile von Weg-Zeit-Messgeräten, die der Witterung ausgesetzt sind, müssen mindestens gemäß Schutzart 5 (DIN EN 60529:2014-09, einschl. Berichtigung 1:2017-02
+und Berichtigung 2:2019-06 ) staubgeschützt sein. Die Teile von Weg-Zeit-Messgeräten,
+die nicht der Witterung ausgesetzt sind, müssen mindestens gegen kornförmige Fremdkörper > 1 mm gemäß Schutzart 4 (DIN EN 60529:2014-09, einschl. Berichtigung
+1:2017-02 und Berichtigung 2:2019-06) geschützt sein.
+∅
+Schutz gegen Wasser
+Die Teile von Weg-Zeit-Messgeräten, die der Witterung ausgesetzt sind, müssen mindestens gegen Spritzwasser aus allen Richtungen gemäß Schutzart 4 (DIN EN
+60529:2014-09, einschl. Berichtigung 1:2017-02 und Berichtigung 2:2019-06) geschützt
+sein. Die Teile von Weg-Zeit-Messgeräten, die nicht der Witterung ausgesetzt sind, müssen mindestens gegen senkrecht fallendes Tropfwasser gemäß Schutzart 1 (DIN EN
+60529:2014-09, einschl. Berichtigung 1:2017-02 und Berichtigung 2:2019-06) geschützt
+sein.
+[[PAGINA 13]]
+Versorgungsspannung
+Es ist eine Überwachung der Versorgungsspannung vorzusehen. Außerhalb des vom
+Hersteller spezifizierten Bereiches für die Versorgungsspannung muss sich das Gerät
+abschalten oder in einen Zustand übergehen, in dem keine Messwerte gebildet werden.
+Erreicht die Versorgungsspannung wieder den spezifizierten Bereich, muss das Gerät
+erst die in Funktionsprüfung und Speicherprüfung (siehe Nr. 1.6) beschriebenen Prüfungen durchlaufen haben, bevor weitere Messungen möglich sind.
+Sollte die Versorgungsspannung des Gerätes nicht aus öffentlichen Netzen kommen,
+sondern durch eine lokale Gerätekomponente (z. B. durch Spannungsumsetzer oder
+Generatoren) erzeugt werden, so sind diese Komponenten Bestandteil des Gerätes und
+der Baumusterprüfung.
+1.2 Reproduzierbarkeit der Messergebnisse
+Die Anforderungen an die Reproduzierbarkeit sind erfüllt, wenn die in Nr. 1.1.1 unter
+Fehlergrenzen bei der Einspeisung synthetischer oder simulierter Signale (Labor) genannten Fehlergrenzen eingehalten werden.
+1.3 Wiederholbarkeit der Messergebnisse
+Die Anforderungen an die Wiederholbarkeit sind erfüllt, wenn die in Nr. 1.1.1 unter Fehlergrenzen bei der Einspeisung synthetischer oder simulierter Signale (Labor) genannten
+Fehlergrenzen eingehalten werden.
+1.4 Ansprechschwelle und Empfindlichkeit des Messgeräts
+Weg-Zeit-Messgeräte mit Helligkeitssensoren müssen ab einer Geschwindigkeit von
+10 km/h messen können und die Fehlergrenzen einhalten.
+1.5 Messbeständigkeit
+Weg-Zeit-Messgeräte mit Helligkeitssensoren müssen auch unter den Einflüssen von
+Störgrößen, soweit mit ihnen in der Praxis gerechnet werden muss, mindestens über die
+Dauer der Eichfrist funktionssicher arbeiten und Messrichtigkeit und Zuordnungssicherheit gewährleisten. Siehe auch Nr. 1.1.1 Fehlergrenzen.
+1.6 Einfluss eines Defekts auf die Genauigkeit der Messergebnisse
+Zur Gewährleistung der geforderten Messbeständigkeit müssen sich Weg-Zeit-Messgeräte automatisch auf Defekte bzw. Fehler überprüfen. Diese internen Überwachungen
+sorgen dafür, dass sich gegebenenfalls bereits anbahnende Überschreitungen von Fehlergrenzen rechtzeitig erkannt werden und Weg-Zeit-Messgeräte nicht messbereit werden bzw. den Messbetrieb automatisch beenden.
+Funktionsprüfung
+Weg-Zeit-Messgeräte müssen automatisch beim Einschalten interne Funktionsprüfungen durchführen. Bei stationär eingesetzten Weg-Zeit-Messgeräten müssen diese Prüfungen zusätzlich in Abständen von maximal 24 Stunden wiederholt werden. Ein erkannter Fehler muss die weitere Bildung von Messwerten unterbinden.
+Speicherprüfung
+Weg-Zeit-Messgeräte müssen beim Einschalten die nichtflüchtigen Daten (Programmund Konfigurationsparameter) und den Schreib-Lesespeicher durch vereinfachte
+Testroutinen automatisch überprüfen. Ein erkannter Fehler muss die weitere Bildung von
+Messwerten unterbinden. Bei stationär eingesetzten Verkehrsradargeräten müssen
+[[PAGINA 14]]
+diese vereinfachten Prüfungen zusätzlich in Abständen von maximal 24 Stunden wiederholt werden.
+Stationär eingesetzte Weg-Zeit-Messgeräte müssen darüber hinaus den Schreib-Lese-
+Speicher durch intensive Testroutinen validieren, die die Überprüfung jeder einzelnen
+Zelle auf korrekte Beschreib- und Lesbarkeit beinhalten. Ein erkannter Fehler muss die
+weitere Bildung von Messwerten unterbinden. Diese intensive Prüfung ist in Abständen
+von maximal 4 Wochen zu wiederholen.
+1.7 Eignung des Messgeräts
+Erschweren betrügerischer Nutzung und Falschbedienung
+Siehe Nr. 1.7.2.
+Eignung für beabsichtigte Nutzung
+Ankommender und abfließender Verkehr
+Weg-Zeit-Messgeräte müssen zwischen ankommendem und abfließendem Verkehr un-terscheiden können.
+Aufstellung
+Weg-Zeit-Messgeräte mit Helligkeitssensoren müssen so beschaffen sein, dass normale
+Sorgfalt beim Aufstellen und Einrichten ausreicht, um Messrichtigkeit und Messbeständigkeit zu gewährleisten. Alternativ müssen sie eine einfache Möglichkeit zur nachträglichen Überprüfung messrelevanter Aufstellparameter bieten.
+Ausrichtung der Messeinheit parallel zur Fahrbahnoberfläche
+Weg-Zeit-Messgeräte müssen mit einer Einrichtung versehen sein, die es ermöglicht,
+die Helligkeitssensoren parallel zur Steigung/zum Gefälle der Fahrbahn auszurichten
+(z. B. Neigungswasserwaage).
+Einfache Bewertungsmöglichkeit des Messergebnisses
+Messdaten und Bilddokument dürfen keine Merkmale aufweisen, die Verwechslungen
+und Missverständnisse provozieren können.
+Einflüsse der Fahrzeuggeometrie
+Weg-Zeit-Messgeräte mit Helligkeitssensoren müssen durch ihre optischen oder elektronischen Eigenschaften oder über ihre Gerätesoftware automatisch sicherstellen, dass
+ein Abtastfehler zu keinen unzulässigen Messwertverfälschungen führt.
+Fahrtrichtungserkennung
+Weg-Zeit-Messgeräte müssen die Fahrtrichtung des gemessenen Fahrzeugs identifizieren. Ein der Fahrtrichtung zugeordnetes Fahrtrichtungszeichen ist zur Kennzeichnung
+der Fahrtrichtung zu verwenden und in der mess- und eichrechtlich relevanten Anzeige
+einzublenden.
+Fotolinie
+Die Fotolinie muss sich in der Nähe des in Fahrtrichtung liegenden letzten Sensors befinden.
+Fotolinienbild
+Für die Erstellung des Fotolinienbildes muss die Ausrichtung der Dokumentationseinheit
+ungefähr der für die Messung vorgesehenen Ausrichtung entsprechen. Die Lage der
+Fotolinie muss im Fotolinienbild eindeutig erkennbar sein (z. B. durch eine Einblendung
+im Bild, Leitkegel oder Markierungen auf der Fahrbahn).
+[[PAGINA 15]]
+Gebrauchsanweisung
+Weg-Zeit-Messgeräten ist eine Gebrauchsanweisung mit eindeutiger Versionsbezeichnung beizugeben. Die Gebrauchsanweisung muss so formuliert sein, dass bei einem
+Einsatz entsprechend den Festlegungen in der Gebrauchsanweisung die Fehlergrenzen
+stets eingehalten werden (ein geeichtes Gerät vorausgesetzt).
+Die Gebrauchsanweisung muss gemäß DIN EN IEC/IEEE 82079-1:2021-09 erstellt werden, in deutscher Sprache abgefasst sein und zudem mindestens folgende Angaben
+enthalten:
+• Arbeitsweise des Gerätes in den Grundzügen
+• Unmissverständliche Darstellung der Handhabung und Aufstellung
+• Angaben zu den Fehlermöglichkeiten der Bauart, ihrer Ursache und Vorgaben zu
+ihrer Vermeidung
+• Messbereich, Verkehrsfehlergrenzen und Nennbetriebsbedingungen
+• Vorgaben zur Auswertung der Bilddokumente, insbesondere zur Gewährleistung einer zweifelsfreien Zuordnung des Messwertes zu einem Fahrzeug
+• Vorgaben zur Gewährleistung einer nachträglichen Überprüfungsmöglichkeit der
+Messeinheit
+• Schulung des Bedienpersonals, siehe Nr. 2.5
+• Technische Daten
+• Fotolinienbild
+• Angaben zum Messprotokoll (siehe Anhang B: Anforderungen an das Messprotokoll)
+• Vorgabe zur Archivierung des Messstellen-Erstinbetriebnahmeprotokolls (stationäre
+Einsatzart)
+• Vorgabe zur Archivierung der Falldateien für mindestens drei Monate.
+Änderungen der Gebrauchsanweisung bedürfen der Prüfung und Genehmigung durch
+die Konformitätsbewertungsstelle.
+Helligkeitssensoren
+Die verwendeten Helligkeitssensoren müssen in ihrem Signalverhalten weitgehend un-abhängig vom Umgebungslicht (z. B. Licht der tiefstehenden Sonne, Licht der Straßenbeleuchtung) arbeiten.
+Mehrfachmessung zur Bestimmung des Geschwindigkeitsmesswertes
+Zur Erkennung der wesentlichsten Messfehler bei Weg-Zeit-Messgeräten ist es erforderlich, die Fahrzeuggeschwindigkeit innerhalb der Messbasis zwischen den einzelnen
+Sensoren mehrfach zu messen. Durch diese Maßnahme wird die gleichzeitige Anwesenheit von Fahrzeugen mit unterschiedlichen Fahrtrichtungen oder ein Abtastfehler der
+Fahrzeugkontur erkannt. Hierzu muss das Weg-Zeit-Messgerät Helligkeitssignale von
+mindestens drei Helligkeitssensoren in einer bezüglich Abtastrate und Messzeit geeignet
+gewählten Weise aufzeichnen und mit nachgeschalteten mathematischen Operationen
+(z. B. Korrelationsrechnung) den geeichten Messwert ermitteln.
+Messgeräte mit variabel einstellbarer Länge der Messbasis
+Die Messbasis muss ausreichend lang sein, um die Einhaltung der messtechnischen
+Anforderungen sicherzustellen.
+Die Ungenauigkeit bei der mechanischen Einstellung der Länge der Messbasis (Abstände der Sensoren zur Geschwindigkeitsmessung) darf nicht zu einer Abweichung
+größer als 0,5 % des richtigen Wertes führen. Für die Einstellung der Länge der Messbasis ist ein rückgeführtes Längenmaß zu verwenden.
+[[PAGINA 16]]
+Messstellen-Erstinbetriebnahmeprotokoll (stationäre Einsatzart)
+Das Messstellen-Erstinbetriebnahmeprotokoll ist vom Hersteller zu erstellen und dem
+Verwender auszuhändigen.
+Das Messstellen-Erstinbetriebnahmeprotokoll muss folgende Angaben enthalten:
+• Topografische Lageskizze der Messstelle
+• Übersicht aller Komponenten des jeweiligen Messgerätes sowie wichtige Daten
+hierzu (z. B. Einbauposition, IP-Adressen etc.).
+Seitenabstand
+Um die Zuordnungssicherheit auch bei mehreren Spuren in gleicher Fahrtrichtung zu
+gewährleisten, müssen Weg-Zeit-Messgeräte den seitlichen Abstand der abgetasteten
+Fahrzeugkontur zu den Helligkeitssensoren mit einer maximalen Abweichung von ±1 m
+genau bestimmen.
+Zur hinreichend genauen Identifizierung der Fahrzeugfront und zur Minimierung von Abweichungen, die bei der Bestimmung der Fotoposition durch optische Effekte (z. B. vorauseilende Lichtreflexe, Schatten) hervorgerufen werden können, muss der Seitenabstand durch mindestens eine unabhängige Messmethode bestätigt werden.
+Uhrzeitabhängige Bildauslösegrenzwerte
+Wenn Weg-Zeit-Messgeräte mit einer Funktion ausgerüstet sind, die es ermöglicht, uhrzeitabhängige Bildauslösegrenzwerte anzuwenden, muss mit Hilfe technischer oder re-gulatorischer Maßnahmen sichergestellt werden, dass es zu keiner Benachteiligung Betroffener kommt.
+Soll eine technische Maßnahme angewendet werden, muss es entweder möglich sein,
+dass Weg-Zeit-Messgeräte über eine digitale Signatur sicher an die gesetzliche Uhrzeit
+angebunden werden können, oder es muss möglich sein, dass Weg-Zeit-Messgeräte
+auf mehrere Zeitquellen (z. B. Satellitenzeit und DCF-77) zurückgreifen können, deren
+Zeitinformationen vom Weg-Zeit-Messgerät hinsichtlich der Plausibilität geprüft werden.
+Als regulatorische Maßnahme gilt zum Beispiel eine Auflage in der Gebrauchsanweisung, die vorschreibt, in welchen regelmäßigen Zeitabständen der Verwender den Stand
+der internen Uhr bei einem Weg-Zeit-Messgerät zu kontrollieren und gegebenenfalls zu
+korrigieren hat und welche Karenzzeiten zu Gunsten des Betroffenen einzuhalten sind.
+Versorgungsmessgeräte: einseitige Messabweichung
+Nicht anzuwenden.
+Unempfindlichkeit gegenüber kleinen Messgrößenschwankungen
+Nicht anzuwenden.
+Robustheit
+Siehe Nr. 1.1.2.2 Mechanische Umgebungsbedingungen.
+Kontrollierbarkeit der Messvorgänge (Marktüberwachung)
+Weg-Zeit-Messgeräte mit Helligkeitssensoren müssen zum Zwecke der Marktüberwachung mit einem optischen Simulator prüfbar sein.
+Software-Identifikation und Unbeeinflussbarkeit durch andere Software
+Siehe Nr. 1.8.4 Schutz von Messdaten und Software gegen Verfälschung.
+[[PAGINA 17]]
+1.8 Schutz gegen Verfälschungen
+Anschluss von Zusatzeinrichtungen; rückwirkungsfreie Schnittstellen
+Siehe Nr. 1.8.4 Schutz von Messdaten und Software gegen Verfälschung.
+Sicherung vor Eingriffen; Nachweisbarkeit eines Eingriffs
+Eine Baueinheit, die für die messtechnischen Merkmale wesentlich ist, ist so auszulegen, dass sie vor Eingriffen gesichert werden kann. Falls es zu einem Eingriff kommt,
+müssen die vorgesehenen Sicherungsmaßnahmen den Nachweis des Eingriffs ermöglichen.
+Bestehen Weg-Zeit-Messgeräte mit Helligkeitssensoren aus mehreren messtechnisch
+relevanten Baueinheiten, die zusammen über lösbare Verbindungen verschaltet werden,
+so muss eine zentrale Baueinheit des Weg-Zeit-Messgerätes prüfen, ob die zusammengeschalteten Baueinheiten zu demselben Weg-Zeit-Messgerät gehören. Eine solche
+Funktion wird als elektronisches Sicherungsverfahren bezeichnet und muss die folgenden Anforderungen erfüllen:
+• Jede austauschbare Baueinheit muss sich eindeutig identifizieren lassen. Die Software jeder Baueinheit muss unabhängig von weiteren Baueinheiten die Anforderungen des WELMEC Leitfadens 7.2 mit der deutschen Ergänzung für Risikoklasse F
+erfüllen (Softwareidentifikation, Schutz der Kommunikations- und Bedienschnittstellen, Schutz gegen unabsichtliche oder absichtliche Änderungen, Schutz der geräteund typspezifischen Parameter). Dies bedeutet insbesondere, dass jede Baueinheit
+sich bei Anschluss an eine andere Baueinheit über eine Kommunikationsschnittstelle
+automatisch authentifiziert, z. B. über ein Challenge-Response-Verfahren. Eine
+Kommunikationsverbindung darf sich nur dann aufbauen, wenn sich alle beteiligten
+Baueinheiten im zertifizierten Zustand befinden, was eine Registrierung der erlaubten Kommunikationspartner in jeder Baueinheit voraussetzt. Zertifizierter Zustand
+bedeutet, dass alle beteiligten Baueinheiten zusammen einer Konformitätsbewertung nach Modul F unterzogen oder gemeinsam geeicht worden sind.
+• Beim Export einer Falldatei müssen an Stelle der Identifikation des vollständigen
+Messgerätes die Identifikationen aller an einer Messung beteiligten Baueinheiten in
+die signierte Falldatei aufgenommen werden. Anhand der Falldatei muss sich also
+ergeben, welche Baueinheiten bei deren Erstellung zum Einsatz kamen.
+Kennzeichnung und Sicherung der Software; Nachweisbarkeit eventueller
+Eingriffe
+Siehe Nr. 1.8.4.
+Schutz von Messdaten und Software gegen Verfälschung
+Die grundlegenden Software-Anforderungen ergeben sich in Anlehnung an den Softwareleitfaden WELMEC 7.2 mit der deutschen Ergänzung für die Risikoklasse F
+(WELMEC 7.2, Nr. 3.4). Unter der deutschen Ergänzung für die Risikoklasse F ist zu
+verstehen, dass bezüglich Manipulationsschutz, Prüftiefe und Konformität jeweils das
+Niveau „hoch“ zu verwenden ist.
+Der implementierte Programmcode (Maschinencode) von Weg-Zeit-Messgeräten muss
+nachweisbar aus dem zur Konformitätsprüfung eingereichten Quellcode generiert worden sein.
+Der Leitfaden WELMEC 7.2 enthält u. a. Anforderungen an die Manipulationssicherheit.
+Mess- und eichrechtlich relevante Funktionen und Daten geeichter Weg-Zeit-Messgeräte dürfen sich nicht verfälschen oder stören lassen.
+[[PAGINA 18]]
+Insbesondere
+• müssen Schnittstellen entweder rückwirkungsfrei sein oder es sind nur Rückwirkungen zulässig, soweit diese in der Baumusterprüfbescheinigung geregelt worden sind.
+Es muss ausgeschlossen sein, dass nicht dokumentierte Befehle im Gerät eine Wirkung erzielen können
+• müssen Programmspeicher durch Sicherungsmaßnahmen geschützt sein
+• dürfen Parameter nicht veränderbar sein, ohne dabei eine Sicherung zu verletzen,
+wenn sie in der Baumusterprüfbescheinigung als zu sichern gekennzeichnet worden
+sind
+• muss die Falldatei durch Signierung mit Hilfe von asymmetrischen Verschlüsselungsverfahren mit individuellem privatem Schlüssel je Seriengerät (bezüglich zu verwendender Schlüssellängen und Algorithmen siehe WELMEC 7.2, Anhang T) geschützt sein, um Integrität (Unversehrtheit) und Authentizität (Ursprung, d. h., die
+zweifelsfreie Herkunft vom betreffenden Weg-Zeit-Messgerät) zu gewährleisten. Es
+ist zulässig, dass sich die Falldatei aus mehreren einzeln signierten Blöcken zusammensetzt (z. B. bei langen Bildsequenzen).
+Versorgungsmessgeräte: keine Rücksetzbarkeit der Sichtanzeige
+Nicht anzuwenden.
+1.9 Anzeige des Messergebnisses
+Sichtanzeige oder Ausdruck des Ergebnisses und Ausnahmen
+Allgemein
+Der Geschwindigkeitsmesswert muss ganzzahlig in km/h angegeben werden. Zum Anfangswert des Geschwindigkeitsmessbereichs siehe Nr. 1.4 Ansprechschwelle und
+Empfindlichkeit des Messgeräts. Der Endwert des Geschwindigkeitsmessbereiches
+muss zwischen 200 km/h und 300 km/h liegen. Messwerte oberhalb von 250 km/h dürfen beispielsweise in der Form „> 250 km/h“, „gültiger Wert größer 250 km/h“ oder vergleichbar angezeigt werden.
+Das Zusammenwirken von Messeinheit, Dokumentationseinheit, ergänzender Dokumentationseinheit (optional) und Anzeigeeinheit gewährleistet, dass der Messwert zusammen mit der zugehörigen Verkehrssituation dargestellt wird.
+Die Bilddokumente von Dokumentationseinheit und ergänzender Dokumentationseinheit müssen in einer oder mehreren Falldateien abgelegt werden.
+Anzeigeeinheit
+Weg-Zeit-Messgeräte müssen mit einer Anzeigeeinheit ausgestattet sein. Die Anzeigeeinheit ist eine Baueinheit des Messgerätes, auch wenn sie sich z. B. in einem zentralen
+Büro befindet.
+Besteht die Anzeigeeinheit aus einem PC mit Referenzauswerteprogramm, so muss sichergestellt sein, dass das Referenzauswerteprogramm in einer sicheren Umgebung
+startet und betrieben wird. Ein häufig angewendetes Verfahren hierfür ist die Verwendung eines sogenannten Live-Mediums. Das Live-Medium besteht z. B. aus einer bootfähigen CD, auf der sich das Referenzauswerteprogramm zusammen mit einem speziell
+für diesen Anwendungsfall konfigurierten Betriebssystem befindet.
+Die Anzeigeeinheit darf die Dateninhalte der Falldateien nach bestandener Signaturprüfung zur weiteren Verwendung exportieren.
+[[PAGINA 19]]
+Dokumentationseinheit
+In das Bilddokument, das heißt sowohl in Einzelbilder als auch in Bildsequenzen, sind
+folgende Informationen und Messwerte zu integrieren:
+• Datum und Uhrzeit (mit einer Auflösung in Sekunden)
+• Messwert mit zugehörigem Einheitenzeichen
+• Informationen zur Messwertzuordnung (z. B. Seitenabstand)
+• Angabe der Fahrtrichtung
+• Bauartbezeichnung des Weg-Zeit-Messgerätes (z. B. in Form eines Kürzels)
+• Abstand des Messgerätes zum Beginn des nächstgelegenen Fahrstreifens, der überwacht werden soll.
+Werden von der Dokumentationseinheit Bildsequenzen erstellt, so sind Start und Ende
+der Messung eindeutig identifizierbar einzublenden.
+Die eingeblendeten Messwerte müssen zur abgebildeten Verkehrssituation gehören.
+Die Dokumentationseinheit muss immer eine eindeutige Zuordnung des eingeblendeten
+Messwertes zum gemessenen Fahrzeug ermöglichen (Zuordnungssicherheit).
+Mit verlustbehafteten Kompressionsverfahren (z. B. MPEG oder JPEG) generierte Bilddokumente dürfen keine Artefakte aufweisen, die dazu führen können, dass der Bildinhalt in verfälschender Weise (z. B. Zeichen auf dem Nummernschild) dargestellt werden
+kann.
+Ergänzende Dokumentationseinheit
+Das Bilddokument der ergänzenden Dokumentationseinheit muss in einer definierten
+zeitlichen Relation zum zugehörigen Bilddokument der Dokumentationseinheit stehen.
+Das Bilddokument der ergänzenden Dokumentationseinheit darf nicht den geeichten
+Messwert oder eichrechtlich relevante Informationen zur Messwertzuordnung enthalten
+(z. B. Seitenabstand).
+Anzeige klar und eindeutig; zusätzliche Anzeigen
+Die unter Nr. 1.9.1 im Abschnitt Allgemein genannten Angaben müssen klar und eindeutig sein. Zusätzliche Angaben sind gestattet, sofern Verwechslungen mit den mess- und
+eichrechtlich relevanten Angaben ausgeschlossen sind (z. B. Darstellung von Hilfsgrö-
+ßen).
+Ausdruck gut lesbar und unauslöschlich
+Siehe Nr. 1.8.4 Schutz von Messdaten und Software gegen Verfälschung.
+Direktverkauf
+Nicht anzuwenden.
+Versorgungsmessgeräte: Anzeige
+Nicht anzuwenden.
+1.10 Weiterverarbeitung von Daten zum Abschluss des Geschäftsvorgangs
+Nicht anzuwenden.
+[[PAGINA 20]]
+1.11 Konformitätsbewertung
+Weg-Zeit-Messgeräte müssen prüfbar sein. Hierzu muss der Messwert zusammen mit
+einem Zeitstempel über eine Schnittstelle in geeigneter Form ausgegeben werden.
+Voraussetzungen für die Prüfung sind:
+• Erklärung des Herstellers zur Einhaltung von Sicherheits- und Gesundheitsanforderungen (z. B. CE-Kennzeichnung)
+• EU-Konformitätserklärung gemäß dem Gesetz über die Bereitstellung von Funkanlagen auf dem Markt (Funkanlagengesetz – FuAG, §18), einschließlich der darin enthaltenen Richtlinie 2014/53/EU, sofern entsprechende Funktionen genutzt werden
+• Frequenznutzungsplan (Freigabe durch die Bundesnetzagentur, um im entsprechenden Frequenzbereich arbeiten zu dürfen), sofern entsprechende Funktionen genutzt
+werden.
+1.12 Kennzeichnung und Aufschriften
+Kennzeichnungen und Aufschriften müssen gut sichtbar, lesbar und dauerhaft auf Weg-
+Zeit-Messgeräten angebracht sein; sie müssen klar, unauslöschlich und eindeutig sein
+und dürfen nicht übertragbar sein. Für Kennzeichnungen und Aufschriften müssen lateinische Buchstaben und arabische Ziffern verwendet werden. Andere Buchstaben oder
+Ziffern dürfen zusätzlich verwendet werden.
+Weg-Zeit-Messgeräte sind mit dem Zeichen oder dem Namen oder der Fabrikmarke des
+Herstellers, mit einer zustellungsfähigen Anschrift des Herstellers sowie Angaben zur
+Messgenauigkeit zu versehen.
+Es kann zusätzlich eine Internetadresse, unter der der Hersteller erreichbar ist, angegeben werden. Weitere Aufschriften dürfen nur dann aufgebracht werden, wenn eine Verwechslung ausgeschlossen ist.
+Weg-Zeit-Messgeräte sind zusätzlich mit den folgenden Angaben zu versehen:
+• Identitätskennzeichnung
+• Nummer der Baumusterprüfbescheinigung.
+Weg-Zeit-Messgeräte sind zu kennzeichnen mit der Zeichenfolge „DE-M“, die von einem
+Rechteck mit einer Höhe von mindestens 5 Millimetern eingerahmt ist, nachfolgend mit
+den beiden letzten Ziffern der Jahreszahl des Jahres, in dem die Kennzeichnung angebracht wurde, und mit der Kennnummer der Konformitätsbewertungsstelle, die in der
+Fertigungsphase beteiligt war. War in der Fertigungsphase keine Konformitätsbewertungsstelle zu beteiligen, so ist auch keine Kennnummer anzugeben.
+Bestehen Weg-Zeit-Messgeräte aus mehreren zusammenarbeitenden Geräten, die
+keine Teilgeräte sind, so werden die Kennzeichnungen auf dem Hauptgerät angebracht.
+Die Kennzeichnungen dürfen nur auf Weg-Zeit-Messgeräten angebracht werden, welche die Anforderungen des Mess- und Eichgesetzes und der Mess- und Eichverordnung
+erfüllen.
+[[PAGINA 21]]
+Teil 2: Verwendungspflichten
+2.1 Verkehrsfehlergrenzen (§ 22 Absatz 2 MessEV)
+Die Verkehrsfehlergrenzen entsprechen den Fehlergrenzen aus Teil 1, Nr. 1.1.1, Abschnitt Fehlergrenzen bei der betrieblichen Prüfung im Straßenverkehr.
+Bei angezeigten Messwerten größer als 100 km/h sind die errechneten zulässigen größ-
+ten Fehler zu Gunsten der Betroffenen auf den nächsten ganzzahligen Wert in km/h
+aufzurunden. Der angezeigte Geschwindigkeitsmesswert ist um den Wert der Verkehrsfehlergrenze zu verringern, um den vorzuwerfenden Wert zu erhalten.
+2.2 Rückführung der Messwerte auf bestimmungsgemäß verwendete Messgeräte (§ 33 Absatz 1 und 2 MessEG)
+Hinweis:
+Die Rückführung (Rückverfolgbarkeit) der Geschwindigkeitsmesswerte auf das Messgerät, das bestimmungsgemäß verwendet wird, ist bei der Auswertung mit Hilfe der Anzeigeeinheit über die Signaturprüfung gewährleistet. Denn durch die Signaturprüfung mit
+Hilfe des öffentlichen Schlüssels für das betreffende Weg-Zeit-Messgerät kann die Authentizität der Falldatei zweifelsfrei bestätigt werden. Authentisch heißt in diesem Zusammenhang, dass die Falldatei von dem betrachteten Weg-Zeit-Messgerät stammt.
+Die Auswertung und damit der Nachweis für die Rückverfolgbarkeit sind wiederholbar.
+2.3 Sicherstellung der Eignung für die vorgesehenen Umgebungsbedingungen (§ 23 Absatz 1 Nummer 1 Buchstabe b MessEV)
+Hinweis:
+Werden die Anforderungen an das Messgerät gemäß Teil 1 eingehalten, ist sichergestellt, dass das Messgerät für die vorgesehenen Umgebungsbedingungen geeignet ist.
+2.4 Sicherstellung des Einsatzes innerhalb des zulässigen Messbereichs (§ 23 Absatz 1 Nummer 1 Buchstabe c MessEV)
+Hinweis:
+Werden die Anforderungen an das Messgerät gemäß Teil 1 eingehalten, ist sichergestellt, dass der Einsatz des Messgerätes innerhalb des zulässigen Messbereiches erfolgt.
+2.5 Aufstellung, Anschluss, Handhabung und Wartung
+(§ 23 Absatz 1 Nummer 2 MessEV)
+Amtliche Messungen dürfen nur von entsprechend geschultem Bedienpersonal vorgenommen werden. Die Schulung muss durch kompetentes Personal (Hersteller oder Ausund Fortbildungsstellen der Polizei) erfolgen und ist schriftlich zu bestätigen.
+Es ist zulässig, dass Hersteller oder Aus- und Fortbildungsstellen der Polizei Multiplikatoren autorisieren. Ernannten Multiplikatoren ist die Eignung zur Durchführung von Schulungen schriftlich zu bestätigen.
+Die Gebrauchsanweisung für Weg-Zeit-Messgeräte ist zu beachten. Bei der Messung
+muss ein Messprotokoll geführt werden, das mindestens drei Monate lang aufbewahrt
+werden muss. Darin müssen mindestens die in Anhang B: Anforderungen an das
+Messprotokoll aufgeführten Informationen enthalten sein.
+[[PAGINA 22]]
+Das Messstellen-Erstinbetriebnahmeprotokoll (stationäre Einsatzart) ist vom Verwender
+zu archivieren.
+[[PAGINA 23]]
+Quellenverzeichnis
+Für die vorliegenden PTB-Anforderungen gilt die folgende Version der Vorschriften:
+CB-Funk Vfg Nr. 21/2021 Allgemeinzuteilung von Frequenzen für den CB-Funk, § 1 Tabelle „Frequenzen zur Nutzung im CB-Funk“, Betreiber der Internetseite www.bundesnetzagentur.de ist die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post
+und Eisenbahnen, Bonn, 2021
+https://www.bundesnetzagentur.de/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/SpezielleAnwendungen/CB-Funk/CBFunk-node.html
+DIN EN 60529:2014-09; VDE 0470-1:2014-09, Schutzarten durch Gehäuse (IP-Code)
+(IEC 60529:1989 + A1:1999 + A2:2013)
+DIN EN 60529 Berichtigung 1:2017-02; VDE 0470-1 Berichtigung 1:2017-02, Schutzarten durch Gehäuse (IP-Code) (IEC 60529:1989 + A1:1999 + A2:2013);
+DIN EN 60529 Berichtigung 2:2019-06; VDE 0470-1 Berichtigung 2:2019-06, Schutzarten durch Gehäuse (IP-Code) (IEC 60529:1989/A2:2013/COR1:2019)
+DIN EN 61000-4-2:2009-12; VDE 0847-4-2:2009-12, Elektromagnetische Verträglichkeit
+(EMV) – Teil 4-2: Prüf- und Messverfahren – Prüfung der Störfestigkeit gegen die Entladung statischer Elektrizität (IEC 61000-4-2:2008)
+DIN EN IEC 61000-4-3:2021-11; VDE 0847-4-3:2021-11, Elektromagnetische Verträglichkeit (EMV) – Teil 4-3: Prüf- und Messverfahren – Prüfung der Störfestigkeit gegen
+hochfrequente elektromagnetische Felder (IEC 61000-4-3:2020)
+DIN EN 61000-4-4:2013-04; VDE 0847-4-4:2013-04, Elektromagnetische Verträglichkeit
+(EMV) – Teil 4-4: Prüf- und Messverfahren – Prüfung der Störfestigkeit gegen schnelle
+transiente elektrische Störgrößen/Burst (IEC 61000-4-4:2012)
+DIN EN 61000-4-5:2019-03; VDE 0847-4-5:2019-03, Elektromagnetische Verträglichkeit
+(EMV) – Teil 4-5: Prüf- und Messverfahren – Prüfung der Störfestigkeit gegen Stoßspannungen (IEC 61000-4-5:2014 + A1:2017)
+DIN EN 61000-4-5 Berichtigung 1:2021-04; VDE 0847-4-5 Berichtigung 1:2021-04,
+Elektromagnetische Verträglichkeit (EMV) – Teil 4-5: Prüf- und Messverfahren – Prüfung
+der Störfestigkeit gegen Stoßspannungen (IEC 61000-4-5:2014 + A1:2017)
+DIN EN 61000-4-6:2014-08; VDE 0847-4-6:2014-08, Elektromagnetische Verträglichkeit
+(EMV) – Teil 4-6: Prüf- und Messverfahren – Störfestigkeit gegen leitungsgeführte Störgrößen, induziert durch hochfrequente Felder (IEC 61000-4-6:2013)
+DIN EN 61000-4-8:2010-11; VDE 0847-4-8:2010-11, Elektromagnetische Verträglichkeit
+(EMV) – Teil 4-8: Prüf- und Messverfahren – Prüfung der Störfestigkeit gegen Magnetfelder mit energietechnischen Frequenzen (IEC 61000-4-8:2009)
+DIN EN IEC 61000-4-11:2021-10; VDE 0847-4-11:2021-10, Elektromagnetische Verträglichkeit (EMV) – Teil 4-11: Prüf- und Messverfahren – Prüfungen der Störfestigkeit
+gegen Spannungseinbrüche, Kurzzeitunterbrechungen und Spannungsschwankungen
+für Geräte mit einem Eingangsstrom bis zu und einschließlich 16 A je Leiter (IEC 61000-
+4-11:2020 + COR1:2020); Deutsche Fassung EN IEC 61000-4-11:2020 + AC:2020
+DIN EN 61000-4-39:2019-04; VDE 0847-4-39:2019-04, Elektromagnetische Verträglichkeit (EMV) – Teil 4-39: Prüf- und Messverfahren – Gestrahlte Felder im Nahbereich -
+Prüfung der Störfestigkeit (IEC 61000-4-39:2017)
+[[PAGINA 24]]
+DIN EN IEC 61000-6-2:2019-11; VDE 0839-6-2:2019-11, Elektromagnetische Verträglichkeit (EMV) – Teil 6-2: Fachgrundnormen – Störfestigkeit für Industriebereiche
+(IEC 61000-6-2:2016)
+DIN EN IEC/IEEE 82079-1:2021-09; VDE 0039-1:2021-09, Erstellung von Nutzungsinformationen (Gebrauchsanleitungen) für Produkte – Teil 1: Grundsätze und allgemeine
+Anforderungen (IEC/IEEE 82079-1:2019)
+Gesetz über die Bereitstellung von Funkanlagen auf dem Markt (Funkanlagengesetz –
+FuAG) vom 27. Juni 2017, BGBl. I S. 1947
+International Document OIML D 11 Edition 2013 (E), General requirements for measuring instruments – Environmental conditions
+International Recommendation OIML R 91 Edition 1990 (E), Radar equipment for the
+measurement of the speed of vehicles
+ISO 16750-2:2012-11, Road vehicles – Environmental conditions and testing for electrical and electronic equipment – Part 2: Electrical loads
+ISO 7637-2:2011-03, Road vehicles – Electrical disturbances from conduction and coupling – Part 2: Electrical transient conduction along supply lines only
+ISO 7637-3:2016-07, Road vehicles – Electrical disturbances from conduction and coupling – Part 3: Electrical transient transmission by capacitive and inductive coupling via
+lines other than supply lines
+Leitfaden Fahrbahnmarkierung, Schriftenreihe 17 Fahrbahnmarkierung, Bonn 2014,
+Herausgeber: Deutscher Verkehrssicherheitsrat (DVR) e. V., Bonn, Deutsche Studiengesellschaft für Straßenmarkierungen (DSGS) e. V. Bad Sachsa
+MPT 1382 PERFORMANCE SPECIFICATION, Angle-modulated 27 MHz, radio equipment for use in the Citizen’s Band Radio Service, Revised and Reprinted December
+1997
+Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 16. April 2014
+über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG
+WELMEC 7.2 Softwareleitfaden (Europäische Messgeräterichtlinie 2014/32/EU), 2020
+[[PAGINA 25]]
+: Tabelle zur elektromagnetischen Verträglichkeit
+(EMV)
+Tabelle A 1: Tabelle zur elektromagnetischen Verträglichkeit (EMV)
+Teilprüfung Prüfung gemäß Prüfschärfegrade und Bemerkung
+Grenzwerte
+Entladung sta- DIN EN 61000-4-2: Kontaktentla- Luftentladung auf Gehäuse
+tischer Elektri- 2009-12 dung
+zität (ESD)
+Prüfschärfegrad 3 ±6 kV ±8 kV
+Hochfrequente DIN EN 61000-4-6: 150 kHz bis 80 MHz Signal-/Steueranschlüsse mit
+elektromagneti- 2014-08 Leitungslänge > 3 m*
+sche Felder *siehe Anmerkung b in Ta-
+26,565 MHz -26,985 MHz**
+belle 2 der Fachgrundnorm
+(10 kHz-Schritte)
+DIN EN IEC 61000-6-
+27,005 MHz-27,035 MHz** 2:2019-11
+(10 kHz-Schritte) **Berücksichtigung der im
+27,055 MHz -27,085 MHz** CB-Funk genutzten Frequenzen(siehe auch Tabelle A 2:
+(10 kHz-Schritte)
+§ 1 - Frequenzen zur Nut-
+27,105 MHz -27,135 MHz**
+zung im CB-Funk)
+(10 kHz-Schritte)
+***Berücksichtigung der im
+27,155 MHz -27,185 MHz** CB-Funk genutzten Frequen-
+(10 kHz-Schritte) zen für UK: MPT 1382
+27,205 MHz -27,405 MHz** Gleichstrom-Versorgungs-
+(10 kHz-Schritte) eingänge und -ausgänge mit
+Leitungslänge > 3 m*
+*siehe Anmerkung g in Ta-
+27,68125 MHz (Notrufkanal)***
+belle 3 der Fachgrundnorm
+27,73125 MHz (Rufkanal)***
+DIN EN IEC 61000-6-
+27,99125 MHz (Kanal 40)*** 2:2019-11
+**Berücksichtigung der im
+Prüfschärfegrad X 20 V CB-Funk genutzten Frequenzen(siehe auch Tabelle A 2:
+Schrittweite: 1%
+§ 1 - Frequenzen zur Nutzung im CB-Funk)
+Bei batteriebetriebenen Gerä-
+***Berücksichtigung der im
+ten ist die Startfrequenz aus
+CB-Funk genutzten Frequen-
+Bild B.1 der Norm zu ermitteln.
+zen für UK: MPT 1382
+Abhängig von den Eigenschaf-
+Wechselstrom-Versorgungsten des Prüflings kann die Prüeingänge und -ausgänge
+fung eines zusätzlichen Frequenzbereichs erforderlich **Berücksichtigung der im
+sein. CB-Funk genutzten Frequenzen(siehe auch Tabelle
+Abhängig von den Eigenschaf-
+A 2: § 1 - Frequenzen zur
+ten des Prüflings kann die Ver-
+Nutzung im CB-Funk)
+wendung einer von der Norm
+abweichenden Modulationsfre- ***Berücksichtigung der im
+quenz erforderlich sein. CB-Funk genutzten Frequenzen für UK: MPT 1382
+Funktionserdeanschlüsse
+(FE)
+**Berücksichtigung der im
+CB-Funk genutzten Frequenzen(siehe auch Tabelle
+A 2: § 1 - Frequenzen zur
+Nutzung im CB-Funk)
+[[PAGINA 26]]
+Teilprüfung Prüfung gemäß Prüfschärfegrade und Bemerkung
+Grenzwerte
+***Berücksichtigung der im
+CB-Funk genutzten Frequenzen für UK: MPT 1382
+Hochfrequente DIN EN 61000-4-3: 80 MHz bis 1000 MHz, auf Gehäuse
+elektromagneti- 2021-11 1240 MHz bis 1300 MHz**** ****Berücksichtigung eines
+sche Felder 1300 MHz bis 1700 MHz***** im Amateurfunk genutzten
+Frequenzbereiches
+1710 MHz bis 1784 MHz
+*****Berücksichtigung eines
+1805 MHz bis 1980 MHz
+vom militärischen Funkdienst
+2110 MHz bis 2170 MHz genutzten Frequenzberei-
+2320 MHz bis 2484 MHz ches
+3400 MHz bis 3475 MHz**** ******Berücksichtigung eines
+für Funkanwendungen für in-
+5150 MHz bis 5350 MHz
+telligente Verkehrssysteme
+5470 MHz bis 5875 MHz
+genutzten Frequenzberei-
+5875 MHz bis 5905 MHz****** ches
+>5905 MHz
+Prüfschärfegrad X 20 V/m
+Schrittweite: 1 %
+4 Seiten
+Abhängig von den Eigenschaften des Prüflings kann die Verwendung einer von der Norm
+abweichenden Modulationsfrequenz erforderlich sein.
+Gemäß DIN EN IEC 61000-4-
+3:2021-11 kann abhängig von
+dem Anwendungsbereich des
+Prüflings die Prüfung der Störfestigkeit gegen Felder von HF-
+Quellen, die sich in unmittelbarer Nähe zum Prüfling befinden, gemäß DIN EN 61000-4-
+39:2019-04 erforderlich sein.
+Kfz: Leitungs- ISO 16750-2: 12-V-Netz 24-V-Netz auf 12-V- und 24-Vgebundene im- 2012-11 Versorgungsleitungen
+pulsförmige
+Level III Level III
+Störgrößen
+beim Startvorgang
+Kfz: Leitungs- ISO 7637-2: Level IV 12-V- 24-V- auf 12-V- und 24-Vgebundene im- 2011-03 Netz Netz Versorgungsleitungen
+pulsförmige
+Imp. 1 −150 V −600 V
+Störgrößen
+Imp. 2a +112 V +112 V
+Imp. 2b +10 V +20 V
+Imp. 3a −220 V −300 V
+Imp. 3b +150 V +300 V
+[[PAGINA 27]]
+Teilprüfung Prüfung gemäß Prüfschärfegrade und Bemerkung
+Grenzwerte
+Kfz: Übertra- ISO 7637-3: Level IV 12-V- 24-V- auf Steuer-, Regel und Dagung von im- 2016-07 Netz Netz tenleitungen
+pulsförmigen
+Fast 3a −110 V −150 V
+elektrischen
+(DCC and
+Störgrößen
+CCC)
+durch Kopplung Fast 3b +75 V +150 V
+(DCC and
+CCC)
+DCC slow + +30 V +45 V
+DCC slow – −30 V −45 V
+ICC slow + +6 V +10 V
+ICC slow – −6 V −10 V
+Magnetfelder DIN EN 61000-4-8: 50 Hz auf Gehäuse, sofern die
+mit energie- 2010-11 Sensorik des Messgerätes
+technischer gegenüber Magnetfeldern
+Frequenz mit energietechnischer Fre-
+Prüfschärfegrad 4 30 A/m quenz empfindlich ist
+Schnelle tran- DIN EN 61000-4-4: Signal-/Steueranschlüsse mit
+siente elektri- 2013-04 Leitungslänge > 3 m*
+sche Störgrö- Prüfschärfegrad 3 ±1 kV *siehe Anmerkung b in Ta-
+ßen / Burst belle 2, der Fachgrundnorm
+DIN EN IEC 61000-6-
+2:2019-11
+Prüfschärfegrad 3 ±2 kV Stromversorgungsanschlüsse, Erdungsanschluss
+(PE)
+Bei Gleichstrom-Versorgungseingängen und -ausgängen:
+Prüfung nicht durchzuführen,
+wenn Anschluss vorgesehen
+für die Verbindung mit einer
+Batterie oder wiederaufladbaren Batterie, welche zum
+Wiederaufladen vom Messgerät entfernt oder getrennt
+werden muss. *
+Falls ein Wechselstrom-
+/Gleichstrom-Leistungsumrichter für Gleichstromversorgung eingesetzt wird, so ist
+am Wechselstrom-Netzeingang des Wechselstrom-
+/Gleichstrom-Leistungsumrichters zu prüfen.**
+Falls die Leitungslänge zwischen Gleichstrom-Versorgungseingang und Wechselstrom-/Gleichstrom-Leistungsumrichter > 3 m beträgt,
+ist die Prüfung zusätzlich am
+Gleichstrom-Versorgungseingang durchzuführen.**
+[[PAGINA 28]]
+Teilprüfung Prüfung gemäß Prüfschärfegrade und Bemerkung
+Grenzwerte
+*siehe Anmerkung c in Tabelle 3, der Fachgrundnorm
+DIN EN IEC 61000-6-
+2:2019-11
+**siehe Anmerkung d in Tabelle 3, der Fachgrundnorm
+DIN EN IEC 61000-6-
+2:2019-11
+±1 kV Funktionserdeanschlüsse
+(FE) mit Leitungslänge > 3 m
+Spannungs- DIN EN 61000-4-11: Spannungseinbruch: Wechselstrom-Versorgungseinbrüche 2021-10 eingänge- und -ausgänge
+Klasse X um 30 % und 60 % gesenkt
+Spannungsun- DIN EN 61000-4-11: Spannungsunterbrechung: Wechselstrom-Versorgungsterbrechungen 2021-10 eingänge und -ausgänge
+Klasse X um > 95 % gesenkt
+Stoßspannun- DIN EN 61000-4-5: unsym.: ±1 kV Signal-/Steueranschlüsse mit
+gen / Surge 2019-03 Leitungslängen > 30 m*
+einschließlich der *siehe Anmerkung c in Ta-
+Berichtigung belle 2, der Fachgrundnorm
+1:2021-04 DIN EN IEC 61000-6-
+2:2019-11
+unsym.: ±1 kV Gleichstrom-Versorgungssym.: ±0,5 kV eingänge und -ausgänge:
+Prüfung nicht durchzuführen,
+wenn Anschluss vorgesehen
+für die Verbindung mit einer
+Batterie oder wiederaufladbaren Batterie, welche zum
+Wiederaufladen vom Messgerät entfernt oder getrennt
+werden muss.*
+Falls ein Wechselstrom-
+/Gleichstrom-Leistungsumrichter für Gleichstromversorgung eingesetzt wird, so ist
+am Wechselstrom-Netzeingang des Wechselstrom-
+/Gleichstrom-Leistungsumrichters zu prüfen.**
+*siehe Anmerkung b in Tabelle 3, der Fachgrundnorm
+DIN EN IEC 61000-6-
+2:2019-11
+**siehe Anmerkung f in Tabelle 3, S. 11 der Fachgrundnorm DIN EN IEC 61000-6-
+2:2019-11
+unsym.: ±2 kV Wechselstrom-Versorgungssym.: ±1 kV eingänge und -ausgänge
+[[PAGINA 29]]
+Tabelle A 2: § 1 - Frequenzen zur Nutzung im CB-Funk1
+1 Für diese Veröffentlichung gilt das Copyright © 1998-2021 der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen; Pressestelle.
+Die Inhalte des Internetauftritts stehen unter der Lizenz CC BY-ND 3.0 DE
+„Creative Commons Namensnennung - Keine Bearbeitung 3.0 Deutschland“,
+siehe http://creativecommons.org/licenses/by-nd/3.0/de/legalcode.
+Diese Lizenz erlaubt die Weiterverbreitung - auch kommerziell -, solange dies ohne Veränderungen und vollständig mit Quellenangabe und derselben CC-Lizenz geschieht.
+Eine Kurzübersicht der Lizenzbedeutung ist zu erreichen über
+http://creativecommons.org/licenses/by-nd/3.0/de
+[[PAGINA 30]]
+: Anforderungen an das Messprotokoll
+Das Messprotokoll soll die nachfolgenden Angaben umfassen:
+• Seriennummer und Softwareversion des Messgerätes
+• Datum des Ablaufs der Eichfrist
+• Eine Angabe über die Gültigkeit, Unversehrtheit und Vollständigkeit der Sicherungszeichen
+• Eine Angabe über die Gültigkeit und Unversehrtheit der metrologischen Kennzeichnung beim Inverkehrbringen, sofern noch keine Eichung erfolgte
+• Eine Angabe über die Gültigkeit und Unversehrtheit des Eichkennzeichens, sofern
+eine Eichung erfolgte
+• Messbeginn mit Datum und Uhrzeit
+• Messende mit Datum und Uhrzeit
+• Zulässige Höchstgeschwindigkeit
+• Ankommender und/oder abfließender Verkehr
+• Name und Dienststelle des verantwortlichen Messbediensteten
+• Name und Dienststelle des verantwortlichen Protokollanten (falls abweichend vom
+verantwortlichen Messbediensteten)
+• Unterschrift des verantwortlichen Messbediensteten
+• Unterschrift des verantwortlichen Protokollanten (falls abweichend vom verantwortlichen Messbediensteten).
+Im Zusammenhang mit Messprotokollen gelten zusätzlich die folgenden Klarstellungen und Konkretisierungen:
+Fernkonfiguration und Datenfernauslesung:
+Wird bei einem Messgerät eine Fernkonfiguration oder eine Datenfernauslesung durchgeführt, so ist ausgeschlossen, dass es bei diesen Handlungen zu einer Beeinträchtigung der Messsicherheit kommt. Hieraus folgt: Derartige Messunterbrechungen müssen
+nicht als das Messende angesehen werden, unabhängig davon, ob es bei der Fernkonfiguration oder Datenfernauslesung zu Messunterbrechungen kommt oder nicht.
+Bedienhandlungen vor Ort:
+Wird bei einem Messgerät vor Ort eine Bedienhandlung durchgeführt (z. B. Anschluss
+eines USB-Wechseldatenträgers), kann nicht ausgeschlossen werden, dass möglicherweise die Messsicherheit bei diesen Handlungen beeinträchtigt wird. Hieraus folgt: Der
+Beginn der Bedienhandlung vor Ort ist als Zeitpunkt für das Messende anzusehen und
+muss entsprechend im Protokoll vermerkt werden, unabhängig davon, ob es zu einer
+automatischen Messunterbrechung kommt oder nicht.
+[[PAGINA 31]]
+
+[[PAGINA 32]]
+Physikalisch-Technische Bundesanstalt
+Bundesallee 100
+38116 Braunschweig
+www.ptb.de
