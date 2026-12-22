@@ -1,0 +1,1373 @@
+                                              PTB-A 12.14
+Physikalisch-Technische Bundesanstalt                          Mai 2022
+Nationales Metrologieinstitut
+
+
+
+
+PTB-Anforderungen
+Messgrößen im öffentlichen Verkehr zur amtlichen Überwachung
+
+
+Laserhandmessgeräte für Wasserfahrzeuge
+Diese PTB-Anforderungen behandeln folgende Messgeräte nach § 1 Absatz 1 Num-
+mer 12 Buchstabe a der Mess- und Eichverordnung zur Bestimmung von Messgrößen
+im öffentlichen Verkehr zur amtlichen Überwachung: Laserhandmessgeräte für Wasser-
+fahrzeuge.
+Diese PTB-Anforderungen enthalten Anforderungen zu technischen Spezifikationen und
+Verwendungspflichten für Laserhandmessgeräte für Wasserfahrzeuge. Sie wurden von
+der PTB unter Beteiligung der betroffenen Kreise erstellt. Diese PTB-Anforderungen be-
+stehen aus zwei Teilen.
+Der erste Teil behandelt Regeln und technische Spezifikationen für Laserhandmessge-
+räte für Wasserfahrzeuge, um die wesentlichen Anforderungen an diese Messgeräte
+nach § 6 des Mess- und Eichgesetzes1 i. V. m. § 7 der Mess- und Eichverordnung2 zu
+konkretisieren.
+Der zweite Teil behandelt Regeln und Erkenntnisse zur näheren Bestimmung der Pflich-
+ten von Personen, die Laserhandmessgeräte für Wasserfahrzeuge oder deren Mess-
+werte verwenden, nach §§ 31 und 33 Mess- und Eichgesetz und §§ 22 und 23 Mess-
+und Eichverordnung.
+__________
+1 MessEG vom 25. Juli 2013 (BGBl. I S. 2722, 2723), in der zum Zeitpunkt der Veröffentlichung
+
+ dieser PTB-Anforderungen geltenden Fassung.
+2 MessEV vom 11. Dezember 2014 (BGBl. I S. 2010, 2011), in der zum Zeitpunkt der Veröffent-
+
+ lichung dieser PTB-Anforderungen geltenden Fassung.
+
+
+
+
+Diese Veröffentlichung steht unter der Lizenz CC BY-ND 3.0 DE
+"Creative Commons Namensnennung - Keine Bearbeitungen 3.0 Deutschland",
+siehe http://creativecommons.org/licenses/by-nd/3.0/de/legalcode.
+Diese Lizenz erlaubt die Weiterverbreitung - auch kommerziell -, solange dies ohne Ver-
+änderungen und vollständig mit Quellenangabe und derselben CC-Lizenz geschieht.
+Eine Kurzübersicht der Lizenzbedeutung ist zu erreichen über
+http://creativecommons.org/licenses/by-nd/3.0/de
+
+
+Zitiervorschlag für die Quellenangabe:
+PTB-Anforderungen 12.14 „Laserhandmessgeräte für Wasserfahrzeuge“ (05/2022).
+Physikalisch-Technische Bundesanstalt, Braunschweig und Berlin.
+https://doi.org/10.7795/510.20220518
+https://doi.org/10.7795/510.20220518                                                                         PTB-A 12.14
+                                                                                                                   Mai 2022
+
+
+Inhalt
+I Begriffsbestimmungen ............................................................................................ 3
+
+II Anwendungsbereich, Zweck und Funktionen ....................................................... 6
+
+Teil 1:     Konkretisierung der wesentlichen Anforderungen an das Messgerät,
+            Kennzeichnung und Aufschriften ............................................................... 8
+1.1         Fehlergrenzen und Umgebungsbedingungen ................................................. 8
+            Fehlergrenzen ................................................................................................ 8
+            Umgebungsbedingungen ............................................................................... 8
+1.1.2.1     Klimatische Umgebungsbedingungen ............................................................ 8
+1.1.2.2     Mechanische Umgebungsbedingungen.......................................................... 9
+1.1.2.3     Elektromagnetische Umgebungsbedingungen ............................................... 9
+1.1.2.4     Weitere Einflussgrößen .................................................................................. 9
+1.2         Reproduzierbarkeit der Messergebnisse ...................................................... 10
+1.3         Wiederholbarkeit der Messergebnisse.......................................................... 10
+1.4         Ansprechschwelle und Empfindlichkeit des Messgeräts ............................... 10
+1.5         Messbeständigkeit........................................................................................ 10
+1.6         Einfluss eines Defekts auf die Genauigkeit der Messergebnisse .................. 10
+1.7         Eignung des Messgeräts .............................................................................. 11
+            Erschweren betrügerischer Nutzung und Falschbedienung .......................... 11
+            Eignung für beabsichtigte Nutzung ............................................................... 11
+            Versorgungsmessgeräte: einseitige Messabweichung ................................. 13
+            Unempfindlichkeit gegenüber kleinen Messgrößenschwankungen ............... 13
+            Robustheit .................................................................................................... 13
+            Kontrollierbarkeit der Messvorgänge (Marktüberwachung) ........................... 13
+            Software-Identifikation und Unbeeinflussbarkeit durch andere Software ...... 13
+1.8         Schutz gegen Verfälschungen ...................................................................... 13
+            Anschluss von Zusatzeinrichtungen; rückwirkungsfreie Schnittstellen .......... 13
+            Sicherung vor Eingriffen; Nachweisbarkeit eines Eingriffs ............................ 13
+            Kennzeichnung und Sicherung der Software; Nachweisbarkeit eventueller
+            Eingriffe ........................................................................................................ 14
+            Schutz von Messdaten und Software gegen Verfälschung ........................... 14
+            Versorgungsmessgeräte: keine Rücksetzbarkeit der Sichtanzeige............... 14
+1.9         Anzeige des Messergebnisses ..................................................................... 15
+            Sichtanzeige oder Ausdruck des Ergebnisses und Ausnahmen ................... 15
+            Anzeige klar und eindeutig; zusätzliche Anzeigen ........................................ 16
+            Ausdruck gut lesbar und unauslöschlich....................................................... 16
+            Direktverkauf ................................................................................................ 16
+            Versorgungsmessgeräte: Anzeige................................................................ 16
+
+
+                                                    Seite 1 von 27
+https://doi.org/10.7795/510.20220518                                                                   PTB-A 12.14
+                                                                                                            Mai 2022
+
+
+1.10        Weiterverarbeitung von Daten zum Abschluss des Geschäftsvorgangs ....... 16
+1.11        Konformitätsbewertung ................................................................................ 17
+1.12        Kennzeichnung und Aufschriften .................................................................. 17
+
+Teil 2:     Verwendungspflichten ............................................................................... 18
+2.1         Verkehrsfehlergrenzen (§ 22 Absatz 2 MessEV) .......................................... 18
+2.2         Rückführung der Messwerte auf bestimmungsgemäß verwendete
+            Messgeräte (§ 33 Absatz 1 und 2 MessEG) ................................................. 18
+2.3         Sicherstellung der Eignung für die vorgesehenen Umgebungsbedingungen
+            (§ 23 Absatz 1 Nummer 1 Buchstabe b MessEV) ......................................... 18
+2.4         Sicherstellung des Einsatzes innerhalb des zulässigen Messbereichs
+            (§ 23 Absatz 1 Nummer 1 Buchstabe c MessEV) ......................................... 18
+2.5         Aufstellung, Anschluss, Handhabung und Wartung
+            (§ 23 Absatz 1 Nummer 2 MessEV) ............................................................. 18
+
+Quellenverzeichnis ................................................................................................... 20
+
+Anhang A: Tabelle zur elektromagnetischen Verträglichkeit (EMV) ..................... 22
+
+Anhang B: Anforderungen an das Messprotokoll .................................................. 27
+
+
+
+
+                                                  Seite 2 von 27
+https://doi.org/10.7795/510.20220518                                       PTB-A 12.14
+                                                                                Mai 2022
+
+
+I Begriffsbestimmungen
+Abgleiteffekt bei Was-     Durch die Form des Wasserfahrzeugs bedingter Messfeh-
+serfahrzeugen:             ler, der entweder durch ein Gleiten des Laserstrahls ent-
+                           lang einer Seite des Wasserfahrzeugs oder entlang einer
+                           schrägen Front entsteht.
+
+Anzeigeeinheit             Funktionale Baueinheit des Messgerätes zur Darstellung
+(LHM-WF1):                 mess- und eichrechtlich relevanter Messgrößen.
+
+Bedieneinheit:             Funktionale Baueinheit des Messgerätes zur Steuerung
+                           und Einstellung verschiedenartiger Messgerätefunktionen.
+
+Bedienungsanlei-           Siehe Gebrauchsanweisung.
+tung:
+
+Betroffener                Schiffsführer des Wasserfahrzeugs, dessen Geschwindig-
+(LHM-WF):                  keit gemessen wurde.
+
+Bilddokument:              Bildsequenz, Einzelbild oder mehrere Einzelbilder.
+
+Bildsequenz:               Folge von Einzelbildern mit einem festen Aufnahmetakt.
+
+Displaytest:               Funktionstest, bei dem die Anzeigeeinheit von Laserhand-
+                           messgeräten, die keine Dokumentationseinheit besitzen,
+                           überprüft wird.
+
+Dokumentationsein-         Funktionale Baueinheit des Messgerätes zur Erstellung
+heit:                      von Bilddokumenten für die Gewährleistung der Zuord-
+                           nungssicherheit.
+
+Ergänzende Doku-           Optionale Baueinheit des Messgerätes für die erweiterte
+mentationseinheit:         Dokumentation (z. B. Name des Wasserfahrzeugs).
+
+Falldatei:                 Digital signierte Zusammenstellung von Messdaten und
+                           Bilddokument.
+
+Gebrauchsanleitung:        Siehe Gebrauchsanweisung.
+
+Gebrauchsanwei-            Die Gebrauchsanweisung beinhaltet alle Informationen
+sung:                      und Anweisungen zur bestimmungsgemäßen Verwendung
+                           des Messgerätes. Der Verwender muss diese Informatio-
+                           nen berücksichtigen und sämtliche Anweisungen einhal-
+                           ten.
+                           Deshalb werden der im MessEG verwendete Begriff der
+                           Gebrauchsanleitung und der in der MessEV verwendete
+                           Begriff der Bedienungsanleitung präzisiert und die Benen-
+                           nung Gebrauchsanweisung verwendet.
+
+Hersteller:                Inhaber der Baumusterprüfbescheinigung (Konkretisierung
+                           von § 2 Abs. 6 MessEG).
+
+
+
+
+1 Laserhandmessgeräte für Wasserfahrzeuge (LHM-WF)
+
+
+                                       Seite 3 von 27
+https://doi.org/10.7795/510.20220518                                   PTB-A 12.14
+                                                                           Mai 2022
+
+
+Messbeginn:             Zeitpunkt, zu dem der Verwender die Überwachung startet,
+                        nachdem er das Messgerät entsprechend den Vorgaben in
+                        der Gebrauchsanweisung eingerichtet hat.
+
+Messbeständigkeit:      Eigenschaft eines Messgerätes, während der gesamten
+                        Nutzungsdauer Messrichtigkeit zu gewährleisten und die
+                        Messergebnisse, soweit diese im Messgerät gespeichert
+                        werden, unverändert zu erhalten.
+
+Messdaten:              Mess- und eichrechtlich relevante Messgröße
+                        („geeichte Messgröße“):
+                        Messgröße, die im Anwendungsbereich des Mess- und
+                        Eichrechts verwendet wird und deren Messwert mit einem
+                        Messgerät ermittelt wird, das die Anforderungen des Mess-
+                        und Eichrechts erfüllt.
+
+                        Ergänzende Daten:
+                        Zusätzliche Informationen in der Falldatei, die über die
+                        geeichte Messgröße und Bilddokumente hinausgehen und
+                        die im Rahmen der Baumusterprüfung geprüft werden
+                        (z. B. Bewegungsrichtung des Wasserfahrzeugs).
+
+                        Hilfsgröße:
+                        Zusätzliche Information in der Falldatei, die über die
+                        geeichte Messgröße und Bilddokumente hinausgeht und
+                        die im Rahmen der Baumusterprüfung nicht geprüft wird.
+
+Messeinheit:            Funktionale Baueinheit des Messgerätes zur Bestimmung
+                        und Speicherung der mess- und eichrechtlich relevanten
+                        Messgrößen.
+
+Messende:               Zeitpunkt, zu dem der Verwender die Überwachung been-
+                        det hat.
+
+Messgeräte für den      Messgeräte für den transportablen Einsatz sind für den
+transportablen Ein-     Messeinsatz an unterschiedlichen Standorten ausgelegt.
+satz:
+
+Messplatz               Standort des Laserhandmessgerätes für Wasserfahrzeuge
+(LHM-WF):               (LHM-WF) bei der Durchführung der amtlichen Wasserver-
+                        kehrsüberwachung.
+
+Messreihe:              Menge der Falldateien, die zwischen Messbeginn und
+                        Messende erstellt wurden.
+
+Messrichtigkeit:        Eigenschaft eines Messgerätes, bei bestimmungsgemäßer
+                        Verwendung richtige Messergebnisse zu ermitteln.
+
+Nulltest:               Funktionstest, bei dem die Geschwindigkeits- und die Ent-
+                        fernungsmessfunktion des Laserhandmessgerätes über-
+                        prüft werden.
+
+
+
+
+                                  Seite 4 von 27
+https://doi.org/10.7795/510.20220518                                     PTB-A 12.14
+                                                                             Mai 2022
+
+
+Referenzauswerte-       Auswerteprogramm, das die Signatur einer Falldatei prüft
+programm:               und anschließend in der Falldatei enthaltene Daten an-
+                        zeigt. Das Referenzauswerteprogramm wird im Rahmen
+                        der Baumusterprüfung geprüft.
+
+Spezifizierter          Temperaturbereich, für den die Bauteile ausgelegt sind.
+Temperaturbereich:
+
+Stufeneffekt bei Was-   Durch die Bauform des Wasserfahrzeugs bedingter Mess-
+serfahrzeugen:          fehler, der durch das Auftreffen des Laserstrahls auf zwei
+                        Fronten einer Stufe des Wasserfahrzeugs entsteht.
+
+Umgebungs-              Mindestumfang des Temperaturbereichs der Umgebung,
+temperaturbereich:      in dem Laserhandmessgeräte ordnungsgemäß arbeiten
+                        müssen.
+
+Verkehrssituation:      Wasserfahrzeug des Betroffenen einschließlich Umfeld
+                        (andere Wasserfahrzeuge, bauliche Einrichtungen etc.),
+                        soweit das Umfeld bedingt durch die Bauart des Messge-
+                        rätes Einfluss auf die Messwertbildung oder die Zuordnung
+                        des Messwertes zum Wasserfahrzeug des Betroffenen ha-
+                        ben könnte.
+
+Visiereinheit:          Funktionale Baueinheit zum Anvisieren des Wasserfahr-
+                        zeugs, dessen Geschwindigkeitsmesswert ermittelt werden
+                        soll.
+
+Visiertest:             Funktionstest, bei dem die korrekte Justierung des Laser-
+                        strahls zur Visiereinheit des Laserhandmessgerätes über-
+                        prüft wird.
+
+Zielerfassungs-         In der Visiereinheit kenntlich gemachter Bereich, aus dem
+bereich:                das Laserlicht stammen kann, das vom anvisierten Objekt
+                        zum Messgerät zurückreflektiert wird. Der Zielerfassungs-
+                        bereich ist ausschließlich für die Messwertzuordnung vor-
+                        gesehen.
+
+Zielmarke:              In der Visiereinheit kenntlich gemachter Bereich, der die
+                        Position und Aufweitung des Laserstrahls widerspiegelt.
+
+Zulässige Höchstge-     Verbindlicher Grenzwert für die Geschwindigkeit eines
+schwindigkeit           Wasserfahrzeugs (LHM-WF), der nicht überschritten wer-
+(LHM-WF):               den darf.
+
+Zuordnungs-             Gewährleistung der zweifelsfreien Zuordnung des
+sicherheit:             Geschwindigkeitsmesswertes (geeichte Messgröße)
+                        zum Wasserfahrzeug des Betroffenen.
+
+
+
+
+                                  Seite 5 von 27
+https://doi.org/10.7795/510.20220518                                        PTB-A 12.14
+                                                                               Mai 2022
+
+
+II Anwendungsbereich, Zweck und Funktionen
+Laserhandmessgeräte für Wasserfahrzeuge (LHM-WF)2 sind Messgeräte, die für die
+amtliche Verkehrsüberwachung auf Schifffahrtsstraßen die Geschwindigkeit von Was-
+serfahrzeugen als deren Entfernungsänderung in Bewegungsrichtung während einer be-
+kannten Messzeit bestimmen.
+Die Messgeräte sind für die transportable Einsatzart ausgelegt (siehe I).
+Der Verwender visiert das Wasserfahrzeug über eine Visiereinheit (Fernrohr mit inte-
+grierter Zielmarke und integriertem Zielerfassungsbereich) am Messgerät an und löst die
+Geschwindigkeitsmessung aus, worauf die Messeinheit des Messgeräts eine Folge von
+Laserimpulsen aussendet und jeweils die vom Wasserfahrzeug reflektierten Laserimp-
+ulse empfängt, um aus der Laufzeit die Entfernung zu berechnen. Der Geschwindigkeits-
+messwert wird am Ende der Messung angezeigt.
+LHM-WF umfassen funktional folgende, messtechnisch relevante Baueinheiten:
+     Visiereinheit
+     Messeinheit mit Sender und Empfänger für den Laserstrahl
+     Dokumentationseinheit (optional)
+     Bedieneinheit
+     Anzeigeeinheit.
+LHM-WF besitzen herkömmlicherweise keine Dokumentationseinheit, um den Mess-
+wert und das anvisierte Wasserfahrzeug mit Hilfe eines Bilddokumentes zu dokumentie-
+ren. Eine eindeutige Messwertzuordnung ist durch das aktive Anvisieren des betreffen-
+den Wasserfahrzeugs gegeben. Die Gewährleistung einer eindeutigen Messwertzuord-
+nung zum anvisierten Wasserfahrzeug liegt im Verantwortungsbereich des Verwenders.
+Messgeräte mit Dokumentationseinheit: Die von der Dokumentationseinheit erfasste
+Verkehrssituation wird zusammen mit dem zugehörigen Messwert in einer Falldatei ab-
+gelegt. Die im Messgerät abgelegten Falldateien können anschließend abgerufen, an-
+gezeigt und ausgewertet werden.
+Die Bedieneinheit wird verwendet, um das Messgerät zu bedienen. Beim Messgerät
+ohne Dokumentationseinheit kann mit Hilfe der Bedieneinheit u. a. die Messung gestar-
+tet werden, während beim Messgerät mit Dokumentationseinheit z. B. auch Datum, Uhr-
+zeit und Bildauslösegrenzwerte eingestellt werden können.
+Zur Darstellung des Geschwindigkeitsmesswertes muss das Messgerät mit einer An-
+zeigeeinheit ausgestattet sein. Bei einem Messgerät ohne Dokumentationseinheit wird
+der Geschwindigkeitsmesswert unmittelbar an der Anzeigeeinheit dargestellt; die Anzei-
+geeinheit befindet sich dann direkt am Gerät. Bei einem Messgerät mit Dokumentations-
+einheit wird der Geschwindigkeitsmesswert zusammen mit der zugehörigen Verkehrssi-
+tuation dargestellt; die Anzeigeeinheit kann dann z. B. ein PC mit Referenzauswertepro-
+gramm sein.
+Beim Einsatz von LHM-WF sind zwei Auswertemöglichkeiten zu unterscheiden:
+     durch polizeiliche Anhaltekräfte (LHM-WF ohne oder mit Dokumentationseinheit)
+     durch eine Auswertezentrale (mit Dokumentationseinheit).
+
+
+
+
+2 Im weiteren Text werden Laserhandmessgeräte für Wasserfahrzeuge auch verkürzt Messge-
+
+    räte oder LHM-WF genannt.
+
+                                     Seite 6 von 27
+https://doi.org/10.7795/510.20220518                                      PTB-A 12.14
+                                                                             Mai 2022
+
+
+Bei der Auswertemöglichkeit durch polizeiliche Anhaltekräfte wird dem Schiffsführer des
+Wasserfahrzeugs unmittelbar vor Ort der Messwert vorgeworfen und gegebenenfalls die
+Ordnungswidrigkeit unmittelbar geahndet. Bei der Auswertemöglichkeit mit einer Aus-
+wertezentrale werden Falldateien in die Auswertezentrale übertragen. Bei beiden Aus-
+wertemöglichkeiten muss die Auswertung unter Verwendung der mess- und eichrecht-
+lich relevanten Anzeigeeinheit vorgenommen werden.
+Zu LHM-WF gehört eine Gebrauchsanweisung. Sie ist integraler Bestandteil des Mess-
+gerätes. In dieser Gebrauchsanweisung müssen alle Festlegungen getroffen werden,
+welche die Einhaltung der Fehlergrenzen und die korrekte Messwertzuordnung gewähr-
+leisten.
+
+
+
+
+                                    Seite 7 von 27
+https://doi.org/10.7795/510.20220518                                    PTB-A 12.14
+                                                                           Mai 2022
+
+
+Teil 1: Konkretisierung der wesentlichen Anforderungen an
+        das Messgerät, Kennzeichnung und Aufschriften
+1.1   Fehlergrenzen und Umgebungsbedingungen
+Die Fehlergrenzen aus diesen PTB-Anforderungen müssen beim Befolgen der in der
+Gebrauchsanweisung getroffenen Anweisungen eingehalten werden, das heißt, der Be-
+trag der Abweichung der geeichten Messgröße (Geschwindigkeitsmesswert) vom wah-
+ren Wert muss kleiner oder gleich dem Betrag der Fehlergrenzen sein.
+
+       Fehlergrenzen
+Fehlergrenzen bei der betrieblichen Prüfung im Wasserstraßenverkehr
+Bei der betrieblichen Prüfung müssen LHM-WF die folgenden Fehlergrenzen einhalten:
+   ±1 km/h bei Messwerten bis 33 km/h
+   ±2 km/h bei Messwerten von 34 km/h bis 66 km/h
+   ±3 km/h bei Messwerten von 67 km/h bis 100 km/h.
+Dabei muss eine statistische Sicherheit von mindestens 5 Standardabweichungen er-
+reicht werden:
+                                   | | − |∆ |
+                                              ≥ 5.
+Hier bezeichnen | | den Betrag der Fehlergrenzen und |∆ | den Betrag der mittleren
+Messwertabweichung des zu bewertenden Messgerätes von der Referenz. Die Größe
+ist die Standardabweichung der Messwertabweichungen des zu bewertenden Messge-
+rätes vom Referenzwert.
+Eine automatische Annullation von Messungen ist zulässig.
+Fehlergrenzen bei der Einspeisung synthetischer oder simulierter Signale (Labor)
+Werden LHM-WF durch Einspeisung synthetischer oder simulierter Signale geprüft, gel-
+ten für den Geschwindigkeitsmesswert folgende Fehlergrenzen:
+   ±1 km/h bei Messwerten bis 100 km/h.
+Ergänzend zu Nr. 1.1.1 siehe auch Nr. 1.5 Messbeständigkeit.
+
+      Umgebungsbedingungen
+Die Fehlergrenzen und die Zuordnungssicherheit müssen unter den im Folgenden be-
+schriebenen Umgebungsbedingungen eingehalten werden.
+1.1.2.1 Klimatische Umgebungsbedingungen
+Außerhalb der vorgegebenen Bereiche dürfen LHM-WF in einen Modus übergehen, in
+dem keine weiteren Messungen möglich sind.
+Lagertemperatur
+LHM-WF müssen auch nach Lagerung bei −25 °C und nach Lagerung bei 70 °C (gemäß
+OIML D 11 (2013), Tabelle 7, Prüfschärfegrad 3 und Tabelle 6, Prüfschärfegrad 4) ord-
+nungsgemäß arbeiten.
+Relative Feuchte der Umgebungsluft
+LHM-WF müssen bei Betrieb und Lagerung unempfindlich sein gegenüber der relativen
+Feuchte der Umgebungsluft (gemäß OIML R 91 (1990), A.2).
+
+
+
+
+                                   Seite 8 von 27
+https://doi.org/10.7795/510.20220518                                     PTB-A 12.14
+                                                                            Mai 2022
+
+
+Temperaturüberwachung
+Durch eine geräteinterne Temperaturüberwachung für Bauteile ist sicherzustellen, dass
+LHM-WF ein Unter- oder Überschreiten des spezifizierten Temperaturbereichs automa-
+tisch erkennen und weitere Messungen blockieren. Hierbei ist auch ein Abschalten zu-
+lässig. Erreicht die Temperatur wieder den spezifizierten Bereich, muss das Gerät erst
+die in Funktionsprüfung und Speicherprüfung (siehe Nr. 1.6) beschriebenen Prüfungen
+durchlaufen haben, bevor weitere Messungen möglich sind.
+Die verwendeten Bauteile müssen für den spezifizierten Temperaturbereich geeignet
+sein. Dieser darf größer als der angegebene Umgebungstemperaturbereich sein.
+Umgebungstemperaturbereich
+LHM-WF müssen in einem Umgebungstemperaturbereich von mindestens −20 °C bis
+50 °C ordnungsgemäß arbeiten.
+1.1.2.2 Mechanische Umgebungsbedingungen
+LHM-WF müssen qualitativ gut und solide gebaut sein. Die verwendeten Werkstoffe
+müssen ausreichende Festigkeit und Stabilität gewährleisten.
+LHM-WF müssen auch nach mechanischen Stößen (gemäß OIML D 11 (2013), Ta-
+belle 17, Prüfschärfegrad 2) ordnungsgemäß arbeiten.
+1.1.2.3 Elektromagnetische Umgebungsbedingungen
+LHM-WF müssen auch beim Vorhandensein elektromagnetischer Einflussgrößen ord-
+nungsgemäß arbeiten.
+Die Detektion elektromagnetischer Einflussgrößen mit automatischem Übergang der
+Messgeräte in einen Modus, in dem keine weiteren Messungen möglich sind, ist zuläs-
+sig. Werden keine elektromagnetischen Einflussgrößen vom Gerät mehr detektiert,
+muss das Gerät erst die in Funktionsprüfung und Speicherprüfung (siehe Nr. 1.6) be-
+schriebenen Prüfungen durchlaufen haben, bevor weitere Messungen möglich sind.
+Für eine Übersicht über die jeweiligen Prüfschärfegrade siehe Anhang A: Tabelle zur
+elektromagnetischen Verträglichkeit (EMV).
+1.1.2.4 Weitere Einflussgrößen
+Fremdkörperschutz
+Die Teile von LHM-WF, die der Witterung ausgesetzt sind, müssen mindestens gemäß
+Schutzart 5 (DIN EN 60529:2014-09, einschl. Berichtigung 1:2017-02 und Berichtigung
+2:2019-06) staubgeschützt sein. Die Teile von LHM-WF, die nicht der Witterung ausge-
+setzt sind, müssen mindestens gegen kornförmige Fremdkörper ∅ > 1 mm gemäß
+Schutzart 4 (DIN EN 60529:2014-09, einschl. Berichtigung 1:2017-02 und Berichtigung
+2:2019-06) geschützt sein.
+Schutz gegen Wasser
+Die Teile von LHM-WF, die der Witterung ausgesetzt sind, müssen mindestens gegen
+Spritzwasser aus allen Richtungen gemäß Schutzart 4 (DIN EN 60529:2014-09, einschl.
+Berichtigung 1:2017-02 und Berichtigung 2:2019-06) geschützt sein. Die Teile von LHM-
+WF, die nicht der Witterung ausgesetzt sind, müssen mindestens gegen senkrecht fal-
+lendes Tropfwasser gemäß Schutzart 1 (DIN EN 60529:2014-09, einschl. Berichtigung
+1:2017-02 und Berichtigung 2:2019-06) geschützt sein.
+Versorgungsspannung
+Es ist eine Überwachung der Versorgungsspannung vorzusehen. Außerhalb des vom
+Hersteller spezifizierten Bereiches für die Versorgungsspannung muss sich das Mess-
+gerät abschalten oder in einen Zustand übergehen, in dem keine Messwerte gebildet
+
+                                   Seite 9 von 27
+https://doi.org/10.7795/510.20220518                                      PTB-A 12.14
+                                                                              Mai 2022
+
+
+werden. Erreicht die Versorgungsspannung wieder den spezifizierten Bereich, muss das
+Messgerät erst die in Funktionsprüfung und Speicherprüfung (siehe Nr. 1.6) beschriebe-
+nen Prüfungen durchlaufen haben, bevor weitere Messungen möglich sind.
+Sollte die Versorgungsspannung des Messgerätes nicht aus öffentlichen Netzen kom-
+men, sondern durch eine lokale Gerätekomponente (z. B. durch Spannungsumsetzer
+oder Generatoren) erzeugt werden, so sind diese Komponenten Bestandteil des Gerätes
+und der Baumusterprüfung.
+
+1.2   Reproduzierbarkeit der Messergebnisse
+Die Anforderungen an die Reproduzierbarkeit sind erfüllt, wenn die in Nr. 1.1.1 unter
+Fehlergrenzen bei der Einspeisung synthetischer oder simulierter Signale (Labor) genann-
+ten Fehlergrenzen eingehalten werden.
+
+1.3   Wiederholbarkeit der Messergebnisse
+Die Anforderungen an die Wiederholbarkeit sind erfüllt, wenn die in Nr. 1.1.1 unter Feh-
+lergrenzen bei der Einspeisung synthetischer oder simulierter Signale (Labor) genannten
+Fehlergrenzen eingehalten werden.
+
+1.4   Ansprechschwelle und Empfindlichkeit des Messgeräts
+LHM-WF müssen ab einer Geschwindigkeit von 0 km/h messen können und die Fehler-
+grenzen einhalten.
+
+1.5   Messbeständigkeit
+LHM-WF müssen auch unter den Einflüssen von Störgrößen, soweit mit ihnen in der
+Praxis gerechnet werden muss, mindestens über die Dauer der Eichfrist funktionssicher
+arbeiten und Messrichtigkeit und Zuordnungssicherheit gewährleisten. Siehe auch
+Nr. 1.1.1 Fehlergrenzen.
+
+1.6   Einfluss eines Defekts auf die Genauigkeit der Messergebnisse
+Zur Gewährleistung der geforderten Messbeständigkeit müssen sich LHM-WF automa-
+tisch auf Defekte bzw. Fehler überprüfen. Diese internen Überwachungen sorgen dafür,
+dass sich gegebenenfalls bereits anbahnende Überschreitungen von Fehlergrenzen
+rechtzeitig erkannt werden und LHM-WF nicht messbereit werden bzw. den Messbetrieb
+automatisch beenden.
+Funktionsprüfung
+LHM-WF müssen automatisch eine interne Funktionsprüfung beim Einschalten durch-
+führen. Ein erkannter Fehler muss die weitere Bildung von Messwerten unterbinden.
+Speicherprüfung
+LHM-WF müssen beim Einschalten die nichtflüchtigen Daten (Programm- und Konfigu-
+rationsparameter) und den Schreib-Lesespeicher durch Testroutinen automatisch über-
+prüfen. Ein erkannter Fehler muss die weitere Bildung von Messwerten unterbinden.
+
+
+
+
+                                    Seite 10 von 27
+https://doi.org/10.7795/510.20220518                                     PTB-A 12.14
+                                                                            Mai 2022
+
+
+1.7   Eignung des Messgeräts
+      Erschweren betrügerischer Nutzung und Falschbedienung
+Siehe Nr. 1.7.2.
+
+      Eignung für beabsichtigte Nutzung
+Abgleiteffekt
+Das Messgerät muss durch seine optischen oder elektronischen Eigenschaften oder
+über seine Gerätesoftware sicherstellen, dass ein Auftreffen der Laserimpulse auf eine
+schräge Fläche (sogenannter Abgleiteffekt) zu keinen unzulässigen Messwertverfäl-
+schungen führt.
+Aufstellung
+LHM-WF müssen so beschaffen sein, dass normale Sorgfalt beim Aufstellen und Ein-
+richten ausreicht, um Messrichtigkeit und Messbeständigkeit zu gewährleisten. Alterna-
+tiv müssen sie eine einfache Möglichkeit zur nachträglichen Überprüfung messrelevan-
+ter Aufstellparameter bieten.
+Aufweitung Laserstrahl
+Die Aufweitung des Laserstrahls darf maximal 3 mrad in horizontaler Richtung und
+3 mrad in vertikaler Richtung betragen.
+Dokumentationseinheit
+Die optische Achse der Dokumentationseinheit muss zur Laserstrahlachse in festgeleg-
+ter Beziehung stehen, damit eine eindeutige Messwertzuordnung ermöglicht wird.
+Einfache Bewertungsmöglichkeit des Messergebnisses
+Messdaten und Bilddokument dürfen keine Merkmale aufweisen, die Verwechslungen
+und Missverständnisse provozieren können.
+Funktionstests
+Das Messgerät muss den Verwender vor Messbeginn dazu zwingen, einen Nulltest und
+einen Visiertest durchzuführen. Der Visiertest muss eine ggf. vorhandene Dokumentati-
+onseinheit einbeziehen.
+Messgeräte ohne Dokumentationseinheit müssen den Verwender vor Messbeginn dazu
+zwingen, die Anzeigeeinheit mit Hilfe eines Displaytests zu überprüfen.
+Gebrauchsanweisung
+Dem LHM-WF ist eine Gebrauchsanweisung mit eindeutiger Versionsbezeichnung bei-
+zugeben. Die Gebrauchsanweisung muss so formuliert sein, dass bei einem Einsatz
+entsprechend den Festlegungen in der Gebrauchsanweisung die Fehlergrenzen stets
+eingehalten werden (ein geeichtes Gerät vorausgesetzt).
+Die Gebrauchsanweisung muss gemäß DIN EN IEC/IEEE 82079-1:2021-09 erstellt wer-
+den, in deutscher Sprache abgefasst sein und zudem mindestens folgende Angaben
+enthalten:
+   Arbeitsweise des Gerätes in den Grundzügen
+   Unmissverständliche Darstellung zur Durchführung der Funktionstests und der wei-
+    teren Handhabung für den Messbetrieb
+   Verbot, während der Messung eines Wasserfahrzeugs auf ein anderes umzu-
+    schwenken
+   Angaben zu den Fehlermöglichkeiten der Bauart, ihrer Ursache und Vorgaben zu
+    ihrer Vermeidung
+
+                                   Seite 11 von 27
+https://doi.org/10.7795/510.20220518                                       PTB-A 12.14
+                                                                               Mai 2022
+
+
+   Messbereich, Verkehrsfehlergrenzen und Nennbetriebsbedingungen
+   Vorgaben zur Gewährleistung einer zweifelsfreien Zuordnung des Messwertes zu
+    einem Wasserfahrzeug
+   Schulung des Bedienpersonals, siehe Nr. 2.5
+   Technische Daten
+   Angaben zum Messprotokoll (siehe Anhang B: Anforderungen an das Messprotokoll)
+   Vorgabe zur Archivierung der Falldateien für mindestens drei Monate (bei Messge-
+    räten mit Dokumentationseinheit).
+Änderungen der Gebrauchsanweisung bedürfen der Prüfung und Genehmigung durch
+die Konformitätsbewertungsstelle.
+Messentfernung
+Zusätzlich zu der Geschwindigkeit des Wasserfahrzeugs muss das Messgerät die
+Messentfernung (mit Einheit Meter) ermitteln und anzeigen, um z. B. den zulässigen
+Entfernungsbereich kontrollieren zu können. Die zulässige Messunsicherheit (Erweite-
+rungsfaktor k = 1) der Entfernungsmessung beträgt 1 % des jeweiligen Messwertes,
+mindestens jedoch 0,2 m. Die Anzeige der Entfernung muss sich von der des
+Geschwindigkeitsmesswertes abheben (z. B. Anzeige der Entfernung mit einer
+Dezimalstelle), um Verwechslungen zu vermeiden.
+Geschwindigkeitsmessungen dürfen auch außerhalb des spezifizierten Entfernungsbe-
+reichs durchgeführt werden, sie müssen aber in geeigneter Weise gekennzeichnet sein,
+um eine Verwechslung mit geeichten Messgrößen auszuschließen (z. B. durch Blinken
+des Geschwindigkeitsmesswertes).
+Messplatz
+Als Messplatz ist grundsätzlich ein fester Standort auszuwählen (z. B. von Brücken oder
+Uferbefestigungen). Messplätze auf dem Wasser sind zulässig, sofern eine unzulässige
+Positionsänderung des Untergrundes ausgeschlossen werden kann (z. B. bei einem ver-
+täuten Wasserfahrzeug oder Ponton).
+Stufeneffekt
+Das Messgerät muss durch seine optischen oder elektronischen Eigenschaften oder
+über seine Gerätesoftware sicherstellen, dass ein Auftreffen der Laserimpulse auf eine
+Stufe (sogenannter Stufeneffekt) zu keinen unzulässigen Messwertverfälschungen führt.
+Visiereinheit
+Die Visiereinheit kann entweder in die Sendeoptik (Laserstrahlachse) integriert oder über
+eine getrennte Optik (z. B. aufgesetztes Fernrohr) realisiert sein.
+Bei einer getrennten Optik besteht ein Versatz zwischen Laserstrahlachse und optischer
+Achse der Visiereinheit, der bei der Justierung einer oder beider Achsen berücksichtigt
+werden muss. Die Justierung zwischen beiden Achsen muss ein eindeutiges Anvisieren
+des Ziels (z. B. Führerhaus des Wasserfahrzeugs) im gesamten Messbereich gewähr-
+leisten.
+Die Visiereinheit ist so stabil auszuführen, dass bei normalem Gebrauch eine Verstellung
+der Justierung auszuschließen ist.
+Die Justiereinrichtung (falls vorhanden) muss mit Hilfe von Sicherungszeichen eine Si-
+cherung gegen Verstellen ermöglichen.
+Die Visiereinheit muss eine zweifelsfreie Zuordnung des Geschwindigkeitsmesswertes
+zum Wasserfahrzeug gewährleisten. Zu diesem Zweck muss sie bei Messentfernun-
+gen größer als 300 m eine mindestens zweifache Vergrößerung aufweisen und bei
+Entfernungen größer als 600 m eine mindestens vierfache Vergrößerung.
+
+                                    Seite 12 von 27
+https://doi.org/10.7795/510.20220518                                      PTB-A 12.14
+                                                                             Mai 2022
+
+
+Zielerfassungsbereich
+Die Aufweitung des Zielerfassungsbereichs muss mindestens 2 mrad in horizontaler
+Richtung und mindestens 2 mrad in vertikaler Richtung größer sein als die Aufweitung
+der Zielmarke.
+Zielmarke
+Die Zielmarke muss die Position und die Aufweitung des Laserstrahls widerspiegeln.
+
+      Versorgungsmessgeräte: einseitige Messabweichung
+Nicht anzuwenden.
+
+      Unempfindlichkeit gegenüber kleinen Messgrößenschwankungen
+Nicht anzuwenden.
+
+      Robustheit
+Siehe Nr. 1.1.2.2 Mechanische Umgebungsbedingungen.
+
+      Kontrollierbarkeit der Messvorgänge (Marktüberwachung)
+LHM-WF benötigen keine speziellen Signaleingänge für Zwecke der Marktüberwachung.
+
+      Software-Identifikation und Unbeeinflussbarkeit durch andere Software
+Siehe Nr. 1.8.4 Schutz von Messdaten und Software gegen Verfälschung.
+
+1.8   Schutz gegen Verfälschungen
+      Anschluss von Zusatzeinrichtungen; rückwirkungsfreie Schnittstellen
+Siehe Nr. 1.8.4 Schutz von Messdaten und Software gegen Verfälschung.
+
+      Sicherung vor Eingriffen; Nachweisbarkeit eines Eingriffs
+Eine Baueinheit, die für die messtechnischen Merkmale wesentlich ist, ist so auszule-
+gen, dass sie vor Eingriffen gesichert werden kann. Falls es zu einem Eingriff kommt,
+müssen die vorgesehenen Sicherungsmaßnahmen den Nachweis des Eingriffs ermög-
+lichen.
+Bestehen Laserhandmessgeräte für Wasserfahrzeuge aus mehreren messtechnisch re-
+levanten Baueinheiten, die zusammen über lösbare Verbindungen verschaltet werden,
+so muss eine zentrale Baueinheit des Messgerätes prüfen, ob die zusammengeschalte-
+ten Baueinheiten zu demselben Messgerät gehören. Eine solche Funktion wird als elekt-
+ronisches Sicherungsverfahren bezeichnet und muss die folgenden Anforderungen er-
+füllen:
+   Jede austauschbare Baueinheit muss sich eindeutig identifizieren lassen. Die Soft-
+    ware jeder Baueinheit muss unabhängig von weiteren Baueinheiten die Anforderun-
+    gen des WELMEC Leitfadens 7.2 mit der deutschen Ergänzung für Risikoklasse F
+    erfüllen (Softwareidentifikation, Schutz der Kommunikations- und Bedienschnittstel-
+    len, Schutz gegen unabsichtliche oder absichtliche Änderungen, Schutz der geräte-
+    und typspezifischen Parameter). Dies bedeutet insbesondere, dass jede Baueinheit
+    sich bei Anschluss an eine andere Baueinheit über eine Kommunikationsschnittstelle
+    automatisch authentifiziert, z. B. über ein Challenge-Response-Verfahren. Eine
+    Kommunikationsverbindung darf sich nur dann aufbauen, wenn sich alle beteiligten
+    Baueinheiten im zertifizierten Zustand befinden, was eine Registrierung der erlaub-
+    ten Kommunikationspartner in jeder Baueinheit voraussetzt. Zertifizierter Zustand
+    bedeutet, dass alle beteiligten Baueinheiten zusammen einer Konformitätsbewer-
+    tung nach Modul F unterzogen oder gemeinsam geeicht worden sind.
+                                   Seite 13 von 27
+https://doi.org/10.7795/510.20220518                                        PTB-A 12.14
+                                                                                Mai 2022
+
+
+   Für Messgeräte mit Dokumentationseinheit gilt, dass beim Export einer Falldatei an-
+    stelle der Identifikation des vollständigen Messgerätes die Identifikationen aller an
+    einer Messung beteiligten Baueinheiten in die signierte Falldatei aufgenommen wer-
+    den müssen. Anhand der Falldatei muss sich also ergeben, welche Baueinheiten bei
+    deren Erstellung zum Einsatz kamen.
+
+      Kennzeichnung und Sicherung der Software; Nachweisbarkeit eventueller
+      Eingriffe
+Siehe Nr. 1.8.4.
+
+      Schutz von Messdaten und Software gegen Verfälschung
+Die grundlegenden Software-Anforderungen ergeben sich in Anlehnung an den Soft-
+wareleitfaden WELMEC 7.2 mit der deutschen Ergänzung für die Risikoklasse F
+(WELMEC 7.2, Nr. 3.4). Unter der deutschen Ergänzung für die Risikoklasse F ist zu
+verstehen, dass bezüglich Manipulationsschutz, Prüftiefe und Konformität jeweils das
+Niveau „hoch“ zu verwenden ist.
+Der implementierte Programmcode (Maschinencode) von LHM-WF muss nachweisbar
+aus dem zur Konformitätsprüfung eingereichten Quellcode generiert worden sein.
+Der Leitfaden WELMEC 7.2 enthält u. a. Anforderungen an die Manipulationssicherheit.
+Mess- und eichrechtlich relevante Funktionen und Daten geeichter Messgeräte dürfen
+sich nicht verfälschen oder stören lassen.
+Insbesondere
+   müssen Schnittstellen entweder rückwirkungsfrei sein oder es sind nur Rückwirkun-
+    gen zulässig, soweit diese in der Baumusterprüfbescheinigung geregelt worden sind.
+    Es muss ausgeschlossen sein, dass nicht dokumentierte Befehle im Gerät eine Wir-
+    kung erzielen können
+   müssen Programmspeicher durch Sicherungsmaßnahmen geschützt sein
+   dürfen Parameter nicht veränderbar sein, ohne dabei eine Sicherung zu verletzen,
+    wenn sie in der Baumusterprüfbescheinigung als zu sichern gekennzeichnet worden
+    sind
+   muss bei Messgeräten mit Dokumentationseinheit die Falldatei durch Signierung mit
+    Hilfe von asymmetrischen Verschlüsselungsverfahren mit individuellem privaten
+    Schlüssel je Seriengerät (bezüglich zu verwendender Schlüssellängen und Algorith-
+    men siehe WELMEC 7.2, Anhang T) geschützt sein, um Integrität (Unversehrtheit)
+    und Authentizität (Ursprung, d. h. die zweifelsfreie Herkunft vom betreffenden Mess-
+    gerät) zu gewährleisten. Es ist zulässig, dass sich die Falldatei aus mehreren einzeln
+    signierten Blöcken zusammensetzt (z. B. bei langen Bildsequenzen).
+
+      Versorgungsmessgeräte: keine Rücksetzbarkeit der Sichtanzeige
+Nicht anzuwenden.
+
+
+
+
+                                     Seite 14 von 27
+https://doi.org/10.7795/510.20220518                                      PTB-A 12.14
+                                                                             Mai 2022
+
+
+1.9   Anzeige des Messergebnisses
+      Sichtanzeige oder Ausdruck des Ergebnisses und Ausnahmen
+Allgemein
+Der Geschwindigkeitsmesswert muss ganzzahlig und dreistellig in km/h angegeben wer-
+den. Zum Anfangswert des Geschwindigkeitsmessbereichs siehe Nr. 1.4 Ansprech-
+schwelle und Empfindlichkeit des Messgeräts. Der Endwert des Geschwindigkeitsmess-
+bereiches muss bei 100 km/h liegen.
+Anzeigeeinheiten
+LHM-WF müssen mit einer Anzeigeeinheit ausgestattet sein. Zusätzlich zu den allge-
+meinen Angaben (siehe oben) gelten für Anzeigeeinheiten die im Folgenden genannten
+speziellen Anforderungen.
+Anzeigeeinheit bei Geräten mit Dokumentationseinheit
+Die Anzeigeeinheit ist eine Baueinheit des Messgerätes, auch wenn sie sich z. B. in ei-
+nem zentralen Büro befindet.
+Besteht die Anzeigeeinheit aus einem PC mit Referenzauswerteprogramm, so muss si-
+chergestellt sein, dass das Referenzauswerteprogramm in einer sicheren Umgebung
+startet und betrieben wird. Ein häufig angewendetes Verfahren hierfür ist die Verwen-
+dung eines sogenannten Live-Mediums. Das Live-Medium besteht z. B. aus einer boot-
+fähigen CD, auf der sich das Referenzauswerteprogramm zusammen mit einem speziell
+für diesen Anwendungsfall konfigurierten Betriebssystem befindet.
+Die Anzeigeeinheit darf die Dateninhalte der Falldateien nach bestandener Signaturprü-
+fung zur weiteren Verwendung exportieren.
+Anzeigeeinheit bei Geräten ohne Dokumentationseinheit
+Bei Messgeräten ohne Dokumentationseinheit gibt die Anzeigeeinheit den Geschwindig-
+keitsmesswert ohne zugehörige Verkehrssituation an.
+   Die Höhe der Ziffern für die eichrechtlich relevanten Größen muss mindestens 8 mm
+    betragen.
+   Die Anzeigeeinheit ist so auszuführen, dass zusätzlich zum Verwender ein ggf. an-
+    wesender Protokollant die Messwerte ablesen kann.
+   Der jeweils letzte angezeigte Messwert darf automatisch frühestens nach 1 Minute
+    gelöscht werden.
+Dokumentationseinheit
+LHM-WF besitzen nur optional eine Dokumentationseinheit. Bei Bedarf und unter geeig-
+neten Bedingungen kann eine Dokumentationseinheit eingesetzt werden, um den Zeu-
+genbeweis des Verwenders in Bezug auf die Zuordnung des Geschwindigkeitsmesswer-
+tes zu einem Wasserfahrzeug zu unterstützen. In das Bilddokument, das heißt sowohl
+in Einzelbilder als auch in Bildsequenzen, sind folgende Informationen und Messwerte
+zu integrieren:
+   Datum und Uhrzeit (mit einer Auflösung in Sekunden)
+   Messwert mit zugehörigem Einheitenzeichen
+   Informationen zur Messwertzuordnung (z. B. Entfernungsmesswert)
+   Für LHM-WF mit Erkennung der Bewegungsrichtung des überwachten Wasserfahr-
+    zeugs: Bewegungsrichtungszeichen
+   Zielmarke und Zielerfassungsbereich müssen im Einzelbild bzw. in der Bildsequenz
+    markiert sein
+
+                                   Seite 15 von 27
+https://doi.org/10.7795/510.20220518                                    PTB-A 12.14
+                                                                           Mai 2022
+
+
+   Bauartbezeichnung des LHM-WF (z. B. in Form eines Kürzels).
+Werden von der Dokumentationseinheit Bildsequenzen erstellt, so sind Start und Ende
+der Messung eindeutig identifizierbar einzublenden.
+Die eingeblendeten Messwerte müssen zur abgebildeten Verkehrssituation gehören.
+Die Dokumentationseinheit muss immer eine eindeutige Zuordnung des eingeblendeten
+Messwertes zum gemessenen Wasserfahrzeug ermöglichen (Zuordnungssicherheit).
+Mit verlustbehafteten Kompressionsverfahren (z. B. MPEG oder JPEG) generierte Bild-
+dokumente dürfen keine Artefakte aufweisen, die dazu führen können, dass der Bildin-
+halt (z. B. Name des Wasserfahrzeugs) in verfälschender Weise dargestellt werden
+kann.
+Die Bilddokumente von Dokumentationseinheit und ergänzender Dokumentationsein-
+heit müssen in einer oder mehreren Falldateien abgelegt werden.
+Ergänzende Dokumentationseinheit
+Das Bilddokument der ergänzenden Dokumentationseinheit muss in einer definierten
+zeitlichen Relation zum zugehörigen Bilddokument der Dokumentationseinheit stehen.
+Das Bilddokument der ergänzenden Dokumentationseinheit darf nicht den geeichten
+Messwert oder eichrechtlich relevante Informationen zur Messwertzuordnung (z. B. Ent-
+fernungsmesswerte) enthalten.
+
+      Anzeige klar und eindeutig; zusätzliche Anzeigen
+Die unter Nr. 1.9.1 im Abschnitt Allgemein genannten Angaben müssen klar und eindeu-
+tig sein. Zusätzliche Angaben sind gestattet, sofern Verwechslungen mit den mess- und
+eichrechtlich relevanten Angaben ausgeschlossen sind (z. B. Darstellung von Hilfsgrö-
+ßen).
+
+      Ausdruck gut lesbar und unauslöschlich
+Siehe Nr. 1.8.4 Schutz von Messdaten und Software gegen Verfälschung.
+
+      Direktverkauf
+Nicht anzuwenden.
+
+      Versorgungsmessgeräte: Anzeige
+Nicht anzuwenden.
+
+1.10 Weiterverarbeitung von Daten zum Abschluss des Geschäfts-
+     vorgangs
+Nicht anzuwenden.
+
+
+
+
+                                  Seite 16 von 27
+https://doi.org/10.7795/510.20220518                                       PTB-A 12.14
+                                                                               Mai 2022
+
+
+1.11 Konformitätsbewertung
+LHM-WF müssen prüfbar sein. Hierzu muss der Messwert zusammen mit einem Zeit-
+stempel über eine Schnittstelle in geeigneter Form ausgegeben werden.
+Voraussetzungen für die Prüfung sind:
+   Erklärung des Herstellers zur Einhaltung von Sicherheits- und Gesundheitsanforde-
+    rungen (z. B. CE-Kennzeichnung)
+   EU-Konformitätserklärung gemäß dem Gesetz über die Bereitstellung von Funkan-
+    lagen auf dem Markt (Funkanlagengesetz – FuAG, §18), einschließlich der darin ent-
+    haltenen Richtlinie 2014/53/EU, sofern entsprechende Funktionen genutzt werden
+   Frequenznutzungsplan (Freigabe durch die Bundesnetzagentur, um im entsprechen-
+    den Frequenzbereich arbeiten zu dürfen), sofern entsprechende Funktionen genutzt
+    werden.
+
+1.12 Kennzeichnung und Aufschriften
+Kennzeichnungen und Aufschriften müssen gut sichtbar, lesbar und dauerhaft auf Mess-
+geräten angebracht sein; sie müssen klar, unauslöschlich und eindeutig sein und dürfen
+nicht übertragbar sein. Für Kennzeichnungen und Aufschriften müssen lateinische Buch-
+staben und arabische Ziffern verwendet werden. Andere Buchstaben oder Ziffern dürfen
+zusätzlich verwendet werden.
+LHM-WF sind mit dem Zeichen oder dem Namen oder der Fabrikmarke des Herstellers,
+mit einer zustellungsfähigen Anschrift des Herstellers sowie Angaben zur Messgenauig-
+keit zu versehen.
+Es kann zusätzlich eine Internetadresse, unter der der Hersteller erreichbar ist, angege-
+ben werden. Weitere Aufschriften dürfen nur dann aufgebracht werden, wenn eine Ver-
+wechslung ausgeschlossen ist.
+LHM-WF sind zusätzlich mit den folgenden Angaben zu versehen:
+   Identitätskennzeichnung
+   Nummer der Baumusterprüfbescheinigung.
+LHM-WF sind zu kennzeichnen mit der Zeichenfolge „DE-M“, die von einem Rechteck
+mit einer Höhe von mindestens 5 Millimetern eingerahmt ist, nachfolgend mit den beiden
+letzten Ziffern der Jahreszahl des Jahres, in dem die Kennzeichnung angebracht wurde,
+und mit der Kennnummer der Konformitätsbewertungsstelle, die in der Fertigungsphase
+beteiligt war. War in der Fertigungsphase keine Konformitätsbewertungsstelle zu betei-
+ligen, so ist auch keine Kennnummer anzugeben.
+Bestehen LHM-WF aus mehreren zusammenarbeitenden Geräten, die keine Teilgeräte
+sind, so werden die Kennzeichnungen auf dem Hauptgerät angebracht.
+Die Kennzeichnungen dürfen nur auf Messgeräten angebracht werden, welche die An-
+forderungen des Mess- und Eichgesetzes und der Mess- und Eichverordnung erfüllen.
+
+
+
+
+                                    Seite 17 von 27
+https://doi.org/10.7795/510.20220518                                        PTB-A 12.14
+                                                                                Mai 2022
+
+
+Teil 2: Verwendungspflichten
+2.1   Verkehrsfehlergrenzen (§ 22 Absatz 2 MessEV)
+Die Verkehrsfehlergrenzen entsprechen den Fehlergrenzen aus Teil 1, Nr. 1.1.1, Ab-
+schnitt Fehlergrenzen bei der betrieblichen Prüfung im Wasserstraßenverkehr.
+Der angezeigte Geschwindigkeitsmesswert ist um den Wert der Verkehrsfehlergrenze
+zu verringern, um den vorzuwerfenden Wert zu erhalten.
+
+2.2   Rückführung der Messwerte auf bestimmungsgemäß verwen-
+      dete Messgeräte (§ 33 Absatz 1 und 2 MessEG)
+Hinweis für Messgeräte ohne Dokumentationseinheit:
+Die Rückführung (Rückverfolgbarkeit) der Geschwindigkeitsmesswerte auf das Messge-
+rät, das bestimmungsgemäß verwendet wird, ist über den Verwender und den ggf. an-
+wesenden Protokollanten gewährleistet.
+Hinweis für Messgeräte mit Dokumentationseinheit:
+Die Rückführung (Rückverfolgbarkeit) der Geschwindigkeitsmesswerte auf das Messge-
+rät, das bestimmungsgemäß verwendet wird, ist bei der Auswertung mit Hilfe der Anzei-
+geeinheit über die Signaturprüfung gewährleistet. Denn durch die Signaturprüfung mit
+Hilfe des öffentlichen Schlüssels für das betreffende LHM-WF kann die Authentizität der
+Falldatei zweifelsfrei bestätigt werden. Authentisch heißt in diesem Zusammenhang,
+dass die Falldatei von dem betrachteten Messgerät stammt. Die Auswertung und damit
+der Nachweis für die Rückverfolgbarkeit sind wiederholbar.
+
+2.3   Sicherstellung der Eignung für die vorgesehenen Umgebungs-
+      bedingungen (§ 23 Absatz 1 Nummer 1 Buchstabe b MessEV)
+Hinweis:
+Werden die Anforderungen an das Messgerät gemäß Teil 1 eingehalten, ist sicherge-
+stellt, dass das Messgerät für die vorgesehenen Umgebungsbedingungen geeignet ist.
+
+2.4   Sicherstellung des Einsatzes innerhalb des zulässigen Messbe-
+      reichs (§ 23 Absatz 1 Nummer 1 Buchstabe c MessEV)
+Hinweis:
+Werden die Anforderungen an das Messgerät gemäß Teil 1 eingehalten, ist sicherge-
+stellt, dass der Einsatz des Messgerätes innerhalb des zulässigen Messbereiches er-
+folgt.
+
+2.5   Aufstellung, Anschluss, Handhabung und Wartung
+      (§ 23 Absatz 1 Nummer 2 MessEV)
+Amtliche Messungen dürfen nur von entsprechend geschultem Bedienpersonal vorge-
+nommen werden. Die Schulung muss durch kompetentes Personal (Hersteller oder Aus-
+und Fortbildungsstellen der Polizei) erfolgen und ist schriftlich zu bestätigen.
+Es ist zulässig, dass Hersteller oder Aus- und Fortbildungsstellen der Polizei Multiplika-
+toren autorisieren. Ernannten Multiplikatoren ist die Eignung zur Durchführung von Schu-
+lungen schriftlich zu bestätigen.
+Die Gebrauchsanweisung für Laserhandmessgeräte für Wasserfahrzeuge ist zu beach-
+ten. Bei der Messung muss ein Messprotokoll geführt werden, das mindestens drei
+
+
+                                    Seite 18 von 27
+https://doi.org/10.7795/510.20220518                                PTB-A 12.14
+                                                                       Mai 2022
+
+
+Monate lang aufbewahrt werden muss. Darin müssen mindestens die in Anhang B: An-
+forderungen an das Messprotokoll aufgeführten Informationen enthalten sein.
+
+
+
+
+                                  Seite 19 von 27
+https://doi.org/10.7795/510.20220518                                      PTB-A 12.14
+                                                                             Mai 2022
+
+
+Quellenverzeichnis
+Für die vorliegenden PTB-Anforderungen gilt die folgende Version der Vorschriften:
+CB-Funk Vfg Nr. 21/2021 Allgemeinzuteilung von Frequenzen für den CB-Funk, § 1 Ta-
+belle „Frequenzen zur Nutzung im CB-Funk“, Betreiber der Internetseite www.bundes-
+netzagentur.de ist die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post
+und Eisenbahnen, Bonn, 2021
+https://www.bundesnetzagentur.de/DE/Sachgebiete/Telekommunikation/Unterneh-
+men_Institutionen/Frequenzen/SpezielleAnwendungen/CB-Funk/CBFunk-node.html
+DIN EN 60529:2014-09; VDE 0470-1:2014-09, Schutzarten durch Gehäuse (IP-Code)
+(IEC 60529:1989 + A1:1999 + A2:2013)
+DIN EN 60529 Berichtigung 1:2017-02; VDE 0470-1 Berichtigung 1:2017-02, Schutzar-
+ten durch Gehäuse (IP-Code) (IEC 60529:1989 + A1:1999 + A2:2013);
+DIN EN 60529 Berichtigung 2:2019-06; VDE 0470-1 Berichtigung 2:2019-06, Schutzar-
+ten durch Gehäuse (IP-Code) (IEC 60529:1989/A2:2013/COR1:2019)
+DIN EN 61000-4-2:2009-12; VDE 0847-4-2:2009-12, Elektromagnetische Verträglichkeit
+(EMV) – Teil 4-2: Prüf- und Messverfahren – Prüfung der Störfestigkeit gegen die Entla-
+dung statischer Elektrizität (IEC 61000-4-2:2008)
+DIN EN IEC 61000-4-3:2021-11; VDE 0847-4-3:2021-11, Elektromagnetische Verträg-
+lichkeit (EMV) – Teil 4-3: Prüf- und Messverfahren – Prüfung der Störfestigkeit gegen
+hochfrequente elektromagnetische Felder (IEC 61000-4-3:2020)
+DIN EN 61000-4-4:2013-04; VDE 0847-4-4:2013-04, Elektromagnetische Verträglichkeit
+(EMV) – Teil 4-4: Prüf- und Messverfahren – Prüfung der Störfestigkeit gegen schnelle
+transiente elektrische Störgrößen/Burst (IEC 61000-4-4:2012)
+DIN EN 61000-4-5:2019-03; VDE 0847-4-5:2019-03, Elektromagnetische Verträglichkeit
+(EMV) – Teil 4-5: Prüf- und Messverfahren – Prüfung der Störfestigkeit gegen Stoßspan-
+nungen (IEC 61000-4-5:2014 + A1:2017)
+DIN EN 61000-4-5 Berichtigung 1:2021-04; VDE 0847-4-5 Berichtigung 1:2021-04,
+Elektromagnetische Verträglichkeit (EMV) – Teil 4-5: Prüf- und Messverfahren – Prüfung
+der Störfestigkeit gegen Stoßspannungen (IEC 61000-4-5:2014 + A1:2017)
+DIN EN 61000-4-6:2014-08; VDE 0847-4-6:2014-08, Elektromagnetische Verträglichkeit
+(EMV) – Teil 4-6: Prüf- und Messverfahren – Störfestigkeit gegen leitungsgeführte Stör-
+größen, induziert durch hochfrequente Felder (IEC 61000-4-6:2013)
+DIN EN 61000-4-8:2010-11; VDE 0847-4-8:2010-11, Elektromagnetische Verträglichkeit
+(EMV) – Teil 4-8: Prüf- und Messverfahren – Prüfung der Störfestigkeit gegen Magnet-
+felder mit energietechnischen Frequenzen (IEC 61000-4-8:2009)
+DIN EN IEC 61000-4-11:2021-10; VDE 0847-4-11:2021-10, Elektromagnetische Ver-
+träglichkeit (EMV) – Teil 4-11: Prüf- und Messverfahren – Prüfungen der Störfestigkeit
+gegen Spannungseinbrüche, Kurzzeitunterbrechungen und Spannungsschwankungen
+für Geräte mit einem Eingangsstrom bis zu und einschließlich 16 A je Leiter (IEC 61000-
+4-11:2020 + COR1:2020); Deutsche Fassung EN IEC 61000-4-11:2020 + AC:2020
+DIN EN 61000-4-39:2019-04; VDE 0847-4-39:2019-04, Elektromagnetische Verträglich-
+keit (EMV) – Teil 4-39: Prüf- und Messverfahren – Gestrahlte Felder im Nahbereich -
+Prüfung der Störfestigkeit (IEC 61000-4-39:2017)
+
+
+
+
+                                   Seite 20 von 27
+https://doi.org/10.7795/510.20220518                                        PTB-A 12.14
+                                                                                Mai 2022
+
+
+DIN EN IEC 61000-6-2:2019-11; VDE 0839-6-2:2019-11, Elektromagnetische Verträg-
+lichkeit (EMV) – Teil 6-2: Fachgrundnormen – Störfestigkeit für Industriebereiche
+(IEC 61000-6-2:2016)
+DIN EN IEC/IEEE 82079-1:2021-09; VDE 0039-1:2021-09, Erstellung von Nutzungsin-
+formationen (Gebrauchsanleitungen) für Produkte – Teil 1: Grundsätze und allgemeine
+Anforderungen (IEC/IEEE 82079-1:2019)
+Gesetz über die Bereitstellung von Funkanlagen auf dem Markt (Funkanlagengesetz –
+FuAG) vom 27. Juni 2017, BGBl. I S. 1947
+International Document OIML D 11 Edition 2013 (E), General requirements for measur-
+ing instruments – Environmental conditions
+International Recommendation OIML R 91 Edition 1990 (E), Radar equipment for the
+measurement of the speed of vehicles
+ISO 16750-2:2012-11, Road vehicles – Environmental conditions and testing for electri-
+cal and electronic equipment – Part 2: Electrical loads
+ISO 7637-2:2011-03, Road vehicles – Electrical disturbances from conduction and cou-
+pling – Part 2: Electrical transient conduction along supply lines only
+ISO 7637-3:2016-07, Road vehicles – Electrical disturbances from conduction and cou-
+pling – Part 3: Electrical transient transmission by capacitive and inductive coupling via
+lines other than supply lines
+Leitfaden Fahrbahnmarkierung, Schriftenreihe 17 Fahrbahnmarkierung, Bonn 2014,
+Herausgeber: Deutscher Verkehrssicherheitsrat (DVR) e. V., Bonn, Deutsche Studien-
+gesellschaft für Straßenmarkierungen (DSGS) e. V. Bad Sachsa
+MPT 1382 PERFORMANCE SPECIFICATION, Angle-modulated 27 MHz, radio equip-
+ment for use in the Citizen’s Band Radio Service, Revised and Reprinted December
+1997
+Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 16. April 2014
+über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstel-
+lung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG
+WELMEC 7.2 Softwareleitfaden (Europäische Messgeräterichtlinie 2014/32/EU), 2020
+
+
+
+
+                                    Seite 21 von 27
+https://doi.org/10.7795/510.20220518                                                     PTB-A 12.14
+                                                                                             Mai 2022
+
+
+Anhang A: Tabelle zur elektromagnetischen Verträglichkeit
+          (EMV)
+Tabelle A 1: Tabelle zur elektromagnetischen Verträglichkeit (EMV)
+  Teilprüfung        Prüfung gemäß          Prüfschärfegrade und                   Bemerkung
+                                                 Grenzwerte
+ Entladung sta-     DIN EN 61000-4-2:   Kontaktentla-      Luftentladung   auf Gehäuse
+ tischer Elektri-   2009-12             dung
+ zität (ESD)
+                    Prüfschärfegrad 3   ±6 kV              ±8 kV
+ Hochfrequente      DIN EN 61000-4-6:   150 kHz bis 80 MHz                 Signal-/Steueranschlüsse mit
+ elektromagneti-    2014-08                                                Leitungslänge > 3 m*
+ sche Felder                                                               *siehe Anmerkung b in Ta-
+                                        26,565 MHz -26,985 MHz**
+                                                                           belle 2 der Fachgrundnorm
+                                        (10 kHz-Schritte)
+                                                                           DIN EN IEC 61000-6-
+                                        27,005 MHz-27,035 MHz**            2:2019-11
+                                        (10 kHz-Schritte)                  **Berücksichtigung der im
+                                        27,055 MHz -27,085 MHz**           CB-Funk genutzten Frequen-
+                                        (10 kHz-Schritte)                  zen (siehe auch Tabelle A 2:
+                                                                           § 1 - Frequenzen zur Nut-
+                                        27,105 MHz -27,135 MHz**           zung im CB-Funk)
+                                        (10 kHz-Schritte)                  ***Berücksichtigung der im
+                                        27,155 MHz -27,185 MHz**           CB-Funk genutzten Frequen-
+                                        (10 kHz-Schritte)                  zen für UK: MPT 1382
+                                        27,205 MHz -27,405 MHz**           Gleichstrom-Versorgungs-
+                                        (10 kHz-Schritte)                  eingänge und -ausgänge mit
+                                                                           Leitungslänge > 3 m*
+                                        27,68125 MHz (Notrufkanal)***      *siehe Anmerkung g in Ta-
+                                                                           belle 3 der Fachgrundnorm
+                                        27,73125 MHz (Rufkanal)***         DIN EN IEC 61000-6-
+                                        27,99125 MHz (Kanal 40)***         2:2019-11
+                                                                           **Berücksichtigung der im
+                    Prüfschärfegrad X   20 V                               CB-Funk genutzten Frequen-
+                                        Schrittweite: 1%                   zen (siehe auch Tabelle A 2:
+                                                                           § 1 - Frequenzen zur Nut-
+                                                                           zung im CB-Funk)
+                                        Bei batteriebetriebenen Gerä-      ***Berücksichtigung der im
+                                        ten ist die Startfrequenz aus      CB-Funk genutzten Frequen-
+                                        Bild B.1 der Norm zu ermitteln.    zen für UK: MPT 1382
+                                        Abhängig von den Eigenschaf-
+                                        ten des Prüflings kann die Prü-    Wechselstrom-Versorgungs-
+                                        fung eines zusätzlichen Fre-       eingänge und -ausgänge
+                                        quenzbereichs erforderlich         **Berücksichtigung der im
+                                        sein.                              CB-Funk genutzten Fre-
+                                        Abhängig von den Eigenschaf-       quenzen (siehe auch Tabelle
+                                        ten des Prüflings kann die Ver-    A 2: § 1 - Frequenzen zur
+                                        wendung einer von der Norm         Nutzung im CB-Funk)
+                                        abweichenden Modulationsfre-       ***Berücksichtigung der im
+                                        quenz erforderlich sein.           CB-Funk genutzten Frequen-
+                                                                           zen für UK: MPT 1382
+                                                                           Funktionserdeanschlüsse
+                                                                           (FE)
+                                                                           **Berücksichtigung der im
+                                                                           CB-Funk genutzten Fre-
+                                                                           quenzen (siehe auch Tabelle
+                                                                           A 2: § 1 - Frequenzen zur
+                                                                           Nutzung im CB-Funk)
+
+
+
+                                          Seite 22 von 27
+https://doi.org/10.7795/510.20220518                                                    PTB-A 12.14
+                                                                                            Mai 2022
+
+
+  Teilprüfung       Prüfung gemäß          Prüfschärfegrade und                   Bemerkung
+                                                Grenzwerte
+                                                                          ***Berücksichtigung der im
+                                                                          CB-Funk genutzten Frequen-
+                                                                          zen für UK: MPT 1382
+ Hochfrequente     DIN EN 61000-4-3:     80 MHz bis 1000 MHz,             auf Gehäuse
+ elektromagneti-   2021-11             1240 MHz bis 1300 MHz****          ****Berücksichtigung eines
+ sche Felder                                                              im Amateurfunk genutzten
+                                       1300 MHz bis 1700 MHz*****
+                                                                          Frequenzbereiches
+                                       1710 MHz bis 1784 MHz
+                                                                          *****Berücksichtigung eines
+                                       1805 MHz bis 1980 MHz
+                                                                          vom militärischen Funkdienst
+                                       2110 MHz bis 2170 MHz              genutzten Frequenzberei-
+                                       2320 MHz bis 2484 MHz              ches
+                                       3400 MHz bis 3475 MHz****          ******Berücksichtigung eines
+                                       5150 MHz bis 5350 MHz              für Funkanwendungen für in-
+                                                                          telligente Verkehrssysteme
+                                       5470 MHz bis 5875 MHz
+                                                                          genutzten Frequenzberei-
+                                       5875 MHz bis 5905 MHz******        ches
+                                       >5905 MHz
+
+
+                   Prüfschärfegrad X   20 V/m
+                                       Schrittweite: 1 %
+                                       4 Seiten
+                                       Abhängig von den Eigenschaf-
+                                       ten des Prüflings kann die Ver-
+                                       wendung einer von der Norm
+                                       abweichenden Modulationsfre-
+                                       quenz erforderlich sein.
+                                       Gemäß DIN EN IEC 61000-4-
+                                       3:2021-11 kann abhängig von
+                                       dem Anwendungsbereich des
+                                       Prüflings die Prüfung der Stör-
+                                       festigkeit gegen Felder von HF-
+                                       Quellen, die sich in unmittelba-
+                                       rer Nähe zum Prüfling befin-
+                                       den, gemäß DIN EN 61000-4-
+                                       39:2019-04 erforderlich sein.
+ Kfz: Leitungs-    ISO 16750-2:        12-V-Netz       24-V-Netz          auf 12-V- und 24-V-
+ gebundene im-     2012-11                                                Versorgungsleitungen
+ pulsförmige
+                                       Level III       Level III
+ Störgrößen
+ beim Startvor-
+ gang
+ Kfz: Leitungs-    ISO 7637-2:         Level IV      12-V-     24-V-      auf 12-V- und 24-V-
+ gebundene im-     2011-03                           Netz      Netz       Versorgungsleitungen
+ pulsförmige
+                                       Imp. 1        −150 V    −600 V
+ Störgrößen
+                                       Imp. 2a       112 V    112 V
+                                       Imp. 2b       10 V     20 V
+                                       Imp. 3a       −220 V    −300 V
+                                       Imp. 3b       150 V    300 V
+
+
+
+
+                                         Seite 23 von 27
+https://doi.org/10.7795/510.20220518                                                 PTB-A 12.14
+                                                                                         Mai 2022
+
+
+  Teilprüfung       Prüfung gemäß          Prüfschärfegrade und               Bemerkung
+                                                Grenzwerte
+ Kfz: Übertra-     ISO 7637-3:         Level IV     12-V-    24-V-    auf Steuer-, Regel und Da-
+ gung von im-      2016-07                          Netz     Netz     tenleitungen
+ pulsförmigen
+                                       Fast 3a      −110 V   −150 V
+ elektrischen
+                                       (DCC and
+ Störgrößen
+                                       CCC)
+ durch Kopp-
+ lung                                  Fast 3b      75 V    150 V
+                                       (DCC and
+                                       CCC)
+                                       DCC slow    30 V    45 V
+                                       DCC slow –   −30 V    −45 V
+                                       ICC slow    6 V     10 V
+                                       ICC slow –   −6 V     −10 V
+ Magnetfelder      DIN EN 61000-4-8:   50 Hz                          auf Gehäuse, sofern die
+ mit energie-      2010-11                                            Sensorik des Messgerätes
+ technischer                                                          gegenüber Magnetfeldern
+ Frequenz                                                             mit energietechnischer Fre-
+                   Prüfschärfegrad 4   30 A/m                         quenz empfindlich ist
+ Schnelle tran-    DIN EN 61000-4-4:                                  Signal-/Steueranschlüsse mit
+ siente elektri-   2013-04                                            Leitungslänge > 3 m*
+ sche Störgrö-     Prüfschärfegrad 3                                  *siehe Anmerkung b in Ta-
+                                       ±1 kV
+ ßen / Burst                                                          belle 2, der Fachgrundnorm
+                                                                      DIN EN IEC 61000-6-
+                                                                      2:2019-11
+                   Prüfschärfegrad 3   ±2 kV                          Stromversorgungsan-
+                                                                      schlüsse, Erdungsanschluss
+                                                                      (PE)
+                                                                      Bei Gleichstrom-Versor-
+                                                                      gungseingängen und -aus-
+                                                                      gängen:
+                                                                      Prüfung nicht durchzuführen,
+                                                                      wenn Anschluss vorgesehen
+                                                                      für die Verbindung mit einer
+                                                                      Batterie oder wiederauflad-
+                                                                      baren Batterie, welche zum
+                                                                      Wiederaufladen vom Mess-
+                                                                      gerät entfernt oder getrennt
+                                                                      werden muss. *
+                                                                      Falls ein Wechselstrom-
+                                                                      /Gleichstrom-Leistungsum-
+                                                                      richter für Gleichstromversor-
+                                                                      gung eingesetzt wird, so ist
+                                                                      am Wechselstrom-Netzein-
+                                                                      gang des Wechselstrom-
+                                                                      /Gleichstrom-Leistungsum-
+                                                                      richters zu prüfen.**
+                                                                      Falls die Leitungslänge zwi-
+                                                                      schen Gleichstrom-Versor-
+                                                                      gungseingang und Wechsel-
+                                                                      strom-/Gleichstrom-Leis-
+                                                                      tungsumrichter > 3 m beträgt,
+                                                                      ist die Prüfung zusätzlich am
+                                                                      Gleichstrom-Versorgungs-
+                                                                      eingang durchzuführen.**
+
+
+
+
+                                         Seite 24 von 27
+https://doi.org/10.7795/510.20220518                                            PTB-A 12.14
+                                                                                    Mai 2022
+
+
+  Teilprüfung     Prüfung gemäß          Prüfschärfegrade und            Bemerkung
+                                              Grenzwerte
+                                                                 *siehe Anmerkung c in Ta-
+                                                                 belle 3, der Fachgrundnorm
+                                                                 DIN EN IEC 61000-6-
+                                                                 2:2019-11
+                                                                 **siehe Anmerkung d in Ta-
+                                                                 belle 3, der Fachgrundnorm
+                                                                 DIN EN IEC 61000-6-
+                                                                 2:2019-11
+                                      ±1 kV                      Funktionserdeanschlüsse
+                                                                 (FE) mit Leitungslänge > 3 m
+ Spannungs-      DIN EN 61000-4-11:   Spannungseinbruch:         Wechselstrom-Versorgungs-
+ einbrüche       2021-10                                         eingänge- und -ausgänge
+                 Klasse X             um 30 % und 60 % gesenkt
+ Spannungsun-    DIN EN 61000-4-11:   Spannungsunterbrechung:    Wechselstrom-Versorgungs-
+ terbrechungen   2021-10                                         eingänge und -ausgänge
+                 Klasse X             um > 95 % gesenkt
+ Stoßspannun-    DIN EN 61000-4-5:    unsym.: ±1 kV              Signal-/Steueranschlüsse mit
+ gen / Surge     2019-03                                         Leitungslängen > 30 m*
+                 einschließlich der                              *siehe Anmerkung c in Ta-
+                 Berichtigung                                    belle 2, der Fachgrundnorm
+                 1:2021-04                                       DIN EN IEC 61000-6-
+                                                                 2:2019-11
+                                      unsym.: ±1 kV              Gleichstrom-Versorgungs-
+                                      sym.:   ±0,5 kV            eingänge und -ausgänge:
+                                                                 Prüfung nicht durchzuführen,
+                                                                 wenn Anschluss vorgesehen
+                                                                 für die Verbindung mit einer
+                                                                 Batterie oder wiederauflad-
+                                                                 baren Batterie, welche zum
+                                                                 Wiederaufladen vom Mess-
+                                                                 gerät entfernt oder getrennt
+                                                                 werden muss.*
+                                                                 Falls ein Wechselstrom-
+                                                                 /Gleichstrom-Leistungsum-
+                                                                 richter für Gleichstromversor-
+                                                                 gung eingesetzt wird, so ist
+                                                                 am Wechselstrom-Netzein-
+                                                                 gang des Wechselstrom-
+                                                                 /Gleichstrom-Leistungsum-
+                                                                 richters zu prüfen.**
+                                                                 *siehe Anmerkung b in Ta-
+                                                                 belle 3, der Fachgrundnorm
+                                                                 DIN EN IEC 61000-6-
+                                                                 2:2019-11
+                                                                 **siehe Anmerkung f in Ta-
+                                                                 belle 3, S. 11 der Fachgrund-
+                                                                 norm DIN EN IEC 61000-6-
+                                                                 2:2019-11
+                                      unsym.: ±2 kV              Wechselstrom-Versorgungs-
+                                      sym.:   ±1 kV              eingänge und -ausgänge
+
+
+
+
+                                       Seite 25 von 27
+https://doi.org/10.7795/510.20220518                                             PTB-A 12.14
+                                                                                     Mai 2022
+
+
+Tabelle A 2: § 1 - Frequenzen zur Nutzung im CB-Funk3
+
+
+
+
+3 Für diese Veröffentlichung gilt das Copyright © 1998-2021 der Bundesnetzagentur für Elektri-
+
+ zität, Gas, Telekommunikation, Post und Eisenbahnen; Pressestelle.
+
+          Die Inhalte des Internetauftritts stehen unter der Lizenz CC BY-ND 3.0 DE
+ „Creative Commons Namensnennung - Keine Bearbeitung 3.0 Deutschland“,
+ siehe http://creativecommons.org/licenses/by-nd/3.0/de/legalcode.
+ Diese Lizenz erlaubt die Weiterverbreitung - auch kommerziell -, solange dies ohne Ver-
+ änderungen und vollständig mit Quellenangabe und derselben CC-Lizenz geschieht.
+ Eine Kurzübersicht der Lizenzbedeutung ist zu erreichen über
+ http://creativecommons.org/licenses/by-nd/3.0/de
+
+                                       Seite 26 von 27
+https://doi.org/10.7795/510.20220518                                      PTB-A 12.14
+                                                                              Mai 2022
+
+
+Anhang B: Anforderungen an das Messprotokoll
+Das Messprotokoll soll die nachfolgenden Angaben umfassen:
+ Seriennummer und Softwareversion des Messgerätes
+   Datum der Eichung / Konformitätsbewertung
+   Datum des Ablaufs der Eichfrist
+   Eine Angabe über die Gültigkeit, Unversehrtheit und Vollständigkeit der Sicherungs-
+    zeichen
+   Eine Angabe über die Gültigkeit und Unversehrtheit des Eichkennzeichens /
+    der metrologischen Kennzeichnung
+   Angaben zum Messplatz
+   Messbeginn mit Datum und Uhrzeit
+   Messende mit Datum und Uhrzeit
+   Zulässige Höchstgeschwindigkeit
+   Ankommender und/oder abfließender Verkehr
+   Name und Dienststelle des verantwortlichen Messbediensteten
+   Name und Dienststelle des verantwortlichen Protokollanten (falls abweichend vom
+    verantwortlichen Messbediensteten)
+   Unterschrift des verantwortlichen Messbediensteten
+   Unterschrift des verantwortlichen Protokollanten (falls abweichend vom verantwortli-
+    chen Messbediensteten).
+
+
+Im Zusammenhang mit Messprotokollen gelten zusätzlich die folgenden Klarstel-
+lungen und Konkretisierungen:
+Fernkonfiguration und Datenfernauslesung:
+Wird bei einem Messgerät eine Fernkonfiguration oder eine Datenfernauslesung durch-
+geführt, so ist ausgeschlossen, dass es bei diesen Handlungen zu einer Beeinträchti-
+gung der Messsicherheit kommt. Hieraus folgt: Derartige Messunterbrechungen müssen
+nicht als das Messende angesehen werden, unabhängig davon, ob es bei der Fernkon-
+figuration oder Datenfernauslesung zu Messunterbrechungen kommt oder nicht.
+Bedienhandlungen vor Ort:
+Wird bei einem Messgerät vor Ort eine Bedienhandlung durchgeführt (z. B. Anschluss
+eines USB-Wechseldatenträgers), kann nicht ausgeschlossen werden, dass möglicher-
+weise die Messsicherheit bei diesen Handlungen beeinträchtigt wird. Hieraus folgt: Der
+Beginn der Bedienhandlung vor Ort ist als Zeitpunkt für das Messende anzusehen und
+muss entsprechend im Protokoll vermerkt werden, unabhängig davon, ob es zu einer
+automatischen Messunterbrechung kommt oder nicht.
+
+
+
+
+                                      Seite 27 von 27
+Physikalisch-Technische Bundesanstalt
+Bundesallee 100
+38116 Braunschweig
+www.ptb.de
+
