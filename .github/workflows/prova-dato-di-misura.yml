@@ -1,0 +1,24 @@
+name: Prova «dato di misura» nel mondo
+on:
+  push:
+    branches: [dato-di-misura]
+    paths: ["prove_dato/indirizzi.txt", "prove_dato/cerca.py"]
+permissions:
+  contents: write
+jobs:
+  cerca:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: dati/cache
+          key: documenti-nessuno
+          restore-keys: documenti-
+      - run: sudo apt-get install -y -q poppler-utils
+      - run: python3 prove_dato/cerca.py
+      - run: |
+          git config user.name "aggiornamento automatico"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f prove_dato
+          git commit -m "Risultati della ricerca «dato di misura»" && git push
