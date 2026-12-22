@@ -1185,7 +1185,12 @@ def estrai_tutto() -> None:
             # Una Gazzetta Ufficiale contiene più atti: si tiene solo quello della fonte.
             # Se non si trovano con certezza inizio e fine dell'atto, NON si estrae nulla:
             # meglio zero definizioni che definizioni attribuite all'atto sbagliato.
+            intero = testo
             testo = ritaglia(testo, rit)
+            if testo and fonte.get("estrattore") == "voce_unica":
+                # il ritaglio comincia sulla riga del termine: la pagina si conta sul documento intero
+                dove = intero.rfind(testo)
+                fonte = {**fonte, "_pagina": _pagina_di(intero, dove + len(testo) - len(testo.lstrip()))}
             if testo is None:
                 print(f"!!   {id_fonte}: inizio o fine dell'atto non trovati nel documento, nessuna estrazione")
                 scrivi_json(CANDIDATI / f"{id_fonte}.json", {"fonte": id_fonte, "estratto_il": adesso(), "voci": [], "errore": "ritaglio dell'atto non riuscito"})
