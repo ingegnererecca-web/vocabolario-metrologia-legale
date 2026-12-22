@@ -69,6 +69,12 @@ def file_testo(id_fonte: str) -> Path:
 _TRATTINI = "­"  # trattino morbido dei PDF
 
 
+def rimetti_segni(t: str) -> str:
+    """Segni che un singolo documento scrive con caratteri che nessun altro programma sa mostrare."""
+    t = t.replace("\uf7c6", "ȳ")  # OIML R 59-1: y con la linea sopra (media), scritta con un carattere privato del font
+    return re.sub(r"(\(OIML V 2-200, \d\.)𝑞𝑞\ufffd(\d+\))", r"\1\2", t)  # OIML R 126-1: pezzo della formula della riga sopra
+
+
 def normalizza_per_confronto(testo: str) -> str:
     """Rende confrontabili due testi senza cambiarne le parole.
 
@@ -77,13 +83,19 @@ def normalizza_per_confronto(testo: str) -> str:
     - riduce ogni sequenza di spazi e a capo a un solo spazio.
     Lettere, numeri, punteggiatura e virgolette restano identici.
     """
-    t = unicodedata.normalize("NFKC", testo)
+    t = unicodedata.normalize("NFKC", rimetti_segni(testo))
     t = t.replace(_TRATTINI, "")
     t = re.sub(r"\[\[PAGINA \d+\]\]|\[\[COLONNA DESTRA\]\]|\[\[VOCE\]\]", " ", t)  # segni di pagina e colonna del lettore, non parole del documento
     t = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", t)
     t = re.sub(r"([a-zà-ÿ])- ([a-zà-ÿ])", r"\1\2", t)  # sillaba spezzata già portata su una riga ("de- finito")
     t = re.sub(r"\s+", " ", t)
     return t.strip()
+
+
+def solo_lettere_e_segni(testo_normalizzato: str) -> str:
+    """Secondo confronto: via gli spazi, i trattini di fine riga e i numeri di capoverso a quattro livelli («2.6.1.1»,
+    OIML D 2). Così «(Q2)» scritto nel documento con il 2 in basso, su un'altra riga, si riconosce. Le parole restano le stesse."""
+    return re.sub(r"\s+|-", "", re.sub(r"(?<![\d.])\d+(?:\.\d+){3}(?![\d.])", "", testo_normalizzato))
 
 
 def senza_accenti(testo: str) -> str:

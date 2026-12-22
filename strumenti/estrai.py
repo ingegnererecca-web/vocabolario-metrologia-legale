@@ -16,7 +16,7 @@ import re
 import sys
 
 from comune import (CANDIDATI, STATO_DA_VERIFICARE, TERMINI, adesso, carica_fonti, file_testo,
-                    leggi_json, scrivi_json, slug)
+                    leggi_json, rimetti_segni, scrivi_json, slug)
 
 
 def _pagina_di(testo: str, posizione: int) -> int | None:
@@ -37,6 +37,8 @@ def _estratto(testo: str, inizio: int, fine: int) -> dict:
 def _pulisci(s: str) -> str:
     """Toglie solo gli a capo e i doppi spazi; le parole restano identiche."""
     s = re.sub(r"\[\[PAGINA \d+\]\]", " ", s)
+    s = re.sub(r"(?<=[a-z]-)[ \t]*\n[ \t]*(?=[A-Z][a-z])", "", s)  # «Law-⏎Enforcement Equipment»: il trattino è della parola
+    s = rimetti_segni(s)
     return re.sub(r"\s+", " ", s).strip()
 
 
@@ -49,7 +51,8 @@ _TITOLO_IN_CODA = re.compile(
     r"|Figure[ \t]+\d+[ \t]*$"
     r"|(?:[A-Z][ \t]*\n[ \t]*)?Fig\.[ \t]+\d+[ \t]+[A-Z][a-z]"  # didascalia di un disegno
     r"|\d{1,2}\.\d{1,2}\.[ \t]+[A-Z][a-z]+(?:[ \t]+[a-z]+){1,6}[ \t]*$(?=\n[A-Z])"  # «4.2. Permitted weighing instruments⏎A weighing…»
-    r"|\d{1,2}\.[ \t]+[A-Z][a-z]+(?:[ \t]+[a-z]+){2,8}[ \t]*$(?=\s*\Z))")
+    r"|\d{1,2}\.[ \t]+[A-Z][a-z]+(?:[ \t]+[a-z]+){2,8}[ \t]*$(?=\s*\Z)"
+    r"|\d{1,2}\.\d{1,2}[ \t]+[A-Z][a-z]+[ \t]+terms[ \t]*$(?=\s*\Z))")  # «2.3 Performance terms» dopo l'ultima voce
 _RIGA_MAIUSCOLA_IN_CODA = re.compile(r"(?<=[.;:)\]a-z])[ \t]*\n[ \t]*(?:\d{1,2}[ \t]+)?[A-ZÀ-Ý]{4,}(?:[ \t,&’'-]+[A-ZÀ-Ý]{2,}){1,8}[ \t]*\s*\Z")
 
 

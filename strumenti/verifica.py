@@ -5,7 +5,7 @@ Uso:  python strumenti/verifica.py
 Una definizione diventa 'verificato' solo se:
   1. la sua fonte è stata scaricata oggi (o nell'ultimo giro) con esito HTTP 200;
   2. il suo testo verbatim si trova, identico, nel testo del documento scaricato
-     (si ignorano solo gli a capo, i doppi spazi e le legature tipografiche dei PDF);
+     (si ignorano solo gli spazi, gli a capo con il loro trattino, i numeri di capoverso e le legature dei PDF);
   3. la scheda è scritta in modo corretto (parti separate, traduzioni dichiarate).
 Altrimenti torna 'da verificare', con il motivo scritto nella scheda.
 Scrive il rapporto in dati/rapporto_verifica.json.
@@ -15,7 +15,8 @@ from __future__ import annotations
 import sys
 
 from comune import (DATI, REGISTRO_SCARICAMENTI, STATO_DA_VERIFICARE, STATO_VERIFICATO, TERMINI,
-                    adesso, carica_fonti, file_testo, leggi_json, normalizza_per_confronto, scrivi_json)
+                    adesso, carica_fonti, file_testo, leggi_json, normalizza_per_confronto, scrivi_json,
+                    solo_lettere_e_segni)
 
 ETICHETTA_REDAZIONE = "spiegazione della redazione"
 ETICHETTA_TRADUZIONE = "traduzione di servizio, non ufficiale"
@@ -56,6 +57,7 @@ def main() -> int:
     fonti = carica_fonti()
     registro = leggi_json(REGISTRO_SCARICAMENTI, {})
     testi_norm: dict[str, str] = {}
+    testi_compatti: dict[str, str] = {}
     rapporto = {"quando": adesso(), "schede": 0, "definizioni": 0, "verificate": 0,
                 "da_verificare": 0, "errori_struttura": {}, "motivi": {}}
 
@@ -79,7 +81,8 @@ def main() -> int:
                 cercato = normalizza_per_confronto(d.get("testo_verbatim") or "")
                 if not cercato:
                     motivo = "testo verbatim ancora da copiare dal documento"
-                elif cercato not in testi_norm[idf]:
+                elif cercato not in testi_norm[idf] and solo_lettere_e_segni(cercato) not in testi_compatti.setdefault(
+                        idf, solo_lettere_e_segni(testi_norm[idf])):
                     motivo = "testo non trovato identico nel documento"
             if motivo or err:
                 d["stato"] = STATO_DA_VERIFICARE

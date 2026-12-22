@@ -4,6 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "strumenti"))
 from estrai import _senza_titoli_in_coda, atto_ue_definizioni, definizione_chiara, definizioni_generiche, glossario_alfabetico, glossario_titoli
+from comune import normalizza_per_confronto, solo_lettere_e_segni
 from scarica_fonti import _dividi_parole_incollate, _senza_scritta_di_traverso, intestazioni_ripetute
 from simboli import segno_giusto
 
@@ -157,3 +158,10 @@ def test_titolo_dopo_un_rimando_e_didascalia():
              "Section IV-G3. Required Declarations\nOther text.")
     assert _senza_titoli_in_coda(testo).strip().endswith("Declaration of Quantity).")
     assert _senza_titoli_in_coda("3.7 Angle α\nThe angle from the vertical.\nL\nFig. 1 Definition of the position").strip().endswith("vertical.")
+
+
+def test_secondo_confronto_della_verifica():
+    documento = normalizza_per_confronto("2.6.1 Amount of substance: mole\n2.6.1.1 The mole is the amount.\nPortata (Q\n2\n)\nCommercial and Law-\nEnforcement")
+    for frase in ("2.6.1 Amount of substance: mole The mole is the amount.", "Portata (Q2)", "Commercial and Law-Enforcement"):
+        assert solo_lettere_e_segni(normalizza_per_confronto(frase)) in solo_lettere_e_segni(documento)
+    assert solo_lettere_e_segni("The mole is an amount.") not in solo_lettere_e_segni(documento)
