@@ -1,0 +1,2202 @@
+Digital System of Units
+ Digital Calibration Certificate
+   DCC – XML Schema
+
+
+
+
+                                    D
+      EN
+
+
+
+
+      DOI: 10.5281/zenodo.3522631
+       Digital System of Units
+                      D-SI
+
+ Guide for the use of the metadata-format used in
+metrology for the easy-to-use, safe, harmonised and
+ unambiguous digital transfer of metrological data
+
+
+
+
+                   Version 1.3
+
+
+
+
+                          DOI: 10.5281/zenodo.3522631
+Editors
+
+Physikalisch Technische Bundesanstalt, Germany:
+     D. Hutzschenreuter, F. Härtig, W. Heeren, Th. Wiedenhöfer,
+            S. G. Hackel, A. Scheibner
+National Physical Laboratory, United Kingdom:
+     C. Brown, A. Forbes, I. Smith, S. Rhodes
+Czech Metrology Institute, Czech Republic:
+     I. Linkeova, J. Sykora, V. Zeleny
+University Maribor, Slovenia:
+     B. Acko, R. Klobucar
+Aalto University, Finland:
+     P. Nikander, T. Elo, T. Mustapää, P. Kuosmanen
+Tallinn University of Technology, Estonia:
+      O. Maennel, K. Hovhannisyan
+Ostfalia University of Applied Sciences, Germany:
+     B. Müller, L. Heindorf
+University of Cassino and Southern Lazio, Italy:
+     V. Paciello
+
+Comprising the results from our research and the fruitful and
+intensive discussions with all our other project partners and
+stakeholders worldwide.
+
+Contact: smartcom@ptb.de
+
+Braunschweig November 19
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+Table of Contents
+1 Introduction and motivation ......................................... 4
+2 Basic guidelines ............................................................. 8
+3 SI unit format .............................................................. 12
+4 Metadata model real .................................................. 18
+5 Metadata model constants ......................................... 26
+6 Metadata model complex and list .............................. 29
+7 Non-SI unit quantities (hybrid) ................................... 31
+8 Medal system .............................................................. 39
+9 Benefits and outlook ................................................... 42
+10 References .................................................................. 44
+Appendix A Identifiers for SI unit format ......................... 47
+Appendix B Common non-SI units ................................... 56
+
+
+
+
+                                           DOI: 10.5281/zenodo.3522631
+4
+
+
+
+
+1 Introduction and motivation
+  This document specifies the principles for the exchange of
+machine-readable data for all applications that transfer or require
+measurement data according to the specifications of the Système
+International d’Unités (SI) [1]. The document thus provides the
+basis for the harmonised, clear, secure and economical exchange
+of digital measurement values for a universe in which digital data
+is being transferred in accordance with the specifications
+introduced below.
+  For the digital exchange of metrological data, it is essential to
+associate at least each numerical value to a corresponding unit.
+These two pieces of information enable a statement to be made
+about the value of a quantity that can be interpreted according to
+the SI unit system. Because of its indivisibility and fundamental
+importance, this form of representation is called atomic
+representation. One example is:
+
+                                 1 kg
+
+  Here, “1” corresponds to the numerical value and “kg” to the
+assigned SI unit of kilogram. Together, both pieces of information
+characterise a mass quantity.
+
+  The complete indication of a measured quantity may contain
+additional information, for example, the specification of
+measurement uncertainty and a time stamp. Measurement
+uncertainty is information assigned to a measured quantity that
+provides an indication of its reliability. Usually this information is
+expressed by a coverage interval corresponding to a specified
+coverage factor. Conventions for the evaluation and expression
+of measurement uncertainty are laid down in the internationally
+recognised Guide to the Expression of Uncertainty in
+Measurement (GUM) [2]. A time stamp is required if a measured
+quantity or a constant is interpreted over a longer period, as some
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                    5
+
+
+constants, for example, the Planck constant, have changed several
+times since the introduction of the SI.
+  In a digital network in which existing and new applications
+communicate with each other, even greater importance than
+before must be assigned to the SI. The ability of the SI to describe
+all physical processes using only seven base units leads to
+unprecedented clarity. This clarity is fundamental for the secure,
+harmonised and economical exchange of measurement values in
+the emerging digitalisation of metrology.
+  It is important to distinguish between human-to-human and
+machine-to-machine interfaces. The specifications presented
+here primarily relate to an automated communication and are
+essential for communication between machines and algorithms
+operating in an innovative digitised value chain. Stating
+measurement data only by using the 7 SI-base units will be the
+fundament for this development.
+
+  The change from units that are familiarly used by humans
+towards a communication only using SI-base units is supported by
+a transition period. In this period, it is permitted to use SI-derived
+units with their own symbols and other units that are stated in the
+SI-brochure from BIPM [1] like Newton or Pascal. It is expected
+that these units will have a less important role in future machine
+communication of metrological data, as each of these units can
+easily be expressed by a combination of SI-base units.
+  National legitimate units such as the Oechsle in Germany or the
+imperial units such as nautical miles, air miles, gallons, inches,
+etc., are also expected to continue to be used for a long time. Such
+insistence on the use of familiar systems often continues for
+generations until the advantages of alternative systems prevail.
+This behaviour also occurred when the base SI units of metre,
+kilogram and second were introduced in 1889. At that time,
+almost every town had its own units of length and weight and was
+reluctant to give up those particular units. However, with the
+spread of trade, the advantages of a uniform system of
+measurement became established.
+
+
+
+                                    DOI: 10.5281/zenodo.3522631
+6 | Introduction and motivation
+
+
+  Against this background, the metadata model presented here
+also allows the use of familiar units. As a limitation, however, non-
+SI units can only be accepted if the measured quantities are
+specified in parallel using SI base units or if the non-SI units are
+accepted for use with the SI by the BIPM [1]. The following general
+conditions apply to the metadata model presented in this
+document:
+• Atom: Atomic data are understood to contain at least one
+    number (numerical value) and a corresponding unit.
+    Optionally, (measurement) uncertainty information, a label
+    and a time stamp can also be specified.
+• Uniqueness: Units are expressed in SI base units. This
+    representation enables a clear, error-resistant and economical
+    exchange of digital metrological data.
+• Numbers: Numbers (numerical values) are displayed in the
+    decimal system. Exponential representation is permitted. The
+    separator for decimal places shall exclusively be the dot. Data
+    such as NaN and INF are not permitted as they have no
+    metrological significance.
+• Character representation: Characters are represented in UTF-
+    8 format [3], allowing all official languages to be mapped.
+• Accuracy: When exchanging data, the accuracy of numbers is
+    of paramount importance. Hence, some non-SI units for angle
+    and time are permitted. Using angle as an example, circular
+    closure can be expressed as both 360 degrees (°) and 2 pi
+    radians. Radian is the appropriate form from both the
+    metrological and the mathematical point of view. However,
+    since pi is an irrational number with its representation limited
+    to finite precision, greater accuracy can be obtained using
+    degrees to represent circular closure.
+• Representation: The representation of metrological data is
+    based on existing internationally recognised documents. The
+    most important of these are the BIPM SI brochure BIPM [1],
+    the Guide to the Expression of Uncertainty in Measurement
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                 7
+
+
+  (GUM) [2], the list of fundamental physical constants
+  (CODATA) [4], the International Vocabulary of Metrology
+  (VIM) [5] and the ISO 80000 Part 1 [6].
+• Deviating units: SI-derived units or units not listed in the SI
+  brochure [1] can be specified in parallel to the SI units. In the
+  event of contradictions, information provided using SI units
+  shall take precedence.
+• Responsibility: The responsibility, e.g. for the metrological
+  content and its application, lies with the user of the metadata
+  model.
+• Metadata model: This document provides a metadata model
+  for the exchange of measurement data which helps to
+  establish the use of units in digitalised communication. The
+  model comprises identifiers and simple data types for
+  mandatory and optional components designed for a reliable
+  exchange of metrological data. Reference implementations
+  like in XML [7] or other formats, are not specified.
+
+  This document provides data models for the transfer of real
+quantities (including constants), complex quantities and vector
+quantities (lists of quantities). The fundamental and minimum
+required information that must be provided with each type of
+quantity are denoted as atomic types.
+
+
+
+
+                                   DOI: 10.5281/zenodo.3522631
+8
+
+
+
+
+2 Basic guidelines
+  The format described is essential for the exchange of
+metrological information in all fields of Information and
+Communication Technologies (ICT). In terms of content, the
+format considers essential international metrology guidelines and
+standards.
+  The metrology standards considered for the definition of the
+exchange format are listed below in order of importance.
+
+• SI Brochure: The SI Brochure [1], written by the Bureau
+  International des Poids et Mesures (BIPM), is an important
+  guide on the use of SI units. It provides a compilation of
+  quantities and units from the ISO 80000 Part 1 [6] that are
+  recommended when using the SI. The SI Brochure also
+  includes lists of atomic and natural constants.
+
+• GUM: The Guide to the Expression of Uncertainty in
+  Measurement (GUM) defines requirements to represent
+  deviations of measured values from theoretically accurate
+  measures [2, 8, 9]. Hereby the value of the expanded
+  measurement uncertainty is elementary for real valued
+  measurands [2, par. 6.2.1 and 5, def. 2.35]. This uncertainty
+  indicates half the length of the coverage interval symmetrical
+  to the measured value, which contains the scatter of the
+  measured values with a defined coverage probability [8, par.
+  3.23 and 5, Def 2.36, Def 2.37]. The value of the uncertainty is
+  calculated from a (combined) standard uncertainty of
+  measurement by multiplication with a coverage factor [5, Def.
+  2.38]. In addition to the expanded measurement uncertainty,
+  non-symmetrical coverage intervals are also possible.
+
+• CODATA: The CODATA organization regularly publishes lists
+  containing current values for fundamental physical constants
+  [4]. These constants include the natural constants that will
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                     9
+
+
+   form the basis for the definition of all SI units in the future. For
+   each real measurement result, the underlying CODATA values
+   are those valid at the time of the measurement.
+
+• VIM: The International Vocabulary of Metrology (VIM)
+  defines the concept of quantities as a basic measurable
+  property of objects, materials and substances [5, Def. 1.1].
+  Each quantity is expressed by a quantity value. A real
+  measurement result is represented by a value, also called a
+  measured value [5, Def. 2.10]. The measured value contains
+  the indication of a number and a unit of measurement as
+  reference [5, Def. 1.19]. The unit of measurement is also a real
+  scalar quantity with the general abbreviation Unit [5, Def. 1.9].
+
+• ISO 80000 series: The series of standards - in this document
+  represented by ISO 80000 Part 1 [6] - defines requirements for
+  the indication of quantities and units. The most important part
+  is the specification of the International System of Quantities
+  (ISQ) and the International System of Units (SI) assigned to it
+  [6, Def. 3.6 and Def. 3.16].
+
+  The following example for the measurand temperature shows
+the application of the metrological specifications given above.
+
+ Example 1:
+
+                    20.1(5) °C (k=2 and p=0.95)
+
+  As required by VIM, the correct indication of the measured value
+is guaranteed by the number “20.1” and the unit of measurement
+“°C” (degrees Celsius). The symbolic unit “°C” is assigned to the
+temperature by ISO 80000 and likewise the SI brochure. In
+addition, the accuracy of the measured value is indicated by the
+uncertainty “(5)” which gives the absolute uncertainty value
+“0.5 °C” according to the ISO 80000. As in the GUM, the
+uncertainty is specified as an expanded uncertainty corresponding
+
+
+
+                                     DOI: 10.5281/zenodo.3522631
+10 | Basic guidelines
+
+
+to a coverage probability of “0.95” and calculated using a
+coverage factor of “2”. The unit of measurement degrees Celsius
+is attributed to the SI base unit Kelvin, which is defined by the value
+of the Boltzmann constant from CODATA today. Temperature
+measures before 20 May 2019 were made with the Kelvin defined
+by the triple point of isotopically pure water. Temperature
+measurements before and after the redefinition can only be
+compared correctly by conversion. Against this background, it will
+be important for all quantities to indicate measured values
+alongside the time of the measurement.
+
+  In the next step, the measured value for the temperature is
+transferred from the human readable format to a machine-
+readable format. The next example shows how this could be done
+in the XML format.
+
+ Example 2:
+
+<si:real>
+  <si:label>temperature</si:label>
+  <si:value>20.1/si:value>
+  <si:unit>\degreecelsius</si:unit>
+  <si:expandedUnc>
+    <si:uncertainty>0.5</si:uncertainty>
+    <si:coverageFactor>2</si:coverageFactor>
+    <si:coverageProbability>0.95</si:coverageProbability>
+    <si:distribution>normal</si:distribution>
+  </si:expandedUnc>
+</si:real>
+
+  Each value of the original temperature is encapsulated in a
+structural element. The designation of each structural element is
+unique and named according to the definitions of the metrological
+guidelines. The encapsulation of all structural elements in the
+superordinate element “si:real” indicates that it is a real measured
+value and with “si” indicating that all information comes from a
+controlled and agreed namespace based on the SI.
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                              11
+
+
+  To make the structured data unmistakably interchangeable
+between machines, further ICT standards are used for the
+presentation of content, as described below.
+
+• IEEE 754: The data types for the representation of numerical
+  numbers such as the value of a quantity or components of its
+  associated uncertainty shall at least be compatible with
+  decimal floating-point numbers in the ANSI/IEEE 754 double
+  precision format [10]. It includes a scientific statement of
+  decimal exponents. By way of derogation from this standard,
+  the indications NaN and INF are not allowed.
+
+• SI unit format: As with numerical values, a reliable format is
+  defined for the representation of units. This is founded on the
+  units in the SI brochure of BIPM [1]. The underlying syntax for
+  building units was partly took from siunitx [11]. Additional
+  syntax rules were adapted from IEC TS 62720 [16].
+
+• ISO 8601: Statements of the date and time when
+  measurement data was recorded shall be made with reference
+  to Universal Coordinated Time (UTC). The format should
+  comply with the ISO 8601 [12] format for legal local date and
+  time with a difference to UTC (e.g. “2018-01-
+  09T02:42:14.5+01:00”).
+
+• Parsing (UTF-8): Irrespective of whether saving them to a file
+  or transferring them as a binary data packet between sensors,
+  the character strings for all measured values and the
+  surrounding structure require defined coding rules. The
+  standard UTF-8 (Unicode Transfer Format 8-bit) is to be used
+  here [3]. This format is provided by XML and numerous other
+  software tools.
+
+
+
+
+                                  DOI: 10.5281/zenodo.3522631
+12
+
+
+
+
+3 SI unit format
+  Any format designed for the globally uniform mechanical
+exchange of metrological data is of added value if it is based on
+the International System of Units (SI system). The SI brochure of
+BIPM [1] provides the framework for the use of this system. The
+SI includes the use of SI base units and derived units as well as
+recognised units outside the SI that may be used with the SI
+system. Since the SI brochure is recognised worldwide, the
+definitions set therein should be the starting point of the unit
+format.
+  The technical implementation of the SI system in digital formats
+requires a unique definition of the semantics of units (identifier)
+and of the permitted syntax (combination of identifiers). This
+necessary machine-readable definition of a SI unit representation
+is adopted from a formal language for units that was used by
+Joseph Wright in the siunitx package [11]. The original work of
+Wright was reduced to the minimum set of syntax elements and
+unit identifiers that are necessary to represent the units in the
+2019 SI brochure [1]. In addition, a comprehensive set of
+additional syntax rules from IEC TS 62720 [16] is recommended to
+be considered when building units in the machine-readable SI unit
+format.
+
+ Syntax for units
+The syntax for specifying unit terms is shown in Figure 3.1.
+
+
+
+
+          Figure 3.1 Syntax for specifying SI unit terms
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                13
+
+
+  Each unit term specifies at least one BIPM unit which can be any
+unit from the BIPM SI brochure with an own symbol. This unit can
+be extended by a prefix specifying multiples or submultiples of the
+unit. It is also permitted to form powers of the unit by appending
+an exponent. Furthermore, several units can algebraically be
+linked by multiplication.
+
+  The main syntax of BIPM unit, prefix, exponent and operator can
+be used to define different types of derived (coherent) unit terms.
+Exceptions to the general scheme can be noticed for the SI base
+unit for mass - the kilogram. This unit may not be combined with
+an additional prefix. Furthermore, the unit one for quantities with
+dimension number may not be combined with either a prefix nor
+an exponent.
+
+  In a practical application, the elements unit, prefix, exponent,
+and operator are specified by fixed strings and linked according to
+the syntax in Figure 3.1. The displayed format of the characters
+must be compatible with the UTF-8 encoding. Since the following
+definition of the semantics for the character strings is based
+exclusively on ASCII symbols, this is fulfilled by default for most
+available editors and development environments.
+
+  Semantics for units
+The identifiers for BIPM units are separated into three groups.
+These are listed in Table 3.1. All identifiers are built by a
+combination of the textual unit name that is provided in the SI
+brochure [1] led by the backslash as starting character.
+Furthermore, the identifiers are written in lower case and blank
+spaces have been removed from the unit names.
+
+  The first group of identifiers comprises the seven physical SI
+base units for the measurands length (meter), mass (kilogram),
+time (second), thermodynamic temperature (Kelvin), current
+(ampere), amount of substance (mole) and luminous intensity
+(candela). By combining these base units, it is possible to express
+all physical units used today.
+
+
+                                   DOI: 10.5281/zenodo.3522631
+14 | SI unit format
+
+
+  The second group of identifiers provides SI-derived units that
+have their own unit symbol (or likewise unit name) and that are
+of great historical importance. This comprises units like the
+Newton for force, the unit degree Celsius for temperature and the
+unit gram for mass.
+
+  The third group of BIPM units includes non-SI units that are
+accepted to be used with the SI and that have great historical
+importance. This includes units for practical time and angle
+measurements such as hours and degrees.
+
+   The unit one for quantities of dimension number is also
+provided as it is the integral element of the SI unit system. It is
+listed under the group of SI-derived units in this work.
+
+Table 3.1 Groups of BIPM units and examples of identifiers in the
+SI unit format
+ Group of          Name                Symbol      Identifier
+ units
+ SI base unitsa    metre                  m        \metre
+                   kilogram               kg       \kilogram
+ SI derived        Newton                 N        \newton
+ units with        degree Celsius         °C       \degreecelsius
+ their own         one                     1       \one
+ symbolb,c
+ Units allowed     hour                    h       \hour
+ for use with SI   ton                     t       \tonne
+ unitsb,d          electron volt          eV       \electronvolt
+a: Annex A, Table A.1; b: Annex A, Table A.2; c: Annex A, Table A.3;
+d: Annex A, Table A.4
+
+  Semantics of prefixes
+The identifiers for prefixes provide all multiples and submultiples
+to the base 10 that are defined in the SI [1, Table 7]. Table A.5 in
+Appendix A lists the corresponding identifiers for prefixes in the SI
+unit format.
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                 15
+
+
+Example 3:
+The unit micrometre (symbolic µm) has the SI unit format
+representation
+
+                         “\micro\metre”
+
+ with “\micro” being clearly identifiable as a prefix and “\metre”
+being the BIPM unit as BIPM unit.
+
+  Semantics of exponents
+  The power of a unit is indicated by the designation
+“\tothe{EXPONENT}”. A decimal numerical value for the exponent
+is inserted in the field marked EXPONENT. The exponent value
+must be written according to the following properties:
+
+• optionally one of the signs “+” or “-” followed by
+• either an integer exponent value with the digits “0” to “9”
+  (avoid leading zeros)
+• or “0.5” for square roots
+• Blank spaces are not allowed in the exponent.
+
+Example 4:
+The unit square meter for area (symbol m²) is written by using the
+exponent operator with power 2. The unit term in the SI unit
+format is,
+
+                        “\metre\tothe{2}”.
+
+  Semantics of unit multiplication
+The multiplication of units is realized by appending BIPM unit
+terms to sequences of units. This shall be outlined by the following
+example.
+
+Example 5:
+The unit kilometre per hour (symbolic km/h) for speed is
+implemented by the unit term
+
+
+
+                                   DOI: 10.5281/zenodo.3522631
+16 | SI unit format
+
+
+
+                  “\kilo\metre\hour\tothe{-1}”
+
+where the unit “\kilo\metre” is multiplied with the unit
+“\hour\tothe{-1}”.
+
+Table 3.2 lists additional examples of coherent derived units
+where multiple multiplications are made.
+
+Table 3.2 Examples of derived units in the SI unit
+ Measured    Symbolic         Representation in SI unit format
+ unit        represen-
+             tation
+ Radian             m         \metre\metre\tothe{-1}
+                    m
+
+ Pascal            kg         \kilogram\metre\tothe{-1}\second
+                  m s²        \tothe{-2}
+
+ Newton           m kg        \metre\kilogram\second\tothe{-2}
+                   s²
+
+ Ohm             m2 kg        \metre\tothe{2}\kilogram\second
+                 s3 A²        \tothe{-3}\ampere\tothe{-2}
+
+
+  Further recommendations for syntax
+The following list of constraints from the SI brochure [1] and IEC
+TS 62720 [16] for the combination of prefix, BIPM unit and
+exponent identifiers shall be considered when building unit terms.
+
+ • Each PIBM unit shall have only one prefix.
+ • Multiples and submultiples of the kilogram are built with the
+   BIPM unit gram. The unit gram shall not be combined with
+   the prefix kilo.
+ • The units kilogram, degree, degree Celsius, minute, hour,
+   day, the reciprocal of the second, the reciprocal of the
+   minute and the unit one shall not be combined with a prefix.
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                               17
+
+
+• If a BIPM unit has a prefix and an exponent, then the
+  exponent is also applied to the prefix.
+• The exponent is not allowed for the unit one.
+• If a unit is combined by a multiplication of two or more units
+  that can be interpreted as a division of units, then it can have
+  either one prefix in the nominator, one prefix in the
+  denominator or one prefix in each nominator and
+  denominator.
+
+
+
+
+                                  DOI: 10.5281/zenodo.3522631
+18
+
+
+
+
+4 Metadata model real
+Values of real quantities are the most fundamental data that are
+recorded and transmitted in practical applications. They play an
+eminent role in important areas like engineering, trade, the health
+system and calibration. Furthermore, real quantities are the basis
+on which complex quantities and vector quantities build upon.
+  This section gives the general definition of a real quantity in the
+D-SI metadata model. An atomic quantity type is presented that
+comprises the minimum required information for a real quantity
+value. Furthermore, an extended quantity type is introduced that
+adds information about the uncertainty of measurement to the
+atomic real quantity. The choice of the implementation of the
+data model, such as in XML, JSON or binary, is left to the user. A
+reference implementation of the D-SI data model of real
+quantities is provided for XML users by the EMPIR project
+17IND02 SmartCom [18].
+  The following descriptions specify the atomic and extended real
+quantity types and their components in detail.
+
+  Atomic real quantity values
+The atomic real measured value is the smallest entity to represent
+a measurement result. Its metadata model structure is shown in
+Figure 4.1.
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                 19
+
+
+
+
+Figure 4.1 Metadata model for the atomic specification of real
+quantity values
+
+ The real quantity value must consist at least of a numerical value
+and the assigned unit. The following information is permitted:
+
+• Component “value”: The numerical value of the quantity must
+  be provided. It must be written as a decimal floating-point
+  number, which consists of a sign, the mantissa, an exponent
+  separator, and a value for the exponent. Both the sign and the
+  parts of the exponent are optional. The signs “+” and “-” are
+  allowed. The mantissa comprises the digits “0” to “9”. It may
+  also contain the dot “.” as a decimal separator. The dot can be
+  anywhere before, after or within the mantissa. The exponent
+  separator is “e” or “E”. The exponent value is an integer with
+  the digits “0” to “9”. It can optionally have the sign “+” or “-”.
+  The value must not contain blank spaces and it is
+  recommended to write the mantissa and the exponent
+  without leading zeros.
+
+   Example 6:
+   The data type for numerical values permits for example
+    o decimal floating-point numbers like “1.0” or “-0.0045”,
+    o decimal numbers with scientific notation like “1.3e-2” or
+        “2.E-1” and
+    o integer numbers like “15” or “-0”.
+
+
+
+                                   DOI: 10.5281/zenodo.3522631
+20 | Metadata model real
+
+
+• Component “unit”: The unit must be a UTF-8 compatible
+  string. A high level of machine readability of the unit is gained
+  when using only SI-base units and combinations of SI-base
+  units. A SI unit format that is fit for this purpose is presented
+  in Section 3.
+
+• Component “label”: A label can optionally be assigned to the
+  metrological data of the atomic quantity. Labels can provide
+  information on the kind of measurement and/or the name of
+  the quantity. As with the unit, it must be a UTF-8 compatible
+  string.
+
+• Component “dateTime”: This element is used to assign a time
+  stamp for the measurement to the quantity value. All time
+  stamps must be recorded in legal local time with a difference
+  (offset) to the Universal Coordinated World Time (UTC). The
+  extended UTC format from ISO 8601 2004 [12, section 4.3.2.a]
+  is used for implementation.
+
+   Example 7:
+   The extended ISO 8601 format consists of a date followed by a
+   time followed by an offset of the time-zone to UTC time as
+   shown in the example below.
+
+                  “2018-09-05T16:15:03.09-00:01”
+
+   The date “2018-10-17” includes the year, the month and the
+   day. Date and time are separated by the character “T”. The
+   time ”16:15:23.09” consists of hours, minutes and seconds.
+   The seconds can be stated as a two-digit integer value or with
+   additional decimal places like “23.09”. The number of decimal
+   places is not limited. The offset to UTC time “-00:01” consists
+   of a positive or negative sign which is followed by hours and
+   minutes. The offset of the example is a time of minus one
+   minute. Statements of date and time in UTC are indicated by
+   the symbol “Z” instead of an offset “+00:00” (i.e. “2018-09-
+   05T16:15:03Z”).
+
+
+DOI: 10.5281/zenodo.3522631
+                                                              21
+
+
+  Real quantity value with measurement uncertainties
+The inclusion of measurement uncertainties to the atomic real
+metadata type leads to extended real measurement value
+formats in Figure 4.2.
+
+
+
+
+Figure 4.2 Metadata model for the extension of the atomic
+quantity value type with measurement uncertainties
+
+   The definitions of value, unit, label, and dateTime remain
+identical to the atomic type. The uncertainty of the numerical
+value of the real quantity can be chosen from two sub types: The
+first sub type is “expandedUnc”. It provides a data model for the
+expanded measurement uncertainty. The second sub type is
+“coverageInterval” which provides the data of a probabilistic
+symmetric coverage interval.
+   The data models of the uncertainty sub types are defined in
+more detail below.
+
+
+
+
+                                  DOI: 10.5281/zenodo.3522631
+22 | Metadata model real
+
+
+
+
+Figure 4.3 Metadata model of the expanded measurement
+uncertainty for real quantities
+
+The expanded measurement uncertainty specifies an interval
+that is symmetric to the underlying real measurement value and
+that covers a certain percentage of the range in which the
+measured value is expected to vary. The D-SI data model for this
+type of uncertainty is shown in Figure 4.3. It requires to provide
+the value of the uncertainty, a coverage factor and the coverage
+probability. This data is characteristic for the expression of
+expanded measurement uncertainty in practical applications. In
+addition, the distribution of the quantity can be specified. The
+components of the expanded measurement uncertainty are
+defined as follows in the D-SI data model:
+
+• Component “uncertainty”: The value of “uncertainty”
+  provides the half width of the coverage interval that is defined
+  by the expanded measurement uncertainty. The coverage
+  interval shall cover the part of the distribution of the
+  underlying real measurement value according to the coverage
+  probability value from the component “coverageProbability”.
+  The unit of the “uncertainty” value is the same unit as defined
+  for the underlying real quantity in component “unit” (see
+  Figure 4.2). The value type of “uncertainty” is a positive
+
+
+DOI: 10.5281/zenodo.3522631
+                                                             23
+
+
+   decimal number. Its definition is a restricted variant of the
+   decimal number format of the component “value” that
+   prohibits the sign minus (“-”) for the mantissa.
+
+• Component “coverageFactor”: The expanded measurement
+  uncertainty (component “uncertainty”) is calculated from the
+  standard uncertainty of the underlying real measurement by
+  multiplication with an expansion factor. The value of the
+  expansion factor is provided by the component
+  “coverageFactor”. The data format for the coverage factor is
+  the decimal format of the component “value”. Values smaller
+  than 1 are not permitted.
+    Note: The value of the standard uncertainty is accessed by
+  dividing “uncertainty” by “coverageFactor”.
+
+• Component “coverageProbability”: This component specifies
+  the coverage probability with which the uncertainty covers the
+  distribution of the measurand. It is a decimal value based on
+  the component “value”. Values less than 0 or greater than 1
+  are not permitted.
+
+• Component “distribution”: If further information on the type
+  of the distribution of the measurand is available, this
+  information can be specified with the optional component
+  “distribution”. This component must be written as a UTF-8
+  encoded string. If the “distribution” component is not
+  provided, then, as a default, real quantities shall be
+  interpreted as random variable with a normal distribution
+  (commonly called Gaussian distribution).
+
+
+
+
+                                 DOI: 10.5281/zenodo.3522631
+24 | Metadata model real
+
+
+
+
+Figure 4.4 Metadata model for the expression of uncertainty of a
+real quantity by a probabilistic-symmetric coverage interval
+
+  The probabilistic-symmetric coverage interval defines the
+uncertainty of a real measurement value symmetric to the
+probability density function of the random distribution of the
+measurand. The D-SI data model for this type of uncertainty is
+shown in Figure 4.4. It requires to provide values for the bounds
+of the associated coverage interval which is not necessarily
+symmetric to the real measurement value. Furthermore, a
+coverage probability value and the standard uncertainty value of
+the measurement must be provided. In addition, the distribution
+of the quantity can be specified. The components of the
+probabilistic-symmetric coverage interval are defined as follows
+in the D-SI data model:
+
+• Component “standardUnc”: This component provides the
+  standard uncertainty value of the underlying real measurand.
+  Its value is assigned with the unit (component “unit”) of the
+  measured value (see Figure 4.2) The value type of
+  “standardUnc” is a positive decimal number. Its definition is a
+  restricted variant of the decimal number format of the
+  component “value” that prohibits the sign minus (“-”) for the
+  mantissa.
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                             25
+
+
+• Component “intervalMin”: This component specifies the
+  value of the lower limit of a coverage interval for the
+  measurement uncertainty. The value of the lower limit always
+  refers to the unit defined under component “unit” of the
+  underlying real quantity (see Figure 4.2). Its specification
+  together with the component “intervallMax” is mandatory. It
+  must be smaller than the value of the interval upper limit
+  “intervalMax”. The interval defined by the lower and upper
+  limits of the interval contains values of the measurand
+  probability “coverageProbability”.
+    The format for the component is a decimal value of the same
+  type as the component “value”.
+
+• Component “intervalMax”: This component specifies the
+  value of the upper limit of a coverage interval for the
+  measurement uncertainty. The value of the upper limit always
+  refers to the unit defined under “unit” of the underlying real
+  quantity (see Figure 4.2). Its specification is mandatory
+  together with the component “intervallMin”. It must be
+  greater than the value of the lower interval limit
+  “intervalMin”. The interval defined by the lower and upper
+  limits of the interval contains values of the measurand
+  probability “coverageProbability”.
+    The format for the component is a decimal value of the same
+  type as the component “value”.
+
+• Component “coverageProbability”: This component specifies
+  the size of the area of the underlying probability density
+  function that is covered by the interval boundaries
+  “intervalMin” and “intervalMax”. It is a decimal value based
+  on the component “value”. Values less than 0 or greater than
+  1 are not permitted.
+
+• Component “distribution”: The “distribution” component has
+  the same definition as in the case of the expanded
+  measurement uncertainty (see Figure 4.3).
+
+
+
+                                 DOI: 10.5281/zenodo.3522631
+26
+
+
+
+
+5 Metadata model constants
+  Fundamental physical constants from the CODATA listing [4] and
+mathematical constants such as pi have always played a
+significant role for many measurements. The usage of constants
+became even more substantial, as the whole SI system of units
+was redefined on the pure basis of natural constants which went
+into force on 20 May 2019 [1]. Therefore, the D-SI data model
+provides a data element for the exchange of quantities
+representing constants. This data element is shown in Figure 5.1.
+  The “constant” quantity data model has the same basic
+structure as the atomic “real” quantity. This comprises the
+mandatory statement of a “value” component together with the
+associated “unit” component.
+
+
+
+
+Figure 5.1 Metadata model for quantities representing
+fundamental physical constants and mathematical constants.
+
+  The “label” component is used to identify the constant. The
+“dataTime” component is of great importance for the definition
+of fundamental physical constants. The latest values of these
+fundamental constants are regularly published by CODATA. The
+
+
+                                  DOI: 10.5281/zenodo.3522631
+                                                                   27
+
+
+“dateTime” element allows to identify to which release of
+CODATA the constant is associated.
+  The constants are distinguished into those constants with an
+exact numerical value and constants with an uncertainty
+attributed to the numerical value. The uncertainty value is
+implemented as component “uncertainty” in the constant data
+model. Its value refers to the unit element that is also valid for the
+value element.
+  The value of the “uncertainty” component shall provide the
+standard deviation for values from CODATA [4]. In addition, the
+distribution of the uncertainty, if known, can be provided in the
+component “distribution”
+  Mathematical constants play a special role. Numbers like pi or
+the Euler number are irrational numbers. They require rounding
+to a finite number of digits for a machine representation. The
+rounding leads to a rounding error that shall be expressed by a
+rectangular distribution that contains the true value of the
+constant with 100% probability. The rectangular distribution shall
+be centred at the numerical value that is provided by the element
+value. The component “uncertainty” shall give the standard
+uncertainty value of the rectangular distribution.
+
+  The statement of the rounding error by means of a statement of
+uncertainty has far-reaching consequences. It enables machines
+to understand the rounding error within the universal framework
+of uncertainty that is established and proven technology in
+measurement science since many decades. A bridge is fostered
+between computer science and metrology for a lasting support of
+the reliable exchange of data between different hardware and
+software applications. The concept is not only limited to the
+exchange of fundamental constants in the D-SI data model, but it
+can be enhanced to real and complex quantities as well.
+
+Example 8:
+The value of the constant pi shall be provided with eight digits of
+precision in the constant format. This example shows one way how
+to provide the necessary data in five steps.
+
+
+                                    DOI: 10.5281/zenodo.3522631
+28 | Metadata model constants
+
+
+  Step 1: The label components is assigned with the constant name
+“pi”.
+
+  Step 2: The value component is assigned with the value of pi
+rounded to eight decimal places by application of the rounding
+rule “half-even” (also known as “Bankers rounding”). The rounded
+value is “3.14159265”.
+
+  Step 3: The unit component is assigned with the unit “\one”
+expressing that the value of pi can be interpreted as a quantity of
+dimension number.
+
+  Step 4: The uncertainty of the rounded value of pi is calculated
+by means of a rectangular distribution. Starting point is the
+rounding error which is 𝑒 = 5 ∙ 10−9 . The true value of pi lies
+within the interval 3.14159265 ± 𝑒. The rectangular distribution
+is defined on top of this interval by calculation of its standard
+uncertainty 𝑢 = 𝑒/√3. The value of 𝑢 is assigned to the
+uncertainty component of the data model for constants.
+
+  Step 5: The distribution component is defined with the text
+“rectangular” indicating an uncertainty for a rectangular
+distributed quantity.
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                  29
+
+
+
+
+6 Metadata model complex and list
+   This version of the D-SI documentation provides the basic
+concepts behind the metadata model for vector quantities.
+Thereby, the term vector quantity refers to complex quantities
+(vector of dimension two), vectors of real quantities and vectors
+of complex quantities in our context.
+   The metadata model includes an atomic type definition of a
+complex quantity value which can choose between a Cartesian
+coordinate form and a polar coordinate form as specified in GUM
+supplement 2 [9].
+
+
+
+
+Figure 6.1 D-SI metadata model of the atomic list for the
+representation of data from vector quantities
+
+   The vectors of real quantities and complex quantities are also
+formally defined in the GUM supplement 2 [9]. The D-SI metadata
+model provides these quantities by means of a generic list
+structure. The atomic data model of a list can either comprise a
+set of real quantities, a set of complex quantities or a set of lists
+
+
+
+
+                                    DOI: 10.5281/zenodo.3522631
+30 | Metadata model complex and list
+
+
+(see Figure 6.1). The latter allows to model individual structures
+of data, such as a matrix, through nesting of lists.
+    The atomic types for complex quantities and lists can be
+extended by a hyper-ellipsoidal coverage region and a hyper-
+rectangular coverage region for providing information on
+multivariate uncertainty. The required structures are also defined
+in GUM supplement 2 [18] which was transferred to the D-SI. The
+central element of a multivariate uncertainty statement is a
+covariance matrix. It quantifies the stochastic dependency
+between the components of the underlying vector quantity.
+    An additional feature of the extended data model type for lists
+is the availability of structures to avoid an overhead of redundant
+data. In the case of a list of real quantities, it is possible to specify
+a list unit that is the designated unit for all quantities in the list. A
+single univariate uncertainty can be designated to all real
+quantities in the list as well. In a similar way, superior units and
+bivariate uncertainty statements can be provided for lists of
+complex quantities.
+    Please, refer to the XML reference implementation of the D-SI
+metadata model [18] for more detailed information about the
+structure and data types of the data models and components that
+were mentioned above.
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                  31
+
+
+
+
+7 Non-SI unit quantities (hybrid)
+  The use of non-SI units increases the possibility of confusion
+and errors that may have serious consequences. For example, in
+1999 the NASA Mars Climate Orbiter was lost when software
+generated force values in the non-SI unit of pound second rather
+than the SI unit of Newton.
+  In [1] it is recommended that when a non-SI unit is used, the
+corresponding definition of the unit in terms of SI units is
+provided. For many applications, it is seen as good practice for
+values of quantities reported using non-SI units to be
+accompanied by corresponding values in SI units.
+
+  Recommended units in D-SI data Model
+
+The D-SI data model for the exchange of metrological data
+recommends that the units in the SI brochure [1] be used. As
+defined by the International Committee for Weights and
+Measures (CIPM), the base quantities in the SI are length, mass,
+time, electric current, thermodynamic temperature, amount of
+substance, and luminous intensity. The corresponding base units
+of the SI are the metre, the kilogram, the second, the ampere, the
+kelvin, the mole, and the candela [1, table 2].
+Derived SI units are units that are expressed algebraically in terms
+of powers of the base units or other derived units [1, tables 4-6].
+Furthermore, SI prefixes can be combined with SI base units and
+derived SI units to build multiples and submultiples of the units [1,
+table 7].
+
+Units that are neither base units nor derived SI units (including the
+SI prefixes) are referred to as non-SI units.
+
+The CIPM recognises that some non-SI units are widely used and
+will continue to be used for many years. The list of commonly-
+used non-SI units comprises the minute, the hour and the day
+
+
+
+                                    DOI: 10.5281/zenodo.3522631
+32 | Non-SI unit quantities (hybrid)
+
+
+(measures of time), the astronomical unit (length), the degree,
+the minute and the second (angle), hectare (area), the litre
+(volume), the tonne and the dalton (mass), the electronvolt
+(energy) and the neper, the bel and the decibel (logarithmic ratio
+quantity) [1, table 8].
+
+The use of units that are expressed only as an algebraical
+combination of SI base units should be given priority to any other
+unit allowed in the SI and non-SI units. A unit that only requires to
+interpret SI base units has the greatest importance for a highly
+machine-readable data representation. Quantities with such units
+can easily be compared and interoperation is possible without
+conversion of data. Such comparison and interoperation of data
+requires much more effort for SI derived units with their own
+symbols, units with a prefix or the non-SI units. These units must
+be interpreted by means of their underlying definition in SI base
+units at first. Then conversion may be needed for interoperation
+of quantity values.
+
+  Unrecommended units in D-SI data model
+
+Units that are not listed in the SI brochure [1] are not
+recommended for a machine-readable data exchange. Some of
+these unrecommended non-SI units are used mainly by particular
+groups, often to meet specialised requirements. For example, in
+civil aviation, the nautical mile (a measure of length) and the knot
+(speed) are widely used. Although it is intended that the use of
+these non-SI units in this area will eventually be discontinued, no
+“termination date” has yet been established [14, table 4-1]. In
+addition, the list of other unrecommended units includes the bar
+and millimetre of mercury (measures of pressure), the ångström
+(length), the barn (area) and the CGS (centimetre-gram-second)
+system of units
+   Further to the non-SI units listed in [1], there are numerous
+non-SI units in use, in some cases to meet specialised
+requirements, or in specific countries. A list of factors to allow
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                  33
+
+
+conversion between such units and SI units can be found in the
+Guide for the Use of the International System of Units (SI) [13].
+   A comprehensive listing of other non-SI units is also provided
+by the so-called ISO/IEC 80000 group of standards [6]. It consists
+of 14 parts that define the International System of Quantities (ISQ)
+and the associated SI and non-SI units. Quantities and units for
+computer science applications are a special feature [15]. The
+definition of these units comprises counted quantities and binary
+prefixes outside the SI.
+
+An exception to this recommendation is recognized for
+internationally accepted systems of units and scales in the area of
+reference materials and in the area of reference procedures. The
+discussion on how to treat such units and their inclusion in the D-
+SI data model like SI units is subject to a future revision. For now,
+the units for reference materials and reference procedures will be
+handled in the same way as unrecommended non-SI units.
+
+  The hybrid data model for non-SI units
+
+While the recommended units can be directly used as reference
+for real and complex quantities in the D-SI data model, it is not
+allowed for the unrecommended units.
+
+An adapter is offered for those quantities with an
+unrecommended unit in order to integrate them into the
+machine-readable D-SI data model. This adapter is denoted as the
+hybrid data model or in short “hybrid”.
+
+The application of the hybrid data model requires a conversion of
+the quantity with the non-SI unit into a quantity with an adequate
+SI unit. Both quantities are then put together into one data
+element – the hybrid element. The hybrid data element must
+contain at least one quantity with an SI unit. The number of
+additional quantities with other units can be one or more.
+
+
+
+
+                                    DOI: 10.5281/zenodo.3522631
+34 | Non-SI unit quantities (hybrid)
+
+
+While machines will need and use the SI components of hybrid for
+a safe operation with the data, humans can still refer to customary
+non-SI.
+
+A real quantity in hybrid comprises one real component that must
+state the quantity value in an SI-base unit. Furthermore, it can
+provide additional real quantities with SI derived units or non-SI
+units that convert to the real quantity with the SI-base unit. Figure
+7.1 gives an example for such a hybrid element by means of XML
+structured data.
+
+
+
+
+Figure 7.1 XML example for the hybrid adapter for real quantities
+with the unrecommended non-SI unit foot (ft)
+
+For all quantities in a hybrid element, the model of measurement
+uncertainty must be identical. In the case of a real quantity it is
+not allowed to mix the expanded measurement uncertainty
+statement with the statement of a probabilistic symmetric
+coverage interval. In the case of complex quantities, the Cartesian
+coordinate form must not be mixed with the polar coordinate
+form. The mixture of coverage region types is also forbidden for
+complex quantities and lists of quantities.
+
+Figure 7.2 shows a hybrid element that contains two lists. The list
+marked with the letter A provides quantities with SI units. List B
+contains quantities with non-SI units. List A was derived from list
+B by a conversion of the non-SI quantities to SI quantities. Hence,
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                  35
+
+
+both lists must have the same amount of quantities. The upper
+real quantities in list A are the SI representation of the upper real
+quantity with the non-SI unit gallon in list B. The real quantity
+values at the lower position in lists A and B are respectively the
+second pair of equivalent quantities with a SI unit and a non-SI
+unit. Both quantities state an expanded measurement uncertainty
+which must be converted from list B to list A too. Thereby, the
+type of the uncertainty statement must not change but the
+numerical value of the uncertainty has to be converted.
+
+
+
+
+Figure 7.2 XML example for the hybrid adapter for lists of real
+quantities with the unrecommended non-SI unit gallon and a
+quantity value expressed by the Rockwell hardness C scale (HRC)
+reference procedure
+
+
+
+                                    DOI: 10.5281/zenodo.3522631
+36 | Non-SI unit quantities (hybrid)
+
+
+   Conversion between SI units and non-SI units for univariate
+quantities
+   In most cases, a non-SI unit UNSI and the corresponding SI unit
+(or SI derived unit) USI are related through a (dimensionless)
+multiplicative conversion factor 𝜌. A quantity value 𝑞 expressed
+as the product of the number 𝑚 and the non-SI unit UNSI may be
+written as the quantity value 𝑄 expressed as the product of the
+number 𝑀 and the SI unit (or SI derived unit) USI , where
+
+                       𝑄/USI = 𝜌𝑞/UNSI ,
+  i.e.,
+                            𝑀 = 𝜌𝑚.
+
+   Uncertainty is propagated using the law of propagation of
+uncertainty as described in the Guide to the Expression of
+Uncertainty in Measurement (GUM) [2]. If the standard
+uncertainty associated with the quantity value is expressed as the
+product of the number 𝑢(𝑚) and the non-SI unit UNSI , the
+standard uncertainty may be expressed as the product of the
+number 𝑢(𝑀) and the SI unit (or SI derived unit) USI , where
+                        𝑢(𝑀) = 𝜌𝑢(𝑚).
+
+Conversion between SI units and non-SI units for units of
+temperature
+
+   The quantity value 𝑡 for temperature may be expressed as the
+product of the number 𝑡F and the non-SI unit degree Fahrenheit
+(°F). The unit degree Fahrenheit (°F) can be related to the
+corresponding SI unit of Kelvin (K) through a linear conversion
+function, i.e.,
+
+                      𝑇/K = 𝜌1 𝑡/°F + 𝜌2 ,
+
+   where 𝜌1 = 5/9 and 𝜌2 = 45967/180 are, respectively, the
+(dimensionless) multiplicative and additive terms in the linear
+conversion function.
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                 37
+
+
+  The quantity value T may be expressed as the product of the
+number 𝑇K and the SI unit Kelvin (K), where
+                        𝑇K = 𝜌1 𝑡F + 𝜌2 .
+
+  Uncertainty is propagated using the law of propagation of
+uncertainty as described in the GUM [2]. If the standard
+uncertainty associated with the quantity value is expressed as the
+product of the number 𝑢(𝑡F ) and the non-SI unit °F, the standard
+uncertainty may be expressed as the product of the number
+𝑢(𝑇K ) and the SI unit K, where
+
+                        𝑢(𝑇K ) = 𝜌1 𝑢(𝑡F ).
+
+  Similarly, the SI coherent derived unit of degree Celsius (°C) and
+the corresponding SI unit of Kelvin (K) are related through a linear
+conversion function, i.e.,
+
+                       𝑇/K = 𝜌1 𝑡/°C + 𝜌2 ,
+
+   where 𝜌1 = 1 and 𝜌2 = 273.15 are, respectively, the
+(dimensionless) multiplicative and additive terms in the linear
+conversion function.
+
+   For a quantity value 𝑡 expressed as the product of the number
+𝑡C and the SI coherent derived unit °C, the quantity value 𝑇 may
+be expressed as the product of the number 𝑇C and the SI unit
+Kelvin (K), where
+                           𝑇C = 𝜌1 𝑡C + 𝜌2 .
+
+  Uncertainty is propagated using the law of propagation of
+uncertainty as described in the GUM [2]. If the standard
+uncertainty associated with the quantity value is expressed as the
+product of the number 𝑢(𝑡C ) and the SI coherent derived unit °C,
+the standard uncertainty may be expressed as the product of the
+number 𝑢(𝑇K ) and the SI unit K, where
+
+                    𝑢(𝑇K ) = 𝜌1 𝑢(𝑡C ) = 𝑢(𝑡C ).
+
+
+                                   DOI: 10.5281/zenodo.3522631
+38 | Non-SI unit quantities (hybrid)
+
+
+      Conversion factors
+
+   Appendix B provides a table of non-SI units that are important
+for industrial applications and economic affairs. Contextual
+information on the application area, definition of the unit and
+conversion factors are provided. In addition, lists of conversion
+factors are provided for many more non-SI units in sections B.8
+and B.9 of the Guide for the Use of the International System of
+Units (SI) [13].
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                                       39
+
+
+
+
+8 Medal system
+  Metrological data that are provided by the D-SI data model are
+categorized into different quality classes of machine-readability.
+  Table 5.1 gives an overview.
+
+  Table 5.1 Quality classes of machine-readable metrology data
+                                          Quality class
+
+
+
+
+                                      platinum                   bronze   improvable
+          Requirement                            gold   silver
+
+ SI++ units                            x      x     x     x     x
+ (7 SI base units and 7 impor-
+ tant units allowed with the SI)
+ SI++ units in hybrid element                 x     x     x     x
+ SI++ units with SI prefix or SI-             x     x     x     x
+ derived units1)
+ Non-SI units from BIPM SI                          x     x     x
+ brochure that are not part of
+ the SI++ units1)
+ Units from the previous edition                          x     x
+ of the SI brochure that are
+ deprecated in the latest edition
+ of the SI1,2)
+ Unit not part of SI, missing                                   x
+ components, wrong data
+ types, invalid lists, …
+ 1: Applied for all unit components including units in hybrid
+   elements.
+ 2: The 9th edition [1] of the SI brochure is the current edition and
+   the 8th edition [17] is the previous one.
+
+
+
+
+                                    DOI: 10.5281/zenodo.3522631
+40 | Medal system
+
+
+  The platinum quality class corresponds to the strongest
+eligibility for an unambiguous and safe exchange of metrological
+data in machine communication. This eligibility decreases more
+and more with the medal designations gold, silver, and bronze.
+The transfer of metrological data from the class “improvable” is
+erroneous and chaotic as the exchanged information is
+incomplete and ambiguous. A machine may not be able to
+interpret this metrological data without human interference.
+Attributes such as “Next Generation” or dates are also associated
+with the quality classes. These attributes symbolise to users that
+the conversion of established data structures can take place in
+appropriate periods. New users are recommended to strive for
+the platinum quality class. A quality class is only reached if all
+metrological data that are digitally transmitted meet the
+requirements of that class.
+
+  Platinum - also known as “Next Generation” - is the purest form
+of mechanical exchange of metrological data. In addition to the
+specifications of the seven SI base units, the specification of the
+unit “one”, the units “degree”, “minute” and “second” for angles
+as well as the units “day” and “minute” for quantities of time are
+permitted in this quality class. This set of units is denoted as “SI++
+units” in the context of the D-SI data model and it is listed in detail
+in the appendix tables A.1 and A.2. Prefixes, on the other hand,
+are not allowed in the Platinum class because they represent
+redundant information about the exponential notation of
+numerical values of a quantity.
+  Note: Due to the expected long time for a transfer to a
+communication of metrological data only relying on SI++ units,
+this quality class is also referred to as “Next Generation”.
+
+  Gold - also called “2030” – basically enables the exchange of
+values with the specification of SI++units extended by using SI
+prefixes and SI derived units, according to the specifications of the
+SI brochure [1].
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                      41
+
+
+  Silver - also called 2024 - allows the exchange of values with the
+specification of SI++ units, SI prefixes, SI derived units and other
+units outside of the SI that are permitted to be used together with
+the SI [1].
+
+  Bronze - also known as 2020 - enables the exchange of digital
+measurement data by specifying a measured value and an
+outdated unit from the previous edition of the SI brochure [17] in
+the SI unit format. The units that can be used for the bronze medal
+are non-SI units that have once been allowed to be used with the
+SI but were deprecated in the latest edition of the SI brochure [1].
+
+  Improvable allows the exchange of measurement data without
+adhering to the formats described above. This includes the
+indication of measured values without the indication of a unit, the
+indication of measured values in a number system outside the
+decimal system or the separation of decimal and decimal places
+by a comma or other non-permitted characters.
+
+  Note (quality class in si:hybrid environment): The best medal
+ranking for si:hybrid elements is gold. It is achieved, if the unit of
+the first quantity element listed in si:hybrid is composed of SI++
+units, SI++ units with SI prefixes or SI derived units. The silver
+medal ranking is achieved in si:hybrid if the first quantity contains
+a non-SI unit that is permitted by the SI brochure [1] but that is
+not part of the SI++ units. If the first quantity in si:hybrid has a unit
+with bronze ranking, than the bronze medal is achieved. The
+medal improvable is associated if any of the quantities in si:hybrid
+shows properties of the improvable quality classes.
+
+  The preceding definitions make clear, that, in this system,
+platinum meets the requirements with the most universal
+interchangeability. In contrast, national units such as the
+“Oechsle” in Germany, the “Chi” in China or the “imperial mile”
+in the USA are not supported by means of machine-readability.
+Hence, such national units are classified as “improvable”.
+
+
+
+                                      DOI: 10.5281/zenodo.3522631
+42
+
+
+
+
+9 Benefits and outlook
+  A central challenge in the field of digitalisation is the reliability,
+uniqueness, security and objective evaluability of transmitted
+metrological information. The foundations for addressing this
+challenge are provided in the approach outlined in this brochure.
+  The presented metadata model will be the starting point for
+reliable and trustworthy new technologies and services for the
+largely digitalised world of tomorrow, in which metrological
+information will be available to all at any place and at any time.
+
+  Basically, there are two approaches to use the presented meta
+data format. It can either be transferred into existing data
+exchange formats or form the basis for establishing the use of
+units in new exchange formats. Digital calibration certificates are
+one example of new exchange formats. In the second volume of
+this series, a corresponding DIN EN ISO/IEC 17025 compliant
+design is presented.
+
+  In the future, networked sensors will record all aspects of the
+production process and make them available to a comprehensive
+quality management system. With these complete data sets, the
+performance of systems and processes can then be captured
+effectively and efficiently, allowing data analytic methods to
+provide information on optimised system performance. This
+activity leads to reduced downtime, less waste, significant
+improvement in quality, and ultimately greater economic success.
+
+  Current cloud storage and services offer ways to store data, but
+do not provide information about the origin of the data or how to
+interpret the data. Corresponding uniform standards and
+methodical procedures are lacking. Here the presented consistent
+SI-based data communication, the creation of a validation
+possibility of XML-based measurement result representation, and
+the proposed medal system for the objective quality evaluation of
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                                43
+
+
+measurement results will contribute to a clear increase of
+comprehensibility, reliability and confidence in existing
+measurement results.
+
+  E-government concepts, which will be established in many
+industrialised countries in the near future, will benefit from the
+proposed uniform presentation of results, as will universities,
+research institutes and industry. Smart Products, Smart Logistic,
+Smart Grids, Smart Mobility and Smart Health will find a common,
+globally coordinated communication standard and so will be able
+to be reliably integrated into everyday life.
+
+  In the future, it is planned to extend the D-SI data model with
+structures for large amounts of data (e.g. Cartesian coordinates of
+CT measurements). The electronic transmission of measurement
+results for quantities that are not specified by a combination of a
+number and a unit of measurement, but are based, for example,
+on a reference material or a measurement method, is also part of
+further development.
+
+
+
+
+                                   DOI: 10.5281/zenodo.3522631
+44
+
+
+
+
+10 References
+[1]   BIPM Brochure, The international System of Units (SI) 9th
+      edition 2019, https://www.bipm.org/en/publications/si-
+      brochure/ (accessed August 2019)
+
+[2]   JCGM 100:2008 Evaluation of Measurement Data – Guide to
+      the Expression of uncertainty in Measurement, GUM 1995
+      with minor corrections, first edition, September 2008
+
+[3]   RFC 3629 UTF-8, A transformation format of ISO 10464,
+      https://tools.ietf.org/html/rfc3629 (accessed November
+      2018)
+
+[4]   P. J. Mohr, D. B. Newell, B. N. Taylor CODATA Recommended
+      values of the Fundamental Physical Constants: 2014, DOI
+      10.5281/zenodo.22826, June 2015
+
+[5]   JCGM 200:2012 International Vocabulary of Metrology –
+      Basic and general concepts and associated terms (VIM), 3rd
+      edition, 2008 version with minor corrections, 2012
+
+[6]   ISO 80000-1 Quantities and units- Part 1: General, first
+      edition, November 2011
+
+[7]   World Wide Web Consortium Extensible Markup Language
+      (XML);      version       1.0;       fifth      edition
+      https://www.w3.org/TR/xml/ (accessed February 2019)
+
+[8]   JCGM 101:2008 Evaluation of Measurement Data
+      Supplement 1 to the “Guide to the expression of uncertainty
+      in measurement” — Propagation of distributions using a
+      Monte Carlo method, first edition, 2008;
+      https://www.bipm.org/utils/common/documents/jcgm/JC
+      GM_101_2008_E.pdf (accessed October 2019)
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                              45
+
+
+
+[9]   JCGM 102:2011 Evaluation of Measurement Data –
+      Supplement 2 to the “Guide to the expression of uncertainty
+      in measurement” — Extension to any number of output
+      quantities,                October                   2011;
+      https://www.bipm.org/utils/common/documents/jcgm/JC
+      GM_102_2011_E.pdf (accessed October 2019)
+
+[10] ANSI/IEEE Std 754-2008 IEEE Standard for Floating-Point
+     Arithmetic, electronic ISBN 978-0-7381-5752-8, DOI
+     10.1109/IEEESTD.2008.4610935, August 2008
+
+[11] J. Wright siunitx- A comprehensive (SI) units package,
+     Version v2.7s,
+     http://mirrors.ctan.org/macros/latex/contrib/siunitx/siunit
+     x.pdf, Revision May 2018, (accessed November 2018)
+
+[12] DIN ISO 8601:2004 Data elements and interchange formats
+     – Information interchange – Representation of dates and
+     times (ISO 8601:2004), September 2004
+
+[13] A. Thompson and B. N. Taylor. Guide for the Use of the
+     International System of Units (SI). NIST Special Publication
+     811, 2008 edition.
+
+[14] Annex 5 to the Convention on International Civil Aviation:
+     Units of Measurement to be Used in Air and Ground
+     Operations. International Civil Aviation Organization, 2010.
+
+[15] IEC 80000-13:2008 Quantities and units -- Part 13:
+     Information science and technology
+
+[16] IEC TS 62720:2017 Identification of units of measurements
+      for computer-based processing
+
+
+
+
+                                  DOI: 10.5281/zenodo.3522631
+46 | References
+
+
+[17] Bureau International des Poids et Mesures, The
+     international System of Units (SI) 8th edition 2006
+
+[18] EMPIR 17IND02 SmartCom, D-SI XML reference
+     implementation v1.3.0,
+     https://zenodo.org/record/3366902#.XabORWbgpaQ
+     (accessed October 2019)
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                    Table A.1 SI base units and identifiers for the SI unit format
+
+                               Quantity                  Unit name         Symbol        Identifier    Class         Reference
+
+                               length                    meter             m             \metre        platinum      [1, Table 2]
+
+                               mass                      kilogram(a        kg            \kilogram     platinum      [1, Table 2]
+
+                               time                      second            s             \second       platinum      [1, Table 2]
+
+                               current                   ampere            A             \ampere       platinum      [1, Table 2]
+
+                               thermodynamic             kelvin            K             \kelvin       platinum      [1, Table 2]
+                               temperature
+
+                               amount of substance       mole              mol           \mole         platinum      [1, Table 2]
+
+                               luminous intensity        candela           cd            \candela      platinum      [1, Table 2]
+
+                              a: The kilogram is not allowed to be used with a prefix.
+                                                                                                                                    Appendix A Identifiers for SI unit format
+DOI: 10.5281/zenodo.3522631
+
+                                                                                                                                                                                47
+                                             Table A.2 Extended SI base units and identifiers for the SI unit format
+
+                               Quantity               Unit name       Symbol      Identifier      Class         Reference
+                                                                                                                                  48 | Appendix A
+                               Dimension number       one(a           1           \one            platinum      [1, Sec. 2.2.1]
+
+                               time                   day             d           \day            platinum      [1, Table 8]
+
+                               time                   hour            h           \hour           platinum      [1, Table 8]
+DOI: 10.5281/zenodo.3522631
+
+
+
+                               time                   minute          min         \minute         platinum      [1, Table 8]
+
+                               Plane angle            degree          °           \degree         platinum      [1, Table 8]
+
+                               Plane angle            arcminute       ‘           \arcminute      platinum      [1, Table 8]
+
+                               Plane angle            arcsecond       “           \arcsecond      platinum      [1, Table 8]
+
+                              a: Unit one must not be used with a prefix or an exponent.
+                                              Table A.3 Derived SI units and identifiers for the SI unit format
+
+                               Unit name          Symbol      Identifier        Class           Reference         Base SI
+
+                               gram(a             g           \gram             gold            [1, Sec. 3]       10-3 kg
+
+                               radian             rad         \radian           gold            [1, Table 4]      m/m
+
+                               steradian          sr          \steradian        gold            [1, Table 4]      m2/m2
+
+                               hertz              Hz          \hertz            gold            [1, Table 4]      s-1
+
+                               newton             N           \newton           gold            [1, Table 4]      m kg s-2
+
+                               pascal             Pa          \pascal           gold            [1, Table 4]      m-1 kg s-2
+
+                               joule              J           \joule            gold            [1, Table 4]      m2 kg s-2
+
+                              a: The unit gram must not be combined with the prefix kilo.
+                                                                                                        Continued on next page
+DOI: 10.5281/zenodo.3522631
+
+                                                                                                                                 49
+                                                   Table A.3 Derived SI units - continued
+
+                              Unit name   Symbol      Identifier       Class         Reference        Base SI
+
+                              watt        W           \watt            gold          [1, Table 4]     m2 kg s-3
+                                                                                                                       50 | Appendix A
+
+
+                              coulomb     C           \coulomb         gold          [1, Table 4]     sA
+
+                              volt        V           \volt            gold          [1, Table 4]     m2 kg s-3 A-1
+DOI: 10.5281/zenodo.3522631
+
+
+                              farad       F           \farad           gold          [1, Table 4]     m-2 kg-1 s4 A2
+
+                              ohm         Ω           \ohm             gold          [1, Table 4]     m2 kg s-3 A-2
+
+                              siemens     S           \siemens         gold          [1, Table 4]     m-2 kg-1 s3 A2
+
+                              weber       Wb          \weber           gold          [1, Table 4]     m2 kg s-2 A-1
+
+                              tesla       T           \tesla           gold          [1, Table 4]     kg s-2 A-1
+
+                                                                                              Continued on next page
+                                                        Table A.3 Derived SI units - continued
+
+                              Unit name        Symbol     Identifier         Class         Reference      Base SI
+
+                              henry            H          \henry             gold          [1, Table 4]   m2 kg s-2 A-2
+
+                              degree Celsius   °C         \degreecelsius     gold          [1, Table 4]   K
+
+                              lumen            lm         \lumen             gold          [1, Table 4]   m2 m-2 cd
+
+                              lux              lx         \lux               gold          [1, Table 4]   m-2 cd
+
+                              becquerel        Bq         \becquerel         gold          [1, Table 4]   s-1
+
+                              sievert          Sv         \sievert           gold          [1, Table 4]   m2 s-2
+
+                              gray             Gy         \gray              gold          [1, Table 4]   m2 s-2
+
+DOI: 10.5281/zenodo.3522631   katal            kat        \katal             gold          [1, Table 4]   s-1 mol
+
+                                                                                                                          51
+                                             Table A.4 Further non-SI units with their own identifier in the SI unit format
+
+                              Unit name                    Symbol         Identifier           Class      Reference       Basis SI recom-
+                                                                                                                          mended
+                              hectare                      ha             \hectare             silver     [1, Table 8]    m2
+                                                                                                                                            52 | Appendix A
+
+
+                              litre                        l              \litre               silver     [1, Table 8]    m3
+
+                              tonne                        t              \tonne               silver     [1, Table 8]    kg
+DOI: 10.5281/zenodo.3522631
+
+
+                              electronvolt                 eV             \electronvolt        silver     [1, Table 8]    m2 kg s-2
+
+                              dalton                       Da             \dalton              silver     [1, Table 8]    kg
+
+                              astronomical Unit            au             \astronomicalunit    silver     [1, Table 8]    m
+
+                              neper                        Np             \neper               silver     [1, Table 8]    1
+
+                              bel                          B              \bel                 silver     [1, Table 8]    1
+
+                              decibel(b                    dB             \decibel             silver     [1, Table 8]    1
+                                                Table A.5 SI prefixes and identifiers for the SI unit format
+                               Prefix name (a     Symbol         Multiplier     Identifier      Class          Reference
+                               deca(a             da             101            \deca           gold           [1, Table 7]
+                               hecto(a            h              102            \hecto          gold           [1, Table 7]
+                               kilo(a,b           k              103            \kilo           gold           [1, Table 7]
+                               mega(a             M              106            \mega           gold           [1, Table 7]
+                               giga(a             G              109            \giga           gold           [1, Table 7]
+                               tera(a             T              1012           \tera           gold           [1, Table 7]
+                               peta(a             P              1015           \peta           gold           [1, Table 7]
+                               exa(a              E              1018           \exa            gold           [1, Table 7]
+                               zetta(a            Z              1021           \zetta          gold           [1, Table 7]
+                               yotta(a            Y              1024           \yotta          gold           [1, Table 7]
+                              a: All prefixes must not be combined with the unit kilogram, decibel and one.
+                              b: The prefix must not be combined with the unit gram.             Continued on next page
+DOI: 10.5281/zenodo.3522631
+
+                                                                                                                              53
+                                                      Table A.5 SI prefixes and identifiers - continued
+                               Prefix name(a      Symbol         Multiplier     Identifier      Class     Reference
+                               deci(a ,b          d              10-1           \deci           gold      [1, Table 7]   54 | Appendix A
+                               centi(a            c              10-2           \centi          gold      [1, Table 7]
+                               milli(a            m              10-3           \milli          gold      [1, Table 7]
+                               micro(a            μ              10-6           \micro          gold      [1, Table 7]
+DOI: 10.5281/zenodo.3522631
+
+                               nano(a             n              10-9           \nano           gold      [1, Table 7]
+                               pico(a             p              10-12          \pico           gold      [1, Table 7]
+                               femto(a            f              10-15          \femto          gold      [1, Table 7]
+                               atto(a             a              10-18          \atto           gold      [1, Table 7]
+                               zepto(a            z              10-21          \zepto          gold      [1, Table 7]
+                               yocto(a            y              10-24          \yocto          gold      [1, Table 7]
+                              a: All prefixes must not be combined with the unit kilogram, decibel and one.
+                              b: The prefix must not be combined with the unit bel.
+                                                   Table A.6 Other identifiers in the SI unit format
+
+                              Type           Identifier               Class       Remarks
+
+                              Operator for   \tothe{<EXPONENT>}       platinum    Increments the unit to the left of the
+                              potentiation                                        operator by the value given by the
+                                                                                  exponent. The expression <EXPONENT>
+                                                                                  must be replaced with a decimal value
+                                                                                  on application.
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+
+                                                                                                                           55
+56
+
+
+
+
+      Appendix B Common non-SI units
+  Non-SI units existed long before the International system of
+units (SI units) was introduced. For economic, business and
+cultural reasons, many non-SI units still appear not only in
+scientific, technical and commercial literature but also in
+industrial metrology.
+
+  This appendix brings a list of non-SI units used in several
+industrial areas such as marine, aviation, ship industry, etc. The
+following parameters of the selected non-SI units are given in the
+tables A.1 to A.12: the name, symbol, area of usage, definition,
+short description, quantity, parent SI unit, conversion rule to SI
+unit and unit identifiers in the D-SI unit format.
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+                                                           Table B.1 – Contextual information for important non-SI units
+
+                              Name              Quantity               Definition      Description                Parent SI    D-SI unit
+                              Symbol            Area of usage                                                     Conversion   Parent SI D-SI
+                                                                                                                  to SI        unit
+
+                              nautical mile                            length 1852     Common unit for            m            not defined
+                              (international)   length                 m               distance in marine         multiplier   \metre
+                              mni, nq           shipping industry,                     area.                      1852
+                                                marine
+
+                              nautical mile                            length          One nautical mile on       m            not defined
+                              (British)         length                 1853.2 m        the surface of the earth   multiplier   \metre
+                              M, NM, nm,        shipping industry,                     corresponds to an          1853.2
+                              mni, nq           marine                                 angle of one minute of
+                                                                                       arc at its centre.
+
+                              foot              length                 length          Imperial unit for length   m            not defined
+                              ft                distance (vertical),   0.3048 m        of 0.3048 m.               multiplier   \metre
+                                                altitude, elevation,                                              1.3048
+                                                height, vertical
+                                                speed
+DOI: 10.5281/zenodo.3522631
+
+                                                                                                                                                57
+                                                    Table B.2 – Contextual information for important non-SI units - continued
+
+                              Name         Quantity               Definition       Description                  Parent SI       D-SI unit
+                              Symbol       Area of usage                                                        Conversion      Parent SI D-SI
+                                                                                                                to SI           unit
+                                                                                                                                                  58 | Appendix B
+
+
+                              inch         length                 1/36 yard or     0.0254 m                     m               not defined
+                              ", in                               1/12 of a                                     multiplier      \metre
+                                                                  foot                                          0.0254
+DOI: 10.5281/zenodo.3522631
+
+                              thousandth   length                 1/1000 of an     0.0000254 m                  m               not defined
+                              of an inch   pcb design             inch                                          multiplier      \metre
+                              mil, thou    (microelectronics                                                    0.0000254
+                                           industry)
+
+                              litre        volume                 1/1000 of a      Unit of volume the cube      m³              \litre
+                              L, l         shipping industry      cubic metre      of length of one deci-       multiplier      \metre\tothe{3}
+                                                                                   metre, known most            0.001
+                                                                                   commonly as a litre (or
+                                                                                   litre) but may also be
+                                                                                   known as a cubic
+                                                                                   decimetre.
+                                                Table B.3 – Contextual information for important non-SI units - continued
+
+                              Name       Quantity            Definition        Description                   Parent SI      D-SI unit
+                              Symbol     Area of usage                                                       Conversion     Parent SI D-SI
+                                                                                                             to SI          unit
+
+                              hectare    area                10000 m²          Area of 100 m x 100 m         m²             \hectare
+                              ha         agriculture                                                         multiplier     \metre\tothe{2}
+                                                                                                             10000
+
+                              hour       time                3600 s            A time period consisting      s              \hour
+                              h          daytime                               of 3600 seconds (60           multiplier     \second
+                                                                               minutes)                      3600
+
+                              minute     time                60 s              A time period consisting      s              \minute
+                              min        daytime                               of 60 seconds                 multiplier     \second
+                                                                                                             60
+
+                              imperial   volume              volume            0.0045 m3 , not to be         m³             not defined
+                              gallon     purchase fuel       4.54609 litres    confused with US gallon,      multiplier     \metre\tothe{3}
+                              gal                                              used in UK and many           0.0045469
+                                                                               former UK colonies
+DOI: 10.5281/zenodo.3522631
+
+                                                                                                                                              59
+                                                     Table B.4 – Contextual information for important non-SI units - continued
+
+                              Name            Quantity             Definition         Description              Parent SI         D-SI unit
+                              Symbol          Area of usage                                                    Conversion to     Parent SI D-SI
+                                                                                                               SI                unit
+                                                                                                                                                   60 | Appendix B
+
+                              US gallon       volume               volume of          0.003785 m3 , not to     m³                not defined
+                              gal             petrochemical        3.785412 l         be confused with         multiplier        \metre\tothe{3}
+                                              industry,                               imperial gallon, used    0.003785412
+                                              purchase fuel                           in USA
+DOI: 10.5281/zenodo.3522631
+
+
+                              barrel of oil   volume               42 US gallons      The volume of 1          m³                not defined
+                              bbl             petrochemical                           standard oil barrel      multiplier        \metre\tothe{3}
+                                              industry                                                         0.1589873
+
+                              cubic foot      volume               volume of cube     0.0283 m3, used for      m³                not defined
+                              ft³             petrochemical        with sides of 1    measurement of           multiplier        \metre\tothe{3}
+                                              industry             ft                 natural gas volume       0.02831685
+
+                              pound           mass                 Mass               Unit for mass with       kg                not defined
+                              (avoirdupois)   airplane fuel        0.45359237 kg      historical importance.   multiplier        \kilogram
+                              lb              quantity                                                         0.45359237
+                                                     Table B.5 – Contextual information for important non-SI units - continued
+
+                              Name            Quantity        Definition       Description                         Parent SI     D-SI unit
+                              Symbol          Area of                                                              Conversion    Parent SI D-SI
+                                              usage                                                                to SI         unit
+                              ounce                           1/16 of an       In pcb design ounces are used       kg            not defined
+                              (avoirdupois)   mass            pound            to measure thickness of             multiplier    \kilogram
+                              oz              pcb design      (avoirdupois)    copper layer on the pcb. A          0.02834959
+                                              (micro-                          thickness of 1 oz is defined as
+                                              electronic                       thickness of copper if 1 oz of
+                                              industry)                        copper is pressed flat and
+                                                                               spread evenly across surface
+                                                                               of 1 ft2. This is equivalent to a
+                                                                               thickness of 1.37 mil or 34.79
+                                                                               µm.
+
+                              pound per                       Mass flow        0.4535927 kg/h                      kg            not defined
+                              hour            flow            0.4535927        = 126.00 mg/s                       multiplier    \kilogram
+                              PPH, lb/h       fuel flow       kg/h = 126.00                                        1.259979E-4   \second
+                                                              mg/s                                                               \tothe{-1}
+DOI: 10.5281/zenodo.3522631
+
+                                                                                                                                                  61
+                                                Table B.6 – Contextual information for important non-SI units - continued
+
+                              Name      Quantity             Definition         Description              Parent SI           D-SI unit
+                              Symbol    Area of usage                                                    Conversion to SI    Parent SI D-SI
+                                                                                                                             unit
+                                                                                                                                              62 | Appendix B
+
+                              degree    angle                1/360th of a       A degree is 1/360th of   radian              \degree
+                              deg, °    aerospace,           full rotation in   a full circle.           multiplier Pi/180   \metre\metre
+                                        shipping             a plane            1 degree is equal to     ≈ 0.01745329        \tothe{-1}
+                                        industry                                Pi/180 radians.                              or \radian
+DOI: 10.5281/zenodo.3522631
+
+
+
+                              minute    angle                1/21600th of       A minute is 1/21600th    radian              \arcminute
+                              (angle)   aerospace,           a full rotation    of a full circle         multiplier          \metre\metre
+                              '         shipping             in a plane         1 minute is equal to     Pi/10800            \tothe{-1}
+                                        industry                                Pi/10800 radians.        ≈0.0002908882       or \radian
+
+                              second    angle                1/1296000th        A second is a            radian              \arcsecond
+                              (angle)   aerospace,           of a full          1/1296000th of a full    multiplier          \metre\metre
+                              "         shipping             rotation in a      circle.                  Pi/648000           \tothe{-1}
+                                        industry             plane              1 second is equal to     ≈4.848136E-06       or \radian
+                                                                                Pi/648000 radians.
+                                                Table B.7 – Contextual information for important non-SI units - continued
+
+                              Name         Quantity        Definition               Description               Parent SI        D-SI unit
+                              Symbol       Area of usage                                                      Conversion       Parent SI D-SI
+                                                                                                              to SI            unit
+                              degree                       T/ K = t/°C + 273.15     Celsius is a scale and    K                \degreecelsius
+                              Celsius      temperature                              unit of measurement       advanced         \kelvin
+                              °C           universal       t is the value of the    for temperature. The      calculation
+                                                           temperature quantity     unit was known until      T / K = t / °C
+                                                           with the unit °C         1948 as centigrade.       + 273.15
+
+
+
+
+                              degree                       T / K = (t / ° F +       On the Fahrenheit         K                not defined
+                              Fahrenheit   temperature     459.67)/1.8              scale, the freezing       advanced         \kelvin
+                              °F           universal                                point of water is 32 °F   calculation
+                                                           t is the value of the    and the boiling point     T / K = (t /
+                                                           temperature quantity     is 212 °F (at standard    °F + 459.67)
+                                                           with the unit °F         atmospheric               /1.8
+                                                                                    pressure).
+DOI: 10.5281/zenodo.3522631
+
+                                                                                                                                                63
+                                                     Table B.8 – Contextual information for important non-SI units - continued
+
+                              Name            Quantity             Definition         Description            Parent SI           D-SI unit
+                              Symbol          Area of usage                                                  Conversion to SI    Parent SI D-SI
+                                                                                                                                 unit
+                                                                                                                                                   64 | Appendix B
+
+                              tonne, in US    mass                 1000 kg            Unit for large         kg                  \tonne
+                              metric ton      shipping & air                          masses                 multiplier 1000     \kilogram
+                              t               industry
+DOI: 10.5281/zenodo.3522631
+
+                              Knot            speed                1 nautical mile    Unit for speed of      m/s                 Not defined
+                              kt              shipping             per hour           ships                  multiplier          \metre\second
+                                              industry,                                                      0.5144444           \tothe{-1}
+                                              marine
+
+                              millimetre of   pressure             1 mmHg =           Defined as exactly     Pa                  not defined
+                              mercury,        medicine,            133.322387415      133.322387415          Multiplier          \kilogram\metre
+                              conventional    aviation             Pa                 pascals                133.322337415       \tothe{-1}
+                              mmHg                                                                                               \second
+                                                                                                                                 \tothe {-2} or
+                                                                                                                                 \pascal
+                                               Table B.9 – Contextual information for important non-SI units - continued
+
+                              Name         Quantity            Definition     Description              Parent SI     D-SI unit
+                              Symbol       Area of usage                                               Conversio     Parent SI D-SI unit
+                                                                                                       n to SI
+
+                              torr         pressure            1/760 *        Defines as exactly       Pa            not defined
+                              Torr         metrology, high-    101325 Pa      1/760 of a standard      multiplier    \kilogram\metre
+                                           vacuum physics                     atmosphere (101325       133.3224      \tothe{-1}\second
+                                           and energy                         Pa).                                   \tothe{-2} or \pascal
+
+                              atmosphere                       101325 Pa      The standard             Pa            not defined
+                              standard     pressure                           atmosphere is an         multiplier    \kilogram\metre
+                              atm          aerospace                          international            101325        \tothe{-1}\second
+                                           industry                           reference pressure                     \tothe{-2} or \pascal
+                                                                              defined as 101325 Pa.
+
+                              bar          pressure            100000 Pa      hundred thousand         Pa            not defined
+                              bar          automotive                         Pascal                   multiplier    \kilogram\metre
+                                           industry,                                                   100000        \tothe{-1}\second
+                                           hydraulic systems                                                         \tothe{-2} or \pascal
+DOI: 10.5281/zenodo.3522631
+
+                                                                                                                                             65
+                                                     Table B.10 – Contextual information for important non-SI units - continued
+
+                              Name          Quantity             Definition               Description            Parent SI    D-SI unit
+                              Symbol        Area of usage                                                        Conversio    Parent SI D-SI unit
+                                                                                                                 n to SI
+                                                                                                                                                    66 | Appendix B
+
+
+                              ampere                             A charge transported     A unit of electric     C            \ampere\hour
+                              hour          electric charge      by a constant current    charge often used      multiplier   \ampere\second
+                              Ah            batteries            of 1 ampere in 1         to measure charge      3600
+                                                                 hour.                    in large batteries.
+DOI: 10.5281/zenodo.3522631
+
+
+
+                              milliampere                        A charge transported     A unit of electric     C            \milli\ampere\hour
+                              hour          electric charge      by a constant current    charge often used      multiplier   ampere\second
+                              mAh           batteries            of 1 milliampere in 1    to measure charges     3.6
+                                                                 hour.                    in small batteries.
+
+                              kilowatt      energy               Energy consumed          3.6 MJ                 J            \kilo\watt\hour
+                              hour          electrical           when power of 1 kW                              multiplier   \metre\tothe{2}
+                              kWh           energy               is consumed                                     3600000      \kilogram\second
+                                            consumption          constantly for 1 hour.                                       \tothe{-2}
+                                            Table B.11 – Contextual information for important non-SI units - continued
+
+                              Name      Quantity              Definition           Description            Parent SI      D-SI unit
+                              Symbol    Area of usage                                                     Conversion     Parent SI D-SI
+                                                                                                          to SI          unit
+
+                              neper     logarithmic ratio     ln( a/b)             The ratio of values    individual     \neper
+                              Np        acoustics, shipping   a, b are values of   of power or field      advanced       individual
+                                        industry, air         same unit            quantities on a        calculation
+                                        industry                                   logarithmic scale.
+
+                              bel       logarithmic ratio     log( a/b)            The ratio of values    individual     \bel
+                              B         acoustics, shipping   a, b are values of   of power or field      advanced       individual
+                                        industry, air         same unit            quantities on a        calculation
+                                        industry                                   logarithmic scale.
+
+                              decibel   logarithmic ratio     10 log (a/b)         The ratio of values    individual     \decibel
+                              dB        acoustics, shipping   a, b are values of   of power or field      advanced       individual
+                                        industry, air         same unit            quantities on a        calculation
+DOI: 10.5281/zenodo.3522631
+                                        industry                                   logarithmic scale.
+
+                                                                                                                                          67
+                                                 Table B.12 – Contextual information for important non-SI units - continued
+
+                              Name         Quantity           Definition             Description            Parent SI    D-SI unit
+                              Symbol       Area of usage                                                    Conversio    Parent SI D-SI unit
+                                                                                                            n to SI
+                                                                                                                                               68 | Appendix B
+
+                              British                         Energy needed to       Traditional unit of    J            not defined
+                              thermal                         heat one lb of         heat in imperial       multiplier   \metre\tothe{2}
+                              unit         energy             water for one °F.      unit system, used      1055.056     \kilogram\second
+                              Btu, BtuIT   petrochemical                             to measure energy                   \tothe{-2}
+DOI: 10.5281/zenodo.3522631
+
+
+                                           industry                                  content of various
+                                                                                     fuels.
+
+                              mach         flow velocity      ratio of flow          The local flow         m/s per      not defined
+                              Ma           high speed         velocity past a        velocity 1 Ma is       m/s          \metre\second
+                                           flight             boundary to the        equal to the speed     multiplier   \tothe{-1}\metre
+                                                              local speed of         of sound.              1            \tothe{-1}\second
+                                                              sound                                                      or \one
+The content presented was developed within the framework of
+the EU-funded project SmartCom “Communication and validation
+of smart data in IoT-networks” with the support of international
+partners from science and industry.
+
+
+
+          https://www.ptb.de/empir2018/smartcom
+                   (accessed October 2019)
+
+
+
+
+DOI: 10.5281/zenodo.3522631
+

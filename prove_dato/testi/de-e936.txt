@@ -1,0 +1,852 @@
+                                                               PTB-A 7.05
+Physikalisch-Technische Bundesanstalt                                 Juli 2024
+Nationales Metrologieinstitut
+
+
+
+
+PTB-Anforderungen
+Wärmemenge (Wärme und Kälte in Kreislaufsystemen)
+
+Zusätzliche Zählwerke für die
+Energieakkumulation bei thermischen
+Energiemessgeräten
+
+
+
+
+Herausgegeben von der Physikalisch-Technischen Bundesanstalt
+Arbeitsgruppe 7.51 - „Messung thermischer Energie“                  www.ptb.de
+PTB-Anforderungen enthalten Anforderungen zu technischen Spezifikationen und Ver-
+wendungspflichten für Messgeräte, die den Regelungen des Mess- und Eichrechts un-
+terliegen. Sie werden von der PTB unter Beteiligung der betroffenen Kreise erstellt. PTB-
+Anforderungen bestehen aus zwei Teilen.
+Der erste Teil behandelt Regeln und technische Spezifikationen für Messgeräte, um die
+wesentlichen Anforderungen an Messgeräte nach § 6 des Mess- und Eichgesetzes1
+i. V. m. § 7 der Mess- und Eichverordnung2 zu konkretisieren.
+Der zweite Teil behandelt Regeln und Erkenntnisse zur näheren Bestimmung der Pflich-
+ten von Personen, die Messgeräte oder Messwerte verwenden, nach §§ 31 und 33
+Mess- und Eichgesetz und §§ 22 und 23 Mess- und Eichverordnung.
+Diese PTB-Anforderungen enthalten Konkretisierungen für die Teile 1 und 2 für folgende
+Messgeräte nach § 1 Absatz 1 Nummer 7 der Mess- und Eichverordnung zur Bestim-
+mung der Wärmemenge: Zusätzliche Zählwerke für die Energieakkumulation bei ther-
+mischen Energiemessgeräten (als getrennt und integriert angeordnete Zusatzeinrich-
+tungen für Wärme- oder Kältezähler).
+__________
+1 MessEG vom 25. Juli 2013 (BGBl. I S. 2722, 2723), in der zum Zeitpunkt der Veröffentlichung
+
+ dieser PTB-Anforderungen geltenden Fassung.
+2 MessEV vom 11. Dezember 2014 (BGBl. I S. 2010, 2011), in der zum Zeitpunkt der Veröffent-
+
+ lichung dieser PTB-Anforderungen geltenden Fassung.
+
+
+
+
+Diese Veröffentlichung steht unter der Lizenz CC BY-ND 3.0 DE
+"Creative Commons Namensnennung - Keine Bearbeitungen 3.0 Deutschland",
+siehe http://creativecommons.org/licenses/by-nd/3.0/de/legalcode.
+Diese Lizenz erlaubt die Weiterverbreitung - auch kommerziell -, solange dies ohne Ver-
+änderungen und vollständig mit Quellenangabe und derselben CC-Lizenz geschieht.
+Eine Kurzübersicht der Lizenzbedeutung ist zu erreichen über
+http://creativecommons.org/licenses/by-nd/3.0/de
+
+
+Zitiervorschlag für die Quellenangabe:
+PTB-Anforderungen 7.05 „Zusätzliche Zählwerke für die Energieakkumulation bei thermischen
+Energiemessgeräten“ (07/2024). Physikalisch-Technische Bundesanstalt, Braunschweig und
+Berlin. https://doi.org/10.7795/510.20240814
+https://doi.org/10.7795/510.20240814                                                                           PTB-A 7.05
+                                                                                                                   Juli 2024
+
+
+Inhalt
+I Begriffsbestimmungen ............................................................................................ 3
+
+II Anwendungsbereich, Zweck und Funktionen ....................................................... 5
+
+Teil 1:     Konkretisierung der wesentlichen Anforderungen an das Messgerät,
+            Kennzeichnung und Aufschriften ............................................................... 6
+1.1         Fehlergrenzen und Umgebungsbedingungen ................................................. 6
+            Fehlergrenzen ................................................................................................ 6
+            Umgebungsbedingungen ............................................................................... 7
+1.1.2.1     Klimatische Umgebungsbedingungen ............................................................ 7
+1.1.2.2     Mechanische Umgebungsbedingungen.......................................................... 7
+1.1.2.3     Elektromagnetische Umgebungsbedingungen ............................................... 7
+1.1.2.4     Weitere Einflussgrößen .................................................................................. 7
+            Durchführung der Prüfungen .......................................................................... 7
+1.1.3.1     Grundregeln für die Prüfung und die Bestimmung der Messabweichungen .... 9
+1.1.3.2     Umgebungsfeuchte ........................................................................................ 9
+1.2         Reproduzierbarkeit der Messergebnisse ........................................................ 9
+1.3         Wiederholbarkeit der Messergebnisse............................................................ 9
+1.4         Ansprechschwelle und Empfindlichkeit des Messgeräts ................................. 9
+1.5         Messbeständigkeit.......................................................................................... 9
+1.6         Einfluss eines Defekts auf die Genauigkeit der Messergebnisse .................... 9
+1.7         Eignung des Messgeräts ................................................................................ 9
+            Erschweren betrügerischer Nutzung und Falschbedienung ............................ 9
+            Eignung für beabsichtigte Nutzung ............................................................... 10
+            Versorgungsmessgeräte: einseitige Messabweichung ................................. 10
+            Unempfindlichkeit gegenüber kleinen Messgrößenschwankungen ............... 10
+            Robustheit .................................................................................................... 10
+            Kontrollierbarkeit der Messvorgänge ............................................................ 10
+            Software-Identifikation und Unbeeinflussbarkeit durch andere Software ...... 10
+1.8         Schutz gegen Verfälschungen ...................................................................... 11
+            Anschluss von Zusatzeinrichtungen; rückwirkungsfreie Schnittstellen .......... 11
+            Sicherung vor Eingriffen; Nachweisbarkeit eines Eingriffs ............................ 11
+            Kennzeichnung und Sicherung der Software; Nachweisbarkeit eventueller
+            Eingriffe ........................................................................................................ 11
+            Schutz von Messdaten und Software gegen Verfälschung ........................... 11
+            Versorgungsmessgeräte: keine Rücksetzbarkeit der Sichtanzeige............... 11
+1.9         Anzeige des Messergebnisses ..................................................................... 11
+            Sichtanzeige oder Ausdruck des Ergebnisses und Ausnahmen ................... 11
+            Anzeige klar und eindeutig; zusätzliche Anzeigen ........................................ 11
+
+
+                                                    Seite 1 von 18
+https://doi.org/10.7795/510.20240814                                                                        PTB-A 7.05
+                                                                                                               Juli 2024
+
+
+            Ausdruck gut lesbar und unauslöschlich....................................................... 12
+            Direktverkauf ................................................................................................ 12
+            Versorgungsmessgeräte: Anzeige................................................................ 12
+1.10        Weiterverarbeitung von Daten zum Abschluss des Geschäftsvorgangs ....... 12
+            Dauerhafte Aufzeichnung ............................................................................. 12
+            Dauerhafter Nachweis .................................................................................. 12
+1.11        Konformitätsbewertung ................................................................................ 12
+1.12        Kennzeichnung und Aufschriften .................................................................. 13
+
+Teil 2:     Verwendungspflichten ............................................................................... 14
+2.1         Verkehrsfehlergrenzen (§ 22 Absatz 2 MessEV) .......................................... 14
+2.2         Einhaltung der Anforderungen bei der Zusammenschaltung mit anderen
+            Geräten (§ 31 Absatz 2 Nummer 1 MessEG) ............................................... 14
+2.3         Nachvollziehbarkeit von Rechnungen (§ 33 Absatz 3 Nummer 1 MessEG) .. 14
+2.4         Sicherstellung der erforderlichen Genauigkeit für den Verwendungszweck
+            (§ 23 Absatz 1 Nummer 1 Buchstabe a MessEV) ......................................... 14
+2.5         Sicherstellung der Eignung für die vorgesehenen Umgebungsbedingungen
+            (§ 23 Absatz 1 Nummer 1 Buchstabe b MessEV) ......................................... 14
+2.6         Sicherstellung des Einsatzes innerhalb des zulässigen Messbereichs
+            (§ 23 Absatz 1 Nummer 1 Buchstabe c MessEV) ......................................... 15
+
+Quellenverzeichnis ................................................................................................... 16
+
+Anhang (informativ) .................................................................................................. 17
+
+
+
+
+                                                   Seite 2 von 18
+https://doi.org/10.7795/510.20240814                                          PTB-A 7.05
+                                                                                 Juli 2024
+
+
+I Begriffsbestimmungen
+Die nachfolgenden Begriffsbestimmungen sind nach Priorität und Zusammenhang ge-
+listet.
+Thermisches Energiemessgerät
+Gerät zum Messen der Wärmemenge, die in einem Wärmeübertrager-Kreislauf von ei-
+ner Flüssigkeit, der sogenannten Wärmeträgerflüssigkeit, absorbiert (Kühlung) oder ab-
+gegeben (Heizung) wird.
+Es besteht aus den drei Teilgeräten Durchflusssensor, Temperaturfühlerpaar und Re-
+chenwerk.
+Der Durchflusssensor bestimmt den Volumenstrom eines Wärmeträgers, welcher den
+Wärmeübertrager-Kreislauf durchfließt und dabei Wärme absorbiert oder abgibt.
+Das Temperaturfühlerpaar besteht aus je einem Temperaturfühler, der jeweils im Vor-
+und Rücklauf des Kreislaufs verbaut ist, um die Temperaturdifferenz des Wärmeträgers
+zwischen beiden Messstellen zu bestimmen. Die beiden Messstellen können ebenfalls
+zur Messung der absoluten Temperatur genutzt werden.
+Das Rechenwerk verarbeitet die Messdaten der Volumen- und Temperatursensoren mit
+physikalischen Stoffdaten (Dichte und spezifische Wärmekapazität bei konstantem
+Druck) des Wärmeträgers, um die thermische Energie zu bestimmen, die im Wärme-
+übertrager-Kreislauf abgegeben oder absorbiert wurde. Akkumuliert wird die auf diesem
+Wege ermittelte thermische Energie im Hauptzählwerk.
+Registriergerät
+Gemäß DIN EN 1434-1:2023-03, Teil 1: Optionales Zusatzgerät, das als fester Bestand-
+teil oder als separate Vorrichtung am Zähler angebracht ist, um die Wärmeenergie-
+menge zu erfassen, die sich im Verlauf der Zeit in zusätzlichen Zählwerken je nach Be-
+dingungen, z. B. […] Vorlauf- oder Rücklauftemperaturen, Temperaturdifferenzen […],
+angesammelt hat.
+Es besteht Bedeutungsgleichheit mit dem Begriff Zusatzeinrichtung (ZE) gemäß MessEG,
+der in diesem Dokument verwendet wird.
+Zählwerk
+Bauteil eines Registriergerätes, das die akkumulierten oder die Ist-Werte angibt, wie z. B.
+thermische Energie, Volumen, maximaler Durchfluss, Leistung oder Temperatur.
+Hauptzählwerk
+Zählwerk eines Messgeräts für thermische Energie mit fortlaufender Energieakkumula-
+tion.
+Zusätzliches Zählwerk
+Zusätzliche Zählwerke sind zum Hauptzählwerk rückwirkungsfreie Zählwerke zur sepa-
+raten parallelen Akkumulation von Energie. Es sind zusätzliche konstruktive Ausstat-
+tungsmerkmale.
+Im Sinne der DIN EN 1434-1:2023-03 sind dies in Registriergeräten getrennt oder im
+Rechenwerk integriert angeordnete zusätzliche Zählwerke.
+Im Sinne der PTB-A 50.7 (04/2002) sind dies getrennt oder im Rechenwerk integriert
+angeordnete Zusatzeinrichtungen für Messgeräte für thermische Energie.
+Im Betrieb eines Messgerätes wird die Verwendung der zusätzlichen Zählwerke durch
+ein auslösendes Signal (Schwellenwert) aktiviert.
+
+
+                                     Seite 3 von 18
+https://doi.org/10.7795/510.20240814                                          PTB-A 7.05
+                                                                                 Juli 2024
+
+
+Auslösendes Signal kann sein:
+   Ergebnis einer Messgröße
+   Ergebnis einer Berechnung
+   Ergebnis eines internen Zählwerks (Intervallzählwerk)
+   Fernsteuersignal an einem Peripherie-Schnittstellenanschluss.
+Die Festlegung mehrerer Schwellenwerte ist zulässig.
+Bei Überschreitung oder Gleichstand (≥) bzw. Unterschreitung (<) des Schwellenwertes
+erfolgt zusätzlich zum Hauptzählwerk eine Energieakkumulation in das jeweils zugehö-
+rige zusätzliche rückwirkungsfreie Zählwerk.
+Über Schwellenwerte parametrierbare Signale können sein:
+   Absolute Vor- und Rücklauftemperatur
+   Temperaturdifferenz zwischen Vor- und Rücklauf
+   Leistung.
+Schwellenwert
+Festzulegender Wert des auslösenden Signals, ab dem die Aktivierung eines zusätz-
+lichen Zählwerks erfolgt.
+Intervallzählwerk
+Zählwerk, das vielfach akkumulierte oder kopierte Werte enthält, die zur Erfassung von
+Gebühren und/oder für Regelvorgänge verwendet werden.
+Temperaturdifferenz
+Die Temperaturdifferenz ΔΘ zwischen Vor- und Rücklauf ist Grundlage der Berechnung
+der thermischen Energie, welche in einem Wärmeübertrager-Kreislauf absorbiert oder
+abgegeben wird. Gemessene Werte der Temperaturdifferenz können als Schwellen-
+werte zur Aktivierung eines zusätzlichen Zählwerks für Energieakkumulation genutzt
+werden.
+Absoluttemperatur
+Die Absoluttemperaturen im Vor- oder Rücklauf können durch den entsprechenden
+Temperaturfühler gemessen und als Schwellenwerte zur Aktivierung eines zusätzlichen
+Zählwerks für Energieakkumulation genutzt werden.
+Leistung
+Die Leistung ist die thermische Energie, welche durch den Wärmeübertrager-Kreislauf
+in einem bestimmten Zeitintervall absorbiert oder abgegeben wurde. Für das auslösende
+Signal Leistung können Intervallzählwerke genutzt werden, die die Leistung der ther-
+mischen Energie als Mittelwert (Leistungsmittelwert) eines Zeitintervalls bilden. Die Zeit-
+intervalle zur Leistungsbestimmung können durch Parametrierung festgelegt werden.
+
+
+
+
+                                     Seite 4 von 18
+https://doi.org/10.7795/510.20240814                                                    PTB-A 7.05
+                                                                                            Juli 2024
+
+
+II Anwendungsbereich, Zweck und Funktionen
+Diese Anforderungen gelten für Zusatzeinrichtungen für Wärme- oder Kältezähler zur ge-
+steuerten Energieakkumulation in zusätzlichen Zählwerken i.S.d. § 3 Nr. 24 lit a) MessEG.
+Dies betrifft im einzelnen folgende Geräte nach den ermittelten Regeln und Erkenntnissen
+des Regelermittlungsausschusses nach § 46 MessEG:
+   7.1 EU-Wärmezähler
+   7.2 TG: Teilgeräte für EU-Wärmezähler (Rechenwerk, Durchflusssensor, Temperatur-
+    fühlerpaar und deren Kombinationen)
+   7.3 ZE: getrennt und integriert angeordnete Zusatzeinrichtungen einschließlich Smart-
+    Meter-Gateway für Wärme- oder Kältezähler
+   7.4 Kältezähler
+   7.5 TG: Teilgeräte für Kältezähler (Durchflusssensor, Rechenwerk, Temperaturfühler-
+    paar und deren Kombinationen).
+Zusätzliche Zählwerke für die schwellwertgesteuerte Energieakkumulation bei ther-
+mischen Energiemessgeräten werden zur Tarifierung nach der Bonus-Malus-Regelung
+eingesetzt. Demnach können bereits vorhandene Grundfunktionen des Zählers nach den
+Anforderungen der DIN EN 14341 (Absoluttemperaturmessung, Temperaturdifferenzmes-
+sung, Zeitintervallmessung) genutzt werden, um Anreize zur Realisierung eines effizienten
+Anlagenbetriebs auf Basis der Einhaltung vereinbarter Betriebsparameter zwischen Ver-
+sorger und Nutzer thermischer Energie zu schaffen.
+Diese Funktion wird nicht über die Europäische Messgeräterichtlinie 2014/32/EU gere-
+gelt und unterliegt deshalb den Anforderungen, die auf nationaler Ebene für diese Bauart
+gelten. Die Zusatzeinrichtung erfüllt die wesentlichen Anforderungen des § 6 Abs. 2
+MessEG, wenn sie den Anforderungen der PTB-A 50.7 (04/2002) an elektronische und
+softwaregesteuerte Messgeräte und Zusatzeinrichtungen für Elektrizität, Gas, Wasser
+und Wärme sowie den nachfolgenden Anforderungen entspricht.
+Die Bauart der Zusatzeinrichtung einer gesteuerten Energieakkumulation in zusätzlichen
+Zählwerken, die von diesen Anforderungen abweicht, kann die wesentlichen Anforde-
+rungen des § 6 Abs. 2 MessEG erfüllen, wenn die gleiche Messsicherheit auf andere
+Weise gewährleistet ist und die Anforderungen an die Bauart bei der Baumusterprüfung
+festgelegt werden.
+
+
+
+
+1 Hier ist die gesamte Normenreihe 2023 betroffen, deshalb werden keine einzelnen Normenteile erwähnt.
+
+
+                                          Seite 5 von 18
+https://doi.org/10.7795/510.20240814                                        PTB-A 7.05
+                                                                              Juli 2024
+
+
+Teil 1: Konkretisierung der wesentlichen Anforderungen an
+        das Messgerät, Kennzeichnung und Aufschriften
+Grundsätzlich haben zusätzliche Zählwerke für die Energieakkumulation bei thermischen
+Energiemessgeräten die gleichen wesentlichen gesetzlichen Anforderungen zu erfüllen,
+wie sie den national geregelten Kältezählern (oder entsprechenden Teilgeräten) oder
+den EU-Wärmezählern (oder entsprechenden Teilgeräten) auferlegt sind. Diese „Basis“-
+Anforderungen nach MessEV und MessEG an gesetzlich geregelte Messgeräte sind
+demensprechend bereits erfüllt.
+Daher soll in diesem Teil auf die zusätzlich notwendigen Konkretisierungen der wesent-
+lichen Anforderungen für diese Messgeräteart eingegangen, sowie notwendige zusätz-
+liche Prüfungen im Rahmen der Baumusterprüfung nach Modul B sowie der Konformi-
+tätsbewertung nach Modul D bzw. Modul F (und Eichung) beschrieben werden.
+
+1.1   Fehlergrenzen und Umgebungsbedingungen
+      Fehlergrenzen
+Konkretisierung für die Zusatzeinrichtungen im Rechenwerk:
+Für die zusätzlichen Zählwerke gelten die gleichen Anforderungen wie für das Haupt-
+zählwerk.
+Als auslösende Signale werden Schwellenwerte zur Aktivierung zusätzlicher Zählwerke
+herangezogen. Diese Schwellenwerte können Messwerte der Temperaturdifferenz (iii),
+der absoluten Temperatur (iv) oder der Leistung (v) sein.
+(i) Temperaturfühlerpaar
+Bei von der absoluten Temperatur abhängigen zusätzlichen Zählwerken für die Energie-
+akkumulation bei thermischen Energiemessgeräten muss gemäß DIN EN 1434-1:2023-
+03 die Toleranz jedes einzelnen Sensors die Anforderungen von Klasse B entsprechend
+EN 60751:2008 erfüllen. Empfohlen wird ein Vierleiter-Anschluss.
+(ii) Durchflusssensor
+Bei zusätzlichen Zählwerken für die Energieakkumulation bei thermischen Energiemess-
+geräten mit einem vom gemessenen Volumen abhängigen Tarif sollte die Toleranz min-
+destens der Klasse 2 angehören.
+(iii) Auslösendes Signal „Temperaturdifferenz“
+Die Fehlergrenzen nach (i) gelten. Bei Verwendung dieses auslösenden Signals muss
+die kleinste einstellbare Temperaturdifferenz (Schwellenwert) mindestens 1 K größer sein
+als das zugelassene ΔΘmin des Rechenwerkes.
+(iv) Auslösendes Signal „Absolute Vor- oder Rücklauftemperatur“
+Die Fehlergrenzen für die Aktivierung zusätzlicher Energieakkumulation durch Schwel-
+lenwerte der absoluten Vor- oder Rücklauftemperatur liegen in Anlehnung an die DIN
+EN 1434-1:2023-03, Ziffer 5.10.5.2 bei:
+   ± 1,0 K bei Temperaturmessung im Fall eines vollständigen Zählers (Rechenwerk
+    mit Einzeltemperaturfühler)
+   ± 0,7 K bei Temperaturmessung im Fall eines kombinierten Zählers (Einzeltempera-
+    turfühler)
+   ± 0,3 K bei reiner Rechenwerksprüfung.
+
+
+
+
+                                    Seite 6 von 18
+https://doi.org/10.7795/510.20240814                                          PTB-A 7.05
+                                                                                 Juli 2024
+
+
+(v) Auslösendes Signal „Leistung“
+Für das auslösende Signal Leistung können Intervallzählwerke genutzt werden, die die
+Leistung der thermischen Energie als Mittelwert (Leistungsmittelwert) eines Zeitintervalls
+bilden. Die Zeitintervalle zur Leistungsbestimmung können durch Parametrierung fest-
+gelegt werden. Die Zeitintervalle dürfen nicht kleiner als 15 Minuten sein, um kurzfristige
+Leistungsspitzen bei instationären Bedingungen auszumitteln.
+Für den Leistungsmittelwert der thermischen Energie kann ein Schwellenwert festgelegt
+werden. Abhängig vom Schwellenwert und dem im Intervallzählwerk ermittelten Leis-
+tungsmittelwert werden die zusätzlichen Zählwerke aktiviert.
+Die relative Abweichung vom Sollwert bezogen auf das Zeitintervall darf gemäß DIN EN
+1434-4:2023-03, Ziffer 7.4.3.2.1, Absatz 2 maximal 1 % betragen.
+
+       Umgebungsbedingungen
+Keine Konkretisierung.
+1.1.2.1 Klimatische Umgebungsbedingungen
+Keine Konkretisierung.
+1.1.2.2 Mechanische Umgebungsbedingungen
+Keine Konkretisierung.
+1.1.2.3 Elektromagnetische Umgebungsbedingungen
+Keine Konkretisierung.
+1.1.2.4 Weitere Einflussgrößen
+Keine Konkretisierung.
+
+       Durchführung der Prüfungen
+Nach Anwendungsbereich (siehe II) müssen durch zusätzliche Zählwerke für die Ener-
+gieakkumulation bei thermischen Energiemessgeräten die Prüfanforderungen an die
+oben genannten Gerätearten erfüllt werden.
+Zusätzlich fallen folgende spezifische Prüfungen an, welche im Rahmen der Baumuster-
+prüfung nach Modul B nach MessEV, Anlage 4 (i) und der Konformitätsbewertung nach
+Modul D oder Modul F nach MessEV, Anlage 4 oder der messtechnischen Prüfung im
+Rahmen der Eichung (ii) durchzuführen sind.
+(i)   Prüfungen bei der Baumusterprüfung
+Allgemeines:
+Zur Baumusterprüfung der Zusatzeinrichtung erfolgen messtechnische Prüfungen durch
+die Konformitätsbewertungsstelle an MID-Messgeräten für thermische Energie oder zer-
+tifizierten Kältezählern bzw. Rechenwerken gemäß § 1 Abs. 1 Nr. 7 MessEV.
+Die zutreffenden zusätzlichen Funktionen für intelligente Zähler nach DIN EN 1434-4:2023-
+03, Ziffer 7.4.3.2. sind zu prüfen. Das auslösende Signal und die Schwellenwerte zur
+Aktivierung der zusätzlichen Zählwerke müssen zur Anzeige gebracht werden - dies ist
+entsprechend zu überprüfen.
+Zusätzlich zu den Anforderungen an das eichtechnische Logbuch nach PTB 50.7
+(04/2002) sind die aufgeführten Funktionalitäten aus dem Abschnitt 1.7.1 a) zu überprü-
+fen.
+Es ist zu überprüfen, dass zu Zwecken der Parametrierung nach Kundenwunsch keine
+Werte außerhalb des zugelassenen Betriebsbereichs einstellbar sind.
+
+
+                                     Seite 7 von 18
+https://doi.org/10.7795/510.20240814                                       PTB-A 7.05
+                                                                              Juli 2024
+
+
+Die Rückwirkungsfreiheit ist gemäß dem Softwareleitfaden Welmec 7.2 (2023) nachzu-
+weisen.
+Konfigurationseinstellungen sind über Checksummenprüfungen abzusichern und nach-
+zuweisen.
+Durch Fehler hervorgerufene Abweichungen der Checksummen müssen durch Fehler-
+meldung auf dem Display angezeigt werden.
+Prüfung für das Signal „Temperaturdifferenz“:
+Eine ordnungsgemäße Aktivierung des jeweiligen zusätzlichen Zählwerks ist mindestens
+bei der minimalen Temperaturdifferenz ΔΘmin + 5 K und der maximalen Temperaturdif-
+ferenz ΔΘmax − 5 K des Rechenwerkes zu prüfen.
+Dies erfolgt durch zweiseitige Annäherung (steigend und fallend) mit einer Schrittweite
+von 0,25 K an die parametrierten Schwellenwerte für die Temperaturdifferenz.
+Prüfungen für das Signal „absolute Vor- oder Rücklauftemperatur“:
+Es sind mindestens 3 gleichmäßig über den zugelassenen Temperaturbereich des Re-
+chenwerks verteilte Temperatur-Schwellenwerte festzulegen.
+Durch zweiseitige Annäherung (steigend und fallend) an die festgelegten Temperatur-
+schwellenwerte ist eine ordnungsgemäße Aktivierung des jeweiligen zusätzlichen Zähl-
+werks zu prüfen, in Anlehnung an die DIN EN 1434-4:2023-03, Ziffer 7.4.3.2.3.2, Ab-
+satz 3.
+Für die Annährung ist eine Schrittweite der Temperaturänderung von 0,25 K zu verwen-
+den.
+Prüfung für das Signal „Leistung“:
+Im Rahmen der Baumusterprüfung muss die Einhaltung der Anforderungen nach Nr.
+1.1.1 (v) zur Genauigkeit der Zeitmessung nachgewiesen werden.
+(ii) Prüfungen bei der Konformitätsbewertung nach Modul D oder F und bei der
+     Eichung
+Allgemeines:
+Zum Zeitpunkt der Konformitätsbewertung oder Eichung sind zu protokollieren:
+   die freigegebenen zusätzlichen Zählwerke und die Art und Weise des auslösenden
+    Signals, über welches diese Zählwerke aktiviert werden
+   die festgelegten oder möglichen Schwellenwerte für die ausführenden Signale.
+Bei Geräten mit über Checksummenprüfung abgesicherten Konfigurationseinstellungen
+kann dies per Abfrage der Softwarekonfiguration erfolgen. Aus der ermittelten Software-
+konfiguration muss ein Rückschluss auf die vorhandenen Einstellungen möglich sein.
+Weiterhin sind die Softwareversion sowie die Checksumme für den eichrechtlich rele-
+vanten Programmcode auf Übereinstimmung mit den Angaben aus der Baumusterprüf-
+bescheinigung zu kontrollieren.
+Prüfung für das Signal „Temperaturdifferenz“:
+Die geforderte Genauigkeit der Temperaturdifferenz von Rechenwerk und Temperatur-
+fühlerpaar wurde bereits bei der Konformitätsbewertung des thermischen Energiemess-
+gerätes bestätigt.
+Prüfungen für das Signal „absolute Vor- oder Rücklauftemperatur“:
+Rechenwerk bzw. Einzeltemperaturfühler sind auf Einhaltung der Anforderungen gemäß
+DIN EN 1434-5:2023-03 Ziffer 6.5.2. bzw. 6.3.3 zu überprüfen.
+
+
+
+                                    Seite 8 von 18
+https://doi.org/10.7795/510.20240814                                        PTB-A 7.05
+                                                                              Juli 2024
+
+
+Prüfung für das Signal „Leistung“:
+Die Einhaltung der Fehlergrenzen des kleinsten einstellbaren Zeitintervalls ist zu über-
+prüfen. Die relative Abweichung vom Sollwert bezogen auf das Zeitintervall darf gemäß
+DIN EN 1434-4:2023-03, Ziffer 7.4.3.2.1, Absatz 2 maximal 1 % betragen.
+Hinweis: Die geforderte Genauigkeit der internen Schaltuhr kann auch in der Produktion
+nach den Modulen D bzw. F geprüft werden.
+Prüfung für das „Fernsteuersignal an einem Peripherie-Schnittstellenan-
+schluss“:
+Die Wirkung des digitalen auslösenden Signals (Einschalten, Ausschalten) ist durch die
+korrekte Aktivierung der zusätzlichen Zählwerke nach DIN EN 1434-4:2023-03, Zif-
+fer 7.4.3.2.2. zu prüfen. Wert und Größe sind der Baumusterprüfbescheinigung zu ent-
+nehmen.
+1.1.3.1 Grundregeln für die Prüfung und die Bestimmung der Mess-
+        abweichungen
+Keine Konkretisierung.
+1.1.3.2 Umgebungsfeuchte
+Keine Konkretisierung.
+
+1.2   Reproduzierbarkeit der Messergebnisse
+Keine Konkretisierung gegenüber Anforderungen nach DIN EN 1434-4:2023-03, Kapi-
+tel 7.3.
+
+1.3   Wiederholbarkeit der Messergebnisse
+Keine Konkretisierung gegenüber Anforderungen nach DIN EN 1434-4:2023-03, Kapi-
+tel 7.3.
+
+1.4   Ansprechschwelle und Empfindlichkeit des Messgeräts
+Das Messgerät muss die Fehlergrenzen unter den in 1.1.1 genannten Bedingungen ein-
+schließlich des minimalen Durchflusswertes qi, ab einer Mindesttemperaturdifferenz
+ΔΘmin zwischen Vor- und Rücklauf sowie innerhalb des Absoluttemperaturbereichs laut
+Herstellerangabe einhalten.
+
+1.5   Messbeständigkeit
+Keine Konkretisierung.
+
+1.6   Einfluss eines Defekts auf die Genauigkeit der Messergebnisse
+Keine Konkretisierung.
+
+1.7   Eignung des Messgeräts
+      Erschweren betrügerischer Nutzung und Falschbedienung
+Das Messgerät muss die Anforderungen nach dem Softwareleitfaden WELMEC 7.2
+(2023) sowie der PTB-Anforderungen 50.7 (04/2002) erfüllen.
+Der Schwellenwert des auslösenden Signals darf individuell nach der Konformitätsbe-
+wertung auf Wunsch des Messgeräteverwenders (Versorgungsunternehmen) innerhalb
+des zugelassenen Einsatzbereiches eingestellt werden.
+
+
+                                    Seite 9 von 18
+https://doi.org/10.7795/510.20240814                                       PTB-A 7.05
+                                                                             Juli 2024
+
+
+Es muss durch die Software sichergestellt werden, dass keine Werte außerhalb des zu-
+gelassenen Einsatzbereiches parametriert werden können.
+Bezüglich der Parametrierung ist zu unterscheiden, ob ein eichtechnisches Logbuch vor-
+handen ist (a) oder nicht (b).
+(a) eichtechnisches Logbuch vorhanden
+Eine Änderung des Schwellenwertes vor Ort ist ohne vorzeitiges Erlöschen der Eichfrist
+möglich, wenn ein eichtechnisches Logbuch verwendet wird. Die Änderungen werden
+im eichtechnischen Logbuch (gemäß PTB-A 50.7 (04/2002)) hinterlegt.
+Beim Umparametrieren sind zusätzlich zu den Anforderungen nach PTB-A 50.7
+(04/2002), insbesondere 3.1.6, Nr. 3 an das eichtechnische Logbuch, alle Zählwerk-
+stände und Schwellenwerte zu speichern (bei dem Signal „Leistung“ zusätzlich die Zeit-
+intervalleinstellung).
+Ein Eingriff gemäß § 37 Abs. 2 Nr. 2 MessEG liegt dann nicht vor, da alle messtechnisch
+relevanten Daten lückenlos aufgezeichnet sind.
+(b) eichtechnisches Logbuch nicht vorhanden
+Wenn kein eichtechnisches Logbuch vorliegt, dürfen Schwellenwerte individuell nach der
+Konformitätsbewertung einmalig vor oder im Zuge der Inbetriebnahme eingestellt wer-
+den.
+Nach der Einstellung der Schwellenwerte erfolgt eine dauerhafte Verriegelung dieser, so
+dass keine weiteren Änderungen an diesen Werten möglich sind (Anpassung entspre-
+chend DIN EN 1434-1:2023-03, Ziffer 12.3 und 1434-6, Ziffer 4.3.4).
+Eine weitere Umparametrierung erfüllt den Tatbestand des § 37 Abs. 2 Nr. 2 MessEG
+(vorzeitiges Ende der Eichfrist) und kann nur verbunden mit einem Eingriff durch einen
+befugten Instandsetzer (nach § 54 MessEV) und/oder Eichung vorgenommen werden,
+wenn die Zusatzeinrichtung weiterverwendet werden soll.
+
+      Eignung für beabsichtigte Nutzung
+Die zusätzlichen Zählwerke sind im Display durch Tastenbetätigung nach der Anzeige
+des Hauptzählwerks anzuzeigen.
+
+      Versorgungsmessgeräte: einseitige Messabweichung
+Keine Konkretisierung.
+
+      Unempfindlichkeit gegenüber kleinen Messgrößenschwankungen
+Keine Konkretisierung.
+
+      Robustheit
+Keine Konkretisierung.
+
+      Kontrollierbarkeit der Messvorgänge
+Das Messgerät benötigt keine speziellen Signaleingänge, z. B. für Zwecke der Markt-
+überwachung.
+
+      Software-Identifikation und Unbeeinflussbarkeit durch andere Software
+Die Anforderungen nach Nr. 1.8.4 sind zu erfüllen.
+
+
+
+
+                                   Seite 10 von 18
+https://doi.org/10.7795/510.20240814                                        PTB-A 7.05
+                                                                              Juli 2024
+
+
+1.8   Schutz gegen Verfälschungen
+      Anschluss von Zusatzeinrichtungen; rückwirkungsfreie Schnittstellen
+Die Anforderungen nach Nr. 1.8.4 sind zu erfüllen.
+
+      Sicherung vor Eingriffen; Nachweisbarkeit eines Eingriffs
+Nach DIN EN 1434-1:2023-03, Kapitel 6.4 muss das Messgerät über Schutzvorrich-
+tungen verfügen, die so verplombt werden können, dass nach dem Verplomben sowohl
+vor als auch nach dem ordnungsgemäßen Einbau des Messgerätes keine Möglichkeit
+besteht, das Messgerät oder seine Einstellvorrichtungen zu demontieren, zu entfernen
+oder zu verändern, ohne dass die Vorrichtung(en) oder die Plombe(n) offensichtlich be-
+schädigt wird/werden.
+Für Messgeräte mit externer Stromversorgung müssen ebenfalls Vorkehrungen getrof-
+fen werden, entweder um das Messgerät vor einer Trennung von der Stromversorgung
+zu schützen oder um deutlich zu machen, dass dies erfolgt ist. Diese Anforderung gilt
+nicht für Messgeräte mit externer Stromversorgung mit automatischer Umschaltung auf
+eine interne Batterieversorgung.
+
+      Kennzeichnung und Sicherung der Software; Nachweisbarkeit eventueller
+      Eingriffe
+Die Anforderungen nach Nr. 1.8.4 sind zu erfüllen.
+
+      Schutz von Messdaten und Software gegen Verfälschung
+Die Anforderungen an den Schutz gegen Verfälschungen der Messdaten, der Software
+und beim Anschluss von Zusatzeinrichtungen ergeben sich aus dem Softwareleitfaden
+WELMEC 7.2 (2023) für die Risikoklasse C und Messgeräteart P, und sind von der Soft-
+ware jedes Bestandteils zu erfüllen. Die grundlegenden zu erfüllenden Software-Anfor-
+derungen ergeben sich nach dem Softwareleitfaden WELMEC 7.2 (2023) für die Mess-
+geräteart P und die Risikoklasse C.
+
+      Versorgungsmessgeräte: keine Rücksetzbarkeit der Sichtanzeige
+Es ist sicherzustellen, dass die Anzeige nicht zurückgesetzt werden kann.
+
+1.9   Anzeige des Messergebnisses
+      Sichtanzeige oder Ausdruck des Ergebnisses und Ausnahmen
+Die Menge thermischer Energie ist durch die Anzeige des Messgeräts nach den Vorga-
+ben der DIN EN 1434-1:2023-03, Kapitel 6.3 anzugeben. Die Anforderungen betreffen
+Vorgaben an die angezeigten Einheiten, die Sicherung der Funktion der Anzeige bei
+Unterbrechung der Stromversorgung, die Lesbarkeit, Trennzeichen und Vorgaben an
+die Auflösung und maximal darstellbare Energiemenge.
+
+      Anzeige klar und eindeutig; zusätzliche Anzeigen
+Nach DIN EN 1434-1:2023-03, Kapitel 6.3 muss das Ablesen des Anzeigewertes sicher,
+einfach und unmissverständlich sein. Die tatsächliche oder sichtbare Höhe der Ziffern
+auf der Energieanzeige darf nicht weniger als 4 mm betragen. Zusätzlich können durch
+Tastenbedienung z. B. Momentanwerte anderer Messgrößen zur Anzeige gebracht wer-
+den, wobei ein automatisches Rückschalten auf die Hauptmessgröße vorgesehen sein
+muss.
+
+
+
+
+                                   Seite 11 von 18
+https://doi.org/10.7795/510.20240814                                       PTB-A 7.05
+                                                                             Juli 2024
+
+
+Das auslösende Signal sowie der Schwellenwert/die Schwellenwerte müssen im Dis-
+playabfragezyklus in der Anzeigeabfolge nach den Energieanzeigen eindeutig ausge-
+wiesen werden.
+Tabelle 1: Beispielhafte Darstellung für die Displayanzeigen:
+    Nummer       Signale
+    A            Absolute Vorlauftemperatur
+    B            Absolute Rücklauftemperatur
+    C            Temperaturdifferenz
+    D            Leistung
+    E            Digitales Auslösesignal
+
+
+Ein Beispiel und die Struktur für eine Displayanzeige (siehe auch Anhang des vorliegen-
+den Dokuments Anhang (informativ)) sind vom Hersteller in der Bedienungsanleitung
+(§ 23 Abs. 4 MessEG i. V. m. § 17 MessEV) zu hinterlegen.
+Beispiel:
+Es existieren zwei zusätzliche Zählwerke 1 und 2 mit der absoluten Rücklauftemperatur
+50 °C als aktivierende Steuergröße. Im Display wird angegeben:
+       zusätzliches Zählwerk 1: B, ≥ 50 °C
+       zusätzliches Zählwerk 2: B, < 50 °C
+Die Anzeige des Messergebnisses muss klar und eindeutig sein in Übereinstimmung mit
+den Angaben nach Baumusterprüfbescheinigung und der Bedienungsanleitung. Jeder
+Wert, der als Grundlage des zu entrichtenden Preises herangezogen wird, muss an der
+zugängigen Sichtanzeige am Messgerät abrufbar darstellbar sein, um die Anforderungen
+gemäß Anlage 2 Nr. 9.5 MessEV abzudecken.
+
+          Ausdruck gut lesbar und unauslöschlich
+Nicht anzuwenden.
+
+          Direktverkauf
+Nicht anzuwenden.
+
+          Versorgungsmessgeräte: Anzeige
+Siehe Nr. 1.9.1.
+
+1.10 Weiterverarbeitung von Daten zum Abschluss des Geschäfts-
+     vorgangs
+           Dauerhafte Aufzeichnung
+Nicht anzuwenden.
+
+           Dauerhafter Nachweis
+Nicht anzuwenden.
+
+1.11 Konformitätsbewertung
+Keine Konkretisierung.
+
+
+
+
+                                           Seite 12 von 18
+https://doi.org/10.7795/510.20240814                                       PTB-A 7.05
+                                                                             Juli 2024
+
+
+1.12 Kennzeichnung und Aufschriften
+Zusätzlich zu den Vorgaben an die Kennzeichnung eines thermischen Energiezählers
+und seiner Teilgeräte nach DIN EN 1434-2:2023-03 muss bei Existenz von zusätzlichen
+Zählwerken auf dem Typenschild die in der Baumusterprüfbescheinigung und Bedie-
+nungsanleitung beschriebene Bezeichnung angegeben werden.
+Zusätzliche Anzeigevorgaben mithilfe des Displays sind in 1.9.2 gegeben.
+
+
+
+
+                                  Seite 13 von 18
+https://doi.org/10.7795/510.20240814                                         PTB-A 7.05
+                                                                               Juli 2024
+
+
+Teil 2: Verwendungspflichten
+Grundsätzlich haben Zusätzliche Zählwerke für die Energieakkumulation bei thermischen
+Energiemessgeräten die gleichen Verwendungspflichten zu erfüllen, wie sie den national
+geregelten Kältezählern (oder entsprechenden Teilgeräten) oder den EU-Wärmezählern
+(oder entsprechenden Teilgeräten) auferlegt sind. Diese „Basis“-Verwendungspflichten
+nach MessEV und MessEG an Messgeräte im gesetzlich geregelten Verkehr sind dem-
+entsprechend bereits erfüllt.
+Daher soll in diesem Teil vor allem auf die zusätzlich zu erfüllenden Pflichten für diese
+Messgeräteart eingegangen werden.
+
+2.1   Verkehrsfehlergrenzen (§ 22 Absatz 2 MessEV)
+Werden thermische Energiemessgeräte inklusive der verbundenen Registriergeräte
+nach DIN EN 1434-6:2023-03 und PTB TR K9 (12/2014) eingebaut und verwendet, kann
+von einer Einhaltung der Anforderungen während der Verwendung ausgegangen wer-
+den.
+
+2.2   Einhaltung der Anforderungen bei der Zusammenschaltung mit
+      anderen Geräten (§ 31 Absatz 2 Nummer 1 MessEG)
+Hinweis:
+Die rückwirkungsfreie Nutzung von Kommunikationsadaptern oder anderen Geräten zur
+Datenübermittlung ist gestattet.
+
+2.3   Nachvollziehbarkeit von Rechnungen
+      (§ 33 Absatz 3 Nummer 1 MessEG)
+Registriergerät ohne eichtechnisches Logbuch:
+Keine Konkretisierung.
+Registriergerät mit eichtechnischem Logbuch:
+Änderungen von Schwellenwerten sind in den Rechnungen in einfacher Weise nachzu-
+vollziehen. Als Grundlage des zu entrichtenden Preises gelten die Anzeigewerte der
+Sichtanzeige.
+
+2.4   Sicherstellung der erforderlichen Genauigkeit für den Verwen-
+      dungszweck (§ 23 Absatz 1 Nummer 1 Buchstabe a MessEV)
+Nach der Messgeräterichtlinie 2014/32/EU sind für Messungen im Haushalt Messgeräte
+der Klasse 3 nach Nr. 1.1.1 dieses Dokuments zulässig.
+Für den gewerblichen oder leichtindustriellen Bereich sind Messgeräte der Klasse 2 zu
+verwenden.
+
+2.5   Sicherstellung der Eignung für die vorgesehenen Umgebungs-
+      bedingungen (§ 23 Absatz 1 Nummer 1 Buchstabe b MessEV)
+Wird das Registriergerät gemäß Teil 1 verwendet, ist sichergestellt, dass das Registrier-
+gerät für die vorgesehenen Umgebungsbedingungen geeignet ist.
+
+
+
+
+                                    Seite 14 von 18
+https://doi.org/10.7795/510.20240814                                     PTB-A 7.05
+                                                                            Juli 2024
+
+
+2.6   Sicherstellung des Einsatzes innerhalb des zulässigen Messbe-
+      reichs (§ 23 Absatz 1 Nummer 1 Buchstabe c MessEV)
+Werden die Anforderungen an das Registriergerät gemäß Teil 1 eingehalten, ist sicher-
+gestellt, dass der Einsatz des Registriergeräts innerhalb des zulässigen Messbereichs
+erfolgt.
+
+
+
+
+                                  Seite 15 von 18
+https://doi.org/10.7795/510.20240814                                       PTB-A 7.05
+                                                                             Juli 2024
+
+
+Quellenverzeichnis
+DIN EN 1434-1:2023-03 Thermische Energiemessgeräte – Teil 1: Allgemeine Anforde-
+rungen; Deutsche Fassung EN 1434-1:2022
+DIN EN 1434-2:2023-03 Thermische Energiemessgeräte – Teil 2: Anforderungen an die
+Konstruktion; Deutsche Fassung EN 1434-2:2022
+DIN EN 1434-4:2023-03 Thermische Energiemessgeräte – Teil 4: Prüfungen für die Bau-
+artzulassung; Deutsche Fassung EN 1434-4:2022
+DIN EN 1434-5:2023-03 Thermische Energiemessgeräte – Teil 5: Tests für Konformi-
+tätsuntersuchungen und Eichungen; Deutsche Fassung EN 1434-5:2022
+DIN EN 1434-6:2023-03 Thermische Energiemessgeräte – Teil 6: Einbau, Inbetrieb-
+nahme, Überwachung und Wartung; Deutsche Fassung EN 1434-6:2022
+EN 60751:2008, Industrielle Platin-Widerstandsthermometer und Platin-Temperatur-
+sensoren (IEC 60751:2008)
+PTB-Anforderungen PTB-A 50.7 „Anforderungen an elektronische und softwaregesteu-
+erte Messgeräte und Zusatzeinrichtungen für Elektrizität, Gas, Wasser und Wärme“.
+(04/2002). Physikalisch-Technische Bundesanstalt, Braunschweig und Berlin.
+https://doi.org/10.7795/510.20150728F
+Technische Richtlinien K 9 „Messgeräte für thermische Energie. Inbetriebnahme von
+Wärme- und Kältezählern“ (12/2014). Physikalisch-Technische Bundesanstalt,
+Braunschweig und Berlin. https://doi.org/10.7795/510.20151115H
+Richtlinie 2014/32/EU des Europäischen Parlaments und des Rates vom 26. Februar
+2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstel-
+lung von Messgeräten auf dem Markt (Neufassung)
+WELMEC 7.2 Softwareleitfaden (Europäische Messgeräterichtlinie 2014/32/EU), 2023
+
+
+
+
+                                   Seite 16 von 18
+https://doi.org/10.7795/510.20240814                                                PTB-A 7.05
+                                                                                      Juli 2024
+
+
+Anhang (informativ)
+Beispiel für die Displayanzeige:
+Mit Sieben-Segment-Anzeigen lassen sich viele Buchstaben darstellen, teilweise jedoch
+nur entweder als Groß- oder als Kleinbuchstabe.
+ Zählwerk-Ziffer   Display         Display (alternativ)   Steuergröße
+                   r ≙ Register*   t ≙ Tarif
+
+ A                                                        Absolute Vorlauftemperatur
+
+ B                                                        Absolute Rücklauftemperatur
+
+ C                                                        Temperaturdifferenz
+
+ D                                                        Leistung
+
+ E                                                        Digitales Auslösesignal
+
+*Register im Sinne eines Zählwerks
+Abb. 1: Beispiel für die Darstellung der zusätzlichen Zählwerke A bis E
+Um die Schwellenwerte für die zusätzlichen Zählwerke anzuzeigen, werden die Symbole
+„≥“ und „<“ benötigt. Sie lassen sich zum Beispiel wie folgt darstellen:
+ ≥
+
+
+ <
+
+
+Abb. 2: Beispiel für Symbole für die Anzeige der Schwellenwerte
+Ein Beispiel für die Hauptanzeige und die anschließenden Tarifanzeigen für einen akti-
+vierten Tarif mit der Sollgröße Rücklauftemperatur; der Schwellenwert bei 40 °C könnte
+wie in der nachstehenden Anzeige aussehen.
+Energieeinheiten MWh, kWh etc. sowie die Einheit für Temperatur °C werden bei allen
+Herstellern typischerweise rechts von den 7-Segmentanzeigen durch eigene Symbole
+angezeigt.
+ Hauptanzeige
+
+
+ Wechselan-
+ zeige für obe-
+ ren Zählwerks-
+ wert ≥ 40 °C
+ Wechselan-
+ zeige für unte-
+ ren Zählwerks-
+ wert < 40 °C
+Abb. 3: Beispiel für Hauptanzeige und Tarifanzeigen (aktivierter Tarif)
+
+
+
+
+                                        Seite 17 von 18
+https://doi.org/10.7795/510.20240814                                          PTB-A 7.05
+                                                                                Juli 2024
+
+
+Für die Zählwerksart Leistung wird eine weitere Anzeige benötigt, die z. B. durch eine
+Dreifachwechselanzeige realisiert werden kann. In der dritten Anzeige müsste zusätzlich
+das Zeitintervall angegeben werden, z. B. „0.25h“, gleichbedeutend mit 0,25 Stunden
+oder 15 Minuten:
+
+
+
+
+Abb. 4: Beispiel für Zählwerksart Leistung
+Die Dreifachwechselanzeige könnte auch für die Anzeige des Zählwerkswertes, eines
+oberen Schwellenwertes (≥ 50 °C) und eines unteren Schwellenwertes (< 60 °C) ver-
+wendet werden für den Fall, dass das zusätzliche Register in einem bestimmten Mess-
+bereich einer Steuergröße arbeitet und damit mehrere Schwellenwerte zur Anwendung
+kommen (≥ 50 °C, < 60 °C).
+Wechselanzeige für:
+Zählwerkswert               unterer Schwellenwert      oberer Schwellenwert
+
+
+
+
+Abb. 5: Beispiel für die Umsetzung der Dreifachwechselanzeigen
+
+
+
+
+                                    Seite 18 von 18
+Physikalisch-Technische Bundesanstalt
+Bundesallee 100
+38116 Braunschweig
+
+www.ptb.de
+
