@@ -230,10 +230,11 @@ Sotto la ricerca, dopo "N termini trovati su N", resta un solo collegamento: "Co
 - 17/12/2026 sera (Maurizio: "ancora non c'è dato di misura, perché?"): singolare e plurale contano uguale ("dato" trova "dati", "bilance" trova "bilancia"); le varianti registrate nella scheda (alias_altre_lingue, alias) valgono come nome del termine; il termine con il nome uguale a quanto scritto va in cima all'elenco.
 
 ## Regola 41 - Verificatore indipendente (22/12/2026, Maurizio: "ottimizza il vocabolario con un verificatore indipendente. se ci sono errori correggi")
-Dopo ogni giro strumenti/verificatore_indipendente.py ricontrolla tutto il vocabolario senza usare il codice che lo costruisce: legge
+Parte SOLO a richiesta, mai da solo a ogni aggiornamento né il lunedì (22/12/2026, Maurizio: "non voglio"): nel flusso «Aggiorna e
+verifica il vocabolario» si accende la voce verificatore. strumenti/verificatore_indipendente.py ricontrolla tutto il vocabolario senza usare il codice che lo costruisce: legge
 le prove archiviate con un altro programma (pdftotext), ricalcola l'impronta di ogni prova e cerca ogni definizione nel documento.
 - Esiti: identica; stesse lettere (cambiano solo gli spazi); altro ordine (stesse parole, impaginazione a colonne); parole diverse.
-- Errori gravi (il giro li scrive nel registro e vanno guardati prima di pubblicare): impronta sbagliata, parole diverse, parole vietate nella pagina.
+- Errori gravi (vanno guardati prima di pubblicare): impronta sbagliata, parole diverse, parole vietate nella pagina.
 - Segnala inoltre: simboli illeggibili, intestazioni di pagina, parole incollate, titoli in coda, traduzioni o spiegazioni mancanti.
 - Il rapporto è dati/rapporto_verificatore.json. Un errore si corregge nel lettore, mai a mano nel testo ufficiale.
 - La pagina si apre con un file leggero (strumenti/alleggerisci.py): i confronti tra fonti stanno in sito/confronti.js e si caricano solo

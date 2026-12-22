@@ -9,6 +9,11 @@ on:
         description: "Riusa i documenti scaricati da meno di tante ore (720 = lezione della rete dopo le correzioni, senza riscaricare)"
         required: false
         default: "24"
+      verificatore:
+        description: "Fai partire anche il verificatore indipendente (solo a richiesta: Maurizio, 22/12/2026)"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -90,7 +95,8 @@ jobs:
         run: python strumenti/ritagli.py || echo "ritagli non riusciti, la pagina mostra solo il collegamento alla fonte"
       - name: File leggeri per la pagina (la pagina scarica 8 MB e non più 60)
         run: python strumenti/alleggerisci.py
-      - name: Verificatore indipendente (rilegge le prove archiviate con un altro programma, dati/rapporto_verificatore.json)
+      - name: Verificatore indipendente (rilegge le prove archiviate con un altro programma, dati/rapporto_verificatore.json), solo a richiesta
+        if: ${{ inputs.verificatore == true }}
         run: |
           sudo apt-get install -y -q poppler-utils > /dev/null || echo "poppler già presente o non installabile"
           python strumenti/verificatore_indipendente.py || echo "verificatore: ci sono definizioni da guardare, vedi il rapporto"
@@ -104,7 +110,8 @@ jobs:
         run: |
           git config user.name "vocabolario-bot"
           git config user.email "vocabolario-bot@users.noreply.github.com"
-          git add dati/fonti_caricate dati/termini dati/candidati dati/diagnostica dati/rete dati/traduzioni.json dati/dubbi_traduzione.json dati/lingue_traduzione.json dati/novita.json dati/archivio.json dati/fonti_scoperte.json dati/rapporto_verifica.json dati/rapporto_copertura.json dati/rapporto_qualita.json dati/rapporto_verificatore.json dati/qualita_non_termini.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/confronti.js sito/versione.json sito/vocabolario.json sito/ritagli
+          git add dati/fonti_caricate dati/termini dati/candidati dati/diagnostica dati/rete dati/traduzioni.json dati/dubbi_traduzione.json dati/lingue_traduzione.json dati/novita.json dati/archivio.json dati/fonti_scoperte.json dati/rapporto_verifica.json dati/rapporto_copertura.json dati/rapporto_qualita.json dati/qualita_non_termini.json dati/incongruenze.json dati/cache/registro_scaricamenti.json sito/vocabolario.js sito/confronti.js sito/versione.json sito/vocabolario.json sito/ritagli
+          if [ -f dati/rapporto_verificatore.json ]; then git add dati/rapporto_verificatore.json; fi
           if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
           git commit -m "Aggiornamento automatico: fonti, candidati, verifica, incongruenze"
           if ! git push --force origin HEAD:aggiornamento-automatico; then
