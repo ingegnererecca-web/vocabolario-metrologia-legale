@@ -6,7 +6,84 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.3.22",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "conditions, and when the EVSE is otherwise operated at reference conditions 2.3.19 maximum permissible error shift extreme values of the change in error (of indication) of an EVSE, permitted by this Guide, when a single influence factor is taken from its value at reference conditions and varied within the rated operating conditions. For each influence factor there is one corresponding maximum permissible error shift 2.3.20 intrinsic error error of a measuring instrument, determined under reference conditions [OIML D 11:2013, 3.8] 2.3.21 initial intrinsic error intrinsic error of a measuring instrument as determined prior to performance tests and durability evaluations [OIML D 11:2013, 3.9]",
+        "definizione": "2.3.22 minimum measured quantity, MMQ minimum quantity of energy delivered in a transaction for which the manufacturer specifies that the EVSE will meet the BMPE of the EVSE’s accuracy class",
+        "dopo": "2.3.23 influence quantity quantity that, in a direct measurement, does not affect the quantity that is actually measured, but affects the relation between the indication and the measurement result [OIML D 11:2013, 3.15] Note: The definition of influence quantity is understood to include values associated with measurement standards, reference materials and reference data upon which the result of a measurement may depend, as well as phenomena such as short-term measuring instrument fluctuations and quantities such as ambient temperature, barometric pressure and humidity. 2.3.24 influence factor influence quantity having a value within the rated operating conditions of the measuring instrument",
+        "posizione_caratteri": [
+          26183,
+          26374
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.22 minimum measured quantity, MMQ minimum quantity of energy delivered in a transaction for which the manufacturer specifies that the EVSE will meet the BMPE of the EVSE’s accuracy class",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "quantità minima misurata, quantità minima di energia MMQ consegnata in una transazione per la quale il fabbricante specifica che l'EVSE incontrerà il BMPE della classe di accuratezza EVSE",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"minimum measured quantity (MMQ)\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "sures requirements, or (3) the suitability of the device for a given application. [1.10, 2.20] (Added 1993) minimum capacity. – The smallest load that may be accurately weighed. The weighing results may be subject to excessive error if used below this value. [2.20, 2.24] (Added 1999) minimum clear interval. – The shortest distance between adjacent graduations when the graduations are not parallel. (Also see “clear interval.”) [3.30, 3.31, 3.32, 3.33, 3.34, 3.35, 3.36, 3.38, 5.50, 5.51, 5.56(b)] minimum delivery. – The least amount of weight that is to be delivered as a single weighment by a belt-conveyor scale system in normal use. [2.21] minimum load cell verification interval. – See v min",
+        "definizione": "minimum measured quantity (MMQ). – The smallest quantity delivered for which the measurement is to within the applicable tolerances for that system. [3.37, 3.39, 3.40] (Added 2019) (Amended 2022)",
+        "dopo": "minimum tolerance. – Minimum tolerances are the smallest tolerance values that can be applied to a scale. Minimum tolerances are determined on the basis of the value of the minimum graduated interval or the nominal or reading face capacity of the scale. (Also see definition for basic tolerances.) [2.20, 2.22, 2.24] minimum totalized load. – The least amount of weight for which the scale is considered to be performing accurately. [2.21] moisture content (wet basis). – The mass of water in a grain or seed sample (determined by the reference method) divided by the mass of the grain or seed sample expressed as a percentage (%). [5.56(a), 5.56(b)] money drop. – An increment of fare indication. Th",
+        "posizione_caratteri": [
+          77954,
+          78150
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "minimum measured quantity (MMQ). – The smallest quantity delivered for which the measurement is to within the applicable tolerances for that system. [3.37, 3.39, 3.40] (Added 2019) (Amended 2022)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "quantità minima misurata (MMQ). – La quantità più piccola consegnata per cui la misurazione rientra nelle tolleranze applicabili a quel sistema. [3.37, 3.39, 3.40] (Aggiunto 2019) (Modificato 2022)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la quantità più piccola erogata per cui il sistema di misura resta entro le tolleranze. Per le stazioni di ricarica è l'energia minima per cui il costruttore dichiara il rispetto della sua classe di accuratezza.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +117,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.3.22)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"minimum measured quantity (MMQ)\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -49,5 +138,55 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "quantità minima misurata, MMQ",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.231,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accuratezza",
+          "bmpe",
+          "classe",
+          "energia",
+          "evse",
+          "fabbricante",
+          "incontrera",
+          "quale",
+          "specifica",
+          "transazione"
+        ],
+        "solo_nella_seconda": [
+          "2019",
+          "2022",
+          "aggiunto",
+          "applicabili",
+          "misurazione",
+          "modificato",
+          "piccola",
+          "piu",
+          "quel",
+          "rientra",
+          "sistema",
+          "tolleranze"
+        ],
+        "termine": "minimum-measured-quantity-mmq",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.3.22",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"minimum measured quantity (MMQ)\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
   }
 }

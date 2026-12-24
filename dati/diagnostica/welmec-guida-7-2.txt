@@ -1,0 +1,280 @@
+### LUNGHEZZA 155289 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+European Cooperation in
+Legal Metrology (WELMEC) e.V.
+Bundesallee 100
+38116 Braunschweig
+Germany
+WELMEC Guide 7.2
+Software Guide
+Version 2026
+For information:
+This Guide is made available for the Working Group Measuring Instruments (European
+Commission expert group E01349) for consideration for future referencing on the Europa Website.
+WELMEC WG7 welcomes any kind of feedback on the WG7 Software
+Guides, which may be sent to the WG7 SG "Evolution of Software Guides"
+(wg7@welmec.org).
+If problems are encountered during software examination due to fundamental changes in these Software Guides, WG7 suggests using Guide 7.2:2025
+as an alternative for a transition period of 18 months after publication of
+these Guides.
+WELMEC e.V., Bundesallee 100, 38116 Braunschweig, Germany.
+Phone: +49 531 592 1980 E-mail: secretary@welmec.org www.welmec.org
+[[PAGINA 2]]
+WELMEC e.V. is a cooperation between the legal metrology authorities of the Member States of the European Un-ion and EFTA. This document is one of a number of Guides
+published by WELMEC e.V. to provide guidance to manufacturers of measuring instruments and to notified bodies
+responsible for conformity assessment of their products.
+The Guides are purely advisory and do not themselves impose any restrictions or additional technical requirements
+beyond those contained in relevant EU Directives. Alternative approaches may be acceptable, but the guidance provided in this document represents the considered view of
+WELMEC e.V. as to the best practice to be followed.
+Published by:
+WELMEC Secretariat
+E-mail: secretary@welmec.org
+Website: www.welmec.org
+[[PAGINA 3]]
+Software Guide
+Contents
+1 TERMINOLOGY ................................................................................................... 5
+1.1 ABBREVIATIONS .............................................................................................. 12
+2 HOW TO USE WELMEC SOFTWARE GUIDES ............................................... 13
+3 CORE REQUIREMENTS ................................................................................... 16
+3.1 R: PROTECTION OF ASSETS ............................................................................. 16
+4 REFERENCES ................................................................................................... 21
+ANNEX I. CHECKLIST ........................................................................................... 22
+ANNEX II. GENERIC ATTACK VECTORS ............................................................. 29
+1. INADMISSIBLE INFLUENCE ON ASSETS VIA SOFTWARE OR PHYSICAL PARTS WITHIN THE
+MEASURING INSTRUMENT ................................................................................. 29
+2. INADMISSIBLE INFLUENCE ON ASSETS VIA EXTERNAL INFLUENCE ON THE EQUIPMENT
+UNDER TEST ................................................................................................... 35
+ANNEX III. INSTRUMENT-SPECIFIC REQUIREMENTS ...................................... 39
+1. STRUCTURE .................................................................................................... 39
+2. WATER METERS ............................................................................................. 41
+3. GAS METERS AND VOLUME CONVERSION DEVICES ............................................ 47
+4. ACTIVE ELECTRICAL ENERGY METERS .............................................................. 55
+5. THERMAL ENERGY METERS ............................................................................. 60
+6. MEASURING SYSTEMS FOR THE CONTINUOUS AND DYNAMIC MEASUREMENT OF
+QUANTITIES OF LIQUIDS OTHER THAN WATER ................................................... 66
+7. WEIGHING INSTRUMENTS ................................................................................. 71
+8. TAXIMETERS ................................................................................................... 77
+9. MATERIAL MEASURES...................................................................................... 82
+10. DIMENSIONAL MEASURING INSTRUMENTS .......................................................... 83
+11. EXHAUST GAS ANALYZERS .............................................................................. 84
+ANNEX IV. SOFTWARE EXAMINATION TEMPLATE .......................................... 85
+ANNEX V. TEST REPORT TEMPLATE ............................................................... 86
+ANNEX VI. REVISION HISTORY ........................................................................... 87
+[[PAGINA 4]]
+FOREWORD
+The Guide in hand implements the core requirements applicable to software-equipped
+measuring instruments based on the essential requirements of the Measuring Instruments Directive (MID) [1] and Non-Automatic Weighing Instrument Directive (NAWID)
+[2]. See WELMEC Guide 7.1 for additional information.
+This Guide gives requirements for measuring instruments, sub-assemblies, components, and software modules with regard to protection. It also provides examination
+guidance on how compliance with these requirements can be checked.
+Although the Guide is oriented on measuring instruments included in the regulations
+of the MID and the Non-Automatic Weighing Instrument Directive (NAWID), the re-quirements are of a general nature and may be applied beyond, e.g., to measuring
+instruments under national regulation.
+[[PAGINA 5]]
+[[VOCE]] acceptable solution
+A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. An acceptable solution provides an example of how a particular requirement may be met. It does not prejudice any other solution that also meets the requirement.
+[[VOCE]] attack vector
+Technical steps taken by an attacker to realize a threat.
+[[VOCE]] attack probability tree (AtPT)
+A graphical representation of a threat and its associated attack vectors highlighting how an attack may be subdivided into intermediate sub-goals/attacks. Note 1: The level of detail of an AtPT is chosen by the assessor. Note 2: Leaf nodes of the tree that are not divided further are referred to as elementary attacks.
+[[VOCE]] assessor
+In this Guide, assessor refers to the person(s) chosen by the manufacturer of a measuring in-strument to perform the risk assessment.
+[[VOCE]] asset
+Anything that has value to the organization, and which therefore requires protection. Note 1: Assets are assigned one or more of the following security properties: availability, integrity, authenticity. Note 2: The essential requirements of the MID and NAWID must be examined to determine which assets are of value from a legal metrology per-spective, see Guide 7.1. Note 3: Assets can be properties of measuring instruments which shall be protected.
+[[VOCE]] audit trail
+Continuous data containing a time stamped in-formation record of events, e.g., changes in the values of the parameters of a measuring instrument or software updates, or other activities that are legally relevant and which are critical for the metrological characteristics.
+
+[[PAGINA 5]]
+The terminology explained in this chapter describes the vocabulary as used in this
+Guide. References to a standard or to any other source are given if the definition is
+completely or in essential parts taken from it.
+1 Terminology
+Source Term
+Guide 7.2:2025 acceptable solution
+attack vector
+attack probability
+tree (AtPT)
+assessor
+ISO/IEC asset
+27005:2022
+D31:2023 audit trail
+Definition
+A design or a principle of a software module or
+hardware unit, or of a feature that is considered to comply with a particular requirement.
+An acceptable solution provides an example of
+how a particular requirement may be met. It
+does not prejudice any other solution that also
+meets the requirement.
+Technical steps taken by an attacker to realize
+a threat.
+A graphical representation of a threat and its
+associated attack vectors highlighting how an
+attack may be subdivided into intermediate
+sub-goals/attacks.
+Note 1: The level of detail of an AtPT is chosen by the assessor.
+Note 2: Leaf nodes of the tree that are not divided further are referred to as elementary attacks.
+In this Guide, assessor refers to the person(s)
+chosen by the manufacturer of a measuring in-strument to perform the risk assessment.
+Anything that has value to the organization,
+and which therefore requires protection.
+Note 1: Assets are assigned one or more of
+the following security properties:
+availability, integrity, authenticity.
+Note 2: The essential requirements of the
+MID and NAWID must be examined
+to determine which assets are of
+value from a legal metrology per-spective, see Guide 7.1.
+Note 3: Assets can be properties of measuring instruments which shall be protected.
+Continuous data containing a time stamped in-formation record of events, e.g., changes in
+the values of the parameters of a measuring
+instrument or software updates, or other activities that are legally relevant and which are critical for the metrological characteristics.
+[[PAGINA 6]]
+[[VOCE]] authentication
+Checking of the declared or alleged identity of a user, process, or measuring instrument. Note: This may be necessary when checking that downloaded software originates from the owner of the certificate.
+[[VOCE]] authenticity
+The asset that was retrieved, received, or loaded corresponds to the same asset that was previously stored, transmitted or processed by the authorized entity. Note: The authorized entity is either the LR SW within the measuring instrument, or, when a software update is per-formed, the manufacturer.
+[[VOCE]] availability
+The asset can be retrieved, received, or loaded within the required time frame when necessary for its metrological purpose.
+[[VOCE]] checking facility
+Facility that is incorporated in a measuring in-strument and which enables a significant de-fect to be detected and acted upon. Note: “Acted upon” refers to any adequate response by the measuring instrument (luminous signal, acoustic signal, prevention of the measurement process, etc.).
+[[VOCE]] communication Interface
+Physical part of an instrument that enables in-formation to be passed between measuring in-struments, components of measuring instruments or other external systems. Note 1: Communication interfaces can be wired, optical, radio, etc. communication and they are usually designed to use a specific protocol. Note 2: This definition does not include communication between software modules, see software interface.
+[[VOCE]] component
+Identifiable hardware part of an instrument that performs a specific function or functions, and that can be separately evaluated in accordance with WELMEC Guide 8.8, and the specific metrological and technical performance requirements as specified in the relevant WEL- MEC Guide for that component.
+[[VOCE]] custom solution
+A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. A custom solution can be implemented by the manufacturer if there is no acceptable solution available. The suitability is proven by a risk assessment.
+
+[[PAGINA 6]]
+D31:2023 authentication
+authenticity
+availability
+D31:2023 checking facility
+Adapted from communication
+D31:2023 Interface
+Adapted from component
+D31:2023
+custom solution
+Checking of the declared or alleged identity of
+a user, process, or measuring instrument.
+Note: This may be necessary when checking that downloaded software originates from the owner of the certificate.
+The asset that was retrieved, received, or
+loaded corresponds to the same asset that
+was previously stored, transmitted or processed by the authorized entity.
+Note: The authorized entity is either the LR
+SW within the measuring instrument,
+or, when a software update is per-formed, the manufacturer.
+The asset can be retrieved, received, or
+loaded within the required time frame when
+necessary for its metrological purpose.
+Facility that is incorporated in a measuring in-strument and which enables a significant de-fect to be detect
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 1668)
+onformity assessment of their products.
+The Guides are purely advisory and do not themselves impose any restrictions or additional technical requirements
+beyond those contained in relevant EU Directives. Alternative approaches may be acceptable, but the guidance provided in this document represents the considered view of
+WELMEC e.V. as to the best practice to be followed.
+Published by:
+WELMEC Secretariat
+E-mail: secretary@welmec.org
+Website: www.welmec.org
+[[PAGINA 3]]
+Software Guide
+Contents
+1 TERMINOLOGY ................................................................................................... 5
+1.1 ABBREVIATIONS .............................................................................................. 12
+2 HOW TO USE WELMEC SOFTWARE GUIDES ............................................... 13
+3 CORE REQUIREMENTS ................................................................................... 16
+3.1 R: PROTECTION OF ASSETS ............................................................................. 16
+4 REFERENCES ................................................................................................... 21
+ANNEX I. CHECKLIST ........................................................................................... 22
+ANNEX II. GENERIC ATTACK VECTORS ............................................................. 29
+1. INADMISSIBLE INFLUENCE ON ASSETS VIA SOFTWARE OR PHYSICAL PARTS WITHIN THE
+MEASURING INSTRUMENT ................................................................................. 29
+2. INADMISSIBLE INFLUENCE ON ASSETS VIA EXTERNAL INFLUENCE ON THE EQUIPMENT
+UNDER TEST ................................................................................................... 35
+ANNEX III. INSTRUMENT-SPECIFIC REQUIREMENTS ...................................... 39
+1. STRUCTURE .................................................................................................... 39
+2. WATER METERS ............................................................................................. 41
+3. GAS METERS AND VOLUME CONVERSION DEVICES ............................................ 47
+4. ACTIVE ELECTRICAL ENERGY METERS .............................................................. 55
+5. THERMAL ENERGY METERS ............................................................................. 60
+6. MEASURING SYSTEMS FOR THE CONTINUOUS AND DYNAMIC MEASUREMENT OF
+QUANTITIES OF LIQUIDS OTHER THAN WATER ................................................... 66
+7. WEIGHING INSTRUMENTS ................................................................................. 71
+8. TAXIMETERS ................................................................................................... 77
+9. MATERIAL MEASURES...................................................................................... 82
+10. DIMENSIONAL MEASURING INSTRUMENTS .......................................................... 83
+11. EXHAUST GAS ANALYZERS .............................................................................. 84
+ANNEX IV. SOFTWARE EXAMINATION TEMPLATE .......................................... 85
+ANNEX V. TEST REPORT TEMPLATE ............................................................... 86
+ANNEX VI. REVISION HISTORY ........................................................................... 87
+[[PAGINA 4]]
+FOREWORD
+The Guide in hand implements the core requirements applicable to software-equipped
+measuring instruments based on the essential requirements of the Measuring Instruments Directive (MID) [1] and Non-Automatic Weighing Instrument Directive (NAWID)
+[2]. See WELMEC Guide 7.1 for additional information.
+This Guide gives requirements for measuring instruments, sub-assemblies, components, and software modules with regard to protection. It also provides examination
+guidance on how compliance with these requirements can be checked.
+Although the Guide is oriented on measuring instruments included in the regulations
+of the MID and the Non-Automatic Weighing Instrument Directive (NAWID), the re-quirements are of a general nature and may be applied beyond, e.g., to measuring
+instruments under national regulation.
+[[PAGINA 5]]
+[[VOCE]] acceptable solution
+A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. An acceptable solution provides an example of how a particular requirement may be met. It does not prejudice any other solution that also meets the requirement.
+[[VOCE]] attack vector
+Technical steps taken by an attacker to realize a threat.
+[[VOCE]] attack probability tree (AtPT)
+A graphical representation of a threat and its associated attack vectors highlighting how an attack may be subdivided into intermediate sub-goals/attacks. Note 1: The level of detail of an AtPT is chosen by the assessor. Note 2: Leaf nodes of the tree that are not divided further are referred to as elementary attacks.
+[[VOCE]] assessor
+In this Guide, assess
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 152436)
+grams,
+o it does not allow to change the environment of the legally relevant application, etc.
+• This includes that the access prevention shall be preset and not the result of a re-spective subsequent configuration of these components.
+• The software environment is invariable and there are no internal or external means
+for programming or changing the software in its embedded status.
+• Software download is allowed if implemented according to this guide, see also generic attack vector IID1.
+[[PAGINA 84]]
+11. Exhaust Gas Analyzers
+Exhaust Gas Analyzers are subject to regulations in MID. The specific requirements
+are in Annex MI-010. Neither these specific requirements nor any normative documents have yet been taken into consideration.
+Missing clauses will be filled in if considered necessary in the future.
+11.1. Assignment of risk class
+For the present, according to the result of the WELMEC WG 7 questionnaire (2004)
+and subject to future decisions of the responsible WELMEC Working Group, the following risk class should be applied if software examinations based on this guide are
+carried out for (software-controlled) exhaust gas analyzers:
+• Risk class B for embedded systems
+• Risk class C for all other systems and totalizers
+The embedded IT system is characterized as follows:
+• The software is exclusively constructed for the measuring purpose. Additional functions for securing software and data, for transmitting data and for downloading software are considered constructed for the measuring purpose.
+• The user interface is dedicated to the measuring purpose, i.e., it is normally in an
+operating mode subject to legal control. Switching to an operating mode not subject
+to legal control is possible.
+• An operating system (OS) or subsystems of it may be included
+o if all communication is under control of legally relevant software,
+o it does not allow loading or changing modules, parameters or data or running programs,
+o it does not allow to change the environment of the legally relevant application, etc.
+• This includes that the access prevention shall be preset and not the result of a re-spective subsequent configuration of these components.
+• The software environment is invariable and there are no internal or external means
+for programming or changing the software in its embedded status.
+• Software download is allowed if implemented according to this guide, see also generic attack vector IID1.
+[[PAGINA 85]]
+Annex IV. Software Examination Template
+The software examination template, also applicable to risk assessments in accordance
+with Guide 7.6, is available as a separate Excel file on the WELMEC website here9.
+This template may be used by manufacturers and examiners alike.
+https://www.welmec.org/welmec/documents/guides/7.2/2026/WELMEC_Guide_7.2_2026_Annex_IV_Software_Examination_Template.xlsm
+[[PAGINA 86]]
+Annex V. Test Report Template
+A unified test report template for software examination, also applicable to risk assessments in accordance with Guide 7.6, is available as a separate Excel file on the WEL-
+MEC website here10. This template may be used by manufacturers and examiners
+alike.
+https://www.welmec.org/welmec/documents/guides/7.2/2026/WELMEC_Guide_7.2_2026_Annex_V_Test_Re-port_Template.docx
+[[PAGINA 87]]
+Annex VI. Revision History
+No. Date Significant Changes
+1 June 2026 Guide first issued.

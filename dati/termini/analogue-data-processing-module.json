@@ -8,7 +8,46 @@
   "ambiti": [
     "Caratteristiche degli strumenti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r106-1",
+      "riferimento": "voce 0.2.6.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "odules of a weighing instrument are subject to specified partial error limits Note: Typical modules of an automatic weighing instrument are: load cell, indicator, analogue or digital data processing device, weighing module, terminal, primary display. 0.2.6.1 load cell force transducer which, after taking into account the effects of the acceleration of gravity and air buoyancy at the location of its use, measures mass by converting the measured quantity (mass) into another measured quantity (output) [OIML R 60:2000 [6]] load cells equipped with electronics containing amplifier and analogue-to-digital conversion (ADC) and data processing (optionally) are called digital load cells",
+        "definizione": "0.2.6.2 analogue data processing module module that performs the analogue-to-digital conversion of the output signal of the load sensor, further processes the data, and supplies the weighing result in a digital format via a digital interface without displaying it",
+        "dopo": "0.2.6.3 digital data processing module module that further processes the data, and supplies the weighing result in a digital format via a digital interface without displaying it 0.2.6.4 indicator electronic device of an instrument that may perform the analogue-to-digital conversion of the output signal of the load cell, further processes the data, and displays the weighing result 0.2.6.5 weighing module part of the weighing instrument that comprises all mechanical and electronic devices (i.e. load receptor, load cell, and the analogue data processing device) but that does not have the means to display the weighing results it may optionally have devices for further processing (digital) data 0",
+        "posizione_caratteri": [
+          18330,
+          18594
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "0.2.6.2 analogue data processing module module that performs the analogue-to-digital conversion of the output signal of the load sensor, further processes the data, and supplies the weighing result in a digital format via a digital interface without displaying it",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "modulo di elaborazione dati analogici modulo che esegue la conversione analogico-digitale del segnale di uscita del sensore di carico, elabora ulteriormente i dati e fornisce il risultato di pesatura in forma digitale attraverso un'interfaccia digitale senza visualizzarlo",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r106-1-e11.pdf",
+        "sha256_documento": "8e65cc537ef7f51c25f4bcd5660d5ef7e8cad4f56f01299c9233cc4c4717ee0d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il modulo che converte in digitale il segnale del sensore di carico, elabora i dati e fornisce il risultato.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r106-1 (voce 0.2.6.2)"
     }
   ],
   "termine_tradotto": {

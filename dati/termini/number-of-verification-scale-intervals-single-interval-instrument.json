@@ -9,7 +9,46 @@
   "ambiti": [
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r051-1",
+      "riferimento": "voce T.3.3.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ble equilibrium Condition of the instrument such that the printed or stored weighing values show no more than two adjacent values with one of them being the final weight value. T.3.2.6 Critical points Test load values at which the maximum permissible error changes. T.3.3 Scale divisions T.3.3.1 Actual scale interval, d Value expressed in units of mass of: ▪ the difference between the values corresponding to two consecutive scale marks, for analog indication; or ▪ the difference between two consecutive indicated values, for digital indication. T.3.3.2 Verification scale interval, e Value, expressed in units of mass, used for the classification and verification of an instrument.",
+        "definizione": "T.3.3.3 Number of verification scale intervals (single-interval instrument) Quotient of the maximum capacity and the verification scale interval: n = Max / e",
+        "dopo": "T.3.3.4 Multi-interval instrument Instrument having one weighing range which is divided into partial weighing ranges each with different scale intervals, with the weighing range determined automatically according to the load applied, both on increasing and decreasing loads. T.3.3.5 Multiple range instrument Instrument having two or more weighing ranges with different maximum capacities and different scale intervals for the same load receptor, each range extending from zero to its maximum capacity. T.3.4 Operational characteristics T.3.4.1 Rate of operation Number of loads weighed automatically per unit of time. T.3.4.2 Warm-up time Time between the moment at which power is applied to the ins",
+        "posizione_caratteri": [
+          28874,
+          29032
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.3.3 Number of verification scale intervals (single-interval instrument) Quotient of the maximum capacity and the verification scale interval: n = Max / e",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Numero di divisioni di verifica (strumento a campo unico) Quoziente tra la portata massima e la divisione di verifica: n = Max / e",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r051-1-e06.pdf",
+        "sha256_documento": "818f0a8d3e89010578b79080f83921cce16f14dce6a88607a791fbc87f47debd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Portata massima divisa per la divisione di verifica: n = Max / e, per uno strumento a campo unico.",
     "etichetta": "spiegazione della redazione",
@@ -37,6 +76,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r051-1 (voce T.3.3.3)"
     }
   ],
   "importanza": {
@@ -52,5 +95,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Numero di divisioni di verifica (strumento a campo unico)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

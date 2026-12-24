@@ -8,7 +8,84 @@
   "ambiti": [
     "Misurazione"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.49",
+      "pagina": 52,
+      "estratto_fonte": {
+        "prima": "standard measurement uncertainties, while it is lower for positive covariance or higher for negative covariance. 2.48 measurement model model of measurement model mathematical relation among all quantities known to be involved in a measurement NOTE 1 A general form of a measurement model is the equation h(Y, X 1 , …, X n ) = 0, where Y, the output quantity in the measurement model, is the measurand, the quantity value of which is to be inferred from information about input quantities in the measurement model X , …, X . 1 n NOTE 2 In more complex cases where there are two or more output quantities in a measurement model, the measurement model consists of more than one equation.",
+        "definizione": "2.49 measurement function function of quantities, the value of which, when calculated using known quantity values for the input quantities in a measurement model, is a measured quantity value of the output quantity in the measurement model NOTE 1 If a measurement model h(Y, X 1 , …, X n ) = 0 can explicitly be written as Y = f(X , …, X ), where Y is the 1 n output quantity in the measurement model, the function f is the measurement function. More generally, f may symbolize an algorithm, yielding for input quantity values x , …, x a corresponding unique output quantity value 1 n y = f(x , …, x ). 1 n NOTE 2 A measurement function is also used to calculate the measurement uncertainty associated with the measured quantity value of Y.",
+        "dopo": "2.50 input quantity in a measurement model input quantity quantity that must be measured, or a quantity, the value of which can be otherwise obtained, in order to calculate a measured quantity value of a measurand EXAMPLE When the length of a steel rod at a specified temperature is the measurand, the actual temperature, the length at that actual temperature, and the linear thermal expansion coefficient of the rod are input quantities in a measurement model. NOTE 1 An input quantity in a measurement model is often an output quantity of a measuring system. NOTE 2 Indications, corrections and influence quantities can be input quantities in a measurement model. 2.51 output quantity in a measurem",
+        "posizione_caratteri": [
+          81088,
+          81829
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.49 measurement function function of quantities, the value of which, when calculated using known quantity values for the input quantities in a measurement model, is a measured quantity value of the output quantity in the measurement model",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "funzione di misura funzione di grandezze il cui valore, calcolato usando valori noti delle grandezze d'ingresso in un modello di misura, è un valore misurato della grandezza d'uscita nel modello di misura",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g019",
+      "riferimento": "voce 2.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "he original reference should be consulted if necessary. In some cases, Notes have been included here when it is felt that they are important to the understanding of the definition. 2.1 quantity (VIM3 1.1) property of a phenomenon, body or substance, where the property has a magnitude that can be expressed as a number and a reference 2.2 quantity value (VIM3 1.19) number and reference together expressing magnitude of a quantity 2.3 true quantity value (VIM3 2.11) quantity value consistent with the definition of a quantity 2.4 measurand (VIM3 2.3) quantity intended to be measured 2.5 measurement model (VIM3 2.48) mathematical relation among all quantities known to be involved in a measurement",
+        "definizione": "2.6 measurement function (VIM3 2.49) function of quantities, the value of which, when calculated using known quantity values for the input quantities in a measurement model, is a measured quantity value of the output quantity in the measurement model",
+        "dopo": "2.7 measured quantity value (VIM3 2.10) quantity value representing a measurement result 2.8 measurement uncertainty (VIM3 2.26) non-negative parameter characterizing the dispersion of the quantity values being attributed to a measurand, based on the information used Note (not in VIM3): In GUM Supplement JCGM 104 [4], measurement uncertainty is described as a measure of how well the essentially unique true value of a measurand is believed to be known. 2.9 measurement result (VIM3 2.9) set of quantity values being attributed to a measurand together with any other available relevant information 2.10 measurement error (VIM3 2.16) measured quantity value minus a reference quantity v",
+        "posizione_caratteri": [
+          15217,
+          15468
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.6 measurement function (VIM3 2.49) function of quantities, the value of which, when calculated using known quantity values for the input quantities in a measurement model, is a measured quantity value of the output quantity in the measurement model",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "funzione di misura (VIM3 2.49) di quantitÃ, il cui valore, quando calcolato utilizzando valori di quantitÃ noti per le quantitÃ di input in un modello di misura, Ã ̈ un valore di quantitÃ misurato della quantitÃ di output nel modello di misura",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g019-e17.pdf",
+        "sha256_documento": "1751fbafbd3ca3486c930479dc849659a33b2533e2d2ca95e89f09bd57922a28"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la funzione che, dai valori delle grandezze d'ingresso, dà il valore misurato.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +117,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.49)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g019 (voce 2.6)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -56,5 +145,37 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.503,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "grandezza",
+          "grandezze",
+          "ingresso",
+          "usando",
+          "uscita"
+        ],
+        "solo_nella_seconda": [
+          "input",
+          "output",
+          "quando",
+          "quantita",
+          "utilizzando",
+          "vim3"
+        ],
+        "termine": "funzione-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.49",
+        "fonte_2": "oiml-g019",
+        "riferimento_2": "voce 2.6",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

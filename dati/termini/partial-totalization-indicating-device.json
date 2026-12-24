@@ -8,7 +8,84 @@
   "ambiti": [
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r050-1",
+      "riferimento": "voce 2.4.2.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "are not primary indications 2.4.2 types of indicating device 2.4.2.1 instantaneous load indicating device device that indicates the percentage of the maximum capacity, Max, or the mass of the load acting on the weighing module at a given time 2.4.2.2 flowrate indicating device device that indicates the instantaneous flowrate either as the mass of the product conveyed in unit of time or as a percentage of the maximum flowrate 2.4.2.3 totalization indicating device device that receives information from the totalization device and indicates the mass of the loads conveyed 2.4.2.4 general totalization indicating device device that indicates the overall total of the mass of all the loads conveyed",
+        "definizione": "2.4.2.5 partial totalization indicating device device that indicates the mass of the loads conveyed over a limited period",
+        "dopo": "2.4.2.6 supplementary totalization indicating device indicating device with a scale interval greater than that of the general totalization indicating device and intended to indicate the mass of the loads conveyed over a fairly long period of operation 2.4.2.7 whole belt totalization indicating device totalization indicating device in which the indication of mass of loads conveyed is updated once in each belt revolution (i.e. at the same point in each belt revolution) 2.4.3 printout hard copy of the measurement results produced from a printer 2.4.4 reading 2.4.4.1 reading by simple juxtaposition reading of the weighing result by simple juxtaposition of consecutive figures giving",
+        "posizione_caratteri": [
+          31612,
+          31734
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.4.2.5 partial totalization indicating device device that indicates the mass of the loads conveyed over a limited period",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "dispositivo indicatore di totalizzazione parziale dispositivo che indica la massa dei carichi trasportati in un periodo limitato",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r050-1-e14.pdf",
+        "sha256_documento": "d18ee16ac2733525d5e71b7ad84ad2fb7bfbb50cc24a6300ededeea702c35914"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r107-1",
+      "riferimento": "voce T.4.3.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ications. T.4.2 Methods of indication T.4.2.1 Analog indication Indication allowing the determination of equilibrium position to a fraction of the scale interval. T.4.2.2 Digital indication Indication providing the weighing results in a digitized form. T.4.2.3 Printout Hardcopy of the weighing result produced from a printer. T.4.3 Totalization indicating device Device that indicates the sum of the weight values of consecutive loads weighed and discharged to bulk. T.4.3.1 Principal totalization indicating device Totalization indicating device that indicates the sum of the weight values of all consecutive loads weighed and discharged to bulk. This device is not resettable to zero by the user.",
+        "definizione": "T.4.3.2 Partial totalization indicating device Totalization indicating device that indicates the sum of the weight values of a limited number of consecutive loads delivered to bulk. This device is resettable to zero by the user.",
+        "dopo": "T.4.3.3 Supplementary totalization indicating device Totalization indicating device with a scale interval greater than that of the principal totalization indicating device and indicating the sum of the weight values of consecutive loads weighed over a long period of time. This device may be resettable to zero by the user. T.4.3.4 Control indicating device Device indicating the value of the load on the load receptor and enabling the use of the instrument as a control instrument to weigh discrete loads for control purposes. T.4.4 Reading T.4.4.1 Reading by simple juxtaposition Reading of the weighing result by simple juxtaposition of consecutive figures giving the result, without the need for",
+        "posizione_caratteri": [
+          29305,
+          29534
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.4.3.2 Partial totalization indicating device Totalization indicating device that indicates the sum of the weight values of a limited number of consecutive loads delivered to bulk. This device is resettable to zero by the user.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Dispositivo indicatore di totalizzazione parziale Dispositivo indicatore di totalizzazione che indica la somma dei valori di peso di un numero limitato di carichi consecutivi scaricati alla rinfusa. L'utilizzatore può azzerarlo.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r107-1-e07.pdf",
+        "sha256_documento": "cb55442a215d06bb37deef009ea78a837b5c08c0567ea555058905d7d154f92d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il dispositivo che indica la massa dei carichi trasportati in un periodo limitato.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r050-1 (voce 2.4.2.5)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r107-1 (voce T.4.3.2)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -59,5 +148,39 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.401,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "massa",
+          "periodo",
+          "trasportati"
+        ],
+        "solo_nella_seconda": [
+          "azzerarlo",
+          "consecutivi",
+          "numero",
+          "peso",
+          "puo",
+          "rinfusa",
+          "scaricati",
+          "somma",
+          "utilizzatore",
+          "valori"
+        ],
+        "termine": "partial-totalization-indicating-device",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.4.2.5",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.4.3.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

@@ -1,0 +1,252 @@
+### LUNGHEZZA 96110 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML R 61-1
+R ECOMMENDATION Edition 2017 (E)
+Automatic gravimetric filling instruments.
+Part 1: Metrological and technical requirements
+Doseuses pondérales à fonctionnement automatique.
+Partie 1: Exigences métrologiques et techniques
+)E(
+7102
+ORGANISATION INTERNATIONALE
+noitidE
+DE MÉTROLOGIE LÉGALE
+1-16
+R
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ......................................................................................................................................................5
+Part 1 – Metrological and technical requirements ...................................................................................6
+1 Introduction .....................................................................................................................................6
+2 Scope .................................................................................................................................................6
+3 Terms and definitions .....................................................................................................................6
+3.1 General definitions .........................................................................................................................6
+3.2 Categories of instruments ...............................................................................................................7
+3.3 Construction ...................................................................................................................................8
+3.4 Metrological characteristics .........................................................................................................13
+3.5 Indications and errors ...................................................................................................................14
+3.6 Influences and reference conditions .............................................................................................17
+3.7 Tests .............................................................................................................................................17
+3.8 Abbreviations and symbols ..........................................................................................................18
+3.9 Equations ......................................................................................................................................19
+4 Metrological requirements ...........................................................................................................19
+4.1 Units of measurement ..................................................................................................................19
+4.2 Accuracy classes ..........................................................................................................................19
+4.3 Error limits ...................................................................................................................................19
+4.4 Product reference quantity correction (3.4.2)...............................................................................21
+4.5 Error limits for multi-load AGFIs ................................................................................................21
+4.6 Minimum capacity value, Min .....................................................................................................21
+4.7 Rated minimum fill, Minfill .........................................................................................................21
+4.8 Influence factors ...........................................................................................................................22
+5 Technical requirements ................................................................................................................24
+5.1 Suitability for use .........................................................................................................................24
+5.2 Security of operation ....................................................................................................................24
+5.3 Indication of weighing results ......................................................................................................24
+5.4 Fill setting device .........................................................................................................................25
+5.5 Final feed cut-off device ..............................................................................................................25
+5.6 Feeding device .............................................................................................................................25
+5.7 Load receptor ...............................................................................................................................25
+5.8 Zero-setting and tare devices .......................................................................................................25
+5.9 Data storage..................................................................................................................................27
+5.10 Software .......................................................................................................................................28
+5.11 Equilibrium mechanism ...............................................................................................................29
+5.12 Descriptive markings ...................................................................................................................29
+5.13 Verification marks ........................................................................................................................31
+6 Requirements for AGFIs with respect to their environment ....................................................31
+6.1 General .........................................................................................................................................31
+6.2 Performance under rated operating conditions.............................................................................31
+6.3 Disturbance tests ..........................................................................................................................31
+6.4 Acting upon a significant fault .....................................................................................................31
+6.5 Durability .....................................................................................................................................32
+6.6 Application ...................................................................................................................................32
+6.7 Influence factors ...........................................................................................................................32
+6.8 Indicator display test ....................................................................................................................32
+6.9 Warm-up time ..............................................................................................................................32
+6.10 Interfaces ......................................................................................................................................32
+[[PAGINA 4]]
+7 Examination and tests ...................................................................................................................33
+7.1 General .........................................................................................................................................33
+7.2 Examination .................................................................................................................................33
+7.3 Performance tests .........................................................................................................................33
+8 Metrological controls ....................................................................................................................33
+8.1 General .........................................................................................................................................33
+8.2 Type evaluation ............................................................................................................................34
+8.3 Initial verification .........................................................................................................................37
+8.4 Subsequent verification ................................................................................................................37
+8.5 In-service inspection ....................................................................................................................37
+Annex A: Frequency of automatic zero-setting and taring ...................................................................38
+Annex B: Requirements for software controlled instruments ...............................................................39
+Bibliography ...............................................................................................................................................43
+[[PAGINA 5]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national
+metrological services, or related organizations, of its Member States. The main categories of OIML
+publications are:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods and
+equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are intended to
+harmonize and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are intended to give
+guidelines for the application of certain requirements to legal metrology; and
+• International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Technical Committees or
+Subcommittees which comprise representatives from the Member States. Certain international and regional
+institutions also participate on a consultation basis. Cooperative agreements have been established between the
+OIML and certain institutions, such as ISO and the IEC, with the objective of avoiding contradictory
+requirements. Consequently, manufacturers and users of measuring instruments, test laboratories, etc. may
+simultaneously apply OIML publications and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E) and
+translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are
+intended to provide information and advice, and are written solely from the viewpoint of their author, without
+the involvement of a Technical Committee or Subcommittee, nor that of the International Committee of Legal
+Metrology. Thus, they do not necessarily represent the views of the OIML.
+This publication – reference OIML R 61-1, Edition 2017 – was developed by Technical Subcommittee
+TC 9/SC 2 Automatic weighing instruments. It was approved for final publication by the International
+Committee of Legal Metrology in October 2017 and will be submitted to the International Conference on Legal
+Metrology in 2020 for formal sanction. It supersedes the previous edition of R 61 dated 200
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 13206)
+he metrological and technical requirements, metrological controls and tests
+for automatic gravimetric filling instruments (hereafter referred to as “AGFIs”) which produce a predetermined
+mass of individual fills of products from one or more loads by automatic weighing.
+Note 1: OIML R 61 places no constraint on the maximum or minimum capacities of the AGFIs for which
+OIML R 61 is applicable.
+Note 2: AGFIs may also be required to comply with other OIML Recommendations.
+3 Terms and definitions
+The terminology used in OIML R 61 conforms to the International Vocabulary of Basic and General Terms in
+Metrology (VIM) [1], the International Vocabulary of Legal Metrology (VIML) [2], D 11 General requirements
+for measuring instruments - Environmental conditions [3], R 76 Non-automatic weighing instruments [6], and
+to D 31 General requirements for software controlled measuring instruments [9]. In addition, for the purposes
+of R 61, the following definitions apply.
+3.1 General definitions
+Note: Where the term “mass” is used in this Recommendation, it concerns the “conventional mass” or
+“conventional value of the result of weighing in air” according to R 111 [4] and D 28 [8].
+load, L
+amount of product that is currently introducing the force on the load receptor
+fill
+one load, or several loads combined, that make up the predetermined mass
+weight
+quantity representing the force resulting from the effect of gravity on a load
+Note: In OIML R 61 “weight” is preferably used for an embodiment (= material measure) of mass that is
+regulated in regard to its physical and metrological characteristics.
+weighing
+process of determining the mass of a load using the effect of gravity on that load
+[[PAGINA 7]]
+weighing instrument
+measuring instrument used to determine the mass of a body by using the action of gravity on the body
+Note: According to its method of operation, a weighing instrument is classified as an automatic (3.2.1) or
+non-automatic instrument.
+measurement result (VIM 2.9 [1])
+set of quantity values being attributed to a measurand together with any other available relevant information
+metrologically relevant device
+any device, module, part, component or function of an instrument that may influence the weighing result or
+any other primary indication that is considered to be metrologically relevant
+audit trail (OIML D 31 [9])
+continuous data file containing a time stamped information record of events, e.g. changes in the values of the
+parameters of a device or software updates, or other activities that are legally relevant and which may influence
+the metrological characteristics
+3.2 Categories of instruments
+automatic weighing instrument
+weighing instrument that operates without the intervention of an operator and following a predetermined
+program of automatic processes characteristic for the instrument
+automatic gravimetric filling instrument (AGFI)
+automatic weighing instrument intended to fill containers with a predetermined and virtually constant mass of
+product from bulk (including liquid material) by automatic weighing, and which comprises essentially
+automatic feeding device(s) associated with weighing module(s) and the appropriate control and discharge
+devices. Types of AGFI include those described in 3.2.2.1–3.2.2.2
+3.2.2.1
+multi-load AGFI
+cumulative or selective combination AGFI
+3.2.2.1.1
+selective combination weighing instrument
+AGFI comprising more than one weighing module and which computes an appropriate combination of the
+loads and combines them into one fill
+3.2.2.1.2
+cumulative weighing instrument
+AGFI comprising one weighing module with the facility to apply more than one weighing cycle for the
+composition of the desired fill
+3.2.2.2
+subtractive weighing instrument
+AGFI for which the fill is determined by controlling the output feed from the weigh hopper
+[[PAGINA 8]]
+3.3 Construction
+Note: In OIML R 61 the term “device” is applied to any part of the AGFI which uses any means to perform
+one or more specific functions irrespective of the physical realization e.g. by a mechanism or a key
+initiating an operation; the device may be a small part or a major portion of the AGFI.
+Principal parts
+3.3.1.1
+load receptor
+part of the instrument intended to receive the load
+3.3.1.2
+feeding device
+device which provides a supply of product from bulk to the weighing module that may operate in one or more
+stages
+3.3.1.3
+control device
+device that controls the operation of the feeding process and that may incorporate software functions
+3.3.1.3.1
+feed control device
+device which regulates the rate of feed of the feeding device
+3.3.1.3.2
+fill setting device
+device which allows the setting of the preset mass value of the fill
+3.3.1.3.3
+final feed cut-off device
+device which controls the cut-off of the final feed so that the average value of the mass of the fills corresponds
+to the preset value
+Note: The final feed cut-off device may include a correction device for the material feed into the weighing
+module.
+3.3.1.3.4
+correction d
+
+### PRIMA OCCORRENZA DI 'terms and definitions' (pos 1025)
+.........................................................5
+Part 1 – Metrological and technical requirements ...................................................................................6
+1 Introduction .....................................................................................................................................6
+2 Scope .................................................................................................................................................6
+3 Terms and definitions .....................................................................................................................6
+3.1 General definitions .........................................................................................................................6
+3.2 Categories of instruments ...............................................................................................................7
+3.3 Construction ...................................................................................................................................8
+3.4 Metrological characteristics .........................................................................................................13
+3.5 Indications and errors ...................................................................................................................14
+3.6 Influences and reference conditions .............................................................................................17
+3.7 Tests .............................................................................................................................................17
+3.8 Abbreviations and symbols ..........................................................................................................18
+3.9 Equations ......................................................................................................................................19
+4 Metrological requirements ...........................................................................................................19
+4.1 Units of measurement ..................................................................................................................19
+4.2 Accuracy classes ..........................................................................................................................19
+4.3 Error limits ...................................................................................................................................19
+4.4 Product reference quantity correction (3.4.2)...............................................................................21
+4.5 Error limits for multi-load AGFIs ................................................................................................21
+4.6 Minimum capacity value, Min .....................................................................................................21
+4.7 Rated minimum fill, Minfill .........................................................................................................21
+4.8 Influence factors ...........................................................................................................................22
+5 Technical requirements ................................................................................................................24
+5.1 Suitability for use .........................................................................................................................24
+5.2 Security of operation ....................................................................................................................24
+5.3 Indication of weighing results ......................................................................................................24
+5.4 Fill setting device .........................................................................................................................25
+5.5 Final feed cut-off device ..............................................................................................................25
+5.6 Feeding device .............................................................................................................................25
+5.7 Load receptor ...............................................................................................................................25
+5.8 Zero-setting and tare devices .......................................................................................................25
+5.9 Data storage..................................................................................................................................27
+5.10 Software .......................................................................................................................................28
+5.11 Equilibrium mechanism ...............................................................................................................29
+5.12 Descriptive markings .................

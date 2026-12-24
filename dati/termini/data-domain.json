@@ -6,7 +6,236 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"data domain\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "ific metrological and technical performance requirements as specified in the relevant Recommendation cryptographic certificate dataset containing the public key belonging to a measuring instrument or a person plus a unique identification of the subject, e.g. serial number of the measuring instrument or name or Personal Identification Number (PIN) of the person, plus a date of expiry, plus a trusted party signature Note: The trusted party signature binds the public key to the unique identification of the subject. cryptographic means means such as encryption and decryption with the purpose of providing confidentiality, or hashes and signatures (see 3.2.14) to ensure integrity and authenticity",
+        "definizione": "data domain location in memory that each program needs for processing data",
+        "dopo": "Note: Data domains may belong to one software module only, or to several. device-specific parameter legally relevant parameter with a value that depends on the individual instrument, component and/or module(s) subject to legal control Note 1: Device-specific parameters comprise adjustment parameters (e.g. span adjustment or other adjustments or corrections) and configuration parameters (e.g. maximum value, minimum value, units of measurement, etc.). Note 2: See also 6.2.3.4. adapted from [OIML V 1:2022, 4.12] digital data processing unit part of a measuring instrument which only receives digital input data and generates digital output data digital signature software means which",
+        "posizione_caratteri": [
+          3525,
+          3600
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "data domain location in memory that each program needs for processing data",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "posizione del dominio dei dati nella memoria di cui ogni programma ha bisogno per il trattamento dei dati",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-1",
+      "riferimento": "Terminology, voce \"data domain\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "ot include communication between software modules, see software interface. Identifiable hardware part of an instrument that performs a specific function or functions, and that can be separately evaluated in accordance with WELMEC Guide 8.8, and the specific metrological and technical performance requirements as specified in the relevant WELMEC Guide for that component. [[VOCE]] custom solution A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. A custom solution can be implemented by the manufacturer if there is no acceptable solution available. The suitability is proven by a risk assessment.",
+        "definizione": "[[VOCE]] data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several.",
+        "dopo": "[[VOCE]] device-specific parameter Legally relevant parameter with a value that depends on the individual instrument, component and/or module(s) subject to legal control. [[VOCE]] event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software. [[VOCE]] fault Difference between the error of indication and the intrinsic error of a measuring instrument. Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic measuring instrument. Note 2: From the definition it follows that a “fau",
+        "posizione_caratteri": [
+          14894,
+          15053
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "posizione nella memoria di cui ogni programma ha bisogno per l'elaborazione dei dati. Nota: i domini di dati possono appartenere a un solo modulo software, o a diversi.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.1/WELMEC_Guide_7.1_2026__English_.pdf",
+        "sha256_documento": "bd6da985e8baa648e66b7451f57737890647652fc6a2c6a4984bda350f5fb86c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-2",
+      "riferimento": "Terminology, voce \"data domain\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "This definition does not include communication between software modules, see software interface. Identifiable hardware part of an instrument that performs a specific function or functions, and that can be separately evaluated in accordance with WELMEC Guide 8.8, and the specific metrological and technical performance requirements as specified in the relevant WEL- MEC Guide for that component. A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. A custom solution can be implemented by the manufacturer if there is no acceptable solution available. The suitability is proven by a risk assessment.",
+        "definizione": "[[VOCE]] data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several.",
+        "dopo": "[[VOCE]] device-specific parameter Legally relevant parameter with a value that depends on the individual instrument, component and/or module(s) subject to legal control. [[VOCE]] event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software. [[VOCE]] fault Difference between the error of indication and the intrinsic error of a measuring instrument. Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic measuring instrument. Note 2: From the definition it follows that a “fau",
+        "posizione_caratteri": [
+          13191,
+          13350
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "posizione nella memoria di cui ogni programma ha bisogno per l'elaborazione dei dati. Nota: i domini di dati possono appartenere a un solo modulo software, o a diversi.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.2/2026/WELMEC_Guide_7.2_2026__English_.pdf",
+        "sha256_documento": "4c5ce40258b21b8065685cfa499df05bba13a9e963dd181ebf3c817d83bc0d25"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-3",
+      "riferimento": "Terminology, voce \"data domain\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "ot include communication between software modules, see software interface. Identifiable hardware part of an instrument that performs a specific function or functions, and that can be separately evaluated in accordance with WELMEC Guide 8.8, and the specific metrological and technical performance requirements as specified in the relevant WELMEC Guide for that component. [[VOCE]] custom solution A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. A custom solution can be implemented by the manufacturer if there is no acceptable solution available. The suitability is proven by a risk assessment.",
+        "definizione": "[[VOCE]] data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several.",
+        "dopo": "[[VOCE]] device-specific parameter Legally relevant parameter with a value that depends on the individual instrument, component and/or module(s) subject to legal control. [[VOCE]] event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software. [[VOCE]] fault Difference between the error of indication and the intrinsic error of a measuring instrument. Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic measuring instrument. Note 2: From the definition it follows that a “fau",
+        "posizione_caratteri": [
+          12783,
+          12942
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "posizione nella memoria di cui ogni programma ha bisogno per l'elaborazione dei dati. Nota: i domini di dati possono appartenere a un solo modulo software, o a diversi.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.3/2026/WELMEC_Guide_7.3_2026__English_.pdf",
+        "sha256_documento": "fcfd2a548ff563bea8e50b39f565ca26c9712d98bff5a1d7aa693f8800d613ad"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-4",
+      "riferimento": "Terminology, voce \"data domain\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "ot include communication between software modules, see software interface. Identifiable hardware part of an instrument that performs a specific function or functions, and that can be separately evaluated in accordance with WELMEC Guide 8.8, and the specific metrological and technical performance requirements as specified in the relevant WELMEC Guide for that component. [[VOCE]] custom solution A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. A custom solution can be implemented by the manufacturer if there is no acceptable solution available. The suitability is proven by a risk assessment.",
+        "definizione": "[[VOCE]] data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several.",
+        "dopo": "[[VOCE]] device-specific parameter Legally relevant parameter with a value that de-pends on the individual instrument, component and/or module(s) subject to legal control. [[VOCE]] event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software. [[VOCE]] fault Difference between the error of indication and the intrinsic error of a measuring instrument. Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic measuring instrument. Note 2: From the definition it follows that a “fa",
+        "posizione_caratteri": [
+          10698,
+          10857
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "posizione nella memoria di cui ogni programma ha bisogno per l'elaborazione dei dati. Nota: i domini di dati possono appartenere a un solo modulo software, o a diversi.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.4/2026/WELMEC_Guide_7.4_2026__English_.pdf",
+        "sha256_documento": "d97760f259509635658a6b98a13a090579a0cf1e6088bb5b439054e7fccd8026"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-6",
+      "riferimento": "Terminology, voce \"data domain\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "include communication between software modules, see software interface. Identifiable hardware part of an instrument that performs a specific function or functions, and that can be separately evaluated in accordance with WELMEC Guide 8.8, and the specific metrological and technical performance requirements as specified in the relevant WEL- MEC Guide for that component. [[VOCE]] custom solution A design or a principle of a software module or hardware unit, or of a feature that is considered to comply with a particular requirement. A custom solution can be implemented by the manufacturer if there is no acceptable solution available. The suitability is proven by a risk assessment.",
+        "definizione": "[[VOCE]] data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several.",
+        "dopo": "[[VOCE]] device-specific parameter Legally relevant parameter with a value that depends on the individual instrument, component and/or module(s) subject to legal control. [[VOCE]] event Action that has an impact on a security property of an asset within a measuring instrument. Note: Examples for events are the change of a legally relevant parameter or the update of the legally relevant software. [[VOCE]] fault Difference between the error of indication and the intrinsic error of a measuring instrument. Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic measuring instrument. Note 2: From the definition it follows that a “fau",
+        "posizione_caratteri": [
+          12610,
+          12769
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "data domain Location in memory that each program needs for processing data. Note: Data domains may belong to one software module only, or to several.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "posizione nella memoria di cui ogni programma ha bisogno per l'elaborazione dei dati. Nota: i domini di dati possono appartenere a un solo modulo software, o a diversi.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.6/2026/WELMEC_Guide_7.6_2026__English_.pdf",
+        "sha256_documento": "511a1ccea79af3c8726cac60ff1bc9cf99d72295ee8f42385b262bcbe8006781"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +243,34 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"data domain\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-1 (Terminology, voce \"data domain\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-2 (Terminology, voce \"data domain\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-3 (Terminology, voce \"data domain\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:43+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-4 (Terminology, voce \"data domain\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:43+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-6 (Terminology, voce \"data domain\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "significato_semplice": {
@@ -42,5 +299,292 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "dominio dei dati",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.374,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "dominio",
+          "trattamento"
+        ],
+        "solo_nella_seconda": [
+          "appartenere",
+          "diversi",
+          "domini",
+          "elaborazione",
+          "modulo",
+          "nota",
+          "possono",
+          "software",
+          "solo"
+        ],
+        "termine": "data-domain",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.374,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "dominio",
+          "trattamento"
+        ],
+        "solo_nella_seconda": [
+          "appartenere",
+          "diversi",
+          "domini",
+          "elaborazione",
+          "modulo",
+          "nota",
+          "possono",
+          "software",
+          "solo"
+        ],
+        "termine": "data-domain",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.374,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "dominio",
+          "trattamento"
+        ],
+        "solo_nella_seconda": [
+          "appartenere",
+          "diversi",
+          "domini",
+          "elaborazione",
+          "modulo",
+          "nota",
+          "possono",
+          "software",
+          "solo"
+        ],
+        "termine": "data-domain",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.374,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "dominio",
+          "trattamento"
+        ],
+        "solo_nella_seconda": [
+          "appartenere",
+          "diversi",
+          "domini",
+          "elaborazione",
+          "modulo",
+          "nota",
+          "possono",
+          "software",
+          "solo"
+        ],
+        "termine": "data-domain",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.374,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "dominio",
+          "trattamento"
+        ],
+        "solo_nella_seconda": [
+          "appartenere",
+          "diversi",
+          "domini",
+          "elaborazione",
+          "modulo",
+          "nota",
+          "possono",
+          "software",
+          "solo"
+        ],
+        "termine": "data-domain",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "data-domain",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "data-domain",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "data-domain",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "data-domain",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "data-domain",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "data-domain",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "data-domain",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "data-domain",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "data-domain",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "data-domain",
+        "fonte_1": "welmec-guida-7-4",
+        "riferimento_1": "Terminology, voce \"data domain\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"data domain\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
   }
 }

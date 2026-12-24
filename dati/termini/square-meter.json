@@ -1,62 +1,200 @@
 {
- "id": "square-meter",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "Square Meter"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "Riguarda i materiali da copertura dei tetti. È la quantità di materiale che, posata secondo le istruzioni del fabbricante, copre un metro quadrato, senza contare le sovrapposizioni laterali.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "scopo": {
-  "testo": "Serve a indicare la quantità di materiale per tetti in base alla superficie che copre.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Il cliente sa quanta superficie di tetto copre davvero il materiale che compra.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-17T20:00:08+00:00",
-   "cosa": "significato, scopo e importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda; le definizioni ufficiali arrivano dal programma"
+  "id": "square-meter",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "Square Meter"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  },
-  {
-   "quando": "2026-12-24T00:02:07+00:00",
-   "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
-  }
- ],
- "esempi": {
-  "voci": [
-   "Un rotolo di guaina per tetti è venduto per 10 metri quadrati. È la superficie che copre posato secondo le istruzioni, senza contare le sovrapposizioni laterali."
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d002",
+      "riferimento": "punto 2.2.4 (Area, simbolo m2)",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "GPM, 1995). 2.2 Space and time 2.2.1 Length: metre (symbol: m) The metre is the length of the path traveled by light in vacuum during a time interval of 1/299 792 458 of a second (17th CGPM, 1983). 2.2.2 Plane angle: radian (symbol: rad) The radian is the plane angle between two radii of a circle which cut off on the circumference an arc equal in length to the radius. 1 m 1 rad = ––– = 1 1 m 2.2.3 Solid angle: steradian (symbol: sr) The steradian is the solid angle of a cone which, having its vertex in the center of a sphere, cuts off an area of the surface of the sphere equal to that of a square with sides of length equal to the radius of the sphere. 1 m 1 sr = – – –– = 1 1 m2",
+        "definizione": "2.2.4 Area: square metre (symbol: m2) The square metre is the area of a square of side 1metre.",
+        "dopo": "1 m2= 1 m ⋅1 m 2.2.5 Volume: cubic metre (symbol: m3) The cubic metre is the volume of a cube of side 1metre. 1 m3 = 1 m ⋅1 m ⋅1 m 2.2.6 Time: second (symbol: s) The second is the duration of 9 192 631 770 periods of the radiation corresponding to the transition between the two hyperfine levels of the ground state of the caesium 133 atom (13th CGPM, 1967). 2.2.7 Frequency: hertz (symbol: Hz) The hertz is the frequency of a periodic phenomenon, the period of which is 1 second. 1 Hz = 1 s-1 2.2.8 Angular velocity: radian per second (symbol: rad/s or rad ⋅s-1) The radian per second is the angular velocity of a body that rotates uniformly about a fixed axis through 1radian in 1 second. 1 rad 1 r",
+        "posizione_caratteri": [
+          11384,
+          11479
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.4 Area: square metre (symbol: m2) The square metre is the area of a square of side 1metre.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Area: metro quadrato (simbolo: m2) Il metro quadrato è la zona di un quadrato di lato 1 metro.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d002-e07.pdf",
+        "sha256_documento": "0a570fe5a4745ba9008a1f1b0e871fb777d37c46b5de850fd5a4cd88d9c2ecfb"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb130",
+      "riferimento": "Definitions, voce \"Square Meter\"",
+      "pagina": 103,
+      "estratto_fonte": {
+        "prima": "om inside surface of wall panels at the base; (b) width, measured from inside surface of wall panels at the base; (c) height, measured from the base to the top of the shortest wall panel. Inside dimensions in SI units shall be declared to the nearest 0.01 meter; inside dimensions in U.S. customary units shall be declared to the nearest inch. If total usable inside space is declared in a supplemental declaration, it shall be to the nearest cubic decimeter or cubic foot. (Added 1975) IV-B2.7. Roofing and Roofing Material. Shall be sold by the square meter only if sold in SI units, by the square, or by the square foot only if sold in U.S. customary units. (Amended 1979) IV-B2.7.1. Definitions.",
+        "definizione": "IV-B2.7.1.1. Square Meter. The quantity of roofing or roofing material that, when applied according to the directions or instructions of the manufacturer, will cover one square meter exclusive of side laps or side joints. (Added 1979)",
+        "dopo": "IV-B2.7.1.2. Square. The quantity of roofing or roofing material that, when applied according to directions or instructions of the manufacturer, will cover an area of 100 ft2 exclusive of side laps or side joints, provided, in the case of roofing or roofing material of corrugated design, the side lap or side joint shall be one full corrugation. IV-B2.7.1.3. Square Foot. The quantity of roofing or roofing material that, when applied according to the directions or instructions of the manufacturer, will cover 1 ft2 (144 in2) exclusive of side laps or side joints. IV-B2.7.2. Declaration of Quantity. When the declaration of quantity on a package of roofing or roofing material conta",
+        "posizione_caratteri": [
+          269322,
+          269557
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "IV-B2.7.1.1. Square Meter. The quantity of roofing or roofing material that, when applied according to the directions or instructions of the manufacturer, will cover one square meter exclusive of side laps or side joints. (Added 1979)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "IV-B2.7.1.1. Metro quadrato. La quantità di copertura per tetti o di materiale per coperture che, applicata secondo le indicazioni o le istruzioni del fabbricante, copre un metro quadrato, escluse le sovrapposizioni laterali o i giunti laterali. (Aggiunto 1979)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.130-2027.pdf",
+        "sha256_documento": "cb9660f94d351ec9b1edb20e2defd02a41be989f95a2aa52b4b4ac9cf3fd3917"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "square metre"
-  ]
- }
+  "significato_semplice": {
+    "testo": "Riguarda i materiali da copertura dei tetti. È la quantità di materiale che, posata secondo le istruzioni del fabbricante, copre un metro quadrato, senza contare le sovrapposizioni laterali.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "scopo": {
+    "testo": "Serve a indicare la quantità di materiale per tetti in base alla superficie che copre.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "importanza": {
+    "testo": "Il cliente sa quanta superficie di tetto copre davvero il materiale che compra.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-17T20:00:08+00:00",
+      "cosa": "significato, scopo e importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda; le definizioni ufficiali arrivano dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-24T00:02:07+00:00",
+      "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d002 (punto 2.2.4 (Area, simbolo m2))"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb130 (Definitions, voce \"Square Meter\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "esempi": {
+    "voci": [
+      "Un rotolo di guaina per tetti è venduto per 10 metri quadrati. È la superficie che copre posato secondo le istruzioni, senza contare le sovrapposizioni laterali."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "square metre"
+    ]
+  },
+  "termine_tradotto": {
+    "testo": "Metro quadrato",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.168,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "area",
+          "lato",
+          "simbolo",
+          "zona"
+        ],
+        "solo_nella_seconda": [
+          "1979",
+          "aggiunto",
+          "applicata",
+          "copertura",
+          "coperture",
+          "copre",
+          "escluse",
+          "fabbricante",
+          "giunti",
+          "indicazioni",
+          "istruzioni",
+          "laterali",
+          "materiale",
+          "quantita",
+          "secondo",
+          "sovrapposizioni",
+          "tetti"
+        ],
+        "termine": "square-meter",
+        "fonte_1": "oiml-d002",
+        "riferimento_1": "punto 2.2.4 (Area, simbolo m2)",
+        "fonte_2": "us-nist-hb130",
+        "riferimento_2": "Definitions, voce \"Square Meter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
+  }
 }

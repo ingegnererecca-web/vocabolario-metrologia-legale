@@ -8,7 +8,84 @@
   "ambiti": [
     "Errori e tolleranze"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r134-1",
+      "riferimento": "voce T.4.2.9",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ter than 1 d. The following are not considered to be significant faults: ▪ faults that result from simultaneous and mutually independent causes in the instrument or in its checking facility; ▪ faults that make it impossible to perform any measurement; ▪ transitory faults that are momentary variations in the indications which cannot be interpreted, memorized or transmitted as a measurement result; ▪ faults that are so serious that they will inevitably be noticed by those interested in the measurement. T.4.2.8 Span stability Capability of an instrument to maintain the difference between the indication at maximum capacity and the indication at zero within specified limits over a period of use.",
+        "definizione": "T.4.2.9 Rounding error Difference between a digital measurement result (indicated or printed) and the value of that measurement result with an analog indication.",
+        "dopo": "T.4.2.10 Repeatability error Difference between the highest and lowest results of successive measurements of the same load carried out under the same conditions of measurement. [VIM 3.6] Note: Repeatability conditions include: ▪ the same measurement procedure; ▪ the same operator; ▪ the same measuring instrument, used under the same conditions; ▪ the same location; ▪ repetition over a short period of time. T.4.2.11 Corrected result (mean axle- and axle-group load) Result of a measurement after algebraic correction for systematic error. [VIM 3.4] T.5 INFLUENCES AND REFERENCE CONDITIONS T.5.1 Influence quantity Quantity that is not the measurand but that affects the result of the",
+        "posizione_caratteri": [
+          30749,
+          30911
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.4.2.9 Rounding error Difference between a digital measurement result (indicated or printed) and the value of that measurement result with an analog indication.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Errore di arrotondamento Differenza tra un risultato di misura digitale (indicato o stampato) e il valore dello stesso risultato con un'indicazione analogica.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r134-1-e06.pdf",
+        "sha256_documento": "0a5a4457f19edf4a85cc722239f0615c50e788e923604b3628f48b65089958a3"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r136-1",
+      "riferimento": "voce T.4.7",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "e result of an undesired change of data contained in or flowing through an electronic instrument. In this Recommendation a “fault” is a numerical value. T.4.6 Significant fault Fault greater than 1 d. The following are not considered to be significant faults: • faults that result from simultaneous and mutually independent causes in the instrument or in its checking facility; • faults that make it impossible to perform any measuring; • transitory faults that are momentary variations in the indications which cannot be interpreted, memorized or transmitted as a measuring result; • faults that are so serious that they will inevitably be noticed by those interested in the measuring.",
+        "definizione": "T.4.7 Rounding error Difference between a digital measuring result (indicated or printed) and the value of that measuring result with an analogue indication.",
+        "dopo": "T.4.8 Mean area error (χχ– ) e Deviation of the mean value for a number of consecutive area measurements made on one template material, from the conventional true value of the template area, expressed mathematically as: χ– = [χ– – V ] e true where: V is the conventional true value of the leather area, true and χ– is the mean of the measurements, i.e. where: I is the leather measurement indication; and n is the number of measurements. T.4.9 Repeatability error (R) Closeness of the agreement between the results of the difference between the maximum (A ) and minimum max (A ) successive area measurements carried out under min the same conditions of measurement. R= A – A max min Note: Repeatabili",
+        "posizione_caratteri": [
+          11323,
+          11481
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.4.7 Rounding error Difference between a digital measuring result (indicated or printed) and the value of that measuring result with an analogue indication.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Differenza tra un risultato di misura digitale (indicato o stampato) e il valore di tale risultato di misura con un'indicazione analogica.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r136-1-e04.pdf",
+        "sha256_documento": "0beef95fab4089425de5f93b7874c369e2cc7f67557b6676b2ea460631c0ef86"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la differenza tra un risultato digitale (indicato o stampato) e il risultato che lo strumento darebbe con risoluzione infinita.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r134-1 (voce T.4.2.9)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r136-1 (voce T.4.7)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -58,5 +147,30 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.746,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "arrotondamento",
+          "errore",
+          "stesso"
+        ],
+        "solo_nella_seconda": [
+          "tale"
+        ],
+        "termine": "rounding-error",
+        "fonte_1": "oiml-r134-1",
+        "riferimento_1": "voce T.4.2.9",
+        "fonte_2": "oiml-r136-1",
+        "riferimento_2": "voce T.4.7",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

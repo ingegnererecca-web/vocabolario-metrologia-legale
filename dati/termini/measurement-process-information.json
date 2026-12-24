@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"measurement process information\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "counting of entities. Note 3: See Annex C for clarification regarding measurement-related terms. adapted from [OIML V 2-200:2012, 2.16] measurement metadata metadata related to the measurement process Note: Measurement metadata include the measured quantity value metadata, measurement result relevant metadata and measurement process metadata, see Annex C. measurement process data data used during the measurement process to construct the measurement result Note 1: Examples of measurement process data include values of measurement parameters, values of connection settings or values of session parameters. Note 2: See Annex C for clarification regarding measurement-related terms.",
+        "definizione": "measurement process information set of values of qualitative or quantitative variables representing the measurement process",
+        "dopo": "Note: Measurement process information include measurement process data and measurement process metadata, see Annex C. measurement process metadata metadata related to the measurement process Note: Examples of measurement process metadata include format of the measurement parameters, format of the connection settings or format of the session parameters, see Annex C. measurement result set of quantity values being attributed to a measurand together with any other available relevant data Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is",
+        "posizione_caratteri": [
+          12904,
+          13028
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measurement process information set of values of qualitative or quantitative variables representing the measurement process",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "informazioni di processo di misurazione set di valori di variabili qualitative o quantitative che rappresentano il processo di misura",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"measurement process information\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "informazioni sul processo di misura",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

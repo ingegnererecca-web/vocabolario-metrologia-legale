@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r112",
+      "riferimento": "voce 2.10",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "te: Althoug long-term noise can occur at any time during an analysis, it can be mistaken for a late-eluting peak. Earlier eluting peaks are usually sharper and less easily confused with long-term noise. Drift is the average slope of the baseline signal measured over a minimum period of one-half hour. 2.9 Detection limit for the instrument The concentration of the sample component of interest that gives a detector output signal equal to three times the short-term noise. Note: This term is also referred to as «minimum detectability» in some references and manufacturer’s literature. It is sometimes defined as an output signal equal to some other multiple (for example, two or ten) of the noise.",
+        "definizione": "2.10 Linear range of a detector The range of concentrations or mass flow rates of a sample component of interest over which the sensitivity of the detector is constant to within 5 %. Its value is the ratio of the upper limit of linearity to the detection limit.",
+        "dopo": "2.11 Dynamic range of a detector The range of concentrations or mass flow rates of a sample component over which a change in sample amount produces a measurable change in the detector signal output. Its value is the ratio of the upper limit of detection to the detection limit. 2.12 Sensitivity of a detector The output signal per unit concentration of the sample component in the mobile phase; it may be expressed as: A × F S = ——— M where S= sensitivity A = the integrated area of the sample component F = the flow rate M = the mass of the sample component injected Note: An electrochemical detector of the coulombic type does not follow this equation. 2.13 Chromatogram A record of th",
+        "posizione_caratteri": [
+          11046,
+          11308
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.10 Linear range of a detector The range of concentrations or mass flow rates of a sample component of interest over which the sensitivity of the detector is constant to within 5 %. Its value is the ratio of the upper limit of linearity to the detection limit.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Campo lineare di un rivelatore Il campo di concentrazioni o di portate massiche di un componente del campione di interesse entro il quale la sensibilità del rivelatore è costante entro il 5 %. Il suo valore è il rapporto tra il limite superiore di linearità e il limite di rivelabilità.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r112-e94.pdf",
+        "sha256_documento": "93b0c221d7e6b0f2f13b4316639ff2d68c7cc18f5546c62487edc8e17fa9e60f"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È l'intervallo di concentrazioni o di portate in massa del componente da analizzare in cui la sensibilità del rivelatore resta costante entro il 5 %. Si esprime come rapporto tra il limite superiore di linearità e il limite di rivelabilità.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r112 (voce 2.10)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Campo lineare di un rivelatore",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

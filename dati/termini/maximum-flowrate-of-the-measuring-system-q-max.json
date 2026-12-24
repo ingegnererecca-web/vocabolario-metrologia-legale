@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r140",
+      "riferimento": "voce T.2.9",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "Set of values of measurands or quantities characteristic of the gas for which the error is intended to lie within the limits specified in this Recommendation. In general the upper and lower limits of the specified measuring range are called maximum value and minimum value, respectively (for example: maximum flowrate 2 000 m3/h, minimum flowrate 50 m3/h). Notes: 1 This definition applies to the measuring system and also to the elements that compose the measuring system. 2 Main measurands or quantities characteristic for the metering module are flowrate, pressure or temperature of the gas. 3 A conversion device has a specified measuring range for each quantity that it processes.",
+        "definizione": "T.2.9 Maximum flowrate of the measuring system Q max Flowrate equal to the sum of the flowrates of all the meters in parallel branches (where appropriate) forming the system when one of these meters reaches its maximum flowrate under the specified conditions of use, all meters being in use.",
+        "dopo": "T.2.10 Minimum flowrate of the measuring system Q min Flowrate equal to or greater than the smallest “minimum flowrate” of the individual meters. T.2.11 Minimum measured quantity Smallest quantity for which the measurement is metrologically acceptable for that system. Note: A measuring system has a minimum measured quantity for each principal measurand it processes (volumes, mass or energy). T.2.12 Minimum specified quantity deviation Positive maximum permissible error for a minimum measured quantity of a measuring system or a metering module. T.2.13 Repeatability error (adapted from VIM 2.21) For the purpose of this Recommendation: difference between the largest and the smallest results of",
+        "posizione_caratteri": [
+          27266,
+          27558
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.2.9 Maximum flowrate of the measuring system Q max Flowrate equal to the sum of the flowrates of all the meters in parallel branches (where appropriate) forming the system when one of these meters reaches its maximum flowrate under the specified conditions of use, all meters being in use.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Portata massima del sistema di misura Q max Flowrate pari alla somma dei flussi di tutti i metri in rami paralleli (se del caso) che formano il sistema quando uno di questi metri raggiunge la sua portata massima nelle condizioni di utilizzo specificate, tutti i metri in uso.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r140-e07.pdf",
+        "sha256_documento": "ca1ce229561613b9e825fbcb11e0c5ef95e86ab1970e2cc7f1f003d55d3bd120"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -18,6 +57,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r140 (voce T.2.9)"
     }
   ],
   "significato_semplice": {
@@ -46,5 +89,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "portata massima del sistema di misura Q max",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

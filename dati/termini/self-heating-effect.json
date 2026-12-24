@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r075-1",
+      "riferimento": "voce 4.17",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "Meter model Different sizes of heat meters or sub-assemblies having a family similarity in the principles of operation, construction and materials. 4.14 Electronic device Device employing electronic components and performing a specific function. 4.15 Electronic component Smallest physical entity in an electronic device which uses electron or hole conduction in semi-conductors or electron conduction in gases or in a vacuum. 4.16 Minimum immersion depth of a temperature sensor Depth of immersion in a thermostatic bath with a temperature of (80 ± 5) °C at an ambient temperature of (25 ± 5) °C, beyond which deeper immersion changes the output value by an amount corresponding to less than 0.1 K.",
+        "definizione": "4.17 Self-heating effect Increase in temperature signal that is obtained by subjecting each temperature sensor of a pair to a continuous power dissipation of 5 mW when immersed to the minimum immersion depth in a water bath, having a mean water velocity of 0.1 m/s.",
+        "dopo": "5 Rated operating conditions 5.1 Limits of temperature range 5.1.1 The upper limit of the temperature range, Θ , max (expressed in °C) is the highest temperature of the heatconveying liquid, at which the heat meter shall function without the maximum permissible errors being exceeded. 5.1.2 The lower limit of the temperature range, Θ , min (expressed in °C) is the lowest temperature of the heatconveying liquid, at which the heat meter shall function without the maximum permissible errors being exceeded. 5.2 Limits of temperature differences 5.2.1 The temperature difference, Δ Θ , (expressed in K) is the absolute value of the difference between the temperatures of the heat-conveying liquid at",
+        "posizione_caratteri": [
+          13311,
+          13590
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "4.17 Self-heating effect Increase in temperature signal that is obtained by subjecting each temperature sensor of a pair to a continuous power dissipation of 5 mW when immersed to the minimum immersion depth in a water bath, having a mean water velocity of 0.1 m/s.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Effetto di autoriscaldamento Aumento del segnale di temperatura che si ottiene sottoponendo ciascun sensore di temperatura di una coppia a una dissipazione continua di potenza di 5 mW quando è immerso alla profondità minima di immersione in un bagno d'acqua con velocità media dell'acqua di 0,1 m/s.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r075-1-e02.pdf",
+        "sha256_documento": "295ee08223af17b1646c81b4bde6eaf6d62444296fcab8b53781ec535713c002"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Nei contatori di calore, è l'aumento del segnale di temperatura di un sensore causato dalla corrente che lo attraversa. Si misura in condizioni di prova stabilite in un bagno d'acqua.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r075-1 (voce 4.17)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "effetto di autoriscaldamento",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

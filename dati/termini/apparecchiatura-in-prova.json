@@ -10,7 +10,198 @@
   "ambiti": [
     "Prove e requisiti tecnici"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r021",
+      "riferimento": "voce 2.5.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "owing through the measuring instrument. In this Recommendation, a \"fault\" is a numerical value. 2.4.5.6 Significant fault Fault, the magnitude of which is greater than the maximum permissible error of the taximeter. The following are not considered to be significant faults: ▪ faults that result from simultaneous and mutually independent causes in the instrument; ▪ faults that make it impossible to perform any measurement; ▪ transitory faults that are momentary variations in the indications which cannot be interpreted; memorized or transmitted as a measurement result; ▪ faults that are so serious that they will inevitably be noticed by those interested in the measurement. 2.5 Test conditions",
+        "definizione": "2.5.1 Equipment under test (EUT) Taximeter or device subjected to performance tests.",
+        "dopo": "2.5.2 Influence quantity [VIM:1993, 2.7 [1]] Quantity that is not the measurand but which affects the result of the measurement. 2.5.3 Influence factor Influence quantity having a value within the specified rated operating conditions of the EUT. 2.5.4 Disturbance Influence quantity having a value within the limits specified in this Recommendation, but outside the specified rated operating conditions of the EUT. 2.5.5 Rated operating conditions [VIM:1993, 5.5 [1]] Conditions of use (e.g. reference conditions applicable in the IEC Standard) giving the range of values of the influence factors, for which the errors (of indication) of the EUT are required to be within the maximum pe",
+        "posizione_caratteri": [
+          26649,
+          26734
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.5.1 Equipment under test (EUT) Taximeter or device subjected to performance tests.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Apparecchiatura in prova (EUT) Tassametro o dispositivo sottoposto a prove di funzionamento.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r021-e07.pdf",
+        "sha256_documento": "57ddcbaa059c8bd39c9c5ee0fda6c41b1a1e48e0c380a0da72760bde007de309"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.979,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r035-2",
+      "riferimento": "voce 2.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "o the International Vocabulary of Metrology - Basic and general concepts and associated terms (VIM, edition 2007) [1] and to the International Vocabulary of Terms in Legal Metrology (VIML, edition 2000) [2]. In addition, for the purpose of this Recommendation, the terms and definitions given in R 35-1 also apply. 2.1 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying results 2.2 disturbance influence quantity having a value within specified limits but outside the specified rated operating conditions of the measure 2.3 durability ability of the measure to maintain its performance characteristics over a period of use",
+        "definizione": "2.4 equipment under test (EUT) material measure of length; also referred to as the “measure”",
+        "dopo": "2.5 error (of measurement) measured quantity value minus a reference quantity value [1 (VIM 2.16)] 2.6 fault difference between the error of indication and the intrinsic error of a measure 2.7 indicating device part of the measure that indicates or displays the measuring result 2.8 influence factor influence quantity having a value within the specified rated operating conditions of the measure 2.9 influence quantity quantity which is not the subject of the measurement but which influences the value of the measurand or the indication of the measure [1 (adapted from VIM 2.52)] 2.10 intrinsic error error of a measure determined under reference conditions Note: Principally a fault i",
+        "posizione_caratteri": [
+          10960,
+          11053
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.4 equipment under test (EUT) material measure of length; also referred to as the “measure”",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "apparecchiatura in prova (EUT) misura materializzata di lunghezza; chiamata anche \"misura\"",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r035-2-e11.pdf",
+        "sha256_documento": "a2cebde95f8779910a7aeb99f9591f3788939095f2d76ecda7c51fb0e763c655"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r049-1",
+      "riferimento": "voce 3.1.17",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ged or threaded. 3.1.14. complete meter meter whose measurement transducer (3.1.2), calculator (3.1.4), and indicating device (3.1.5) are not separable 3.1.15. combined meter meter whose measurement transducer (3.1.2), calculator (3.1.4), and indicating device (3.1.5) are separable 3.1.16. combination meter meter comprising one large meter, one small meter, and a changeover device that, depending on the magnitude of the flow rate (3.3.1) passing through the meter, automatically directs the flow through either the small or the large meter, or both Note: The meter reading is obtained from two independent totalizers, or from one totalizer which adds up the values from both meters.",
+        "definizione": "3.1.17. equipment under test EUT complete meter (3.1.14), sub-assembly or ancillary device (3.1.8) that is subjected to a test",
+        "dopo": "3.1.18. concentric meter type of meter that is fitted into a closed conduit by means of a manifold Note: The inlet and outlet passages of the meter and the manifold are coaxial at the interface between them. 3.1.19. concentric meter manifold pipe fitting specific to the connection of a concentric meter (3.1.18) 3.1.20. cartridge meter type of meter that is fitted into a closed conduit by means of an intermediate fitting called a connection interface Note 1: The inlet and outlet passages of the meter and the connection interface are either concentric or axial (see OIML R 49-4), [5]. 3.1.21. cartridge meter connection interface pipe fitting specific to the connection of an axial or concentric",
+        "posizione_caratteri": [
+          16818,
+          16945
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.17. equipment under test EUT complete meter (3.1.14), sub-assembly or ancillary device (3.1.8) that is subjected to a test",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "apparecchiatura in prova EUT contatore completo (3.1.14), sottounità o dispositivo ausiliario (3.1.8) sottoposto a una prova",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r049-1-e24.pdf",
+        "sha256_documento": "9b088e66996e565409c15c33457267855156cd11061e1ded0164c32c1450a0bd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r137-1-2",
+      "riferimento": "voce 3.1.10",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "eynolds number (curve linearization), or density, pressure and/or temperature 3.1.8 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results The main ancillary devices are: a) repeating indicating device, b) printing device, c) memory device, and d) communication device. Note 1: An ancillary device is not necessarily subject to metrological control. Note 2: An ancillary device may be integrated in the gas meter. 3.1.9 associated measuring instrument instrument connected to the calculator or the correction device for measuring certain gas properties, for the purpose of making a correction",
+        "definizione": "3.1.10 equipment under test (EUT) (part of the) gas meter and/or associated devices which is exposed to one of the tests",
+        "dopo": "3.1.11 family of gas meters group of gas meters of different sizes and/or different flow rates, in which all the meters shall have the following characteristics: • the same manufacturer, • geometric similarity of the measuring part, • the same metering principle, • roughly the same ratios Q max /Q min and Q max /Q, t • the same accuracy class, • the same electronic device (see 3.5.2) for each meter size and using the same metrological software routines (if applicable) for those components that are critical to the performance of the meter, • a similar standard of design and component assembly, and • the same materials for those components that are critical to the performance of the meter. 3.2",
+        "posizione_caratteri": [
+          22142,
+          22263
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.10 equipment under test (EUT) (part of the) gas meter and/or associated devices which is exposed to one of the tests",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "apparecchiatura in prova (EUT) (parte del) contatore di gas e/o dispositivi associati sottoposti a una delle prove",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r137-1-2-e12.pdf",
+        "sha256_documento": "e33ed254c1abde7aea4dc5647dc20c59794edbc5f4480f1e2ea649d7cc2299f9"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.995,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 4.16",
+      "pagina": 30,
+      "estratto_fonte": {
+        "prima": "ual instrument Note Device-specific parameters comprise adjustment parameters (e.g. span adjustment or other adjustments or corrections) and configuration parameters (e.g. maximum value, minimum value, units of measurement, etc.). 4.13 approved type definitive model or family of measuring instruments permitted for legal use, the decision being confirmed by the issuing of a type approval certificate 4.14 measuring instrument acceptable for verification measuring instrument of an approved type, or one that meets statutory requirements and may be exempt from type approval 4.15 verification equipment equipment that meets the statutory requirements and that is used for verification",
+        "definizione": "4.16 equipment under test sub-assembly, combination of subassemblies or complete measuring instrument subject to a test Note Abbreviated: EUT. 5. Construction and operation of measuring instruments",
+        "dopo": "5.01 scale interval value expressed in units of the measured quantity of the difference between • the values corresponding to two consecutive scale marks, for analog indication, or • two consecutive indicated values, for digital indication 5.02 verification scale interval value, expressed in an appropriate unit, used for the classification and verification of an instrument 5.03 number of verification scale intervals quotient of the maximum capacity of a balance, “Max” and the verification scale interval, “e”: n = Max / e Note 1 This term applies to weighing instruments. Note 2 “Max” and “e” have to be in the same unit. 5.04 indicating device part of the measuring instrument which displays th",
+        "posizione_caratteri": [
+          33196,
+          33408
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "4.16 equipment under test sub-assembly, combination of subassemblies or complete measuring instrument subject to a test",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "apparecchiatura in prova sottounità, combinazione di sottounità o strumento di misura completo sottoposto a una prova",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 0.4,
+        "dubbio": true,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È l'insieme, il sottoinsieme o lo strumento completo sottoposto a una prova.",
     "etichetta": "spiegazione della redazione",
@@ -42,6 +233,30 @@
     {
       "quando": "2026-12-17T21:20:31+00:00",
       "cosa": "controllo di qualità: unite in questa scheda le schede doppie dello stesso termine (equipment-under-test-eut); i loro nomi restano come varianti"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r021 (voce 2.5.1)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r035-2 (voce 2.4)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r049-1 (voce 3.1.17)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r137-1-2 (voce 3.1.10)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 4.16)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -62,6 +277,269 @@
   "alias_altre_lingue": {
     "en": [
       "equipment under test (EUT)"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.312,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "dispositivo",
+          "funzionamento",
+          "prove",
+          "sottoposto",
+          "tassametro"
+        ],
+        "solo_nella_seconda": [
+          "chiamata",
+          "lunghezza",
+          "materializzata",
+          "misura"
+        ],
+        "termine": "apparecchiatura-in-prova",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.5.1",
+        "fonte_2": "oiml-r035-2",
+        "riferimento_2": "voce 2.4",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.486,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "funzionamento",
+          "prove",
+          "tassametro"
+        ],
+        "solo_nella_seconda": [
+          "ausiliario",
+          "completo",
+          "contatore",
+          "sottounita"
+        ],
+        "termine": "apparecchiatura-in-prova",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.5.1",
+        "fonte_2": "oiml-r049-1",
+        "riferimento_2": "voce 3.1.17",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.365,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "dispositivo",
+          "funzionamento",
+          "sottoposto",
+          "tassametro"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "contatore",
+          "dispositivi",
+          "gas",
+          "parte",
+          "sottoposti"
+        ],
+        "termine": "apparecchiatura-in-prova",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.5.1",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.10",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.282,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "dispositivo",
+          "eut",
+          "funzionamento",
+          "prove",
+          "tassametro"
+        ],
+        "solo_nella_seconda": [
+          "combinazione",
+          "completo",
+          "misura",
+          "sottounita",
+          "strumento"
+        ],
+        "termine": "apparecchiatura-in-prova",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.5.1",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.16",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.282,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "chiamata",
+          "lunghezza",
+          "materializzata",
+          "misura"
+        ],
+        "solo_nella_seconda": [
+          "ausiliario",
+          "completo",
+          "contatore",
+          "dispositivo",
+          "sottoposto",
+          "sottounita"
+        ],
+        "termine": "apparecchiatura-in-prova",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.4",
+        "fonte_2": "oiml-r049-1",
+        "riferimento_2": "voce 3.1.17",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.274,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "chiamata",
+          "lunghezza",
+          "materializzata",
+          "misura"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "contatore",
+          "dispositivi",
+          "gas",
+          "parte",
+          "prove",
+          "sottoposti"
+        ],
+        "termine": "apparecchiatura-in-prova",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.4",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.10",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.292,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "chiamata",
+          "eut",
+          "lunghezza",
+          "materializzata"
+        ],
+        "solo_nella_seconda": [
+          "combinazione",
+          "completo",
+          "sottoposto",
+          "sottounita",
+          "strumento"
+        ],
+        "termine": "apparecchiatura-in-prova",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.4",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.16",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.333,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "ausiliario",
+          "completo",
+          "dispositivo",
+          "sottoposto",
+          "sottounita"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "dispositivi",
+          "gas",
+          "parte",
+          "prove",
+          "sottoposti"
+        ],
+        "termine": "apparecchiatura-in-prova",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.17",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.10",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.458,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "ausiliario",
+          "contatore",
+          "dispositivo",
+          "eut"
+        ],
+        "solo_nella_seconda": [
+          "combinazione",
+          "misura",
+          "strumento"
+        ],
+        "termine": "apparecchiatura-in-prova",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.17",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.16",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.163,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associati",
+          "contatore",
+          "dispositivi",
+          "eut",
+          "gas",
+          "parte",
+          "prove",
+          "sottoposti"
+        ],
+        "solo_nella_seconda": [
+          "combinazione",
+          "completo",
+          "misura",
+          "sottoposto",
+          "sottounita",
+          "strumento"
+        ],
+        "termine": "apparecchiatura-in-prova",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.10",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 4.16",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
     ]
   }
 }

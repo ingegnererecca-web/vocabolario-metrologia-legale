@@ -6,7 +6,274 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"authenticity\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "stated otherwise, the term certificate refers to the OIML certificate. General terminology audit trail continuous data containing a time stamped information record of events, e.g. changes in the values of the parameters of a measuring instrument or software updates, or other activities that are legally relevant and which are critical for the metrological characteristics Note: Regarding examples for events logged in an audit trail, see 3.2.20. adapted from [OIML V 1:2022, 6.05] authentication checking of the declared or alleged identity of a user, process, or measuring instrument Note: This may be necessary when checking that downloaded software originates from the owner of the certificate.",
+        "definizione": "authenticity result of the process of authentication (passed or failed)",
+        "dopo": "built-for-purpose device device constructed for the specific purpose of a metrological task Note 1: Built-for-purpose devices include devices that may not incorporate an operating system. Note 2: If an operating system is present, it is not directly accessible. checking facility facility that is incorporated in a measuring instrument and which enables a significant defect to be detected and acted upon Note: “Acted upon” refers to any adequate response by the measuring instrument (luminous signal, acoustic signal, prevention of the measurement process, etc.). adapted from [OIML V 1:2022, 5.07] cloud servers that are accessed over the internet or another network, and the software",
+        "posizione_caratteri": [
+          1287,
+          1359
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "authenticity result of the process of authentication (passed or failed)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "risultato dell'autenticità del processo di autenticazione (passato o fallito)",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r126-1",
+      "riferimento": "voce 3.3.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "culation, and displaying the result Note: Since national authorities may define specific measurement cycles for their country, “standard” refers to the respective country. 3.2.13 drift (adapted from OIML V 2-200, 4.21) [2] continuous or incremental change over time in indication, due to changes in metrological properties of a measuring instrument 3.2.14 memory effect effect on the true alcohol concentration of the sample caused by previous samples 3.2.15 plateau of alcohol concentration time period during exhalation when the alcohol content is considered to reach a nearly stable value Note: Plateau of alcohol concentration is described in R 126-2, Annex A.4. 3.3 Software terms",
+        "definizione": "3.3.1 authenticity (OIML D 31, 3.1.3) [5] result of the process of authentication (passed or failed)",
+        "dopo": "3.3.2 authentication (OIML D 31, 3.1.2) [5] checking of the declared or alleged identity of a user, process, or measuring instrument Note: This may be necessary when checking that downloaded software originates from the owner of the certificate. 3.3.3 cryptographic means (OIML D 31, 3.1.8) [5] means such as encryption/decryption with the purpose of hiding information from unauthorised persons, or hashes and signatures to ensure integrity and authenticity 3.3.4 error log (OIML D 31, 3.1.15) [5] continuous data file containing an information record of failures or significant defects that have an influence on the metrological characteristics of the measuring instrument 3.3.5 hash function (OIML",
+        "posizione_caratteri": [
+          22721,
+          22822
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.1 authenticity (OIML D 31, 3.1.3) [5] result of the process of authentication (passed or failed)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "autenticità (OIML D 31, 3.1.3) [5] risultato del processo di autenticazione (superato o non superato)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r126-1-e21_update26.pdf",
+        "sha256_documento": "559f0278751a0aa342820fb50523775e654eae39e444869e5c3c282841cd5994"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-1",
+      "riferimento": "Terminology, voce \"authenticity\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "t be examined to determine which assets are of value from a legal metrology perspective, see Guide 7.1. Note 3: Assets can be properties of measuring instruments which shall be protected. Continuous data containing a time stamped information record of events, e.g., changes in the values of the parameters of a measuring instrument or software updates, or other activities that are legally relevant and which are critical for the metrological characteristics. [[VOCE]] authentication Checking of the declared or alleged identity of a user, process, or measuring instrument. Note: This may be necessary when checking that downloaded software originates from the owner of the certificate.",
+        "definizione": "[[VOCE]] authenticity The asset that was retrieved, received, or loaded corresponds to the same asset that was previously stored, transmitted or processed by the authorized entity. Note: The authorized entity is either the LR SW within the measuring instrument, or, when a software update is performed, the manufacturer.",
+        "dopo": "[[VOCE]] availability The asset can be retrieved, received, or loaded within the required time frame when necessary for its metrological purpose. [[VOCE]] checking facility Facility that is incorporated in a measuring instrument and which enables a significant defect to be detected and acted upon. Note: “Acted upon” refers to any adequate response by the measuring instrument (luminous signal, acoustic signal, prevention of the measurement process, etc.). [[VOCE]] communication Interface Physical part of an instrument that enables information to be passed between measuring instruments, components of measuring instruments or other external systems. Note 1: Communication interfaces can be wired",
+        "posizione_caratteri": [
+          11243,
+          11564
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "authenticity The asset that was retrieved, received, or loaded corresponds to the same asset that was previously stored, transmitted or processed by the authorized entity. Note: The authorized entity is either the LR SW within the measuring instrument, or, when a software update is performed, the manufacturer.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "autenticità Il bene che è stato recuperato, ricevuto o caricato corrisponde allo stesso bene precedentemente memorizzato, trasmesso o elaborato dall'ente autorizzato. Nota: L'entità autorizzata è l'LR SW all'interno dello strumento di misura, o, quando viene eseguito un aggiornamento software, il fabbricante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.1/WELMEC_Guide_7.1_2026__English_.pdf",
+        "sha256_documento": "bd6da985e8baa648e66b7451f57737890647652fc6a2c6a4984bda350f5fb86c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-2",
+      "riferimento": "Terminology, voce \"authenticity\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "be examined to determine which assets are of value from a legal metrology per-spective, see Guide 7.1. Note 3: Assets can be properties of measuring instruments which shall be protected. Continuous data containing a time stamped in-formation record of events, e.g., changes in the values of the parameters of a measuring instrument or software updates, or other activities that are legally relevant and which are critical for the metrological characteristics. [[VOCE]] authentication Checking of the declared or alleged identity of a user, process, or measuring instrument. Note: This may be necessary when checking that downloaded software originates from the owner of the certificate.",
+        "definizione": "[[VOCE]] authenticity The asset that was retrieved, received, or loaded corresponds to the same asset that was previously stored, transmitted or processed by the authorized entity. Note: The authorized entity is either the LR SW within the measuring instrument, or, when a software update is per-formed, the manufacturer.",
+        "dopo": "[[VOCE]] availability The asset can be retrieved, received, or loaded within the required time frame when necessary for its metrological purpose. [[VOCE]] checking facility Facility that is incorporated in a measuring in-strument and which enables a significant de-fect to be detected and acted upon. Note: “Acted upon” refers to any adequate response by the measuring instrument (luminous signal, acoustic signal, prevention of the measurement process, etc.). [[VOCE]] communication Interface Physical part of an instrument that enables in-formation to be passed between measuring in-struments, components of measuring instruments or other external systems. Note 1: Communication interfaces can be w",
+        "posizione_caratteri": [
+          9220,
+          9542
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "authenticity The asset that was retrieved, received, or loaded corresponds to the same asset that was previously stored, transmitted or processed by the authorized entity. Note: The authorized entity is either the LR SW within the measuring instrument, or, when a software update is per-formed, the manufacturer.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "autenticità Il bene che è stato recuperato, ricevuto o caricato corrisponde allo stesso bene precedentemente memorizzato, trasmesso o elaborato dall'ente autorizzato. Nota: L'entità autorizzata è l'LR SW all'interno dello strumento di misura, o, quando un aggiornamento software è performato, il fabbricante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.2/2026/WELMEC_Guide_7.2_2026__English_.pdf",
+        "sha256_documento": "4c5ce40258b21b8065685cfa499df05bba13a9e963dd181ebf3c817d83bc0d25"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-3",
+      "riferimento": "Terminology, voce \"authenticity\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "t be examined to determine which assets are of value from a legal metrology perspective, see Guide 7.1. Note 3: Assets can be properties of measuring instruments which shall be protected. Continuous data containing a time stamped information record of events, e.g., changes in the values of the parameters of a measuring instrument or software updates, or other activities that are legally relevant and which are critical for the metrological characteristics. [[VOCE]] authentication Checking of the declared or alleged identity of a user, process, or measuring instrument. Note: This may be necessary when checking that downloaded software originates from the owner of the certificate.",
+        "definizione": "[[VOCE]] authenticity The asset that was retrieved, received, or loaded corresponds to the same asset that was previously stored, transmitted or processed by the authorized entity. Note: The authorized entity is either the LR SW within the measuring instrument, or, when a software update is performed, the manufacturer.",
+        "dopo": "[[VOCE]] availability The asset can be retrieved, received, or loaded within the required time frame when necessary for its metrological purpose. [[VOCE]] checking facility Facility that is incorporated in a measuring instrument and which enables a significant defect to be detected and acted upon. Note: “Acted upon” refers to any adequate response by the measuring instrument (luminous signal, acoustic signal, prevention of the measurement process, etc.). [[VOCE]] communication Interface Physical part of an instrument that enables information to be passed between measuring instruments, components of measuring instruments or other external systems. Note 1: Communication interfaces can be wired",
+        "posizione_caratteri": [
+          9132,
+          9453
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "authenticity The asset that was retrieved, received, or loaded corresponds to the same asset that was previously stored, transmitted or processed by the authorized entity. Note: The authorized entity is either the LR SW within the measuring instrument, or, when a software update is performed, the manufacturer.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "autenticità Il bene che è stato recuperato, ricevuto o caricato corrisponde allo stesso bene precedentemente memorizzato, trasmesso o elaborato dall'ente autorizzato. Nota: L'entità autorizzata è l'LR SW all'interno dello strumento di misura, o, quando viene eseguito un aggiornamento software, il fabbricante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.3/2026/WELMEC_Guide_7.3_2026__English_.pdf",
+        "sha256_documento": "fcfd2a548ff563bea8e50b39f565ca26c9712d98bff5a1d7aa693f8800d613ad"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-4",
+      "riferimento": "Terminology, voce \"authenticity\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "be examined to de-termine which assets are of value from a legal metrology perspective, see Guide 7.1. Note 3: Assets can be properties of measuring instruments which shall be protected. Continuous data containing a time stamped in-formation record of events, e.g., changes in the values of the parameters of a measuring instrument or software updates, or other activities that are legally relevant and which are critical for the metrological characteristics. [[VOCE]] authentication Checking of the declared or alleged identity of a user, process, or measuring instrument. Note: This may be necessary when checking that downloaded software originates from the owner of the certificate.",
+        "definizione": "[[VOCE]] authenticity The asset that was retrieved, received, or loaded corresponds to the same asset that was previously stored, transmitted or processed by the authorized entity. Note: The authorized entity is either the LR SW within the measuring instrument, or, when a software update is per-formed, the manufacturer.",
+        "dopo": "[[VOCE]] availability The asset can be retrieved, received, or loaded within the required time frame when necessary for its metrological purpose. [[VOCE]] checking facility Facility that is incorporated in a measuring in-strument and which enables a significant defect to be detected and acted upon. Note: “Acted upon” refers to any adequate response by the measuring instrument (luminous signal, acoustic signal, pre-vention of the measurement process, etc.). [[VOCE]] communication Interface Physical part of an instrument that enables in-formation to be passed between measuring in-struments, components of measuring instruments or other external systems. Note 1: Communication interfaces can be w",
+        "posizione_caratteri": [
+          7037,
+          7359
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "authenticity The asset that was retrieved, received, or loaded corresponds to the same asset that was previously stored, transmitted or processed by the authorized entity. Note: The authorized entity is either the LR SW within the measuring instrument, or, when a software update is per-formed, the manufacturer.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "autenticità Il bene che è stato recuperato, ricevuto o caricato corrisponde allo stesso bene precedentemente memorizzato, trasmesso o elaborato dall'ente autorizzato. Nota: L'entità autorizzata è l'LR SW all'interno dello strumento di misura, o, quando un aggiornamento software è performato, il fabbricante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.4/2026/WELMEC_Guide_7.4_2026__English_.pdf",
+        "sha256_documento": "d97760f259509635658a6b98a13a090579a0cf1e6088bb5b439054e7fccd8026"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-6",
+      "riferimento": "Terminology, voce \"authenticity\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "be examined to determine which assets are of value from a legal metrology per-spective, see Guide 7.1. Note 3: Assets can be properties of measuring instruments which shall be protected. Continuous data containing a time stamped in-formation record of events, e.g., changes in the values of the parameters of a measuring instrument or software updates, or other activities that are legally relevant and which are critical for the metrological characteristics. [[VOCE]] authentication Checking of the declared or alleged identity of a user, process, or measuring instrument. Note: This may be necessary when checking that downloaded software originates from the owner of the certificate.",
+        "definizione": "[[VOCE]] authenticity The asset that was retrieved, received, or loaded corresponds to the same asset that was previously stored, transmitted or processed by the authorized entity. Note: The authorized entity is either the LR SW within the measuring instrument, or, when a software update is per-formed, the manufacturer.",
+        "dopo": "[[VOCE]] availability The asset can be retrieved, received, or loaded within the required time frame when necessary for its metrological purpose. [[VOCE]] checking facility Facility that is incorporated in a measuring in-strument and which enables a significant de-fect to be detected and acted upon. Note: “Acted upon” refers to any adequate response by the measuring instrument (luminous signal, acoustic signal, prevention of the measurement process, etc.). [[VOCE]] communication Interface Physical part of an instrument that enables in-formation to be passed between measuring in-struments, components of measuring instruments or other external systems. Note 1: Communication interfaces can be w",
+        "posizione_caratteri": [
+          8945,
+          9267
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "authenticity The asset that was retrieved, received, or loaded corresponds to the same asset that was previously stored, transmitted or processed by the authorized entity. Note: The authorized entity is either the LR SW within the measuring instrument, or, when a software update is per-formed, the manufacturer.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "autenticità Il bene che è stato recuperato, ricevuto o caricato corrisponde allo stesso bene precedentemente memorizzato, trasmesso o elaborato dall'ente autorizzato. Nota: L'entità autorizzata è l'LR SW all'interno dello strumento di misura, o, quando un aggiornamento software è performato, il fabbricante.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.6/2026/WELMEC_Guide_7.6_2026__English_.pdf",
+        "sha256_documento": "511a1ccea79af3c8726cac60ff1bc9cf99d72295ee8f42385b262bcbe8006781"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -22,6 +289,38 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"authenticity\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r126-1 (voce 3.3.1)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-1 (Terminology, voce \"authenticity\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-2 (Terminology, voce \"authenticity\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-3 (Terminology, voce \"authenticity\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:43+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-4 (Terminology, voce \"authenticity\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:43+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-6 (Terminology, voce \"authenticity\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "significato_semplice": {
@@ -54,6 +353,674 @@
   "alias_altre_lingue": {
     "en": [
       "authenticity (OIML D 31, 3.1.3) [5]"
+    ]
+  },
+  "termine_tradotto": {
+    "testo": "autenticità",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.437,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "dell",
+          "fallito",
+          "passato"
+        ],
+        "solo_nella_seconda": [
+          "oiml",
+          "superato"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"authenticity\"",
+        "fonte_2": "oiml-r126-1",
+        "riferimento_2": "voce 3.3.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.042,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "autenticazione",
+          "dell",
+          "fallito",
+          "passato",
+          "processo",
+          "risultato"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "autorizzata",
+          "autorizzato",
+          "bene",
+          "caricato",
+          "corrisponde",
+          "dall",
+          "elaborato",
+          "ente",
+          "entita",
+          "eseguito",
+          "fabbricante",
+          "interno",
+          "memorizzato",
+          "misura",
+          "nota",
+          "precedentemente",
+          "quando",
+          "recuperato",
+          "ricevuto",
+          "software",
+          "stato",
+          "stesso",
+          "strumento"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.044,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "autenticazione",
+          "dell",
+          "fallito",
+          "passato",
+          "processo",
+          "risultato"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "autorizzata",
+          "autorizzato",
+          "bene",
+          "caricato",
+          "corrisponde",
+          "dall",
+          "elaborato",
+          "ente",
+          "entita",
+          "fabbricante",
+          "interno",
+          "memorizzato",
+          "misura",
+          "nota",
+          "performato",
+          "precedentemente",
+          "quando",
+          "recuperato",
+          "ricevuto",
+          "software",
+          "stato",
+          "stesso",
+          "strumento"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.042,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "autenticazione",
+          "dell",
+          "fallito",
+          "passato",
+          "processo",
+          "risultato"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "autorizzata",
+          "autorizzato",
+          "bene",
+          "caricato",
+          "corrisponde",
+          "dall",
+          "elaborato",
+          "ente",
+          "entita",
+          "eseguito",
+          "fabbricante",
+          "interno",
+          "memorizzato",
+          "misura",
+          "nota",
+          "precedentemente",
+          "quando",
+          "recuperato",
+          "ricevuto",
+          "software",
+          "stato",
+          "stesso",
+          "strumento"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.044,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "autenticazione",
+          "dell",
+          "fallito",
+          "passato",
+          "processo",
+          "risultato"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "autorizzata",
+          "autorizzato",
+          "bene",
+          "caricato",
+          "corrisponde",
+          "dall",
+          "elaborato",
+          "ente",
+          "entita",
+          "fabbricante",
+          "interno",
+          "memorizzato",
+          "misura",
+          "nota",
+          "performato",
+          "precedentemente",
+          "quando",
+          "recuperato",
+          "ricevuto",
+          "software",
+          "stato",
+          "stesso",
+          "strumento"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.044,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "autenticazione",
+          "dell",
+          "fallito",
+          "passato",
+          "processo",
+          "risultato"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "autorizzata",
+          "autorizzato",
+          "bene",
+          "caricato",
+          "corrisponde",
+          "dall",
+          "elaborato",
+          "ente",
+          "entita",
+          "fabbricante",
+          "interno",
+          "memorizzato",
+          "misura",
+          "nota",
+          "performato",
+          "precedentemente",
+          "quando",
+          "recuperato",
+          "ricevuto",
+          "software",
+          "stato",
+          "stesso",
+          "strumento"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.043,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "autenticazione",
+          "oiml",
+          "processo",
+          "risultato",
+          "superato"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "autorizzata",
+          "autorizzato",
+          "bene",
+          "caricato",
+          "corrisponde",
+          "dall",
+          "elaborato",
+          "ente",
+          "entita",
+          "eseguito",
+          "fabbricante",
+          "interno",
+          "memorizzato",
+          "misura",
+          "nota",
+          "precedentemente",
+          "quando",
+          "recuperato",
+          "ricevuto",
+          "software",
+          "stato",
+          "stesso",
+          "strumento"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "oiml-r126-1",
+        "riferimento_1": "voce 3.3.1",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.044,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "autenticazione",
+          "oiml",
+          "processo",
+          "risultato",
+          "superato"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "autorizzata",
+          "autorizzato",
+          "bene",
+          "caricato",
+          "corrisponde",
+          "dall",
+          "elaborato",
+          "ente",
+          "entita",
+          "fabbricante",
+          "interno",
+          "memorizzato",
+          "misura",
+          "nota",
+          "performato",
+          "precedentemente",
+          "quando",
+          "recuperato",
+          "ricevuto",
+          "software",
+          "stato",
+          "stesso",
+          "strumento"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "oiml-r126-1",
+        "riferimento_1": "voce 3.3.1",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.043,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "autenticazione",
+          "oiml",
+          "processo",
+          "risultato",
+          "superato"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "autorizzata",
+          "autorizzato",
+          "bene",
+          "caricato",
+          "corrisponde",
+          "dall",
+          "elaborato",
+          "ente",
+          "entita",
+          "eseguito",
+          "fabbricante",
+          "interno",
+          "memorizzato",
+          "misura",
+          "nota",
+          "precedentemente",
+          "quando",
+          "recuperato",
+          "ricevuto",
+          "software",
+          "stato",
+          "stesso",
+          "strumento"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "oiml-r126-1",
+        "riferimento_1": "voce 3.3.1",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.044,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "autenticazione",
+          "oiml",
+          "processo",
+          "risultato",
+          "superato"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "autorizzata",
+          "autorizzato",
+          "bene",
+          "caricato",
+          "corrisponde",
+          "dall",
+          "elaborato",
+          "ente",
+          "entita",
+          "fabbricante",
+          "interno",
+          "memorizzato",
+          "misura",
+          "nota",
+          "performato",
+          "precedentemente",
+          "quando",
+          "recuperato",
+          "ricevuto",
+          "software",
+          "stato",
+          "stesso",
+          "strumento"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "oiml-r126-1",
+        "riferimento_1": "voce 3.3.1",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.044,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "autenticazione",
+          "oiml",
+          "processo",
+          "risultato",
+          "superato"
+        ],
+        "solo_nella_seconda": [
+          "aggiornamento",
+          "all",
+          "autorizzata",
+          "autorizzato",
+          "bene",
+          "caricato",
+          "corrisponde",
+          "dall",
+          "elaborato",
+          "ente",
+          "entita",
+          "fabbricante",
+          "interno",
+          "memorizzato",
+          "misura",
+          "nota",
+          "performato",
+          "precedentemente",
+          "quando",
+          "recuperato",
+          "ricevuto",
+          "software",
+          "stato",
+          "stesso",
+          "strumento"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "oiml-r126-1",
+        "riferimento_1": "voce 3.3.1",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.922,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "eseguito",
+          "viene"
+        ],
+        "solo_nella_seconda": [
+          "performato"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "authenticity",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.922,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "eseguito",
+          "viene"
+        ],
+        "solo_nella_seconda": [
+          "performato"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.922,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "eseguito",
+          "viene"
+        ],
+        "solo_nella_seconda": [
+          "performato"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.922,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "performato"
+        ],
+        "solo_nella_seconda": [
+          "eseguito",
+          "viene"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "authenticity",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "authenticity",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.922,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "eseguito",
+          "viene"
+        ],
+        "solo_nella_seconda": [
+          "performato"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.922,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "eseguito",
+          "viene"
+        ],
+        "solo_nella_seconda": [
+          "performato"
+        ],
+        "termine": "authenticity",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "authenticity",
+        "fonte_1": "welmec-guida-7-4",
+        "riferimento_1": "Terminology, voce \"authenticity\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"authenticity\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      }
     ]
   }
 }

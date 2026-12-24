@@ -8,7 +8,122 @@
   "ambiti": [
     "Software degli strumenti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"event counter\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "2-200:2012, 2.12, Note 1). [OIML V 1:2022, 0.04] error log continuous data file containing an information record of failures or significant defects that have an influence on the legally relevant characteristics of the measuring instrument event action in which a modification of a measuring instrument parameter, adjustment factor or update of software module is made [OIML V 1:2022, 6.06] Note: For the purpose of this Document, events are considered changes in the value of the legally relevant parameters, or a modification or update of the legally relevant software, or other activities that are legally relevant and which may influence the metrological data and/or characteristics.",
+        "definizione": "event counter non-resettable counter that increments each time an event occurs",
+        "dopo": "executable code digital information installed in the measuring instrument or component (EPROM, hard disk, etc.) Note: This code is interpreted by the central processing unit (CPU) of the measuring instrument and converted into certain logical, arithmetical, decoding or data transporting operations. fault difference between the error of indication and the intrinsic error of a measuring instrument Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic measuring instrument. Note 2: From the definition it follows that a “fault” is a numerical value which is expressed either in a unit of measurement or as a relative value, for insta",
+        "posizione_caratteri": [
+          6755,
+          6834
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "event counter non-resettable counter that increments each time an event occurs",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "contatore eventi non reimpostabile che aumenta ogni volta che si verifica un evento",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.941,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r021",
+      "riferimento": "voce 2.2.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": ".4 Metrologically relevant Any device, instrument, function or software (of a taximeter) that influences the measurement result or any other primary indication is considered as metrologically relevant. 2.1.5 Legally relevant Part of a measuring instrument, device or software subject to legal control. 2.2 Construction 2.2.1 Device In this Recommendation the term “device” is used for any means by which a specific function is performed irrespective of the physical realization e.g. by a mechanism or a key initiating an operation; the device may be a small part or a major portion of an instrument. 2.2.2 Real-time clock Device incorporated into the taximeter that tracks the current time and date.",
+        "definizione": "2.2.3 Event-counter Non-resettable counter device that increments each time device-specific parameters (2.2.8.3) are changed. The reference number of the counter at the time of initial or subsequent verification is fixed and secured by appropriate hardware or software means.",
+        "dopo": "2.2.4 Distance measurement transducer Device installed in a taxi that converts the distance to be measured into pulses or digital data which are passed to the taximeter. 2.2.5 Interface Electronic, optical, radio or other hardware and software connection means that enables information to be automatically passed between several measuring instruments or devices or between several different software modules. 2.2.6 User interface Interface that enables information to be interchanged between a human user and the measuring instrument or its hardware or software components, e.g. switches, keyboard, mouse, display, monitor, printer, touch-screen, or a window on a screen including the software that g",
+        "posizione_caratteri": [
+          15191,
+          15467
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.3 Event-counter Non-resettable counter device that increments each time device-specific parameters (2.2.8.3) are changed. The reference number of the counter at the time of initial or subsequent verification is fixed and secured by appropriate hardware or software means.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Contatore di eventi Contatore non azzerabile che aumenta ogni volta che vengono modificati parametri specifici del dispositivo (2.2.8.3). Il numero di riferimento del contatore al momento della verificazione prima o successiva è fissato e protetto con adeguati mezzi hardware o software.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r021-e07.pdf",
+        "sha256_documento": "57ddcbaa059c8bd39c9c5ee0fda6c41b1a1e48e0c380a0da72760bde007de309"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"event counter\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": ", and systems or portion thereof, used or employed in establishing the measurement or in computing any basic charge or payment for services rendered on the basis of weight or measure. As used in this definition, measurement includes the determination of size, quantity, value, extent, area, composition (limited to meat and poultry), constituent value (for grain), or measurement of quantities, things, produce, or articles for distribution or consumption, purchased, offered, or submitted for sale, hire, or award. [1.10, 2.20, 2.21, 2.22, 2.24, 3.30, 3.31, 3.32, 3.33, 3.34, 3.35, 3.36, 3.37, 3.38, 3.39, 3.40, 4.40, 5.51, 5.56.(a), 5.56.(b), 5.57, 5.58, 5.59] (Added 2008) (Amended 2019 and 2022)",
+        "definizione": "event counter. – A non-resettable counter that increments once each time the mode that permits changes to sealable parameters is entered and one or more changes are made to sealable calibration or configuration parameters of a device. [2.20, 2.21, 2.24, 3.30, 3.31, 3.32, 3.34, 3.35, 3.36, 3.37, 3.38, 3.39, 3.40, 5.54, 5.56(a), 5.56(b), 5.57, 5.58] (Added 1993) (Amended 2019 and 2022)",
+        "dopo": "event logger. – A form of audit trail containing a series of records where each record contains the number from the event counter corresponding to the change to a sealable parameter, the identification of the parameter that was changed, the time and date when the parameter was changed, and the new value of the parameter. [2.20, 2.21, 2.24, 3.30, 3.31, 3.32, 3.34, 3.35, 3.36, 3.37, 3.38, 3.39, 3.40, 5.54, 5.56(a), 5.56(b), 5.57, 5.58] (Added 1993) (Amended 2019 and 2022) EVSE field reference standard. – A portable apparatus that is traceable to NIST and is used as a standard to test EVSEs in commercial applications. This instrument is also known as a portable standard or working standard. [3.",
+        "posizione_caratteri": [
+          57893,
+          58280
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "event counter. – A non-resettable counter that increments once each time the mode that permits changes to sealable parameters is entered and one or more changes are made to sealable calibration or configuration parameters of a device. [2.20, 2.21, 2.24, 3.30, 3.31, 3.32, 3.34, 3.35, 3.36, 3.37, 3.38, 3.39, 3.40, 5.54, 5.56(a), 5.56(b), 5.57, 5.58] (Added 1993) (Amended 2019 and 2022)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "contatore di eventi. – Contatore non azzerabile che aumenta di uno ogni volta che si entra nel modo che permette di cambiare i parametri sigillabili e si fanno una o più modifiche ai parametri sigillabili di taratura o di configurazione di uno strumento. [2.20, 2.21, 2.24, 3.30, 3.31, 3.32, 3.34, 3.35, 3.36, 3.37, 3.38, 3.39, 3.40, 5.54, 5.56(a), 5.56(b), 5.57, 5.58] (Aggiunto 1993) (Modificato 2019 e 2022)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.949,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È un contatore non azzerabile che aumenta di uno ogni volta che si cambiano i parametri specifici del dispositivo. Il suo valore alla verificazione viene fissato e protetto.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +151,22 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"event counter\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r021 (voce 2.2.3)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"event counter\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -58,5 +189,132 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.209,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "evento",
+          "reimpostabile",
+          "verifica"
+        ],
+        "solo_nella_seconda": [
+          "adeguati",
+          "azzerabile",
+          "dispositivo",
+          "fissato",
+          "hardware",
+          "mezzi",
+          "modificati",
+          "momento",
+          "numero",
+          "parametri",
+          "prima",
+          "protetto",
+          "riferimento",
+          "software",
+          "specifici",
+          "successiva",
+          "vengono",
+          "verificazione"
+        ],
+        "termine": "event-counter",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"event counter\"",
+        "fonte_2": "oiml-r021",
+        "riferimento_2": "voce 2.2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.205,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "evento",
+          "reimpostabile",
+          "verifica"
+        ],
+        "solo_nella_seconda": [
+          "1993",
+          "2019",
+          "2022",
+          "aggiunto",
+          "azzerabile",
+          "cambiare",
+          "configurazione",
+          "entra",
+          "fanno",
+          "modificato",
+          "modifiche",
+          "modo",
+          "parametri",
+          "permette",
+          "piu",
+          "sigillabili",
+          "strumento",
+          "taratura"
+        ],
+        "termine": "event-counter",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"event counter\"",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"event counter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.222,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "adeguati",
+          "dispositivo",
+          "fissato",
+          "hardware",
+          "mezzi",
+          "modificati",
+          "momento",
+          "numero",
+          "prima",
+          "protetto",
+          "riferimento",
+          "software",
+          "specifici",
+          "successiva",
+          "vengono",
+          "verificazione"
+        ],
+        "solo_nella_seconda": [
+          "1993",
+          "2019",
+          "2022",
+          "aggiunto",
+          "cambiare",
+          "configurazione",
+          "entra",
+          "fanno",
+          "modificato",
+          "modifiche",
+          "modo",
+          "permette",
+          "piu",
+          "sigillabili",
+          "strumento",
+          "taratura"
+        ],
+        "termine": "event-counter",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.3",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"event counter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
   }
 }

@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.1.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ectric vehicle and to measure that energy, store and report the measurement result to the customer, and if necessary, transmit the information to a billing system 2.1.2 EVSE with separately type approved meter device such as defined in 2.1.1, but for which the basic metrology is provided by a separately type approved meter which has been tested for compliance with a recognised metering standard with equal or more stringent requirements Note: For EVSE with embedded metrology, the metrology is an integral part of the EVSE. In this case, separate type approval of the embedded metering functionality is not required, since it will be tested as part of the EVSE type approval process.",
+        "definizione": "2.1.3 unitary EVSE EVSE, with either AC or DC output, in which all of the power and control electronics is located in a single enclosure supplied by the AC mains Figure 1 – Unitary EVSE A AC mains supply to the EVSE D Effective metering point is point of connection to the vehicle",
+        "dopo": "2.1.4 complex DC EVSE EVSE with DC output which is composed of multiple enclosures connected by DC power busses Figure 2 – Complex DC EVSE A AC mains supply to the EVSE B DC mains supply feed (generally at a fixed voltage, may be unregulated) C Regulated DC feed to a specific charging port D Effective metering point is point of connection to the vehicle 2.2 Definitions 2.2.1 connection point point at which one electric vehicle is connected to the fixed installation [definition 3.1.5 of IEC 61851-1] Note: If the output cable is a fixed part of the charging system, this point is defined as the connector at the end of the cable. Otherwise, the connection point is defined as the poi",
+        "posizione_caratteri": [
+          15261,
+          15542
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1.3 unitary EVSE EVSE, with either AC or DC output, in which all of the power and control electronics is located in a single enclosure supplied by the AC mains Figure 1 – Unitary EVSE A AC mains supply to the EVSE D Effective metering point is point of connection to the vehicle",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Unitary EVSE EVSE EVSE, con uscita AC o DC, in cui tutta l'elettronica di potenza e di controllo si trova in un unico contenitore fornito dalla rete AC Figura 1 – Unitary EVSE A AC alimentazione al punto di misura EVSE D Efficace è punto di connessione al veicolo",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:17+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È una stazione di ricarica per veicoli elettrici, con uscita in corrente alternata o continua. Tutta l'elettronica di potenza e di controllo sta in un unico contenitore alimentato dalla rete.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.1.3)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "EVSE unitaria",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
   }
 }

@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-106",
+      "riferimento": "voce 3.3.13",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "he specification, the acceptance limits belong to the acceptance interval. NOTE 2 An acceptance interval is called an ‘acceptance zone’ in ASME B89.7.3.1 [2]. 3.3.10 rejection interval interval of non-permissible measured quantity values NOTE 1 A rejection interval is called an ‘rejection zone’ in ASME B89.7.3.1 [2]. 3.3.11 guard band interval between a tolerance limit and a corresponding acceptance limit NOTE The guard band includes the limits. 3.3.12 decision rule documented rule that describes how measurement uncertainty will be accounted for with regard to accepting or rejecting an item, given a specified requirement and the result of a measurement [Adapted from ASME B89.7.3.1-2001 [2]]",
+        "definizione": "3.3.13 specific consumer’s risk probability that a particular accepted item is non-conforming",
+        "dopo": "3.3.14 specific producer’s risk probability that a particular rejected item is conforming 3.3.15 global consumer’s risk consumer’s risk probability that a non-conforming item will be accepted based on a future measurement result 3.3.16 global producer’s risk producer’s risk probability that a conforming item will be rejected based on a future measurement result 3.3.17 measurement capability index tolerance divided by a multiple of the standard measurement uncertainty associated with the measured value of a property of an item NOTE In this document the multiple is taken to be 4; see clause 7.6.3 3.3.18 maximum permissible error (of indication) MPE for a measuring instrument, max",
+        "posizione_caratteri": [
+          38926,
+          39020
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.13 specific consumer’s risk probability that a particular accepted item is non-conforming",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "specifica probabilità di rischio del consumatore che un particolare oggetto accettato non sia conforme",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf",
+        "sha256_documento": "556bf215950884a50eb670fb29e1c4540f8465809841767ef2f51f3163c179dd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la probabilità che un singolo oggetto accettato dopo un controllo sia in realtà non conforme.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-106 (voce 3.3.13)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "rischio specifico del consumatore",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
   }
 }

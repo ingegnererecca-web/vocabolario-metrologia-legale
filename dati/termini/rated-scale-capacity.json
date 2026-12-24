@@ -8,7 +8,46 @@
   "ambiti": [
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"rated scale capacity\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "eviations from the normally expected performance. [1.10] random error(s). – The sample standard deviation of the error (indicated values) for a number of consecutive automatic weighings of a load, or loads, passed over the load receptor, shall be expressed mathematically as: 1 1 ⎛ (∑X i )2⎞ s= − X or s= 2− ∑( Xi )2 ⎜ ∑ Xi ⎟ n−1 n−1⎝ n ⎠ where: X = error of a load indication n = the number of loads [2.24] ranges, weight. – See “weight ranges.” [2.20] rated capacity. – The rate of flow in cubic meters per hour of a hydrocarbon gas vapor-measuring device as recommended by the manufacturer. This rate of flow should cause a pressure drop across the meter not exceeding ½-inch water column. [3.33]",
+        "definizione": "rated scale capacity. – That value representing the weight that can be delivered by the device in one hour. [2.21]",
+        "dopo": "ratio test. – A test to determine the accuracy with which the actual multiple of a scale agrees with its designed multiple. This test is used for scales employing counterpoise weights and is made with standard test weights substituted in all cases for the weights commercially used on the scale. (It is appropriate to use this test for some scales not employing counterpoise weights.) [2.20] reading face. – That portion of an automatic-indicating weighing or measuring device that gives a visible indication of the quantity weighed or measured. A reading face may include an indicator and a series of graduations or may present values digitally, and may also provide money-value indications. [1.10,",
+        "posizione_caratteri": [
+          97966,
+          98081
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "rated scale capacity. – That value representing the weight that can be delivered by the device in one hour. [2.21]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "portata nominale della bilancia. – Il valore che rappresenta il peso che lo strumento può consegnare in un'ora. [2.21]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il valore che rappresenta il peso che il dispositivo può consegnare in un'ora alla portata massima.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"rated scale capacity\")"
     }
   ],
   "termine_tradotto": {

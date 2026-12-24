@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r091-1",
+      "riferimento": "Terms and definitions, voce \"scanning beam\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "ertical plane is referred to as vertical beam width Note 2: The beam width of a Doppler-radar based speed meter is commonly measured between half-maximum-power points (or −3dB points) on each side of the main lobe. Note 3: Beam widths can be expressed in angles or metres (at a specified distance). Angles are typically given in degrees (e.g. for Doppler-radar based speed meters) or in milliradians (mrad; e.g. for handheld LIDAR speed meters). Figure 1 shows an example. x = 1.5 m α = 1.5 mrad α d = 1000 m 𝛼𝛼 𝑥𝑥 tg� � = 2 2𝑑𝑑 Figure 1 – Illustration of a beam width of 1.5 mrad or 1.5 m at a distance of 1000 m fixed beam radiation beam emitted in a fixed angle from the speed meter",
+        "definizione": "scanning beam radiation beam emitted in a periodically changing angle from the speed meter",
+        "dopo": "detection point point on the road at which passing vehicles are detected detection field section on the road containing all possible locations of a detection point (considering the possible variation of the location of the detection point) section distance closest driving distance between entry and exit detection fields of fixed-distance speed meters hash algorithm function that converts a data string into a numeric string output of fixed length Note 1: Hash algorithms are designed to be collision-resistant, meaning that there is a very low probability that the same string would be created for different data. Note 2: Hash algorithms are used for software identification, authentication of mea",
+        "posizione_caratteri": [
+          6007,
+          6098
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "scanning beam radiation beam emitted in a periodically changing angle from the speed meter",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "raggio di radiazione del fascio di scansione emesso in un angolo periodicamente cambiante dal misuratore di velocità",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r091-1-e25.pdf",
+        "sha256_documento": "664f4a2609aab93762dbbba2b1bb4136e68a9549a1dd3cd0609bc736c3cc781e"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -18,6 +57,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r091-1 (Terms and definitions, voce \"scanning beam\")"
     }
   ],
   "significato_semplice": {
@@ -46,5 +89,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "fascio di scansione",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

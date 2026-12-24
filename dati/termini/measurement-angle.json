@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r091-1",
+      "riferimento": "Terms and definitions, voce \"measurement angle\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "t of speed meter vertical distance from the reference point of the speed meter to the road surface Note 1: Figure 2 shows an illustration of several alignment parameters of speed meters. Note 2: The reference point on the example speed meter is marked as a circle. The centre line does not necessarily start from the reference point. Note 3: The position of the reference point is determined by the manufacturer. The reference point of this illustration is an example. Top view monitored area azimuth side distance speed meter Side view speed meter monitored height area elevation Figure 2 – Illustration of several alignment parameters of speed meters (azimuth, elevation, side distance and height)",
+        "definizione": "measurement angle angle between the velocity vector and the line connecting the speed meter and the vehicle at the instance of the measurement",
+        "dopo": "Note: The measurement angle has a horizontal and a vertical component. Figure 3 shows an illustration of the horizontal component of the measurement angle . 𝛼𝛼 𝑣 𝛼𝛼 𝑣m speed meter Figure 3 – Illustration of the horizontal component of the measurement angle 𝛼𝛼 angle measurement measurement of the horizontal component of the measurement angle Note: The measurement of the vertical component of the measurement angle is referred to as vertical angle measurement. cosine error measurement error due to a measurement angle which differs from the configured value, the nominal value or the value measured by the instrument Note: The name of this term comes from the fact that the component",
+        "posizione_caratteri": [
+          8767,
+          8910
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measurement angle angle between the velocity vector and the line connecting the speed meter and the vehicle at the instance of the measurement",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "angolo di misura tra il vettore velocità e la linea che collega il misuratore di velocità e il veicolo all'istanza della misura",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r091-1-e25.pdf",
+        "sha256_documento": "664f4a2609aab93762dbbba2b1bb4136e68a9549a1dd3cd0609bc736c3cc781e"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T23:37:32+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r091-1 (Terms and definitions, voce \"measurement angle\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "angolo di misura",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
   }
 }

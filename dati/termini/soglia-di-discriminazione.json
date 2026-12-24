@@ -8,7 +8,84 @@
   "ambiti": [
     "Caratteristiche degli strumenti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 4.16",
+      "pagina": 61,
+      "estratto_fonte": {
+        "prima": "3 In chemistry, selectivity of a measuring system is usually obtained for quantities with selected components in concentrations within stated intervals. NOTE 4 Selectivity as used in physics (see Note 1) is a concept close to specificity as it is sometimes used in chemistry. 4.14 resolution smallest change in a quantity being measured that causes a perceptible change in the corresponding indication NOTE Resolution can depend on, for example, noise (internal or external) or friction. It may also depend on the value of a quantity being measured. 4.15 (5.12) resolution of a displaying device smallest difference between displayed indications that can be meaningfully distinguished",
+        "definizione": "4.16 (5.11) discrimination threshold largest change in a value of a quantity being measured that causes no detectable change in the corresponding indication NOTE Discrimination threshold may depend on, e.g. noise (internal or external) or friction. It can also depend on the value of the quantity being measured and how the change is applied.",
+        "dopo": "4.17 (5.13) dead band maximum interval through which a value of a quantity being measured can be changed in both directions without producing a detectable change in the corresponding indication NOTE Dead band can depend on the rate of change. 4.18 (4.15 Note 1) detection limit limit of detection measured quantity value, obtained by a given measurement procedure, for which the probability of falsely claiming the absence of a component in a material is β, given a probability α of falsely claiming its presence NOTE 1 IUPAC recommends default values for α and β equal to 0.05. NOTE 2 The abbreviation LOD is sometimes used. NOTE 3 The term “sensitivity” is discouraged for ‘detection limit’. [[PAGI",
+        "posizione_caratteri": [
+          96049,
+          96392
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "4.16 (5.11) discrimination threshold largest change in a value of a quantity being measured that causes no detectable change in the corresponding indication",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "(5.11) soglia di discriminazione la più grande variazione del valore di una grandezza che si misura che non provoca alcuna variazione rilevabile nella corrispondente indicazione",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r110",
+      "riferimento": "voce 2.2.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "of the used weights, taking into account the other input quantities. 2.1.2 Effective area The area determined for a given piston-cylinder assembly which is used in the conversion equation for the calculation of the measured pressure. 2.1.3 Working stroke of the piston The stroke of the piston within which the pressure balance maintains its metrological characteristics. 2.1.4 Rate of fall of the piston The speed of fall of the piston at its operating level under specified conditions. 2.1.5 Free rotation time of the piston The time during which the piston rotates freely after spinning to a specified rotation rate, until it stops. 2.2 Metrological properties of a pressure balance",
+        "definizione": "2.2.1 Discrimination threshold The smallest change in the measured pressure that produces a perceptible change in the response of the pressure balance.",
+        "dopo": "2.2.2 Repeatability The ability of a pressure balance to give uniform indications of the measured pressure for multiple applications of the same load under constant conditions of measurement. 2.3 Indication methods of a pressure balance 2.3.1 Indication by adding pressure values The indication obtained by adding the pressure values stated on the loaded weights. 2.3.2 Indication by adding mass values and calculating pressure The indication obtained by adding the mass values of the loaded weights and making the relevant calculation of the value of the measured pressure. 2.4 General terms for pressure measurement 2.4.1 True value of pressure A pressure value that is perfectly consistent with th",
+        "posizione_caratteri": [
+          6211,
+          6363
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.1 Discrimination threshold The smallest change in the measured pressure that produces a perceptible change in the response of the pressure balance.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Soglia di discriminazione La più piccola variazione della pressione misurata che produce una variazione percettibile nella risposta della bilancia di pressione.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r110-e94.pdf",
+        "sha256_documento": "92775c874bce65e7f1138c8b09c69541dec858dd8679c61a1e493460318e87dc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la più grande variazione del misurando che non provoca alcuna variazione percettibile dell'indicazione.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +117,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 4.16)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r110 (voce 2.2.1)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -56,5 +145,42 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.285,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "alcuna",
+          "corrispondente",
+          "grande",
+          "grandezza",
+          "indicazione",
+          "misura",
+          "provoca",
+          "rilevabile",
+          "valore"
+        ],
+        "solo_nella_seconda": [
+          "bilancia",
+          "misurata",
+          "percettibile",
+          "piccola",
+          "pressione",
+          "produce",
+          "risposta"
+        ],
+        "termine": "soglia-di-discriminazione",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 4.16",
+        "fonte_2": "oiml-r110",
+        "riferimento_2": "voce 2.2.1",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

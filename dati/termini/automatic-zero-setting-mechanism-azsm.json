@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"automatic zero-setting mechanism (AZSM)\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "scale will record a representation of zero load. [2.20] zero-load reference (belt-conveyor scales). – A zero-load reference value represents no load on a moving conveyor belt. This value can be either; a number representing the electronic load cell output, a percentage of full scale capacity, or other reference value that accurately represents the no load condition of a moving conveyor belt. The no load reference value can only be updated after the completion of a zero load test.[2.21] (Added 2002) zero-setting mechanism. – Means provided to attain a zero balance indication with no load on the load-receiving element. The types of zero-setting mechanisms are: [2.20, 2.22, 2.24]",
+        "definizione": "automatic zero-setting mechanism (AZSM). – Automatic means provided to set the zero-balance indication without the intervention of an operator. [2.22] (Added 2010)",
+        "dopo": "automatic zero-tracking (AZT) mechanism. – See “automatic zero-tracking (AZT) mechanism.” (NOTE: AZT maintains zero with specified limits. “Zero-setting sets/establishes zero with limits based on scale capacity.) [2.20, 2.22, 2.24] initial zero-setting mechanism. – Automatic means provided to set the indication to zero at the time the instrument is switched on and before it is ready for use. [2.20] (Added 1990) manual zero-setting mechanism. – Nonautomatic means provided to attain a zero balance indication by the direct operation of a control. [2.20] semiautomatic zero-setting mechanism. – Automatic means provided to attain a direct zero balance indication requiring a single initiation by an",
+        "posizione_caratteri": [
+          125299,
+          125463
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "automatic zero-setting mechanism (AZSM). – Automatic means provided to set the zero-balance indication without the intervention of an operator. [2.22] (Added 2010)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "meccanismo automatico di azzeramento (AZSM). – Mezzi automatici previsti per impostare l'indicazione di equilibratura zero senza l'intervento di un operatore. [2.22] (Aggiungi 2010)",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il dispositivo che riporta automaticamente l'indicazione a zero, senza intervento dell'operatore.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"automatic zero-setting mechanism (AZSM)\")"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "dispositivo automatico di azzeramento (AZSM)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

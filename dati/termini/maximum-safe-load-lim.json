@@ -9,7 +9,84 @@
     "Caratteristiche degli strumenti",
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r076-1",
+      "riferimento": "voce T.3.1.7",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ity (Max) Maximum weighing capacity, not taking into account the additive tare capacity. T.3.1.2 Minimum capacity (Min) Value of the load below which the weighing results may be subject to an excessive relative error. T.3.1.3 Self-indication capacity Weighing capacity within which equilibrium is obtained without the intervention of an operator. T.3.1.4 Weighing range Range between the minimum and maximum capacities. T.3.1.5 Extension interval of self-indication Value by which it is possible to extend the range of self-indication within the weighing range. T.3.1.6 Maximum tare effect (T = + …, T = – …) Maximum capacity of the additive tare device or the subtractive tare device.",
+        "definizione": "T.3.1.7 Maximum safe load (Lim) Maximum static load that can be carried by the instrument without permanently altering its metrological qualities.",
+        "dopo": "T.3.2 Scale divisions T.3.2.1 Scale spacing (instrument with analog indication) Distance between any two consecutive scale marks. T.3.2.2 Actual scale interval, d Value, expressed in units of mass of: ▪ the difference between the values corresponding to two consecutive scale marks, for analog indication; or ▪ the difference between two consecutive indicated values, for digital indication. T.3.2.3 Verification scale interval, e Value, expressed in units of mass, used for the classification and verification of an instrument. T.3.2.4 Scale interval used for numbering Value of the difference between two consecutive numbered scale marks. T.3.2.5 Number of verification scale intervals, n Quotient",
+        "posizione_caratteri": [
+          42456,
+          42603
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.1.7 Maximum safe load (Lim) Maximum static load that can be carried by the instrument without permanently altering its metrological qualities.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Carico massimo di sicurezza (Lim) Carico statico massimo che lo strumento può sopportare senza alterare in modo permanente le sue qualità metrologiche.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r076-1-e06.pdf",
+        "sha256_documento": "06d9674f4f557ea053482960472db560aaedcc7665e6dabb4b4012333f3e068b"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r107-1",
+      "riferimento": "voce T.3.3.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "tive indicated values for digital indication. T.3.1.1 Totalization scale interval, d t Scale interval of a principal totalization indicating device. T.3.1.2 Control scale interval, d Scale interval of a control indicating device. T.3.2 Weighing cycle Sequence of weighing operations that includes the following: ▪ one delivery of a load to the load receptor; ▪ a single weighing operation; and ▪ the discharge to bulk of a single discrete load. T.3.3 Automatic weighing range Range from minimum capacity to maximum capacity. T.3.3.1 Maximum capacity, Max Largest discrete load that can be weighed automatically. T.3.3.2 Minimum capacity, Min Smallest discrete load that can be weighed automatically.",
+        "definizione": "T.3.3.3 Maximum safe load, Lim Maximum static load that can be carried by the instrument without altering its metrological qualities.",
+        "dopo": "T.3.3.4 Overload Discrete load on the load receptor of more than Max plus 9 d. t ____________________________________________________________________________________________________________ T.3.4 Final weight value Weight value that is achieved when an automatic operation is ended and the instrument is completely at rest and balanced, with no disturbances affecting the indication.. Note: This definition is only applicable to static weighing and not to dynamic weighing. T.3.5 Stable equilibrium Condition of the instrument such that the printed or stored weight values of each separate weighing test show no more than two adjacent values, with one of them being the final weight val",
+        "posizione_caratteri": [
+          25898,
+          26032
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.3.3 Maximum safe load, Lim Maximum static load that can be carried by the instrument without altering its metrological qualities.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Carico massimo di sicurezza, Lim Carico statico massimo che lo strumento può sopportare senza alterare le sue qualità metrologiche.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r107-1-e07.pdf",
+        "sha256_documento": "cb55442a215d06bb37deef009ea78a837b5c08c0567ea555058905d7d154f92d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il carico statico massimo che la bilancia può sopportare senza alterare in modo permanente le sue qualità metrologiche.",
     "etichetta": "spiegazione della redazione",
@@ -37,6 +114,14 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r076-1 (voce T.3.1.7)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r107-1 (voce T.3.3.3)"
     }
   ],
   "termine_tradotto": {
@@ -59,5 +144,27 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.902,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "modo",
+          "permanente"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "maximum-safe-load-lim",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.3.1.7",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.3.3.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

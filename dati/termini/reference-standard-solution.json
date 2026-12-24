@@ -8,7 +8,84 @@
   "ambiti": [
     "Prove e requisiti tecnici"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r100-1",
+      "riferimento": "voce 3.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "wever, have been modified for better interpretation of this application. 3.1 absorbance logarithm of the ratio of incident to transmitted radiant power, which is dependent on the path length and the concentration of the absorbing substance 3.2 atomizer device for converting the analyte into atomic vapor 3.3 blank solution 3.3.1 blank reference solution solution used to set the zero absorbance on the spectrometer and that normally consists of a pure solvent such as de-ionized water 3.3.2 blank test solution solution that contains all the chemicals except for the element to be determined in the same concentration as required for the preparation of a reference standard solution of that element",
+        "definizione": "3.4 reference standard solution solution containing an accurately known concentration of a sample element or elements of interest and that is used for testing and calibrating the instrument",
+        "dopo": "3.5 characteristic concentration/characteristic mass concentration or mass of an element which produces a change from the blank test solution of 0.004 4 absorbance units (1 % absorption) at the wavelength of the absorption line employed Note: Historically, sensitivity has been used for this term in this field. 3.6 instrument detection limit (IDL) figure of merit which is calculated as three times the observed standard deviation of the baseline noise, established by measuring the output signal from a blank test solution free of interferents 3.7 working range range of concentrations of an element of interest in solution that can be measured within specified limits Note: Dilution, or concentrat",
+        "posizione_caratteri": [
+          9201,
+          9391
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.4 reference standard solution solution containing an accurately known concentration of a sample element or elements of interest and that is used for testing and calibrating the instrument",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "soluzione campione di riferimento soluzione che contiene una concentrazione nota con accuratezza di uno o più elementi del campione di interesse e che è usata per la prova e la taratura dello strumento",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r100-1-e13.pdf",
+        "sha256_documento": "60a6bc0ca967e5b591d9b821d04bec90545606356515e5632ed9b246802ce31f"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r116",
+      "riferimento": "voce 3.9",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "e and center (injector) tubes of an ICP torch that is used to adjust the position of the plasma optimally above the load coil. 3.7 Coolant flow Flow of argon gas between the outer and intermediate tubes of an ICP torch at a rate depending on the torch design to maintain the plasma in the center of the torch and to prevent overheating the tubes. 3.8 Blank test solution Solution that is prepared in the same way as the sample solution but does not contain the element or elements to be determined. _____________________________________________________________________________________________ _____________________________________________________________________________________________",
+        "definizione": "3.9 Reference standard solution Solution with an accurately known concentration of a sample element or elements of interest used for testing and calibrating an instrument.",
+        "dopo": "3.10 Detector Device that responds to light signals passing through the exit slit of the polychromator or scanning monochromator of the ICP system. 3.11 Detection limit Concentration of an element that provides an output signal equivalent to three times the standard deviation of the mean of the output signal of a blank solution and is the minimum quantity measured before it can be concluded that an element has been detected. Note: In this Recommendation, this term refers to the determination of an element in a reference solution free of interfering elements. The baseline noise is established by measuring the output signal of several aliquots of the blank test solution. 3.12 Working range Ran",
+        "posizione_caratteri": [
+          11000,
+          11172
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.9 Reference standard solution Solution with an accurately known concentration of a sample element or elements of interest used for testing and calibrating an instrument.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Soluzione campione di riferimento Soluzione con una concentrazione nota con accuratezza di uno o più elementi di interesse, usata per provare e tarare uno strumento.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r116-e06.pdf",
+        "sha256_documento": "ea316724c91bfa72b8b2565fa26821634a5c8833bcedc6fe3c47f7ba2df13c22"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È una soluzione a concentrazione nota con accuratezza dell'elemento da analizzare, usata per provare e tarare lo strumento.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +117,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r100-1 (voce 3.4)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r116 (voce 3.9)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -62,5 +151,31 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.744,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "contiene",
+          "prova",
+          "taratura"
+        ],
+        "solo_nella_seconda": [
+          "provare",
+          "tarare"
+        ],
+        "termine": "reference-standard-solution",
+        "fonte_1": "oiml-r100-1",
+        "riferimento_1": "voce 3.4",
+        "fonte_2": "oiml-r116",
+        "riferimento_2": "voce 3.9",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

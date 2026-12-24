@@ -8,7 +8,46 @@
   "ambiti": [
     "Misurazione"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.50",
+      "pagina": 52,
+      "estratto_fonte": {
+        "prima": "ntities, the value of which, when calculated using known quantity values for the input quantities in a measurement model, is a measured quantity value of the output quantity in the measurement model NOTE 1 If a measurement model h(Y, X 1 , …, X n ) = 0 can explicitly be written as Y = f(X , …, X ), where Y is the 1 n output quantity in the measurement model, the function f is the measurement function. More generally, f may symbolize an algorithm, yielding for input quantity values x , …, x a corresponding unique output quantity value 1 n y = f(x , …, x ). 1 n NOTE 2 A measurement function is also used to calculate the measurement uncertainty associated with the measured quantity value of Y.",
+        "definizione": "2.50 input quantity in a measurement model input quantity quantity that must be measured, or a quantity, the value of which can be otherwise obtained, in order to calculate a measured quantity value of a measurand EXAMPLE When the length of a steel rod at a specified temperature is the measurand, the actual temperature, the length at that actual temperature, and the linear thermal expansion coefficient of the rod are input quantities in a measurement model. NOTE 1 An input quantity in a measurement model is often an output quantity of a measuring system. NOTE 2 Indications, corrections and influence quantities can be input quantities in a measurement model.",
+        "dopo": "2.51 output quantity in a measurement model output quantity quantity, the measured value of which is calculated using the values of input quantities in a measurement model 2.52 (2.7) influence quantity quantity that, in a direct measurement, does not affect the quantity that is actually measured, but affects the relation between the indication and the measurement result EXAMPLE 1 Frequency in the direct measurement with an ammeter of the constant amplitude of an alternating current. EXAMPLE 2 Amount-of-substance concentration of bilirubin in a direct measurement of haemoglobin amountof-substance concentration in human blood plasma. EXAMPLE 3 Temperature of a micrometer used for",
+        "posizione_caratteri": [
+          81829,
+          82495
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.50 input quantity in a measurement model input quantity quantity that must be measured, or a quantity, the value of which can be otherwise obtained, in order to calculate a measured quantity value of a measurand",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "grandezza d'ingresso in un modello di misura grandezza d'ingresso grandezza che deve essere misurata, o grandezza il cui valore può essere ottenuto in altro modo, per calcolare un valore misurato di un misurando",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È una grandezza che deve essere misurata o conosciuta per calcolare il valore del misurando.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.50)"
     }
   ],
   "esempi": {

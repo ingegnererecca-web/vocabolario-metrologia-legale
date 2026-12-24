@@ -20,7 +20,160 @@
   "ambiti": [
     "Errori e incertezza"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008-annex-c",
+      "riferimento": "Annex C, voce \"standard deviation (of a random variable or of a probability distribution)\"",
+      "pagina": 53,
+      "estratto_fonte": {
+        "prima": "X having the probability density function f(x), the expectation, if it exists, is µ= E ( X ) = ( x ) dx ∫xf the integral being extended over the interval(s) of variation of X. [ISO 3534-1:1993, definition 1.18] C.2.10 centred random variable a random variable the expectation of which equals zero NOTE If the random variable X has an expectation equal to µ, the corresponding centred random variable is (X − µ). [ISO 3534-1:1993, definition 1.21] C.2.11 variance (of a random variable or of a probability distribution) the expectation of the square of the centred random variable [ISO 3534-1:1993, definition 1.21 (C.2.10)]: 2 σ2 =V ( X ) = E ⎡X −E ( X ) ⎤ { } ⎣ ⎦ [ISO 3534-1:1993, definition 1.22]",
+        "definizione": "C.2.12 standard deviation (of a random variable or of a probability distribution) the positive square root of the variance: σ= V ( X ) [ISO 3534-1:1993, definition 1.23] C.2.13 2) central moment of order q in a univariate distribution, the expectation of the qth power of the centred random variable (X − µ): E ⎡( X −µ )q⎤ ⎢⎣ ⎥⎦ NOTE The central moment of order 2 is the variance [ISO 3534-1:1993, definition 1.22 (C.2.11)] of the random variable X. [ISO 3534-1:1993, definition 1.28] 2) If, in the definition of the moments, the quantities X, X − a, Y, Y − b, etc. are replaced by their absolute values, i.e. │X│, │X − a│, │Y│, │Y − b│, etc., other moments called “absolute moments” are defined.",
+        "dopo": "C.2.14 normal distribution Laplace-Gauss distribution the probability distribution of a continuous random variable X, the probability density function of which is ⎡ 2⎤ 1 1⎛x−µ⎞ f ( x ) = exp⎢− ⎥ ⎜ ⎟ σ σ 2π ⎢ 2⎝ ⎠ ⎥ ⎣ ⎦ for −∞ < x < +∞ . NOTE µ is the expectation and σ is the standard deviation of the normal distribution. [ISO 3534-1:1993, definition 1.37] C.2.15 characteristic a property which helps to identify or differentiate between items of a given population NOTE The characteristic may be either quantitative (by variables) or qualitative (by attributes). [ISO 3534-1:1993, definition 2.2] C.2.16 population the totality of items under consideration NOTE In the case of a random variable, t",
+        "posizione_caratteri": [
+          3900,
+          4611
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "C.2.12 standard deviation (of a random variable or of a probability distribution) the positive square root of the variance: σ= V ( X ) [ISO 3534-1:1993, definition 1.23] C.2.13 2) central moment of order q in a univariate distribution, the expectation of the qth power of the centred random variable (X − µ): E ⎡( X −µ )q⎤ ⎢⎣ ⎥⎦ NOTE The central moment of order 2 is the variance [ISO 3534-1:1993, definition 1.22 (C.2.11)] of the random variable X. [ISO 3534-1:1993, definition 1.28] 2) If, in the definition of the moments, the quantities X, X − a, Y, Y − b, etc. are replaced by their absolute values, i.e. │X│, │X − a│, │Y│, │Y − b│, etc., other moments called “absolute moments” are defined.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "C.2.12 deviazione standard (di una variabile casuale o di una distribuzione di probabilità) la radice quadrata positiva della variazione: σ= V (X) [ISO 3534-1:1993, definizione 1.23] C.2.13 2) momento centrale dell'ordine q in una distribuzione univariata, l'aspettativa della potenza qth della variabile casuale centrata (X − μ): E ⎡ (X −μ )q⎢⎣ ⎢⎣ ⎢⎣ ⎢⎣ ⎢⎣ ⎢⎣ 2) Se, nella definizione dei momenti, le quantità X, X − a, Y, Y − b, ecc. sono sostituite dai loro valori assoluti, vale a dire ⇒ ⇒ ⇒ ⇒ ⇒ a ⇒ a ⇒ b ⇒ b), ecc., sono definiti altri momenti chiamati «monti assoluti».",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "jcgm-100-2008-annex-c",
+      "riferimento": "Annex C, voce \"Standard deviation\"",
+      "pagina": 58,
+      "estratto_fonte": {
+        "prima": "are only n − 1 independent items in the set {z −z}. i NOTE 2 If the expectation µ of z is known, the variance may be estimated by z n 1 s2( z )= z −µ)2 i ∑( i z n i=1 The variance of the arithmetic mean or average of the observations, rather than the variance of the individual observations, is the proper measure of the uncertainty of a measurement result. The variance of a variable z should be carefully distinguished from the variance of the mean z. The variance of the arithmetic mean of a series of n independent observations z of z is given by σ2(z)=σ2(z i ) n and is estimated by the experimental i variance of the mean n s2 ( z ) i 1 s2( z ) = = ( z −z )2 ∑ i n n ( n −1 ) i=1",
+        "definizione": "C.3.3 Standard deviation The standard deviation is the positive square root of the variance. Whereas a Type A standard uncertainty is obtained by taking the square root of the statistically evaluated variance, it is often more convenient when determining a Type B standard uncertainty to evaluate a nonstatistical equivalent standard deviation first and then to obtain the equivalent variance by squaring the standard deviation.",
+        "dopo": "C.3.4 Covariance The covariance of two random variables is a measure of their mutual dependence. The covariance of random variables y and z is defined by cov ( y,z ) =cov ( z, y ) = E { ⎡y−E ( y ) ⎤⎡z−E ( z ) ⎤ } ⎣ ⎦⎣ ⎦ which leads to cov ( y,z ) =cov ( z, y ) = ( y−µ )( z−µ ) p ( y,z ) dy dz y z ∫∫ = ( y,z ) dy dz−µµ y z ∫∫yzp where p(y, z) is the joint probability density function of the two variables y and z. The covariance cov(y, z) [also denoted by υ(y, z)] may be estimated by s(y, z) obtained from n independent pairs of simultaneous i i observations y and z of y and z, i i n 1 s ( y ,z ) = ( y − y )( z − z ) i i ∑ j j n−1 j=1 where n 1 y = ∑y i n i=1 and n 1 z = ∑z i n i=1 NOTE The est",
+        "posizione_caratteri": [
+          13547,
+          13976
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "C.3.3 Standard deviation The standard deviation is the positive square root of the variance. Whereas a Type A standard uncertainty is obtained by taking the square root of the statistically evaluated variance, it is often more convenient when determining a Type B standard uncertainty to evaluate a nonstatistical equivalent standard deviation first and then to obtain the equivalent variance by squaring the standard deviation.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "C.3.3 Deviazione standard La deviazione standard è la radice quadrata positiva della variazione. Mentre si ottiene un'incertezza tipo di tipo A prendendo la radice quadrata della variazione statisticamente valutata, è spesso più conveniente quando si determina un'incertezza tipo di tipo B per valutare una deviazione standard equivalente non statistica prima e poi per ottenere la variazione equivalente schiacciando la deviazione standard.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-101",
+      "riferimento": "voce 3.8",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "<ξ <+∞, with parameter ν, a positive integer, the degrees of freedom of the distribution, where Z ∞ Γ(z)= tz−1e−t dt, z >0, is the gamma function 3.6 expectation property of a random variable, which, for a continuous random variable X characterized by a PDF g X (ξ), is given by Z ∞ E(X)= ξg X (ξ)dξ −∞ NOTE 1 Not all random variables have an expectation. NOTE 2 The expectation of the random variable Z =F(X), for a given function F(X), is Z ∞ E(Z)=E(F(X))= F(ξ)g X (ξ)dξ. −∞ 3.7 variance property of a random variable, which, for a continuous random variable X characterized by a PDF g X (ξ), is given by Z ∞ V(X)= [ξ−E(X)]2g X (ξ)dξ −∞ NOTE Not all random variables have a variance.",
+        "definizione": "3.8 standard deviation positive square root [V(X)]1/2 of the variance",
+        "dopo": "3.9 moment of order r expectation of the rth power of a random variable, namely Z ∞ E(Xr)= ξrg X (ξ)dξ −∞ NOTE 1 The central moment of order r is the expectation of the random variable Z =[X−E(X)]r. NOTE 2 The expectation E(X) is the first moment. The variance V(X) is the central moment of order 2. 3.10 covariance property of a pair of random variables, which, for two continuous random variables X 1 and X 2 characterized by a joint (multivariate) PDF g X (ξ), where X =(X 1 ,X 2 )> and ξ =(ξ 1 ,ξ 2 )>, is given by Z ∞ Z ∞ Cov(X 1 ,X 2 )= [ξ 1 −E(X 1 )][ξ 2 −E(X 2 )]g X (ξ)dξ 1 dξ 2 −∞ −∞ NOTE Not all pairs of random variables have a covariance. 3.11 uncertainty matrix matrix of dimension N ×N",
+        "posizione_caratteri": [
+          37238,
+          37308
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.8 standard deviation positive square root [V(X)]1/2 of the variance",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "deviazione standard radice quadrata positiva [V(X)]1/2 della variazione",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-101-e08.pdf",
+        "sha256_documento": "f9d994f73441dd560d745407c7dec1635cb348570c3c8e0bba3d87babda45509"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-106",
+      "riferimento": "voce 3.1.7",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "xpectation (see 3.1.5) and σ is the standard deviation (see 3.1.7) of X. NOTE 2 The normal distribution is also known as a Gaussian distribution. [JCGM 101:2008 3.4] 3.1.5 expectation for a continuous random variable X characterized by a PDF g X (ξ), ∫ ∞ E(X)= ξg X (ξ)dξ −∞ NOTE 1 The expectation is also known as the mean. NOTE 2 Not all random variables have an expectation. NOTE 3 The expectation of the random variable Z =F(X), for a given function F(X), is ∫ ∞ E(Z)=E(F(X))= F(ξ)g X (ξ)dξ −∞ [JCGM 101:2008 3.6] 3.1.6 variance for a continuous random variable X characterized by a PDF g X (ξ), ∫ ∞ V(X)= [ξ−E(X)]2 g X (ξ)dξ −∞ NOTE Not all random variables have a variance. [JCGM 101:2008 3.7]",
+        "definizione": "3.1.7 standard deviation positive square root of the variance [JCGM 101:2008 3.8]",
+        "dopo": "3.2 Terms related to metrology 3.2.1 quantity property of a phenomenon, body, or substance, where the property has a magnitude that can be expressed as a number and a reference [JCGM 200:2012 1.1] 3.2.2 quantity value value of a quantity value number and reference together expressing magnitude of a quantity [JCGM 200:2012 1.19] 3.2.3 true quantity value true value of a quantity true value quantity value consistent with the definition of a quantity [JCGM 200:2012 2.11] 3.2.4 measurand quantity intended to be measured [JCGM 200:2012 2.3] NOTE In this document, the measurand is a measurable property of an item of interest. 3.2.5 measurement result result of measurement set of quan",
+        "posizione_caratteri": [
+          33760,
+          33842
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.7 standard deviation positive square root of the variance",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "deviazione standard radice quadrata positiva della variazione",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf",
+        "sha256_documento": "556bf215950884a50eb670fb29e1c4540f8465809841767ef2f51f3163c179dd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Radice quadrata positiva della varianza: dice di quanto, in media, i valori si discostano dal valore atteso, nella stessa unità del misurando.",
     "etichetta": "spiegazione della redazione",
@@ -54,6 +207,26 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008-annex-c (Annex C, voce \"standard deviation (of a random variable or of a probability distribution)\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008-annex-c (Annex C, voce \"Standard deviation\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-101 (voce 3.8)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-106 (voce 3.1.7)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -63,5 +236,232 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.127,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "1993",
+          "3534",
+          "altri",
+          "aspettativa",
+          "assoluti",
+          "casuale",
+          "centrale",
+          "centrata",
+          "chiamati",
+          "definiti",
+          "definizione",
+          "dell",
+          "dire",
+          "distribuzione",
+          "ecc",
+          "iso",
+          "loro",
+          "momenti",
+          "momento",
+          "monti",
+          "ordine",
+          "potenza",
+          "probabilita",
+          "qth",
+          "quantita"
+        ],
+        "solo_nella_seconda": [
+          "conveniente",
+          "determina",
+          "equivalente",
+          "incertezza",
+          "mentre",
+          "ottenere",
+          "ottiene",
+          "piu",
+          "poi",
+          "prendendo",
+          "prima",
+          "quando",
+          "schiacciando",
+          "spesso",
+          "statistica",
+          "statisticamente",
+          "tipo",
+          "valutare",
+          "valutata"
+        ],
+        "termine": "deviazione-standard",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"standard deviation (of a random variable or of a probability distribution)\"",
+        "fonte_2": "jcgm-100-2008-annex-c",
+        "riferimento_2": "Annex C, voce \"Standard deviation\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "jcgm",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.206,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "1993",
+          "3534",
+          "altri",
+          "aspettativa",
+          "assoluti",
+          "casuale",
+          "centrale",
+          "centrata",
+          "chiamati",
+          "definiti",
+          "definizione",
+          "dell",
+          "dire",
+          "distribuzione",
+          "ecc",
+          "iso",
+          "loro",
+          "momenti",
+          "momento",
+          "monti",
+          "ordine",
+          "potenza",
+          "probabilita",
+          "qth",
+          "quantita"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "deviazione-standard",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"standard deviation (of a random variable or of a probability distribution)\"",
+        "fonte_2": "oiml-g001-101",
+        "riferimento_2": "voce 3.8",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.206,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "1993",
+          "3534",
+          "altri",
+          "aspettativa",
+          "assoluti",
+          "casuale",
+          "centrale",
+          "centrata",
+          "chiamati",
+          "definiti",
+          "definizione",
+          "dell",
+          "dire",
+          "distribuzione",
+          "ecc",
+          "iso",
+          "loro",
+          "momenti",
+          "momento",
+          "monti",
+          "ordine",
+          "potenza",
+          "probabilita",
+          "qth",
+          "quantita"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "deviazione-standard",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"standard deviation (of a random variable or of a probability distribution)\"",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.1.7",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.25,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "conveniente",
+          "determina",
+          "equivalente",
+          "incertezza",
+          "mentre",
+          "ottenere",
+          "ottiene",
+          "piu",
+          "poi",
+          "prendendo",
+          "prima",
+          "quando",
+          "schiacciando",
+          "spesso",
+          "statistica",
+          "statisticamente",
+          "tipo",
+          "valutare",
+          "valutata"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "deviazione-standard",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"Standard deviation\"",
+        "fonte_2": "oiml-g001-101",
+        "riferimento_2": "voce 3.8",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.25,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "conveniente",
+          "determina",
+          "equivalente",
+          "incertezza",
+          "mentre",
+          "ottenere",
+          "ottiene",
+          "piu",
+          "poi",
+          "prendendo",
+          "prima",
+          "quando",
+          "schiacciando",
+          "spesso",
+          "statistica",
+          "statisticamente",
+          "tipo",
+          "valutare",
+          "valutata"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "deviazione-standard",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"Standard deviation\"",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.1.7",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "deviazione-standard",
+        "fonte_1": "oiml-g001-101",
+        "riferimento_1": "voce 3.8",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.1.7",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

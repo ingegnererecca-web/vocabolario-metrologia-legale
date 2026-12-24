@@ -8,7 +8,84 @@
   "ambiti": [
     "Caratteristiche degli strumenti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r082",
+      "riferimento": "voce 3.15",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "nstruments are equipped with electronic integrators that provide precise measurements of relative peak areas. 3.13.2 With a mass flow rate dependent detector, the instrument sensitivity, S, is expressed in: A · s · g-1, or V · s · g-1, and by the equation: P S = M _____________________________________________________________________________________________ _____________________________________________________________________________________________ where the symbols have the same definitions as in 3.13.1, with the additional unit of: s = seconds. 3.14 Chromatogram Record of the detector output signal versus time that has peaks corresponding to specific components of the sample.",
+        "definizione": "3.15 Retention time Time elapsed from injection of a sample component to the recording of its peak maximum.",
+        "dopo": "3.16 Repeatability Closeness of agreement between results of successive measurements of the same measurand carried out under the same conditions and within a relatively short period of time. Note: Such conditions include the following: method of measurement, operator, measuring instrument, location, and environmental conditions. 4 Description of the instrument 4.1 General 4.1.1 Gas chromatographs of various design and construction are available for laboratory use. In general, a container with pressurized gas and a pneumatic control system provide a controllable flow rate of carrier gas through a chromatographic column that is maintained at a constant or controlled temperature during the peri",
+        "posizione_caratteri": [
+          13293,
+          13401
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.15 Retention time Time elapsed from injection of a sample component to the recording of its peak maximum.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Tempo di ritenzione Tempo trascorso dall'iniezione di un componente del campione alla registrazione del massimo del suo picco.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r082-e06.pdf",
+        "sha256_documento": "da89e1fc86944774fb6968c619d20ea9fa106b8ec20a64124de15f0564504ada"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r113",
+      "riferimento": "voce 3.15",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "or Expressed in A · mL · g–1 or V · mL · g–1, and by the equation: P × F S = ——— M where S = sensitivity P = the integrated peak area (A · s or V · s) F = the carrier gas flow rate (mL · s–1) M = mass of the sample in the carrier gas (g) 3.12.2 Mass-flow-rate-dependent detector Expressed in A · s · g–1 or V · s · g–1, and by the equation: P S = —— M where the symbols are the same as those defined in 3.12.1. 3.13 Selectivity An indication of a detector’s ability to respond to certain classes of compounds more readily and to a greater degree than to others. 3.14 Chromatogram A record of the detector output signal versus time that has peaks corresponding to components of a sample.",
+        "definizione": "3.15 Retention time The elapsed time between injection of a sample and the appearance of the maximum output peak of the component of interest.",
+        "dopo": "3.16 Calibration The set of operations that establishes, under specified conditions, the relationship between values indicated by a measuring system and the corresponding known values of the measurand. 3.17 Repeatability The closeness of agreement between results of successive measurements of the same measurand carried out under the same conditions and within a relatively short period of time. Note: The same conditions include the following: the method of measurement, the operator, the measuring instrument, the location, and the environmental conditions. 4 Description of the instrument 4.1 General 4.1.1 Portable gas chromatographs of various design and construction are available for use at h",
+        "posizione_caratteri": [
+          13523,
+          13666
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.15 Retention time The elapsed time between injection of a sample and the appearance of the maximum output peak of the component of interest.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Tempo di detenzione Il tempo trascorso tra l'iniezione di un campione e l'aspetto del picco massimo di uscita del componente di interesse.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r113-e94.pdf",
+        "sha256_documento": "734cf32ac4b9ebc8f895057379a7a4f28b5a9c26b2de16291db19923f8b2a4b3"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il tempo che passa dall'iniezione di un componente del campione alla registrazione del massimo del suo picco.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r082 (voce 3.15)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r113 (voce 3.15)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -58,5 +147,34 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.442,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "dall",
+          "registrazione",
+          "ritenzione",
+          "suo"
+        ],
+        "solo_nella_seconda": [
+          "aspetto",
+          "detenzione",
+          "interesse",
+          "uscita"
+        ],
+        "termine": "retention-time",
+        "fonte_1": "oiml-r082",
+        "riferimento_1": "voce 3.15",
+        "fonte_2": "oiml-r113",
+        "riferimento_2": "voce 3.15",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

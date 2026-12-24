@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r091-1",
+      "riferimento": "Terms and definitions, voce \"linearity error\"",
+      "pagina": 14,
+      "estratto_fonte": {
+        "prima": "nd speed of other vehicles on the same or neighbouring lanes. influence factor (OIML V 1 [1], 5.18) influence quantity having a value which ranges within the rated operating conditions of a measuring instrument disturbance (OIML V 1 [1], 5.19) influence quantity having a value within the limits specified in Part 2 of this Recommendation, but outside the specified rated operating conditions of the measuring instrument Note: An influence quantity is a disturbance if the rated operating conditions for that influence quantity are not specified. significant fault (OIML V 1 [1], 5.14) fault exceeding the applicable fault limit value defined in clause 6.18.1 Note: See supplements in clause 6.18.2.",
+        "definizione": "linearity error observed error in a measurement where all influence quantities have been minimized.",
+        "dopo": "Note: Typically, the linearity error is determined using a simulator in the laboratory. 3.6 Abbreviations AC Alternating current DC Direct current EM Electromagnetic EUT Equipment under test FOI Field of illumination GNSS Global Navigation Satellite System IEC International Electrotechnical Commission ISO International Organization for Standardization LF Low frequency (band 30 kHz – 300 kHz) LIDAR Light detection and ranging MPE Maximum permissible error n/a Not applicable NSFa No significant fault shall occur after the disturbance NSFd No significant fault shall occur during the disturbance RF Radio frequency RH Relative humidity VLF Very low frequency (band 3 kHz – 30 kHz)",
+        "posizione_caratteri": [
+          13786,
+          13886
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "linearity error observed error in a measurement where all influence quantities have been minimized.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "errore di linearità osservato errore in una misura in cui tutte le grandezza d'influenza sono state minimizzate.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r091-1-e25.pdf",
+        "sha256_documento": "664f4a2609aab93762dbbba2b1bb4136e68a9549a1dd3cd0609bc736c3cc781e"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T23:37:32+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r091-1 (Terms and definitions, voce \"linearity error\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "errore di linearità",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
   }
 }

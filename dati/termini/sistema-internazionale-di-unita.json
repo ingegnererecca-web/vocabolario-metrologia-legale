@@ -1,80 +1,449 @@
 {
- "id": "sistema-internazionale-di-unita",
- "termine": "sistema internazionale di unità",
- "termini_altre_lingue": {
-  "en": "International System of Units",
-  "es": "Sistema internacional de unidades",
-  "pl": "Międzynarodowy Układ Jednostek Miar (SI)"
- },
- "sigle": [
-  "SI"
- ],
- "ambiti": [
-  "Principi generali"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È l'insieme delle unità di misura adottate in tutto il mondo (metro, chilogrammo, secondo, ampere, kelvin, mole, candela) con i loro multipli e sottomultipli.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve a far sì che una misura fatta in un Paese valga ovunque: le leggi sulle unità legali rimandano al SI.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T10:17:13+00:00",
-   "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIML, significato e scopo; la definizione ufficiale arriva dal programma"
+  "id": "sistema-internazionale-di-unita",
+  "termine": "sistema internazionale di unità",
+  "termini_altre_lingue": {
+    "en": "International System of Units",
+    "es": "Sistema internacional de unidades",
+    "pl": "Międzynarodowy Układ Jednostek Miar (SI)"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+  "sigle": [
+    "SI"
+  ],
+  "ambiti": [
+    "Principi generali"
+  ],
+  "definizioni": [
+    {
+      "fonte_id": "co-decreto-1595-2015",
+      "riferimento": "Artículo 2.2.1.7.2.1, voce \"Sistema internacional de unidades\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "rresponda, que emitan respecto de productos sujetos al cumplimiento de reglamentos técnicos vigilados por dicha superintendencia. 91. Sistema de Medición de Metrología Legal (Simel) . Sistema de información creado por la Superintendencia de Industria y Comercio en el cual se integra toda la información sobre metrología legal de los actores que intervienen en el control metrológico de un país, entre ello, productores o importadores, comercializadores, reparadores y usuarios de los instrumentos de medición, de igual forma, los Organismos Autorizados de Verificación Metrológica (OAVM) y la administración como garante de la seguridad en las transacciones realizadas con dichos instrumentos.",
+        "definizione": "92. Sistema internacional de unidades. Sistema de unidades basado en el Sistema Internacional de Magnitudes con nombres y símbolos de las unidades y con una serie de prefijos con sus nombres y símbolos, así como reglas para su utilización, adoptado por la Conferencia General de Pesas y Medidas (CGPM).",
+        "dopo": "93. SUIN - Juriscol. Sistema Único de Información Normativa del Estado colombiano, administrado por el Ministerio de Justicia y del Derecho. 94. Titular de un instrumento de medición sujeto a control metrológico legal . Persona natural o jurídica que utilice, posea o custodie, a cualquier título, un instrumento de medición en servicio para los fines a los que se refiere el presente capítulo. 95. Trazabilidad metrológica. Propiedad de un resultado de medida por la cual puede relacionarse con una referencia mediante una cadena ininterrumpida y documentada de calibraciones, cada una de las cuales contribuye a la incertidumbre de medición. 96. Unidad de medida. Magnitud escala real,",
+        "posizione_caratteri": [
+          22262,
+          22569
+        ]
+      },
+      "lingua": "es",
+      "testo_verbatim": "92. Sistema internacional de unidades. Sistema de unidades basado en el Sistema Internacional de Magnitudes con nombres y símbolos de las unidades y con una serie de prefijos con sus nombres y símbolos, así como reglas para su utilización, adoptado por la Conferencia General de Pesas y Medidas (CGPM).",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "International Unit System. Sistema unità basato sul Sistema Internazionale di Magnità con nomi e simboli di unità e con un certo numero di prefissi con i loro nomi e simboli, nonché regole per il loro utilizzo adottate dalla Conferenza Generale dei pesi e delle misure (GFPM).",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1595_2015.htm",
+        "sha256_documento": "518dd9e8fe98e655f57a07acc5d308b153d7c31abc74b9232c5ba6dc749cd609"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 1.16",
+      "pagina": 28,
+      "estratto_fonte": {
+        "prima": "oherent derived unit EXAMPLE Set of coherent SI units and relations between them. NOTE 1 A system of units can be coherent only with respect to a system of quantities and the adopted base units. NOTE 2 For a coherent system of units, numerical value equations have the same form, including numerical factors, as the corresponding quantity equations. 1.15 (1.15) off-system measurement unit off-system unit measurement unit that does not belong to a given system of units EXAMPLE 1 The electronvolt (about 1.602 18 × 10–19 J) is an off-system measurement unit of energy with respect to the SI. EXAMPLE 2 Day, hour, minute are off-system measurement units of time with respect to the SI.",
+        "definizione": "1.16 (1.12) International System of Units SI system of units, based on the International System of Quantities, their names and symbols, including a series of prefixes and their names and symbols, together with rules for their use, adopted by the General Conference on Weights and Measures (CGPM) NOTE 1 The SI is founded on the seven base quantities of the ISQ and the names and symbols of the corresponding base units that are contained in the following table. Base quantity Grandeur de base Name Nom length longueur mass masse time temps electric current courant électrique thermodynamic temperature température thermodynamique amount of substance quantité de matière luminous intensity intensité lumineuse NOTE 2 The base units and the coherent derived units of the SI form a coherent set, designated the “set of coherent SI units”. NOTE 3 For a full description and explanation of the International System of Units, see the current edition of the SI brochure published by the Bureau International des Poids et Mesures (BIPM) and available on the BIPM website. NOTE 4 In quantity calculus, the quantity ‘number of entities’ is often considered to be a base quantity, with the base unit one, symbol 1. NOTE 5 The SI prefixes for multiples of units and submultiples of units are: Factor Facteur Nam Nom 1024 yotta yotta 1021 zetta zetta 1018 exa exa 1015 peta péta 1012 tera téra 109 giga giga 106 mega méga 103 kilo kilo 102 hecto hecto 101 deca déca 10–1 deci déci 10–2 centi centi 10–3 milli milli 10–6 micro micro 10–9 nano nano 10–12 pico pico 10–15 femto femto 10–18 atto atto 10–21 zepto zepto 10–24 yocto yocto",
+        "dopo": "1.17 (1.16) multiple of a unit measurement unit obtained by multiplying a given measurement unit by an integer greater than one EXAMPLE 1 The kilometre is a decimal multiple of the metre. EXAMPLE 2 The hour is a non-decimal multiple of the second. NOTE 1 SI prefixes for decimal multiples of SI base units and SI derived units are given in Note 5 of 1.16. NOTE 2 SI prefixes refer strictly to powers of 10, and should not be used for powers of 2. For example, 1 kilobit should not be used to represent 1 024 bits (210 bits), which is 1 kibibit. Prefixes for binary multiples are: Factor Facteur N (210)8 yobi yobi (210)7 zebi zébi (210)6 exbi exbi (210)5 pebi pébi (210)4 tebi tébi (210)3 gibi gibi (",
+        "posizione_caratteri": [
+          39627,
+          41275
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "1.16 (1.12) International System of Units SI system of units, based on the International System of Quantities, their names and symbols, including a series of prefixes and their names and symbols, together with rules for their use, adopted by the General Conference on Weights and Measures (CGPM)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "(1.12) Sistema Internazionale di Unità SI sistema di unità, basato sul Sistema Internazionale di Grandezze, con i loro nomi e simboli, comprendente una serie di prefissi con i loro nomi e simboli, insieme con le regole per il loro uso, adottato dalla Conferenza Generale dei Pesi e delle Misure (CGPM)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 0.02",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "or metrologists as well as for other specialists involved in various activities pertaining to legal metrology – from measurement and legal metrological control to legislation. It can also be a reference for governmental and intergovernmental bodies, trade associations, manufacturers of measuring instruments and users of metrological services. It is intended to contribute to the global harmonization of the terminology used in (legal) metrology. 0. Basic terms 0.01 metrology science of measurement and its application Note Metrology includes all theoretical and practical aspects of measurement, whatever the measurement uncertainty and field of application. [OIML V 2-200:2012, 2.2]",
+        "definizione": "0.02 International System of Units SI system of units, based on the International System of Quantities, their names and symbols, including a series of prefixes and their names and symbols, together with rules for their use, adopted by the General Conference on Weights and Measures (CGPM)1 [OIML V 2-200:2012, 1.16] Note 1 The SI is founded on the seven base quantities and a set of seven defining constants. See: OIML V 2-200:2012, 1.16 and the SI Brochure published by the Bureau International des Poids et Mesures (BIPM) and available on the BIPM website [BIPM 2019]. Note 2 The base units and the coherent derived units of the SI form a coherent set, designated the “set of coherent SI units”. Note 3 For a full description and explanation of the International System of Units, see the current edition of the SI Brochure [BIPM 2019]. Note 4 In quantity calculus, the quantity ‘number of entities’ is often considered to be a base quantity, with the base unit one, symbol 1. Note 5 The SI prefixes for multiples of units and submultiples of units are given in OIML V 2-200:2012, 1.16. 1 The definition of the SI is a quote from OIML V 2-20 th is may result in a new definition of the SI. In 2019, th ba se units, are expressed in terms of defining constants. 1 La définition du SI est une citation du OIML V 2-200: qui pourrait entraîner une nouvelle définition du SI. En en particulier les unités de base, sont exprimées en term",
+        "dopo": "0.03 indication quantity value provided by a measuring instrument or a measuring system Note 1 An indication may be presented in visual or acoustic form or may be transferred to another device. An indication is often given by the position of a pointer on the display for analog outputs, a displayed or printed number for digital outputs, a code pattern for code outputs, or an assigned quantity value for material measures. Note 2 An indication and a corresponding value of the quantity being measured are not necessarily values of quantities of the same kind. [OIML V 2-200:2012, 4.1] 0.04 error of indication indication minus a reference quantity value Note This reference value is sometimes referr",
+        "posizione_caratteri": [
+          10375,
+          11822
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "0.02 International System of Units SI system of units, based on the International System of Quantities, their names and symbols, including a series of prefixes and their names and symbols, together with rules for their use, adopted by the General Conference on Weights and Measures (CGPM)1",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Sistema internazionale di unità SI sistema di unità, basato sul Sistema internazionale di grandezze, con i nomi e i simboli delle unità, compresa una serie di prefissi con i loro nomi e simboli, insieme alle regole per il loro uso, adottato dalla Conferenza generale dei pesi e delle misure (CGPM)1",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "pl-prawo-o-miarach",
+      "riferimento": "Art. 4, voce \"Międzynarodowy Układ Jednostek Miar (SI)\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "Art. 4. Użyte w ustawie określenia oznaczają: 1) legalna jednostka miary – jednostkę miary, której stosowanie jest nakazane lub dozwolone przepisem prawnym; 2) wzorzec jednostki miary – przyrząd pomiarowy przeznaczony do zdefiniowania, zrealizowania, zachowania lub odtwarzania jednostki miary albo jednej lub wielu wartości danej wielkości fizycznej i służący jako odniesienie; 3) państwowy wzorzec jednostki miary – wzorzec jednostki miary uznany urzędowo w Rzeczypospolitej Polskiej za podstawę do przypisywania wartości innym wzorcom jednostki miary danej wielkości fizycznej;",
+        "definizione": "4) Międzynarodowy Układ Jednostek Miar (SI) – spójny układ jednostek miar, przyjęty i zalecany przez Generalną Konferencję Miar;",
+        "dopo": "5) przyrząd pomiarowy – urządzenie, układ pomiarowy lub jego elementy, przeznaczone do wykonania pomiarów samodzielnie lub w połączeniu z jednym lub wieloma urządzeniami dodatkowymi; wzorce miary i materiały odniesienia są traktowane jako przyrządy pomiarowe; 6) wzorzec miary – urządzenie przeznaczone do odtwarzania lub dostarczania jednej lub wielu znanych wartości danej wielkości fizycznej w sposób niezmienny podczas jego stosowania; 7) materiał odniesienia – materiał lub substancję, których jedna lub więcej wartości ich właściwości są dostatecznie jednorodne i określone w stopniu umożliwiającym stosowanie do wzorcowania przyrządu pomiarowego, oceny metody pomiarowej lub przyp",
+        "posizione_caratteri": [
+          581,
+          710
+        ]
+      },
+      "lingua": "pl",
+      "testo_verbatim": "4) Międzynarodowy Układ Jednostek Miar (SI) – spójny układ jednostek miar, przyjęty i zalecany przez Generalną Konferencję Miar;",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "4) Sistema Internazionale di Unità di Misura (SI) – un sistema coerente di unità di misura, adottato e raccomandato dalla Conferenza Generale di Misurazione;",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://eli.gov.pl/api/acts/DU/2022/2063/text.pdf",
+        "sha256_documento": "246227630565e9038136ff69831719ce19e65a3606b5fe1ac7de3ec5d32ad661"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È l'insieme delle unità di misura adottate in tutto il mondo (metro, chilogrammo, secondo, ampere, kelvin, mole, candela) con i loro multipli e sottomultipli.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
   },
-  {
-   "quando": "2026-12-17T21:17:42+00:00",
-   "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+  "scopo": {
+    "testo": "Serve a far sì che una misura fatta in un Paese valga ovunque: le leggi sulle unità legali rimandano al SI.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
   },
-  {
-   "quando": "2026-12-18T01:55:06+00:00",
-   "cosa": "controllo di qualità: agganciata la definizione nazionale «Sistema internacional de unidades» (es) a questa scheda, stesso concetto"
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T10:17:13+00:00",
+      "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIML, significato e scopo; la definizione ufficiale arriva dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-17T21:17:42+00:00",
+      "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T01:55:06+00:00",
+      "cosa": "controllo di qualità: agganciata la definizione nazionale «Sistema internacional de unidades» (es) a questa scheda, stesso concetto"
+    },
+    {
+      "quando": "2026-12-18T01:55:06+00:00",
+      "cosa": "controllo di qualità: agganciata la definizione nazionale «Międzynarodowy Układ Jednostek Miar (SI)» (pl) a questa scheda, stesso concetto"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "nome scritto con l'iniziale minuscola come nei vocabolari («Sistema internazionale di unità» nel titolo della fonte)"
+    },
+    {
+      "quando": "2026-12-24T00:06:40+00:00",
+      "cosa": "aggiunta definizione da co-decreto-1595-2015 (Artículo 2.2.1.7.2.1, voce \"Sistema internacional de unidades\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 1.16)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 0.02)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da pl-prawo-o-miarach (Art. 4, voce \"Międzynarodowy Układ Jednostek Miar (SI)\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "esempi": {
+    "voci": [
+      "Il chilogrammo sulla bilancia, il metro cubo del contatore d'acqua e il secondo dell'orologio sono unità del Sistema internazionale di unità.",
+      "Il prefisso «chilo» di chilowattora sul contatore di energia elettrica fa parte delle regole del SI."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
   },
-  {
-   "quando": "2026-12-18T01:55:06+00:00",
-   "cosa": "controllo di qualità: agganciata la definizione nazionale «Międzynarodowy Układ Jednostek Miar (SI)» (pl) a questa scheda, stesso concetto"
+  "importanza": {
+    "testo": "Permette di capire allo stesso modo una misura ovunque venga fatta.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
   },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "nome scritto con l'iniziale minuscola come nei vocabolari («Sistema internazionale di unità» nel titolo della fonte)"
+  "alias_altre_lingue": {
+    "es": [
+      "Sistema internacional de unidades"
+    ],
+    "pl": [
+      "Międzynarodowy Układ Jednostek Miar (SI)"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.52,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "adottate",
+          "certo",
+          "gfpm",
+          "international",
+          "magnita",
+          "nonche",
+          "numero",
+          "system",
+          "unit",
+          "utilizzo"
+        ],
+        "solo_nella_seconda": [
+          "adottato",
+          "cgpm",
+          "comprendente",
+          "grandezze",
+          "insieme",
+          "serie",
+          "uso"
+        ],
+        "termine": "sistema-internazionale-di-unita",
+        "fonte_1": "co-decreto-1595-2015",
+        "riferimento_1": "Artículo 2.2.1.7.2.1, voce \"Sistema internacional de unidades\"",
+        "fonte_2": "jcgm-200-2012",
+        "riferimento_2": "voce 1.16",
+        "categoria_1": "estero",
+        "categoria_2": "jcgm",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.538,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "adottate",
+          "certo",
+          "gfpm",
+          "international",
+          "magnita",
+          "nonche",
+          "numero",
+          "system",
+          "unit",
+          "utilizzo"
+        ],
+        "solo_nella_seconda": [
+          "adottato",
+          "cgpm",
+          "compresa",
+          "grandezze",
+          "insieme",
+          "serie",
+          "uso"
+        ],
+        "termine": "sistema-internazionale-di-unita",
+        "fonte_1": "co-decreto-1595-2015",
+        "riferimento_1": "Artículo 2.2.1.7.2.1, voce \"Sistema internacional de unidades\"",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 0.02",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.211,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "adottate",
+          "basato",
+          "certo",
+          "gfpm",
+          "international",
+          "loro",
+          "magnita",
+          "misure",
+          "nomi",
+          "nonche",
+          "numero",
+          "pesi",
+          "prefissi",
+          "regole",
+          "simboli",
+          "system",
+          "unit",
+          "utilizzo"
+        ],
+        "solo_nella_seconda": [
+          "adottato",
+          "coerente",
+          "misura",
+          "misurazione",
+          "raccomandato"
+        ],
+        "termine": "sistema-internazionale-di-unita",
+        "fonte_1": "co-decreto-1595-2015",
+        "riferimento_1": "Artículo 2.2.1.7.2.1, voce \"Sistema internacional de unidades\"",
+        "fonte_2": "pl-prawo-o-miarach",
+        "riferimento_2": "Art. 4, voce \"Międzynarodowy Układ Jednostek Miar (SI)\"",
+        "categoria_1": "estero",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.917,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "comprendente"
+        ],
+        "solo_nella_seconda": [
+          "compresa"
+        ],
+        "termine": "sistema-internazionale-di-unita",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 1.16",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 0.02",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.32,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "basato",
+          "cgpm",
+          "comprendente",
+          "grandezze",
+          "insieme",
+          "loro",
+          "misure",
+          "nomi",
+          "pesi",
+          "prefissi",
+          "regole",
+          "serie",
+          "simboli",
+          "uso"
+        ],
+        "solo_nella_seconda": [
+          "coerente",
+          "misura",
+          "misurazione",
+          "raccomandato"
+        ],
+        "termine": "sistema-internazionale-di-unita",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 1.16",
+        "fonte_2": "pl-prawo-o-miarach",
+        "riferimento_2": "Art. 4, voce \"Międzynarodowy Układ Jednostek Miar (SI)\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.32,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "basato",
+          "cgpm",
+          "compresa",
+          "grandezze",
+          "insieme",
+          "loro",
+          "misure",
+          "nomi",
+          "pesi",
+          "prefissi",
+          "regole",
+          "serie",
+          "simboli",
+          "uso"
+        ],
+        "solo_nella_seconda": [
+          "coerente",
+          "misura",
+          "misurazione",
+          "raccomandato"
+        ],
+        "termine": "sistema-internazionale-di-unita",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 0.02",
+        "fonte_2": "pl-prawo-o-miarach",
+        "riferimento_2": "Art. 4, voce \"Międzynarodowy Układ Jednostek Miar (SI)\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
   }
- ],
- "esempi": {
-  "voci": [
-   "Il chilogrammo sulla bilancia, il metro cubo del contatore d'acqua e il secondo dell'orologio sono unità del Sistema internazionale di unità.",
-   "Il prefisso «chilo» di chilowattora sul contatore di energia elettrica fa parte delle regole del SI."
-  ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Permette di capire allo stesso modo una misura ovunque venga fatta.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "es": [
-   "Sistema internacional de unidades"
-  ],
-  "pl": [
-   "Międzynarodowy Układ Jednostek Miar (SI)"
-  ]
- }
 }

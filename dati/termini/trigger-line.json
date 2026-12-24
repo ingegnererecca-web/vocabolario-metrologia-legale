@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r091-1",
+      "riferimento": "Terms and definitions, voce \"trigger line\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, etc. test interface software or hardware interface from which measurement signals or data can be read or to which measurement signals can be inserted Note: To record and analyse signals from field experiments or to insert recorded or artificial data, e.g. to support metrological control. checking facility (OIML V 1 [1], 5.07) facility that is incorporated in a measuring instrument and which enables significant faults to be detected and acted upon manual measurement speed measurement triggered by user interaction automatic measurement speed measurement triggered by the traffic situation without user interaction",
+        "definizione": "trigger line physical or virtual line segment on one or several lanes of the road at which automatic speed measurements are carried out",
+        "dopo": "Note 1: The trigger line is typically perpendicular to the direction of the road. Note 2: The trigger line is not necessarily in the same position for every measurement. trigger distance horizontal distance along the road from the speed meter to the trigger line measurement section a straight or curved section of the road, where the measured vehicle was driving during the measurement Note 1: Its starting and end points are defined such that the measured speed value refers to the average speed on the measurement section. Note 2: In a manual measurement, the measured vehicle drives on the measurement section after the measurement is triggered. In an automatic measurement, the measured vehicle",
+        "posizione_caratteri": [
+          1538,
+          1674
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "trigger line physical or virtual line segment on one or several lanes of the road at which automatic speed measurements are carried out",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "linea di attivazione segmento di linea fisico o virtuale su una o più corsie della strada a cui si effettuano misurazioni di velocità automatiche",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r091-1-e25.pdf",
+        "sha256_documento": "664f4a2609aab93762dbbba2b1bb4136e68a9549a1dd3cd0609bc736c3cc781e"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T23:37:32+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r091-1 (Terms and definitions, voce \"trigger line\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "linea di attivazione",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
   }
 }

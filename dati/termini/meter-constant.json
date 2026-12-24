@@ -8,7 +8,46 @@
   "ambiti": [
     "Energia e contatori"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r046-1-2",
+      "riferimento": "voce 2.1.16",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ent results either continuously or on demand Note: An indicating device may also be used to display other relevant information. 2.1.13 register part of the meter that stores the measured values. Note: The register may be an electromechanical device or an electronic device and may be integral to the indicating device. 2.1.14 primary rated register (for transformer operated meters) register where the scale factor(s) due to the used instrument transformer(s) is considered such that the measured energy on the primary side of the instrument transformer(s) is indicated 2.1.15 register multiplier constant with which the register reading shall be multiplied to obtain the value of the metered energy",
+        "definizione": "2.1.16 meter constant value expressing the relation between the energy registered by the meter and the corresponding value of the test output",
+        "dopo": "2.1.17 test output device which can be used for testing the meter, providing pulses or the means to provide pulses corresponding to the energy measured by the meter 2.1.18 adjustment device device or function incorporated in the meter that allows the error curve to be shifted with a view to bringing errors (of indication) within the maximum permissible errors 2.1.19 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results [OIML V 1:2013, 5.06] Note: An ancillary device is not part of the basic metrology function of a meter. 2.1.20 sub-assembly part of a device having a recognizable functi",
+        "posizione_caratteri": [
+          32190,
+          32332
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1.16 meter constant value expressing the relation between the energy registered by the meter and the corresponding value of the test output",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "costante del contatore valore che esprime la relazione tra l'energia registrata dal contatore e il corrispondente valore dell'uscita di prova",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r046-1-2-e12.pdf",
+        "sha256_documento": "0932df7c8abd1dc7fef4c2b51e58321649804982637f96b3d81298c024113e4d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il valore che esprime la relazione tra l'energia registrata dal contatore e il valore corrispondente dell'uscita di prova.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r046-1-2 (voce 2.1.16)"
     }
   ],
   "termine_tradotto": {

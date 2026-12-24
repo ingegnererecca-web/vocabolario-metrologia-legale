@@ -9,7 +9,46 @@
   "ambiti": [
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r051-1",
+      "riferimento": "voce T.3.2.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "city. T.3.1.2 Minimum capacity, Min Value of the load below which the weighing result may be subject to an excessive relative error. T.3.1.3 Weighing range Range between the minimum and maximum capacities. T.3.1.4 Maximum tare effect, T+, T– Maximum capacity of the additive tare device or the subtractive tare device. T.3.2 Weighing results Note: The following definitions apply only for instruments that weigh pre-assembled discrete loads (see T.1.3) and when the indication has been set to zero before the load has been applied to the instrument. T.3.2.1 Gross value, G or B Indication of the weight value of a load on an instrument, with no tare or preset tare device in operation.",
+        "definizione": "T.3.2.2 Net value, NET or N Indication of the weight value of a load placed on an instrument after operation of a tare device.",
+        "dopo": "T.3.2.3 Tare value, T Weight value of a load, determined by a tare weighing device. T.3.2.4 Other weighing values T.3.2.4.1 Preset tare value, PT Numerical value, representing a weight value, that is introduced into the instrument. It is a predetermined tare value that is used for one or several weighings. Note 1: “Introduced” includes procedures such as: keying in, recalling from a data storage, or inserting via an interface. Note 2: “Predetermined” means that a tare value is determined once and is applied to other weighings without determining the individual tare values. T.3.2.4.2 Calculated net value Value of the difference between a gross or net weight value and a preset tare value. T.3.",
+        "posizione_caratteri": [
+          27178,
+          27305
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.2.2 Net value, NET or N Indication of the weight value of a load placed on an instrument after operation of a tare device.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Valore netto, NET o N Indicazione del valore di peso di un carico posto su uno strumento dopo l'intervento di un dispositivo di tara.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r051-1-e06.pdf",
+        "sha256_documento": "818f0a8d3e89010578b79080f83921cce16f14dce6a88607a791fbc87f47debd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Peso indicato di un carico dopo aver azionato il dispositivo di tara, cioè senza il contenitore.",
     "etichetta": "spiegazione della redazione",
@@ -33,6 +72,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r051-1 (voce T.3.2.2)"
     }
   ],
   "importanza": {
@@ -48,5 +91,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Valore netto, NET o N",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

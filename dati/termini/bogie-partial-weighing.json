@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r106-1",
+      "riferimento": "voce 0.3.1.2.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "device zero-setting device that operates automatically and without the intervention of an operator 0.2.10.4 zero-tracking device device for maintaining the zero indication within certain limits automatically 0.3 metrological characteristics 0.3.1 weighing 0.3.1.1 full-draught weighing determining the mass of a wagon that is entirely supported on the load receptor(s) 0.3.1.2 partial weighing determining the mass of a wagon in two or more parts (i.e. axle or bogie partial weighing) successively on the same load receptor 0.3.1.2.1 axle partial weighing weighing a wagon for each axle weight on the same load receptor the results are automatically added to indicate the wagon weight",
+        "definizione": "0.3.1.2.2 bogie partial weighing weighing a wagon for each bogie weight on the same load receptor the results are automatically added to indicate the wagon weight",
+        "dopo": "0.3.1.3 weighing-in-motion (WIM) determining the mass of railway vehicles that are in motion 0.3.1.3.1 uncoupled wagon weighing determining the mass of wagons that travel independently across the load receptor(s) (this is usually achieved by means of an incline of the approach to the load receptor) 0.3.1.3.2 coupled wagon weighing determining the individual wagon mass of a train of coupled wagons 0.3.1.3.3 train weighing determining the totalized mass of a number of wagons coupled together 0.3.1.4 static weighing determining the mass of a stationary load 0.3.1.5 wagon mass, WM mass of the single uncoupled wagon combination 0.3.1.5.1 maximum wagon mass largest wagon mass above which a weighin",
+        "posizione_caratteri": [
+          23315,
+          23478
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "0.3.1.2.2 bogie partial weighing weighing a wagon for each bogie weight on the same load receptor the results are automatically added to indicate the wagon weight",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "pesatura parziale per carrello pesatura di un carro carrello per carrello sullo stesso ricettore del carico; i risultati vengono sommati automaticamente per indicare il peso del carro",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r106-1-e11.pdf",
+        "sha256_documento": "8e65cc537ef7f51c25f4bcd5660d5ef7e8cad4f56f01299c9233cc4c4717ee0d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -18,6 +57,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r106-1 (voce 0.3.1.2.2)"
     }
   ],
   "significato_semplice": {
@@ -46,5 +89,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-18"
+  },
+  "termine_tradotto": {
+    "testo": "pesatura parziale per carrello",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

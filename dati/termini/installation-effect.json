@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r140",
+      "riferimento": "voce T.2.19",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "he magnitude of the maximum permissible error for the calorific value. However a fault, the magnitude of which is smaller than 2 scale intervals of the CVDD is never considered as a significant fault. Note: For CVDDs this concept applies to the whole device. T.2.17.4 The following faults are not considered as significant: ▪ faults resulting from simultaneous causes independent from each other within the instrument itself or within its checking facility; ▪ temporary faults resulting from momentary indication variations, but which cannot be interpreted, stored or transmitted as measurement results. T.2.18 Drift (VIM 5.16) Slow change in a metrological characteristic of a measuring instrument.",
+        "definizione": "T.2.19 Installation effect Any difference in performance of the metering module arising between the calibration under ideal conditions and actual conditions of use. This difference may be caused by different flow conditions due to velocity profile, perturbations, or by different working regimes (pulsation, intermittent flow, alternating flow, vibrations, etc.).",
+        "dopo": "T.2.20 Weighted mean error (WME) Weighted combination of errors of a meter or a metering module. The WME is used to adjust the error curve as close as possible to zero. The WME is calculated as follows: n ∑k i ×E i i=1 WME = n ∑k i i=1 Where: ▪ n greater than or equal to 6 being the number of measurements i performed at different flowrates Q; i ▪ k i being the weighting factors; ▪ E i being the error at the flowrate Q. i For each flowrate, k i = Q/Q i max , except for Q i = Q max for which the weighting factor is equal to 0.4. Note: When the specified measuring range of a metering module including only one meter is known beforehand and when this range is smaller than the maximu",
+        "posizione_caratteri": [
+          31181,
+          31545
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.2.19 Installation effect Any difference in performance of the metering module arising between the calibration under ideal conditions and actual conditions of use. This difference may be caused by different flow conditions due to velocity profile, perturbations, or by different working regimes (pulsation, intermittent flow, alternating flow, vibrations, etc.).",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Effetto di installazione Qualsiasi differenza di prestazione del modulo di misura derivante tra la taratura in condizioni ideali e condizioni effettive di utilizzo. Questa differenza può essere causata da diverse condizioni di flusso a causa di profilo di velocità, perturbazioni, o da diversi regimi di lavoro (pulsazione, flusso intermittente, flusso alternante, vibrazioni, ecc.).",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r140-e07.pdf",
+        "sha256_documento": "ca1ce229561613b9e825fbcb11e0c5ef95e86ab1970e2cc7f1f003d55d3bd120"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -18,6 +57,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r140 (voce T.2.19)"
     }
   ],
   "significato_semplice": {
@@ -46,5 +89,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "effetto di installazione",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

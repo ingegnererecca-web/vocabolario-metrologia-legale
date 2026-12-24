@@ -16,7 +16,46 @@
   "ambiti": [
     "Errori e incertezza"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008-annex-c",
+      "riferimento": "Annex C, voce \"statistic\"",
+      "pagina": 55,
+      "estratto_fonte": {
+        "prima": "nated the “sample estimate of the population variance”. The variance of a sample is usually defined to be the central moment of order 2 of the sample (see C.2.13 and C.2.22). C.2.21 standard deviation the positive square root of the variance NOTE The sample standard deviation is a biased estimator of the population standard deviation. [ISO 3534-1:1993, definition 2.34] C.2.22 central moment of order q in a distribution of a single characteristic, the arithmetic mean of the qth power of the difference between the observed values and their average x: 1 x −x )q ∑( i n i where n is the number of observations NOTE The central moment of order 1 is equal to zero. [ISO 3534-1:1993, definition 2.37]",
+        "definizione": "C.2.23 statistic a function of the sample random variables NOTE A statistic, as a function of random variables, is also a random variable and as such it assumes different values from sample to sample. The value of the statistic obtained by using the observed values in this function may be used in a statistical test or as an estimate of a population parameter, such as a mean or a standard deviation. [ISO 3534-1:1993, definition 2.45]",
+        "dopo": "C.2.24 estimation the operation of assigning, from the observations in a sample, numerical values to the parameters of a distribution chosen as the statistical model of the population from which this sample is taken NOTE A result of this operation may be expressed as a single value [point estimate; see ISO 3534-1:1993, definition 2.51 (C.2.26)] or as an interval estimate [see ISO 3534-1:1993, definitions 2.57 (C.2.27) and 2.58 (C.2.28)]. [ISO 3534-1:1993, definition 2.49] C.2.25 estimator a statistic used to estimate a population parameter [ISO 3534-1:1993, definition 2.50] C.2.26 estimate the value of an estimator obtained as a result of an estimation [ISO 3534-1:1993, definit",
+        "posizione_caratteri": [
+          7930,
+          8367
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "C.2.23 statistic a function of the sample random variables NOTE A statistic, as a function of random variables, is also a random variable and as such it assumes different values from sample to sample. The value of the statistic obtained by using the observed values in this function may be used in a statistical test or as an estimate of a population parameter, such as a mean or a standard deviation. [ISO 3534-1:1993, definition 2.45]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Una statistica, come funzione di variabili casuali, è anche una variabile casuale e in quanto tale assume valori diversi dal campione al campione. Il valore della statistica ottenuta utilizzando i valori osservati in questa funzione può essere utilizzato in un test statistico o come stima di un parametro di popolazione, come una media o una deviazione standard. [ISO 3534-1:1993, definizione 2.45]",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Qualsiasi numero calcolato dai dati del campione, come la media o la deviazione standard sperimentale; è a sua volta una variabile casuale.",
     "etichetta": "spiegazione della redazione",
@@ -50,6 +89,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008-annex-c (Annex C, voce \"statistic\")"
     }
   ],
   "esempi": {

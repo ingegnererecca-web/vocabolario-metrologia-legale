@@ -1,0 +1,1134 @@
+### LUNGHEZZA 43098 caratteri
+### INIZIO
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Requirements for the evaluation of software in software-controlled measuring devices - Measurement Canada
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+Requirements for the evaluation of software in software-controlled measuring devices
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Draft notice
+
+
+These specifications are draft and were provided for the purposes of consultation.  They are not final and are subject to change.
+
+
+
+
+Category:
+
+
+Issue date:
+ 
+YYYY-MM-DD
+
+
+Effective date:
+ 
+YYYY-MM-DD
+
+
+Revision number:
+ n/a
+
+
+Supersedes:
+ n/a
+
+
+
+
+Table of content
+
+
+
+
+1.0 Purpose
+
+
+2.0 Scope
+
+
+3.0 Authority
+
+
+4.0 Citing this document
+
+
+5.0 Definitions
+
+
+6.0 General requirements
+
+
+7.0 Requirements for software in 
+software-controlled
+ measuring devices
+
+
+
+
+7.1 Software identification
+
+
+
+
+7.1.1 Clarity and accuracy of identification
+
+
+7.1.2 Identification of legally relevant software
+
+
+7.1.3 Display of the software identification
+
+
+7.1.4 Display of software identification for legally 
+non-relevant
+ software
+
+
+
+
+
+
+7.2 Correctness of algorithms and functions
+
+
+7.3 Protection of legally relevant software, parameters and measurement data
+
+
+
+
+7.3.1 Evidence and prevention of intervention
+
+
+
+
+7.3.1.1 Legally relevant software
+
+
+7.3.1.2 Measurement data
+
+
+7.3.1.3 Legally relevant parameters
+
+
+
+
+
+
+7.3.2 Prevention of modification, loading or swapping
+
+
+7.3.3 Interface
+
+
+
+
+7.3.3.1 User interface
+
+
+7.3.3.2 Communication interface
+
+
+
+
+
+
+7.3.4 Sealing
+
+
+
+
+7.3.4.1 Software
+
+
+7.3.4.2 Storage device
+
+
+7.3.4.3 Event logger
+
+
+
+
+
+
+
+
+
+
+7.4 Prevention of misuse
+
+
+7.5 Demands on the user
+
+
+7.6 Dynamic modules of legally relevant software
+
+
+
+
+7.6.1 Appropriateness of dynamic modules
+
+
+7.6.2 Identification of dynamic modules
+
+
+7.6.3 Measurement result
+
+
+7.6.4 Verification and examination
+
+
+
+
+
+
+7.7 Support of hardware features
+
+
+
+
+7.7.1 Detection of defects
+
+
+7.7.2 Detection of durability error
+
+
+
+
+
+
+
+
+
+
+8.0 Requirements specific to configuration and technical features
+
+
+
+
+8.1 Software separation
+
+
+
+
+8.1.1 Design
+
+
+8.1.2 Protective interface
+
+
+8.1.3 Priority level
+
+
+
+
+
+
+8.2 Separation of components
+
+
+
+
+8.2.1 Design
+
+
+8.2.2 Protective interface
+
+
+8.2.3 Pairing parameters
+
+
+8.2.4 Legally relevant components with limited functionality and protection
+
+
+
+
+
+
+8.3 Mixed indications
+
+
+8.4 Storage of data
+
+
+
+
+8.4.1 Completeness of stored data
+
+
+8.4.2 Protection of stored data
+
+
+8.4.3 Automatic data storage
+
+
+8.4.4 Traceability of stored data
+
+
+8.4.5 Permanency
+
+
+
+
+
+
+8.5 Data transmission
+
+
+
+
+8.5.1 Completeness of transmitted data
+
+
+8.5.2 Protection of transmitted data
+
+
+8.5.3 Traceability of transmitted data
+
+
+8.5.4 Transmission delay or interruption
+
+
+
+
+
+
+8.6 Compatibility of the operating system and hardware
+
+
+
+
+8.6.1 Boot process
+
+
+8.6.2 System resources and suitable environment
+
+
+8.6.3 Protection during use
+
+
+8.6.4 Communication between the operating system and the legally relevant software
+
+
+8.6.5 Identification and traceability
+
+
+
+
+
+
+9.0 Software update
+
+
+
+
+9.1 General
+
+
+
+
+9.1.1 Software versions
+
+
+9.1.2 Software protection
+
+
+9.1.3 Device design
+
+
+9.1.4 Update process
+
+
+9.1.5 Restriction
+
+
+
+
+
+
+
+
+
+
+9.2 Verified update
+
+
+
+
+9.2.1 Examination or verification
+
+
+9.2.2 Protection measure
+
+
+
+
+
+
+9.3 Traced update
+
+
+
+
+9.3.1 Event logger
+
+
+
+
+9.3.1.1 Devices approved under the 
+Weights and Measures Act
+ and Regulations
+
+
+9.3.1.2 Devices approved under the 
+Electricity and Gas Inspection Act
+ and Regulations
+
+
+9.3.1.3 Legally relevant software
+
+
+
+
+
+
+9.3.2 Traced update
+
+
+9.3.3 Failure to update software
+
+
+9.3.4 Modifications to legally 
+non-relevant
+ software
+
+
+
+
+
+
+9.4 Modifications to legally relevant parameters
+
+
+
+
+
+
+10.0 Documentation
+
+
+11.0 References
+
+
+
+
+
+
+1.0 Purpose
+
+
+This document establishes requirements for the evaluation of software in 
+software-controlled
+ measuring devices that are approved for use in trade. These requirements will be used in conjunction with the other specifications applicable to the device type. These requirements supersede any previous requirements prescribed in 
+S-EG-05—Specifications
+ for the Approval of 
+Software-Controlled
+ Electricity and Gas Metering Devices under the 
+Electricity and Gas Inspections Act
+ (EGIA).
+
+
+2.0 Scope
+
+
+The requirements in this document apply to the software in all 
+software-controlled
+ measuring devices that are approved for use in trade pursuant to section 3 of the 
+Weights and Measures Act
+ (WMA) or section 9 of the 
+Electricity and Gas Inspection Act
+ (EGIA).
+
+
+3.0 Authority
+
+
+For measuring devices that are subject to the WMA, 
+software-controlled
+ measuring devices may be approved on a temporary basis in accordance with 
+section 3(2)
+ of the WMA.
+
+
+For 
+software-controlled
+ measuring devices that are subject to the EGIA, this document is issued under the authority of section 12 of the 
+Electricity and Gas Inspection Regulations
+.
+
+
+4.0 Citing this document
+
+
+This document may be cited as follows:
+
+
+
+
+In the context of the WMA, the Terms and Conditions for Software in 
+Software-Controlled
+ Measuring Devices
+
+
+In the context of the EGIA, the Provisional Specifications for Software in 
+Software-Controlled
+ Measuring Devices
+
+
+
+
+5.0 Definitions
+
+
+
+
+Accidental change
+		
+(
+modification accidentelle
+)
+
+
+
+
+
+
+Change to a 
+software-controlled
+ measuring device caused by a physical effect such as electromagnetic interference, temperature and vibration.
+
+
+
+
+Attestation
+		
+(
+attestation
+)
+
+
+
+
+
+
+Legally binding document which declares that a specific requirement of this document has been met.
+
+
+
+
+Authentication
+		
+(
+authentification
+)
+
+
+
+
+
+
+Validation of the declared or alleged identity of a user, process, or device, in particular, to ensure that downloaded software is legitimately linked to the approval applicant or device manufacturer as identified in the notice of approval.
+
+
+
+
+Authenticity
+		
+(
+authenticité
+)
+
+
+
+
+
+
+Result of the process of authentication (passed or failed).
+
+
+
+
+Communication interface
+		
+(
+interface de communication
+)
+
+
+
+
+
+
+Part of a device that enables information to be passed between measuring devices, components of measuring devices or other external systems. Communication interface can utilize wired, optical, radio, or similar communication and they are usually designed to use a specific protocol.
+
+
+
+
+Component
+		
+(
+composant
+)
+
+
+
+
+
+
+Identifiable hardware part of a device that performs a specific function or functions.
+
+
+
+
+Data domain
+		
+(
+domaine de données
+)
+
+
+
+
+
+
+Location in memory that each program needs for processing data.
+
+
+
+
+Device-specific
+ parameter
+		
+(
+paramètre spécifique à l'appareil
+)
+
+
+
+
+
+
+Legally relevant parameter with a value that depends on the individual device. 
+Device-specific
+ parameters comprise calibration parameters, metrological parameters and configuration parameters.
+
+
+
+
+Durability
+		
+(
+durabilité
+)
+
+
+
+
+
+
+Ability of the measuring device to maintain its performance characteristics over a period of use.
+
+
+
+
+Dynamic module
+		
+(
+module dynamique
+)
+
+
+
+
+
+
+Software module of legally relevant software whose functional behaviour depends on predefined 
+device-specific
+ parameters that may change over time during use.
+
+
+
+
+Event logger
+		
+(
+enregistreur d'événements
+)
+
+
+
+
+
+
+Secure form of audit trail containing a series of records where each record contains a number corresponding to the occurrence of a specific event.
+
+
+
+
+Fixed legally relevant software
+		
+(
+Logiciel à caractère légal fixe
+)
+
+
+
+
+
+
+Part of the legally relevant software that is and remains identical in the executable code to that of the approved device type.
+
+
+
+
+Integrity
+		
+(
+intégrité
+)
+
+
+
+
+
+
+Assurance that the software, measurement data, or parameters have not been subjected to any unintentional, accidental, or inadmissible changes while in use, transfer, storage, repair, or maintenance.
+
+
+
+
+Intentional change
+		
+(
+modification intentionnelle
+)
+
+
+
+
+
+
+Change to a 
+software-controlled
+ measuring device resulting from the deliberate action of the user such as modifying or loading or updating the device software.
+
+
+
+
+Interface
+		
+(
+interface
+)
+
+
+
+
+
+
+Point of interaction between two functional units defined by various characteristics pertaining to functions, physical interconnections, signal exchanges, and other characteristics of the units (as applicable).
+
+
+
+
+Legally relevant
+		
+(
+caractère légal
+)
+
+
+
+
+
+
+Software, hardware, data, or a part thereof, which interferes with or affects properties subject to regulation under the 
+Weights and Measures Act
+ and Regulations or the 
+Electricity and Gas Inspections Act
+ and Regulations.
+
+
+
+
+Legally relevant parameter
+		
+(
+paramètre à caractère légal
+)
+
+
+
+
+
+
+Parameter of a measuring device, component or software module subject to regulation under the 
+Weights and Measures Act
+ and Regulations or the 
+Electricity and Gas Inspections Act
+ and Regulations.
+
+
+
+
+Legally relevant software
+		
+(
+logiciel à caractère légal
+)
+
+
+
+
+
+
+Legally relevant software includes:
+
+
+
+
+software modules that perform legally relevant functions or that contain legally relevant data domains and are part of the legally relevant software of a device. More specifically, this includes all software modules that:
+			
+
+
+contribute to or have an impact on the calculation of the measurement result,
+
+
+contribute to functions such as displaying, securing, transmitting, and storing legally relevant data,
+
+
+identify the software, or
+
+
+perform software download,
+
+
+
+
+
+
+all fixed variables or parameters that have an impact on the establishment of a measurement result,
+
+
+dynamic modules that are part of the measurement process and have an impact on the measurement result, including markings, indications and legally relevant data that is produced, displayed, transmitted, and stored as a result of the algorithms of the dynamic modules of legally relevant software.
+
+
+
+
+
+
+Measurement data
+		
+(
+données de mesure
+)
+
+
+
+
+
+
+Data used during the measurement process. It includes the measured quantity value and data relevant to the measurement process and result.
+
+
+
+
+Measurement result
+		
+(
+résultat de mesure
+)
+
+
+
+
+
+
+Quantity or set of quantities that are legally relevant and are attributed to a measurand and may include any other data relevant to the measurand.
+
+
+
+
+Open interface
+		
+(
+interface ouverte
+)
+
+
+
+
+
+
+Interface which is accessible while the device is in service. Open interface includes:
+
+
+
+
+network interface (open and closed ports, used protocols and commands, policies)
+
+
+serial interface (command interpreter of the application, policies for user account control)
+
+
+software interface of the operating system (access control commands)
+
+
+
+
+
+
+Open network
+		
+(
+réseau ouvert
+)
+
+
+
+
+
+
+Network of devices with arbitrary functions. The number, identity, and location of a device can be dynamic and unknown to the other devices.
+
+
+
+
+Operating system
+		
+(
+système d'exploitation
+)
+
+
+
+
+
+
+Software to control program operation and provide services for resource allocation, task scheduling, 
+input-output
+ (I/O) control, data management and tasks including access control and security.
+
+
+
+
+Pairing parameter
+		
+(
+paramètre d'appariement
+)
+
+
+
+
+
+
+Parameter that is necessary to connect and run the separated components that form the measuring device. This includes a parameter that is used as part of a software seal to prevent exchanging or spoofing components.
+
+
+
+
+Protection
+		
+(
+protection
+)
+
+
+
+
+
+
+Means to protect the measurement data, parameters, measuring device, component, or software module with the intention of making an intervention impossible or evident.
+
+
+
+
+Protective interface
+		
+(
+interface de protection
+)
+
+
+
+
+
+
+Legally relevant software module that handles all data flow to the legally relevant software modules in order to prevent inadmissible influences.
+
+
+
+
+Sealing
+		
+(
+scellage
+)
+
+
+
+
+
+
+Means intended to protect the measuring device against any unauthorized modification.
+
+
+
+
+Securing
+		
+(
+sécurisation
+)
+
+
+
+
+
+
+Means to prevent unauthorized access to hardware, software, parameters, or measurement data.
+
+
+
+
+Significant defect
+		
+(
+défaut significatif
+)
+
+
+
+
+
+
+Incident that has 
+
+### RITAGLIO: 1 inizi trovati: [(9761, ' |  |  |  |  |  | Measurement data | \t\t | ( | données de mesure | ) |  |  |  |  |  |  | Data used during the measu')]
+
+### RITAGLIO: 193 caratteri, 0 articoli 'Definizioni'
+
+
+
+
+
+
+Measurement data
+		
+(
+données de mesure
+)
+
+
+
+
+
+
+Data used during the measurement process. It includes the measured quantity value and data relevant to the measurement process and result.

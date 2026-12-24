@@ -8,7 +8,198 @@
   "ambiti": [
     "Strumenti di misura"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d011",
+      "riferimento": "voce 3.1.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "nless otherwise stated in the following sub-clauses, the terminology used in this Document conforms to OIML V 1 International Vocabulary of Terms in Legal Metrology (VIML) [2], and OIML V 2-200 International Vocabulary of Metrology – Basic and General Concepts and Associated Terms (VIM) [3]. For the purpose of this Document, the definitions and abbreviations given below apply. 3.1 measuring instrument device used for making measurements, alone or in conjunction with one or more supplementary devices Note 1: A measuring instrument that can be used alone is a measuring system. Note 2: A measuring instrument may be an indicating measuring instrument or a material measure. [VIML 0.10] [VIM 3.1]",
+        "definizione": "3.1.1 electronic measuring instrument instrument intended to measure an electrical or non-electrical quantity using electronic means and/or equipped with electronic devices Note: For the purpose of this Document, auxiliary equipment, provided that it is subject to metrological control, is considered to be a part of the measuring instrument.",
+        "dopo": "3.1.2 measuring system set of one or more measuring instruments and often other devices, including any reagent and supply, assembled and adapted to give information used to generate measured quantity values within specified intervals for quantities of specified kinds Note: A measuring system may consist of only one measuring instrument. [VIM 3.2] 3.1.3 integrating measuring instrument measuring device that provides a cumulative value of measured quantity, either continuously or over a specific interval of time 3.1.4 non-integrating measuring instrument measuring device that provides a value for a measured quantity at the time when the measurement occurred 3.2 module identifiable part of a me",
+        "posizione_caratteri": [
+          21981,
+          22324
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.1 electronic measuring instrument instrument intended to measure an electrical or non-electrical quantity using electronic means and/or equipped with electronic devices",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "strumento di misura elettronico strumento destinato a misurare una grandezza elettrica o non elettrica con mezzi elettronici e/o dotato di dispositivi elettronici",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d011-e26.pdf",
+        "sha256_documento": "e10d1e1a39153218e240a3cd212bd93d50ffc71b4ac1ae46d5a22aa8735bc912"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-d11",
+      "riferimento": "voce 3.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ty, handling and maintenance aspects are beyond the OIML scope. Note 4: This Document does not address aspects of influences by remote protocols such as software routines. For those aspects, OIML Document D 31 General requirements for software controlled measuring instruments is applicable. 3 Terminology Unless otherwise stated in the following sub-clauses, the terminology used in this Document conforms to OIML V 1 International Vocabulary of Terms in Legal Metrology (VIML) [1], and OIML V 2-200 International Vocabulary of Metrology – Basic and General Concepts and Associated Terms (VIM) [2]. For the purpose of this Document, the definitions and abbreviations given below apply.",
+        "definizione": "3.1 electronic measuring instrument instrument intended to measure an electrical or non-electrical quantity using electronic means and/or equipped with electronic devices Note: For the purpose of this Document, auxiliary equipment, provided that it is subject to metrological control, is considered to be a part of the measuring instrument.",
+        "dopo": "3.2 module device performing a specific function or functions and (usually) manufactured and constructed such that it can be separately evaluated according to prescribed metrological and technical performance requirements Note: A module may be a complete measuring instrument (for example: counter scale, electricity meter) or a part of a measuring instrument (for example: printer, indicator). 3.3 device identifiable instrument or part of an instrument or of a family of instruments that performs a specific function or functions Note: A device may be a stand-alone and complete measuring instrument (for example: counter scale, electricity meter) or a part of a measuring instrument (for example:",
+        "posizione_caratteri": [
+          20118,
+          20459
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1 electronic measuring instrument instrument intended to measure an electrical or non-electrical quantity using electronic means and/or equipped with electronic devices",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "strumento di misura elettronico strumento destinato a misurare una grandezza elettrica o non elettrica con mezzi elettronici e/o dotato di dispositivi elettronici",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d011-e13.pdf",
+        "sha256_documento": "03b23d06234dd6ee8d02276e7a9e7a8187cb8bcc2a860bd9ab8cdba3d5c411d2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"electronic measuring instrument\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "Note 3: The verifying instance may require a cryptographic certificate of the securing instance (see 3.2.9) to be sure of the authenticity of the public key. Note 4: A digital signature provides nonrepudiation: the signee cannot deny signing the software or data. durability ability of the measuring instrument to maintain its performance characteristics over a period of use [OIML V 1:2022, 5.15] dynamic module of legally relevant software software module whose functional behaviour depends on predefined device-specific parameters that may change over time during use Note: Such dynamic modules may incorporate or utilise machine learning or artificial intelligence characteristics and processes.",
+        "definizione": "electronic measuring instrument measuring instrument intended to measure an electrical or non-electrical quantity using electronic means and/or equipped with electronic parts",
+        "dopo": "Note: For the purpose of this Document, auxiliary equipment, provided that it is subject to metrological control, is considered to be part of the measuring instrument. [OIML D 11:2013, 3.1] error of indication indication minus a reference quantity value Note: This reference value is sometimes referred to as a (conventional) true quantity value. See, however, also OIML V 2-200:2012, 2.12, Note 1). [OIML V 1:2022, 0.04] error log continuous data file containing an information record of failures or significant defects that have an influence on the legally relevant characteristics of the measuring instrument event action in which a modification of a measuring instrument parameter, a",
+        "posizione_caratteri": [
+          5507,
+          5682
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "electronic measuring instrument measuring instrument intended to measure an electrical or non-electrical quantity using electronic means and/or equipped with electronic parts",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "strumento di misura elettronico destinato a misurare una quantità elettrica o non elettrica utilizzando mezzi elettronici e/o dotati di parti elettroniche",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.967,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r050-1",
+      "riferimento": "voce 2.2.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "load on the belt 2.2.1.1 weigh table load receptor that includes only part of a conveyor 2.2.1.2 load receptor inclusive of conveyor load receptor that includes an entire conveyor 2.2.2 belt conveyor equipment for conveying the product by means of a belt (e.g. by resting on rollers or idlers turning about their axis, or by other devices) 2.2.2.1 carrying rollers arrangements (commonly idlers) by which the conveyor belt is supported as it approaches and departs the load receptor 2.2.2.2 weighing rollers arrangements (commonly idlers) by which the conveyor belt is supported on the weighing module Note: An ‘inclusive of conveyor’ type belt weigher will normally have weighing rollers or idlers.",
+        "definizione": "2.2.3 electronic measuring instrument instrument intended to measure an electrical or non-electrical quantity using electronic means and/or equipped with electronic devices [OIML D 11] [4]",
+        "dopo": "2.2.3.1 electronic device device employing electronic sub-assemblies and performing a specific function. Electronic devices are usually manufactured as separate units and are capable of being tested independently Note 1: An electronic device may be a complete measuring instrument (for example: counter scale, electricity meter) or a part of a measuring instrument (for example: printer, indicator). Note 2: An electronic device may be a module in the sense that this term is used in OIML B 3 OIML Basic Certificate System for Measuring Instruments [3]. 2.2.3.2 electronic sub-assembly part of an electronic device employing electronic components and having a recognizable function of its own 2.2.3.3",
+        "posizione_caratteri": [
+          16733,
+          16935
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.3 electronic measuring instrument instrument intended to measure an electrical or non-electrical quantity using electronic means and/or equipped with electronic devices",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "strumento di misura elettronico strumento destinato a misurare una grandezza elettrica o non elettrica con mezzi elettronici e/o dotato di dispositivi elettronici",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r050-1-e14.pdf",
+        "sha256_documento": "d18ee16ac2733525d5e71b7ad84ad2fb7bfbb50cc24a6300ededeea702c35914"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r150-1",
+      "riferimento": "voce 2.2.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "function is performed irrespective of the physical realisation, e.g. by a mechanism or a key initiating an operation; the device may be a small part or a major portion of an instrument. 2.2.1 force receptor part of the arched chute weigher intended to sense the force induced by the mass flow 2.2.1.1 arched chute part of the force receptor intended to bend and orient the mass flow 2.2.1.2 force simulation platform platform designed to be loaded with standard weights for the purpose of simulating a force on the force receptor 2.2.2 conveyor equipment for transporting the product to and from the chute weigher, (e.g. a conveyor belt, auger (screw type conveyor) or other product feed mechanism)",
+        "definizione": "2.2.3 electronic measuring instrument instrument intended to measure an electrical or non-electrical quantity using electronic means and/or equipped with electronic devices [OIML D 11:2013, 3.1] [3]",
+        "dopo": "2.2.4 digital device device that provides a digitised output or display Examples: Printer, remote display, terminal, data storage device, personal computer. 2.2.5 totalisation device device that uses information supplied by the force receptor to integrate over time the mass of the product passing along the force receptor 2.2.6 zero-setting device device enabling the indication to be set to zero in the absence of any mass passing along the force receptor 2.2.6.1 non-automatic zero-setting device zero-setting device that requires observation and adjustment by the operator 2.2.6.2 semi-automatic zero-setting device zero-setting device that operates automatically following a manual",
+        "posizione_caratteri": [
+          14821,
+          15020
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.3 electronic measuring instrument instrument intended to measure an electrical or non-electrical quantity using electronic means and/or equipped with electronic devices",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "strumento di misura elettronico strumento destinato a misurare una grandezza elettrica o non elettrica con mezzi elettronici e/o dotato di dispositivi elettronici",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r150-1-e20.pdf",
+        "sha256_documento": "05267ce8fdff0773d2d3ce09fdfe56d2df6904a1452aa715ed992282286d6824"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È uno strumento che misura una grandezza elettrica o non elettrica con mezzi elettronici, o dotato di dispositivi elettronici.",
     "etichetta": "spiegazione della redazione",
@@ -32,6 +223,30 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d011 (voce 3.1.1)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d11 (voce 3.1)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"electronic measuring instrument\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r050-1 (voce 2.2.3)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r150-1 (voce 2.2.3)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -55,5 +270,190 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "electronic-measuring-instrument",
+        "fonte_1": "oiml-d011",
+        "riferimento_1": "voce 3.1.1",
+        "fonte_2": "oiml-d11",
+        "riferimento_2": "voce 3.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.571,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "dispositivi",
+          "dotato",
+          "grandezza"
+        ],
+        "solo_nella_seconda": [
+          "dotati",
+          "elettroniche",
+          "parti",
+          "quantita",
+          "utilizzando"
+        ],
+        "termine": "electronic-measuring-instrument",
+        "fonte_1": "oiml-d011",
+        "riferimento_1": "voce 3.1.1",
+        "fonte_2": "oiml-d31",
+        "riferimento_2": "3 Terms and definitions, voce \"electronic measuring instrument\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "electronic-measuring-instrument",
+        "fonte_1": "oiml-d011",
+        "riferimento_1": "voce 3.1.1",
+        "fonte_2": "oiml-r050-1",
+        "riferimento_2": "voce 2.2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "electronic-measuring-instrument",
+        "fonte_1": "oiml-d011",
+        "riferimento_1": "voce 3.1.1",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.571,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "dispositivi",
+          "dotato",
+          "grandezza"
+        ],
+        "solo_nella_seconda": [
+          "dotati",
+          "elettroniche",
+          "parti",
+          "quantita",
+          "utilizzando"
+        ],
+        "termine": "electronic-measuring-instrument",
+        "fonte_1": "oiml-d11",
+        "riferimento_1": "voce 3.1",
+        "fonte_2": "oiml-d31",
+        "riferimento_2": "3 Terms and definitions, voce \"electronic measuring instrument\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "electronic-measuring-instrument",
+        "fonte_1": "oiml-d11",
+        "riferimento_1": "voce 3.1",
+        "fonte_2": "oiml-r050-1",
+        "riferimento_2": "voce 2.2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "electronic-measuring-instrument",
+        "fonte_1": "oiml-d11",
+        "riferimento_1": "voce 3.1",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.571,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "dotati",
+          "elettroniche",
+          "parti",
+          "quantita",
+          "utilizzando"
+        ],
+        "solo_nella_seconda": [
+          "dispositivi",
+          "dotato",
+          "grandezza"
+        ],
+        "termine": "electronic-measuring-instrument",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"electronic measuring instrument\"",
+        "fonte_2": "oiml-r050-1",
+        "riferimento_2": "voce 2.2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.571,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "dotati",
+          "elettroniche",
+          "parti",
+          "quantita",
+          "utilizzando"
+        ],
+        "solo_nella_seconda": [
+          "dispositivi",
+          "dotato",
+          "grandezza"
+        ],
+        "termine": "electronic-measuring-instrument",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"electronic measuring instrument\"",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "electronic-measuring-instrument",
+        "fonte_1": "oiml-r050-1",
+        "riferimento_1": "voce 2.2.3",
+        "fonte_2": "oiml-r150-1",
+        "riferimento_2": "voce 2.2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

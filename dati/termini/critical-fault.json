@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.3.30",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "of the influence quantities. Note 2: In IEC 60050-300, item 311-06-02, the term “reference condition” refers to an operating condition under which the specified instrumental measurement uncertainty is the smallest possible. 2.3.28 accuracy class class of EVSE that meets the stated metrological requirements intended to keep measurement errors or instrumental uncertainties within specified limits under specified operating conditions Note: In this Guide, the stated metrological requirements for accuracy class include permissible responses to disturbances. 2.3.29 durability ability of a measuring instrument to maintain its performance characteristics over a period of use [OIML D 11:2013, 3.18]",
+        "definizione": "2.3.30 critical fault failure of the device when subjected to a disturbance in which the device appears to function correctly, but where the legally relevant data is incorrect or the shift in the accuracy measurements exceeds that specified in the tests. Ceasing to function is not a critical fault. If a disturbance interrupts a transaction, then either: (a) the transaction must be cancelled or (b) when the disturbance is removed, the transaction must be completed correctly",
+        "dopo": "2.3.31 checking facility facility that is incorporated in the EVSE and which enables faults that would otherwise be critical faults to be detected and acted upon in such a way that incorrect registration is prohibited [modified from OIML D 11:2013, 3.19] Note: Faults that are detected and acted upon by means of a checking facility shall not be considered as critical faults. 2.3.32 bidirectional (energy) flow capability of an EVSE to measure energy flow in both directions (to the EV and from the EV) 2.3.33 positive direction only (energy) flow capability of an EVSE to measure energy flow in only one direction (from the EVSE to the EV) 2.3.34 positive (energy) flow direction of energy flow fro",
+        "posizione_caratteri": [
+          28779,
+          29257
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.30 critical fault failure of the device when subjected to a disturbance in which the device appears to function correctly, but where the legally relevant data is incorrect or the shift in the accuracy measurements exceeds that specified in the tests. Ceasing to function is not a critical fault. If a disturbance interrupts a transaction, then either: (a) the transaction must be cancelled or (b) when the disturbance is removed, the transaction must be completed correctly",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "guasto critico del dispositivo quando è sottoposto a un disturbo in cui il dispositivo sembra funzionare correttamente, ma quando i dati legali rilevanti sono errati o lo spostamento delle misurazioni di precisione supera quello specificato nei test. Cessare la funzione non è un difetto critico. Se un disturbo interrompe una transazione, allora o: a) la transazione deve essere annullata o (b) quando il disturbo viene rimosso, la transazione deve essere completata correttamente",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È un guasto in cui lo strumento sembra funzionare, ma dà risultati non validi. I dati importanti per la legge sono sbagliati o la misura si sposta oltre i limiti delle prove. Se lo strumento si ferma, non è un difetto critico.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.3.30)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "guasto critico",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

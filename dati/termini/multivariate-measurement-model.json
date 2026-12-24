@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.8",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "quantity intended to be measured NOTE Generalized from JCGM 200:2008 definition 2.3. 3.7 measurement model model of measurement model mathematical relation among all quantities known to be involved in a measurement NOTE 1 Adapted from JCGM 200:2008 definition 2.48. NOTE 2 A general form of a measurement model is the equation h(Y, X 1 , . . . , X N ) = 0, where Y , the output quantity in the measurement model, is the measurand, the quantity value of which is to be inferred from information about input quantities X 1 ,...,X N in the measurement model. NOTE 3 In cases where there are two or more output quantities in a measurement model, the measurement model consists of more than one equation.",
+        "definizione": "3.8 multivariate measurement model multivariate model measurement model in which there is any number of output quantities NOTE 1 The general form of a multivariate measurement model is the equations h 1 (Y 1 ,...,Y m ,X 1 ,...,X N )=0, ..., h m (Y 1 ,...,Y m ,X 1 ,...,X N )=0, where Y 1 , . . . , Y m , the output quantities, m in number, in the multivariate measurement model, constitute the measurand, the quantity values of which are to be inferred from information about input quantities X 1 ,...,X N in the multivariate measurement model. NOTE 2 A vector representation of the general form of multivariate measurement model is h(Y,X)=0, where Y =(Y 1 ,...,Y m )⊤ and h=(h 1 ,...,h m )⊤ are matrices of dimension m×1. NOTE 3 If, in note 1, m, the number of output quantities, is unity, the model is known as a univariate measurement model.",
+        "dopo": "3.9 multivariate measurement function multivariate function function in a multivariate measurement model for which the output quantities are expressed in terms of the input quantities NOTE 1 Generalized from JCGM 200:2008 definition 2.49. NOTE 2 If a measurement model h(Y,X) = 0 can explicitly be written as Y = f(X), where X =(X 1 ,...,X N )⊤ are the input quantities, and Y =(Y 1 ,...,Y m )⊤ are the output quantities, f =(f 1 ,...,f m )⊤ is the multivariate measurement function. More generally, f may symbolize an algorithm, yielding for input quantity values x = (x 1 , . . . , x N )⊤ a corresponding unique set of output quantity values y 1 =f 1 (x),...,y m =f m (x). NOTE 3 If,",
+        "posizione_caratteri": [
+          28603,
+          29448
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.8 multivariate measurement model multivariate model measurement model in which there is any number of output quantities",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "modello multivariato di misura modello multivariato modello di misura in cui vi è un numero di quantità di uscita",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È un modello di misura in cui le grandezze in uscita possono essere più di una.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.8)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "modello di misura multivariato",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
   }
 }

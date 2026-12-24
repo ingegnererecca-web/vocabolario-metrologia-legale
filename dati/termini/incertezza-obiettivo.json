@@ -8,7 +8,46 @@
   "ambiti": [
     "Incertezza di misura"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.34",
+      "pagina": 46,
+      "estratto_fonte": {
+        "prima": "en calculating the combined standard measurement uncertainty; see also GUM:1995, 2.3.4. 2.32 relative standard measurement uncertainty standard measurement uncertainty divided by the absolute value of the measured quantity value 2.33 uncertainty budget statement of a measurement uncertainty, of the components of that measurement uncertainty, and of their calculation and combination NOTE An uncertainty budget should include the measurement model, estimates, and measurement uncertainties associated with the quantities in the measurement model, covariances, type of applied probability density functions, degrees of freedom, type of evaluation of measurement uncertainty, and any coverage factor.",
+        "definizione": "2.34 target measurement uncertainty target uncertainty measurement uncertainty specified as an upper limit and decided on the basis of the intended use of measurement results",
+        "dopo": "2.35 expanded measurement uncertainty expanded uncertainty product of a combined standard measurement uncertainty and a factor larger than the number one NOTE 1 The factor depends upon the type of probability distribution of the output quantity in a measurement model and on the selected coverage probability. NOTE 2 The term “factor” in this definition refers to a coverage factor. NOTE 3 Expanded measurement uncertainty is termed “overall uncertainty” in paragraph 5 of Recommendation INC-1 (1980) (see the GUM) and simply “uncertainty” in IEC documents. 2.36 coverage interval interval containing the set of true quantity values of a measurand with a stated probability, based on the information",
+        "posizione_caratteri": [
+          69956,
+          70131
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.34 target measurement uncertainty target uncertainty measurement uncertainty specified as an upper limit and decided on the basis of the intended use of measurement results",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "incertezza di misura obiettivo incertezza obiettivo incertezza di misura specificata come limite superiore e decisa in base all'uso previsto dei risultati di misura",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È l'incertezza massima stabilita in anticipo come requisito per una misura.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.34)"
     }
   ],
   "esempi": {

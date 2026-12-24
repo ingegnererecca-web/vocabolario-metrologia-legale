@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"cryptographic certificate\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "ocation may not be known and not fixed. communication interface part of an instrument that enables information to be passed between measuring instruments, components of measuring instruments or other external systems Note 1: Communication interfaces can utilize wired, optical, radio, etc. communication and they are usually designed to use a specific protocol. Note 2: This definition does not include communication between software modules. component identifiable hardware part of an instrument that performs a specific function or functions, and that can be separately evaluated according to specific metrological and technical performance requirements as specified in the relevant Recommendation",
+        "definizione": "cryptographic certificate dataset containing the public key belonging to a measuring instrument or a person plus a unique identification of the subject, e.g. serial number of the measuring instrument or name or Personal Identification Number (PIN) of the person, plus a date of expiry, plus a trusted party signature",
+        "dopo": "Note: The trusted party signature binds the public key to the unique identification of the subject. cryptographic means means such as encryption and decryption with the purpose of providing confidentiality, or hashes and signatures (see 3.2.14) to ensure integrity and authenticity data domain location in memory that each program needs for processing data Note: Data domains may belong to one software module only, or to several. device-specific parameter legally relevant parameter with a value that depends on the individual instrument, component and/or module(s) subject to legal control Note 1: Device-specific parameters comprise adjustment parameters (e.g. span adjustment or other adjustments",
+        "posizione_caratteri": [
+          2926,
+          3243
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "cryptographic certificate dataset containing the public key belonging to a measuring instrument or a person plus a unique identification of the subject, e.g. serial number of the measuring instrument or name or Personal Identification Number (PIN) of the person, plus a date of expiry, plus a trusted party signature",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Dataset del certificato crittografico contenente la chiave pubblica appartenente a uno strumento di misura o a una persona più un'identificazione unica del soggetto, ad esempio il numero di serie dello strumento di misura o del nome o il numero di identificazione personale (PIN) della persona, più una data di scadenza, più una firma del partito di fiducia",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -18,6 +57,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"cryptographic certificate\")"
     }
   ],
   "significato_semplice": {
@@ -46,5 +89,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "certificato crittografico",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

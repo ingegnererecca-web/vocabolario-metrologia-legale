@@ -1,0 +1,310 @@
+### LUNGHEZZA 40567 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+WELMEC 2.1
+(Issue 4)
+WELMEC
+European cooperation in legal metrology
+Guide for Testing Indicators
+(Non-automatic Weighing Instruments)
+August 2001
+[[PAGINA 2]]
+WELMEC
+European cooperation in legal metrology
+WELMEC is a cooperation between the legal metrology
+authorities of the Member States of the European Union
+and EFTA. This document is one of a number of Guides
+published by WELMEC to provide guidance to
+manufacturers of measuring instruments and to notified
+bodies responsible for conformity assessment of their
+products. The Guides are purely advisory and do not
+themselves impose any restrictions or additional technical
+requirements beyond those contained in relevant EC
+Directives. Alternative approaches may be acceptable, but
+the guidance provided in this document represents the
+considered view of WELMEC as to the best practice to be
+followed.
+Published by:
+WELMEC Secretariat
+NWML
+Stanton Avenue
+Teddington
+TW11 0JZ
+United Kingdom
+Tel: +44 20 8943 7216
+Fax: +44 20 8943 7270
+E-mail: welmec@nwml.gov.uk
+Website: www.welmec.org
+[[PAGINA 3]]
+Table of Contents
+1 INTRODUCTION 2
+1.1 General remarks 2
+1.2 Scope 2
+1.3 Purpose of the tests on indicators 3
+2 WRITTEN DECLARATION 3
+3 DOCUMENTATION 3
+4 TEST SET-UP 3
+4.1 Load cell impedance 3
+4.2 Simulated dead load 4
+4.3 Peripheral equipment 4
+4.4 Adjustment and weighing test 4
+4.5 High resolution 4
+4.6 Simulator 5
+4.7 Fractions and set up 5
+5 REQUIREMENTS 5
+5.1 General requirements 5
+5.2 Technical requirements for a semi-self or self-indicating instrument 7
+5.3 Requirements for electronic instruments 7
+5.4 Computer used as indicator 7
+6 TESTS 7
+6.1 Tare 8
+6.2 Temperature 8
+6.3 Other influences 9
+7 TEST CERTIFICATE 9
+ANNEX 1: REQUIRED SPECIFICATIONS 10
+ANNEX 2: SPECIFICATION OF SENSITIVITY 11
+ANNEX 3: TEMPERATURE INFLUENCE ON AMPLIFICATION 12
+ANNEX 4: LAYOUT OF THE TEST CERTIFICATE OF THE INDICATOR 14
+ANNEX 5: TESTING OF LOAD CELL INTERFACES 16
+ANNEX 6: COMPUTER USED AS INDICATOR 28
+[[PAGINA 4]]
+Guide for Testing Indicators
+(NAWI)
+1 INTRODUCTION
+1.1 General remarks
+The European Standard on non-automatic weighing instruments EN 45501 contains
+the metrological and technical requirements for non-automatic weighing instruments
+subject to legal metrological control that provide presumption of conformity to the
+essential requirements of EC Directive 90/384/EEC. The requirements of the
+Standard apply to all devices performing the relevant functions, whether incorporated
+as a module in an instrument or manufactured as a separate module.
+Subject to agreement with the approving authority, the manufacturer may define and
+submit modules to be examined separately. This is particularly relevant in the
+following cases:
+- testing of the instrument as a whole is difficult or impossible;
+- the module is manufactured and/or placed on the market as a separate
+unit to be incorporated in a complete instrument;
+- the applicant wants to have a variety of modules included in the
+approved pattern. (See 8.1 of EN 45501).
+A problem with the testing of modules is that the Standard - with the exception of
+load cells - does not describe which tests must be performed on these modules and
+how the outcome of the tests is certified.
+This guide fills this gap as far as indicators are concerned.
+1.2 Scope
+The guide describes the procedures suitable to be used when testing indicators.
+It was agreed that the guide would cover the testing of an indicator as a module for
+6-wire systems and 4-wire systems.
+The guide may play the following role:
+- It describes the terms and aspects that are important when indicators
+are tested as a module;
+- It describes test procedures that are clear and acceptable by other
+notified bodies;
+- It functions as a reference in the description of the tests that have been
+carried out and of which the outcome is laid down in a test certificate.
+The document is based on the European Standard EN 45501 on NAWIs as far as
+possible.
+[[PAGINA 5]]
+It is beyond the scope to formulate possible deviations from the Standard.
+1.3 Purpose of the tests on indicators
+The tests are performed to determine the relevant properties of the indicator and the
+conditions under which a non-automatic weighing instrument can be approved using
+the indicator in question.
+2 WRITTEN DECLARATION
+A written declaration shall be given including:
+- Manufacturer’s name and address and also the authorized
+representative if applicable;
+- That the standard EN 45501:1992/AC:1993 has been adopted;
+- That the indicator cannot be disturbed or fraudulently manipulated via
+the protective interfaces;
+- Whether the test certificate number can or can not be quoted in an EC
+Type-approval certificate.
+3 DOCUMENTATION
+The documentation supplied by the manufacturer shall include the following:
+- General description of type, explanations to understand the functioning.
+- List of descriptions and characteristics data of all devices incorporated.
+- Conceptual designs, drawings and plans of components, sub-assemblies, electric circuits etc.
+- Specifications see Annex 1.
+4 TEST SET-UP
+It is important that the indicator is tested under normal conditions of use. To limit the
+number of tests the indicator should, as far as possible, be tested under conditions
+which cover the maximum range of applications.
+A number of tests can be performed with either a load cell or a simulator but both
+have to fulfil the requirements of A.4.1.7 of EN 45501. However the disturbance tests
+should be performed with a load cell.
+4.1 Load cell impedance
+The disturbance tests (see 5.4.3 of EN 45501) shall be performed with a load cell
+and not with a simulator and with the highest practical value of the impedance (at
+least 1/ 3 of the specified highest impedance) for the load cell(s) to be connected as
+specified by the applicant. For the “Immunity to radiated electromagnetic fields” test
+the load cell(s) should be inside the anechoic chamber.
+[[PAGINA 6]]
+The influence tests (see 5.4.3 of EN 45501) can either be performed with a load cell
+or a simulator. The influence tests shall be performed with the lowest impedance for
+the load cell(s) to be connected as specified by the applicant.
+The table in Chapter 5 indicates which test has to be performed with the lowest
+impedance (low) and with the highest practical value of the impedance (high).
+The impedance of the load cell referred to in this guide is the input impedance of the
+load cell, which is the impedance that is connected between the excitation lines.
+4.2 Simulated dead load
+The simulated dead load should be the minimum value the manufacturer has
+specified. The main reason for this is that the condition to cover the maximum range
+of applications for linearity and other significant properties is a low input signal of the
+indicator. The possibility of a larger zero-drift with a larger dead load is regarded as a
+less significant problem. However possible problems with the maximum value of the
+dead load (e.g. saturation of the input amplifier) have to be considered.
+4.3 Peripheral equipment
+With respect to peripheral equipment that can be connected to the indicator, the
+following requirements must be taken into account:
+- Peripheral equipment shall be connected to all different interfaces;
+- Peripheral equipment shall be supplied by the applicant to demonstrate
+correct functioning of the system or sub-system and the non-corruption
+of weighing results;
+- Cables shall be connected to all input/output and communication lines;
+- Cable types and lengths shall be as specified in the manufacturer's
+authorized manual or as specified in the test certificate. If cable lengths
+longer than 3 metres are specified, testing with lengths of 3 metres is
+regarded as sufficient.
+4.4 Adjustment and weighing test
+The adjustment has to be performed as described by the manufacturer. Weighing
+tests must be performed with at least five different (simulated) loads reaching from
+zero to the maximum number of verification scale intervals (VSI) with the minimum
+input voltage per VSI (for high sensitive indicators possibly also with the maximum
+input voltage per VSI, see Annex 3). It is preferable to choose points close to the
+changeover points in the tolerance-envelope.
+4.5 High resolution
+Normally an indicator is tested in high-resolution mode or tested in service mode
+where the AD-counts are given. Prior to the tests it is good practice to verify that this
+indicating mode is suitable for establishing the measuring errors. If this indicating
+mode does not fulfil this demand, a load cell, weights and small additional weights
+[[PAGINA 7]]
+shall be used to determine the change-over points (interval = VSI * pi / 5 see A.4.4.4
+of EN 45501).
+4.6 Simulator
+The simulator should be suitable for the indicator. The simulator shall be calibrated
+for the used excitation voltage of the indicator (AC excitation voltage means also AC
+calibration).
+4.7 Fractions and set-up
+The tests where pi has a range of 0.3.. 0.8 the manufacturer defines one value for
+these tests.
+No value for the fraction pi is given with respect to repeatability. It is expected that
+the indicator will normally not cause a lack in repeatability. In the rare cases it does,
+special attention has to be paid to the reasons and the consequences.
+5 REQUIREMENTS
+5.1 General requirements
+Article number
+EN45501 Article concerning Fraction p i Impedance µV / VSI
+=
+A.4.4 Weighing performance 0.3 .. 0.8 low min
+A.4.5 Multiple indicating device
+Analogue 1 low min
+Digital 0 low min
+A.4.6.1 Weighing accuracy with tare low min
+A.4.10 Repeatability low min/max **
+A.5.2 Warm-up time test 0.3 .. 0.8 low min/max **
+A.5.3.1 Temperature (effect on amplification) 0.3 .. 0.8 low min/max **
+A.5.3.2 Temperature (effect on no load) 0.3 .. 0.8 low min
+A.5.4 Power voltage variation 1 low min
+3.9.5 Other influences
+B.2.2 Damp heat steady state 0.3 .. 0.8 low min/max **
+B.3.1 Short time power reduction 1 high* min
+B.3.2 Bursts 1 high* min
+B.3.3 Electrostatic discharge 1 high* min
+B.3.4 Electromagnetic susceptibility 1 high* min
+B.4 Span stability 1 low min
+VSI = Verification Scale Interval
+* Test has to be performed with load cell.
+** See Annex 3
+[[PAGINA 8]]
+The tests where pi has a range of 0.3.. 0.8 the manufacturer defines one value for
+these tests.
+The following refer to EN 45501:
+EN45501: 3.1.1 Accuracy classes
+The manufacturer has to specify the accuracy class of the instrument in which the
+indicator may be used. An indicator tested according to the error fractions of this
+accuracy class cannot be used for an instrument of a higher accuracy class if no
+additional tests are performed.
+EN45501: 3.1.2 Minimum value of the verification scale interval
+The manufacturer shall specify the minimum value of the VSI. For an indicator using
+strain gauge measurement this value is given in µV/VSI.
+The reasons for fixing this value are given in Annex 2.
+EN45501: 3.2 Classification of instruments
+The manufacturer has to specify the maximum number of VSIs (nmax) in which the
+indicator measuring range can be divided. The number of VSIs shall be within the
+limits fixed in Table 3 given in EN 45501.
+EN45501: 3.3 Additional requirements for a multi-interval and a multiple
+range instrument
+If the indicator is meant to be used in a multi-interval or a multiple range instrument it
+has to comply with the relevant requirements.
+EN45501: 3.4 Auxiliary indicating devices
+If the instrument has an auxiliary indicating device it has to comply with the
+requirements concerning these devices.
+EN45501: 3.5 Maximum permissible errors
+The error limits applicable to a module Mi that is examined separately are equal to a
+fraction pi of the maximum permissible errors or the allowed variations of the
+indication of the complete instrument.
+The fractions for any module have to be taken from the maximum permissible error
+for the accuracy class and the number of verification scale intervals of the complete
+instrument incorporating the module. The fraction pi shall not exceed 0.8 and shall
+not be less than 0.3 
+
+### ATTORNO A '0.05' (pos 20931)
+ulator or load cell to measure the linearity. If the
+value of the fraction pi is 0.5 for an indicator with 1 µV/VSI then the maximum
+permissible error in the lower envelope is 0.25 µV/VSI. The simulator should have an
+error better than 0.05 µV/VSI or at least the repeatability should be better than
+0.05 µV/VSI.
+Measurement at two amplifications
+(a) The linearity of the indicator is tested over the complete input range, i.e. a
+typical indicator with a load cell excitation power supply of 12 V has a
+measuring range of 24 mV. If the indicator is specified for 6000 VSI's the
+linearity can be tested with 24 mV/6000 VSI = 4 µV/VSI.
+(b) With the same set-up the temperature effect on the amplification shall be
+measured, during the static temperature test and during the damp heat steady
+state test.
+(c) After that the indicator is set-up with the minimum dead load specified and with
+the minimum input voltage/VSI. Suppose this value is 1 µV/VSI, which means
+that only 25% of the input range is used.
+(d) The indicator will now be tested with an input voltage close to 0 mV and close
+to 6 mV. The indication at both input voltages is registered at 20, 40, -10, 5 and
+20 °C. The difference between the indication at 6 mV (corrected for the
+indication at 0 mV) at 20 °C and the corrected indications at the other
+temperatures are introduced in a graph. The points found are connected to
+the zero point by means of curves of an equal form as those found (a) and (b).
+The curves drawn must be within the error-envelope for 6000 VSIs.
+(e) During this test the temperature-effect on no load indication can also be
+measured to see if the effect is less than pi × 1VSI/5 K.
+[[PAGINA 15]]
+(f) If the indicator fulfils the above-mentioned requirements it also complies with
+3.9.2.1, 3.9.2.2, 3.9.2.3 of EN 45501 and it complies with the requirements for
+the static temperature test and damp heat steady state test.
+Conclusion
+For indicators with a very high input sensitivity two separate tests are made. In this
+way it is possible to test indicators with an input voltage between 2 µV/VSI and
+1 µV/VSI. Below this value a simulator is very difficult to be used. If a manufacturer
+wants a lower value than 1 µV/VSI he has to supply an acceptable procedure and
+suitable testing equipment.
+[[PAGINA 16]]
+ANNEX 4
+LAYOUT OF THE TEST CERTIFICATE OF THE INDICATOR
+Test Certificate Number
+Issued by: Notified Body ABCD
+Street
+City
+Country
+Notified body number
+In accordance with: Paragraph 8.1 of the European Standard on metrological aspects of
+non-automatic weighing instruments EN 45501:1992/AC:1993 and
+WELMEC 2.1. The applied error fraction p i with reference to
+paragraph 3.5.4 of this standard is 0.5.1)
+Applicant: Name of the applicant
+Street
+City
+Country
+In respect of: The model of an indicator, tested as a part of a weighing
+instrument.
+Manufacturer:
+Type:
+Characteristics: Suitable for a non-automatic weighing instrument with the following
+characteristics:
+Class [I, II, III or IIII], [single range, m

@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r107-1",
+      "riferimento": "voce T.3.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "t procedure with incorporated devices. T.3 Metrological characteristics T.3.1 Scale interval Value expressed in units of mass that is the difference between: ▪ the values corresponding to two consecutive scale marks for analog indication; or ▪ two consecutive indicated values for digital indication. T.3.1.1 Totalization scale interval, d t Scale interval of a principal totalization indicating device. T.3.1.2 Control scale interval, d Scale interval of a control indicating device. T.3.2 Weighing cycle Sequence of weighing operations that includes the following: ▪ one delivery of a load to the load receptor; ▪ a single weighing operation; and ▪ the discharge to bulk of a single discrete load.",
+        "definizione": "T.3.3 Automatic weighing range Range from minimum capacity to maximum capacity.",
+        "dopo": "T.3.3.1 Maximum capacity, Max Largest discrete load that can be weighed automatically. T.3.3.2 Minimum capacity, Min Smallest discrete load that can be weighed automatically. T.3.3.3 Maximum safe load, Lim Maximum static load that can be carried by the instrument without altering its metrological qualities. T.3.3.4 Overload Discrete load on the load receptor of more than Max plus 9 d. t ____________________________________________________________________________________________________________ T.3.4 Final weight value Weight value that is achieved when an automatic operation is ended and the instrument is completely at rest and balanced, with no disturbances affecting the indic",
+        "posizione_caratteri": [
+          25643,
+          25723
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.3 Automatic weighing range Range from minimum capacity to maximum capacity.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Campo di pesatura automatica Campo dalla portata minima alla portata massima.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r107-1-e07.pdf",
+        "sha256_documento": "cb55442a215d06bb37deef009ea78a837b5c08c0567ea555058905d7d154f92d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È l'intervallo di carichi, dalla portata minima alla portata massima, in cui lo strumento pesa in automatico.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r107-1 (voce T.3.3)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Campo di pesatura automatica",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

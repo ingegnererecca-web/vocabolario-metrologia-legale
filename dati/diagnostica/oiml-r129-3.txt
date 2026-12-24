@@ -1,0 +1,733 @@
+### LUNGHEZZA 61173 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML R 129-3
+R ECOMMENDATION Edition 2020 (E)
+Multi-dimensional measuring instruments
+Part 3: Test report format
+Instruments de mesure multidimensionnels
+Partie 3: Format du rapport d’essais
+)E(
+0202
+ORGANISATION INTERNATIONALE
+noitidE
+DE MÉTROLOGIE LÉGALE
+3-921
+R
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+CONTENTS OF PART 3: TEST REPORT FORMAT
+1.4 Information concerning the test equipment used for type evaluation 13
+2.8 AC mains voltage dips, short interruptions and reductions 36
+2.27 Examination of the construction of the instrument 117
+Foreword
+1 Introduction
+1.1 Explanatory notes to the test report
+1.2 Identification of the instrument
+1.3 General information concerning the type
+1.5 Configuration for test
+1.6 Adjustments or modifications
+2 Type Evaluation Tests
+2.1 Summary of type evaluation
+2.2 Instrument warm-up time
+2.3 Repeatability
+2.4 Static temperatures
+2.5 Damp Heat
+2.6 AC mains voltage variation
+2.7 Low voltage of internal battery
+2.9 Electrical bursts
+2.10 Electrostatic discharge
+2.11 Electrical surges
+2.12 Immunity to RF electromagnetic fields
+2.13 Ambient light
+2.14 Acoustics
+2.15 Shape of the object
+2.16 Uniform surface colour
+2.17 Non uniform surface colour
+2.18 Contrast of colour with background colour
+2.19 Surface reflectivity and absorption of sound
+2.20 Surface reflectivity and absorption of colour
+2.21 Uniformity of density
+2.22 Transparency
+2.23 Surface roughness
+2.24 Protrusions on the surface
+2.25 Orientation and position
+2.26 Speed of relative movement
+[[PAGINA 4]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental
+organization whose primary aim is to harmonize the regulations and metrological controls applied by the
+national metrological services, or related organizations, of its Member States.
+ThemaincategoriesofOIMLpublicationsare:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods
+and equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are intended to
+harmonize and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are intended to
+give guidelines for the application of certain requirements to legal metrology; and
+• International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from the Member States. Certain
+international and regional institutions also participate on a consultation basis. Cooperative agreements
+have been established between the OIML and certain institutions, such as ISO and the IEC, with the
+objective of avoiding contradictory requirements. Consequently, manufacturers and users of measuring
+instruments, test laboratories, etc. may simultaneously apply OIML publications and those of other
+institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E)
+and translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are
+intended to provide information and advice, and are written solely from the viewpoint of their author,
+without the involvement of a Technical Committee or Subcommittee, nor that ofthe CIML. Thus, theydo
+not necessarily represent the views of the OIML.
+This publication – reference OIML R 129-3, Edition 2020 (E) – was developed by Project Group 1 in
+Technical Subcommittee TC 7/SC 5 Dimensional Measuring Instruments. It was approved for final
+publication bythe International Committee of LegalMetrologyin2020. It supersedes theprevious edition
+dated2000.
+OIML Publications may be downloaded from the OIML website in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot -75009 Paris –France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 5]]
+1 Introduction
+The “Test report format”, the subject of OIML R 129-3, aims at presenting, in a standardised format, the
+results of the various tests and examinations to which a type of a multi-dimensional measuring instrument
+(MDMI) shall be submitted with a view to its approval.
+The “Test report format” is a record of the results of the tests carried out on the instrument. The forms have
+been produced based on the tests detailed in the performance test procedures (OIML R 129‑2).
+The “Information concerning the test equipment used for type evaluation” shall cover all test equipment
+which has been used in determining the test results given in a report. The information may be a short list
+containing essential data (name, type, reference number for purpose of traceability). For example:
+● Verification standards (accuracy or accuracy class, and no.);
+● Simulator for testing of modules (name, type, traceability and no.);
+● Climatic test and static temperature chamber (name, type and no.);
+● Electrical tests, bursts (name of the instrument, type and no.);
+● Description of the procedure of field calibration for the electromagnetic susceptibility test.
+All metrology services or laboratories evaluating types of multi-dimensional measuring instrument according
+to OIML R 129-1 and -2, or to national or regional regulations based on OIML R 129-1 and -2, are strongly
+advised to use this “Test report format”, directly or after translation into a language other than English or
+French. Its direct use in English or in French, or in both languages, is even more strongly recommended
+whenever test results may be transmitted by the country performing these tests to the approving authorities of
+another country, under bi- or multi-lateral cooperation agreements. In the framework of the OIML
+Certification System (OIML-CS), use of the “Test report format” is mandatory.
+[[PAGINA 6]]
+DW = Dimensional weight indicated on the instrument
+The name(s) or symbol(s) of the unit(s) used to express test results shall be specified on each form.
+The boxes under the headings of the report should always be filled in according to the following example:
+“Date” in the test report refers to the date on which the test was performed.
+"ID" refers to the identity of the test object used (e.g. unique identifying number) and is entered in the appropriate
+1.1 Explanatory notes to the test report
+Meaning of symbols used in this report
+L = Indicated length
+W = Indicated width
+H = Indicated height
+L T = Length of the test object
+DL = Error, L - L T
+W T = Width of the test object
+DW = Error, W - W T
+H T = Height of the test object
+DH = Error, H - H T
+mpe = Maximum permissible error
+V = Volume indicated on the instrument
+V calc = L × W × H
+F = Conversion factor
+DWcalc = V × F
+SF = Significant fault
+At start At end
+Temp.: 20.5 21.1 °C
+Rel. h.: %
+Date: 15/10/2014 15/10/2014 yyyy-mm-dd
+Time: 16:00:05 16:30:05 hh:mm:ss
+whereTemp. = temperature
+Rel. h. = relative humidity
+columns as required.
+[[PAGINA 7]]
+1.2 Identification of the instrument
+Type
+Application no.:
+designation:
+Identification no.: Manufacturer:
+Software version:
+Report date:
+Documentation from the manufacturer
+(Record as necessary to identify the equipment under test)
+System or module name Drawing number or software reference Issue level Serial no.
+Simulator documentation (if applicable)
+System or module name Drawing number or software reference Issue level Serial no.
+[[PAGINA 8]]
+1.2 Identification of the instrument (cont'd)
+Application no.: Type designation:
+Identification no.: Manufacturer:
+Software version:
+Report date:
+Simulator function (summary) (if applicable)
+(Simulator description and drawings, block diagram, etc. should be attached to the report if available)
+[[PAGINA 9]]
+1.2 Identification of the instrument (cont'd)
+Application no.: Type designation:
+Identification no.: Manufacturer:
+Software version:
+Report date:
+Physical description of the instrument
+Describe, using point form, the physical construction of the MDMI (materials, configuration and location of components,
+interfaces and communications ports). Attach photographs, diagrams or drawings if available:
+Describe, using point form, the measurement technology used (include details such as physical contact method; laser
+class, power and wavelength; ultrasonic frequency; or camera spectrum):
+[[PAGINA 10]]
+1.3 General information concerning the type
+Application no.: Manufacturer:
+Type designation: Applicant:
+Instrument category:
+Parameter limits
+Minimum Maximum
+Temperature limits (°C)
+Speed limitations (m/s)
+Voltage (V)
+Minimum spacing /
+Limitation Check if applicable
+Object
+Cuboidal
+Irregular
+Singulated
+Non-singulated, non-touching
+Touching
+Measurement dynamics
+Static measurement only
+Fixed speed
+Variable speed
+Unidirectional
+Bidirectional
+Installation
+Permanent
+Mobile
+Power supply
+AC
+AC-DC converter
+Battery
+DC
+Evaluation period:
+Date of report:
+Observer:
+[[PAGINA 11]]
+1.3 General information concerning the type (cont'd)
+Application no.: Manufacturer:
+Type designation: Applicant:
+Instrument category:
+Scale interval and limits of indication
+Axis Unit of measurement Scale interval (d) Minimum dimension Maximum dimension
+X
+Y
+Z
+Describe, using point form, each axis and its relation to the physical object being measured and/or the MDMI itself:
+Use this space to describe, using point form, any other use or installation limitations not detailed in the above on the previous page (such as special applications other
+than postage, freight or storage; restrictions on object material, texture, reflectivity or colour; object positioning):
+Use this space to indicate additional remarks and/or information: connecting equipment, interfaces, choice of the manufacturer regarding protection against
+disturbances, etc.
+[[PAGINA 12]]
+1.3 General information concerning the type (cont'd)
+Application no.: Manufacturer:
+Type designation: Applicant:
+Instrument category:
+Indications and controls
+Describe, using point form, all indications and controls of the instrument (such as wired or wireless communication with instrument, zero method, ready indication, computed
+quantities, error codes). Describe each measurement (L, W, and H) and its relation to the physical object being measured and/or the MDMI itself:
+Sealing
+Describe, using point form, the physical and electronic seals (e.g. audit trails) used to protect the metrological characteristics of the instrument, and how to access them. Also describe
+any remote access abilities available and how this is sealed:
+Software
+Describe, using point form, the means used to protect legally relevant software in the instrument and indicate the version of the software present at the time of testing and how to verify
+this version number:
+[[PAGINA 13]]
+1.4 Information concerning the test equipment used for testing
+Application no.: Type designation:
+Report date: Manufacturer:
+List all test equipment used in this report (including descriptions of the equipment used for testing)
+Used for
+Equipment name Manufacturer Type no. Serial no.
+(test references)
+[[PAGINA 14]]
+1.5 Configuration for test
+Application no.: Type designation:
+Report date: Manufacturer:
+Use this space for additional information relating to equipment configuration, interfaces, data rates, EMC protection options, etc., for the instrument
+and/or simulator.
+Calibration principle
+Calibration number GT1 GT2 etc.*
+Version number:
+Displa
+
+### ATTORNO A '2.26' (pos 1535)
+niform surface colour
+2.18 Contrast of colour with background colour
+2.19 Surface reflectivity and absorption of sound
+2.20 Surface reflectivity and absorption of colour
+2.21 Uniformity of density
+2.22 Transparency
+2.23 Surface roughness
+2.24 Protrusions on the surface
+2.25 Orientation and position
+2.26 Speed of relative movement
+[[PAGINA 4]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental
+organization whose primary aim is to harmonize the regulations and metrological controls applied by the
+national metrological services, or related organizations, of its Member States.
+ThemaincategoriesofOIMLpublicationsare:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods
+and equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are intended to
+harmonize and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are intended to
+give guidelines for the application of certain requirements to legal metrology; and
+• International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from the Member States. Certain
+international and regional institutions also participate on a consultation basis. Cooperative agreements
+have been established between the OIML and certain institutions, such as ISO and the IEC, with the
+objective of avoiding contradictory requirements. Consequently, manufacturers and users of measuring
+instruments, test laboratories, etc. may simultaneously apply OIML publications and those of other
+institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E)
+and translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are
+intended to provide information and advice, and are written solely from the viewpoint of their author,
+without the involvement of a Technical Committee or Subcommittee, nor that ofthe CIML. Thus, theydo
+not necessarily represent the views of the OIML.
+This publication – reference OIML R 129-3, Edition 2020 (E) – was developed by Project Group 1 in
+Technical Subcommittee TC 7/SC 5 Dimensional Measuring Instruments. It was approved for final
+publication bythe International Committee of LegalMetrologyin2020. It supersedes theprevious edition
+dated2000.
+OIML Publications m
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 47000)
+ Width = Height = Initial zeroing yes
+unit = unit = unit = (Ready condition) no
+Run L ΔL W ΔW H ΔH mpe Pass/Fail
+(units)
+Test object ID Length = Width = Height = Initial zeroing yes
+unit = unit = unit = (Ready condition) no
+Run L ΔL W ΔW H ΔH mpe Pass/Fail
+(units)
+Test object ID Length = Width = Height = Initial zeroing yes
+unit = unit = unit = (Ready condition) no
+Run L ΔL W ΔW H ΔH mpe Pass/Fail
+(units)
+[[PAGINA 83]]
+2.16 Uniform surface colour (A.1.6) (cont'd)
+Remarks
+RESULT: PASS FAIL
+[[PAGINA 84]]
+2.17 Non uniform surface colour (A.1.6)
+Observer:
+Type/application no.: Temp (ºC)
+Instrument ID: RH (%)
+Scale interval (d): Time
+Conversion factor (F): Date
+Ancillary device: Connected Not connected
+but connectable
+Correct indication of ancillary device (yes/no)
+Conveyor speed (m/min): Minimum Maximum
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+At start At end
+Not connected
+Other
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+[[PAGINA 85]]
+2.17 Non uniform surface colour (A.1.6) (cont'd)
+Test object ID Length = Width = Height = Initial zeroing yes
+unit = unit = unit = (Ready condition) no
+Run L ΔL W ΔW H ΔH mpe Pass/Fail
+(units)
+Test object ID Length = Width = Height = Initial zeroing yes
+unit = unit = unit = (Ready condition) no
+Run L ΔL W ΔW H ΔH mpe Pass/Fail
+(units)
+Test object ID Length = Width = Height = Initial zeroing yes
+unit = unit = unit = (Ready condition) no
+Run L ΔL W ΔW H ΔH mpe Pass/Fail
+(units)
+[[PAGINA 86]]
+2.17 Non uniform surface colour (A.1.6) (cont'd)
+Remarks
+RESULT: PASS FAIL
+[[PAGINA 87]]
+2.18 Contrast of colour with background colour (A.1.6)
+Observer:
+Type/application no.: Temp (ºC)
+Instrument ID: RH (%)
+Scale interval (d): Time
+Conversion factor (F): Date
+Ancillary device: Connected Not connected
+but connectable
+Correct indication of ancillary device (yes/no)
+Conveyor speed (m/min): Minimum Maximum
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+At start At end
+Not connected
+Other
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+[[PAGINA 88]]
+2.18 Contrast of colour with background colour (A.1.6) (cont'd)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Height = Initial zeroing yes
+unit = (Ready condition) no
+ΔH mpe Pass/Fail
+Height = Initial zeroing yes
+unit = (Ready condition) no
+ΔH mpe Pass/Fail
+Height = Initial zeroing yes
+unit = (Ready condition) no
+ΔH mpe Pass/Fail
+[[PAGINA 89]]
+2.18 Contrast of colour with background colour (A.1.6) (cont'd)
+Remarks
+RESULT: PASS FAIL
+[[PAGINA 90]]
+2.19 Surface reflectivity and absorption of sound (A.1.6)
+Observer:
+Type/application no.: Temp (ºC)
+Instrument ID: RH (%)
+Scale interval (d): Time
+Conversion factor (F): Date
+Ancillary device: Connected Not connected
+but connectable
+Correct indication of ancillary device (yes/no)
+Conveyor speed (m/min): Minimum Maximum
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+At start At end
+Not connected
+Other
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+[[PAGINA 91]]
+2.19 Surface reflectivity and absorption of sound (A.1.6) (cont'd)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Height = Initial zeroing yes
+unit = (Ready condition) no
+ΔH mpe Pass/Fail
+Height = Initial zeroing yes
+unit = (Ready condition) no
+ΔH mpe Pass/Fail
+Height = Initial zeroing yes
+unit = (Ready condition) no
+ΔH mpe Pass/Fail
+[[PAGINA 92]]
+2.19 Surface reflectivity and absorption of sound (A.1.6) (cont'd)
+Remarks
+RESULT: PASS FAIL
+[[PAGINA 93]]
+2.20 Surface reflectivity and absorption of light (A.1.6)
+Observer:
+Type/application no.: Temp (ºC)
+Instrument ID: RH (%)
+Scale interval (d): Time
+Conversion factor (F): Date
+Ancillary device: Connected Not connected
+but connectable
+Correct indication of ancillary device (yes/no)
+Conveyor speed (m/min): Minimum Maximum
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+At start At end
+Not connected
+Other
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+[[PAGINA 94]]
+2.20 Surface reflectivity and absorption of light (A.1.6) (
+
+### PRIMA OCCORRENZA DI 'n. 93' (pos 50774)
+
+Run L ΔL W ΔW H
+(units)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Height = Initial zeroing yes
+unit = (Ready condition) no
+ΔH mpe Pass/Fail
+Height = Initial zeroing yes
+unit = (Ready condition) no
+ΔH mpe Pass/Fail
+Height = Initial zeroing yes
+unit = (Ready condition) no
+ΔH mpe Pass/Fail
+[[PAGINA 92]]
+2.19 Surface reflectivity and absorption of sound (A.1.6) (cont'd)
+Remarks
+RESULT: PASS FAIL
+[[PAGINA 93]]
+2.20 Surface reflectivity and absorption of light (A.1.6)
+Observer:
+Type/application no.: Temp (ºC)
+Instrument ID: RH (%)
+Scale interval (d): Time
+Conversion factor (F): Date
+Ancillary device: Connected Not connected
+but connectable
+Correct indication of ancillary device (yes/no)
+Conveyor speed (m/min): Minimum Maximum
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+At start At end
+Not connected
+Other
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+[[PAGINA 94]]
+2.20 Surface reflectivity and absorption of light (A.1.6) (cont'd)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Height = Initial zeroing yes
+unit = (Ready condition) no
+ΔH mpe Pass/Fail
+Height = Initial zeroing yes
+unit = (Ready condition) no
+ΔH mpe Pass/Fail
+Height = Initial zeroing yes
+unit = (Ready condition) no
+ΔH mpe Pass/Fail
+[[PAGINA 95]]
+2.20 Surface reflectivity and absorption of light (A.1.6) (cont'd)
+Remarks
+RESULT: PASS FAIL
+[[PAGINA 96]]
+2.21 Uniformity of density (A.1.6)
+Observer:
+Type/application no.: Temp (ºC)
+Instrument ID: RH (%)
+Scale interval (d): Time
+Conversion factor (F): Date
+Ancillary device: Connected Not connected
+but connectable
+Correct indication of ancillary device (yes/no)
+Conveyor speed (m/min): Minimum Maximum
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+At start At end
+Not connected
+Other
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+[[PAGINA 97]]
+2.21 Uniformity of density (A.1.6) (cont'd)
+Test object ID Length = Width = Height = Initial zeroing yes
+unit = unit = unit = (Ready condition) no
+Run L ΔL W ΔW H ΔH mpe Pass/Fail
+(units)
+Test object ID Length = Width = Height = Initial zeroing yes
+unit = unit = unit = (Ready condition) no
+Run L ΔL W ΔW H ΔH mpe Pass/Fail
+(units)
+Test object ID Length = Width = Height = Initial zeroing yes
+unit = unit = unit = (Ready condition) no
+Run L ΔL W ΔW H ΔH mpe Pass/Fail
+(units)
+[[PAGINA 98]]
+2.21 Uniformity of density (A.1.6) (cont'd)
+Remarks
+RESULT: PASS FAIL
+[[PAGINA 99]]
+2.22 Transparency (A.1.6)
+Observer:
+Type/application no.: Temp (ºC)
+Instrument ID: RH (%)
+Scale interval (d): Time
+Conversion factor (F): Date
+Ancillary device: Connected Not connected
+but connectable
+Correct indication of ancillary device (yes/no)
+Conveyor speed (m/min): Minimum Maximum
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+At start At end
+Not connected
+Other
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+[[PAGINA 100]]
+2.22 Transparency (A.1.6) (cont'd)
+Test object ID Length = Width = Height = Initial zeroing yes
+unit = unit = unit = (Ready condition) no
+Run L ΔL W ΔW H ΔH mpe Pass/Fail
+(units)
+Test object ID Length = Width = Height = Initial zeroing yes
+unit = unit = unit = (Ready condition) no
+Run L ΔL W ΔW H ΔH mpe Pass/Fail
+(units)
+Test object ID Length = Width = Height = Initial zeroing yes
+unit = unit = unit = (Ready condition) no
+Run L ΔL W ΔW H ΔH mpe Pass/Fail
+(units)
+[[PAGINA 101]]
+2.22 Transparency (A.1.6) (cont'd)
+Remarks
+RESULT: PASS FAIL
+[[PAGINA 102]]
+2.23 Surface roughness (A.1.6)
+Observer:
+Type/application no.: Temp (ºC)
+Instrument ID: RH (%)
+Scale interval (d): Time
+Conversion factor (F): Date
+Ancillary device: Connected Not connected
+but connectable
+Correct indication of ancillary device (yes/no)
+Conveyor speed (m/min): Minimum Maximum
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+Test object ID Length = Width = Height =
+unit = unit = unit =
+Run L ΔL W ΔW H ΔH
+(units)
+At start At end
+Not connected
+Other
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+Initial zeroing yes
+(Ready condition) no
+mpe Pass/Fail
+[[PAGINA 103]]
+2.23 Surface roughness (A.1.6) (cont'd)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Test object ID Length = Width =
+unit = unit =
+Run L ΔL W ΔW H
+(units)
+Test

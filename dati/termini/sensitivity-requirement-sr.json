@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"sensitivity requirement (SR)\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "n of access to adjustment. (Also see “approval seal.”) [1.10] (Amended 1994) selector-type. – A system of indication or recording in which the mechanism selects, by means of a ratchet-and-pawl combination or by other means, one or the other of any two successive values that can be indicated or recorded. [1.10] semi-automatic zero-setting mechanism. – See “semi-automatic zero-setting mechanism” under “zero-setting mechanism.” [2.20] sensitivity (of a nonautomatic-indicating scale). – The value of the test load on the load-receiving element of the scale that will produce a specified minimum change in the position of rest of the indicating element or elements of the scale. [2.20]",
+        "definizione": "sensitivity requirement (SR). – A performance requirement for a non automatic-indicating scale; specifically, the minimum change in the position of rest of the indicating element or elements of the scale in response to the increase or decrease, by a specified amount, of the test load on the load-receiving element of the scale. [2.20]",
+        "dopo": "serving utility. – The utility distribution company that owns the master meter and sells electric energy to the owner of a submeter system. [3.40] (Added 2022) shift test. – A test intended to disclose the weighing performance of a scale under off-center loading. [2.20] side. – That portion of a pump or dispenser which faces the consumer during the normal delivery of product. [3.30] (Added 1987) simulated-road test. – A distance test during which the taximeter or odometer may be actuated by some means other than road travel. The distance traveled is either measured by a properly calibrated roller device or computed from rolling circumference and wheel-turn data. [5.53, 5.54] simulated test.",
+        "posizione_caratteri": [
+          105761,
+          106097
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "sensitivity requirement (SR). – A performance requirement for a non automatic-indicating scale; specifically, the minimum change in the position of rest of the indicating element or elements of the scale in response to the increase or decrease, by a specified amount, of the test load on the load-receiving element of the scale. [2.20]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "requisito di sensibilità (SR). – Requisito di prestazione per una bilancia a indicazione non automatica; in particolare, la variazione minima della posizione di riposo dell'elemento o degli elementi indicatori della bilancia in risposta all'aumento o alla diminuzione, di una quantità specificata, del carico di prova sull'elemento ricevente il carico. [2.20]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È una prescrizione sulle bilance a indicazione non automatica. Il carico di prova aumenta o diminuisce di un valore stabilito e l'indicatore deve spostarsi almeno di una quantità minima.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"sensitivity requirement (SR)\")"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "requisito di sensibilità (SR)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

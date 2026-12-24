@@ -8,7 +8,46 @@
   "ambiti": [
     "Energia e contatori"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r049-1",
+      "riferimento": "voce 3.3.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ing its metrological performance when it is subsequently operating within the rated operating condition(s) (3.4.4) Note: the definition of short period of time can vary between economies and/or applications, but for example 2 hours in a 24 hours period. 3.3.4. transitional flow rate Q 2 flow rate (3.3.1) between the permanent flow rate (3.3.2) and the minimum flow rate (3.3.5) that divides the flow rate range into two zones, the upper flow rate zone and the lower flow rate zone, each characterized by its own maximum permissible error(s) (3.2.5) 3.3.5. minimum flow rate Q 1 lowest flow rate (3.3.1) at which the meter is to operate within the maximum permissible error(s) (3.2.5)",
+        "definizione": "3.3.6. combination meter changeover flow rate Q x flow rate (3.3.1) at which the flow in the larger meter stops with decreasing flow rate (Q x1 ) or starts with increasing flow rate (Q x2 )",
+        "dopo": "3.3.7. minimum admissible temperature mAT minimum water temperature that a meter can withstand permanently, within its rated operating condition(s) (3.4.4), without deterioration of its metrological performance Note: mAT is the lower of the rated operating conditions for temperature. 3.3.8. maximum admissible temperature MAT maximum water temperature that a meter can withstand permanently, within its rated operating condition(s) (3.4.4), without deterioration of its metrological performance Note: MAT is the upper of the rated operating conditions for temperature. 3.3.9. maximum admissible pressure MAP maximum internal pressure that a meter can withstand permanently, within its rated operatin",
+        "posizione_caratteri": [
+          24216,
+          24406
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.6. combination meter changeover flow rate Q x flow rate (3.3.1) at which the flow in the larger meter stops with decreasing flow rate (Q x1 ) or starts with increasing flow rate (Q x2 )",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "tasso di flusso del commutatore di combinazione Q x portata (3.3.1) a cui il flusso nel misuratore più grande si ferma con diminuzione della portata (Q x1 ) o inizia con aumento della portata (Q x2 )",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r049-1-e24.pdf",
+        "sha256_documento": "9b088e66996e565409c15c33457267855156cd11061e1ded0164c32c1450a0bd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la portata alla quale, con flusso decrescente, il contatore grande smette di funzionare, o alla quale, con flusso crescente, ricomincia.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r049-1 (voce 3.3.6)"
     }
   ],
   "termine_tradotto": {

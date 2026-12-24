@@ -6,7 +6,84 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-106",
+      "riferimento": "voce 3.3.11",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "difference between upper and lower tolerance limits 3.3.7 conformance probability probability that an item fulfills a specified requirement 3.3.8 acceptance limit specified upper or lower bound of permissible measured quantity values [Adapted from ISO 3534-2:2006 3.1.6] 3.3.9 acceptance interval interval of permissible measured quantity values NOTE 1 Unless otherwise stated in the specification, the acceptance limits belong to the acceptance interval. NOTE 2 An acceptance interval is called an ‘acceptance zone’ in ASME B89.7.3.1 [2]. 3.3.10 rejection interval interval of non-permissible measured quantity values NOTE 1 A rejection interval is called an ‘rejection zone’ in ASME B89.7.3.1 [2].",
+        "definizione": "3.3.11 guard band interval between a tolerance limit and a corresponding acceptance limit NOTE The guard band includes the limits.",
+        "dopo": "3.3.12 decision rule documented rule that describes how measurement uncertainty will be accounted for with regard to accepting or rejecting an item, given a specified requirement and the result of a measurement [Adapted from ASME B89.7.3.1-2001 [2]] 3.3.13 specific consumer’s risk probability that a particular accepted item is non-conforming 3.3.14 specific producer’s risk probability that a particular rejected item is conforming 3.3.15 global consumer’s risk consumer’s risk probability that a non-conforming item will be accepted based on a future measurement result 3.3.16 global producer’s risk producer’s risk probability that a conforming item will be rejected based on a futu",
+        "posizione_caratteri": [
+          38545,
+          38676
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.11 guard band interval between a tolerance limit and a corresponding acceptance limit",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "intervallo di banda di guardia tra un limite di tolleranza e un limite di accettazione corrispondente",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf",
+        "sha256_documento": "556bf215950884a50eb670fb29e1c4540f8465809841767ef2f51f3163c179dd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g019",
+      "riferimento": "voce 2.21",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "m ) (JCGM 106 3.3.17) tolerance divided by a multiple of the standard measurement uncertainty associated with the measured value of a property of an item Note 1: C m = MPE/U EI 2.18 risk of false acceptance (JCGM 106 3.3.13 called specific consumer’s risk) probability that a particular accepted item is non-conforming 2.19 risk of false rejection (JCGM 106 3.3.16 called specific producer’s risk) probability that a particular rejected item is conforming 2.20 shared risk risk which is based on an agreement between parties concerned with the outcome of a test that neither party will be given an advantage or suffer a disadvantage concerning consideration of measurement uncertainty",
+        "definizione": "2.21 guard band (JCGM 106 3.3.11) interval between a tolerance limit and a corresponding acceptance limit",
+        "dopo": "2.22 measuring system (VIM3 3.2) set of one or more measuring instruments and often other devices, including any reagent and supply, assembled and adapted to give information used to generate measured quantity values within specified intervals for quantities of specified kinds Note: A measuring system may consist of only one measuring instrument. 2.23 reference operating condition (VIM3 4.11) operating condition prescribed for evaluating the performance of a measuring instrument or measuring system or for comparison of measurement results 2.24 rated operating condition (VIM3 4.9) operating condition that must be fulfilled during measurement in order that a measuring instrument or measuring s",
+        "posizione_caratteri": [
+          20359,
+          20465
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.21 guard band (JCGM 106 3.3.11) interval between a tolerance limit and a corresponding acceptance limit",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "banda di guardia (intervallo JCGM 106 3.3.11) tra un limite di tolleranza e un limite di accettazione corrispondente",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g019-e17.pdf",
+        "sha256_documento": "1751fbafbd3ca3486c930479dc849659a33b2533e2d2ca95e89f09bd57922a28"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È l'intervallo tra un limite di tolleranza e il limite di accettazione corrispondente.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +117,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-106 (voce 3.3.11)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g019 (voce 2.21)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -49,5 +138,34 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "banda di guardia",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.778,
+        "esito": "parziale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "106",
+          "jcgm"
+        ],
+        "termine": "guard-band",
+        "fonte_1": "oiml-g001-106",
+        "riferimento_1": "voce 3.3.11",
+        "fonte_2": "oiml-g019",
+        "riferimento_2": "voce 2.21",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

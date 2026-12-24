@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d025",
+      "riferimento": "voce 2.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ity, L, refers to the constancy of the K-factor over a specific range, either defined by the pipe Reynolds number or by the flowrate (see Figure 3). This linear range is usually specified by a band defined by maximum and minimum K-factors, within which the K-factor is assumed to be equal to K mean . In equation form, linearity is defined as: K max −K L=± min×100% 2×K mean The upper and lower limits of this range can be specified by the manufacturer either as a maximum and minimum Reynolds number range or as a flowrate range of a specified fluid and other meter design limitations such as fluid velocity profile, viscosity, density, pressure, temperature or installation effects (see clause 5).",
+        "definizione": "2.4 Meter accuracy When a complete meter is tested as one unit the following formula applies: I−V for the complete meter: E meter = ×100% V When the test is divided into separate transducer and calculator/indicator tests, the following formulae apply: N for the transducer: K tran = V N for the calculator/indicator: K calc = I K tran for the meter: E meter = −1 ×100% ( ) K calc where: I is the meter reading in terms of volume, V is the reading of volumetric measure (volume swept through the transducer), N is the number of factored pulses transmitted from the transducer, K tran is the calibration constant for the transducer, K calc is the calibration constant for the calculator/indicator, and E meter is the error of the meter.",
+        "dopo": "2.5 Rangeability Flowmeter rangeability is the ratio of the maximum to minimum flowrate or Reynolds number in the range over which the meter is linear as defined in 2.3. Under certain conditions the meter is, or can be made, usable outside the linear range. As the Reynolds number decreases below the linear limit, the shedding and detection can become increasingly difficult and eventually the shedding can cease. 2.6 Reynolds number The pipe Reynolds number is a dimensionless ratio of inertia to viscous forces which is used as a correlating parameter combining the effects of viscosity, density and pipe line velocity. It is defined as: Re = D × (U/ν) = D × U × (ρ/µ) where: D is the meter bore s",
+        "posizione_caratteri": [
+          7353,
+          8101
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.4 Meter accuracy When a complete meter is tested as one unit the following formula applies: I−V for the complete meter: E meter = ×100% V When the test is divided into separate transducer and calculator/indicator tests, the following formulae apply: N for the transducer: K tran = V N for the calculator/indicator: K calc = I K tran for the meter: E meter = −1 ×100% ( ) K calc where: I is the meter reading in terms of volume, V is the reading of volumetric measure (volume swept through the transducer), N is the number of factored pulses transmitted from the transducer, K tran is the calibration constant for the transducer, K calc is the calibration constant for the calculator/indicator, and E meter is the error of the meter.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Precisione del metro Quando un contatore completo viene testato come un'unità si applica la seguente formula: I−V per il misuratore completo: Emetro = ×100% V Quando il test è diviso in trasduttore separato e calcolatrice/indicatore test, le seguenti formule si applicano: N per il trasduttore: K tran = V N per il calcolatore/indicatore calcolatore: K calc = I K tran per il contatore: Emetro = −1 ×100%",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d025-e10.pdf",
+        "sha256_documento": "8a5aa676abe9949cfc5d1222fb49527109c675dfe80a8a1d013cfb7a655b0683"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Indica come si calcola l'errore di un misuratore: si confronta il volume letto sul misuratore con il volume misurato dal campione di riferimento. Se la prova è divisa tra trasduttore e calcolatore/indicatore, si usano le loro costanti di taratura.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d025 (voce 2.4)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "accuratezza del contatore",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

@@ -8,7 +8,46 @@
   "ambiti": [
     "Tassametri e trasporti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r021",
+      "riferimento": "voce 2.3.1.9",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ressed in pulses per kilometre which represents the number of pulses the taximeter must receive in order to correctly indicate a distance traveled of one kilometre. 2.3.1.5 Initial distance Distance which can be traveled according to the tariff for the initial hire fee, considering distancecounting only. 2.3.1.6 Initial time Period during which the taxi can be used for the initial hire fee, considering time-counting only. 2.3.1.7 Time-counting Time-counting is the calculation method in which the fare increases in proportion to the duration of the journey. 2.3.1.8 Distance-counting Distance-counting is the calculation method in which the fare increases in proportion to the distance traveled.",
+        "definizione": "2.3.1.9 Time-distance counting Time-distance counting is the calculation method in which two components of the fare increase concurrently, one in proportion to the duration of the journey and the other in proportion to the distance traveled.",
+        "dopo": "2.3.1.10 Distance measuring signal Signal supplied by the distance measurement transducer to the taximeter, in proportion to the distance traveled. 2.3.1.11 Time measuring signal Signal supplied by a clock incorporated in the taximeter, in proportion to the duration of the journey. 2.3.1.12 Reference number of pulses Theoretical number of pulses from a distance and/or time measuring signal, which can be calculated using the tariff data and the taximeter constant, k, which should lead to a certain change in the fare indication. 2.3.1.13 Tariff Set of tariff values (including initial time / initial distance) that represents a schedule of charges or rates which will be operative i",
+        "posizione_caratteri": [
+          21285,
+          21527
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.1.9 Time-distance counting Time-distance counting is the calculation method in which two components of the fare increase concurrently, one in proportion to the duration of the journey and the other in proportion to the distance traveled.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Conteggio tempo-distanza Il conteggio tempo-distanza è il metodo di calcolo in cui due componenti del prezzo aumentano contemporaneamente, una in proporzione alla durata della corsa e l'altra in proporzione alla distanza percorsa.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r021-e07.pdf",
+        "sha256_documento": "57ddcbaa059c8bd39c9c5ee0fda6c41b1a1e48e0c380a0da72760bde007de309"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il metodo di calcolo in cui la tariffa cresce in proporzione sia al tempo sia alla distanza.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r021 (voce 2.3.1.9)"
     }
   ],
   "termine_tradotto": {

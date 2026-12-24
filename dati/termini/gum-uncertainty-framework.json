@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-101",
+      "riferimento": "voce 3.18",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "coverage interval coverage interval for a quantity such that the probability that the quantity is less than the smallest value in the interval is equal to the probability that the quantity is greater than the largest value in the interval 3.16 shortest coverage interval coverage interval for a quantity with the shortest length among all coverage intervals for that quantity having the same coverage probability 3.17 propagation of distributions method used to determine the probability distribution for an output quantity from the probability distributions assigned to the input quantities on which the output quantity depends NOTE The method may be analytical or numerical, exact or approximate.",
+        "definizione": "3.18 GUM uncertainty framework application of the law of propagation of uncertainty and the characterization of the output quantity by a Gaussian distribution or a scaled and shifted t-distribution in order to provide a coverage interval",
+        "dopo": "3.19 Monte Carlo method method for the propagation of distributions by performing random sampling from probability distributions 3.20 numerical tolerance semi-width of the shortest interval containing all numbers that can correctly be expressed to a specified number of significant decimal digits EXAMPLE All numbers greater than 1.75 and less than 1.85 can be expressed to two significant decimal digits as 1.8. The numerical tolerance is (1.85−1.75)/2=0.05. NOTE For the calculation of numerical tolerance associated with a numerical value, see 7.9.2. 4 Conventions and notation For the purposes of this Supplement the following conventions and notation are adopted. 4.1 A mathematica",
+        "posizione_caratteri": [
+          40522,
+          40760
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.18 GUM uncertainty framework application of the law of propagation of uncertainty and the characterization of the output quantity by a Gaussian distribution or a scaled and shifted t-distribution in order to provide a coverage interval",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "GUM incertezza quadro applicazione della legge di propagazione dell'incertezza e la caratterizzazione della quantità di uscita da una distribuzione gaussiana o da una distribuzione t scalata e spostata al fine di fornire un intervallo di copertura",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-101-e08.pdf",
+        "sha256_documento": "f9d994f73441dd560d745407c7dec1635cb348570c3c8e0bba3d87babda45509"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il metodo che usa la legge di propagazione dell'incertezza per ottenere un intervallo di copertura. Descrive la grandezza in uscita con una distribuzione gaussiana o t.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-101 (voce 3.18)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "quadro GUM dell'incertezza",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

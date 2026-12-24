@@ -8,7 +8,46 @@
   "ambiti": [
     "Errori e tolleranze"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.19",
+      "pagina": 42,
+      "estratto_fonte": {
+        "prima": "urement systematic error component of measurement error that in replicate measurements remains constant or varies in a predictable manner NOTE 1 A reference quantity value for a systematic measurement error is a true quantity value, or a measured quantity value of a measurement standard of negligible measurement uncertainty, or a conventional quantity value. NOTE 2 Systematic measurement error, and its causes, can be known or unknown. A correction can be applied to compensate for a known systematic measurement error. NOTE 3 Systematic measurement error equals measurement error minus random measurement error. 2.18 measurement bias bias estimate of a systematic measurement error",
+        "definizione": "2.19 (3.13) random measurement error random error of measurement random error component of measurement error that in replicate measurements varies in an unpredictable manner NOTE 1 A reference quantity value for a random measurement error is the average that would ensue from an infinite number of replicate measurements of the same measurand. NOTE 2 Random measurement errors of a set of replicate measurements form a distribution that can be summarized by its expectation, which is generally assumed to be zero, and its variance. NOTE 3 Random measurement error equals measurement error minus systematic measurement error.",
+        "dopo": "2.20 (3.6, Notes 1 and 2) repeatability condition of measurement repeatability condition condition of measurement, out of a set of conditions that includes the same measurement procedure, same operators, same measuring system, same operating conditions and same location, and replicate measurements on the same or similar objects over a short period of time NOTE 1 A condition of measurement is a repeatability condition only with respect to a specified set of repeatability conditions. NOTE 2 In chemistry, the term “intra-serial precision condition of measurement” is sometimes used to designate this concept. 2.21 (3.6) measurement repeatability repeatability measurement precision u",
+        "posizione_caratteri": [
+          62571,
+          63196
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.19 (3.13) random measurement error random error of measurement random error component of measurement error that in replicate measurements varies in an unpredictable manner",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "(3.13) errore casuale di misura errore casuale della misurazione errore casuale componente dell'errore di misura che, in misurazioni ripetute, varia in modo imprevedibile",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la parte dell'errore che varia in modo imprevedibile ripetendo le misure.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.19)"
     }
   ],
   "esempi": {

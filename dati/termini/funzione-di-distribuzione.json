@@ -16,7 +16,122 @@
   "ambiti": [
     "Errori e incertezza"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008-annex-c",
+      "riferimento": "Annex C, voce \"distribution function\"",
+      "pagina": 52,
+      "estratto_fonte": {
+        "prima": "y Pr(A) or P(A). [ISO 3534-1:1993, definition 1.2] Guide Comment: The symbol Pr(A) is used in this Guide in place of the symbol P (A) used in r ISO 3534-1:1993. ____________________________ * Footnote to the 2008 version: ISO 3534-1:1993 has been cancelled and replaced by ISO 3534-1:2006. Note that some of the terms and definitions have been revised. For further information, see the latest edition. C.2.3 probability distribution (of a random variable) a function giving the probability that a random variable takes any given value or belongs to a given set of values NOTE The probability on the whole set of values of the random variable equals 1. [ISO 3534-1:1993, definition 1.3]",
+        "definizione": "C.2.4 distribution function a function giving, for every value x, the probability that the random variable X be less than or equal to x: F ( x ) =Pr ( X ) u x [ISO 3534-1:1993, definition 1.4]",
+        "dopo": "C.2.5 probability density function (for a continuous random variable) the derivative (when it exists) of the distribution function: f ( x ) = dF ( x ) dx NOTE f(x)dx is the “probability element”: f ( x ) dx=Pr ( x< X <x+dx ) [ISO 3534-1:1993, definition 1.5] C.2.6 probability mass function a function giving, for each value x of a discrete random variable X, the probability p that the random variable i i equals x: i p =Pr ( X = x ) i i [ISO 3534-1:1993, definition 1.6] C.2.7 parameter a quantity used in describing the probability distribution of a random variable [ISO 3534-1:1993, definition 1.12] C.2.8 correlation the relationship between two or several random variables within a distribution",
+        "posizione_caratteri": [
+          1788,
+          1981
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "C.2.4 distribution function a function giving, for every value x, the probability that the random variable X be less than or equal to x: F ( x ) =Pr ( X ) u x [ISO 3534-1:1993, definition 1.4]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "C.2.4 funzione di distribuzione una funzione che dà, per ogni valore x, la probabilità che la variabile casuale X sia inferiore o uguale a x: F ( x ) =Pr (X ) u x [ISO 3534-1:1993, definizione 1.4]",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-101",
+      "riferimento": "voce 3.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "is given in annex G. 3.1 probability distribution hrandom variablei function giving the probability that a random variable takes any given value or belongs to a given set of values NOTE The probability on the whole set of values of the random variable equals 1. [Adapted from ISO 3534-1:1993 1.3; GUM:1995 C.2.3] NOTE 1 A probability distribution is termed univariate when it relates to a single (scalar) random variable, and multivariate when it relates to a vector of random variables. A multivariate probability distribution is also described as a joint distribution. NOTE 2 A probability distribution can take the form of a distribution function or a probability density function.",
+        "definizione": "3.2 distribution function function giving, for every value ξ, the probability that the random variable X be less than or equal to ξ: G X (ξ)=Pr(X ≤ξ) [Adapted from ISO 3534-1:1993 1.4; GUM:1995 C.2.4]",
+        "dopo": "3.3 probability density function derivative, when it exists, of the distribution function g X (ξ)=dG X (ξ)/dξ NOTE g X (ξ)dξ is the “probability element” g X (ξ)dξ=Pr(ξ<X <ξ+dξ). [Adapted from ISO 3534-1:1993 1.5; GUM:1995 C.2.5] 3.4 normal distribution probability distribution of a continuous random variable X having the probability density function \" # ( )2 1 1 ξ−µ g X (ξ)= √ exp − , σ 2π 2 σ for −∞<ξ <+∞ NOTE µ is the expectation and σ is the standard deviation of X. [Adapted from ISO 3534-1:1993 1.37; GUM:1995 C.2.14] NOTE The normal distribution is also known as a Gaussian distribution. 3.5 t-distribution probability distribution of a continuous random variable X having the probability",
+        "posizione_caratteri": [
+          35562,
+          35763
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.2 distribution function function giving, for every value ξ, the probability that the random variable X be less than or equal to ξ: G X (ξ)=Pr(X ≤ξ) [Adapted from ISO 3534-1:1993 1.4; GUM:1995 C.2.4]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "funzione di distribuzione dando, per ogni valore ξ, la probabilità che la variabile casuale X sia inferiore o uguale a ξ: G X (ξ)=Pr(X ≤ξ) [Adattata da ISO 3534-1:1993 1.4; GUM:1995 C.2.4]",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-101-e08.pdf",
+        "sha256_documento": "f9d994f73441dd560d745407c7dec1635cb348570c3c8e0bba3d87babda45509"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-106",
+      "riferimento": "voce 3.1.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "particular to the present document. In this document, the terms “indication” and “maximum permissible error (of indication)” are taken to be quantities rather than values, in contrast with JCGM 200:2012. NOTE Citations of the form [JCGM 101:2008 3.4] are to the indicated (sub)clauses of the cited reference. 3.1 Terms related to probability 3.1.1 probability distribution distribution probability measure induced by a random variable NOTE There are numerous, equivalent mathematical representations of a distribution, including distribution function (see clause 3.1.2), probability density function, if it exists (see clause 3.1.3), and characteristic function. [Adapted from ISO 3534-1:2006 2.11]",
+        "definizione": "3.1.2 distribution function function giving, for every value ξ, the probability that the random variable X be less than or equal to ξ: G X (ξ)=Pr(X ≤ξ) [JCGM 101:2008 3.2]",
+        "dopo": "3.1.3 probability density function PDF derivative, when it exists, of the distribution function g X (ξ)=dG X (ξ)/dξ NOTE g X (ξ)dξ is the ‘probability element’ g X (ξ)dξ=Pr(ξ<X <ξ+dξ). [Adapted from JCGM 101:2008 3.3] 3.1.4 normal distribution probability distribution of a continuous random variable X having the probability density function [ ] ( )2 1 1 ξ−µ g X (ξ)= √ exp − , σ 2π 2 σ for −∞<ξ <+∞ NOTE 1 µ is the expectation (see 3.1.5) and σ is the standard deviation (see 3.1.7) of X. NOTE 2 The normal distribution is also known as a Gaussian distribution. [JCGM 101:2008 3.4] 3.1.5 expectation for a continuous random variable X characterized by a PDF g X (ξ), ∫ ∞ E(X)= ξg X (ξ",
+        "posizione_caratteri": [
+          32456,
+          32628
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.2 distribution function function giving, for every value ξ, the probability that the random variable X be less than or equal to ξ: G X (ξ)=Pr(X ≤ξ)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "funzione di distribuzione dando, per ogni valore ξ, la probabilità che la variabile casuale X sia inferiore o uguale a ξ: G X (ξ)=Pr(X ≤ξ)",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf",
+        "sha256_documento": "556bf215950884a50eb670fb29e1c4540f8465809841767ef2f51f3163c179dd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Funzione che dà, per ogni valore x, la probabilità che la variabile casuale sia minore o uguale a x.",
     "etichetta": "spiegazione della redazione",
@@ -50,6 +165,22 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008-annex-c (Annex C, voce \"distribution function\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-101 (voce 3.2)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-106 (voce 3.1.2)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -59,5 +190,73 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.753,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "definizione"
+        ],
+        "solo_nella_seconda": [
+          "1995",
+          "adattata",
+          "dando",
+          "gum"
+        ],
+        "termine": "funzione-di-distribuzione",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"distribution function\"",
+        "fonte_2": "oiml-g001-101",
+        "riferimento_2": "voce 3.2",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.696,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "1993",
+          "3534",
+          "definizione",
+          "iso"
+        ],
+        "solo_nella_seconda": [
+          "dando"
+        ],
+        "termine": "funzione-di-distribuzione",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"distribution function\"",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.1.2",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.697,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "1993",
+          "1995",
+          "3534",
+          "adattata",
+          "gum",
+          "iso"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "funzione-di-distribuzione",
+        "fonte_1": "oiml-g001-101",
+        "riferimento_1": "voce 3.2",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.1.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

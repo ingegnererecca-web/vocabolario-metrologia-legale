@@ -1,60 +1,479 @@
 {
- "id": "tipo",
- "termine": "tipo",
- "termini_altre_lingue": {
-  "en": "type"
- },
- "sigle": [],
- "ambiti": [
-  "Approvazione del tipo e conformità"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "Nella legge svizzera è la versione di uno strumento di misurazione definita dalle proprietà essenziali che dipendono dal modo di costruzione e di funzionamento.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "scopo": {
-  "testo": "Serve a esaminare una sola volta il progetto, con l'ammissione, invece di ogni singolo esemplare.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-17",
-   "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+  "id": "tipo",
+  "termine": "tipo",
+  "termini_altre_lingue": {
+    "en": "type"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "importanza": {
-  "testo": "L'approvazione del tipo si basa su questa nozione: strumenti dello stesso tipo si comportano allo stesso modo.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "esempi": {
-  "voci": [
-   "Tutte le bilance di un certo modello costruite con gli stessi componenti, lo stesso funzionamento e lo stesso uso appartengono allo stesso tipo."
+  "sigle": [],
+  "ambiti": [
+    "Approvazione del tipo e conformità"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "type"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "ch-ostrm-941-210",
+      "riferimento": "Art. 4, voce \"tipo\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ti metrologici specifici dello strumento. 2 ... 8 7 Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 ( RU 2012 7207 ). 8 Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 ( RU 2012 7207 ). Art. 4 Definizioni Ai sensi della presente ordinanza s’intende per: a. 9 strumento di misurazione: le misure materializzate, i materiali di riferimento, gli apparecchi di misurazione e i sistemi destinati alla determinazione dei valori di un misurando fisico o chimico, nonché i metodi di misurazione applicati; b. metodo di misurazione: la totalità delle attività specifiche, descritte precisamente, per determinare i valori di un misurando;",
+        "definizione": "c. tipo: la versione di uno strumento di misurazione caratterizzato da proprietà essenziali dipendenti dal modo di costruzione, di funzionamento e d’impiego;",
+        "dopo": "d. ammissione: la decisione di ammettere il tipo di uno strumento di misurazione o un singolo strumento di misurazione alla verificazione o all’impiego; e. verificazione: l’esame ufficiale di un singolo strumento di misurazione e l’attestazione che esso è conforme alle prescrizioni legali; f. errori massimi tollerati: lo scarto massimo consentito tra il risultato della misurazione e il valore di riferimento; g. 10 messa a disposizione sul mercato: la fornitura sul mercato svizzero di uno strumento di misurazione per la distribuzione o l’uso nel corso di un’attività commerciale, a titolo oneroso o gratuito; h. 11 immissione sul mercato: la prima messa a disposizione di uno strumen",
+        "posizione_caratteri": [
+          3019,
+          3179
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "c. tipo: la versione di uno strumento di misurazione caratterizzato da proprietà essenziali dipendenti dal modo di costruzione, di funzionamento e d’impiego;",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20240101/it/html/fedlex-data-admin-ch-eli-cc-2006-245-20240101-it-html.html",
+        "sha256_documento": "3e73459b85ac58ad23f8ef9670b0339a6253366de110a48dd98eade55ca4d2a3"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r076-1",
+      "riferimento": "voce T.3.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": ".3.2.6 Multi-interval instrument Instrument having one weighing range which is divided into partial weighing ranges each with different scale intervals, with the partial weighing range determined automatically according to the load applied, both on increasing and decreasing loads. T.3.2.7 Multiple range instrument Instrument having two or more weighing ranges with different maximum capacities and different scale intervals for the same load receptor, each range extending from zero to its maximum capacity. T.3.3 Reduction ratio, R The reduction ratio of a load transmitting device is: R = F M / F L where: F M = force acting on the load measuring device, F L = force acting on the load receptor.",
+        "definizione": "T.3.4 Type Definitive model of a weighing instrument or module (including a family of instruments or modules) of which all of the elements affecting its metrological properties are suitably defined.",
+        "dopo": "T.3.5 Family [adapted from OIML B 3: 2003, 2.3] Identifiable group of weighing instruments or modules belonging to the same manufactured type that have the same design features and metrological principles for measurement (for example the same type of indicator, the same type of design of load cell and load transmitting device) but which may differ in some metrological and technical performance characteristics (e.g. Max, Min, e, d, accuracy class, etc.). The concept of a “family” primarily aims to reduce the testing required at type examination. It does not preclude the possibility of listing more than one family in one Certificate. T.4 Metrological properties of an instrument T.4.1 Sensitivi",
+        "posizione_caratteri": [
+          44077,
+          44290
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.4 Type Definitive model of a weighing instrument or module (including a family of instruments or modules) of which all of the elements affecting its metrological properties are suitably defined.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Tipo Modello definitivo di uno strumento per pesare o modulo (compresa una famiglia di strumenti o moduli) di cui tutti gli elementi che interessano le sue proprietà metrologiche sono adeguatamente definiti.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r076-1-e06.pdf",
+        "sha256_documento": "06d9674f4f557ea053482960472db560aaedcc7665e6dabb4b4012333f3e068b"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r111-1",
+      "riferimento": "voce 2.17",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "teristics and the same or different nominal values as defined in 4.3 of this Recommendation, and belong to the same accuracy class. 2.14 Temperature(t) In degrees Celsius, is related to the absolute thermodynamic temperature scale, called the Kelvin scale, by t=T–273.15K. 2.15 Test Technical operation that consists of the determination of one or more characteristics or performance of a given product, material, equipment, organism, physical phenomenon, process or service according to a specified procedure. (Based on 13.1. Test, ISO/IEC Guide 2:1996 Standardization and Related Activities—General Vocabulary)[5] 2.16 Test weight(m) t Weight that is to be tested according to this Recommendation.",
+        "definizione": "2.17 Type Definite model of weights or weight set to which it conforms.",
+        "dopo": "2.17.1 Type evaluation Systematic examination and testing of the performance of a type of weights or weight sets against the documented requirements of this Recommendation, the results of which are contained in a test report. 2.17.2 Type approval Process of making a decision by a responsible body, based on a review of a type evaluation test report for the type of weights or weight set and professional judgment, that the type is in conformity with the mandatory requirements of this Recommendation for legal applications. 2.18 Verification All the operations carried out by an organ of the national service of legal metrology (or other legally authorized organization) having the object of ascerta",
+        "posizione_caratteri": [
+          20094,
+          20166
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.17 Type Definite model of weights or weight set to which it conforms.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Tipo Modello definito di pesi o di serie di pesi a cui essi sono conformi.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r111-1-e04.pdf",
+        "sha256_documento": "2a35fe12280a2498a28a0b9a96e920612f9a3bc6fdc54e9d5ebf7d9157cad77f"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb130",
+      "riferimento": "Definitions, voce \"Type\"",
+      "pagina": 149,
+      "estratto_fonte": {
+        "prima": "es, and associations. IV-E2.9. Remanufactured Device. A device that is disassembled, checked for wear, parts replaced or fixed, reassembled, and made to operate like a new device of the same type. (Amended 2001) IV-E2.10. Remanufactured Element. An element that is disassembled, checked for wear, parts replaced or fixed, reassembled, and made to operate like a new element of the same type. (Added 2001) IV-E2.11. Repaired Device. A device on which work is performed that brings the device back into proper operating condition. (Amended 2001) IV-E2.12. Repaired Element. An element on which work is performed that brings the element back into proper operating condition. (Added 2001)",
+        "definizione": "IV-E2.13. Type. A model or models of a particular device, measurement system, instrument, or element that positively identifies the design. A specific type may vary in its measurement ranges, size, performance, and operating characteristics as specified in the CC.",
+        "dopo": "IV-E2.14. Type Evaluation. The testing, examination, and/or evaluation of a type by a Participating Laboratory under the NTEP. IV-E2.15. Commercial and Law-Enforcement Equipment. The terms “commercial weighing and measuring equipment” and “law-enforcement equipment” refer to: (1) Commercial weighing and measuring equipment; that is: (a) weights and measures and weighing and measuring devices used or employed: 1. in establishing the size, quantity, extent, area, composition (limited to meat and poultry), constituent values (limited to grain), or measurement of quantities, things, produce, or articles for distribution or consumption, purchased, offered, or submitted for sale, hire, or award; 2",
+        "posizione_caratteri": [
+          392683,
+          392948
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "IV-E2.13. Type. A model or models of a particular device, measurement system, instrument, or element that positively identifies the design. A specific type may vary in its measurement ranges, size, performance, and operating characteristics as specified in the CC.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "IV-E2.13. Tipo. Uno o più modelli di un particolare strumento, sistema di misura, apparecchio o elemento che identificano con certezza il progetto. Un tipo specifico può variare nei campi di misura, nelle dimensioni, nelle prestazioni e nelle caratteristiche di funzionamento, come specificato nel CC.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.130-2027.pdf",
+        "sha256_documento": "cb9660f94d351ec9b1edb20e2defd02a41be989f95a2aa52b4b4ac9cf3fd3917"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "Nella legge svizzera è la versione di uno strumento di misurazione definita dalle proprietà essenziali che dipendono dal modo di costruzione e di funzionamento.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "scopo": {
+    "testo": "Serve a esaminare una sola volta il progetto, con l'ammissione, invece di ogni singolo esemplare.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-17",
+      "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-24T00:06:40+00:00",
+      "cosa": "aggiunta definizione da ch-ostrm-941-210 (Art. 4, voce \"tipo\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r076-1 (voce T.3.4)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r111-1 (voce 2.17)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb130 (Definitions, voce \"Type\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "importanza": {
+    "testo": "L'approvazione del tipo si basa su questa nozione: strumenti dello stesso tipo si comportano allo stesso modo.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "esempi": {
+    "voci": [
+      "Tutte le bilance di un certo modello costruite con gli stessi componenti, lo stesso funzionamento e lo stesso uso appartengono allo stesso tipo."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "type"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.156,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "caratterizzato",
+          "costruzione",
+          "dipendenti",
+          "essenziali",
+          "funzionamento",
+          "impiego",
+          "misurazione",
+          "modo",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "adeguatamente",
+          "compresa",
+          "definiti",
+          "definitivo",
+          "elementi",
+          "famiglia",
+          "interessano",
+          "metrologiche",
+          "modello",
+          "moduli",
+          "modulo",
+          "pesare",
+          "strumenti",
+          "sue",
+          "tutti"
+        ],
+        "termine": "tipo",
+        "fonte_1": "ch-ostrm-941-210",
+        "riferimento_1": "Art. 4, voce \"tipo\"",
+        "fonte_2": "oiml-r076-1",
+        "riferimento_2": "voce T.3.4",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.078,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "caratterizzato",
+          "costruzione",
+          "dipendenti",
+          "essenziali",
+          "funzionamento",
+          "impiego",
+          "misurazione",
+          "modo",
+          "proprieta",
+          "strumento",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "conformi",
+          "definito",
+          "essi",
+          "modello",
+          "pesi",
+          "serie"
+        ],
+        "termine": "tipo",
+        "fonte_1": "ch-ostrm-941-210",
+        "riferimento_1": "Art. 4, voce \"tipo\"",
+        "fonte_2": "oiml-r111-1",
+        "riferimento_2": "voce 2.17",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.136,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "caratterizzato",
+          "costruzione",
+          "dipendenti",
+          "essenziali",
+          "impiego",
+          "misurazione",
+          "modo",
+          "proprieta",
+          "versione"
+        ],
+        "solo_nella_seconda": [
+          "apparecchio",
+          "campi",
+          "caratteristiche",
+          "certezza",
+          "dimensioni",
+          "elemento",
+          "identificano",
+          "misura",
+          "modelli",
+          "particolare",
+          "piu",
+          "prestazioni",
+          "progetto",
+          "puo",
+          "sistema",
+          "specificato",
+          "specifico",
+          "variare"
+        ],
+        "termine": "tipo",
+        "fonte_1": "ch-ostrm-941-210",
+        "riferimento_1": "Art. 4, voce \"tipo\"",
+        "fonte_2": "us-nist-hb130",
+        "riferimento_2": "Definitions, voce \"Type\"",
+        "categoria_1": "estero",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.12,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "adeguatamente",
+          "compresa",
+          "definiti",
+          "definitivo",
+          "elementi",
+          "famiglia",
+          "interessano",
+          "metrologiche",
+          "moduli",
+          "modulo",
+          "pesare",
+          "proprieta",
+          "strumenti",
+          "strumento",
+          "sue",
+          "tutti"
+        ],
+        "solo_nella_seconda": [
+          "conformi",
+          "definito",
+          "essi",
+          "pesi",
+          "serie"
+        ],
+        "termine": "tipo",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.3.4",
+        "fonte_2": "oiml-r111-1",
+        "riferimento_2": "voce 2.17",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.076,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "adeguatamente",
+          "compresa",
+          "definiti",
+          "definitivo",
+          "elementi",
+          "famiglia",
+          "interessano",
+          "metrologiche",
+          "modello",
+          "moduli",
+          "modulo",
+          "pesare",
+          "proprieta",
+          "strumenti",
+          "sue",
+          "tutti"
+        ],
+        "solo_nella_seconda": [
+          "apparecchio",
+          "campi",
+          "caratteristiche",
+          "certezza",
+          "dimensioni",
+          "elemento",
+          "funzionamento",
+          "identificano",
+          "misura",
+          "modelli",
+          "particolare",
+          "piu",
+          "prestazioni",
+          "progetto",
+          "puo",
+          "sistema",
+          "specificato",
+          "specifico",
+          "variare"
+        ],
+        "termine": "tipo",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.3.4",
+        "fonte_2": "us-nist-hb130",
+        "riferimento_2": "Definitions, voce \"Type\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.051,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "conformi",
+          "definito",
+          "essi",
+          "modello",
+          "pesi",
+          "serie"
+        ],
+        "solo_nella_seconda": [
+          "apparecchio",
+          "campi",
+          "caratteristiche",
+          "certezza",
+          "dimensioni",
+          "elemento",
+          "funzionamento",
+          "identificano",
+          "misura",
+          "modelli",
+          "particolare",
+          "piu",
+          "prestazioni",
+          "progetto",
+          "puo",
+          "sistema",
+          "specificato",
+          "specifico",
+          "strumento",
+          "variare"
+        ],
+        "termine": "tipo",
+        "fonte_1": "oiml-r111-1",
+        "riferimento_1": "voce 2.17",
+        "fonte_2": "us-nist-hb130",
+        "riferimento_2": "Definitions, voce \"Type\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
+  }
 }

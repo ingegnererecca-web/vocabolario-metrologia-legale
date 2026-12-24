@@ -6,7 +6,236 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"operating system\"",
+      "pagina": 14,
+      "estratto_fonte": {
+        "prima": "atch [Cambridge Dictionary, fourth edition, 2021] non-interruptible cumulative measurement cumulative measuring process with no definite end that cannot be stopped and continued again by a user/operator without falsifying the result of the measurement Note 1: Examples include: a) continuous totalising automatic weighing instrument, b) heat meter. Note 2: See also interruptible cumulative measurement (3.2.27). OIML certificate type examination certificate, issued by an OIML Issuing Authority, attesting the conformity of a type of a measuring instrument or module with the relevant requirements of an OIML Recommendation at the time of testing and evaluation [OIML B 18:2022, 3.26]",
+        "definizione": "operating system software to control program operation and to provide the services for resource allocation, task scheduling, I/O control, and data management as well such tasks as access control and",
+        "dopo": "security adapted from [ISO 16484-2:2004, 3.140] protective interface legally relevant software module that handles all data flow to the legally relevant software modules(s) in order to prevent inadmissible influences remote verification set of procedures to support verification of an instrument during use, potentially without a person on site sealing means intended to protect the measuring instrument against any modification, readjustment, removal of parts or software, etc. Note: This may be achieved by hardware, software or a combination of both. adapted from [OIML V 1:2022, 2.20] securing means preventing unauthorised access to hardware or software Note: This may be achieved by means of pa",
+        "posizione_caratteri": [
+          16278,
+          16477
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "operating system software to control program operation and to provide the services for resource allocation, task scheduling, I/O control, and data management as well such tasks as access control and",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "software del sistema operativo per il controllo del funzionamento del programma e per fornire i servizi per l'allocazione delle risorse, la pianificazione delle attività, il controllo I/O e la gestione dei dati, nonché le attività come il controllo dell'accesso e",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-1",
+      "riferimento": "Terminology, voce \"operating system\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "a includes the measured quantity value, measurement result relevant data and measurement process data, see D31:2023 Annex C. Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+        "definizione": "[[VOCE]] operating system A collection of software, and firmware elements that control the execution of computer programs and provide services such as computer resource allocation, job control, input/output control, file management and hardware control in a computer system. Note 1: Other programs (such as editors, office programs etc.) not intended for these tasks do not count as part of the operating system. Note 2: An operating system may be legally relevant as a whole, or it is partly legally relevant, or not at all. Note 3: To collect legally relevant parts of the operating system, see Annex III of Guide 7.1, and imagine the “measurement chain”. Note 4: In most cases, parts of the operating system like boot loader, kernel, interfaces, resource management, user administration, mathematical and cryptographic libraries, and configuration files are legally relevant.",
+        "dopo": "[[VOCE]] physical part Any legally relevant physical property of a component that can be modified or removed. [[VOCE]] peripheral device A specific type of a legally non-relevant component that adds functionally to the measuring system. Note: A keyboard or mouse are examples of peripheral devices. [[VOCE]] prevention Means that makes it impossible to change an asset. [[VOCE]] protection Means that either makes it impossible to change an asset or allows changes to an asset to be detected. [[VOCE]] relevant documents Instrument-specific WELMEC Guides, normative documents or harmonized standards. [[VOCE]] remote verification Set of procedures to support verification of an instrument during use,",
+        "posizione_caratteri": [
+          21499,
+          22378
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "operating system A collection of software, and firmware elements that control the execution of computer programs and provide services such as computer resource allocation, job control, input/output control, file management and hardware control in a computer system. Note 1: Other programs (such as editors, office programs etc.) not intended for these tasks do not count as part of the operating system. Note 2: An operating system may be legally relevant as a whole, or it is partly legally relevant, or not at all. Note 3: To collect legally relevant parts of the operating system, see Annex III of Guide 7.1, and imagine the “measurement chain”. Note 4: In most cases, parts of the operating system like boot loader, kernel, interfaces, resource management, user administration, mathematical and cryptographic libraries, and configuration files are legally relevant.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Una raccolta di elementi software e firmware che controllano l'esecuzione dei programmi per computer e forniscono servizi come l'allocazione delle risorse per computer, il controllo del lavoro, il controllo di input/output, la gestione dei file e il controllo hardware in un sistema informatico. Nota 1: Altri programmi (come editori, programmi di ufficio ecc.) non destinati a queste attività non contano come parte del sistema operativo. Nota 2: un sistema operativo può essere legalmente rilevante nel suo complesso, o è in parte giuridicamente rilevante, o non affatto. Nota 3: Per raccogliere parti giuridicamente pertinenti del sistema operativo, vedere l'allegato III della guida 7.1, e immaginare la \"catena di misura\". Nota 4: Nella maggior parte dei casi, parti del sistema operativo come boot loader, kernel, interfacce, gestione delle risorse, amministrazione degli utenti, librerie matematiche e crittografiche e file di configurazione sono legalmente rilevanti.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.1/WELMEC_Guide_7.1_2026__English_.pdf",
+        "sha256_documento": "bd6da985e8baa648e66b7451f57737890647652fc6a2c6a4984bda350f5fb86c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-2",
+      "riferimento": "Terminology, voce \"operating system\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "ta includes the measured quantity value, measurement result relevant data and measurement process data, see D31:2023 Annex C. Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+        "definizione": "[[VOCE]] operating system A collection of software, and firmware elements that control the execution of computer programs and provide services such as computer resource allocation, job control, in-put/output control, file management and hardware control in a computer system. Note 1: Other programs (such as editors, office programs etc.) not intended for these tasks do not count as part of the operating system. Note 2: An operating system may be legally relevant as a whole, or it is partly legally relevant, or not at all. Note 3: To collect legally relevant parts of the operating system, see Annex III of Guide 7.1, and imagine the “measurement chain”. Note 4: In most cases, parts of the operating system like boot loader, kernel, inter-faces, resource management, user administration, mathematical and cryptographic libraries, and configuration files are legally relevant.",
+        "dopo": "[[VOCE]] physical part Any legally relevant physical property of a component that can be modified or removed. [[VOCE]] peripheral device A specific type of a legally non-relevant component that adds functionally to the measuring system. Note: A keyboard or mouse are examples of peripheral devices. [[VOCE]] prevention Means that makes it impossible to change an asset. [[VOCE]] protection Means that either makes it impossible to change an asset or allows changes to an asset to be detected. [[VOCE]] relevant documents Instrument-specific WELMEC Guides, normative documents or harmonized standards. [[VOCE]] remote verification Set of procedures to support verification of an instrument during use,",
+        "posizione_caratteri": [
+          19499,
+          20380
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "operating system A collection of software, and firmware elements that control the execution of computer programs and provide services such as computer resource allocation, job control, in-put/output control, file management and hardware control in a computer system. Note 1: Other programs (such as editors, office programs etc.) not intended for these tasks do not count as part of the operating system. Note 2: An operating system may be legally relevant as a whole, or it is partly legally relevant, or not at all. Note 3: To collect legally relevant parts of the operating system, see Annex III of Guide 7.1, and imagine the “measurement chain”. Note 4: In most cases, parts of the operating system like boot loader, kernel, inter-faces, resource management, user administration, mathematical and cryptographic libraries, and configuration files are legally relevant.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Una raccolta di elementi software e firmware che controllano l'esecuzione dei programmi per computer e forniscono servizi come l'allocazione delle risorse per computer, il controllo del lavoro, il controllo in-put/output, la gestione dei file e il controllo hardware in un sistema informatico. Nota 1: Altri programmi (come editori, programmi di ufficio ecc.) non destinati a queste attività non contano come parte del sistema operativo. Nota 2: un sistema operativo può essere legalmente rilevante nel suo complesso, o è in parte giuridicamente rilevante, o non affatto. Nota 3: Per raccogliere parti giuridicamente pertinenti del sistema operativo, vedere l'allegato III della guida 7.1, e immaginare la \"catena di misura\". Nota 4: Nella maggior parte dei casi, parti del sistema operativo come boot loader, kernel, interfacce, gestione delle risorse, amministrazione degli utenti, librerie matematiche e crittografiche e file di configurazione sono legalmente rilevanti.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.2/2026/WELMEC_Guide_7.2_2026__English_.pdf",
+        "sha256_documento": "4c5ce40258b21b8065685cfa499df05bba13a9e963dd181ebf3c817d83bc0d25"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-3",
+      "riferimento": "Terminology, voce \"operating system\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "ata include the measured quantity value, measurement result relevant data and measurement process data, see D31:2023 Annex C. Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+        "definizione": "[[VOCE]] operating system A collection of software, and firmware elements that control the execution of computer programs and provide services such as computer resource allocation, job control, input/output control, file management and hardware control in a computer system. Note 1: Other programs (such as editors, office programs etc.) not intended for these tasks do not count as part of the operating system. Note 2: An operating system may be legally relevant as a whole, or it is partly legally relevant, or not at all. Note 3: To collect legally relevant parts of the operating system, see Annex III of Guide 7.1, and imagine the “measurement chain”. Note 4: In most cases, parts of the operating system like boot loader, kernel, interfaces, resource management, user administration, mathematical and cryptographic libraries, and configuration files are legally relevant.",
+        "dopo": "[[VOCE]] physical part Any legally relevant physical property of a component that can be modified or removed. [[VOCE]] peripheral device A specific type of a legally non-relevant component that adds functionally to the measuring system. Note: A keyboard or mouse are examples of peripheral devices. [[VOCE]] prevention Means that makes it impossible to change an asset. [[VOCE]] protection Means that either makes it impossible to change an asset or allows changes to an asset to be detected. [[VOCE]] relevant documents Instrument-specific WELMEC Guides, normative documents or harmonized standards. [[VOCE]] remote verification Set of procedures to support verification of an instrument during use,",
+        "posizione_caratteri": [
+          19385,
+          20264
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "operating system A collection of software, and firmware elements that control the execution of computer programs and provide services such as computer resource allocation, job control, input/output control, file management and hardware control in a computer system. Note 1: Other programs (such as editors, office programs etc.) not intended for these tasks do not count as part of the operating system. Note 2: An operating system may be legally relevant as a whole, or it is partly legally relevant, or not at all. Note 3: To collect legally relevant parts of the operating system, see Annex III of Guide 7.1, and imagine the “measurement chain”. Note 4: In most cases, parts of the operating system like boot loader, kernel, interfaces, resource management, user administration, mathematical and cryptographic libraries, and configuration files are legally relevant.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Una raccolta di elementi software e firmware che controllano l'esecuzione dei programmi per computer e forniscono servizi come l'allocazione delle risorse per computer, il controllo del lavoro, il controllo di input/output, la gestione dei file e il controllo hardware in un sistema informatico. Nota 1: Altri programmi (come editori, programmi di ufficio ecc.) non destinati a queste attività non contano come parte del sistema operativo. Nota 2: un sistema operativo può essere legalmente rilevante nel suo complesso, o è in parte giuridicamente rilevante, o non affatto. Nota 3: Per raccogliere parti giuridicamente pertinenti del sistema operativo, vedere l'allegato III della guida 7.1, e immaginare la \"catena di misura\". Nota 4: Nella maggior parte dei casi, parti del sistema operativo come boot loader, kernel, interfacce, gestione delle risorse, amministrazione degli utenti, librerie matematiche e crittografiche e file di configurazione sono legalmente rilevanti.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.3/2026/WELMEC_Guide_7.3_2026__English_.pdf",
+        "sha256_documento": "fcfd2a548ff563bea8e50b39f565ca26c9712d98bff5a1d7aa693f8800d613ad"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-4",
+      "riferimento": "Terminology, voce \"operating system\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "includes the measured quantity value, measurement re-sult relevant data and measurement process data, see D31:2023 Annex C. Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement un-certainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+        "definizione": "[[VOCE]] operating system A collection of software, and firmware elements that control the execution of computer programs and provide services such as computer re-source allocation, job control, input/output control, file management and hardware control in a computer system. Note 1: Other programs (such as editors, office programs etc.) not intended for these tasks do not count as part of the operating system. Note 2: An operating system may be legally relevant as a whole, or it is partly legally relevant, or not at all. Note 3: To collect legally relevant parts of the operating system, see Annex III of Guide 7.1, and imagine the “measurement chain”. Note 4: In most cases, parts of the operating system like boot loader, kernel, inter-faces, resource management, user administration, mathematical and cryptographic libraries, and configuration files are legally relevant.",
+        "dopo": "[[VOCE]] physical part Any legally relevant physical property of a component that can be modified or removed. [[VOCE]] peripheral device A specific type of a legally non-relevant component that adds functionally to the measuring system. Note: A keyboard or mouse are examples of peripheral devices. [[VOCE]] prevention Means that makes it impossible to change an asset. [[VOCE]] protection Means that either makes it impossible to change an asset or allows changes to an asset to be detected. [[VOCE]] relevant documents Instrument-specific WELMEC Guides, normative documents or harmonized standards. [[VOCE]] remote verification Set of procedures to support verification of an instrument during use,",
+        "posizione_caratteri": [
+          17316,
+          18197
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "operating system A collection of software, and firmware elements that control the execution of computer programs and provide services such as computer re-source allocation, job control, input/output control, file management and hardware control in a computer system. Note 1: Other programs (such as editors, office programs etc.) not intended for these tasks do not count as part of the operating system. Note 2: An operating system may be legally relevant as a whole, or it is partly legally relevant, or not at all. Note 3: To collect legally relevant parts of the operating system, see Annex III of Guide 7.1, and imagine the “measurement chain”. Note 4: In most cases, parts of the operating system like boot loader, kernel, inter-faces, resource management, user administration, mathematical and cryptographic libraries, and configuration files are legally relevant.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Una raccolta di elementi software e firmware che controllano l'esecuzione dei programmi informatici e forniscono servizi come l'allocazione delle risorse informatiche, il controllo del lavoro, il controllo di input/output, la gestione dei file e il controllo hardware in un sistema informatico. Nota 1: Altri programmi (come editori, programmi di ufficio ecc.) non destinati a queste attività non contano come parte del sistema operativo. Nota 2: un sistema operativo può essere legalmente rilevante nel suo complesso, o è in parte giuridicamente rilevante, o non affatto. Nota 3: Per raccogliere parti giuridicamente pertinenti del sistema operativo, vedere l'allegato III della guida 7.1, e immaginare la \"catena di misura\". Nota 4: Nella maggior parte dei casi, parti del sistema operativo come boot loader, kernel, interfacce, gestione delle risorse, amministrazione degli utenti, librerie matematiche e crittografiche e file di configurazione sono legalmente rilevanti.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.4/2026/WELMEC_Guide_7.4_2026__English_.pdf",
+        "sha256_documento": "d97760f259509635658a6b98a13a090579a0cf1e6088bb5b439054e7fccd8026"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-7-6",
+      "riferimento": "Terminology, voce \"operating system\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "ta includes the measured quantity value, measurement result relevant data and measurement process data, see D31:2023 Annex C. Set of quantity values being attributed to a measurand together with any other available relevant data. Note 1: The measurement result relevant data may consist of e.g. measurement uncertainty, date and time of measurement, number of measurement, identification of sensor and in the case where price calculation is part of the legally relevant software, unit price and price to pay. Note 2: The measurement result (including the measured quantity value according to OIML V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction.",
+        "definizione": "[[VOCE]] operating system A collection of software, and firmware elements that control the execution of computer programs and provide services such as computer resource allocation, job control, in-put/output control, file management and hardware control in a computer system. Note 1: Other programs (such as editors, office programs etc.) not intended for these tasks do not count as part of the operating system. Note 2: An operating system may be legally relevant as a whole, or it is partly legally relevant, or not at all. Note 3: To collect legally relevant parts of the operating system, see Annex III of Guide 7.1, and imagine the “measurement chain”. Note 4: In most cases, parts of the operating system like boot loader, kernel, inter-faces, resource management, user administration, mathematical and cryptographic libraries, and configuration files are legally relevant.",
+        "dopo": "[[VOCE]] physical part Any legally relevant physical property of a component that can be modified or removed. [[VOCE]] peripheral device A specific type of a legally non-relevant component that adds functionally to the measuring system. Note: A keyboard or mouse are examples of peripheral devices. [[VOCE]] prevention Means that makes it impossible to change an asset. [[VOCE]] protection Means that either makes it impossible to change an asset or allows changes to an asset to be detected. [[VOCE]] relevant documents Instrument-specific WELMEC Guides, normative documents or harmonized standards. [[VOCE]] remote verification Set of procedures to support verification of an instrument during use,",
+        "posizione_caratteri": [
+          19224,
+          20105
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "operating system A collection of software, and firmware elements that control the execution of computer programs and provide services such as computer resource allocation, job control, in-put/output control, file management and hardware control in a computer system. Note 1: Other programs (such as editors, office programs etc.) not intended for these tasks do not count as part of the operating system. Note 2: An operating system may be legally relevant as a whole, or it is partly legally relevant, or not at all. Note 3: To collect legally relevant parts of the operating system, see Annex III of Guide 7.1, and imagine the “measurement chain”. Note 4: In most cases, parts of the operating system like boot loader, kernel, inter-faces, resource management, user administration, mathematical and cryptographic libraries, and configuration files are legally relevant.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Una raccolta di elementi software e firmware che controllano l'esecuzione dei programmi per computer e forniscono servizi come l'allocazione delle risorse per computer, il controllo del lavoro, il controllo in-put/output, la gestione dei file e il controllo hardware in un sistema informatico. Nota 1: Altri programmi (come editori, programmi di ufficio ecc.) non destinati a queste attività non contano come parte del sistema operativo. Nota 2: un sistema operativo può essere legalmente rilevante nel suo complesso, o è in parte giuridicamente rilevante, o non affatto. Nota 3: Per raccogliere parti giuridicamente pertinenti del sistema operativo, vedere l'allegato III della guida 7.1, e immaginare la \"catena di misura\". Nota 4: Nella maggior parte dei casi, parti del sistema operativo come boot loader, kernel, interfacce, gestione delle risorse, amministrazione degli utenti, librerie matematiche e crittografiche e file di configurazione sono legalmente rilevanti.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/7.6/2026/WELMEC_Guide_7.6_2026__English_.pdf",
+        "sha256_documento": "511a1ccea79af3c8726cac60ff1bc9cf99d72295ee8f42385b262bcbe8006781"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -18,6 +247,34 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"operating system\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-1 (Terminology, voce \"operating system\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-2 (Terminology, voce \"operating system\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-3 (Terminology, voce \"operating system\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:43+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-4 (Terminology, voce \"operating system\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:43+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-7-6 (Terminology, voce \"operating system\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "significato_semplice": {
@@ -46,5 +303,442 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "sistema operativo",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.119,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accesso",
+          "dati",
+          "dell",
+          "fornire",
+          "funzionamento",
+          "nonche",
+          "pianificazione",
+          "programma"
+        ],
+        "solo_nella_seconda": [
+          "affatto",
+          "allegato",
+          "altri",
+          "amministrazione",
+          "boot",
+          "casi",
+          "catena",
+          "complesso",
+          "computer",
+          "configurazione",
+          "contano",
+          "controllano",
+          "crittografiche",
+          "destinati",
+          "ecc",
+          "editori",
+          "elementi",
+          "esecuzione",
+          "essere",
+          "file",
+          "firmware",
+          "forniscono",
+          "giuridicamente",
+          "guida",
+          "hardware"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-1",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.119,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accesso",
+          "dati",
+          "dell",
+          "fornire",
+          "funzionamento",
+          "nonche",
+          "pianificazione",
+          "programma"
+        ],
+        "solo_nella_seconda": [
+          "affatto",
+          "allegato",
+          "altri",
+          "amministrazione",
+          "boot",
+          "casi",
+          "catena",
+          "complesso",
+          "computer",
+          "configurazione",
+          "contano",
+          "controllano",
+          "crittografiche",
+          "destinati",
+          "ecc",
+          "editori",
+          "elementi",
+          "esecuzione",
+          "essere",
+          "file",
+          "firmware",
+          "forniscono",
+          "giuridicamente",
+          "guida",
+          "hardware"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.119,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accesso",
+          "dati",
+          "dell",
+          "fornire",
+          "funzionamento",
+          "nonche",
+          "pianificazione",
+          "programma"
+        ],
+        "solo_nella_seconda": [
+          "affatto",
+          "allegato",
+          "altri",
+          "amministrazione",
+          "boot",
+          "casi",
+          "catena",
+          "complesso",
+          "computer",
+          "configurazione",
+          "contano",
+          "controllano",
+          "crittografiche",
+          "destinati",
+          "ecc",
+          "editori",
+          "elementi",
+          "esecuzione",
+          "essere",
+          "file",
+          "firmware",
+          "forniscono",
+          "giuridicamente",
+          "guida",
+          "hardware"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.119,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accesso",
+          "dati",
+          "dell",
+          "fornire",
+          "funzionamento",
+          "nonche",
+          "pianificazione",
+          "programma"
+        ],
+        "solo_nella_seconda": [
+          "affatto",
+          "allegato",
+          "altri",
+          "amministrazione",
+          "boot",
+          "casi",
+          "catena",
+          "complesso",
+          "configurazione",
+          "contano",
+          "controllano",
+          "crittografiche",
+          "destinati",
+          "ecc",
+          "editori",
+          "elementi",
+          "esecuzione",
+          "essere",
+          "file",
+          "firmware",
+          "forniscono",
+          "giuridicamente",
+          "guida",
+          "hardware",
+          "iii"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.119,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accesso",
+          "dati",
+          "dell",
+          "fornire",
+          "funzionamento",
+          "nonche",
+          "pianificazione",
+          "programma"
+        ],
+        "solo_nella_seconda": [
+          "affatto",
+          "allegato",
+          "altri",
+          "amministrazione",
+          "boot",
+          "casi",
+          "catena",
+          "complesso",
+          "computer",
+          "configurazione",
+          "contano",
+          "controllano",
+          "crittografiche",
+          "destinati",
+          "ecc",
+          "editori",
+          "elementi",
+          "esecuzione",
+          "essere",
+          "file",
+          "firmware",
+          "forniscono",
+          "giuridicamente",
+          "guida",
+          "hardware"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.979,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "input"
+        ],
+        "solo_nella_seconda": [
+          "put"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-2",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "operating-system",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.965,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "computer"
+        ],
+        "solo_nella_seconda": [
+          "informatiche",
+          "informatici"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.979,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "input"
+        ],
+        "solo_nella_seconda": [
+          "put"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "welmec-guida-7-1",
+        "riferimento_1": "Terminology, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.979,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "put"
+        ],
+        "solo_nella_seconda": [
+          "input"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-3",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.945,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "computer",
+          "put"
+        ],
+        "solo_nella_seconda": [
+          "informatiche",
+          "informatici",
+          "input"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "operating-system",
+        "fonte_1": "welmec-guida-7-2",
+        "riferimento_1": "Terminology, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.965,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "computer"
+        ],
+        "solo_nella_seconda": [
+          "informatiche",
+          "informatici"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-4",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.979,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "input"
+        ],
+        "solo_nella_seconda": [
+          "put"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "welmec-guida-7-3",
+        "riferimento_1": "Terminology, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.945,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "informatiche",
+          "informatici",
+          "input"
+        ],
+        "solo_nella_seconda": [
+          "computer",
+          "put"
+        ],
+        "termine": "operating-system",
+        "fonte_1": "welmec-guida-7-4",
+        "riferimento_1": "Terminology, voce \"operating system\"",
+        "fonte_2": "welmec-guida-7-6",
+        "riferimento_2": "Terminology, voce \"operating system\"",
+        "categoria_1": "guida",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
   }
 }

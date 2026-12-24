@@ -8,7 +8,46 @@
   "ambiti": [
     "Verificazione degli strumenti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 4.14",
+      "pagina": 29,
+      "estratto_fonte": {
+        "prima": "c parameters. 4.11 type-specific parameter legally relevant parameter with a value that depends on the type of instrument only Note Type-specific parameters are part of the legally relevant software. 4.12 device-specific parameter legally relevant parameter with a value that depends on the individual instrument Note Device-specific parameters comprise adjustment parameters (e.g. span adjustment or other adjustments or corrections) and configuration parameters (e.g. maximum value, minimum value, units of measurement, etc.). 4.13 approved type definitive model or family of measuring instruments permitted for legal use, the decision being confirmed by the issuing of a type approval certificate",
+        "definizione": "4.14 measuring instrument acceptable for verification measuring instrument of an approved type, or one that meets statutory requirements and may be exempt from type approval",
+        "dopo": "4.15 verification equipment equipment that meets the statutory requirements and that is used for verification 4.16 equipment under test sub-assembly, combination of subassemblies or complete measuring instrument subject to a test Note Abbreviated: EUT. 5. Construction and operation of measuring instruments 5.01 scale interval value expressed in units of the measured quantity of the difference between • the values corresponding to two consecutive scale marks, for analog indication, or • two consecutive indicated values, for digital indication 5.02 verification scale interval value, expressed in an appropriate unit, used for the classification and verification of an instrument 5.",
+        "posizione_caratteri": [
+          32898,
+          33086
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "4.14 measuring instrument acceptable for verification measuring instrument of an approved type, or one that meets statutory requirements and may be exempt from type approval",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "strumento di misura ammissibile alla verificazione strumento di misura di un tipo approvato, o che soddisfa i requisiti di legge e può essere esentato dall'approvazione del tipo",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È uno strumento di un tipo approvato, o che rispetta i requisiti di legge, e che quindi può essere presentato alla verificazione.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 4.14)"
     }
   ],
   "alias_altre_lingue": {

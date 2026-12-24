@@ -1,0 +1,257 @@
+### LUNGHEZZA 161208 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+G UIDE
+OIML G 22
+Edition 2022 (E)
+Electric Vehicle Supply Equipment (EVSE)
+- Metrological and technical requirements
+- Metrological controls and performance tests
+Systèmes d’alimentation pour véhicules électriques (SAVE)
+- Exigences métrologiques et techniques
+- Contrôles métrologiques et essais de performance
+)E(
+2202
+ORGANISATION INTERNATIONALE
+noitidE DE
+MÉTROLOGIE LÉGALE
+G
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+Contents
+Explanatory note.......................................................................................................................................3
+Foreword ..................................................................................................................................................4
+Part 1 Metrological and technical requirements .................................................................................5
+1 Scope .................................................................................................................................................5
+2 Terms and definitions ........................................................................................................................5
+2.1 General terms ..........................................................................................................................5
+2.2 Definitions ..............................................................................................................................7
+2.3 Metrological characteristics ....................................................................................................9
+3 Metrological requirements ..............................................................................................................13
+3.1 Units of measurement ...........................................................................................................13
+3.2 Rated operating conditions ...................................................................................................13
+3.3 Accuracy requirements .........................................................................................................14
+3.4 Durability ..............................................................................................................................19
+4 Functional requirements ..................................................................................................................19
+4.1 Markings ...............................................................................................................................19
+4.2 Suitability for use ..................................................................................................................20
+4.3 Access to data .......................................................................................................................23
+4.4 Protection of metrological properties ....................................................................................25
+Part 2 Metrological controls and performance tests .........................................................................32
+5 Type approval .................................................................................................................................32
+5.1 Documentation ......................................................................................................................32
+5.2 Type definition ......................................................................................................................33
+5.3 Software validation procedure ..............................................................................................34
+6 Test programme ..............................................................................................................................34
+7 Test procedures for type approval ...................................................................................................35
+7.1 Test conditions ......................................................................................................................35
+7.2 Tests for compliance with maximum permissible errors ......................................................36
+7.3 Tests for influence quantities ................................................................................................37
+7.4 Tests for disturbances ...........................................................................................................45
+8 Examination for conformity with type ............................................................................................57
+9 Verification and re-verification .......................................................................................................57
+9.1 General ..................................................................................................................................57
+9.2 Testing ..................................................................................................................................57
+9.3 Reference conditions for initial and subsequent verifications in a laboratory ......................58
+9.4 Additional requirements for statistical verifications .............................................................59
+9.5 Field testing ...........................................................................................................................60
+.................................................................................................................................................61
+.................................................................................................................................................67
+.................................................................................................................................................68
+[[PAGINA 3]]
+Explanatory note
+As a result of the transition from fossil fuels to sustainable forms of energy, worldwide developments
+in the area of charging electrical vehicles (EVs) are proceeding at a rapid pace. In this newly developing
+market, it is important that trading parties have confidence that the amount of energy transferred is
+measured fairly and accurately. Regulators in various individual economies have started, or are starting,
+initiatives to develop national or regional metrology regulations for Electrical Vehicle Supply
+Equipment (EVSE), for which the requirements are not always mutually exchangeable.
+The need for international guidance on metrology for EVSE was already agreed upon by the CIML at
+its 51st meeting in 2016 in Strasbourg, where the Committee decided on the mandate to revise OIML
+R 46:2012 Active energy electricity meters. Recommendations for EVSE metrology were initially
+foreseen to be included in the next version of R 46. By 2021, however, it became apparent that the needs
+of the EVSE market and of regulators were more urgent than could be met by the timeline expected for
+the publication of the revised R 46. Initial work on international harmonisation of EVSE requirements
+and test procedures was carried out as part of the revision process for R 46. This effort was subsequently
+split off into a separate Project Group, established following CIML approval of the relevant project
+proposal in October 2021. The existence of the new Project Group allowed the development of a self-contained OIML publication for EVSE, separate from R 46, and which could be published on a faster
+timeline than that of the ongoing revision of R 46. While there are obvious similarities between
+‘traditional’ (utility type) electricity metering and charging EVs, there are also profound differences.
+This separate OIML publication for EVSE allows for a clear treatment of the unique aspects of EV
+charging, such as the direct sales nature of transactions, means of conveying the measurement result,
+and typical progressions of current levels over time.
+Initially this new Project Group determined that the most expedient way to introduce guidance related
+to EVSE would be to develop a Guide based on many aspects of OIML R 46. This resulting OIML
+Guide, G 22 Electric vehicle supply equipment, while based on OIML R 46, is not a generally applicable
+metering document, but rather a purpose-specific application with different use and application. The
+intention of this Guide is to provide a blueprint for requirements and procedures for type testing, to be
+used by national regulators and approval authorities to set up their own legislation. In this Guide, the
+EVSE is considered as a unique, built-for-purpose system, which incorporates AC or DC energy
+metrology. Whether the metrology in the EVSE is accomplished using a separately type approved meter,
+or integrated into the electronics of the EVSE, does not affect the requirements for testing, or the
+performance of the EVSE.
+Practical technical experience in testing and approving DC charging is lacking in some respects.
+However, DC charging applications constitute an important, growing portion of the EV charging market,
+and fair trade of electrical energy in DC is deemed at least as important as in AC. Measuring DC energy
+by EVSE is therefore explicitly covered in this Guide, albeit in a rudimentary way.
+Immediately following the development of this Guide, the same OIML Project Group will continue
+working to produce a full Recommendation on EVSE. The major parts of this Guide are already styled
+as “Part 1” and “Part 2” of an OIML Recommendation. The Recommendation will be a fine-tuned, more
+elaborate version of the text of this Guide, and will contain all the mandatory parts. Once the
+Recommendation on EVSE is published, the OIML intends to retract this Guide.
+[[PAGINA 4]]
+Foreword
+The International Organisation of Legal Metrology (OIML) is a worldwide, intergovernmental
+organisation whose primary aim is to harmonise the regulations and metrological controls applied by
+the national metrological services, or related organisations, of its Member States.
+The main categories of OIML publications are:
+▪ International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify
+methods and equipment for checking their conformity. OIML Member States shall implement
+these Recommendations to the greatest possible extent;
+▪ International Documents (OIML D), which are informative in nature and which are
+intended to harmonise and improve work in the field of legal metrology;
+▪ International Guides (OIML G), which are also informative in nature and which are
+intended to give guidelines for the application of certain requirements to legal metrology; and
+▪ International Basic Publications (OIML B), which define the operating rules of the various
+OIML structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from OIML Member States.
+Certain international and regional institutions also participate on a consultation basis. Cooperative
+agreements have been established between the OIML and certain institutions, such as ISO and the IEC,
+with the objective of avoiding contradictory requirements. Consequently, manufacturers and users of
+measuring instruments, test laboratories, etc. may simultaneously apply OIML publications and those
+of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English
+(E) and translated into French (F) and are subject to periodic revision.
+Additionally, the OIML participates in Joint Committees with other Institutions for the development of
+Vocabularies (OIML V) and Joint Guides and periodically commissions legal metrology experts to
+write Expert Reports (OIML E). Expert Reports are intended to provide information and advice, and
+are written solely from the viewpoint of their 
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 13777)
+be made to existing approved devices. This Guide does not apply to
+wireless charging systems.
+The provisions set out here apply only to active electrical energy measurements and computation of
+transaction billing.
+This Guide is structured very similarly to an OIML Recommendation since it is the intention of the
+Project Group to transform it into a Recommendation as soon as possible.
+This Guide does not apply to contractual private transactions as defined in 2.2.16.3.
+2 Terms and definitions
+The terminology used in this Guide conforms to OIML International Document D 11 General
+requirements for electronic measuring instruments [1], OIML V 2-200:2012 International Vocabulary
+of Metrology - Basic and General Concepts and Associated Terms (VIM) [3] and OIML V 1:2013
+International vocabulary of terms in legal metrology (VIML) [4]. Terminology from OIML International
+Document D 31:2019 General requirements for software-controlled measuring instruments [2] is also
+applicable, particularly for 4.4 and the associated validation procedures in 5.3. In addition, for the
+purposes of this Guide, the definitions in 2.1 to 2.3 below shall apply.
+2.1 General terms
+2.1.1 Electric Vehicle Supply Equipment (EVSE)
+device intended to supply or receive electrical energy to or from an electric vehicle and to measure that
+energy, store and report the measurement result to the customer, and if necessary, transmit the
+information to a billing system
+2.1.2 EVSE with separately type approved meter
+device such as defined in 2.1.1, but for which the basic metrology is provided by a separately type
+approved meter which has been tested for compliance with a recognised metering standard with equal
+or more stringent requirements
+Note: For EVSE with embedded metrology, the metrology is an integral part of the EVSE. In this case,
+separate type approval of the embedded metering functionality is not required, since it will be tested
+as part of the EVSE type approval process.
+[[PAGINA 6]]
+2.1.3 unitary EVSE
+EVSE, with either AC or DC output, in which all of the power and control electronics is located in a
+single enclosure supplied by the AC mains
+Figure 1 – Unitary EVSE
+A AC mains supply to the EVSE
+D Effective metering point is point of connection to the vehicle
+2.1.4 complex DC EVSE
+EVSE with DC output which is composed of multiple enclosures connected by DC power busses
+Figure 2 – Complex DC EVSE
+A AC mains supply to the EVSE
+B DC mains supply feed (generally at a fixed voltage, may be
+unregulated)
+C Regulated DC feed to a specific charging port
+D Effective metering point is point of connection to the vehicle
+[[PAGINA 7]]
+2.2 Definitions
+2.2.1 connection point
+point at which one electric vehicle is connected to the fixed installation [definition 3.1.5 of
+IEC 61851-1]
+Note: If the output cable is a fixed part of the charging system, this point is defined as the connector at the
+end of the cable. Otherwise, the connection point is defined as the point of the charging system at
+which the cable is plugged in.
+2.2.2 client interface
+facility of the EVSE that may be local or remote and which provides access to legally relevant
+transaction data to a user
+2.2.3 measuring element
+part of the EVSE that transforms a current and a voltage into a signal proportional to the power and/or
+energy. This may include both analogue and digital sensors and signal processing components
+2.2.4 current circuit
+connections of the EVSE and part of the measuring element through which flows the current of the
+electric vehicle to which the EVSE is connected
+2.2.5 voltage circuit
+connections, components, wiring and cables of the EVSE which provide voltage to the electric vehicle.
+This includes the power source in DC EVSE (see Figure 2, from the regulated DC output up to and
+including the connection point)
+2.2.6 auxiliary power supply
+any power source other than the AC mains connection which provides power to any legally relevant
+functionality of the EVSE
+2.2.7 indicating device or display
+part of the EVSE that implements the client interface either continuously or on demand
+Note 1: An indicating device may also be used to display other relevant information.
+Note 2: An indicating device is local to the EVSE.
+2.2.8 register, energy accumulation received
+part of the system that stores the total energy received from EV over all transactions
+Note: This energy register is the same as the energy received accumulation register in a R 46 compliant
+meter.
+2.2.9 register, energy accumulation delivered
+part of the system that stores the total energy delivered to EV over all transactions
+Note: This energy register is the same as the energy delivered accumulation register in a R 46 compliant
+meter.
+2.2.10 register, transaction energy received
+part of the system that stores the total energy received from EV in a single transaction
+Note: This energy register is not the same as the energy accumulation register in a R 46 compliant meter.
+[[PAGINA 8]]
+2.2.11 register, transaction energy deliv
+
+### PRIMA OCCORRENZA DI 'terms and definitions' (pos 1064)
+......................................................3
+Foreword ..................................................................................................................................................4
+Part 1 Metrological and technical requirements .................................................................................5
+1 Scope .................................................................................................................................................5
+2 Terms and definitions ........................................................................................................................5
+2.1 General terms ..........................................................................................................................5
+2.2 Definitions ..............................................................................................................................7
+2.3 Metrological characteristics ....................................................................................................9
+3 Metrological requirements ..............................................................................................................13
+3.1 Units of measurement ...........................................................................................................13
+3.2 Rated operating conditions ...................................................................................................13
+3.3 Accuracy requirements .........................................................................................................14
+3.4 Durability ..............................................................................................................................19
+4 Functional requirements ..................................................................................................................19
+4.1 Markings ...............................................................................................................................19
+4.2 Suitability for use ..................................................................................................................20
+4.3 Access to data .......................................................................................................................23
+4.4 Protection of metrological properties ....................................................................................25
+Part 2 Metrological controls and performance tests .........................................................................32
+5 Type approval .................................................................................................................................32
+5.1 Documentation ......................................................................................................................32
+5.2 Type definition ......................................................................................................................33
+5.3 Software validation procedure ..............................................................................................34
+6 Test programme ..............................................................................................................................34
+7 Test procedures for type approval ...................................................................................................35
+7.1 Test conditions ......................................................................................................................35
+7.2 Tests for compliance with maximum permissible errors ......................................................36
+7.3 Tests for influence quantities ................................................................................................37
+7.4 Tests for disturbances ...........................................................................................................45
+8 Examination for conformity with type ............................................................................................57
+9 Verification and re-verification .......................................................................................................57
+9.1 General ..................................................................................................................................57
+9.2 Testing ..................................................................................................................................57
+9.3 Reference conditions for initial and subsequent verifications in a laboratory ......................58
+9.4 Additional requirements for statistical verifications .............................................................59
+9.5 Field testing ...........................................................................................................................60
+.....................................................................................................................

@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"section capacity\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ms area. [2.21] (Added 2001) scale division, number of (n). – See “verification scale interval, number of (n).” [2.20] (Amended 2024) scale division, value of (d). – The value of the scale division, expressed in units of mass, is the smallest subdivision of the scale for analog indication or the difference between two consecutively indicated or printed values for digital indication or printing. (Also see “verification scale division.”) [2.20, 2.22] scale section. – A part of a vehicle, axle-load, livestock, or railway track scale consisting of two main load supports, usually transverse to the direction in which the load is applied. [2.20] seal. – See “approval seal,” “security seal.” [1.10]",
+        "definizione": "section capacity. – The section capacity of a scale is the maximum live load that may be divided equally on the load pivots or load cells of a section. [2.20] (Added 2001)",
+        "dopo": "section test. – A shift test in which the test load is applied over individual sections of the scale. This test is conducted to disclose the weighing performance of individual sections, since scale capacity test loads are not always available and loads weighed are not always distributed evenly over all main load supports. [2.20] security means. – A method used to prevent access by other than qualified personnel, or to indicate that access has been made to certain parts of a scale that affect the performance of the device. [2.21] security seal. – A uniquely identifiable physical seal, such as a lead-and-wire seal or other type of locking seal, a pressure-sensitive seal sufficiently permanent",
+        "posizione_caratteri": [
+          104067,
+          104239
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "section capacity. – The section capacity of a scale is the maximum live load that may be divided equally on the load pivots or load cells of a section. [2.20] (Added 2001)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "portata della sezione. – La portata della sezione di una bilancia è il carico utile massimo che si può ripartire in modo uguale sui fulcri di carico o sulle celle di carico di una sezione. [2.20] (Aggiunto 2001)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il carico massimo riferito a una sezione di una bilancia formata da sezioni. Può essere distribuito in parti uguali sui punti di appoggio o sulle celle di carico della sezione.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"section capacity\")"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "portata di sezione",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

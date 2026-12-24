@@ -8,7 +8,122 @@
   "ambiti": [
     "Misurazione"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.48",
+      "pagina": 51,
+      "estratto_fonte": {
+        "prima": "results refer to the same measurand or not. If in a set of measurements of a measurand, thought to be constant, a measurement result is not compatible with the others, either the measurement was not correct (e.g. its measurement uncertainty was assessed as being too small) or the measured quantity changed between measurements. NOTE 2 Correlation between the measurements influences metrological compatibility of measurement results. If the measurements are completely uncorrelated, the standard measurement uncertainty of their difference is equal to the root mean square sum of their standard measurement uncertainties, while it is lower for positive covariance or higher for negative covariance.",
+        "definizione": "2.48 measurement model model of measurement model mathematical relation among all quantities known to be involved in a measurement NOTE 1 A general form of a measurement model is the equation h(Y, X 1 , …, X n ) = 0, where Y, the output quantity in the measurement model, is the measurand, the quantity value of which is to be inferred from information about input quantities in the measurement model X , …, X . 1 n NOTE 2 In more complex cases where there are two or more output quantities in a measurement model, the measurement model consists of more than one equation.",
+        "dopo": "2.49 measurement function function of quantities, the value of which, when calculated using known quantity values for the input quantities in a measurement model, is a measured quantity value of the output quantity in the measurement model NOTE 1 If a measurement model h(Y, X 1 , …, X n ) = 0 can explicitly be written as Y = f(X , …, X ), where Y is the 1 n output quantity in the measurement model, the function f is the measurement function. More generally, f may symbolize an algorithm, yielding for input quantity values x , …, x a corresponding unique output quantity value 1 n y = f(x , …, x ). 1 n NOTE 2 A measurement function is also used to calculate the measurement uncertainty associate",
+        "posizione_caratteri": [
+          80501,
+          81088
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.48 measurement model model of measurement model mathematical relation among all quantities known to be involved in a measurement",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "modello di misura modello della misurazione modello relazione matematica tra tutte le grandezze che si sa essere coinvolte in una misurazione",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.7",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "itude) and phase of Z. 3.3 vector quantity set of quantities arranged as a matrix having a single column 3.4 real vector quantity vector quantity with real components EXAMPLE A real vector quantity X containing N real quantities X 1 , . . . , X N expressed as a matrix of dimension N × 1:   X 1 . X = . =(X 1 ,...,X N )⊤.  .  X N 3.5 complex vector quantity vector quantity with complex components EXAMPLE A complex vector quantity Z containing N complex quantities Z 1 ,...,Z N expressed as a matrix of dimension N ×1:   Z 1 . Z = . =(Z 1 ,...,Z N )⊤.  .  Z N 3.6 vector measurand vector quantity intended to be measured NOTE Generalized from JCGM 200:2008 definition 2.3.",
+        "definizione": "3.7 measurement model model of measurement model mathematical relation among all quantities known to be involved in a measurement NOTE 1 Adapted from JCGM 200:2008 definition 2.48. NOTE 2 A general form of a measurement model is the equation h(Y, X 1 , . . . , X N ) = 0, where Y , the output quantity in the measurement model, is the measurand, the quantity value of which is to be inferred from information about input quantities X 1 ,...,X N in the measurement model. NOTE 3 In cases where there are two or more output quantities in a measurement model, the measurement model consists of more than one equation.",
+        "dopo": "3.8 multivariate measurement model multivariate model measurement model in which there is any number of output quantities NOTE 1 The general form of a multivariate measurement model is the equations h 1 (Y 1 ,...,Y m ,X 1 ,...,X N )=0, ..., h m (Y 1 ,...,Y m ,X 1 ,...,X N )=0, where Y 1 , . . . , Y m , the output quantities, m in number, in the multivariate measurement model, constitute the measurand, the quantity values of which are to be inferred from information about input quantities X 1 ,...,X N in the multivariate measurement model. NOTE 2 A vector representation of the general form of multivariate measurement model is h(Y,X)=0, where Y =(Y 1 ,...,Y m )⊤ and h=(h 1 ,...,h m )⊤ are matr",
+        "posizione_caratteri": [
+          27988,
+          28603
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.7 measurement model model of measurement model mathematical relation among all quantities known to be involved in a measurement",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "modello di misura modello della misurazione modello relazione matematica tra tutte le grandezze che si sa essere coinvolte in una misurazione",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g019",
+      "riferimento": "voce 2.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "references: VIM3 [14], VIML [15]and JCGM 106 [5]. In general, Examples and Notes have not been included here, and the original reference should be consulted if necessary. In some cases, Notes have been included here when it is felt that they are important to the understanding of the definition. 2.1 quantity (VIM3 1.1) property of a phenomenon, body or substance, where the property has a magnitude that can be expressed as a number and a reference 2.2 quantity value (VIM3 1.19) number and reference together expressing magnitude of a quantity 2.3 true quantity value (VIM3 2.11) quantity value consistent with the definition of a quantity 2.4 measurand (VIM3 2.3) quantity intended to be measured",
+        "definizione": "2.5 measurement model (VIM3 2.48) mathematical relation among all quantities known to be involved in a measurement",
+        "dopo": "2.6 measurement function (VIM3 2.49) function of quantities, the value of which, when calculated using known quantity values for the input quantities in a measurement model, is a measured quantity value of the output quantity in the measurement model 2.7 measured quantity value (VIM3 2.10) quantity value representing a measurement result 2.8 measurement uncertainty (VIM3 2.26) non-negative parameter characterizing the dispersion of the quantity values being attributed to a measurand, based on the information used Note (not in VIM3): In GUM Supplement JCGM 104 [4], measurement uncertainty is described as a measure of how well the essentially unique true value of a measurand is believed to be",
+        "posizione_caratteri": [
+          15102,
+          15217
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.5 measurement model (VIM3 2.48) mathematical relation among all quantities known to be involved in a measurement",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "modello di misura (VIM3 2.48) relazione matematica tra tutte le quantitÃ note per essere coinvolte in una misura",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g019-e17.pdf",
+        "sha256_documento": "1751fbafbd3ca3486c930479dc849659a33b2533e2d2ca95e89f09bd57922a28"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la relazione matematica tra tutte le grandezze coinvolte in una misurazione.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +151,22 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.48)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.7)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g019 (voce 2.5)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -52,5 +183,66 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "modello-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.48",
+        "fonte_2": "oiml-g001-102",
+        "riferimento_2": "voce 3.7",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.596,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "grandezze",
+          "misurazione"
+        ],
+        "solo_nella_seconda": [
+          "note",
+          "quantita",
+          "vim3"
+        ],
+        "termine": "modello-di-misura",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.48",
+        "fonte_2": "oiml-g019",
+        "riferimento_2": "voce 2.5",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.596,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "grandezze",
+          "misurazione"
+        ],
+        "solo_nella_seconda": [
+          "note",
+          "quantita",
+          "vim3"
+        ],
+        "termine": "modello-di-misura",
+        "fonte_1": "oiml-g001-102",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "oiml-g019",
+        "riferimento_2": "voce 2.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

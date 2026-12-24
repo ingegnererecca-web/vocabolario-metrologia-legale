@@ -1,73 +1,986 @@
 {
- "id": "nominal-capacity",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "nominal capacity"
- },
- "sigle": [],
- "ambiti": [
-  "Caratteristiche degli strumenti"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È il valore massimo numerato della scala di volumi di una pipetta o di un recipiente graduato.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve a identificare la misura di uno strumento volumetrico.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T22:36:31+00:00",
-   "cosa": "termine italiano della redazione, significato, scopo e importanza scritti dalla redazione; le definizioni ufficiali arrivano dal programma"
+  "id": "nominal-capacity",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "nominal capacity"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-17T21:20:31+00:00",
-   "cosa": "controllo di qualità: unite in questa scheda le schede doppie dello stesso termine (nominal-capacity-v); i loro nomi restano come varianti"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "termine_tradotto": {
-  "testo": "capacità nominale",
-  "lingua_originale": "en",
-  "etichetta": "traduzione della redazione, non ufficiale",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "importanza": {
-  "testo": "È il numero scritto sul vetro: dice a che cosa serve quella pipetta.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "esempi": {
-  "voci": [
-   "Su una buretta la scala dei volumi è numerata fino a 50 mL: 50 mL è la sua capacità nominale.",
-   "Su una pipetta graduata il numero più alto della scala è 10 mL: è la capacità nominale della pipetta."
+  "sigle": [],
+  "ambiti": [
+    "Caratteristiche degli strumenti"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "Nominal capacity, V",
-   "rated capacity"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r040",
+      "riferimento": "voce 2.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "tandard pipettes for verification officers, covered by this Recommendation, are intended to replace existing pipettes taken out of service, or when new sets of pipettes have to be acquired. 2. Definitions. 2.1. Capacity The capacity corresponding to any scale mark, is equal to the volume of water at the reference temperature, delivered by the pipette at this temperature when it is emptied as specified in the appendix, point A.3., after filling it to the scale mark. Note : The meniscus formed by the water in the pipette, must be so adjusted that the horizontal plane passing through the upper edge of the scale mark, is tangential to the lowest point of the meniscus, when viewed in this plane.",
+        "definizione": "2.2. Nominal capacity Nominal capacity is the maximum numbered value of the scale of volumes shown on the pipette.",
+        "dopo": "2.3. Delivery time Is the time required for the free descent of the water meniscus, from the highest scale mark to the point at which the meniscus appears to stop at the tip. 3. Nominal capacities. 3.1. Unit The unit of volume is the cubic centimetre (cm3). Note : the term « millilitre » (ml) may be used as a special name for the cubic centimetre. 3.2. Values Pipettes must have one of the following nominal capacities : 1 cm3, 2 cm3, 5 cm3, 10 cm3 or 25 cm3. Note (a) : For special purposes, pipettes of different nominal capacities may be used, for example 20 or 50 cm3, provided that they comply with the other provisions of this Recommendation, where applicable. Note (b) : The cho",
+        "posizione_caratteri": [
+          3305,
+          3420
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2. Nominal capacity Nominal capacity is the maximum numbered value of the scale of volumes shown on the pipette.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Capacità nominale La capacità nominale è il valore numerato massimo della scala dei volumi riportata sulla pipetta.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r040-e81.pdf",
+        "sha256_documento": "e9b316b7f6bece2b2659a61c1b1f90699c672da2b93efb2ee1d35db356a26783"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r041",
+      "riferimento": "voce 2.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "or when new sets of burettes have to be acquired. 2. Definitions. 2.1. Capacity The capacity corresponding to any scale mark is equal to the volume of water, at the reference temperature, delivered by the burette at this temperature when it is emptied from the zero mark to this scale mark, the outflow being unrestricted until the meniscus is set on this scale mark, no period being allowed for drainage of liquid adhering to the walls before making the final setting. Note : The meniscus formed by the water in the burette, must be so adjusted that the horizontal plane passing through the upper edge of the scale mark, is tangential to the lowest point of the meniscus when viewed in this plane.",
+        "definizione": "2.2. Nominal capacity The nominal capacity is the maximum numbered value of the scale of volumes shown on the burette.",
+        "dopo": "2.3. Delivery time Is the time required for the free descent of the water meniscus, from the zero mark to the lowest numbered scale mark, with the stopcock fully open and with no restriction of flow. 3. Nominal capacities. 3.1. Unit The unit of volume is the cubic centimetre (cm3). Note : the term « millilitre » (ml) may also be used as a special name for the cubic centimetre. 3.2. Values Burettes must have one of the following nominal capacities : 10 cm3, 25 cm3, 50 cm3 or 100 cm3. Note (a) : For special purposes, burettes of different nominal capacities may be used, for example 5 or 20 cm3, provided that they comply with the other provisions of this Recommendation, where appli",
+        "posizione_caratteri": [
+          3399,
+          3518
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2. Nominal capacity The nominal capacity is the maximum numbered value of the scale of volumes shown on the burette.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Capacità nominale La capacità nominale è il valore numerato massimo della scala dei volumi riportata sulla buretta.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r041-e81.pdf",
+        "sha256_documento": "a6038e9bd346983a80d49675b0b180fd235350cf976173a95dc330c88995ccbb"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r071",
+      "riferimento": "voce 3.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "he requirements for parts of the tank, such as the gauging hatch and datum plate, the calibration table should be accurately determined as it is a component of the measurement of quantity (volume or mass) of liquid in the tank. 2.3 This Recommendation specifies the general requirements for all stationary storage tanks onshore with fixed or floating roofs including pressured, non-pressured, refrigerated and non refrigerated tanks. Additional information for the different types of tanks is stated in clause 9. 3 Terminology 3.1 Calibration Set of operations carried out to establish, under specified conditions, the relationship between the liquid level in the tank and the volume of that liquid.",
+        "definizione": "3.2 Nominal capacity Rounded value of the maximum volume of liquid that a tank may contain under normal conditions of use.",
+        "dopo": "3.3 Gauge hatch (Dip-hatch) Opening in the top of a tank through which dipping and sampling operations are carried out. 3.4 Vertical measurement axis Vertical line which passes through the middle of the still well (guide pipe), if provided, belonging to the gauge hatch concerned, and corresponding to the position intended for automatic or manual level gauges. 3.5 Dipping datum plate (see Annex A) Horizontal plate located along the vertical axis descending from the upper reference point, providing a fixed contact surface from which manual liquid depth measurements are made. Note: The term “datum plate” is synonymous. 3.6 Dipping datum point Intersection of the vertical measuremen",
+        "posizione_caratteri": [
+          6766,
+          6889
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.2 Nominal capacity Rounded value of the maximum volume of liquid that a tank may contain under normal conditions of use.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Capacità nominale Valore arrotondato del volume massimo di liquido che un serbatoio può contenere in condizioni d'uso normali.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r071-e08.pdf",
+        "sha256_documento": "0f56aeee8599211e6008be77cb46eab99dea3c42cc0637773f32d2a3c57b4198"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"nominal capacity\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "eiving element (hopper) of the scale. (Used with automatic bulk-weighing systems and certain single-draft, manually-operated receiving hopper scales installed below grade and used to receive grain.) [2.20] nominal. – Refers to “intended” or “named” or “stated,” as opposed to “actual.” For example, the “nominal” value of something is the value that it is supposed or intended to have, the value that it is claimed or stated to have, or the value by which it is commonly known. Thus, “1-pound weight,” “1-gallon measure,” “1-yard indication,” and “500-pound scale” are statements of nominal values; corresponding actual values may be greater or lesser. (Also see nominal capacity of a scale.) [1.10]",
+        "definizione": "nominal capacity. – The nominal capacity of a scale is (a) the largest weight indication that can be obtained by the use of all of the reading or recording elements in combination, including the amount represented by any removable weights furnished or ordinarily furnished with the scale, but excluding the amount represented by any extra removable weights not ordinarily furnished with the scale, and excluding also the capacity of any auxiliary weighing attachment not contemplated by the original design of the scale, and excluding any fractional bar with a capacity less than 2½ % of the sum of the capacities of the remaining reading elements, or (b) the capacity marked on the scale by the manufacturer, whichever is less. (Also see “nominal capacity, batching scale”; “nominal capacity, hopper scale.”) [2.20]",
+        "dopo": "nominal capacity, batching scale. – The nominal capacity of a batching scale is the capacity as marked on the scale by the scale manufacturer, or the sum of the products of the volume of each of the individual hoppers, in terms of cubic feet, times the weight per cubic foot of the heaviest material weighed in each hopper, whichever is less. [2.20] nominal capacity, hopper scale. – The nominal capacity of a hopper scale is the capacity as marked on the scale by the scale manufacturer, or the product of the volume of the hopper in bushels or cubic feet times the maximum weight per bushel or cubic foot, as the case may be, of the commodity normally weighed, whichever is less. [2.20] non-automat",
+        "posizione_caratteri": [
+          85290,
+          86121
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "nominal capacity. – The nominal capacity of a scale is (a) the largest weight indication that can be obtained by the use of all of the reading or recording elements in combination, including the amount represented by any removable weights furnished or ordinarily furnished with the scale, but excluding the amount represented by any extra removable weights not ordinarily furnished with the scale, and excluding also the capacity of any auxiliary weighing attachment not contemplated by the original design of the scale, and excluding any fractional bar with a capacity less than 2½ % of the sum of the capacities of the remaining reading elements, or (b) the capacity marked on the scale by the manufacturer, whichever is less. (Also see “nominal capacity, batching scale”; “nominal capacity, hopper scale.”) [2.20]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "capacità nominale. – La capacità nominale di una scala è (a) l'indicazione di peso più grande che può essere ottenuta mediante l'utilizzo di tutti gli elementi di lettura o di registrazione in combinazione, compreso l'importo rappresentato da eventuali pesi rimovibili ammobiliati o normalmente arredati con la scala, ma escludendo l'importo rappresentato da eventuali pesi extra rimovibili non ordinariamente arredati con la scala, e escludendo anche la capacità di qualsiasi allegato di pesatura ausiliaria non contemplato dalla progettazione originale della scala, ed esclusi (vedi anche “capacità nominale, scala di batching”; “capacità nominale, scala di tramoggia.”) [2.20]",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"rated capacity\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "lbs. (The resultant factors are contained in Table UR.3.2.1.) [2.20] radio frequency interference (RFI). – Radio frequency interference is a type of electrical disturbance that, when introduced into electronic and electrical circuits, may cause deviations from the normally expected performance. [1.10] random error(s). – The sample standard deviation of the error (indicated values) for a number of consecutive automatic weighings of a load, or loads, passed over the load receptor, shall be expressed mathematically as: 1 1 ⎛ (∑X i )2⎞ s= − X or s= 2− ∑( Xi )2 ⎜ ∑ Xi ⎟ n−1 n−1⎝ n ⎠ where: X = error of a load indication n = the number of loads [2.24] ranges, weight. – See “weight ranges.” [2.20]",
+        "definizione": "rated capacity. – The rate of flow in cubic meters per hour of a hydrocarbon gas vapor-measuring device as recommended by the manufacturer. This rate of flow should cause a pressure drop across the meter not exceeding ½-inch water column. [3.33]",
+        "dopo": "rated scale capacity. – That value representing the weight that can be delivered by the device in one hour. [2.21] ratio test. – A test to determine the accuracy with which the actual multiple of a scale agrees with its designed multiple. This test is used for scales employing counterpoise weights and is made with standard test weights substituted in all cases for the weights commercially used on the scale. (It is appropriate to use this test for some scales not employing counterpoise weights.) [2.20] reading face. – That portion of an automatic-indicating weighing or measuring device that gives a visible indication of the quantity weighed or measured. A reading face may include an indicator",
+        "posizione_caratteri": [
+          97720,
+          97966
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "rated capacity. – The rate of flow in cubic meters per hour of a hydrocarbon gas vapor-measuring device as recommended by the manufacturer. This rate of flow should cause a pressure drop across the meter not exceeding ½-inch water column. [3.33]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "portata nominale. – La portata in metri cubi all'ora di uno strumento di misura del vapore di gas idrocarburico, raccomandata dal fabbricante. Questa portata dovrebbe causare una caduta di pressione attraverso il contatore non superiore a ½ pollice di colonna d'acqua. [3.33]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-6-1",
+      "riferimento": "voce 3.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ng to quantity 3.1 Nominal quantity of product Nominal quantity of product – the quantity of product in a prepackage declared on the label by the packer. 3.2 Nominal quantity of content Nominal quantity of content – the quantity of content in a prepackage declared on the label by the packer. Note 1: the quantity of content is declared by packers based on food labelling requirements and do not inlcude items that were put in the prepackage together with the product and the medium, such as wrappers and sticks of lollypops. Note 2: the quantity of content is declared by packers based on labelling requirements for aerosols and includes active ingredients (sometimes in dissolvent) and propellant.",
+        "definizione": "3.3 Nominal capacity Nominal capacity – the quantity of space that a container in its filled and closed shape can enclose, expressed in units of volume as declared on the label. Note 1: examples of containers that sometimes bear a nominal capacity: - aerosol dispensers - glass jars - cans",
+        "dopo": "3.4 Actual quantity of product Actual quantity of product – the quantity of product that a prepackage in fact contains as determined by measurement. 3.5 Actual quantity of content Actual quantity of content – the quantity of content that a prepackage in fact contains as determined by measurement. 3.6 Actual capacity Actual capacity – the quantity of space that a container in its filled and closed shape encloses, expressed in units of volume as determined by measurement. Note 1: the actual capacity is equivalent to the volume of distilled water at 20 ºC which the sealed container will hold when completely filled Note 2: ISO 90 specifies definitions and determination of dimensions and capaciti",
+        "posizione_caratteri": [
+          20569,
+          20859
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3 Nominal capacity Nominal capacity – the quantity of space that a container in its filled and closed shape can enclose, expressed in units of volume as declared on the label.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Capacità nominale Capacità nominale – lo spazio che un contenitore, nella sua forma riempita e chiusa, può racchiudere, espresso in unità di volume, come dichiarato sull'etichetta.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/6.1/WELMEC_Guide_6.1_Definition_of_Terms_v2_2019.pdf",
+        "sha256_documento": "32df2cb1906d6f0a59961556aaf31f32cb042a13a377ab51e5e4a4938ff820f9"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È il valore massimo numerato della scala di volumi di una pipetta o di un recipiente graduato.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "scopo": {
+    "testo": "Serve a identificare la misura di uno strumento volumetrico.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T22:36:31+00:00",
+      "cosa": "termine italiano della redazione, significato, scopo e importanza scritti dalla redazione; le definizioni ufficiali arrivano dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-17T21:20:31+00:00",
+      "cosa": "controllo di qualità: unite in questa scheda le schede doppie dello stesso termine (nominal-capacity-v); i loro nomi restano come varianti"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r040 (voce 2.2)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r041 (voce 2.2)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r071 (voce 3.2)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"nominal capacity\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"rated capacity\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-6-1 (voce 3.3)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "termine_tradotto": {
+    "testo": "capacità nominale",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "importanza": {
+    "testo": "È il numero scritto sul vetro: dice a che cosa serve quella pipetta.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "esempi": {
+    "voci": [
+      "Su una buretta la scala dei volumi è numerata fino a 50 mL: 50 mL è la sua capacità nominale.",
+      "Su una pipetta graduata il numero più alto della scala è 10 mL: è la capacità nominale della pipetta."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "Nominal capacity, V",
+      "rated capacity"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.855,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "pipetta"
+        ],
+        "solo_nella_seconda": [
+          "buretta"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "oiml-r040",
+        "riferimento_1": "voce 2.2",
+        "fonte_2": "oiml-r041",
+        "riferimento_2": "voce 2.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.278,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "numerato",
+          "pipetta",
+          "riportata",
+          "scala",
+          "volumi"
+        ],
+        "solo_nella_seconda": [
+          "arrotondato",
+          "condizioni",
+          "contenere",
+          "liquido",
+          "normali",
+          "puo",
+          "serbatoio",
+          "uso",
+          "volume"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "oiml-r040",
+        "riferimento_1": "voce 2.2",
+        "fonte_2": "oiml-r071",
+        "riferimento_2": "voce 3.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.104,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "massimo",
+          "numerato",
+          "pipetta",
+          "riportata",
+          "valore",
+          "volumi"
+        ],
+        "solo_nella_seconda": [
+          "allegato",
+          "ammobiliati",
+          "arredati",
+          "ausiliaria",
+          "batching",
+          "combinazione",
+          "compreso",
+          "contemplato",
+          "elementi",
+          "escludendo",
+          "esclusi",
+          "essere",
+          "eventuali",
+          "extra",
+          "grande",
+          "importo",
+          "indicazione",
+          "lettura",
+          "mediante",
+          "normalmente",
+          "ordinariamente",
+          "originale",
+          "ottenuta",
+          "pesatura",
+          "pesi"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "oiml-r040",
+        "riferimento_1": "voce 2.2",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"nominal capacity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.043,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "capacita",
+          "massimo",
+          "numerato",
+          "pipetta",
+          "riportata",
+          "scala",
+          "valore",
+          "volumi"
+        ],
+        "solo_nella_seconda": [
+          "acqua",
+          "all",
+          "attraverso",
+          "caduta",
+          "causare",
+          "colonna",
+          "contatore",
+          "cubi",
+          "dovrebbe",
+          "fabbricante",
+          "gas",
+          "idrocarburico",
+          "metri",
+          "misura",
+          "ora",
+          "pollice",
+          "portata",
+          "pressione",
+          "questa",
+          "raccomandata",
+          "strumento",
+          "superiore",
+          "vapore"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "oiml-r040",
+        "riferimento_1": "voce 2.2",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"rated capacity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.181,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "massimo",
+          "numerato",
+          "pipetta",
+          "riportata",
+          "scala",
+          "valore",
+          "volumi"
+        ],
+        "solo_nella_seconda": [
+          "chiusa",
+          "contenitore",
+          "dichiarato",
+          "espresso",
+          "etichetta",
+          "forma",
+          "puo",
+          "racchiudere",
+          "riempita",
+          "spazio",
+          "sua",
+          "sull",
+          "unita",
+          "volume"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "oiml-r040",
+        "riferimento_1": "voce 2.2",
+        "fonte_2": "welmec-guida-6-1",
+        "riferimento_2": "voce 3.3",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.278,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "buretta",
+          "numerato",
+          "riportata",
+          "scala",
+          "volumi"
+        ],
+        "solo_nella_seconda": [
+          "arrotondato",
+          "condizioni",
+          "contenere",
+          "liquido",
+          "normali",
+          "puo",
+          "serbatoio",
+          "uso",
+          "volume"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "oiml-r041",
+        "riferimento_1": "voce 2.2",
+        "fonte_2": "oiml-r071",
+        "riferimento_2": "voce 3.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.104,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "buretta",
+          "massimo",
+          "numerato",
+          "riportata",
+          "valore",
+          "volumi"
+        ],
+        "solo_nella_seconda": [
+          "allegato",
+          "ammobiliati",
+          "arredati",
+          "ausiliaria",
+          "batching",
+          "combinazione",
+          "compreso",
+          "contemplato",
+          "elementi",
+          "escludendo",
+          "esclusi",
+          "essere",
+          "eventuali",
+          "extra",
+          "grande",
+          "importo",
+          "indicazione",
+          "lettura",
+          "mediante",
+          "normalmente",
+          "ordinariamente",
+          "originale",
+          "ottenuta",
+          "pesatura",
+          "pesi"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "oiml-r041",
+        "riferimento_1": "voce 2.2",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"nominal capacity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.043,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "buretta",
+          "capacita",
+          "massimo",
+          "numerato",
+          "riportata",
+          "scala",
+          "valore",
+          "volumi"
+        ],
+        "solo_nella_seconda": [
+          "acqua",
+          "all",
+          "attraverso",
+          "caduta",
+          "causare",
+          "colonna",
+          "contatore",
+          "cubi",
+          "dovrebbe",
+          "fabbricante",
+          "gas",
+          "idrocarburico",
+          "metri",
+          "misura",
+          "ora",
+          "pollice",
+          "portata",
+          "pressione",
+          "questa",
+          "raccomandata",
+          "strumento",
+          "superiore",
+          "vapore"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "oiml-r041",
+        "riferimento_1": "voce 2.2",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"rated capacity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.181,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "buretta",
+          "massimo",
+          "numerato",
+          "riportata",
+          "scala",
+          "valore",
+          "volumi"
+        ],
+        "solo_nella_seconda": [
+          "chiusa",
+          "contenitore",
+          "dichiarato",
+          "espresso",
+          "etichetta",
+          "forma",
+          "puo",
+          "racchiudere",
+          "riempita",
+          "spazio",
+          "sua",
+          "sull",
+          "unita",
+          "volume"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "oiml-r041",
+        "riferimento_1": "voce 2.2",
+        "fonte_2": "welmec-guida-6-1",
+        "riferimento_2": "voce 3.3",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.072,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "arrotondato",
+          "condizioni",
+          "contenere",
+          "liquido",
+          "massimo",
+          "normali",
+          "serbatoio",
+          "uso",
+          "valore",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "allegato",
+          "ammobiliati",
+          "arredati",
+          "ausiliaria",
+          "batching",
+          "combinazione",
+          "compreso",
+          "contemplato",
+          "elementi",
+          "escludendo",
+          "esclusi",
+          "essere",
+          "eventuali",
+          "extra",
+          "grande",
+          "importo",
+          "indicazione",
+          "lettura",
+          "mediante",
+          "normalmente",
+          "ordinariamente",
+          "originale",
+          "ottenuta",
+          "pesatura",
+          "pesi"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "oiml-r071",
+        "riferimento_1": "voce 3.2",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"nominal capacity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.04,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "arrotondato",
+          "capacita",
+          "condizioni",
+          "contenere",
+          "liquido",
+          "massimo",
+          "normali",
+          "puo",
+          "serbatoio",
+          "uso",
+          "valore",
+          "volume"
+        ],
+        "solo_nella_seconda": [
+          "acqua",
+          "all",
+          "attraverso",
+          "caduta",
+          "causare",
+          "colonna",
+          "contatore",
+          "cubi",
+          "dovrebbe",
+          "fabbricante",
+          "gas",
+          "idrocarburico",
+          "metri",
+          "misura",
+          "ora",
+          "pollice",
+          "portata",
+          "pressione",
+          "questa",
+          "raccomandata",
+          "strumento",
+          "superiore",
+          "vapore"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "oiml-r071",
+        "riferimento_1": "voce 3.2",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"rated capacity\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.177,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "arrotondato",
+          "condizioni",
+          "contenere",
+          "liquido",
+          "massimo",
+          "normali",
+          "serbatoio",
+          "uso",
+          "valore"
+        ],
+        "solo_nella_seconda": [
+          "chiusa",
+          "contenitore",
+          "dichiarato",
+          "espresso",
+          "etichetta",
+          "forma",
+          "racchiudere",
+          "riempita",
+          "spazio",
+          "sua",
+          "sull",
+          "unita"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "oiml-r071",
+        "riferimento_1": "voce 3.2",
+        "fonte_2": "welmec-guida-6-1",
+        "riferimento_2": "voce 3.3",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.02,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "allegato",
+          "ammobiliati",
+          "arredati",
+          "ausiliaria",
+          "batching",
+          "capacita",
+          "combinazione",
+          "compreso",
+          "contemplato",
+          "elementi",
+          "escludendo",
+          "esclusi",
+          "essere",
+          "eventuali",
+          "extra",
+          "grande",
+          "importo",
+          "indicazione",
+          "lettura",
+          "mediante",
+          "normalmente",
+          "ordinariamente",
+          "originale",
+          "ottenuta",
+          "pesatura"
+        ],
+        "solo_nella_seconda": [
+          "acqua",
+          "all",
+          "attraverso",
+          "caduta",
+          "causare",
+          "colonna",
+          "contatore",
+          "cubi",
+          "dovrebbe",
+          "fabbricante",
+          "gas",
+          "idrocarburico",
+          "metri",
+          "misura",
+          "ora",
+          "pollice",
+          "portata",
+          "pressione",
+          "questa",
+          "raccomandata",
+          "strumento",
+          "superiore",
+          "vapore"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "us-nist-hb44",
+        "riferimento_1": "Appendix D. Definitions, voce \"nominal capacity\"",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"rated capacity\"",
+        "categoria_1": "estero",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.093,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "allegato",
+          "ammobiliati",
+          "arredati",
+          "ausiliaria",
+          "batching",
+          "combinazione",
+          "compreso",
+          "contemplato",
+          "elementi",
+          "escludendo",
+          "esclusi",
+          "essere",
+          "eventuali",
+          "extra",
+          "grande",
+          "importo",
+          "indicazione",
+          "lettura",
+          "mediante",
+          "normalmente",
+          "ordinariamente",
+          "originale",
+          "ottenuta",
+          "pesatura",
+          "pesi"
+        ],
+        "solo_nella_seconda": [
+          "chiusa",
+          "contenitore",
+          "dichiarato",
+          "espresso",
+          "etichetta",
+          "forma",
+          "racchiudere",
+          "riempita",
+          "spazio",
+          "sua",
+          "sull",
+          "unita",
+          "volume"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "us-nist-hb44",
+        "riferimento_1": "Appendix D. Definitions, voce \"nominal capacity\"",
+        "fonte_2": "welmec-guida-6-1",
+        "riferimento_2": "voce 3.3",
+        "categoria_1": "estero",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.036,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "acqua",
+          "all",
+          "attraverso",
+          "caduta",
+          "causare",
+          "colonna",
+          "contatore",
+          "cubi",
+          "dovrebbe",
+          "fabbricante",
+          "gas",
+          "idrocarburico",
+          "metri",
+          "misura",
+          "ora",
+          "pollice",
+          "portata",
+          "pressione",
+          "questa",
+          "raccomandata",
+          "strumento",
+          "superiore",
+          "vapore"
+        ],
+        "solo_nella_seconda": [
+          "capacita",
+          "chiusa",
+          "contenitore",
+          "dichiarato",
+          "espresso",
+          "etichetta",
+          "forma",
+          "puo",
+          "racchiudere",
+          "riempita",
+          "spazio",
+          "sua",
+          "sull",
+          "unita",
+          "volume"
+        ],
+        "termine": "nominal-capacity",
+        "fonte_1": "us-nist-hb44",
+        "riferimento_1": "Appendix D. Definitions, voce \"rated capacity\"",
+        "fonte_2": "welmec-guida-6-1",
+        "riferimento_2": "voce 3.3",
+        "categoria_1": "estero",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
+  }
 }

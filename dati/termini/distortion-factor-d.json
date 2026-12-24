@@ -6,7 +6,84 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.3.11",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": ". 2.3.8 nominal output frequency, f nom frequency of the voltage (and current) specified by the manufacturer for the outpower of the EVSE Note 1: For AC EVSE, the frequency of the power supplied to the EVSE and the power the EVSE supplies to the vehicle are the same. Note 2: For DC EVSE, f nom is 0 Hz. 2.3.9 harmonic part of a signal that has a frequency that is an integer multiple of the fundamental frequency of the power input to the EVSE. The fundamental frequency is generally the nominal frequency, f nom , for AC EVSE 2.3.10 harmonic number integer number used to identify a harmonic. It is the ratio of the frequency of a harmonic to the fundamental frequency of the signal",
+        "definizione": "2.3.11 distortion factor, d ratio of the RMS value of the harmonic content (obtained e.g. by subtracting its fundamental term from a non-sinusoidal alternating quantity) to the RMS value of the fundamental term. The distortion factor is usually expressed as a percentage. It is equal to the total harmonic distortion using the fundamental as the reference (denominator)",
+        "dopo": "2.3.12 power factor, PF cosine, cos φ, of the phase difference, φ, between voltage, U, and current, I, under sinusoidal and either single-phase or symmetrical three-phase conditions Note: An EVSE is only required to measure active energy. Performance is verified using a reference that can measure apparent energy and power factor. 2.3.13 power, instantaneous rate at which energy is transported. Instantaneous power is the product of voltage and current at each instance of time p(t)=u(t)⋅i(t) where: u(t) is the instantaneous voltage i(t) is the instantaneous current p(t) is the instantaneous power t is time 2.3.14 DC ripple peak-to-peak deviation from the nominal DC signal expressed as a percen",
+        "posizione_caratteri": [
+          23008,
+          23378
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.11 distortion factor, d ratio of the RMS value of the harmonic content (obtained e.g. by subtracting its fundamental term from a non-sinusoidal alternating quantity) to the RMS value of the fundamental term. The distortion factor is usually expressed as a percentage. It is equal to the total harmonic distortion using the fundamental as the reference (denominator)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "fattore di distorsione, rapporto d del valore RMS del contenuto armonico (ottenuto ad esempio sottraendo il suo termine fondamentale da una quantità alternata non inusoidale) al valore RMS del termine fondamentale. Il fattore di distorsione è generalmente espresso in percentuale. È uguale alla distorsione armonica totale utilizzando il fondamentale come riferimento (denominatore)",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r046-1-2",
+      "riferimento": "voce 2.2.13",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "equency (f nom ) frequency of the voltage (and current) specified by the manufacturer for normal operation of the meter 2.2.10 harmonic part of a signal that has a frequency that is an integer multiple of the fundamental frequency of the signal Note: The fundamental frequency is generally the nominal frequency (f nom ) 2.2.11 sub-harmonic frequency that is an integer fraction of the fundamental frequency of the signal, that is, 1/n times the fundamental frequency, where n is an integer greater than 1 2.2.12 harmonic number integer number used to identify a harmonic Note: The harmonic number is the ratio of the frequency of a harmonic to the fundamental frequency of the signal.",
+        "definizione": "2.2.13 distortion factor (d) ratio of the r.m.s. value of the harmonic content to the r.m.s. value of the fundamental term Note 1: The harmonic content is obtained e.g. by subtracting from a non-sinusoidal alternating quantity its fundamental term. Note 2: The distortion factor is usually expressed as a percentage. It is equivalent to THD, total harmonic distortion.",
+        "dopo": "2.2.14 power factor (PF) ratio of the active power to the apparent power Note: At sinusoidal and either one-phase or symmetrical three-phase conditions, the power factor = cos Φ = the cosine of the phase difference Φ between voltage U and current I. 2.2.15 active power rate at which energy is transported Note: In an electrical system active power is measured as the time mean of the instantaneous power, which is calculated at each instant as the product of voltage and current: p(t)=u(t)⋅i(t) where: u is the instantaneous voltage, i is the instantaneous current, p is the instantaneous power. At sinusoidal conditions active power is the product of the r.m.s. values of current and voltage and th",
+        "posizione_caratteri": [
+          35175,
+          35544
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.13 distortion factor (d) ratio of the r.m.s. value of the harmonic content to the r.m.s. value of the fundamental term",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "fattore di distorsione (d) rapporto tra il valore efficace del contenuto armonico e il valore efficace della componente fondamentale",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r046-1-2-e12.pdf",
+        "sha256_documento": "0932df7c8abd1dc7fef4c2b51e58321649804982637f96b3d81298c024113e4d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Indica quanto una corrente o tensione alternata si allontana dalla forma ideale. È il rapporto tra il valore efficace delle armoniche e quello della componente fondamentale, di solito in percentuale.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +117,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.3.11)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r046-1-2 (voce 2.2.13)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -49,5 +138,53 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "fattore di distorsione, d",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.289,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "alternata",
+          "armonica",
+          "denominatore",
+          "esempio",
+          "espresso",
+          "generalmente",
+          "inusoidale",
+          "ottenuto",
+          "percentuale",
+          "quantita",
+          "riferimento",
+          "rms",
+          "sottraendo",
+          "suo",
+          "termine",
+          "totale",
+          "uguale",
+          "utilizzando"
+        ],
+        "solo_nella_seconda": [
+          "componente",
+          "efficace"
+        ],
+        "termine": "distortion-factor-d",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.3.11",
+        "fonte_2": "oiml-r046-1-2",
+        "riferimento_2": "voce 2.2.13",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

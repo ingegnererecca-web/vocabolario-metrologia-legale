@@ -1,0 +1,416 @@
+### LUNGHEZZA 328658 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+European Cooperation in
+Legal Metrology (WELMEC) e. V.
+Bundes allee 100 38116
+Braunschweig Germany
+Softwarová příručka
+(SMĚRNICE MID 2014/32/EU)
+Verze 2025
+WELMEC e.V., Bundesallee 100, 38116 Braunschweig, Germany.
+Phone: +49 531 592 1980 E-mail: secretary@welmec.org www.welmec.org
+[[PAGINA 2]]
+WELMEC e.V. je spolupráce institucí legální metrologie členských států
+Evropské unie a EFTA.
+Tento dokument je jednou z příruček vydávaných WELMEC e. V s cílem
+poskytnout návod výrobcům měřidel a oznámeným subjektům
+odpovědným za posuzování shody výrobků.
+Příručky mají výhradně poradenský charakter a neukládají žádná
+omezující opatření ani dodatečné technické požadavky oproti těm, které
+jsou obsaženy v příslušných směrnicích EU.
+Alternativní přístupy mohou být přijatelné, ale návody uvedené v tomto
+dokumentu jsou považovány za stanovisko WELMEC e.V. jako nejlepší
+možná praxe, která by měla být následována.
+Vydal:
+WELMEC Secretariat
+E-mail: secretary@welmec.org
+Website: www.welmec.org
+Český překlad:
+Česká metrologická společnost, úkoly PRM VII/4/RR
+[[PAGINA 3]]
+Obsah
+Předmluva ................................................................................................................ 6
+Úvod ......................................................................................................................... 7
+1 Terminologie ...................................................................................................... 8
+2 Jak tuto příručku používat ................................................................................ 16
+2.1 Celková struktura příručky .......................................................... 16
+2.2 Jak zvolit vhodné části příručky ....................................................................... 18
+2.3 Jak pracovat se skupinami požadavků ........................................ 19
+2.4 Jak pracovat s kontrolními seznamy ........................................... 20
+3 Definice tříd rizika ............................................................................................. 21
+3.1 Obecný princip ............................................................................ 21
+3.2 Popis úrovní ochrany před rizikovými faktory .............................. 21
+3.3 Odvození tříd rizika ..................................................................... 22
+3.4 Popis jednotlivých tříd rizika ........................................................ 22
+4. Základní požadavky na vestavěný software v jednoúčelových měřicích přístrojích
+(typ P) ............................................................................................................... 24
+4.1 Technický popis .......................................................................... 24
+4.2 Specifické požadavky na přístroje typu P ........................................................ 25
+4 Základní požadavky na software měřicích přístrojů využívajících univerzální
+počítač (typ U) .................................................................................................. 35
+4.1 Technický popis .......................................................................... 35
+4.2 Specifické požadavky na software přístrojů typu U ..................... 36
+6. Rozšíření O: operační systémy pro obecné použití .......................................... 45
+6.1 Technický popis ............................................................................................. 45
+6.2 Aplikace požadavků na komponenty ............................................................... 45
+6.3 Specifické požadavky na operační systémy pro obecné použití ..................... 46
+7. Rozšíření L: Uložení naměřených dat ................................................................ 54
+7.1 Technický popis .......................................................................... 54
+7.2 Specifické požadavky na software pro uložení dat ...................... 55
+8 Rozšíření T: Přenos naměřených dat komunikačními sítěmi ............................... 65
+8.1Technický popis ............................................................................................... 65
+8.2 Specifické požadavky na software pro přenos naměřených dat.. 66
+Třída rizika B ......................................................................................................... 66
+Třída rizika C ......................................................................................................... 66
+Třída rizika D ......................................................................................................... 66
+T1: Úplnost přenášených naměřených dat ............................................................. 66
+9 Rozšíření S: Oddělení softwaru ....................................................................... 73
+9.1 Technický popis .......................................................................... 73
+[[PAGINA 4]]
+9.2 Specifické požadavky na software v případě oddělení softwaru . 74
+10 Rozšíření D: Stahování legálně relevantního softwaru..................................... 77
+10.1 Technický popis .......................................................................... 77
+10.2 Specifické požadavky na software .............................................. 78
+11 Rozšíření I: Požadavky na software přístrojů konkrétního typu ........................ 82
+11.1 Struktura ..................................................................................... 82
+11.1.1 Specifické předpisy, normy a další normativní dokumenty ................................ 82
+11.1.2 Technický popis ................................................................................... 83
+11.1.3 Specifické požadavky na software ....................................................... 83
+11.1.4 Příklady legálně relevantních parametrů, funkcí a dat .......................... 84
+11.1.5 Další vlastnosti ..................................................................................... 84
+11.1.6 Přiřazení třídy rizika ............................................................................. 84
+11.2 Vodoměry .................................................................................... 85
+11.2.1 Zvláštní předpisy, normy a jiné normativní dokumenty ......................... 85
+11.2.2 Technický popis ................................................................................... 85
+11.2.3 Specifické požadavky na software (vodoměry) .................................... 86
+11.2.4 Příklady legálně relevantních parametrů, funkcí a dat .......................... 94
+11.2.5 Přiřazení třídy rizika ............................................................................. 94
+11.3 Plynoměry a přepočítávače množství plynu ................................ 96
+11.3.1 Zvláštní předpisy, normy a jiné normativní dokumenty ......................... 96
+11.3.2 Technický popis ................................................................................... 96
+11.3.3 Specifické požadavky na software ....................................................... 98
+11.3.4 Příklady legálně relevantních parametrů, funkcí a dat ........................ 105
+11.3.5 Přiřazení třídy rizika ........................................................................... 106
+11.4 Elektroměry k měření činné energie .......................................... 107
+11.4.1 Zvláštní předpisy, normy a jiné normativní dokumenty ....................... 107
+11.4.2 Technický popis ................................................................................. 107
+11.4.3 Specifické požadavky na software) .................................................... 108
+11.4.4 Příklady legálně relevantních parametrů, funkcí a dat ........................ 113
+11.4.5 Přiřazení třídy rizika ........................................................................... 113
+11.5 Měřidla tepelné energie ............................................................. 114
+11.5.1 Zvláštní předpisy, normy a jiné normativní dokumenty ....................... 114
+11.5.2 Technický popis ................................................................................. 114
+11.5.3 Specifické požadavky na software (měřidla tepelné energie) ............. 115
+11.5.4 Příklady legálně relevantních parametrů, funkcí a dat ........................ 122
+11.5.5 Přiřazení třídy rizika ........................................................................... 122
+11.6 Měřicí systémy pro kontinuální a dynamické měření množství
+kapalin jiných než voda ....................................................................................... 123
+11.6.1 Zvláštní předpisy, normy a další normativní dokumenty ..................... 123
+11.7 Váhy .......................................................................................... 131
+[[PAGINA 5]]
+11.7.1 Zvláštní předpisy, normy a jiné normativní dokumenty ....................... 131
+11.7.2 Technický popis ................................................................................. 131
+11.7.3 Specifické požadavky na software (diskontinuální a kontinuální součtové
+váhy) .................................................................................................. 132
+11.7.4 Příklady legálně relevantních parametrů, funkcí a dat ........................ 134
+11.7.5 Další vlastnosti ................................................................................... 136
+11.7.6 Přiřazení třídy rizika ........................................................................... 136
+11.8 Taxametry ................................................................................. 137
+11.8.1 Zvláštní předpisy, normy a jiné normativní dokumenty ....................... 137
+11.8.2 Technický popis ................................................................................. 137
+11.8.3 Specifické požadavky na software ..................................................... 137
+11.8.4 Příklady legálně relevantních parametrů, funkcí a dat ........................ 139
+11.8.5 Další vlastnosti ................................................................................... 140
+11.8.6 Přiřazení třídy rizika ........................................................................... 141
+11.9 Ztělesněné míry ........................................................................ 141
+11.10 Měřicí přístroje na měření rozměrů ........................................... 142
+11.11 Analyzátory výfukových plynů ................................................... 143
+11.12 Informace náležející do certifikátu ............................................. 143
+11.13 Vzor obecné části protokolu o zkoušce ..................................... 145
+11.14 Příloha 1 protokolu o zkoušce: Kontrolní seznamy pro výběr
+odpovídajících konfigurací .................................................................................. 148
+12.4 Příloha 2 protokolu o zkoušce: Kontrolní seznamy pro konkrétní technické
+konfigurace 149
+12.4.1 Kontrolní seznam základních požadavků na přístroje typu P ........................... 149
+12.4.2 Kontrolní seznam základních požadavků na přístroje typu .............................. 150
+12.4.3 Kontrolní seznam pro specifické požadavky rozšíření O ................................. 151
+12.4.4 Kontrolní seznam pro specifické požadavky rozšíření L .................................. 152
+12.4.5 Kontrolní seznam pro specifické požadavky rozšíření T .................................. 153
+12.4.6 Kontrolní seznam pro specifické požadavky rozšíření S .................................. 154
+12.4.7 Kontrolní seznam pro specifické požadavky rozšíření D .................................. 155
+12 Křížové odkazy požadavků této příručky k článkům a přílohám směrnice MID156
+12.1 Požadavky na software, odkaz na směrnici MID ....................... 156
+12.2 Interpretace článků a příloh směrnice MID s požadavky této
+příručky 159
+13 Poznámky k terminologii měření .................................................................... 163
+14 Legálně relevantní vlastnosti .................
+
+### RITAGLIO: 1 inizi trovati: [(23812, 'Měřicí data (Measurement data): Data používaná během měřicího procesu. | Poznámka:')]
+
+### RITAGLIO: 387 caratteri, 0 articoli 'Definizioni'
+Měřicí data (Measurement data): Data používaná během měřicího procesu.
+Poznámka: Měřicí data zahrnují naměřenou hodnotu veličiny, data relevantní pro
+výsledek měření a data měřicího procesu, viz kapitola 14.
+Poznámka: Naměřená hodnota veličiny a data relevantní pro výsledek měření jsou obě
+součástí výsledku měření a společně s daty měřicího procesu tvoří měřicí data, viz
+kapitola 14.
+
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 1343)
+stanovisko WELMEC e.V. jako nejlepší
+možná praxe, která by měla být následována.
+Vydal:
+WELMEC Secretariat
+E-mail: secretary@welmec.org
+Website: www.welmec.org
+Český překlad:
+Česká metrologická společnost, úkoly PRM VII/4/RR
+[[PAGINA 3]]
+Obsah
+Předmluva ................................................................................................................ 6
+Úvod ......................................................................................................................... 7
+1 Terminologie ...................................................................................................... 8
+2 Jak tuto příručku používat ................................................................................ 16
+2.1 Celková struktura příručky .......................................................... 16
+2.2 Jak zvolit vhodné části příručky ....................................................................... 18
+2.3 Jak pracovat se skupinami požadavků ........................................ 19
+2.4 Jak pracovat s kontrolními seznamy ........................................... 20
+3 Definice tříd rizika ............................................................................................. 21
+3.1 Obecný princip ............................................................................ 21
+3.2 Popis úrovní ochrany před rizikovými faktory .............................. 21
+3.3 Odvození tříd rizika ..................................................................... 22
+3.4 Popis jednotlivých tříd rizika ........................................................ 22
+4. Základní požadavky na vestavěný software v jednoúčelových měřicích přístrojích
+(typ P) ............................................................................................................... 24
+4.1 Technický popis .......................................................................... 24
+4.2 Specifické požadavky na přístroje typu P ........................................................ 25
+4 Základní požadavky na software měřicích přístrojů využívajících univerzální
+počítač (typ U) .................................................................................................. 35
+4.1 Technický popis .......................................................................... 35
+4.2 Specifické požadavky na software přístrojů typu U ..................... 36
+6. Rozšíření O: operační systémy pro obecné použití .......................................... 45
+6.1 Technický popis ............................................................................................. 45
+6.2 Aplikace požadavků na komponenty ............................................................... 45
+6.3 Specifické požadavky na operační systémy pro obecné použití ..................... 46
+7. Rozšíření L: Uložení naměřených dat ................................................................ 54
+7.1 Technický popis .......................................................................... 54
+7.2 Specifické požadavky na software pro uložení dat ...................... 55
+8 Rozšíření T: Přenos naměřených dat komunikačními sítěmi ............................... 65
+8.1Technický popis ............................................................................................... 65
+8.2 Specifické požadavky na software pro přenos naměřených dat.. 66
+Třída rizika B ......................................................................................................... 66
+Třída rizika C ......................................................................................................... 66
+Třída rizika D ......................................................................................................... 66
+T1: Úplnost přenášených naměřených dat ............................................................. 66
+9 Rozšíření S: Oddělení softwaru ....................................................................... 73
+9.1 Technický popis .......................................................................... 73
+[[PAGINA 4]]
+9.2 Specifické požadavky na software v případě oddělení softwaru . 74
+10 Rozšíření D: Stahování legálně relevantního softwaru..................................... 77
+10.1 Technický popis .......................................................................... 77
+10.2 Specifické požadavky na software .............................................. 78
+11 Rozšíření I: Požadavky na software přístrojů konkrétního typu ........................ 82
+11.1 Struktura ..................................................................................... 82
+11.1.1 Specifické předpisy, normy a další normativní dokumenty ................................ 82
+11.1.2 Technický popis ................................................................................... 83
+11.1.3 Specifické požadavky na software ....................................................... 83
+11.1.4 Příklady legálně relevantních parametrů, funkcí a dat .......................... 84
+11.
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 181232)
+aru a prostředí; měly by být zahrnuty alespoň
+následující body:
+a) jaký operační systém je použit nebo může být použit??
+b) jsou v systému kromě legálně relevantního softwaru i jiné softwarové
+aplikace?
+c) obsahuje systém nějaký software nepodléhající legální kontrole, který má
+být na základě schválení volně měněn?
+11.1.3 Specifické požadavky na software
+Tento oddíl by měl obsahovat seznam specifických požadavků na software a
+komentáře k nim. Formou by se měl podobat předchozím kapitolám.
+[[PAGINA 84]]
+11.1.4 Příklady legálně relevantních parametrů, funkcí a dat
+V tomto oddílu mohou být uvedeny příklady
+- specifických parametrů přístroje (např. jednotlivé konfigurační a kalibrační
+parametry konkrétního měřicího přístroje),
+- specifických parametrů daného typu přístroje (např. specifické parametry,
+které jsou určeny při zkoušce typu), nebo
+- legálně relevantní, specifické funkce.
+11.1.5 Další vlastnosti
+V tomto oddílu mohou být zmíněny další vlastnosti, např. konkrétní dokumentace
+požadovaná pro zkoušení daného typu (softwaru), specifické popisy a pokyny, které
+mají být dodány k certifikátům schválení typu (TEC), nebo další informace (např.
+požadavky týkající se testovatelnosti).
+11.1.6 Přiřazení třídy rizika
+V tomto oddílu by měla být definována příslušná třída rizika pro přístroje typu x. To lze
+provést dvěma způsoby:
+- obecně (s platností pro všechny kategorie příslušného typu), nebo
+- podle oblasti použití, kategorie, nebo jiných vlastností, pokud nějaké
+existují.
+[[PAGINA 85]]
+11.2 Vodoměry
+11.2.1 Zvláštní předpisy, normy a jiné normativní dokumenty
+V souladu s článkem 2 směrnice MID mohou členské státy nařídit, aby vodoměry
+používané v domácnostech, obchodech a lehkém průmyslu podléhaly směrnici MID.
+Specifické požadavky uvedené v této kapitole vycházejí pouze z přílohy MI-001.
+Doporučení a normy organizace OIML nebyly zohledněny.
+11.2.2 Technický popis
+11.2.2.1 Konfigurace hardwaru
+Vodoměry jsou obvykle jednoúčelové přístroje (v tomto dokumentu označované jako
+typ P).
+11.2.2.2 Konfigurace softwaru
+Konfigurace softwaru se liší podle výrobce, ale obvykle se předpokládá, že je
+v souladu s doporučeními uvedenými v hlavní části této příručky.
+Pro uplatnění požadavku „I1-8“ v kontrolním seznamu (12.4.1 Kontrolní seznam
+základních požadavků na přístroje typu P) by měl být požadavek P6 označen jako
+„Nerelevantní“. Kromě toho by měl být v „Poznámkách“ uveden odkaz na soulad
+s požadavkem I1-8.
+11.2.2.3 Princip měření
+Vodoměry průběžně kumulativně měří objem spotřebované vody. Zobrazují celkový
+objem spotřebované vody. Při měření se využívají různé principy.
+Měření objemu nelze opakovat.
+11.2.2.4 Detekce a řešení chyb
+Požadavek 7.1.2 přílohy III (MI-001) směrnice se zabývá elektromagnetickým rušením.
+Tento požadavek je nutné interpretovat v souvislosti s přístroji ovládanými softwarem,
+jelikož detekce rušení a náprava chyb se neobejdou bez součinnosti specifických částí
+hardwaru a specifických modulů. Z hlediska softwaru nezáleží na typu rušení (tj. zda
+se jedná o elektromagnetické, elektrické či mechanické rušení), jelikož postupy obnovy
+jsou vždy stejné. „Po ukončení vlivu elektromagnetického rušení musí vodoměr:
+• zotavit se tak, aby fungoval v mezích MPE a
+• mít zabezpečené všechny metrologické funkce a
+• umožňovat obnovení všech naměřených dat z okamžiku před tím, než došlo
+k rušení“ (viz ISO 4064-1:2014 A3, A5 a OIML R 49:2024-1 A3, A5).
+[[PAGINA 86]]
+11.2.3 Specifické požadavky na software (vodoměry)
+Třída rizika B Třída rizika C Třída rizika D
+I1-1: Obnova po chybě
+Software se musí po chybě v důsledku rušení dokázat vrátit do běžného provozu.
+Upřesnění:
+Úseky chybného provozu by měly být pro lepší evidenci označeny datovým razítkem.
+Požadovaná dokumentace:
+• Stručný popis mechanismu obnovy po chybě a kdy je tento mechanismus spuštěn.
+• Stručný popis testů provedených výrobcem
+• Stručný popis mechanismu SW obnovy po chybě (výrobcem měřidla), pokud je to
+požadováno pro SW validaci.
+Postup validace:
+Ověření na základě dokumentace:
+ Ověřte, zda realizace obnovy po chybě probíhá náležitým způsobem.
+Ověření funkčnosti:
+ Ověřte správné fungování při působení definovaných vlivů a vyvolaných chyb.
+Příklad přijatelného řešení:
+Cyklicky vykonávaný podprogram mikroprocesoru nuluje hlídací mechanismus hardwaru, a brání tak
+jeho spuštění. Pokud některá funkce nebyla vykonána nebo pokud dokonce dojde k uvíznutí
+mikroprocesoru v jakékoliv nekonečné smyčce, nedojde k vynulování hlídacího mechanismu a hlídací
+mechanismus se tedy po určité době spustí.
+Třída rizika B Třída rizika C Třída rizika D
+I1-2: Legálně nerelevantní software a dynamické chování
+Legálně nerelevantní software nesmí nežádoucím způsobem ovlivňovat dynamiku procesu měření.
+Upřesnění:
+Tento doplňující požadavek má zajistit, že při použití měřicích přístrojů v reálném čase nedojde k
+nežádoucímu ovlivnění dynamického chování legálně relevantního softwaru legálně nerelevantním
+softwarem, tj. že zdroje legálně relevantního softwaru nebudou nežádoucím způsob
+
+### PRIMA OCCORRENZA DI 'n. 93' (pos 198036)
+řidle) nebo
+ cyklickým průchodem přes jednotlivé módy zobrazení.
+Avšak při používání více módů zobrazení musí být zřejmé, který displej je primární a musí být
+jasné, jak vyčíst hodnoty a nesmí dojít k nejednoznačnostem s ohledem k rozdílným módům
+zobrazení (viz I1-7).
+Poznámka: Není ve shodě se základními požadavky směrnice 2014/32/EU (MID), článkem 7.6
+Přílohy I, pokud organizace provádějící ověření, dozorový orgán či oznámený subjekt musí žádat
+výrobce o speciální zařízení či software.
+[[PAGINA 93]]
+
+[[PAGINA 94]]
+Třída rizika B Třída rizika C Třída rizika D
+I1-10: Test displeje
+Pro ověření správné funkčnosti všech segmentů displeje, je třeba, aby bylo možné spustit test
+displeje.
+Upřesnění:
+Test displeje musí být ve shodě s ISO 4064:
+ Měřidlo musí poskytnout možnost vizuální kontroly celého displeje s následujícími náležitostmi:
+1) sedmi-segmentový displej: zobrazit všechny elementy (např. “osmičkový” test);
+2) sedmi-segmentový displej: vynulování všech prvků (“mezerový” test);
+3) grafický displej: ekvivalentní test demonstrující, že chyba displeje nezpůsobí mylnou
+interpretaci výsledku
+ Každý krok sekvence musí trvat aspoň 1 s..
+Požadovaná dokumentace:
+Popis testu displeje a objasnění, jak iniciovat tento test.
+Postup validace:
+Iniciujte test displeje a zkontrolujte, zda je možné vizuálně celý displej zkontrolovat.
+Příklad přijatelného řešení:
+Test displeje je iniciován speciálním příkazem uživatelského rozhraní (viz P3/U3, např.: tlačítky
+přístroje) nebo je součástí cyklické procedury, která zobrazuje rozdílné módy zobrazení.
+11.2.4 Příklady legálně relevantních parametrů, funkcí a dat
+Přístup k prostředkům pro úpravu softwaru, a/nebo nastavení parametrů, které
+ovlivňují stanovení výsledků měření, musí být zabezpečen.5
+Parametr Chráněný Nastavitelný Poznámka
+Kalibrační faktor x
+Linearizační faktor x
+Legálně relevantní X
+konfigurace registrů
+Nastavení: X
+ Korekce
+ Interpolace křivky
+Další relevantní para- X
+metry, které ovlivňují či
+by mohly ovlivnit
+výsledek měření
+Stahování legálně x
+relevantního softwaru
+11.2.5 Přiřazení třídy rizika
+Následující třída rizika je považována za vhodnou a měla by být použita, pokud jsou
+prováděny zkoušky softwaru založené na této příručce pro (softwarově řízený)
+vodoměr:
+Další pokyny týkající se zajištění vodoměru jsou uvedeny v příručce WELMEC Guide 13.3.
+[[PAGINA 95]]
+- Třída rizika C pro přístroje typu P
+[[PAGINA 96]]
+11.3 Plynoměry a přepočítávače množství plynu
+11.3.1 Zvláštní předpisy, normy a jiné normativní dokumenty
+Specifické požadavky této kapitoly jsou založeny na příloze IV směrnice MID,
+Plynoměry a přepočítávače množství plynu (MI-002).
+Pokud jde o zabezpečení plynoměrů a přepočítávačů množství plynu, lze se řídit i
+příručkou WELMEC 11.3.
+Zvláštní návod ve vztahu k plynovému chromatografu připojenému jako živé čidlo
+EVCD lze najít v příručce WELMEC 11.1.
+Další pokyny nebo aktualizace týkající se konkrétních pokynů pro plynoměry a
+přepočítávače množství plynu lze najít na webu WELMEC.
+Národní právní předpisy týkající se doplňkových funkcí, doporučení OIML, (EN)
+harmonizované normy a (IEC) normy nebyly brány v úvahu.
+11.3.2 Technický popis
+11.3.2.1 Konfigurace hardwaru
+Plynoměry a přepočítávací zařízení jsou obvykle samostatné hardwarové jednotky.
+Indikátory nebo kalkulátory plynoměrů a přepočítávačů množství plynu mohou mít
+jedno nebo více rozhraní pro připojení externích senzorů.
+V případě, že je plynový chromatograf připojen jako živé čidlo k EVCD, GC ovlivňuje
+výsledek měření EVCD (základní objem), a proto by mělo být součástí procesu
+posuzování shody.
+11.3.2.2 Konfigurace softwaru
+Konfigurace softwaru se liší podle výrobce, ale obvykle se předpokládá, že je v souladu
+s doporučeními uvedenými v hlavní části této příručky.
+11.3.2.3 Princip měření
+Plynoměry průběžně kumulativně měří objem či hmotnost proteklé měřidlem.
+Přepočítávače množství plynu mohou být použity k přepočtu objemu na základní
+podmínky.
+Měření objemu je neopakovatelné.
+11.3.2.4 Detekce a řešení chyb
+Požadavek směrnice MID, Příloha IV Plynoměry a přepočítávače množství plynu (MI-
+002), článek 3.1 se zabývá přípustným rušením. Z hlediska softwaru nezáleží na typu
+rušení (tj. zda se jedná o elektromagnetické, elektrické či mechanické rušení atd.):
+postupy obnovy jsou vždy stejné.
+• Po prodělaném rušení musí být plynoměr opět:
+• navrácen do provozu v mezích MPE a
+• mít zabezpečeny všechny měřicí funkce a
+• musí umožnit obnovu všech hodnot naměřených bezprostředně před rušením.
+Viz článek 3.1.2 směrnice MID, Příloha IV Plynoměry a přepočítávače množství plynu
+(MI-002).
+• Elektronické přepočítávací zařízení musí být schopno detekovat, že pracuje mimo
+provozní rozsah(y) uvedený výrobcem pro parametry, které jsou relevantní pro
+přesnost měření. V takovém případě přepočítávací zařízení musí zastavit načítání
+přepočítaného množství a může sčítat separátně přepočítané množství za dobu, kdy
+zařízení pracuje mimo provozní rozsah(y).
+[[PAGINA 97]]
+Viz článek 9.1 směrnice MID, Příloha IV Plynoměry a

@@ -8,7 +8,84 @@
   "ambiti": [
     "Errori e tolleranze"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008",
+      "riferimento": "Annex B, voce \"random error\"",
+      "pagina": 49,
+      "estratto_fonte": {
+        "prima": "be confused with absolute value of error, which is the modulus of the error. [VIM:1993, definition 3.10] Guide Comment: If the result of a measurement depends on the values of quantities other than the measurand, the errors of the measured values of these quantities contribute to the error of the result of the measurement. Also see the Guide Comment to B.2.22 and to B.2.3. B.2.20 relative error error of measurement divided by a true value of the measurand NOTE Since a true value cannot be determined, in practice a conventional true value is used [see VIM:1993, definitions 1.19 (B.2.3) and 1.20 (B.2.4)]. [VIM:1993, definition 3.12] Guide Comment: See the Guide Comment to B.2.3.",
+        "definizione": "B.2.21 random error result of a measurement minus the mean that would result from an infinite number of measurements of the same measurand carried out under repeatability conditions NOTE 1 Random error is equal to error minus systematic error. NOTE 2 Because only a finite number of measurements can be made, it is possible to determine only an estimate of random error. [VIM:1993, definition 3.13] Guide Comment: See the Guide Comment to B.2.22.",
+        "dopo": "B.2.22 systematic error mean that would result from an infinite number of measurements of the same measurand carried out under repeatability conditions minus a true value of the measurand NOTE 1 Systematic error is equal to error minus random error. NOTE 2 Like true value, systematic error and its causes cannot be completely known. NOTE 3 For a measuring instrument, see “bias” (VIM:1993, definition 5.25). [VIM:1993, definition 3.14] Guide Comment: The error of the result of a measurement (see B.2.19) may often be considered as arising from a number of random and systematic effects that contribute individual components of error to the error of the result. Also see the Guide Comment to B.2.19",
+        "posizione_caratteri": [
+          11671,
+          12118
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "B.2.21 random error result of a measurement minus the mean that would result from an infinite number of measurements of the same measurand carried out under repeatability conditions NOTE 1 Random error is equal to error minus systematic error. NOTE 2 Because only a finite number of measurements can be made, it is possible to determine only an estimate of random error. [VIM:1993, definition 3.13] Guide Comment: See the Guide Comment to B.2.22.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "B.2.21 errore casuale risultato di una misurazione meno la media che si otterrebbe da un numero infinito di misurazioni dello stesso misurando eseguite in condizioni di ripetibilità NOTA 1 L'errore casuale è uguale all'errore meno l'errore sistematico. NOTA 2 Poiché si può eseguire solo un numero finito di misurazioni, è possibile determinare solo una stima dell'errore casuale. [VIM:1993, definizione 3.13] Commento della Guida: vedi il commento della Guida a B.2.22.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"random error(s)\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "-foot standards. [3.33] proving indicator. – The test hand or pointer of the proving or leak-test circle on the meter register or index. [3.33, 3.36.] R “r” factor. – A computation for determining the suitability of a vehicle scale for weighing vehicles with varying axle configurations. The factor was derived by dividing the weights in FHWA Federal Highway Bridge Gross Weight Table B by 34 000 lbs. (The resultant factors are contained in Table UR.3.2.1.) [2.20] radio frequency interference (RFI). – Radio frequency interference is a type of electrical disturbance that, when introduced into electronic and electrical circuits, may cause deviations from the normally expected performance. [1.10]",
+        "definizione": "random error(s). – The sample standard deviation of the error (indicated values) for a number of consecutive automatic weighings of a load, or loads, passed over the load receptor, shall be expressed mathematically as: 1 1 ⎛ (∑X i )2⎞ s= − X or s= 2− ∑( Xi )2 ⎜ ∑ Xi ⎟ n−1 n−1⎝ n ⎠ where: X = error of a load indication n = the number of loads [2.24]",
+        "dopo": "ranges, weight. – See “weight ranges.” [2.20] rated capacity. – The rate of flow in cubic meters per hour of a hydrocarbon gas vapor-measuring device as recommended by the manufacturer. This rate of flow should cause a pressure drop across the meter not exceeding ½-inch water column. [3.33] rated scale capacity. – That value representing the weight that can be delivered by the device in one hour. [2.21] ratio test. – A test to determine the accuracy with which the actual multiple of a scale agrees with its designed multiple. This test is used for scales employing counterpoise weights and is made with standard test weights substituted in all cases for the weights commercially used on the scal",
+        "posizione_caratteri": [
+          97323,
+          97674
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "random error(s). – The sample standard deviation of the error (indicated values) for a number of consecutive automatic weighings of a load, or loads, passed over the load receptor, shall be expressed mathematically as: 1 1 ⎛ (∑X i )2⎞ s= − X or s= 2− ∑( Xi )2 ⎜ ∑ Xi ⎟ n−1 n−1⎝ n ⎠ where: X = error of a load indication n = the number of loads [2.24]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "errore/i casuale/i. – Lo scarto tipo campionario dell'errore (valori indicati) per un certo numero di pesature automatiche consecutive di un carico, o di carichi, fatti passare sul ricettore del carico, si esprime matematicamente come: 1 1 ⎛ (∑X i )2⎞ s= − X oppure s= 2− ∑( Xi )2 ⎜ ∑ Xi ⎟ n−1 n−1⎝ n ⎠ dove: X = errore dell'indicazione di un carico n = numero di carichi [2.24]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il risultato di una misura meno la media che si otterrebbe da un numero infinito di misure dello stesso misurando in condizioni di ripetibilità.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +117,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008 (Annex B, voce \"random error\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"random error(s)\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -66,6 +155,71 @@
   "alias_altre_lingue": {
     "en": [
       "random error(s)"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.09,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "1993",
+          "all",
+          "commento",
+          "condizioni",
+          "definizione",
+          "determinare",
+          "eseguire",
+          "eseguite",
+          "finito",
+          "guida",
+          "infinito",
+          "media",
+          "meno",
+          "misurando",
+          "misurazione",
+          "misurazioni",
+          "nota",
+          "otterrebbe",
+          "poiche",
+          "possibile",
+          "puo",
+          "ripetibilita",
+          "risultato",
+          "sistematico",
+          "solo"
+        ],
+        "solo_nella_seconda": [
+          "automatiche",
+          "campionario",
+          "carichi",
+          "carico",
+          "certo",
+          "consecutive",
+          "dove",
+          "esprime",
+          "fatti",
+          "indicati",
+          "indicazione",
+          "matematicamente",
+          "oppure",
+          "passare",
+          "pesature",
+          "ricettore",
+          "scarto",
+          "tipo",
+          "valori"
+        ],
+        "termine": "random-error",
+        "fonte_1": "jcgm-100-2008",
+        "riferimento_1": "Annex B, voce \"random error\"",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"random error(s)\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "estero",
+        "verificate": true
+      }
     ]
   }
 }

@@ -1,72 +1,698 @@
 {
- "id": "protezione-del-software",
- "termine": "protezione del software",
- "termini_altre_lingue": {
-  "en": "software protection",
-  "es": "Protección del software"
- },
- "sigle": [],
- "ambiti": [
-  "Software degli strumenti"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È la protezione del software o dei dati dello strumento con mezzi hardware o software contro modifiche non autorizzate.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve a fare per il software quello che il sigillo fa per la meccanica.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T10:17:13+00:00",
-   "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIML, significato e scopo; la definizione ufficiale arriva dal programma"
+  "id": "protezione-del-software",
+  "termine": "protezione del software",
+  "termini_altre_lingue": {
+    "en": "software protection",
+    "es": "Protección del software"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+  "sigle": [],
+  "ambiti": [
+    "Software degli strumenti"
+  ],
+  "definizioni": [
+    {
+      "fonte_id": "es-rd-244-2016",
+      "riferimento": "Definiciones, voce \"Protección del software\"",
+      "pagina": 91,
+      "estratto_fonte": {
+        "prima": "os de dispositivo están compuestos por los parámetros de ajuste y los parámetros de configuración (p. ej., valor máximo, valor mínimo, unidades de medida, número de serie y otros conceptos semejantes. l) Parámetro específico del tipo: parámetro legalmente relevante cuyo valor es igual en todos los instrumentos de ese tipo, por ejemplo: versión del software, modelo. Los parámetros específicos del tipo forman parte del software. m) Parámetro legalmente relevante: parámetro de un instrumento de medida o de un subconjunto sometido a control metrológico. Se pueden distinguir los siguientes parámetros legalmente relevantes: parámetros específicos del tipo y parámetros específicos del dispositivo.",
+        "definizione": "n) Protección del software: método que permita asegurar la integridad del software legalmente relevante del instrumento de medida, mediante precintos físicos o lógicos.",
+        "dopo": "ñ) Registro de sucesos: registro que permite conservar los datos relativos a las actualizaciones de software o cambio de parámetros. Sirve como precinto lógico y como medio para supervisar éstos. o) Separación del software: separación inequívoca del software entre el legalmente relevante y el que no lo es. Si no hay separación de software, todo el software en conjunto se considera legalmente relevante. p) Software legalmente relevante: programas informáticos, datos, registros y parámetros pertenecientes a un instrumento de medida o subconjunto que definen o satisfacen funciones que están sujetas a control metrológico. Estas funciones son aquellas que contribuyen al cálculo de los valores de",
+        "posizione_caratteri": [
+          343791,
+          343960
+        ]
+      },
+      "lingua": "es",
+      "testo_verbatim": "n) Protección del software: método que permita asegurar la integridad del software legalmente relevante del instrumento de medida, mediante precintos físicos o lógicos.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Protezione del software: metodo che consente di assicurare l'integrità del software legalmente rilevante dello strumento di misura, mediante sigilli fisici o logici.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.boe.es/buscar/pdf/2016/BOE-A-2016-5530-consolidado.pdf",
+        "sha256_documento": "ee6f8e34b20cbad674dc70e11f3531d56508dd013a6742f4bd5137d21d33fc8f"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"software protection\"",
+      "pagina": 16,
+      "estratto_fonte": {
+        "prima": "fication can be checked on an instrument whilst in use, see 6.2.1. software interface program code and dedicated data domain; receiving, filtering, or transmitting data between software modules Note 1: A software interface is not necessarily legally relevant. Note 2: A software interface is an interface between two or more software modules, used to exchange data and transmit commands. [OIML V 1:2022, 6.03] software module software entity such as a program, subroutine, library, parameter or data set, and other objects including their data domains that may be in relationship with other entities Note: The software of measuring instruments consists of one or more software modules.",
+        "definizione": "software protection protection of measuring instrument or component software or data domain by a hardware or software implemented seal with the intention of making an intervention impossible or evident",
+        "dopo": "Examples: 1) A hardware seal on a measuring instrument’s housing needs to be removed, damaged or broken to obtain access to change software. 2) A software seal in a measuring instrument records events, i.e. either a non-resettable counter is incremented each time an event occurs, see 3.2.21, or a data file, containing timestamped information, records the event, see 3.2.1. 3) The interface of a measuring instrument is physically sealed, so that accessing that interface can only be achieved by breaking, removing or damaging the seal. Note: See 6.2.3.5. adapted from [OIML V 1:2022, 6.04] software separation separation of the software in measuring instruments, which can be divided into legally r",
+        "posizione_caratteri": [
+          19554,
+          19756
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "software protection protection of measuring instrument or component software or data domain by a hardware or software implemented seal with the intention of making an intervention impossible or evident",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "protezione software dello strumento di misura o del software dei componenti o del dominio dei dati da parte di un hardware o software implementato sigillo con l'intenzione di rendere un intervento impossibile o evidente",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r021",
+      "riferimento": "voce 2.2.8.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "taximeter only. They are fixed at type approval of the taximeter. Examples of type-specific parameters include software identification and parameters used for fare calculation and rounding. 2.2.8.3 Device-specific parameter Legally relevant parameter that depends on the individual taximeter. Such parameters comprise adjustment and configuration parameters. They are adjustable or selectable only in a service mode of the taximeter and may be classified as those that should be secured and those that may be accessed (settable parameters). 2.2.8.4 Software identification Sequence of readable characters of software, and that is inextricably linked to the software (e.g. version number, checksum).",
+        "definizione": "2.2.8.5 Software protection Securing of measuring instrument software by a hardware or software implemented seal which has to be removed, damaged or broken to obtain access to change software.",
+        "dopo": "2.2.8.6 Software separation Software in measuring devices can be divided into a legally relevant part and a legally irrelevant part. These parts communicate via an interface. 2.2.8.7 Data storage device Storage on the instrument or external storage device used for keeping measurement data ready after completion of the measurement for subsequent legally relevant purposes. 2.2.9 Taxi identification number Numbers and/or letters identifying the taxi or the national registration number specified for the taxi. 2.2.10 Printing device (printer) Device used to produce hardcopies (printouts) of the measurement results. 2.2.11 Operating position device Device to switch the taximeter into specific oper",
+        "posizione_caratteri": [
+          17585,
+          17778
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.8.5 Software protection Securing of measuring instrument software by a hardware or software implemented seal which has to be removed, damaged or broken to obtain access to change software.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Protezione del software Messa in sicurezza del software dello strumento di misura mediante un sigillo realizzato in hardware o in software, che deve essere rimosso, danneggiato o rotto per accedere e modificare il software.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r021-e07.pdf",
+        "sha256_documento": "57ddcbaa059c8bd39c9c5ee0fda6c41b1a1e48e0c380a0da72760bde007de309"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 6.04",
+      "pagina": 37,
+      "estratto_fonte": {
+        "prima": "period of use 6. Software in legal metrology 6.01 software identification sequence of readable characters (e.g. version number, checksum) that is inextricably linked to the software or software module under consideration Note It can be checked on an instrument whilst in use. 6.02 software separation separation of the software in measuring instruments, which can be divided into a legally relevant part and a legally non-relevant part Note These parts communicate via a software interface. 6.03 software interface program code and dedicated data domain receiving, filtering, or transmitting data between software modules Note A software interface is not necessarily legally relevant.",
+        "definizione": "6.04 software protection protection of measuring instrument software or data domain by a hardware or software implemented seal Note The seal must be removed, damaged or broken to obtain access to change software.",
+        "dopo": "6.05 audit trail continuous data file containing a time stamped information record of events, e.g. changes in the values of the parameters of a device or software updates, or other activities that are legally relevant and which may influence the metrological characteristics 6.06 event action in which a modification of a measuring instrument parameter, adjustment factor or update of software module is made 6.07 storage device device used for storing measurement data after completion of the measurement and keeping it available for later legally relevant purposes (e.g. the conclusion of a commercial transaction) 6.08 user interface interface that enables information to be interchanged between t",
+        "posizione_caratteri": [
+          40600,
+          40827
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "6.04 software protection protection of measuring instrument software or data domain by a hardware or software implemented seal",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "protezione del software protezione del software o dell'area dati di uno strumento di misura mediante un sigillo realizzato in hardware o in software",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-2-3",
+      "riferimento": "voce 2.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ight value in internal resolution VV status signals (eg. zero indication, VV stability of equilibrium) 2.2 Changes of software Unintentional changes Changes of program parts or data subject to legal control that are unintentionally performed by the user of the instrument. Intentional changes with common software tools Changes of the legally relevant software that are performed using functions of its own or software tools and know-how commonly available to the general public. Intentional changes with special software tools Manipulation or simulation of the legally relevant software that is performed using software tools and know-how not commonly available to the general public.",
+        "definizione": "2.3 Protection of software Protected software Software, including type- and device-specific parameters, a change of which either is not possible or is detected and made evident, e.g by an audit trail. Audit trail („Footprint“) An electronic count and/or information record of the changes to the device-specific parameters. An audit trail can be realised eg. as an ‘Event counter’ or as an ‘Event logger’. Event counter A non-resettable counter that increments once each time a special operational mode of the instrument is entered and one or more changes are made to device-specific parameters. Event logger A file containing a series of records where each record contains the number from the event counter corresponding to the change to a device-specific parameter, the identification of the parameter that was changed, the time and date when the parameter was changed and the new value of the parameter.",
+        "dopo": "3 Software requirements 3.1 Protection of the legally relevant software The legally relevant software shall be protected against intentional changes with common software tools. Note 1 The program parts and data of the legally relevant software will be regarded as sufficiently protected against unintentional changes if the above requirement is met. Note 2 The protection against intentional changes with special software tools is not the object of these requirements, as those changes are considered as criminal actions which are covered by existing laws. Note 3 It can normally be assumed that it is not possible to influence legally relevant data - especially processed variable values - as long a",
+        "posizione_caratteri": [
+          16210,
+          17116
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3 Protection of software Protected software Software, including type- and device-specific parameters, a change of which either is not possible or is detected and made evident, e.g by an audit trail. Audit trail („Footprint“) An electronic count and/or information record of the changes to the device-specific parameters. An audit trail can be realised eg. as an ‘Event counter’ or as an ‘Event logger’. Event counter A non-resettable counter that increments once each time a special operational mode of the instrument is entered and one or more changes are made to device-specific parameters. Event logger A file containing a series of records where each record contains the number from the event counter corresponding to the change to a device-specific parameter, the identification of the parameter that was changed, the time and date when the parameter was changed and the new value of the parameter.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Protezione del software Software protetto Software, compresi i parametri specifici del tipo e del dispositivo, la cui modifica non è possibile oppure è rilevata e resa evidente, ad es. da un registro degli eventi. Registro degli eventi (\"Impronta\") Conteggio elettronico e/o registrazione di informazioni sulle modifiche ai parametri specifici del dispositivo. Un registro degli eventi può essere realizzato ad es. come \"contatore di eventi\" o come \"registro di eventi\". Contatore di eventi Contatore non azzerabile che aumenta di uno ogni volta che si entra in un modo di funzionamento speciale dello strumento e si apportano una o più modifiche ai parametri specifici del dispositivo. Registro di eventi File contenente una serie di registrazioni, in cui ogni registrazione contiene il numero del contatore di eventi corrispondente alla modifica di un parametro specifico del dispositivo, l'identificazione del parametro modificato, l'ora e la data della modifica e il nuovo valore del parametro.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/2.3/WELMEC_Guide_2.3_v2005_Issue_3.pdf",
+        "sha256_documento": "ec2ec10226f0fcf29ae438e8240a32b170a5eea4539f3d9dcc8715df179f94ed"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.289,
+        "dubbio": true,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È la protezione del software o dei dati dello strumento con mezzi hardware o software contro modifiche non autorizzate.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
   },
-  {
-   "quando": "2026-12-17T21:17:42+00:00",
-   "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+  "scopo": {
+    "testo": "Serve a fare per il software quello che il sigillo fa per la meccanica.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
   },
-  {
-   "quando": "2026-12-18T01:55:06+00:00",
-   "cosa": "controllo di qualità: agganciata la definizione nazionale «Protección del software» (es) a questa scheda, stesso concetto"
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T10:17:13+00:00",
+      "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIML, significato e scopo; la definizione ufficiale arriva dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-17T21:17:42+00:00",
+      "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T01:55:06+00:00",
+      "cosa": "controllo di qualità: agganciata la definizione nazionale «Protección del software» (es) a questa scheda, stesso concetto"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-24T00:06:40+00:00",
+      "cosa": "aggiunta definizione da es-rd-244-2016 (Definiciones, voce \"Protección del software\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"software protection\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r021 (voce 2.2.8.5)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 6.04)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-2-3 (voce 2.3)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "esempi": {
+    "voci": [
+      "In un tassametro, il software si può cambiare solo rompendo un sigillo sulla custodia: questa è la protezione del software."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
   },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+  "importanza": {
+    "testo": "Impedisce che il software dello strumento venga modificato di nascosto, o fa sì che la modifica si veda.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "es": [
+      "Protección del software"
+    ],
+    "en": [
+      "Protection of software"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.198,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "assicurare",
+          "consente",
+          "fisici",
+          "integrita",
+          "legalmente",
+          "logici",
+          "mediante",
+          "metodo",
+          "rilevante",
+          "sigilli"
+        ],
+        "solo_nella_seconda": [
+          "componenti",
+          "dati",
+          "dominio",
+          "evidente",
+          "hardware",
+          "implementato",
+          "impossibile",
+          "intenzione",
+          "intervento",
+          "parte",
+          "rendere",
+          "sigillo"
+        ],
+        "termine": "protezione-del-software",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Protección del software\"",
+        "fonte_2": "oiml-d31",
+        "riferimento_2": "3 Terms and definitions, voce \"software protection\"",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.268,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "assicurare",
+          "consente",
+          "fisici",
+          "integrita",
+          "legalmente",
+          "logici",
+          "metodo",
+          "rilevante",
+          "sigilli"
+        ],
+        "solo_nella_seconda": [
+          "accedere",
+          "danneggiato",
+          "deve",
+          "essere",
+          "hardware",
+          "messa",
+          "modificare",
+          "realizzato",
+          "rimosso",
+          "rotto",
+          "sicurezza",
+          "sigillo"
+        ],
+        "termine": "protezione-del-software",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Protección del software\"",
+        "fonte_2": "oiml-r021",
+        "riferimento_2": "voce 2.2.8.5",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.332,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "assicurare",
+          "consente",
+          "fisici",
+          "integrita",
+          "legalmente",
+          "logici",
+          "metodo",
+          "rilevante",
+          "sigilli"
+        ],
+        "solo_nella_seconda": [
+          "area",
+          "dati",
+          "dell",
+          "hardware",
+          "realizzato",
+          "sigillo"
+        ],
+        "termine": "protezione-del-software",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Protección del software\"",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 6.04",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.066,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "assicurare",
+          "consente",
+          "fisici",
+          "integrita",
+          "legalmente",
+          "logici",
+          "mediante",
+          "metodo",
+          "misura",
+          "rilevante",
+          "sigilli"
+        ],
+        "solo_nella_seconda": [
+          "apportano",
+          "aumenta",
+          "azzerabile",
+          "compresi",
+          "contatore",
+          "conteggio",
+          "contenente",
+          "contiene",
+          "corrispondente",
+          "data",
+          "dispositivo",
+          "elettronico",
+          "entra",
+          "essere",
+          "eventi",
+          "evidente",
+          "file",
+          "funzionamento",
+          "identificazione",
+          "impronta",
+          "informazioni",
+          "modifica",
+          "modificato",
+          "modifiche",
+          "modo"
+        ],
+        "termine": "protezione-del-software",
+        "fonte_1": "es-rd-244-2016",
+        "riferimento_1": "Definiciones, voce \"Protección del software\"",
+        "fonte_2": "welmec-guida-2-3",
+        "riferimento_2": "voce 2.3",
+        "categoria_1": "estero",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.269,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "componenti",
+          "dati",
+          "dominio",
+          "evidente",
+          "implementato",
+          "impossibile",
+          "intenzione",
+          "intervento",
+          "parte",
+          "rendere"
+        ],
+        "solo_nella_seconda": [
+          "accedere",
+          "danneggiato",
+          "deve",
+          "essere",
+          "mediante",
+          "messa",
+          "modificare",
+          "realizzato",
+          "rimosso",
+          "rotto",
+          "sicurezza"
+        ],
+        "termine": "protezione-del-software",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"software protection\"",
+        "fonte_2": "oiml-r021",
+        "riferimento_2": "voce 2.2.8.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.362,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "componenti",
+          "dominio",
+          "evidente",
+          "implementato",
+          "impossibile",
+          "intenzione",
+          "intervento",
+          "parte",
+          "rendere"
+        ],
+        "solo_nella_seconda": [
+          "area",
+          "dell",
+          "mediante",
+          "realizzato"
+        ],
+        "termine": "protezione-del-software",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"software protection\"",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 6.04",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.062,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "componenti",
+          "dati",
+          "dominio",
+          "hardware",
+          "implementato",
+          "impossibile",
+          "intenzione",
+          "intervento",
+          "misura",
+          "parte",
+          "rendere",
+          "sigillo"
+        ],
+        "solo_nella_seconda": [
+          "apportano",
+          "aumenta",
+          "azzerabile",
+          "compresi",
+          "contatore",
+          "conteggio",
+          "contenente",
+          "contiene",
+          "corrispondente",
+          "data",
+          "dispositivo",
+          "elettronico",
+          "entra",
+          "essere",
+          "eventi",
+          "file",
+          "funzionamento",
+          "identificazione",
+          "impronta",
+          "informazioni",
+          "modifica",
+          "modificato",
+          "modifiche",
+          "modo",
+          "numero"
+        ],
+        "termine": "protezione-del-software",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"software protection\"",
+        "fonte_2": "welmec-guida-2-3",
+        "riferimento_2": "voce 2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.494,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "accedere",
+          "danneggiato",
+          "deve",
+          "essere",
+          "messa",
+          "modificare",
+          "rimosso",
+          "rotto",
+          "sicurezza"
+        ],
+        "solo_nella_seconda": [
+          "area",
+          "dati",
+          "dell"
+        ],
+        "termine": "protezione-del-software",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.5",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 6.04",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.08,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accedere",
+          "danneggiato",
+          "deve",
+          "hardware",
+          "mediante",
+          "messa",
+          "misura",
+          "modificare",
+          "rimosso",
+          "rotto",
+          "sicurezza",
+          "sigillo"
+        ],
+        "solo_nella_seconda": [
+          "apportano",
+          "aumenta",
+          "azzerabile",
+          "compresi",
+          "contatore",
+          "conteggio",
+          "contenente",
+          "contiene",
+          "corrispondente",
+          "data",
+          "dispositivo",
+          "elettronico",
+          "entra",
+          "eventi",
+          "evidente",
+          "file",
+          "funzionamento",
+          "identificazione",
+          "impronta",
+          "informazioni",
+          "modifica",
+          "modificato",
+          "modifiche",
+          "modo",
+          "numero"
+        ],
+        "termine": "protezione-del-software",
+        "fonte_1": "oiml-r021",
+        "riferimento_1": "voce 2.2.8.5",
+        "fonte_2": "welmec-guida-2-3",
+        "riferimento_2": "voce 2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.077,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "area",
+          "dati",
+          "dell",
+          "hardware",
+          "mediante",
+          "misura",
+          "sigillo"
+        ],
+        "solo_nella_seconda": [
+          "apportano",
+          "aumenta",
+          "azzerabile",
+          "compresi",
+          "contatore",
+          "conteggio",
+          "contenente",
+          "contiene",
+          "corrispondente",
+          "data",
+          "dispositivo",
+          "elettronico",
+          "entra",
+          "essere",
+          "eventi",
+          "evidente",
+          "file",
+          "funzionamento",
+          "identificazione",
+          "impronta",
+          "informazioni",
+          "modifica",
+          "modificato",
+          "modifiche",
+          "modo"
+        ],
+        "termine": "protezione-del-software",
+        "fonte_1": "oiml-v1-2022",
+        "riferimento_1": "voce 6.04",
+        "fonte_2": "welmec-guida-2-3",
+        "riferimento_2": "voce 2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
   }
- ],
- "esempi": {
-  "voci": [
-   "In un tassametro, il software si può cambiare solo rompendo un sigillo sulla custodia: questa è la protezione del software."
-  ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Impedisce che il software dello strumento venga modificato di nascosto, o fa sì che la modifica si veda.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "es": [
-   "Protección del software"
-  ],
-  "en": [
-   "Protection of software"
-  ]
- }
 }

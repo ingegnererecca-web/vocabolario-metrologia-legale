@@ -6,7 +6,84 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r126-1",
+      "riferimento": "voce 3.2.13",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "the measurement process, etc.) These significant defects could be for example • events that otherwise will result in significant faults, and/or • incorrect functioning of a specific device of the measuring instrument, and/or • disturbed communication between specific devices of the measuring instrument. 3.2.12 standard measurement cycle the measurement cycle of an EBA consists of all steps necessary to obtain a valid result, from starting the measurement, sampling, analysing, internal control procedures, calculation, and displaying the result Note: Since national authorities may define specific measurement cycles for their country, “standard” refers to the respective country.",
+        "definizione": "3.2.13 drift (adapted from OIML V 2-200, 4.21) [2] continuous or incremental change over time in indication, due to changes in metrological properties of a measuring instrument",
+        "dopo": "3.2.14 memory effect effect on the true alcohol concentration of the sample caused by previous samples 3.2.15 plateau of alcohol concentration time period during exhalation when the alcohol content is considered to reach a nearly stable value Note: Plateau of alcohol concentration is described in R 126-2, Annex A.4. 3.3 Software terms 3.3.1 authenticity (OIML D 31, 3.1.3) [5] result of the process of authentication (passed or failed) 3.3.2 authentication (OIML D 31, 3.1.2) [5] checking of the declared or alleged identity of a user, process, or measuring instrument Note: This may be necessary when checking that downloaded software originates from the owner of the certificate. 3.3.3 cryptograp",
+        "posizione_caratteri": [
+          22207,
+          22384
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.2.13 drift (adapted from OIML V 2-200, 4.21) [2] continuous or incremental change over time in indication, due to changes in metrological properties of a measuring instrument",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "deriva (adattato da OIML V 2-200, 4.21) [2] variazione continua o a scatti nel tempo dell'indicazione, dovuta a variazioni delle proprietà metrologiche di uno strumento di misura",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r126-1-e21_update26.pdf",
+        "sha256_documento": "559f0278751a0aa342820fb50523775e654eae39e444869e5c3c282841cd5994"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r140",
+      "riferimento": "voce T.2.18",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ect to the test. T.2.17.3 For CVDDs Fault, the magnitude of which is greater than one fifth of the magnitude of the maximum permissible error for the calorific value. However a fault, the magnitude of which is smaller than 2 scale intervals of the CVDD is never considered as a significant fault. Note: For CVDDs this concept applies to the whole device. T.2.17.4 The following faults are not considered as significant: ▪ faults resulting from simultaneous causes independent from each other within the instrument itself or within its checking facility; ▪ temporary faults resulting from momentary indication variations, but which cannot be interpreted, stored or transmitted as measurement results.",
+        "definizione": "T.2.18 Drift (VIM 5.16) Slow change in a metrological characteristic of a measuring instrument.",
+        "dopo": "T.2.19 Installation effect Any difference in performance of the metering module arising between the calibration under ideal conditions and actual conditions of use. This difference may be caused by different flow conditions due to velocity profile, perturbations, or by different working regimes (pulsation, intermittent flow, alternating flow, vibrations, etc.). T.2.20 Weighted mean error (WME) Weighted combination of errors of a meter or a metering module. The WME is used to adjust the error curve as close as possible to zero. The WME is calculated as follows: n ∑k i ×E i i=1 WME = n ∑k i i=1 Where: ▪ n greater than or equal to 6 being the number of measurements i performed at",
+        "posizione_caratteri": [
+          31085,
+          31181
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.2.18 Drift (VIM 5.16) Slow change in a metrological characteristic of a measuring instrument.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Drift (VIM 5.16) Slow change in una caratteristica metrologica di uno strumento di misura.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r140-e07.pdf",
+        "sha256_documento": "ca1ce229561613b9e825fbcb11e0c5ef95e86ab1970e2cc7f1f003d55d3bd120"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -18,6 +95,18 @@
     {
       "quando": "2026-12-18T01:45:05+00:00",
       "cosa": "controllo di qualità: unita la vecchia scheda drift-adapted-from-oiml-v-2-200-4-21-2 (stesso termine, nome cambiato quando il lettore ha pulito il nome)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r126-1 (voce 3.2.13)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r140 (voce T.2.18)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "significato_semplice": {
@@ -46,5 +135,53 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "deriva",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.129,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "200",
+          "adattato",
+          "continua",
+          "dell",
+          "deriva",
+          "dovuta",
+          "indicazione",
+          "metrologiche",
+          "oiml",
+          "proprieta",
+          "scatti",
+          "tempo",
+          "variazione",
+          "variazioni"
+        ],
+        "solo_nella_seconda": [
+          "caratteristica",
+          "change",
+          "drift",
+          "metrologica",
+          "slow",
+          "vim"
+        ],
+        "termine": "drift",
+        "fonte_1": "oiml-r126-1",
+        "riferimento_1": "voce 3.2.13",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.2.18",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

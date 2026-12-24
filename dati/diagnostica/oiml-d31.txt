@@ -1,0 +1,481 @@
+### LUNGHEZZA 204295 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+General requirements for software controlled
+Exigences générales pour les instruments de mesure
+I NTERNATIONAL
+D OCUMENT
+measuring instruments
+contrôlés par logiciel
+)E(
+3202
+noitidE
+D
+LMIO
+OIML D 31
+Edition 2023 (E)
+ORGANISATION INTERNATIONALE
+DE MÉTROLOGIE LÉGALE
+INTERNATIONAL ORGANIZATION
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ................................................................................................................................................ 4
+1 Introduction ................................................................................................................................ 5
+2 Scope and field of application .................................................................................................... 5
+3 Terms and definitions ................................................................................................................. 6
+4 Instructions for use of this Document in drafting OIML Recommendations ...................... 18
+5 Risk assessment ......................................................................................................................... 19
+6 Requirements for measuring instruments with respect to the software ............................... 20
+7 Type evaluation ......................................................................................................................... 49
+8 Verification of a measuring instrument .................................................................................. 61
+Annex A Bibliography (Informative) ................................................................................................ 67
+Annex B Example of a software test report (Informative) .............................................................. 70
+Annex C Remarks on measurement terminology (Informative) .................................................... 86
+Annex D Index ..................................................................................................................................... 89
+[[PAGINA 4]]
+Foreword
+The International Organisation of Legal Metrology (OIML) is a worldwide, intergovernmental
+organisation whose primary aim is to harmonise the regulations and metrological controls applied by
+the national metrological services, or related organisations, of its Member States. The main categories
+of OIML publications are:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods
+and equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are intended to
+harmonise and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are intended to
+give guidelines for the application of certain requirements to legal metrology; and
+• International Basic Publications (OIML B), which define the operating rules of the various
+OIML structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from the Member States.
+Certain international and regional institutions also participate on a consultation basis. Cooperative
+agreements have been established between the OIML and certain institutions, such as ISO and the IEC,
+with the objective of avoiding contradictory requirements. Consequently, manufacturers and users of
+measuring instruments, test laboratories, etc. may simultaneously apply OIML publications and those
+of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English
+(E) and translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports
+are intended to provide information and advice, and are written solely from the viewpoint of their author,
+without the involvement of a Technical Committee or Subcommittee, nor that of the CIML. Thus, they
+do not necessarily represent the views of the OIML.
+This publication − reference OIML D 31, edition 2023 (E) − was developed by Project Group 4 of
+OIML Technical Subcommittee TC 5/SC 2 Software. It was approved for final publication by the
+International Committee of Legal Metrology at its 58th meeting in 2023 and will be submitted to the
+International Conference on Legal Metrology in 2025 for formal sanction.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organisation’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris – France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 5]]
+General requirements
+for software-controlled measuring instruments
+1 Introduction
+The primary aim of this International Document is to provide OIML Technical
+Committees and Subcommittees with guidance for establishing appropriate requirements
+for software-related functionalities in measuring instruments covered by OIML
+Recommendations.
+Furthermore, this International Document can provide guidance to OIML Member States
+and Corresponding Members in the implementation of OIML Recommendations in their
+national laws.
+2 Scope and field of application
+This International Document specifies the general requirements applicable to legally
+relevant software-related functionality and security in measuring instruments and gives
+guidance for verifying the compliance of an instrument with these requirements.
+This Document shall be taken into consideration by OIML Technical Committees and
+Subcommittees as a basis for establishing specific software requirements and procedures
+in OIML Recommendations applicable to particular categories of measuring instruments
+(hereafter termed “relevant Recommendations”).
+The instructions given in this Document apply only to software-controlled measuring
+instruments or their components.
+Note 1: This Document does not cover all the technical requirements specific to
+software-controlled measuring instruments; these requirements are to be
+given in the relevant Recommendation, e.g. for weighing instruments, water
+meters, etc.
+Note 2: This Document addresses some aspects concerning data, parameter and
+software security. In addition, national regulations for this area need to be
+considered.
+[[PAGINA 6]]
+3 Terms and definitions
+General
+Some of the definitions used in this Document are in conformity with the International
+Vocabulary of Metrology - Basic and General Concepts and Associated Terms 3rd Edition
+(OIML V 2-200:2012 [1]), with the International Vocabulary of Terms in Legal Metrology
+(OIML V 1:2022 [6]), with the OIML International Document General requirements for
+measuring instruments – Environmental conditions (OIML D 11:2013 [2]) and several
+ISO/IEC International Standards. For the purpose of this Document, the following
+definitions and abbreviations apply.
+Note: Unless stated otherwise, the term certificate refers to the OIML certificate.
+General terminology
+audit trail
+continuous data containing a time stamped information record of events, e.g. changes
+in the values of the parameters of a measuring instrument or software updates, or other
+activities that are legally relevant and which are critical for the metrological characteristics
+Note: Regarding examples for events logged in an audit trail, see 3.2.20.
+adapted from [OIML V 1:2022, 6.05]
+authentication
+checking of the declared or alleged identity of a user, process, or measuring instrument
+Note: This may be necessary when checking that downloaded software originates
+from the owner of the certificate.
+authenticity
+result of the process of authentication (passed or failed)
+built-for-purpose device
+device constructed for the specific purpose of a metrological task
+Note 1: Built-for-purpose devices include devices that may not incorporate an
+operating system.
+Note 2: If an operating system is present, it is not directly accessible.
+checking facility
+facility that is incorporated in a measuring instrument and which enables a significant
+defect to be detected and acted upon
+Note: “Acted upon” refers to any adequate response by the measuring
+instrument (luminous signal, acoustic signal, prevention of the measurement
+process, etc.).
+adapted from [OIML V 1:2022, 5.07]
+[[PAGINA 7]]
+cloud
+servers that are accessed over the internet or another network, and the software and
+databases that run on those servers
+Note: Cloud servers may not be physically accessible to all parties and may be
+located in a different country. Their physical location may not be known and
+not fixed.
+communication interface
+part of an instrument that enables information to be passed between measuring instruments,
+components of measuring instruments or other external systems
+Note 1: Communication interfaces can utilize wired, optical, radio, etc.
+communication and they are usually designed to use a specific protocol.
+Note 2: This definition does not include communication between software modules.
+component
+identifiable hardware part of an instrument that performs a specific function or functions,
+and that can be separately evaluated according to specific metrological and technical
+performance requirements as specified in the relevant Recommendation
+cryptographic certificate
+dataset containing the public key belonging to a measuring instrument or a person plus
+a unique identification of the subject, e.g. serial number of the measuring instrument or
+name or Personal Identification Number (PIN) of the person, plus a date of expiry, plus a
+trusted party signature
+Note: The trusted party signature binds the public key to the unique identification
+of the subject.
+cryptographic means
+means such as encryption and decryption with the purpose of providing confidentiality, or
+hashes and signatures (see 3.2.14) to ensure integrity and authenticity
+data domain
+location in memory that each program needs for processing data
+Note: Data domains may belong to one software module only, or to several.
+device-specific parameter
+legally relevant parameter with a value that depends on the individual instrument,
+component and/or module(s) subject to legal control
+Note 1: Device-specific parameters comprise adjustment parameters (e.g. span
+adjustment or other adjustments or corrections) and configuration parameters
+(e.g. maximum value, minimum value, units of measurement, etc.).
+Note 2: See also 6.2.3.4.
+adapted from [OIML V 1:2022, 4.12]
+[[PAGINA 8]]
+digital data processing unit
+part of a measuring instrument which only receives digital input data and generates digital
+output data
+digital signature
+software means which is added to software or data with the purpose to verify the origin of
+software or data, i.e., to prove their authenticity, or to check that the software or data are
+unchanged, i.e., to prove their integrity
+Note 1: For digital signing, a public key system is used in general, i.e., a pair of keys
+where only one needs to be kept private/secret; the other may be public.
+Note 2: The private key is used when software or data are secured. The public key is
+used when software or data are verified before use.
+Note 3: The verifying instance may require a cryptographic certificate of the securing
+instance (see 3.2.9) to be sure of the authenticity of the public key.
+Note 4: A digital signature provides nonrepudiation: the signee cannot deny signing
+the software or data.
+durability
+ability of the measuring instrument to maintain its performance characteristics over a period
+of use
+[OIML V
+
+### RITAGLIO: 1 inizi trovati: [(6810, '3 Terms and definitions | General | Some of the definitions used in this Document ar')]
+
+### RITAGLIO: 23938 caratteri, 0 articoli 'Definizioni'
+3 Terms and definitions
+General
+Some of the definitions used in this Document are in conformity with the International
+Vocabulary of Metrology - Basic and General Concepts and Associated Terms 3rd Edition
+(OIML V 2-200:2012 [1]), with the International Vocabulary of Terms in Legal Metrology
+(OIML V 1:2022 [6]), with the OIML International Document General requirements for
+measuring instruments – Environmental conditions (OIML D 11:2013 [2]) and several
+ISO/IEC International Standards. For the purpose of this Document, the following
+definitions and abbreviations apply.
+Note: Unless stated otherwise, the term certificate refers to the OIML certificate.
+General terminology
+audit trail
+continuous data containing a time stamped information record of events, e.g. changes
+in the values of the parameters of a measuring instrument or software updates, or other
+activities that are legally relevant and which are critical for the metrological characteristics
+Note: Regarding examples for events logged in an audit trail, see 3.2.20.
+adapted from [OIML V 1:2022, 6.05]
+authentication
+checking of the declared or alleged identity of a user, process, or measuring instrument
+Note: This may be necessary when checking that downloaded software originates
+from the owner of the certificate.
+authenticity
+result of the process of authentication (passed or failed)
+built-for-purpose device
+device constructed for the specific purpose of a metrological task
+Note 1: Built-for-purpose devices include devices that may not incorporate an
+operating system.
+Note 2: If an operating system is present, it is not directly accessible.
+checking facility
+facility that is incorporated in a measuring instrument and which enables a significant
+defect to be detected and acted upon
+Note: “Acted upon” refers to any adequate response by the measuring
+instrument (luminous signal, acoustic signal, prevention of the measurement
+process, etc.).
+adapted from [OIML V 1:2022, 5.07]
+[[PAGINA 7]]
+cloud
+servers that are accessed over the internet or another network, and the software and
+databases that run on those servers
+Note: Cloud servers may not be physically accessible to all parties and may be
+located in a different country. Their physical location may not be known and
+not fixed.
+communication interface
+part of an instrument that enables information to be passed between measuring instruments,
+components of measuring instruments or other external systems
+Note 1: Communication interfaces can utilize wired, optical, radio, etc.
+communication and they are usually designed to use a specific protocol.
+Note 2: This definition does not include communication between software modules.
+component
+identifiable hardware part of an instrument that performs a specific function or functions,
+and that can be separately evaluated according to specific metrological and technical
+performance requirements as specified in the relevant Recommendation
+cryptographic certificate
+dataset containing the public key belonging to a
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 1845)
+................................................................................. 49
+8 Verification of a measuring instrument .................................................................................. 61
+Annex A Bibliography (Informative) ................................................................................................ 67
+Annex B Example of a software test report (Informative) .............................................................. 70
+Annex C Remarks on measurement terminology (Informative) .................................................... 86
+Annex D Index ..................................................................................................................................... 89
+[[PAGINA 4]]
+Foreword
+The International Organisation of Legal Metrology (OIML) is a worldwide, intergovernmental
+organisation whose primary aim is to harmonise the regulations and metrological controls applied by
+the national metrological services, or related organisations, of its Member States. The main categories
+of OIML publications are:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods
+and equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are intended to
+harmonise and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are intended to
+give guidelines for the application of certain requirements to legal metrology; and
+• International Basic Publications (OIML B), which define the operating rules of the various
+OIML structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from the Member States.
+Certain international and regional institutions also participate on a consultation basis. Cooperative
+agreements have been established between the OIML and certain institutions, such as ISO and the IEC,
+with the objective of avoiding contradictory requirements. Consequently, manufacturers and users of
+measuring instruments, test laboratories, etc. may simultaneously apply OIML publications and those
+of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English
+(E) and translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports
+are intended to provide information and advice, and are written solely from the viewpoint of their author,
+without the involvement of a Technical Committee or Subcommittee, nor that of the CIML. Thus, they
+do not necessarily represent the views of the OIML.
+This publication − reference OIML D 31, edition 2023 (E) − was developed by Project Group 4 of
+OIML Technical Subcommittee TC 5/SC 2 Software. It was approved for final publication by the
+International Committee of Legal Metrology at its 58th meeting in 2023 and will be submitted to the
+International Conference on Legal Metrology in 2025 for formal sanction.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organisation’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris – France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 5]]
+General requirements
+for software-controlled measuring instruments
+1 Introduction
+The primary aim of this International Document is to provide OIML Technical
+Committees and Subcommittees with guidance for establishing appropriate requirements
+for software-related functionalities in measuring instruments covered by OIML
+Recommendations.
+Furthermore, this International Document can provide guidance to OIML Member States
+and Corresponding Members in the implementation of OIML Recommendations in their
+national laws.
+2 Scope and field of application
+This International Document specifies the general requirements applicable to legally
+relevant software-related functionality and security in measuring instruments and gives
+guidance for verifying the compliance of an instrument with these requirements.
+This Document shall be taken into consideration by OIML Technical Committees and
+Subcommittees as a basis for establishing specific software requirements and procedures
+in OIML Recommendations applicable to particular categories of measuring instruments
+(hereafter termed “relevant Recommendations”).
+The instructions given in this Document apply only to software-controll
+
+### PRIMA OCCORRENZA DI 'terms and definitions' (pos 802)
+TION
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ................................................................................................................................................ 4
+1 Introduction ................................................................................................................................ 5
+2 Scope and field of application .................................................................................................... 5
+3 Terms and definitions ................................................................................................................. 6
+4 Instructions for use of this Document in drafting OIML Recommendations ...................... 18
+5 Risk assessment ......................................................................................................................... 19
+6 Requirements for measuring instruments with respect to the software ............................... 20
+7 Type evaluation ......................................................................................................................... 49
+8 Verification of a measuring instrument .................................................................................. 61
+Annex A Bibliography (Informative) ................................................................................................ 67
+Annex B Example of a software test report (Informative) .............................................................. 70
+Annex C Remarks on measurement terminology (Informative) .................................................... 86
+Annex D Index ..................................................................................................................................... 89
+[[PAGINA 4]]
+Foreword
+The International Organisation of Legal Metrology (OIML) is a worldwide, intergovernmental
+organisation whose primary aim is to harmonise the regulations and metrological controls applied by
+the national metrological services, or related organisations, of its Member States. The main categories
+of OIML publications are:
+• International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods
+and equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and which are intended to
+harmonise and improve work in the field of legal metrology;
+• International Guides (OIML G), which are also informative in nature and which are intended to
+give guidelines for the application of certain requirements to legal metrology; and
+• International Basic Publications (OIML B), which define the operating rules of the various
+OIML structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from the Member States.
+Certain international and regional institutions also participate on a consultation basis. Cooperative
+agreements have been established between the OIML and certain institutions, such as ISO and the IEC,
+with the objective of avoiding contradictory requirements. Consequently, manufacturers and users of
+measuring instruments, test laboratories, etc. may simultaneously apply OIML publications and those
+of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English
+(E) and translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports
+are intended to provide information and advice, and are written solely from the viewpoint of their author,
+without the involvement of a Technical Committee or Subcommittee, nor that of the CIML. Thus, they
+do not necessarily represent the views of the OIML.
+This publication − reference OIML D 31, edition 2023 (E) − was developed by Project Group 4 of
+OIML Technical Subcommittee TC 5/SC 2 Software. It was approved for final publication by the
+International Committee of Legal Metrology at its 58th meeting in 2023 and will be submitted to the
+International Conference on Legal Metrology in 2025 for formal sanction.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organisation’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris – France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 5]]
+General requirements
+for software-controlled measuring instruments
+1 Introduction
+The primary aim of this International Document is t
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 188730)
+e is updated, the audit trail cannot be erased or overwritten.
+Remote verification capability
+6.3.9.1.2 It is always possible to establish and ensure the integrity of the instrument to
+be verified.
+6.3.9.1.3 It is possible to establish the authenticity of the instrument, i.e. the instrument
+is uniquely identified and other means have been provided to ensure
+authenticity.
+6.3.9.1.4 The instrument stores logging data, audit trails, and makes these available for
+remote verification purposes.
+[[PAGINA 84]]
+Clause Requirement Passed Failed Remarks
+6.3.9.1.5 For the purpose of remote verification, the instrument uses
+• timestamps,
+• provides evidence of an intervention,
+• uses audit trails and
+• has a facility for detection of significant defects.
+6.3.9.1.6 An ongoing measurement cannot be influenced by remote verification.
+6.3.9.1.7 The use of the verification procedure does not influence the compliance with
+other requirements.
+6.3.9.1.8 The software integrity of the instrument cannot be influenced by the remote
+verification procedure.
+6.3.9.1.9 There is a legally relevant interface for data extraction for remote verification
+purposes.
+6.3.9.1.10 Interfaces for remote verification are protected.
+6.3.9.1.11 Access rights to the instrument for remote verification are described in the
+documentation and made available to the relevant authorities depending on
+national legislation.
+6.3.9.1.12 Provisions have been made to securely store the result of the remote
+verification in the measuring instrument.
+These data are protected and secured.
+The result of the remote verification contains, at least, a unique ID (at least
+identifying the verification authority) and the date of the verification.
+Stored results of the verification in the instrument comply with 6.3.4.
+Direct extraction of test items
+6.3.9.3.1 When checking software integrity, the integrity measure (checksum, hash) is
+calculated immediately before transmitting the integrity measure to the
+remote verification software.
+6.3.9.3.2 Test items are uniquely identified.
+The obtained test items are unambiguously linked to the measuring
+instrument to be verified.
+6.3.9.3.3 Relevant test items identified by the PG are available depending on the
+specific requirement to be tested and the instrument type.
+[[PAGINA 85]]
+Clause Requirement Passed Failed Remarks
+Connection requirements
+6.3.9.4.1 The connection to the remote verification software complies with 6.3.5.
+[[PAGINA 86]]
+Annex C
+Remarks on measurement terminology
+(Informative)
+Note: This informative Annex is intended to illustrate the terms and definitions related to the measurement
+process and their usage in this OIML Document.
+In this Document, the definition of Measurement Result (3.2.41) is a "set of quantity values being attributed to a
+measurand together with any other relevant data", (i.e., Measurement Result Relevant Data). This is illustrated in
+Figure A.1 as the Measured Quantity Value (MQV) and Measurement Result Relevant Data (MRRD), both being
+part of the Measurement Result.
+Together with the Measurement Process Data (MPD) these form the Measurement Data.
+Figure A.1 – Visual representation of the Measurement Information
+In general, this OIML Document distinguishes between measurement data and measurement metadata. If both are
+used together, measurement data are put into context; hence, measurement data plus measurement metadata equals
+measurement information.
+This OIML Document also distinguishes between Measurement Result Relevant Information and Measurement
+Process Information.
+Figure A.2 contains a flowchart to illustrate the distinction between the data relevant to the Measurement Result or
+data relevant to the Measurement Process.
+[[PAGINA 87]]
+Figure A.2 – Flowchart of a measurement process, giving examples for the different data relevant to the
+Measurement Result or relevant do the Measurement Process.
+Figure A.2. also indicates the data composing the Measurement Result: Measured Quantity Value (MQV) and the
+Measurement Result Relevant Data (MRRD), while the corresponding Measurement Result Metadata needed for
+the correct interpretation of the result are shown in a framed, dashed rectangle.
+Figure A.2 shows a simple example of a measurement process. For each logical step (from data acquisition by the
+sensor to indication of the result) the following parts are noted:
+• the Measured Quantity Value (MQV) and Measured Quantity Value Metadata (MQVM);
+• the Measurement Result Relevant Data (MRRD) and the Measurement Result Relevant Metadata (MRRM);
+• the Measurement Process Data (MPD) and the Measurement Process Metadata (MPM).
+One strand of measurement information is related to the measurement result relevant information.
+Data acquisition by the sensor delivers a raw counter value of 12 (MQV) with ‘counter’ as the Measured Quantity
+Value Metadata (MQVM) needed to interpret the data.
+The Measurement Result Relevant Information (MRRI) are the ADC’s quantiser 16 bits resolution,
+• where 16 is the Measurem

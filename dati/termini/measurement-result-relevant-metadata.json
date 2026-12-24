@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"measurement result relevant metadata\"",
+      "pagina": 13,
+      "estratto_fonte": {
+        "prima": "y value according to V 2:200:2012) is used for the legally relevant purpose, e.g. conclusion of a transaction. Note 3: See Annex C for clarification regarding measurement-related terms. adapted from [V 2-200:2012, 2.9] measured quantity value metadata metadata related to the measured quantity value Note: See Annex C for clarification regarding measurement-related terms. measurement result relevant data data used during the process of constructing the measurement result Note: Examples of measurement result relevant data include digital number or analogue value originating from a sensor or measuring instrument ID, in cases where it is part of the measurement result, see Annex C.",
+        "definizione": "measurement result relevant metadata metadata related to the construction of the measurement result",
+        "dopo": "Note: Examples of measurement result relevant metadata include format of the digital number or analogue value originating from a sensor, format of the measured quantity value according to V 2:200:2012 or format of the measuring instrument ID, in cases where it is part of the measurement result, see Annex C. measurement result relevant information set of values of qualitative or quantitative variables relevant to the measurement result Note: Measurement result relevant information include measurement result relevant data and measurement result relevant metadata, see Annex C. metadata data about data or data elements, possibly including their data descriptions, and data about data ownership, a",
+        "posizione_caratteri": [
+          14559,
+          14659
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measurement result relevant metadata metadata related to the construction of the measurement result",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "metadati rilevanti relativi alla costruzione del risultato di misurazione",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -18,6 +57,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"measurement result relevant metadata\")"
     }
   ],
   "significato_semplice": {
@@ -46,5 +89,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "metadati rilevanti per il risultato di misura",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

@@ -8,7 +8,46 @@
   "ambiti": [
     "Errori e tolleranze"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 4.28",
+      "pagina": 64,
+      "estratto_fonte": {
+        "prima": "acy class applies to material measures. 4.26 (5.21) maximum permissible measurement error maximum permissible error limit of error extreme value of measurement error, with respect to a known reference quantity value, permitted by specifications or regulations for a given measurement, measuring instrument, or measuring system NOTE 1 Usually, the term “maximum permissible errors” or “limits of error” is used where there are two extreme values. NOTE 2 The term “tolerance” should not be used to designate ‘maximum permissible error’. 4.27 (5.22) datum measurement error datum error measurement error of a measuring instrument or measuring system at a specified measured quantity value",
+        "definizione": "4.28 (5.23) zero error datum measurement error where the specified measured quantity value is zero NOTE Zero error should not be confused with absence of measurement error.",
+        "dopo": "4.29 null measurement uncertainty measurement uncertainty where the specified measured quantity value is zero NOTE 1 Null measurement uncertainty is associated with a null or near zero indication and covers an interval where one does not know whether the measurand is too small to be detected or the indication of the measuring instrument is due only to noise. NOTE 2 The concept of ‘null measurement uncertainty’ also applies when a difference is obtained between measurement of a sample and a blank. 4.30 calibration diagram graphical expression of the relation between indication and corresponding measurement result NOTE 1 A calibration diagram is the strip of the plane defined by the axis of th",
+        "posizione_caratteri": [
+          100093,
+          100266
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "4.28 (5.23) zero error datum measurement error where the specified measured quantity value is zero",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "(5.23) errore di zero errore di misura al valore di riferimento in cui il valore misurato specificato della grandezza è zero",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È l'errore al valore misurato zero.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 4.28)"
     }
   ],
   "esempi": {

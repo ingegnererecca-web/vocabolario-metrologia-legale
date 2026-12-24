@@ -1,0 +1,208 @@
+### LUNGHEZZA 89213 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+WELMEC 10.4
+Issue 1
+WELMEC
+European cooperation in legal metrology
+Guide for Testing of
+Electronic Calculators with Conversion Function
+and
+Conversion Devices
+(Measuring Systems for Liquids other than Water)
+June 2006
+[[PAGINA 2]]
+WELMEC
+European cooperation in legal metrology
+WELMEC is a cooperation between the legal metrology services of
+the Member States of the European Union and EFTA. This
+document is one of a number of Guides published by WELMEC to
+provide guidance to manufacturers of measuring instruments and
+to notified bodies responsible for conformity assessment of their
+products. The Guides are purely advisory and do not themselves
+impose any restrictions or additional technical requirements
+beyond those contained in relevant EC Directives. Alternative
+approaches may be acceptable, but the guidance provided in this
+document represents the considered view of WELMEC as to the
+best practice to be followed.
+Published by:
+WELMEC Secretariat
+Federal Office of Metrology and Surveying (BEV)
+Arltgasse 35
+A-1160 Vienna
+Austria
+Tel: +43 676 8210 3608
+Fax: +43 1 49 20 875 8006
+Email : welmec@bev.gv.at
+Website: www.welmec.org
+[[PAGINA 3]]
+Foreword
+This document is intended to provide guidance to all those concerned with the application of
+OIML International Recommendation R117 ‘Measuring Systems for Liquids other than Water’.
+This document provides a guide for testing electronic calculators with an electronic
+conversion function or device. The indicating device is supposed to be included.
+The first pre-draft of this Guide reflected the joint efforts of:
+• Mrs. Régine Gaucher, LNE, France
+• Mr. Bruno Debord, LNE, France
+• Mr. Aart Kooiman, NMi, The Netherlands
+• Mr. Wim Volmer, NMi, The Netherlands
+and was discussed during the fifth meeting of WELMEC Working Group 10 “Measuring
+Systems for Liquids other than water” in November 2001 in Vienna, Austria.
+The second pre-draft was prepared by the secretariat of WELMEC WG10 with due
+observance of the decisions made during the Vienna meeting and was discussed during the
+sixth meeting of WELMEC WG10 in Gothenburg, Sweden, in May 2002.
+The third pre-draft was prepared by the secretariat of WELMEC WG10 with due observance
+of the decisions made during the Vienna and Gothenburg meetings and was discussed during
+the seventh meeting of WELMEC WG10 in Warsaw, Poland, in November 2002.
+The fourth pre-draft was prepared by the secretariat of WELMEC WG10 in cooperation with
+Mr. Frans Deleu of the Metrologische Dienst, Belgium, with due observance of the decisions
+made during the Vienna, Gothenburg and Warsaw meetings and was discussed during the
+eight meeting of WELMEC WG10 in Paris, France, in April 2003.
+The fifth pre-draft was prepared by the secretariat of WELMEC WG10 in cooperation with Mr.
+Dirk Bils of the Metrologische Dienst, Belgium, and Mr. Carsten Gianelli of DOMS, Denmark,
+with due observance of the decisions made during the Vienna, Gothenburg, Warsaw and
+Paris meetings and was discussed during the ninth meeting of WELMEC WG10 in
+Teddington, United Kingdom, in November 2003.
+The sixth pre-draft was prepared by the secretariat of WELMEC WG10 in cooperation with
+Mr. Dirk Bils of the Metrologische Dienst, Belgium, with due observance of the decisions
+made during the Vienna, Gothenburg, Warsaw, Paris and Teddington meetings and will be
+discussed during the tenth meeting of WELMEC WG10 in Oslo, Norway, in April 2004.
+The seventh pre-draft was prepared by the secretariat of WELMEC WG10 in cooperation with
+Mr. Dirk Bils of the Metrologische Dienst, Belgium, with due observance of the decisions
+made during the Vienna, Gothenburg, Warsaw, Paris, Teddington and Oslo meetings and
+was discussed during the eleventh meeting of WELMEC WG10 in Tallinn, Estonia, in
+November 2004.
+[[PAGINA 4]]
+Contents
+1 Introduction...................................................................................................................... 6
+2 Definitions, abbreviations and symbols........................................................................... 6
+3 Technical background ................................................................................................... 10
+3.1 Signals from Measurement Transducer.................................................................... 10
+3.2 Signals from Associated Measuring Sensors ........................................................... 10
+4 Metrological background ............................................................................................... 11
+4.1 First Approach (for more information see 6.1.8.1 of OIML R117) testing a calculator /
+indicating device with conversion device, with all Associated Measuring Devices
+connected................................................................................................................. 11
+4.2 Second Approach (6.1.8.2 of OIML R117) separately testing the Associated
+Measuring Devices and the calculator / indicating device with conversion device.. 12
+4.3 Third Approach testing the Associated Measuring Sensors and the calculator /
+indicating device with conversion device completely separately ............................. 13
+4.4 Test Reports / Evaluation Certificates....................................................................... 15
+5 Maximum Permissible Errors and Significant Faults..................................................... 17
+6 Scale Intervals and Uncertainties.................................................................................. 18
+7 Acceptable standards for conversion............................................................................ 20
+8 Aspects of Initial Verification of Conversion Devices .................................................... 20
+8.1 Performance tests under reference conditions ......................................................... 20
+8.2 Examination............................................................................................................... 22
+8.3 General prescriptions................................................................................................ 22
+8.4 Examples................................................................................................................... 23
+Analogue Associated Measuring Devices ALTERNATIVE 1............................................... 23
+Analogue Associated Measuring Devices ALTERNATIVE 2............................................... 24
+EXPLANATORY ANNEXES.................................................................................................... 25
+9 First Approach ............................................................................................................... 25
+9.1 MPE on volume determination.................................................................................. 25
+9.2 Significant Fault on volume determination................................................................ 25
+9.3 True value for volume determination ........................................................................ 25
+9.4 MPE on converted volume or mass.......................................................................... 25
+9.5 Significant Fault on converted volume or mass ........................................................ 26
+9.6 True values for verification converted volume and/or mass ..................................... 26
+10 Second Approach.......................................................................................................... 26
+10.1 MPE on AMD’s.......................................................................................................... 26
+10.2 True value for testing AMD’s..................................................................................... 26
+10.3 MPE on volume determination.................................................................................. 26
+10.4 True value for volume determination ........................................................................ 26
+10.5 Significant Fault on volume determination................................................................ 26
+10.6 MPE on AMT’s .......................................................................................................... 27
+10.7 True value for testing AMT’s ..................................................................................... 27
+10.8 MPE on conversion calculation................................................................................. 27
+10.9 True values for testing conversion calculations ........................................................ 27
+11 Third Approach.............................................................................................................. 28
+11.1 MPE on output signal for analogue devices.............................................................. 28
+11.2 True value for testing output signals of analogue devices........................................ 28
+11.3 MPE on output signal from digital devices................................................................ 28
+11.4 True value for testing on output signals of digital devices ........................................ 28
+11.5 MPE on Conversion of simulated analogue devices ................................................ 28
+11.6 True value for testing conversion of simulated analogue devices ............................ 28
+11.7 MPE on ECID reading signals from digital devices................................................... 28
+11.8 True value for correct reading digital devices’ signal................................................ 29
+11.9 MPE on conversion calculation................................................................................. 29
+11.10 True values for testing conversion calculations ........................................................ 29
+12 Explanatory sketches of Associated Measuring sensors, transducers, devices and
+instruments.................................................................................................................... 30
+[[PAGINA 5]]
+13 Deliberations applicable to Dry Heat and Cold tests on electronic AMD's.................... 35
+13.1 AMS's ........................................................................................................................ 35
+13.2 AMD's........................................................................................................................ 36
+14 ECID’s under the First Approach................................................................................... 36
+14.1 Number of testpoints for Initial Verification ............................................................... 36
+14.2 Deliberations regarding fixed Density ....................................................................... 37
+15 Possible items to be included in future revision of this Guide....................................... 40
+[[PAGINA 6]]
+1 Introduction
+Unlike many other measuring instruments systems, the test procedures and test report format
+for Measuring systems for Liquids other than Water (except for Fuel Dispensers for Motor
+Vehicles) are not clearly stated in harmonised standards, norms or Recommendations.
+Especially in the case of electronic calculator / indicating devices and electronic conversion
+devices a harmonised approach by WELMEC members is hampered by the fact that the
+technical and metrological requirements laid down in International Recommendation R117
+(edition 1995) are not detailed enough.
+Together, these circumstances have led to opaque test procedures for these devices. This
+document aims at creating an uniform policy for the Certification and Initial Verification of
+these devices within WELMEC Member States. As such two approaches based on OIML
+R117 and a new third approach are given in this document.
+2 Definitions, abbreviations and symbols
+Meter for quantities of liquids
+An instrument intended to measure continuously, memorize and display the quantity of liquid
+passing through the measurement transducer at meter
+
+### ATTORNO A '0.05' (pos 51113)
+ the
+same size as these smallest scale intervals.
+For some tests on electronic conversion devices one needs to verify that the EUT performs
+within MPE's or SF's, which are two fifths of the values given in table 4. This leads to the
+following:
+Quantity Scale interval / uncertainty Smallest MPE / SF
+0.05 oC 0.12 oC
+Temperature 0.1 oC 0.20 oC
+0.2 oC 0.40 oC
+10 kPa 20 kPa
+Pressure 10 kPa 20 kPa
+50 kPa 80 kPa
+0.2 kg/m3 0.40 kg/m3
+Density 0.5 kg/m3 0.80 kg/m3
+1 kg/m3 2.0 kg/m3
+[[PAGINA 20]]
+As you can see, the uncertainty in some cases is larger than half the MPE/SF, whereas the
+opening paragraph of OIML R117 Chapter 6 specifies the following:
+When a test is conducted, the expanded uncertainty of the determination of errors on
+indications of volume or mass shall be less than one-fifth of the maximum permissible error
+applicable for that test on pattern approval and one-third of the maximum permissible error
+applicable for that test on other verifications. The estimation of expanded uncertainty is made
+according to the Guide to the expression of
+uncertainty in measurement (1995 edition) with k = 2.
+Obviously the uncertainties due to the indication are not five times smaller than the applicable
+MPE's / SF's. However, when testing AMT's, one is not testing indications on volume or mass.
+At this point it may be useful to think why a factor of five would be needed, also for testing
+AMT's. When uncertainties are expressed using a k-factor of 2, one already has a confidence
+level of 95% on decisions. If a k-factor of 3 would have been applied, the confidence level is
+99%. Moreover, the values given in the table above are equivalent to a k-factor of almost 4 or
+bigger.
+Nevertheless, this only takes the uncertainty due to the indication into account. The "space"
+for additional uncertainties is very small, even for a confidence level of just 95%. Especially
+because these are the ones we are primarily interested in.
+As long as the test results are within the given MPE's / SF's, the confidence level of decisions
+based on such values is likely to be 95% or better. If a higher confidence level is desired, the
+uncertainty due to the indication should be reduced by decreasing the smallest scale interval.
+In this case it is therefore recommended that during testing a smaller scale interval is used
+than the ones given above.
+7 Acceptable standards for conversion
+The calculations given in the following standards may be used for conversion:
+ASTM D 1250-80(2002) Petroleum Measurement Tables, Tables 53A, 53B, 54A and 54B.
+(53A and 54A are for Generalized Crude Oils; 53B and 54B are for Generalized Products).
+Note: these supersede API Standard 2540 and ISO Recommendation ISO/DIS91/1.2.
+See OIML R22 for alcohol.
+8 Aspects of Initial Verification of Conversion Devices
+This section of the document deals with the initial verification of conversion devices that are
+type approved according to the First Approach, Second Approach and the Third Approach.
+This section does not deal w

@@ -8,7 +8,84 @@
   "ambiti": [
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r051-1",
+      "riferimento": "voce T.3.3.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "marks, for analog indication; or ▪ the difference between two consecutive indicated values, for digital indication. T.3.3.2 Verification scale interval, e Value, expressed in units of mass, used for the classification and verification of an instrument. T.3.3.3 Number of verification scale intervals (single-interval instrument) Quotient of the maximum capacity and the verification scale interval: n = Max / e T.3.3.4 Multi-interval instrument Instrument having one weighing range which is divided into partial weighing ranges each with different scale intervals, with the weighing range determined automatically according to the load applied, both on increasing and decreasing loads.",
+        "definizione": "T.3.3.5 Multiple range instrument Instrument having two or more weighing ranges with different maximum capacities and different scale intervals for the same load receptor, each range extending from zero to its maximum capacity.",
+        "dopo": "T.3.4 Operational characteristics T.3.4.1 Rate of operation Number of loads weighed automatically per unit of time. T.3.4.2 Warm-up time Time between the moment at which power is applied to the instrument and the moment at which the instrument is capable of complying with the requirements. T.3.4.3 Non-automatic (static) operation Static weighing mode for test purposes. T.3.4.4 Automatic operation The instrument weighs without the intervention of the operator and follows a pre-determined program of automatic processes characteristic of the instrument. The instrument may either weigh statically or dynamically in automatic operation. T.3.4.5 Instrument that weighs statically Instrument that ope",
+        "posizione_caratteri": [
+          29307,
+          29535
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.3.5 Multiple range instrument Instrument having two or more weighing ranges with different maximum capacities and different scale intervals for the same load receptor, each range extending from zero to its maximum capacity.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Strumento a più campi Strumento che ha due o più campi di pesatura con portate massime diverse e divisioni della scala diverse per lo stesso ricettore del carico, ciascun campo esteso da zero alla propria portata massima.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r051-1-e06.pdf",
+        "sha256_documento": "818f0a8d3e89010578b79080f83921cce16f14dce6a88607a791fbc87f47debd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r076-1",
+      "riferimento": "voce T.3.2.7",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ted values, for digital indication. T.3.2.3 Verification scale interval, e Value, expressed in units of mass, used for the classification and verification of an instrument. T.3.2.4 Scale interval used for numbering Value of the difference between two consecutive numbered scale marks. T.3.2.5 Number of verification scale intervals, n Quotient of the maximum capacity and the verification scale interval: n = Max / e T.3.2.6 Multi-interval instrument Instrument having one weighing range which is divided into partial weighing ranges each with different scale intervals, with the partial weighing range determined automatically according to the load applied, both on increasing and decreasing loads.",
+        "definizione": "T.3.2.7 Multiple range instrument Instrument having two or more weighing ranges with different maximum capacities and different scale intervals for the same load receptor, each range extending from zero to its maximum capacity.",
+        "dopo": "T.3.3 Reduction ratio, R The reduction ratio of a load transmitting device is: R = F M / F L where: F M = force acting on the load measuring device, F L = force acting on the load receptor. T.3.4 Type Definitive model of a weighing instrument or module (including a family of instruments or modules) of which all of the elements affecting its metrological properties are suitably defined. T.3.5 Family [adapted from OIML B 3: 2003, 2.3] Identifiable group of weighing instruments or modules belonging to the same manufactured type that have the same design features and metrological principles for measurement (for example the same type of indicator, the same type of design of load cel",
+        "posizione_caratteri": [
+          43659,
+          43887
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.2.7 Multiple range instrument Instrument having two or more weighing ranges with different maximum capacities and different scale intervals for the same load receptor, each range extending from zero to its maximum capacity.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Strumento a più campi Strumento che ha due o più campi di pesatura con portate massime diverse e divisioni della scala diverse per lo stesso ricettore del carico, ciascun campo esteso da zero alla propria portata massima.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r076-1-e06.pdf",
+        "sha256_documento": "06d9674f4f557ea053482960472db560aaedcc7665e6dabb4b4012333f3e068b"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È una bilancia con due o più campi di pesatura, ciascuno da zero alla sua portata massima, con portate e divisioni diverse sullo stesso ricettore.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,14 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r051-1 (voce T.3.3.5)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r076-1 (voce T.3.2.7)"
     }
   ],
   "termine_tradotto": {
@@ -58,5 +143,24 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "multiple-range-instrument",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.3.3.5",
+        "fonte_2": "oiml-r076-1",
+        "riferimento_2": "voce T.3.2.7",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

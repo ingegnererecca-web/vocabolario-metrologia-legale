@@ -1,0 +1,513 @@
+### LUNGHEZZA 109537 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+R ECOMMENDATION Edition 2004 (E)
+Spectrophotometers for medical laboratories
+Spectrophotomètres pour laboratoires médicaux
+I NTERNATIONAL
+)E(
+4002
+noitidE
+R
+LMIO
+OIML R 135
+ORGANISATION INTERNATIONALE
+DE MÉTROLOGIE LÉGALE
+INTERNATIONAL ORGANIZATION
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+Contents
+Foreword ........................................................................................................................................................................... 3
+1 Scope .................................................................................................................................................................... 4
+2 Terminology .......................................................................................................................................................... 4
+3 Description of the spectrophotometer ................................................................................................................ 8
+4 General requirements ........................................................................................................................................ 10
+5 Metrological requirements ................................................................................................................................ 11
+6 Technical requirements ..................................................................................................................................... 12
+7 Practical instructions ......................................................................................................................................... 13
+8 Metrological controls ......................................................................................................................................... 13
+Annex A Overall performance tests .......................................................................................................................... 15
+Annex B Performance tests during disturbances .................................................................................................... 18
+Annex C Test report format ...................................................................................................................................... 20
+Annex D Outline of a certificate for type approval ................................................................................................. 46
+Bibliography ................................................................................................................................................................... 47
+[[PAGINA 3]]
+Foreword
+International Organization of Legal Metrology
+(OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and
+The
+metrological controls applied by the national metrological
+services, or related organizations, of its MemberStates.
+The two main categories of OIML publications are:
+• International Recommendations (OIML R), which are
+model regulations that establish the metrological characteristics required of certain measuring instruments and
+which specify methods and equipment for checking their
+conformity; the OIML Member States shall implement
+these Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and intended to improve the work of the
+metrological services.
+OIML Draft Recommendations and Documents are developed by technical committees or subcommittees which are
+formed by the Member States. Certain international and
+regional institutions also participate on a consultation basis.
+Cooperative agreements are established between OIML and
+certain institutions, such as ISO and IEC, with the objective
+of avoiding contradictory requirements; consequently, manufacturers and users of measuring instruments, test laboratories, etc. may apply simultaneously OIML publications
+and those of other institutions.
+International Recommendations and International Documents are published in French (F) and English (E) and are
+subject to periodic revision.
+This publication - reference OIML R135, edition 2004 (E) -
+was developed by the OIML Technical Subcommittee
+TC18/ SC5 Measuring instruments for medical laboratories.It
+was approved for final publication by the International
+Committee of Legal Metrology in 2003 and will be submitted
+to the International Conference of Legal Metrology in 2004
+for formal sanction.
+OIML publications may be obtained from the Organization’s
+headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 4]]
+Spectrophotometers for medical laboratories
+1 Scope
+This Recommendation provides requirements for
+defining, testing and verifying the performance of
+spectrophotometers used in clinical chemistry
+laboratories to determine concentrations of analytes in
+samples of blood, serum, plasma, liquor cerebrospinalis, urine, etc. derived from the human body by
+measuring the characteristic partial internal absorbances of prepared solutions in optical cells (cuvettes).
+The major components specified in this Recommendation reflect the current technology and are not
+intended to preclude new developments.
+The following are beyond the scope of this
+Recommendation and are therefore not covered by it:
+• Influences on the accuracy of measurement by
+automated preparation and automated supply of
+samples;
+• Sampling plans, sample preparations and
+measurement procedures for specific clinical
+analytes;
+• Spectrophotometers at the development stage;
+• Spectrophotometers in bedside monitoring systems
+and in self-checking monitoring systems; and
+• Reflection spectrometers and atomic absorption
+spectrometers.
+2 Terminology
+For the purpose of this Recommendation, the
+Terminology below applies.
+2.1 Absorption
+Transformation of radiant energy to a different form of
+energy by interaction with matter. [ISO 6286, Table 1,
+No.7]
+2.2 Incident flux (φ )
+O
+Radiant luminous flux of the radiation striking an
+external surface of the medium. [ISO 6286, Table 1,
+No.1]
+Note: The coherent SI unit is the watt (W).
+2.3 Transmitted flux (φ )
+tr
+Radiant luminous flux of the radiation emerging from
+the medium through an external surface which in the
+flux direction is opposite to the external surface of the
+flux incidence. [Adapted from ISO 6286, Table1, No.2]
+Note: The coherent SI unit is the watt (W).
+2.4 Transmittance (τ = φ /φ )
+tr O
+Ratio of the transmitted radiant luminous flux to the
+incident flux. [ISO 6286, Table 1, No.4]
+Note: Transmittance has the dimension one and is
+expressed with the derived coherent SI unit one
+(1).
+2.5 Absorbance (A = lg(1/τ))
+Logarithm to base ten of the reciprocal of the
+transmittance. [ISO 6286, Table 1, No.5]
+Note: Absorbance has the dimension one and is
+expressed with the derived coherent SI unit
+one(1).
+2.6 Optical path length (b)
+Distance covered by the radiation flux between the
+entry and exit surfaces of a solution contained in an
+optical cell. [ISO 6286, Table 2, No. 13]
+Note: The coherent SI unit is the metre (m), but the
+centimetre (cm) or millimetre (mm) are usually
+preferred.
+2.7 Amount of substance concentration (c)
+Amount of substance of the compound dissolved,
+divided by the volume of the solution. [Adapted from
+ISO 6286, Table 2, No. 21.2]
+Note: The coherent SI unit is the mole per cubic metre
+(mol/m3), but the mole per litre (mol/l, mol/L) or
+its subunits are often preferred.
+[[PAGINA 5]]
+2.8 Specific molar absorption coefficient
+(ε = A/bc)
+Absorbance divided by the optical pathlength b and the
+amount of substance concentration c.
+Note 1: The derived SI unit is the square metre per
+mole (1m2/mol), but the litre per mole per mm
+(L/(mol ⋅ mm)) or litre per mole per cm
+(L/(mol⋅ cm)) is often used.
+Note 2: The specific molar absorption coefficient e
+slightly depends on the amount of substance
+concentration c.
+2.9 Law of Bouguer-Lambert and Beer
+(A = lg (1/τ) = ε bc)
+Absorbance A is proportional to the optical pathlength
+b and the amount of substance concentration c.
+Note: Conditions for validity: A beam of parallel
+monochromatic radiation traverses, at normal
+incidence, an absorbing medium with planeparallel surfaces and which is homogeneous,
+isotropic, non-luminescent and non-scattering.
+[Adapted from ISO 6286, clause 3.3]
+2.10 Sample flux (φ )
+s
+Radiant luminous flux of monochromatic radiation
+transmitted by an optical cell containing the solution
+on which the measurement is made and reaching the
+detector. [ISO 6286, Table 2, No. 17]
+Note: The coherent SI unit is the watt (W).
+2.11 Reference flux (φ )
+r
+Radiant luminous flux of monochromatic radiation
+transmitted by an optical cell containing the solution
+used as reference and reaching the detector. [ISO 6286,
+Table2, No. 16]
+Note: The coherent SI unit is the watt (W).
+2.12 Sample solution
+Part of a fluid taken from a system and intended to
+provide information about the properties of the system.
+Note 1: The sample solution contains as a component
+the analyte and is applied to the sensor of a
+measuring system and provides the output
+signal.
+Note 2: In laboratory medicine the “system” usually is
+a subsystem of a patient such as blood or
+urine. [Adapted from [9], subclauses 4.114 and
+4.4]
+2.13 Blank solution; reference solution
+Solution similar to the sample solution but which does
+not contain the analyte.
+Example: Solvent.
+2.14 Calibration solution, standard solution
+Solution of known concentration of the analyte
+providing the independent variable of the calibration
+function.
+2.15 Intercomparison solution
+Solution used in an external quality assessment
+scheme. The assigned reference value of absorbance of
+this solution is known to the external quality
+assessment scheme organizer only.
+2.16 Reference material for absorbance
+Material of sufficient homogeneous and wellestablished absorbance to be used for the calibration or
+control of spectrophotometers.
+Note: It may be in the form of a liquid or solid; for
+example a glass filter. [Adapted from ISO Guide 30 and
+VIM, clause 6.13]
+2.17 Certified reference material
+or absorbance
+Reference material, accompanied by a certificate, the
+spectral absorbance of which is certified by a
+procedure which establishes metrological traceability
+to a national or international standard of absorbance,
+and for which each certified quantity value is
+accompanied by a measurement uncertainty at a stated
+level of confidence. [Adapted from ISO Guide 30 and
+VIM, clauses 6.1, 6.2, 6.3 and 6.14]
+2.18 Characteristic partial internal absorbance
+A (A = lg(φ /φ ) = ε bc)
+c c r s
+Fraction of the absorbance of the solution on which the
+measurement is made due to a specified component.
+[Adapted from ISO 6286, Table 2, Nos. 19 and 20]
+[[PAGINA 6]]
+Note 1: The characteristic partial internal absorbance
+has the dimension one and is expressed with
+the derived coherent SI unit one (1).
+Note 2: The absorbance of the optical cell containing
+this solution is corrected for. Conditions for
+validity: see 2.9.
+2.19 Beer’s factor (K ε = ε b = A /c)
+c
+Characteristic partial internal absorbance divided by
+the amount of substance concentration of the analyte.
+The Beer’s factor is constant for specified experimental
+conditions.
+Note 1: The coherent SI unit is the cubic metre per
+mole (m3/mol) but often the litre per mole
+(l/mol, L/mol) is preferred.
+Note 2: For conditions of validity see 2.9.
+2.20 Relative instrumental spectral function;
+detected radiant power spectrum
+Function proportional to the product of the relative
+spectral distribution of the radiant energy, the relative
+spectral transmittance of all optical parts and the
+relative spectral sensitivity of the detector. [Adapted
+from [5], clause 5]
+Note: The relative instrumental spectral function
+generally has different values for each particular
+wavelength.
+2.21 Spectral width at half maximum value
+Difference between a higher and lower w
+
+### ATTORNO A '2.39' (pos 18829)
+uring instrument against documented requirements, the results of which are contained in the
+evaluation report, in order to determine whether the
+type may be approved.
+Note: The term “pattern” is used in legal metrology
+with the same meaning as “type”; below only the
+term “type” is used. [VIML, 2.5]
+2.39 Type approval
+Decision of legal relevance, based on the evaluation
+report, that the type of measuring instrument complies
+with the relevant statutory requirements and is suitable
+for use in the regulated area in such a way that it is
+expected to provide reliable measurement results over
+a defined period of time. [VIML, 2.6]
+Optical
+Source Wavecell for
+of length
+the
+radiation selector
+solution
+Thermostat
+(1) (2) (3)
+2.40 Verification of a measuring instrument
+Procedure other than type approval which includes the
+examination and marking of a measuring instrument
+and/or issuing of a verification certificate, that
+establishes and confirms that the measuring
+instrument complies with the statutory requirements.
+[VIML, 2.13]
+3 Description
+of the spectrophotometer
+3.1 Principle
+The principle of measurement by a spectrophotometer
+is the weakening of electromagnetic radiation by
+mutual interactions between the photons and the
+electrons of the molecules during the passage through
+a medium. Because of the particular structure of its
+molecules, the absorbance of an analyte in a sample
+solution is characteristic with respect to the
+wavelength of the radiation.
+Absorbance is quantitatively described by the law of
+Bouguer-Lambert and Beer. The condition of its
+application is the absence of scattering and reflection
+in the solution and cuvette.
+3.2 Construction and function
+A spectrophotometer essentially consists of six major
+components (see diagram below).
+Data
+Signal display
+Detector
+processing and
+storage
+(4) (5) (6)
+[[PAGINA 9]]
+3.2.1 Source of radiation
+Device that provides radiation.
+Examples:Continuous spectra of radiation are emitted
+by tungsten filament lamps in the visible and near
+infrared ranges, and by deuterium lamps in the ultra-violet range. Line spectra are emitted by metal vapor
+lamps (Hg, Na, Cd, etc.).
+Note: A spectrophotometer may be equipped with one
+or more sources of radiation.
+3.2.2 Wavelength selector
+Device to isolate a wavelength interval of narrow
+bandwidth from the spectrum emitted by the radiation
+source. There are three categories of wavelength
+selectors:
+• Specified bandpass selectors, realized by absorption
+or interference filters;
+• Selectors for continuous variation of wavelength
+(monochromators): prisms or gratings spatially
+decompose the spectrum of radiation, and a slit
+allows only a narrow region of wavelengths to pass.
+The combination of monochromator and slitwidth
+determines the spectral resolution;
+• Selectors for the simultaneous measurement of a
+large part of, or even the complete spectrum
+(polychromators): Here the optical cell precedes the
+wavelength selector. Prisms or gratings spatially
+decompose the spectrum of th
+
+### ATTORNO A '2.26' (pos 14896)
+c metre (mol/(s⋅ m3)), also
+called kat/m3. In laboratory medicine the mole
+per second per litre (mol/(s⋅ L)) is also frequently used.
+Note 2: Throughout this Recommendation the
+“component” is an enzyme and the “original
+system” can be, e.g., the plasma of a blood
+sample. [ISO/DIS 18153, clause 3.3]
+2.26 Resolution of a spectrophotometer;
+resolving power of a spectrophotometer
+Mean of the wavelength of two adjacent emission or
+absorption lines, the signals of which are practically
+still separated by the spectrophotometer, divided by the
+absolute wavelength difference of the two lines.
+Note: Two equally strong emission lines are considered
+as resolved, if the signal in the region between
+the two maxima of the lines is reduced to at least
+80% of the line’s maxima.
+Two equally strong absorption lines are considered as
+resolved, if the extinction between the two maxima is
+reduced to at least 90% of the line’s maxima. [Adapted
+from [7], clause 4.5]
+2.27 Error (of a measuring instrument)
+Difference between the indication of a measuring
+instrument (here a spectrophotometer) and a true
+value of the corresponding input quantity.
+Note 1: Since a true value is indeterminable by nature,
+a conventional true value, i.e. an assigned
+value or best estimate of the value is used in
+practice.
+Note 2: For a material measure, the indication is the
+value assigned to it. [Adapted from VIM 5.20]
+2.28 Intrinsic error
+Error of a measuring instrument, determined under
+reference conditions.
+Note: The initial intrinsic error is the intrinsic error of
+a measuring instrument as determined prior to
+performance tests and durability evaluations
+(see 2.32). [VIM 5.24]
+2.29 Fault
+Difference between the error and the intrinsic error of
+a measuring instrument (here a spectrophotometer).
+[OIML D 11, 3.9]
+2.30 Significant fault
+Fault greater than the value specified in the
+appropriate Recommendation. [OIML D 11, 3.10]
+2.31 Permanent automatic checking facility
+Facility incorporated in a measuring instrument which
+enables significant faults to be detected and acted upon
+and which operates on each measurement cycle
+without the intervention of the operator. [Adapted from
+OIML D 11, 3.18 and 3.18.1]
+2.32 Durability
+Ability of a measuring instrument to maintain its
+performance characteristics over a stated period of use.
+[OIML D 11, 3.17]
+2.33 Durability error
+Difference between the intrinsic error over a period of
+use and the initial intrinsic error of a measuring
+instrument. [OIML D 11, 3.11]
+2.34 Significant durability error
+Durability error greater than the value specified in the
+appropriate Recommendation. [OIML D 11, 3.12]
+2.35 Durability protection facility
+Facility that is incorporated in a measuring instrument
+which enables the detection of and action upon
+significant durability errors. [OIML D 11, 3.19]
+2.36 Maximum permissible error
+(of a measuring instrument);
+limits of permissible error
+(of a measuring instrument)
+Extreme value of an error permitted by specifications,
+regulation
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 664)
+tidE
+R
+LMIO
+OIML R 135
+ORGANISATION INTERNATIONALE
+DE MÉTROLOGIE LÉGALE
+INTERNATIONAL ORGANIZATION
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+Contents
+Foreword ........................................................................................................................................................................... 3
+1 Scope .................................................................................................................................................................... 4
+2 Terminology .......................................................................................................................................................... 4
+3 Description of the spectrophotometer ................................................................................................................ 8
+4 General requirements ........................................................................................................................................ 10
+5 Metrological requirements ................................................................................................................................ 11
+6 Technical requirements ..................................................................................................................................... 12
+7 Practical instructions ......................................................................................................................................... 13
+8 Metrological controls ......................................................................................................................................... 13
+Annex A Overall performance tests .......................................................................................................................... 15
+Annex B Performance tests during disturbances .................................................................................................... 18
+Annex C Test report format ...................................................................................................................................... 20
+Annex D Outline of a certificate for type approval ................................................................................................. 46
+Bibliography ................................................................................................................................................................... 47
+[[PAGINA 3]]
+Foreword
+International Organization of Legal Metrology
+(OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and
+The
+metrological controls applied by the national metrological
+services, or related organizations, of its MemberStates.
+The two main categories of OIML publications are:
+• International Recommendations (OIML R), which are
+model regulations that establish the metrological characteristics required of certain measuring instruments and
+which specify methods and equipment for checking their
+conformity; the OIML Member States shall implement
+these Recommendations to the greatest possible extent;
+• International Documents (OIML D), which are informative in nature and intended to improve the work of the
+metrological services.
+OIML Draft Recommendations and Documents are developed by technical committees or subcommittees which are
+formed by the Member States. Certain international and
+regional institutions also participate on a consultation basis.
+Cooperative agreements are established between OIML and
+certain institutions, such as ISO and IEC, with the objective
+of avoiding contradictory requirements; consequently, manufacturers and users of measuring instruments, test laboratories, etc. may apply simultaneously OIML publications
+and those of other institutions.
+International Recommendations and International Documents are published in French (F) and English (E) and are
+subject to periodic revision.
+This publication - reference OIML R135, edition 2004 (E) -
+was developed by the OIML Technical Subcommittee
+TC18/ SC5 Measuring instruments for medical laboratories.It
+was approved for final publication by the International
+Committee of Legal Metrology in 2003 and will be submitted
+to the International Conference of Legal Metrology in 2004
+for formal sanction.
+OIML publications may be obtained from the Organization’s
+headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 4]]
+Spectrophotometers for medical laboratories
+1 Scope
+This Recommendation provides requirements for
+defining, testing and verifying the performance of
+spectrophotometers used in clinical chemistry
+laboratories to determine concentrations of analytes in
+samples of blood, serum, plasma, liquor cerebrospinalis, urine, etc. derived from the human body by
+measuring the characteristic partial internal absorbances of prepared solutions in op
+
+### PRIMA OCCORRENZA DI 'terms and definitions' (pos 108196)
+m, the use of the General
+Model for a Certificate (Annex A of OIML B 3 (Ex. P 1) OIML Certificate System for Measuring Instruments
+(Edition 2003) [11]) is mandatory.
+[[PAGINA 47]]
+Bibliography
+[1] International Vocabulary of Basic and General Terms in Metrology (VIM), 2nd edition 1993, International
+Organization for Standardization, Geneva
+[2] International Vocabulary of Terms in Legal Metrology (VIML), Edition 2000, Bureau International de
+Métrologie Légale (BIML), Paris
+[3] ISO Guide 30:1992, Terms and definitions used in connection with reference materials
+[4] ISO 6286:1982, Molecular absorption spectrometry -Vocabulary - General – Apparatus
+[5] International Federation of Clinical Chemistry (IFCC), Guidelines (1984) for listing specifications of
+spectrometers in clinical chemistry, prepared for publication by G. Bechtler, R. Haeckel, H. Lappe and W.
+Tausch, J. Clin. Chem. Clin. Biochem., Vol. 22, 1984, No. 8, 565
+[6] ISO DIS 18153:2000 In vitro diagnostic medical devices – Measurement of quantities in samples of biological
+origin – Metrological traceability of values for catalytic concentration of enzymes assigned to calibrators and
+control materials
+[7] DIN 58 960, Part 3, 1988, Photometers for analytical tests; concepts for characterization of technical properties
+for absorption photometers
+[8] OIML D 11, General requirements for electronic measuring instruments, Edition 2004
+[9] Dybkaer, René, Vocabulary for use in measurement procedures and description of reference materials in
+laboratory medicine,Eur. J. Clin. Chem. Clin. Biochem. 35(2), 141-173, 1997
+[10] ISO 3207:1975, Statistical interpretation of data - Determination of a statistical tolerance interval
+[11] OIML B 3 (Ex. P 1) OIML Certificate System for Measuring Instruments, Edition 2003
+[[PAGINA 48]]
+Printed in France GRANDE IMPRIMERIE DE TROYES

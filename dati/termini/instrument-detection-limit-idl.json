@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r100-1",
+      "riferimento": "voce 3.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "solution solution that contains all the chemicals except for the element to be determined in the same concentration as required for the preparation of a reference standard solution of that element 3.4 reference standard solution solution containing an accurately known concentration of a sample element or elements of interest and that is used for testing and calibrating the instrument 3.5 characteristic concentration/characteristic mass concentration or mass of an element which produces a change from the blank test solution of 0.004 4 absorbance units (1 % absorption) at the wavelength of the absorption line employed Note: Historically, sensitivity has been used for this term in this field.",
+        "definizione": "3.6 instrument detection limit (IDL) figure of merit which is calculated as three times the observed standard deviation of the baseline noise, established by measuring the output signal from a blank test solution free of interferents",
+        "dopo": "3.7 working range range of concentrations of an element of interest in solution that can be measured within specified limits Note: Dilution, or concentration, of a sample solution may be necessary to bring the element of interest within the working range. The zero absorbance of the spectrometer is adjusted using a blank reference solution. 3.8 nebulizer device that converts a liquid sample into an aerosol 3.9 repeatability closeness of agreement between the results of successive measurements of the same quantity being measured using the same instrument and under the same defined conditions within a relatively short period of time 3.10 temperature programming means of automatical",
+        "posizione_caratteri": [
+          9703,
+          9937
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.6 instrument detection limit (IDL) figure of merit which is calculated as three times the observed standard deviation of the baseline noise, established by measuring the output signal from a blank test solution free of interferents",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "limite di rivelabilità dello strumento (IDL) indice di prestazione calcolato come tre volte lo scarto tipo osservato del rumore della linea di base, stabilito misurando il segnale di uscita di una soluzione di prova del bianco priva di interferenti",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r100-1-e13.pdf",
+        "sha256_documento": "60a6bc0ca967e5b591d9b821d04bec90545606356515e5632ed9b246802ce31f"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È un valore pari a tre volte la deviazione standard del rumore di fondo, ricavato misurando una soluzione di prova bianca, senza sostanze che disturbano.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r100-1 (voce 3.6)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "limite di rivelabilità dello strumento (IDL)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

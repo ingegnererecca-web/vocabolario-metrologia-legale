@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r142-2",
+      "riferimento": "voce 6.5.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "termined during the certification process; • random dispersion of the measurement results; • uncertainty of temperature maintenance, measurement temperature of the measuring prism and temperature dependence of the refractive index of the standard verification means (CRM) (if a liquid CRM is utilized). 6.5.5 The standard uncertainty of the refractive index values of the standard means of verification is estimated by Type A and is calculated by the formula: m = ( ) u A n D −n D ×∑ i av m ( m−1 ) i=1 where: m= 5 (number of measurements); n D is the average value of the refractive indices of the standard verification means obtained av during the measurement using the refractometer",
+        "definizione": "6.5.6 Type B standard uncertainty = u B u2 CRM +u2 reading +u2 t where: u CRM is the standard uncertainty u(k = 1) of the utilized CRM; u reading is the standard uncertainty of the refractometer reading; u t is the uncertainty due to temperature dependence.",
+        "dopo": "6.5.7 The total standard uncertainty is calculated with the formula: = u C u2 A +u2 B 6.5.8 The expanded uncertainty U(k = 2)is calculated with the formula: 𝑈(cid:4666)𝑘 = 2(cid:4667) = 2×𝑢 (cid:3030) Note 1 The coverage factor k is determined from the effective degrees of freedom ν eff . The estimation of the effective degrees of freedom ν eff of u c (y) is performed by the Welch-Satterthwaite formula: u4 ( y ) c = v eff N c4u4 ( x ) i i ∑ i=1 v i Note 2 The coverage factors k for different values of the effective degrees of freedom ν eff are presented in the table below. ν eff 1 2 3 4 5 6 7 8 10 20 50 ∞ k 13.97 4.53 3.31 2.87 2.65 2.52 2.43 2.37 2.28 2.13 2.05 2.00 Note 3 In",
+        "posizione_caratteri": [
+          26176,
+          26434
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "6.5.6 Type B standard uncertainty = u B u2 CRM +u2 reading +u2 t where: u CRM is the standard uncertainty u(k = 1) of the utilized CRM; u reading is the standard uncertainty of the refractometer reading; u t is the uncertainty due to temperature dependence.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Tipo B incertezza tipo = u B u2 CRM +u2 lettura +u2 t dove: u CRM è l'incertezza tipo u(k = 1) del CRM utilizzato; u lettura è l'incertezza tipo della lettura del refrattometro; u t è l'incertezza dovuta alla dipendenza della temperatura.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:17+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r142-2-e25.pdf",
+        "sha256_documento": "a8bc7cdb6c7aaf8e86449428df4f5e3f9acce1c8870c3d68696e1529583c919b"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.999,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Per il rifrattometro, è l'incertezza tipo valutata senza misure ripetute. Si ottiene combinando tre parti. La prima è l'incertezza del materiale di riferimento certificato usato. Le altre sono quella della lettura dello strumento e quella dovuta alla temperatura.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r142-2 (voce 6.5.6)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Incertezza tipo di categoria B",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

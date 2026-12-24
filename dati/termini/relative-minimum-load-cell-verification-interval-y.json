@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r060-1",
+      "riferimento": "Terms and definitions, voce \"relative minimum load cell verification interval (Y)\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "before and after application of a load of D max minimum load cell verification interval (vmin) smallest load cell verification interval in units of mass into which the maximum measuring range (E max – E min ) can be divided minimum load of the measuring range (D min ) smallest value of a quantity expressed in units of mass, applied to a load cell under test number of load cell verification intervals (n) total of load cell verification intervals into which the maximum measuring range is divided relative minimum dead load output return (Z) ratio of the maximum measuring range, to two times the minimum dead load output return, DR Note: This ratio is used to describe multi-interval instruments.",
+        "definizione": "relative minimum load cell verification interval (Y) ratio of the maximum measuring range, to the minimum load cell verification interval, v min",
+        "dopo": "Note: This ratio describes the resolution of the load cell independent from the load cell capacity. safe load limit (E lim ) maximum load that can be applied without producing a permanent shift in the performance characteristics beyond those specified warm-up time time between the moment power is applied to a load cell and the moment at which the load cell is capable of complying with the requirements Illustration of certain definitions The terms that appear above the central horizontal line (related to parameters E min and E max ) are parameters that are fixed by the design of the load cell. The terms that appear below that line (related to parameters D min and D max ) are parameters that a",
+        "posizione_caratteri": [
+          7652,
+          7797
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "relative minimum load cell verification interval (Y) ratio of the maximum measuring range, to the minimum load cell verification interval, v min",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "rapporto relativo intervallo di verifica della cella di carico minimo (Y) dell'intervallo di misura massimo, all'intervallo di verifica della cella di carico minimo, v min",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r060-1-e21.pdf",
+        "sha256_documento": "33027f78c1266e5a969d8165ed2bb2a6e73c19c30b5dba9e8f3882ff63f76b5c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T23:37:32+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r060-1 (Terms and definitions, voce \"relative minimum load cell verification interval (Y)\")"
     }
   ],
   "significato_semplice": {
@@ -42,5 +85,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "divisione minima di verifica relativa della cella di carico (Y)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

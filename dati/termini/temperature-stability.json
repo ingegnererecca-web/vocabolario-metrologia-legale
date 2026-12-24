@@ -8,7 +8,84 @@
   "ambiti": [
     "Prove e requisiti tecnici"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r035-2",
+      "riferimento": "voce 2.18",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "n they exceed the value defined above: a) faults arising from simultaneous and mutually independent causes in the electronic device; b) faults implying the impossibility to perform any measurement; c) transitory faults being momentary variations in the indication, which cannot be interpreted, memorized or transmitted as a measurement result; d) faults giving rise to variations in the measurement results so serious that they are bound to be noticed by all those interested in the result of the measurement. 2.17 supplementary device device intended to facilitate and extend the utility of the measure such as one or more fixed or movable hooks, rings, handles, tips, winding devices, and verniers",
+        "definizione": "2.18 temperature stability temperature reached when all parts of the equipment under test are within 2 °C of each other",
+        "dopo": "2.19 test series of operations intended to verify the compliance of the equipment under test with certain requirements 3 Reference conditions 3.1 The reference conditions are as shown below unless otherwise specified by the manufacturer and marked on the measure accordingly. 3.2 All applicable influence quantities, except for the influence quantity being tested, shall be held at the following values during type approval tests on a material measure of length. However, for influence factors and disturbances for measures with an electronic display, it is permissible to use the reference conditions defined in the applicable IEC standard: Temperature: 20 °C or the temperature indicated on the mea",
+        "posizione_caratteri": [
+          13486,
+          13606
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.18 temperature stability temperature reached when all parts of the equipment under test are within 2 °C of each other",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "stabilità di temperatura temperatura raggiunta quando tutte le parti dell'apparecchiatura in prova differiscono tra loro di non più di 2 °C",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r035-2-e11.pdf",
+        "sha256_documento": "a2cebde95f8779910a7aeb99f9591f3788939095f2d76ecda7c51fb0e763c655"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.922,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r049-1",
+      "riferimento": "voce 3.4.8",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "imum permissible errors. 3.4.5. reference condition operating condition prescribed for evaluating the performance of a meter or for comparison of measurement results [SOURCE: ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 4.11, [1], modified — \"meter\" replaces \"measuring instrument or measuring system\"; original notes removed] 3.4.6. performance test test intended to verify whether the equipment under test (3.1.17) is able to accomplish its intended functions [SOURCE: OIML D 11:2013, 3.21.4] [8] 3.4.7. durability test test intended to verify whether the equipment under test (3.1.17) is able to maintain its performance characteristics over a period of use [SOURCE: OIML D 11:2013, 3.21.5] [8]",
+        "definizione": "3.4.8. temperature stability condition in which all parts of the equipment under test (3.1.17) have a temperature within 3 °C of each other, or as otherwise specified in the relevant specification of its final temperature",
+        "dopo": "3.4.9. preconditioning treatment of the equipment under test (3.1.17) with the objective of eliminating or partially counteracting the effects of its previous history Note: Where called for, this is the first process in a test procedure. 3.4.10. conditioning exposure of the equipment under test (3.1.17) to an environmental condition (influence factor (3.4.2) or disturbance (3.4.3) in order to determine the effect of such a condition on it 3.4.11. recovery treatment of the equipment under test (3.1.17), after conditioning (3.4.10), in order that its properties can be stabilized before measurement 3.4.12. type evaluation systematic examination and testing of the performance of one or more spec",
+        "posizione_caratteri": [
+          29037,
+          29273
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.4.8. temperature stability condition in which all parts of the equipment under test (3.1.17) have a temperature within 3 °C of each other, or as otherwise specified in the relevant specification of its final temperature",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "stabilità di temperatura condizione in cui tutte le parti dell'apparecchiatura in prova (3.1.17) hanno temperature che differiscono tra loro di non più di 3 °C, o come diversamente specificato nella specifica pertinente della sua temperatura finale",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r049-1-e24.pdf",
+        "sha256_documento": "9b088e66996e565409c15c33457267855156cd11061e1ded0164c32c1450a0bd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la condizione raggiunta quando tutte le parti dell'apparecchiatura in prova sono entro 2 °C l'una dall'altra.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r035-2 (voce 2.18)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r049-1 (voce 3.4.8)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -58,5 +147,37 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.541,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "quando",
+          "raggiunta"
+        ],
+        "solo_nella_seconda": [
+          "condizione",
+          "diversamente",
+          "finale",
+          "hanno",
+          "pertinente",
+          "specifica",
+          "specificato",
+          "sua",
+          "temperature"
+        ],
+        "termine": "temperature-stability",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.18",
+        "fonte_2": "oiml-r049-1",
+        "riferimento_2": "voce 3.4.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

@@ -1,0 +1,236 @@
+### LUNGHEZZA 88469 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML R 106-2
+R ECOMMENDATION Edition 2012 (E)
+Automatic rail-weighbridges
+Part 2: Test report format
+Ponts-bascules ferroviaires à fonctionnement automatique
+Partie 2: Format du rapport d’essais
+)E(
+2102
+ORGANISATION INTERNATIONALE
+noitidE
+DE MÉTROLOGIE LÉGALE
+2-601
+R
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ..................................................................................................................................................................................... 4
+1 Introduction ................................................................................................................................................................................. 5
+2 Applicability of this Test Report Format .................................................................................................................................... 5
+3 Guidance for the application of this Test Report Format ........................................................................................................... 6
+4 The evaluation report .................................................................................................................................................................. 6
+A General information concerning the type ......................................................................................................................... 7
+B Identification of the instrument ......................................................................................................................................... 9
+C Information concerning the test equipment used for type evaluation ............................................................................ 11
+D Summary of type evaluation ........................................................................................................................................... 13
+E Zero-setting ...................................................................................................................................................................... 15
+E.1 Range of zero-setting ....................................................................................................................................................... 15
+E.2 Accuracy of zero-setting ................................................................................................................................................. 15
+F Warm-up time .................................................................................................................................................................. 16
+G Influence factors .............................................................................................................................................................. 17
+G.1 Static temperatures .......................................................................................................................................................... 17
+G.2 Temperature effect on no-load indication ....................................................................................................................... 22
+G.3 Damp heat, steady state ................................................................................................................................................... 23
+G.4 Mains or battery power supply voltage variations .......................................................................................................... 26
+H Disturbances .................................................................................................................................................................... 28
+H.1 AC mains voltage dips and short interruptions ............................................................................................................... 28
+H.2 Bursts/transients on the mains power supply lines and on signal and communication lines ......................................... 29
+H.3 Surges on mains power supply lines and on signal and communication lines............................................................... 32
+H.4 Electrostatic discharges ................................................................................................................................................... 36
+H.5 Immunity to electromagnetic fields ................................................................................................................................ 39
+I Span stability ................................................................................................................................................................... 42
+J Static weighing tests for the control instrument ............................................................................................................. 48
+J.1 Accuracy of zero-setting ................................................................................................................................................. 48
+J.2 Determination of weighing performance ........................................................................................................................ 49
+K Weighing ......................................................................................................................................................................... 54
+K.1 Full draught weighing of static reference wagons .......................................................................................................... 54
+K.2 Partial weighing of reference wagons using separate or integral control instrument .................................................... 56
+K.3 Rail alignment correction ................................................................................................................................................ 59
+L In-motion weighing tests (uncoupled, coupled or train) ................................................................................................. 60
+L.1 Summary of test data ....................................................................................................................................................... 60
+L.2 Uncoupled wagon in-motion weighing ........................................................................................................................... 61
+L.3 Coupled wagon or train in-motion weighing .................................................................................................................. 64
+M Examination of the construction of the instrument ......................................................................................................... 68
+N Checklist .......................................................................................................................................................................... 69
+[[PAGINA 4]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national
+metrological services, or related organizations, of its Member States. The main categories of OIML publications
+are:
+▪ International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods and
+equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+▪ International Documents (OIML D), which are informative in nature and which are intended to
+harmonize and improve work in the field of legal metrology;
+▪ International Guides (OIML G), which are also informative in nature and which are intended to give
+guidelines for the application of certain requirements to legal metrology;
+▪ International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems; and
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to Technical
+Committees or Subcommittees which comprise representatives from OIML Member States. Certain
+international and regional institutions also participate on a consultation basis. Cooperative agreements have been
+established between the OIML and certain institutions, such as ISO and the IEC, with the objective of avoiding
+contradictory requirements. Consequently, manufacturers and users of measuring instruments, test laboratories,
+etc. may simultaneously apply OIML publications and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E) and
+translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and periodically
+commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are intended to
+provide information and advice, and are written solely from the viewpoint of their author, without the
+involvement of a Technical Committee or Subcommittee, nor that of the CIML. Thus, they do not necessarily
+represent the views of the OIML.
+This publication – reference OIML R 106-2:2012 (E) – was developed by OIML Technical Subcommittee
+TC 9/SC 2 Automatic weighing instruments. It was approved for final publication by the International
+Committee of Legal Metrology at its 47th meeting in Bucharest, Romania, in October 2012. It was sanctioned
+by the 14th International Conference on Legal Metrology in 2012.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 5]]
+1 Introduction
+This Test Report Format aims to present, in a standardized format, the results of the various tests and examinations to which a
+type of an automatic instrument for weighing rail-weighbridges shall be submitted with a view to its approval.
+The Test Report Format consists of two parts, a “checklist” and the “test report” itself.
+The checklist is a summary of the examinations carried out on the instrument. It includes the conclusions of the results of the
+test performed, experimental or visual checks based on the requirements of Part 1. The words or condensed sentences aim at
+reminding the examiner of the requirements in R 106-1 without reproducing them.
+The test report is a record of the results of the tests carried out on the instrument. The test report forms have been produced
+based on the tests detailed in R 106-1.
+All metrology services or laboratories evaluating types of automatic instruments for weighing rail wagons in motion (wagon
+mass) accordingly to R 106-1 or to national or regional regulations based on this OIML Recommendation are strongly advised
+to use this Test Report Format, directly or after translation into a language other than English or French. Its direct use in English
+or in French, or in both languages, is even more strongly recommended whenever test results may be transmitted by the country
+performing these tests to the approving authorities of another country, under bi- or multilateral cooperation agreements. In the
+framework of the OIML Certificate System for Measuring Instruments, use of this test report format is mandatory.
+The “information concerning the test equipment used for type evaluation” shall cover all test equipment which has been used in
+determining the test results given in a report. The information may be a short list containing only essential data (name, type,
+reference number for purpose of traceability). For example:
+▪ verification standards (accuracy, or accuracy class, and no.);
+▪ si
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 60339)
+e requirements that are not included in this type evaluation report (tests E through J and checklist N) are considered to be
+globally covered by the type approval or OIML certificate (e.g. classification criteria [2.1], suitability for use [3.1]).
+For non-mandatory devices, the checklist provides space to indicate whether or not the device exists and, if appropriate, its
+type. A cross in the box for “present” indicates that the device exists and that it complies with the definition given in the
+terminology; when indicating that a device is non-existent, also check the boxes to indicate that the tests are not applicable
+(see A. General information concerning the type).
+If appropriate, the results stated in this checklist may be supplemented by remarks given on additional pages.
+[[PAGINA 70]]
+N Checklist (continued)
+Application no.: Type designation:
+Requirement Test
+Automatic rail-weighbridges Passed Failed Remarks
+(R 106-1) procedure
+2 A.2 METROLOGICAL REQUIREMENTS
+2.3 Scale interval, d, for all mass indicating and printing devices on an instrument is:
+The same for a particular method of weighing-in-motion and
+combination of load receptors
+In the form of 1 × 10k, 2 × 10k, or 5 × 10k, “k” being a positive
+or negative whole number or zero
+2.4 Scale interval for stationary load, d, s is:
+Automatically put out of service if not equal to the scale
+interval, d, during weighing-in-motion
+Not readily accessible, and
+Only used for static testing if the instrument is not verified for
+use as a non-automatic weighing instrument
+Minimum capacity:
+Is not less than 1 t and not greater than the value of the result
+2.5
+of the minimum wagon mass divided by the number of partial
+weighings
+Minimum wagon mass:
+2.6
+Is not less than 50 d
+2.7.1 Static temperature:
+▪ stated in descriptive markings; or
+▪ –10 °C to +40 °C
+2.7.2 Supply voltage:
+▪ AC power supply
+▪ DC power supply
+▪ Battery power (DC) voltage
+2.8 Units of measurement on the instrument:
+kilogram (kg) and tonne (t).
+2.9 Multiple indicating/recording devices
+Error of any single weighing result by itself does not exceed
+the mpe for the given load
+For any given load the difference between the indications of
+multiple indicating devices, including tare weighing devices,
+shall be not greater than the absolute value of the maximum
+permissible error, but shall be zero between digital displaying
+and printing devices
+2.10 Operating speed
+Determined by the instrument as the average speed of the
+railway vehicle as it moves over the load receptor
+The weigh-in motion indication shall include either the speed
+in km/h at which the entire railway vehicle was weighed in
+motion or a notification of speed fault detection
+3 A.1 TECHNICAL REQUIREMENTS
+3.2 Security of operation:
+Fraudulent use:
+3.2.1 Instrument has no characteristics likely to facilitate its
+fraudulent use
+Accidental maladjustment:
+3.2.2
+Effect of accidental breakdown or maladjustment is evident
+Interlocks:
+3.2.3 A.6.4 Prevent the indication and recording of the mass of any wagon that has travelled over the load
+receptor outside specified working conditions for:
+minimum operating voltage (2.7.2)
+[[PAGINA 71]]
+Automatic rail-weighbridges Passed Failed Remarks
+(R 106-1) procedure
+wagon recognition (3.6)
+wheel position on the load receptor (3.6)
+A.6.3 range of operating speeds (2.10)
+wagon weighment detection
+3.2.4 Uncoupled wagon weighing
+Instruments for uncoupled wagon weighing recognize and indicate the passage of:
+a) a coupled wagon
+b) two or more uncoupled wagons so close as to cause either
+malfunction or errors exceeding the MPE
+c) whether or not weighing has occurred
+3.2.5 Automatic operation:
+Instrument is designed for accurate operation in accordance
+with R 106-1 for a specified period durably in accordance with
+the intended use of the instrument
+Any malfunction is automatically and clearly indicated (e.g.
+fault indication or automatic switch off)
+Uncertainties of measurement, significant faults, overload
+situation, high speed and failure of the instrument are
+A.1.1
+accounted for. Documentation submitted by the manufacturer
+includes a description of how this requirement is met
+Use for non-automatic weighing operations (Static weighing for
+3.2.6 A.5.3
+integral control instrument):
+The automatic rail-weighbridge is to be used as:
+An AWl and as a NAWI complies with R 106 and with R 76,
+and if used as a control instrument its error and uncertainty is
+less than one-third (if verified immediately before the in-motion tests) or less than one-fifth (if verified at any other
+time) of the mpe for weighing in motion in 2.2.1
+An integral control instrument complies with R 106 and its
+error and uncertainty in static weighing is less than one-third
+(if verified immediately before the in-motion tests) or less than
+one-fifth (if verified at any other time) of the mpe for
+weighing in motion in 2.2.1
+3.2.7 A.5.2 Zero-setting and zero-tracking device:
+▪ initial zero-setting
+▪ automatic zero-setting or zero tracking
+▪ semi-automatic zero-se

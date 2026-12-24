@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r142-2",
+      "riferimento": "voce 6.5.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "s to 6.5. 6.5 Processing of measurement results (uncertainty budget) 6.5.1 The measurement results are processed in accordance with the Guide to the Expression of Uncertainty in Measurement (GUM). 6.5.2 The deviation of the refractometer measurement result from the measurand value is determined from the result of multiple measurements (m = 5). 6.5.3 The error of the refractometer indication at each control point is calculated by the formula: E =n D −n D av 0 where: n D is the refractive index value of the standard verification means (e.g. CRM); n D is the average value of the refractive indices of the standard means of verification obtained av by measurements using the refractometer (m= 5).",
+        "definizione": "6.5.4 The uncertainty components of the refractometer measurement results The uncertainty components are the following: • refractive index uncertainty of the standard verification means. This uncertainty is determined during the certification process; • random dispersion of the measurement results; • uncertainty of temperature maintenance, measurement temperature of the measuring prism and temperature dependence of the refractive index of the standard verification means (CRM) (if a liquid CRM is utilized).",
+        "dopo": "6.5.5 The standard uncertainty of the refractive index values of the standard means of verification is estimated by Type A and is calculated by the formula: m = ( ) u A n D −n D ×∑ i av m ( m−1 ) i=1 where: m= 5 (number of measurements); n D is the average value of the refractive indices of the standard verification means obtained av during the measurement using the refractometer 6.5.6 Type B standard uncertainty = u B u2 CRM +u2 reading +u2 t where: u CRM is the standard uncertainty u(k = 1) of the utilized CRM; u reading is the standard uncertainty of the refractometer reading; u t is the uncertainty due to temperature dependence. 6.5.7 The total standard uncertainty is calcu",
+        "posizione_caratteri": [
+          25267,
+          25779
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "6.5.4 The uncertainty components of the refractometer measurement results The uncertainty components are the following: • refractive index uncertainty of the standard verification means. This uncertainty is determined during the certification process; • random dispersion of the measurement results; • uncertainty of temperature maintenance, measurement temperature of the measuring prism and temperature dependence of the refractive index of the standard verification means (CRM) (if a liquid CRM is utilized).",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Le componenti dell'incertezza dei risultati di misura del rifrattometro Le componenti dell'incertezza sono le seguenti: • incertezza dell'indice di rifrazione dei mezzi campione di verificazione, determinata durante il processo di certificazione; • dispersione casuale dei risultati di misura; • incertezza del mantenimento della temperatura, della temperatura di misura del prisma di misura e della dipendenza dalla temperatura dell'indice di rifrazione dei mezzi campione di verificazione (CRM) (se si usa un CRM liquido).",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r142-2-e25.pdf",
+        "sha256_documento": "a8bc7cdb6c7aaf8e86449428df4f5e3f9acce1c8870c3d68696e1529583c919b"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.641,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Sono le varie fonti di incertezza che pesano sul risultato di un rifrattometro. Comprendono l'incertezza del campione usato per la verificazione, la dispersione casuale dei risultati e le incertezze legate alla temperatura.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r142-2 (voce 6.5.4)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Le componenti dell'incertezza dei risultati di misura del rifrattometro",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

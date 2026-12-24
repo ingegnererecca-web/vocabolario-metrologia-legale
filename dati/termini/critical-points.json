@@ -8,7 +8,46 @@
   "ambiti": [
     "Errori e tolleranze"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r051-1",
+      "riferimento": "voce T.3.2.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "es such as: keying in, recalling from a data storage, or inserting via an interface. Note 2: “Predetermined” means that a tare value is determined once and is applied to other weighings without determining the individual tare values. T.3.2.4.2 Calculated net value Value of the difference between a gross or net weight value and a preset tare value. T.3.2.4.3 Final weight value Weight value that is achieved when the instrument is completely at rest and balanced, with no disturbances affecting the indication. T.3.2.5 Stable equilibrium Condition of the instrument such that the printed or stored weighing values show no more than two adjacent values with one of them being the final weight value.",
+        "definizione": "T.3.2.6 Critical points Test load values at which the maximum permissible error changes.",
+        "dopo": "T.3.3 Scale divisions T.3.3.1 Actual scale interval, d Value expressed in units of mass of: ▪ the difference between the values corresponding to two consecutive scale marks, for analog indication; or ▪ the difference between two consecutive indicated values, for digital indication. T.3.3.2 Verification scale interval, e Value, expressed in units of mass, used for the classification and verification of an instrument. T.3.3.3 Number of verification scale intervals (single-interval instrument) Quotient of the maximum capacity and the verification scale interval: n = Max / e T.3.3.4 Multi-interval instrument Instrument having one weighing range which is divided into partial weighin",
+        "posizione_caratteri": [
+          28351,
+          28440
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.2.6 Critical points Test load values at which the maximum permissible error changes.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Punti critici Valori del carico di prova in cui cambia l'errore massimo tollerato.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r051-1-e06.pdf",
+        "sha256_documento": "818f0a8d3e89010578b79080f83921cce16f14dce6a88607a791fbc87f47debd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Sono i valori di carico di prova ai quali cambia l'errore massimo tollerato.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r051-1 (voce T.3.2.6)"
     }
   ],
   "termine_tradotto": {

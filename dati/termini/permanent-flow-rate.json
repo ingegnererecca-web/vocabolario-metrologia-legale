@@ -8,7 +8,46 @@
   "ambiti": [
     "Energia e contatori"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r049-1",
+      "riferimento": "voce 3.3.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "indicating device (3.2.12) 3.2.14. resolution of a displaying device smallest difference between displayed indications that can be meaningfully distinguished [SOURCE: ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 4.15, [1], modified – “Note 1” added] Note: For a digital indicating device, this is the change in the indication when the least significant digit changes by one step. 3.3. Operating conditions 3.3.1. flow rate Q Q = dV/dt where V is actual volume (3.2.1) and t is the time taken for this volume to pass through the meter Note: ISO 4006:1991 [3], 4.1.2 prefers the use of the symbol q V for this quantity, but Q is used in this Recommendation as it is well established in the industry.",
+        "definizione": "3.3.2. permanent flow rate Q 3 highest flow rate (3.3.1) within the rated operating condition(s) (3.4.4) at which the meter is to operate within the maximum permissible error(s) (3.2.5) Note: In this Recommendation, flow rate is expressed in m3/h. See 4.1.3.",
+        "dopo": "3.3.3. overload flow rate Q 4 highest flow rate (3.3.1) at which the meter is to operate for a short period of time, within the maximum permissible error(s) (3.2.5), while maintaining its metrological performance when it is subsequently operating within the rated operating condition(s) (3.4.4) Note: the definition of short period of time can vary between economies and/or applications, but for example 2 hours in a 24 hours period. 3.3.4. transitional flow rate Q 2 flow rate (3.3.1) between the permanent flow rate (3.3.2) and the minimum flow rate (3.3.5) that divides the flow rate range into two zones, the upper flow rate zone and the lower flow rate zone, each characterized by",
+        "posizione_caratteri": [
+          23077,
+          23336
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.2. permanent flow rate Q 3 highest flow rate (3.3.1) within the rated operating condition(s) (3.4.4) at which the meter is to operate within the maximum permissible error(s) (3.2.5)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "tasso di flusso permanente Q 3 più alto tasso di flusso (3.3.1) all'interno delle condizioni di funzionamento nominale (s) (3.4.4) a cui il metro deve operare entro il massimo errore(s) ammissibile (3.2.5)",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r049-1-e24.pdf",
+        "sha256_documento": "9b088e66996e565409c15c33457267855156cd11061e1ded0164c32c1450a0bd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la portata più alta entro le condizioni nominali di funzionamento alla quale il contatore d'acqua funziona in modo continuo rispettando gli errori massimi tollerati.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r049-1 (voce 3.3.2)"
     }
   ],
   "termine_tradotto": {

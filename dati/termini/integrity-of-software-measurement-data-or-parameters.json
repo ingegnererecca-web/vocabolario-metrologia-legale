@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"integrity (of software, measurement data or parameters)\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "ue, for instance as a percentage. [OIML V 1:2022, 5.12] hash function (mathematical) function which maps data of arbitrary size into data of a fixed size called a digest adapted from [ISO/IEC 9594-8:2017] [3] Note 1: A “good” hash function is such that the results of applying the function to a (large) set of values in the domain will be evenly distributed (and apparently at random) over the range. Note 2: A cryptographic hash function has three additional properties: collisionresistance, preimage resistance, and second preimage resistance, where preimage resistance refers to the inability (computational infeasibility) to reconstruct a preimage or message from a message digest.",
+        "definizione": "integrity (of software, measurement data or parameters) assurance that the software, measurement data or parameters have not been subjected to any unintentional, accidental or inadmissible changes while in use, transfer, storage, repair or maintenance",
+        "dopo": "Note: Software may include parameters and data, see 3.2.70. interface shared boundary between two functional units, defined by various characteristics pertaining to the functions, physical interconnections, signal exchanges, and other characteristics of the units, as appropriate [ISO 2382-9:2015] [4] interruptible cumulative measurement process of cumulative measurement of the quantity value of a measurand that can be easily and rapidly stopped during normal operation Note 1: Examples include: a) discontinuous totalising automatic weighing instrument, b) fuel dispenser. Note 2: See also non-interruptible cumulative measurement (3.2.48). intrinsic error error of indication, determined under r",
+        "posizione_caratteri": [
+          8221,
+          8473
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "integrity (of software, measurement data or parameters) assurance that the software, measurement data or parameters have not been subjected to any unintentional, accidental or inadmissible changes while in use, transfer, storage, repair or maintenance",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "integrità (di software, dati di misura o parametri) assicurano che il software, i dati di misura o i parametri non siano stati sottoposti a modifiche non intenzionali, accidentali o irricevibili durante l'uso, il trasferimento, lo stoccaggio, la riparazione o la manutenzione",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -18,6 +57,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"integrity (of software, measurement data or parameters)\")"
     }
   ],
   "significato_semplice": {
@@ -46,5 +89,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "integrità (di software, dati di misura o parametri)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
   }
 }

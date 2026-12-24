@@ -8,7 +8,84 @@
   "ambiti": [
     "Analizzatori e laboratorio"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r091-1",
+      "riferimento": "Terms and definitions, voce \"standby mode\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "3.1 General speed meter instrument that measures and displays the speed of a distant vehicle within specified error limits used for traffic enforcement cases evidence file electronic file containing all relevant data related to a speed measurement",
+        "definizione": "standby mode mode of operation in which no speed measurements will be performed",
+        "dopo": "enforcement mode mode of operation in which speed measurements for traffic enforcement cases are carried out Note: The enforcement mode is the preferred mode for metrological control. test mode mode of operation in which speed measurements for test and examination purposes are carried out user interface interface that enables information to be interchanged between the user/operator and the measuring instrument or its (hardware) components or (software) modules Note: Typical examples of user interfaces are switches, keyboard, mouse, display, monitor, printer, touchscreen, etc. test interface software or hardware interface from which measurement signals or data can be read or to w",
+        "posizione_caratteri": [
+          249,
+          329
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "standby mode mode of operation in which no speed measurements will be performed",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "modalità di funzionamento standby in cui non verranno eseguite misurazioni di velocità",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r091-1-e25.pdf",
+        "sha256_documento": "664f4a2609aab93762dbbba2b1bb4136e68a9549a1dd3cd0609bc736c3cc781e"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r126-1",
+      "riferimento": "voce 3.2.10",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "terminal bronchioles Note: The volume of the dead space varies between individuals. (Cited from Webster’s Medical Dictionary, online version: www.merriam-webster.com/medical). 3.2.8 measuring mode clearly indicated mode in which the EBA can make measurements at the rate normally expected in service and in which it shall meet the performance requirements of this Recommendation 3.2.9 metrological test mode mode in which the EBA is subject to metrological control such as verification or adjustment Note: In this mode, more information will be available compared to the measuring mode (e.g. higher resolution, intermediate results, etc.), and access to maintenance and adjustment means is possible.",
+        "definizione": "3.2.10 standby mode mode of the EBA whereby only certain circuits are energised in order to conserve power and/or prolong component life, and to attain the measuring mode more rapidly than would be possible if starting from the switched-off state",
+        "dopo": "3.2.11 checking facility (adapted from OIML V 1, 5.07) [1] facility that is incorporated in a measuring instrument and which enables significant defects to be detected and acted upon Note: “Act upon” refers to any adequate response by the measuring instrument (luminous signal, acoustic signal, prevention of the measurement process, etc.) These significant defects could be for example • events that otherwise will result in significant faults, and/or • incorrect functioning of a specific device of the measuring instrument, and/or • disturbed communication between specific devices of the measuring instrument. 3.2.12 standard measurement cycle the measurement cycle of an EBA consists of all step",
+        "posizione_caratteri": [
+          20952,
+          21199
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.2.10 standby mode mode of the EBA whereby only certain circuits are energised in order to conserve power and/or prolong component life, and to attain the measuring mode more rapidly than would be possible if starting from the switched-off state",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "modo di attesa modo dell'EBA in cui sono alimentati solo alcuni circuiti, per risparmiare energia e/o prolungare la vita dei componenti, e per raggiungere il modo di misura più rapidamente di quanto sarebbe possibile partendo da spento",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r126-1-e21_update26.pdf",
+        "sha256_documento": "559f0278751a0aa342820fb50523775e654eae39e444869e5c3c282841cd5994"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il modo dell'etilometro in cui solo alcuni circuiti sono alimentati per restare pronto all'uso.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +117,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r091-1 (Terms and definitions, voce \"standby mode\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r126-1 (voce 3.2.10)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -62,5 +151,55 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.0,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "eseguite",
+          "funzionamento",
+          "misurazioni",
+          "modalita",
+          "standby",
+          "velocita",
+          "verranno"
+        ],
+        "solo_nella_seconda": [
+          "alcuni",
+          "alimentati",
+          "attesa",
+          "circuiti",
+          "componenti",
+          "dell",
+          "eba",
+          "energia",
+          "misura",
+          "modo",
+          "partendo",
+          "piu",
+          "possibile",
+          "prolungare",
+          "quanto",
+          "raggiungere",
+          "rapidamente",
+          "risparmiare",
+          "sarebbe",
+          "solo",
+          "spento",
+          "vita"
+        ],
+        "termine": "standby-mode",
+        "fonte_1": "oiml-r091-1",
+        "riferimento_1": "Terms and definitions, voce \"standby mode\"",
+        "fonte_2": "oiml-r126-1",
+        "riferimento_2": "voce 3.2.10",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

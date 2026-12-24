@@ -1,0 +1,981 @@
+### LUNGHEZZA 48349 caratteri
+### INIZIO
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exigences relatives à l’évaluation des logiciels des appareils de mesure commandés par logiciel - Mesures Canada
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+Exigences relatives à l’évaluation des logiciels des appareils de mesure commandés par logiciel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Avis – Version provisoire
+
+
+Ces spécifications sont provisoires et ont été fournies à des fins de consultation. Elles ne sont pas définitives et sont susceptibles d'être modifiées.
+
+
+
+
+Catégorie :
+
+
+Date de publication :
+ 
+YYYY-MM-JJ
+
+
+Entrée en vigueur :
+ 
+YYYY-MM-JJ
+
+
+Numéro de révision :
+ s/o
+
+
+Remplace : S.O.
+ s/o
+
+
+
+
+Tables des matière
+
+
+
+
+1.0 Objectif
+
+
+2.0 Domaine d'application
+
+
+3.0 Pouvoir d'approbation
+
+
+4.0 Citation du présent document
+
+
+5.0 Définitions
+
+
+6.0 Exigences générales
+
+
+7.0 Exigences relatives aux logiciels des appareils de mesure commandés par logiciel
+
+
+
+
+7.1 Identification des logiciels
+
+
+
+
+7.1.1 Clarté et exactitude de l'identification
+
+
+7.1.2 Identification des logiciels à caractère légal
+
+
+7.1.3 Affichage de l'identification d'un logiciel
+
+
+7.1.4 Affichage de l'identification des logiciels sans caractère légal
+
+
+
+
+
+
+7.2 Pertinence des fonctions et des algorithmes
+
+
+7.3 Protection des logiciels, des paramètres et des données de mesure à caractère légal
+
+
+
+
+7.3.1 Éléments de preuve et prévention des interventions
+
+
+
+
+7.3.1.1 Logiciels à caractère légal
+
+
+7.3.1.2 Données de mesure
+
+
+7.3.1.3 Paramètres à caractère légal
+
+
+
+
+
+
+7.3.2 Prévention de la modification, du chargement ou de l'échange de composants
+
+
+7.3.3 Interface
+
+
+
+
+7.3.3.1 Interface utilisateur
+
+
+7.3.3.2 Interface de communication
+
+
+
+
+
+
+7.3.4 Scellage
+
+
+
+
+7.3.4.1 Logiciels
+
+
+7.3.4.2 Dispositifs de stockage
+
+
+7.3.4.3 Enregistreur d'événements
+
+
+
+
+
+
+
+
+
+
+7.4 Prévention des mauvais usage
+
+
+7.5 Exigences à l'égard de l'utilisateur
+
+
+7.6 Modules dynamiques d'un logiciel à caractère légal
+
+
+
+
+7.6.1 Pertinence des modules dynamiques
+
+
+7.6.2 Identification des modules dynamiques
+
+
+7.6.3 Résultat de mesure
+
+
+7.6.4 Vérification et examen
+
+
+
+
+
+
+7.7 Prise en charge des caractéristiques matérielles
+
+
+
+
+7.7.1 Détection des défauts
+
+
+7.7.2 Détection des erreurs de durabilité
+
+
+
+
+
+
+
+
+
+
+8.0 Exigences spécifiques aux configurations et caractéristiques techniques
+
+
+
+
+8.1 Séparation logicielle
+
+
+
+
+8.1.1 Conception
+
+
+8.1.2 Interface de protection
+
+
+8.1.3 Niveau de priorité
+
+
+
+
+
+
+8.2 Séparation des composants
+
+
+
+
+8.2.1 Conception
+
+
+8.2.2 Interface de protection
+
+
+8.2.3 Paramètres d'appariement
+
+
+8.2.4 Composants à caractère légal dont la fonctionnalité et la protection sont limitées
+
+
+
+
+
+
+8.3 Indications mixtes
+
+
+8.4 Stockage des données
+
+
+
+
+8.4.1 Exhaustivité des données stockées
+
+
+8.4.2 Protection des données stockées
+
+
+8.4.3 Stockage automatique des données
+
+
+8.4.4 Traçabilité des données stockées
+
+
+8.4.5 Permanence
+
+
+
+
+
+
+8.5 Transmission des données
+
+
+
+
+8.5.1 Exhaustivité des données transmises
+
+
+8.5.2 Protection des données transmises
+
+
+8.5.3 Traçabilité des données transmises
+
+
+8.5.4 Retard ou interruption de transmission
+
+
+
+
+
+
+8.6 Compatibilité du système d'exploitation et du matériel
+
+
+
+
+8.6.1 Processus de démarrage
+
+
+8.6.2 Ressources du système et environnement approprié
+
+
+8.6.3 Protection pendant l'utilisation
+
+
+8.6.4 Communication entre le système d'exploitation et les logiciels à caractère légal
+
+
+8.6.5 Identification et traçabilité
+
+
+
+
+
+
+
+
+
+
+9.0 Mise à jour des logiciels
+
+
+
+
+9.1 Généralités
+
+
+
+
+9.1.1 Version des logiciels
+
+
+9.1.2 Protection des logiciels
+
+
+9.1.3 Conception des logiciels
+
+
+9.1.4 Processus de mise à jour
+
+
+9.1.5 Restriction
+
+
+
+
+
+
+
+
+
+
+9.2 Mise à jour vérifiée
+
+
+
+
+9.2.1 Examen ou vérification
+
+
+9.2.2 Mesure de protection
+
+
+
+
+
+
+9.3 Mise à jour traçable
+
+
+
+
+9.3.1 Enregistreur d'événements
+
+
+
+
+9.3.1.1 Appareils approuvés au titre de la 
+Loi sur les poids et mesures
+ et du règlement connexe
+
+
+9.3.1.2 Appareils approuvés au titre de la Loi sur l'inspection de l'électricité et du gaz et du règlement connexe
+
+
+9.3.1.3 Logiciels à caractère légal
+
+
+
+
+
+
+9.3.2 Mise à jour traçable
+
+
+9.3.3 Échec des mises à jour
+
+
+9.3.4 Modification de logiciels sans caractère légal
+
+
+
+
+
+
+9.4 Modification des paramètres à caractère légal
+
+
+
+
+
+
+10.0 Documentation
+
+
+11.0 Références
+
+
+
+
+
+
+1.0 Objectif
+
+
+Le présent document établit les exigences relatives à l'évaluation des logiciels intégrés aux appareils de mesure commandés par logiciel qui doivent être approuvés pour utilisation dans le commerce. Ces exigences doivent être utilisées en conjonction avec les autres normes propres au type d'appareil. Elles remplacent toutes les exigences antérieures qui figurent dans le document S‑EG‑05—Norme visant l'approbation des appareils de mesure de l'électricité et du gaz commandés par logiciel, publié au titre de la 
+Loi sur l'inspection de l'électricité et du gaz
+ (LIEG).
+
+
+2.0 Domaine d'application
+
+
+Les exigences énoncées dans le présent document s'appliquent aux logiciels de tous les appareils de mesure commandés par logiciel qui doivent être approuvés pour utilisation dans le commerce selon l'article 3 de la 
+Loi sur les poids et mesures
+ (LPM) ou l'article 9 de la 
+Loi sur l'inspection de l'électricité et du gaz
+ (LIEG).
+
+
+3.0 Pouvoir d'approbation
+
+
+Les appareils de mesure commandés par logiciel qui sont assujettis à la LPM peuvent être approuvés à titre temporaire, conformément au paragraphe 3(2) de la LPM.
+
+
+En ce qui concerne les appareils de mesure commandés par logiciel qui sont assujettis à la LIEG, le présent document est publié en application de l'article 12 du 
+Règlement sur l'inspection de l'électricité et du gaz
+.
+
+
+4.0 Citation du présent document
+
+
+Le présent document peut être cité comme suit :
+
+
+
+
+Dans le contexte de la LPM, les Conditions relatives aux logiciels des appareils de mesure commandés par logiciel.
+
+
+Dans le contexte de la LIEG, la Norme provisoire visant les logiciels des appareils de mesure commandés par logiciel.
+
+
+
+
+5.0 Définitions
+
+
+
+
+Attestation
+	
+(
+attestation
+)
+
+
+
+
+
+
+Document ayant force obligatoire dans lequel on déclare qu'une exigence du présent document a été satisfaite.
+
+
+
+
+Authentification
+	
+(
+authentication
+)
+
+
+
+
+
+
+Vérification de l'identité déclarée ou présumée d'un utilisateur, d'un processus ou d'un appareil afin de s'assurer qu'un logiciel téléchargé est légitimement lié au demandeur d'approbation ou au fabricant de l'appareil qui est indiqué dans l'avis d'approbation.
+
+
+
+
+Caractère légal
+	
+(
+legally relevant
+)
+
+
+
+
+
+
+Logiciel, matériel, données ou partie de ceux-ci qui interfèrent avec ou ont une incidence sur les propriétés réglementées par la 
+Loi sur les poids et mesures
+ ou la 
+Loi sur l'inspection de l'électricité et du gaz
+ et le règlement applicable.
+
+
+
+
+Composant
+	
+(
+component
+)
+
+
+
+
+
+
+Partie matérielle identifiable d'un appareil qui remplit une ou plusieurs fonctions spécifiques.
+
+
+
+
+Défaut significatif
+	
+(
+significant defect
+)
+
+
+
+
+
+
+Défaut ou incident ayant un effet indésirable sur la conformité de l'appareil de mesure.
+
+
+
+
+Dispositif de stockage
+	
+(
+storage device
+)
+
+
+
+
+
+
+Dispositif utilisé pour conserver les données de mesure nécessaires à l'établissement du résultat de mesure.
+
+
+
+
+Domaine de données
+	
+(
+data domain
+)
+
+
+
+
+
+
+Emplacement en mémoire dont chaque programme a besoin pour traiter les données.
+
+
+
+
+données de mesure
+	
+(
+measurement data
+)
+
+
+
+
+
+
+Données utilisées pendant le processus de mesure, c'est-à-dire la valeur de la quantité mesurée et les données relatives au processus de mesure et au résultat.
+
+
+
+
+Durabilité
+	
+(
+durability
+)
+
+
+
+
+
+
+Capacité de l'appareil de mesure à maintenir ses caractéristiques de performance durant une période d'utilisation.
+
+
+
+
+Enregistreur d'événements
+	
+(
+event logger
+)
+
+
+
+
+
+
+Registre d'événements sécurisé qui contient une série d'enregistrements portant chacun un numéro correspondant à l'occurrence d'un événement en particulier.
+
+
+
+
+Événement déclencheur de vérification
+	
+(
+verification triggering event
+)
+
+
+
+
+
+
+Événement qui, selon Mesures Canada, exige d'examiner ou de vérifier l'appareil avant que ce dernier puisse être utilisé ou continuer d'être utilisé dans le commerce. L'enregistrement d'un événement déclencheur de vérification est analogue à un bris du sceau de l'appareil.
+
+
+
+
+Identification du logiciel
+	
+(
+software identification
+)
+
+
+
+
+
+
+Séquence de caractères distincts (p. ex., un nom, un numéro de version et une somme de contrôle) qui sont inextricablement liés au logiciel ou au module logiciel à l'étude.
+
+
+
+
+Appareil de mesure commandé par logiciel
+	
+(
+software-controlled measuring device
+)
+
+
+
+
+
+
+Appareil spécialement conçu pour exécuter une tâche métrologique au moyen d'un logiciel intégré, ou appareil qui n'est pas conçu à cette fin, mais qui peut être adapté pour exécuter une tâche à caractère légal au moyen d'un logiciel, ou une combinaison des deux.
+
+
+
+
+Intégrité
+	
+(
+integrity
+)
+
+
+
+
+
+
+Assurance que le logiciel, les données de mesure ou les paramètres n'ont pas fait l'objet de modifications involontaires, accidentelles ou inadmissibles en cours d'utilisation, de transfert, de stockage, de réparation ou de maintenance.
+
+
+
+
+Interface
+	
+(
+interface
+)
+
+
+
+
+
+
+Point d'interaction entre deux unités fonctionnelles, défini par diverses caractéristiques se rapportant aux fonctions, aux interconnexions physiques, aux échanges de signaux et à d'autres caractéristiques des unités (s'il y a lieu).
+
+
+
+
+Interface de communication
+	
+(
+communication interface
+)
+
+
+
+
+
+
+Partie d'un appareil qui permet le transfert d'informations entre des appareils de mesure, des composants d'appareils de mesure ou d'autres systèmes externes. L'interface de communication peut être câblée, optique, radio ou autre, et est généralement conçue pour utiliser un protocole donné.
+
+
+
+
+Interface de protection
+	
+(
+protective interface
+)
+
+
+
+
+
+
+Module logiciel à caractère légal qui gère tous les flux de données vers les autres modules logiciels à caractère légal afin d'empêcher toute influence inadmissible.
+
+
+
+
+Interface logicielle
+	
+(
+software interface
+)
+
+
+
+
+
+
+Code de programme qui reçoit, filtre ou transmet des données entre les modules logiciels. Une interface logicielle peut avoir un caractère légal.
+
+
+
+
+Interface ouverte
+	
+(
+open interface
+)
+
+
+
+
+
+
+Interface accessible lorsque l'appareil est en fonction. Les interfaces ouvertes comprennent ce qui suit :
+
+
+
+
+l'interface de réseau (ports ouverts et fermés, protocoles et commandes utilisés, stratégies);
+
+
+l'interface série (interpréteur de commandes de l'application, stratégies de contrôle des comptes utilisateurs);
+
+
+l'interface logicielle du système d'exploitation (commandes de contrôle d'accès).
+
+
+
+
+
+
+Interface utilisateur
+	
+(
+user interface
+)
+
+
+
+
+
+
+Interface permettant l'échange d'informations entre l'utilisateur et l'appareil de mesure ou ses composants ou modules logiciels.
+
+
+
+
+Logiciel
+	
+(
+software
+)
+
+
+
+
+
+
+Ensemble d'instructions, de données, de paramètres ou de programmes utilisés pour faire fonctionner un ordinateur et exécuter des tâches précises. Les logiciels comprennent également ce que l'on appelle souvent les microprogrammes.
+
+
+
+
+Logiciel à caractère légal
+	
+(
+legally relevant software
+)
+
+
+
+
+
+
+Les logiciel à caractère légal comprennent :
+
+
+
+
+les modules logiciels d'un appareil qui exécutent des fonctions à caractère légal ou qui contiennent des domaines de données à caractère légal, plus précisément, les modules logiciels qui :
+		
+
+
+contribuent au calcul du résultat de mesure ou ont une incidence sur celui-ci,
+
+
+contribuent à des fonctions telles que l'affichage, la sécurisation, la transmission et le stockage de données à caractère légal,
+
+
+identifient le logiciel,
+
+
+téléchargent le logiciel;
+
+
+
+
+
+
+les variables ou les paramètres fixes qui ont une incidence sur l'établissement du résultat de mesure;
+
+
+les modules dynamiques qui participent au processus de mesure et qui ont une incidence sur le résultat de la mesure, y compris les marques, les indications et les données à caractère légal qui sont produites, affichées, transmises et stockées après l'application des algorithmes des modul
+
+### RITAGLIO: 1 inizi trovati: [(7255, ' |  |  |  | données de mesure | \t | ( | measurement data | ) |  |  |  |  |  |  | Données utilisées pendant le ')]
+
+### RITAGLIO: 211 caratteri, 0 articoli 'Definizioni'
+
+
+
+
+données de mesure
+	
+(
+measurement data
+)
+
+
+
+
+
+
+Données utilisées pendant le processus de mesure, c'est-à-dire la valeur de la quantité mesurée et les données relatives au processus de mesure et au résultat.

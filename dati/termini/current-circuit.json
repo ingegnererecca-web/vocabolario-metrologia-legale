@@ -8,7 +8,84 @@
   "ambiti": [
     "Energia e contatori"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.2.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "e electric vehicle is connected to the fixed installation [definition 3.1.5 of IEC 61851-1] Note: If the output cable is a fixed part of the charging system, this point is defined as the connector at the end of the cable. Otherwise, the connection point is defined as the point of the charging system at which the cable is plugged in. 2.2.2 client interface facility of the EVSE that may be local or remote and which provides access to legally relevant transaction data to a user 2.2.3 measuring element part of the EVSE that transforms a current and a voltage into a signal proportional to the power and/or energy. This may include both analogue and digital sensors and signal processing components",
+        "definizione": "2.2.4 current circuit connections of the EVSE and part of the measuring element through which flows the current of the electric vehicle to which the EVSE is connected",
+        "dopo": "2.2.5 voltage circuit connections, components, wiring and cables of the EVSE which provide voltage to the electric vehicle. This includes the power source in DC EVSE (see Figure 2, from the regulated DC output up to and including the connection point) 2.2.6 auxiliary power supply any power source other than the AC mains connection which provides power to any legally relevant functionality of the EVSE 2.2.7 indicating device or display part of the EVSE that implements the client interface either continuously or on demand Note 1: An indicating device may also be used to display other relevant information. Note 2: An indicating device is local to the EVSE. 2.2.8 register, energy accumulation re",
+        "posizione_caratteri": [
+          16667,
+          16834
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.4 current circuit connections of the EVSE and part of the measuring element through which flows the current of the electric vehicle to which the EVSE is connected",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "collegamenti correnti di circuito dell'EVSE e parte dell'elemento di misura attraverso il quale scorre la corrente del veicolo elettrico a cui l'EVSE è collegato",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r046-1-2",
+      "riferimento": "voce 2.1.10",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "nsformers 2.1.7 electromechanical meter meter in which currents in fixed coils react with the currents induced in the conducting moving element, generally (a) disk(s), which causes their movement proportional to the energy to be measured [IEC 62052-11:2003, 3.1.1] 2.1.8 static meter meter in which current and voltage act on solid state (electronic) elements to produce an output proportional to the energy to be measured [IEC 62052-11:2003, 3.1.2] 2.1.9 measuring element part of the meter that transforms a current and a voltage into a signal proportional to the power and or energy Note: A measuring element can be based on an electromagnetic, electrical or an electronic principle.",
+        "definizione": "2.1.10 current circuit internal connections of the meter and part of the measuring element through which flows the current of the circuit to which the meter is connected [IEC 62052-11:2003, 3.2.6]",
+        "dopo": "2.1.11 voltage circuit internal connections of the meter, part of the measuring element and, in the case of static meters, part of the power supply, supplied with the voltage of the circuit to which the meter is connected [IEC 62052-11:2003, 3.2.7] 2.1.12 indicating device, display part of the meter that displays the measurement results either continuously or on demand Note: An indicating device may also be used to display other relevant information. 2.1.13 register part of the meter that stores the measured values. Note: The register may be an electromechanical device or an electronic device and may be integral to the indicating device. 2.1.14 primary rated register (for transformer operate",
+        "posizione_caratteri": [
+          30966,
+          31163
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1.10 current circuit internal connections of the meter and part of the measuring element through which flows the current of the circuit to which the meter is connected",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "circuito amperometrico collegamenti interni del contatore e parte dell'elemento di misura attraverso cui passa la corrente del circuito a cui il contatore è collegato",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r046-1-2-e12.pdf",
+        "sha256_documento": "0932df7c8abd1dc7fef4c2b51e58321649804982637f96b3d81298c024113e4d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Sono le connessioni interne del contatore e la parte dell'elemento di misura attraversate dalla corrente del circuito a cui il contatore è collegato.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.2.4)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r046-1-2 (voce 2.1.10)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -58,5 +147,36 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.487,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "correnti",
+          "elettrico",
+          "evse",
+          "quale",
+          "scorre",
+          "veicolo"
+        ],
+        "solo_nella_seconda": [
+          "amperometrico",
+          "contatore",
+          "interni",
+          "passa"
+        ],
+        "termine": "current-circuit",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.4",
+        "fonte_2": "oiml-r046-1-2",
+        "riferimento_2": "voce 2.1.10",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

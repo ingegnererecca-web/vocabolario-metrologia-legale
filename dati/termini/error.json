@@ -1,68 +1,777 @@
 {
- "id": "error",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "error"
- },
- "sigle": [],
- "ambiti": [
-  "Errori e tolleranze"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È il valore misurato meno il valore di riferimento.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve a quantificare quanto lo strumento sbaglia.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T22:36:31+00:00",
-   "cosa": "termine italiano della redazione, significato, scopo e importanza scritti dalla redazione; le definizioni ufficiali arrivano dal programma"
+  "id": "error",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "error"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "termine_tradotto": {
-  "testo": "errore (di misura)",
-  "lingua_originale": "en",
-  "etichetta": "traduzione della redazione, non ufficiale",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "importanza": {
-  "testo": "Il segno conta: un errore in più fa pagare di più al cliente, in meno al venditore.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "esempi": {
-  "voci": [
-   "Un contatore d'acqua indica 101 litri mentre il campione ne misura 100: l'errore è di 1 litro.",
-   "Uno strumento per pesare mostra 2,005 kg con sopra un peso da 2 kg: l'errore è 5 g."
+  "sigle": [],
+  "ambiti": [
+    "Errori e tolleranze"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "error (of measurement)"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008",
+      "riferimento": "Annex B, voce \"error (of measurement)\"",
+      "pagina": 48,
+      "estratto_fonte": {
+        "prima": "ements and can be characterized by experimental standard deviations. The other components, which can also be characterized by standard deviations, are evaluated from assumed probability distributions based on experience or other information. NOTE 3 It is understood that the result of the measurement is the best estimate of the value of the measurand, and that all components of uncertainty, including those arising from systematic effects, such as components associated with corrections and reference standards, contribute to the dispersion. [VIM:1993, definition 3.9] Guide Comment: It is pointed out in the VIM that this definition and the notes are identical to those in this Guide (see 2.2.3).",
+        "definizione": "B.2.19 error (of measurement) result of a measurement minus a true value of the measurand NOTE 1 Since a true value cannot be determined, in practice a conventional true value is used [see VIM:1993, definitions 1.19 (B.2.3) and 1.20 (B.2.4)]. NOTE 2 When it is necessary to distinguish “error” from “relative error”, the former is sometimes called absolute error of measurement. This should not be confused with absolute value of error, which is the modulus of the error. [VIM:1993, definition 3.10] Guide Comment: If the result of a measurement depends on the values of quantities other than the measurand, the errors of the measured values of these quantities contribute to the error of the result of the measurement. Also see the Guide Comment to B.2.22 and to B.2.3.",
+        "dopo": "B.2.20 relative error error of measurement divided by a true value of the measurand NOTE Since a true value cannot be determined, in practice a conventional true value is used [see VIM:1993, definitions 1.19 (B.2.3) and 1.20 (B.2.4)]. [VIM:1993, definition 3.12] Guide Comment: See the Guide Comment to B.2.3. B.2.21 random error result of a measurement minus the mean that would result from an infinite number of measurements of the same measurand carried out under repeatability conditions NOTE 1 Random error is equal to error minus systematic error. NOTE 2 Because only a finite number of measurements can be made, it is possible to determine only an estimate of random error. [VIM:1993, definiti",
+        "posizione_caratteri": [
+          10576,
+          11361
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "B.2.19 error (of measurement) result of a measurement minus a true value of the measurand NOTE 1 Since a true value cannot be determined, in practice a conventional true value is used [see VIM:1993, definitions 1.19 (B.2.3) and 1.20 (B.2.4)]. NOTE 2 When it is necessary to distinguish “error” from “relative error”, the former is sometimes called absolute error of measurement. This should not be confused with absolute value of error, which is the modulus of the error. [VIM:1993, definition 3.10] Guide Comment: If the result of a measurement depends on the values of quantities other than the measurand, the errors of the measured values of these quantities contribute to the error of the result of the measurement. Also see the Guide Comment to B.2.22 and to B.2.3.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "B.2.19 errore (di misura) risultato di una misurazione meno un valore vero del misurando NOTA 1 Poiché un valore vero non può essere determinato, in pratica si usa un valore convenzionalmente vero [vedi VIM:1993, definizioni 1.19 (B.2.3) e 1.20 (B.2.4)]. NOTA 2 Quando è necessario distinguere l'“errore” dall'“errore relativo”, il primo è talvolta chiamato errore assoluto di misura. Non va confuso con il valore assoluto dell'errore, che è il modulo dell'errore. [VIM:1993, definizione 3.10] Commento della Guida: se il risultato di una misurazione dipende dai valori di grandezze diverse dal misurando, gli errori dei valori misurati di queste grandezze contribuiscono all'errore del risultato della misurazione. Vedi anche il commento della Guida a B.2.22 e a B.2.3.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r035-2",
+      "riferimento": "voce 2.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "(VIM, edition 2007) [1] and to the International Vocabulary of Terms in Legal Metrology (VIML, edition 2000) [2]. In addition, for the purpose of this Recommendation, the terms and definitions given in R 35-1 also apply. 2.1 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying results 2.2 disturbance influence quantity having a value within specified limits but outside the specified rated operating conditions of the measure 2.3 durability ability of the measure to maintain its performance characteristics over a period of use 2.4 equipment under test (EUT) material measure of length; also referred to as the “measure”",
+        "definizione": "2.5 error (of measurement) measured quantity value minus a reference quantity value [1 (VIM 2.16)]",
+        "dopo": "2.6 fault difference between the error of indication and the intrinsic error of a measure 2.7 indicating device part of the measure that indicates or displays the measuring result 2.8 influence factor influence quantity having a value within the specified rated operating conditions of the measure 2.9 influence quantity quantity which is not the subject of the measurement but which influences the value of the measurand or the indication of the measure [1 (adapted from VIM 2.52)] 2.10 intrinsic error error of a measure determined under reference conditions Note: Principally a fault is the result of an undesired change of data contained in or flowing through an electronic measure.",
+        "posizione_caratteri": [
+          11053,
+          11152
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.5 error (of measurement) measured quantity value minus a reference quantity value [1 (VIM 2.16)]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "errore (di misura) valore misurato della grandezza meno un valore di riferimento della grandezza [1 (VIM 2.16)]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r035-2-e11.pdf",
+        "sha256_documento": "a2cebde95f8779910a7aeb99f9591f3788939095f2d76ecda7c51fb0e763c655"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r049-1",
+      "riferimento": "voce 3.2.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "and/or correction device (3.1.7) 3.1.27. software-controlled water meter water meter (3.1.1) that incorporates and utilizes legally relevant software modules. 3.2. Metrological characteristics 3.2.1. actual volume V a total volume of water passing through the meter, disregarding the time taken Note 1: This is the measurand. Note 2: The actual volume is calculated from a reference volume as determined by a suitable measurement standard, taking into account differences in metering conditions, as appropriate. 3.2.2. indicated volume V i volume of water indicated by the meter, corresponding to the actual volume 3.2.3. primary indication indication which is subject to legal metrological control",
+        "definizione": "3.2.4. error measured quantity value minus a reference quantity value [SOURCE: ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 2.16, [1], modified — “error” replaces “measurement error”; original notes removed; “Note 1” added, “Note 2” added.] Note 1: For the application of this part of ISO 4064|OIML R 49, the indicated volume is considered as the measured quantity value and the actual volume as the reference quantity value. The difference between indicated volume and actual volume is referred to as: error (of indication). Note 2: In this Recommendation, the error (of indication) is expressed as a percentage of the actual volume, (V −V ) and is equal to: × V i a 100% a",
+        "dopo": "3.2.5. maximum permissible error MPE extreme value of measurement error (3.2.4), with respect to a known reference quantity value, permitted by specifications or regulations for a given meter [SOURCE: ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 4.26, [1], modified — \"meter\" replaces \"measurement, measuring instrument, or measuring system\"; original notes removed] 3.2.6. intrinsic error error (3.2.4) of a meter determined under reference condition(s) (3.4.5) [SOURCE: OIML D 11:2013, 3.8, [8], modified — \"a meter\" replaces \"indication\"] 3.2.7. initial intrinsic error intrinsic error (3.2.6) of a meter as determined prior to performance test(s) (3.4.6) and durability (3.2.10) evaluations [SO",
+        "posizione_caratteri": [
+          19820,
+          20511
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.2.4. error measured quantity value minus a reference quantity value [SOURCE: ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 2.16, [1], modified — “error” replaces “measurement error”; original notes removed; “Note 1” added, “Note 2” added.]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "errore valore misurato della grandezza meno un valore di riferimento della grandezza [FONTE: ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 2.16, [1], modificata — \"errore\" sostituisce \"errore di misura\"; tolte le note originali; aggiunte la \"Nota 1\" e la \"Nota 2\".]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r049-1-e24.pdf",
+        "sha256_documento": "9b088e66996e565409c15c33457267855156cd11061e1ded0164c32c1450a0bd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r137-1-2",
+      "riferimento": "voce 3.2.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "a similar standard of design and component assembly, and • the same materials for those components that are critical to the performance of the meter. 3.2 Metrological characteristics 3.2.1 quantity of gas total quantity of gas obtained by integrating the flow passed through the gas meter over time, which is expressed as volume V or mass m, disregarding the time taken. The quantity of gas is the measurand concerned (see 3.1.2) 3.2.2 indicated value (of a quantity) Value Y i of a quantity, as indicated by the meter 3.2.3 cyclic volume of a gas meter (positive displacement gas meters only) volume of gas corresponding to one full revolution of the moving part(s) inside the meter (working cycle)",
+        "definizione": "3.2.4 error (VIM 2.16) measured quantity value minus a reference quantity value Note: The presented VIM definition of (measurement) error is often interpreted as the definition for an absolute error. However, when expressing a parameter as a percentage or in dB this definition could also be applied to a relative error. Since in all cases in this document the errors are expressed in relative values it was decided that a separate definition for a relative error is not needed.",
+        "dopo": "3.2.5 weighted mean error (WME) the weighted mean error (WME) within the scope of this Recommendation is defined as: n i E i ∑k i=1 Q = i WME n with = ≤ k i for Q i 0.7 Q max Q max k i ∑ i=1 Q i k i =1.4- for 0.7 Q max < Q i ≤ Q max Q max where: k i = weighting factor at the flow rate Q; i E i = the error at the flow rate Q. i 3.2.6 intrinsic error (OIML D 11, 3.7) error determined under reference conditions 3.2.7 fault (OIML D 11, 3.9) difference between the error of indication and the intrinsic error of a measuring instrument Note 1: In practice this is the difference between the error of the meter observed during or after a test, and the error of the meter prior to this test, performed un",
+        "posizione_caratteri": [
+          23510,
+          24003
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.2.4 error (VIM 2.16) measured quantity value minus a reference quantity value",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "errore (VIM 2.16) valore misurato di una grandezza meno un valore di riferimento della grandezza",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r137-1-2-e12.pdf",
+        "sha256_documento": "e33ed254c1abde7aea4dc5647dc20c59794edbc5f4480f1e2ea649d7cc2299f9"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r143",
+      "riferimento": "voce 2.13",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "l adjustment means means to adjust the gas analyzer without the use of a CGM 2.11 warm-up time time between the instant at which power is applied to a gas analytical system and the instant at which the system is capable of complying with the metrological requirements Note: For a gas analyzer this is the time between the instant at which power is applied to it and the instant at which the measurement result of the volume fraction, a CGM being supplied to the input, is within the permissible limits. 2.12 response time time interval between the instant of a stepwise concentration change of the substance (SO 2 ) being measured and the instant at which the signal reaches 90 % of its stable value",
+        "definizione": "2.13 error measured quantity value minus a reference quantity value (VIM, 2.16 [1])",
+        "dopo": "2.14 intrinsic error error of a gas analyzer, determined under reference conditions 2.15 absolute error of measurement result of measurement minus the reference value of the measurand 2.16 relative error error of measurement divided by the reference value of the measurand 2.17 fault difference between the error of indication and the intrinsic error of measuring instrument (OIML D 11:2004, 3.9 [6]) Note: Random errors presenting momentary variations in the indication but which cannot be interpreted, recorded or transmitted as measuring results are considered to be insignificant faults. 2.18 influence quantity quantity that, in a direct measurement, does not affect the quantity that is actuall",
+        "posizione_caratteri": [
+          10929,
+          11013
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.13 error measured quantity value minus a reference quantity value (VIM, 2.16 [1])",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "errore valore misurato di una grandezza meno un valore di riferimento della grandezza (VIM, 2.16 [1])",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r143-e09.pdf",
+        "sha256_documento": "2f189d2c15001fcca2ae10e3a28d140179f7a72c611cae28e867e286744a1996"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r144-1",
+      "riferimento": "voce 2.13",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "analyzer without the use of a CGM 2.11 warm-up time period of time that the gas analytical system requires from applying power to the instrument to attaining the operating mode at which the instrument will operate within the maximum permissible errors Note: For a gas analyzer this is the time between the instant at which power is applied to it and the instant at which the measurement result of the volume fraction, a CGM being supplied to the input, is within the permissible limits. 2.12 response time time interval between the instant of a stepwise concentration change of the component being measured (CO, NO, NO 2 or NO x ) and the instant at which the signal reaches 90 % of its stable value",
+        "definizione": "2.13 error measured quantity value minus a reference quantity value (VIM, 2.16 [1])",
+        "dopo": "2.14 intrinsic error error of a gas analyzer, determined under reference conditions 2.15 relative error absolute error of measurement divided by the reference value of the measurand 2.16 fault difference between the error of indication and the intrinsic error of the measuring instrument (VIML 2012 (V 1), 5.11 [25]) Note: Random errors presenting momentary variations in the indication but which cannot be interpreted, recorded or transmitted as measuring results are considered to be insignificant faults. 2.17 influence quantity quantity that, in a direct measurement, does not affect the quantity that is actually measured, but that affects the relation between the indication and th",
+        "posizione_caratteri": [
+          11104,
+          11188
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.13 error measured quantity value minus a reference quantity value (VIM, 2.16 [1])",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "errore valore misurato di una grandezza meno un valore di riferimento della grandezza (VIM, 2.16 [1])",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r144-1-e13.pdf",
+        "sha256_documento": "a9682f5c81b41f4a8908f7d9dc5c43133404c735d7f3fa672ba6814fd2f8ba87"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È il valore misurato meno il valore di riferimento.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "scopo": {
+    "testo": "Serve a quantificare quanto lo strumento sbaglia.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T22:36:31+00:00",
+      "cosa": "termine italiano della redazione, significato, scopo e importanza scritti dalla redazione; le definizioni ufficiali arrivano dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008 (Annex B, voce \"error (of measurement)\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r035-2 (voce 2.5)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r049-1 (voce 3.2.4)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r137-1-2 (voce 3.2.4)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r143 (voce 2.13)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r144-1 (voce 2.13)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "termine_tradotto": {
+    "testo": "errore (di misura)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "importanza": {
+    "testo": "Il segno conta: un errore in più fa pagare di più al cliente, in meno al venditore.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "esempi": {
+    "voci": [
+      "Un contatore d'acqua indica 101 litri mentre il campione ne misura 100: l'errore è di 1 litro.",
+      "Uno strumento per pesare mostra 2,005 kg con sopra un peso da 2 kg: l'errore è 5 g."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "error (of measurement)"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.115,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "1993",
+          "all",
+          "assoluto",
+          "chiamato",
+          "commento",
+          "confuso",
+          "contribuiscono",
+          "convenzionalmente",
+          "dall",
+          "definizione",
+          "definizioni",
+          "dell",
+          "determinato",
+          "dipende",
+          "distinguere",
+          "diverse",
+          "errori",
+          "essere",
+          "grandezze",
+          "guida",
+          "misurando",
+          "misurati",
+          "misurazione",
+          "modulo",
+          "necessario"
+        ],
+        "solo_nella_seconda": [
+          "grandezza",
+          "misurato",
+          "riferimento"
+        ],
+        "termine": "error",
+        "fonte_1": "jcgm-100-2008",
+        "riferimento_1": "Annex B, voce \"error (of measurement)\"",
+        "fonte_2": "oiml-r035-2",
+        "riferimento_2": "voce 2.5",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.09,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "1993",
+          "all",
+          "assoluto",
+          "chiamato",
+          "commento",
+          "confuso",
+          "contribuiscono",
+          "convenzionalmente",
+          "dall",
+          "definizione",
+          "definizioni",
+          "dell",
+          "determinato",
+          "dipende",
+          "distinguere",
+          "diverse",
+          "errori",
+          "essere",
+          "grandezze",
+          "guida",
+          "misurando",
+          "misurati",
+          "misurazione",
+          "modulo",
+          "necessario"
+        ],
+        "solo_nella_seconda": [
+          "200",
+          "2007",
+          "2012",
+          "aggiunte",
+          "fonte",
+          "grandezza",
+          "guide",
+          "iec",
+          "iso",
+          "misurato",
+          "modificata",
+          "note",
+          "oiml",
+          "originali",
+          "riferimento",
+          "sostituisce",
+          "tolte"
+        ],
+        "termine": "error",
+        "fonte_1": "jcgm-100-2008",
+        "riferimento_1": "Annex B, voce \"error (of measurement)\"",
+        "fonte_2": "oiml-r049-1",
+        "riferimento_2": "voce 3.2.4",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.08,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "1993",
+          "all",
+          "assoluto",
+          "chiamato",
+          "commento",
+          "confuso",
+          "contribuiscono",
+          "convenzionalmente",
+          "dall",
+          "definizione",
+          "definizioni",
+          "dell",
+          "determinato",
+          "dipende",
+          "distinguere",
+          "diverse",
+          "errori",
+          "essere",
+          "grandezze",
+          "guida",
+          "misura",
+          "misurando",
+          "misurati",
+          "misurazione",
+          "modulo"
+        ],
+        "solo_nella_seconda": [
+          "grandezza",
+          "misurato",
+          "riferimento"
+        ],
+        "termine": "error",
+        "fonte_1": "jcgm-100-2008",
+        "riferimento_1": "Annex B, voce \"error (of measurement)\"",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.2.4",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.093,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "1993",
+          "all",
+          "assoluto",
+          "chiamato",
+          "commento",
+          "confuso",
+          "contribuiscono",
+          "convenzionalmente",
+          "dall",
+          "definizione",
+          "definizioni",
+          "dell",
+          "determinato",
+          "dipende",
+          "distinguere",
+          "diverse",
+          "errori",
+          "essere",
+          "grandezze",
+          "guida",
+          "misura",
+          "misurando",
+          "misurati",
+          "misurazione",
+          "modulo"
+        ],
+        "solo_nella_seconda": [
+          "grandezza",
+          "misurato",
+          "riferimento"
+        ],
+        "termine": "error",
+        "fonte_1": "jcgm-100-2008",
+        "riferimento_1": "Annex B, voce \"error (of measurement)\"",
+        "fonte_2": "oiml-r143",
+        "riferimento_2": "voce 2.13",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.093,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "1993",
+          "all",
+          "assoluto",
+          "chiamato",
+          "commento",
+          "confuso",
+          "contribuiscono",
+          "convenzionalmente",
+          "dall",
+          "definizione",
+          "definizioni",
+          "dell",
+          "determinato",
+          "dipende",
+          "distinguere",
+          "diverse",
+          "errori",
+          "essere",
+          "grandezze",
+          "guida",
+          "misura",
+          "misurando",
+          "misurati",
+          "misurazione",
+          "modulo"
+        ],
+        "solo_nella_seconda": [
+          "grandezza",
+          "misurato",
+          "riferimento"
+        ],
+        "termine": "error",
+        "fonte_1": "jcgm-100-2008",
+        "riferimento_1": "Annex B, voce \"error (of measurement)\"",
+        "fonte_2": "oiml-r144-1",
+        "riferimento_2": "voce 2.13",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.411,
+        "esito": "parziale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "200",
+          "2007",
+          "2012",
+          "aggiunte",
+          "fonte",
+          "guide",
+          "iec",
+          "iso",
+          "modificata",
+          "nota",
+          "note",
+          "oiml",
+          "originali",
+          "sostituisce",
+          "tolte"
+        ],
+        "termine": "error",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.5",
+        "fonte_2": "oiml-r049-1",
+        "riferimento_2": "voce 3.2.4",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.859,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "misura"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "error",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.5",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.2.4",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.911,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "misura"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "error",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.5",
+        "fonte_2": "oiml-r143",
+        "riferimento_2": "voce 2.13",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.911,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "misura"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "error",
+        "fonte_1": "oiml-r035-2",
+        "riferimento_1": "voce 2.5",
+        "fonte_2": "oiml-r144-1",
+        "riferimento_2": "voce 2.13",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.368,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "200",
+          "2007",
+          "2012",
+          "aggiunte",
+          "fonte",
+          "guide",
+          "iec",
+          "iso",
+          "misura",
+          "modificata",
+          "nota",
+          "note",
+          "oiml",
+          "originali",
+          "sostituisce",
+          "tolte"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "error",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.2.4",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.2.4",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.395,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "200",
+          "2007",
+          "2012",
+          "aggiunte",
+          "fonte",
+          "guide",
+          "iec",
+          "iso",
+          "misura",
+          "modificata",
+          "nota",
+          "note",
+          "oiml",
+          "originali",
+          "sostituisce",
+          "tolte"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "error",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.2.4",
+        "fonte_2": "oiml-r143",
+        "riferimento_2": "voce 2.13",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.395,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "200",
+          "2007",
+          "2012",
+          "aggiunte",
+          "fonte",
+          "guide",
+          "iec",
+          "iso",
+          "misura",
+          "modificata",
+          "nota",
+          "note",
+          "oiml",
+          "originali",
+          "sostituisce",
+          "tolte"
+        ],
+        "solo_nella_seconda": [],
+        "termine": "error",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.2.4",
+        "fonte_2": "oiml-r144-1",
+        "riferimento_2": "voce 2.13",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.944,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "error",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.2.4",
+        "fonte_2": "oiml-r143",
+        "riferimento_2": "voce 2.13",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.944,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "error",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.2.4",
+        "fonte_2": "oiml-r144-1",
+        "riferimento_2": "voce 2.13",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "error",
+        "fonte_1": "oiml-r143",
+        "riferimento_1": "voce 2.13",
+        "fonte_2": "oiml-r144-1",
+        "riferimento_2": "voce 2.13",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
+  }
 }

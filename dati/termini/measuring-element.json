@@ -8,7 +8,122 @@
   "ambiti": [
     "Caratteristiche degli strumenti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.2.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "a fixed voltage, may be unregulated) C Regulated DC feed to a specific charging port D Effective metering point is point of connection to the vehicle 2.2 Definitions 2.2.1 connection point point at which one electric vehicle is connected to the fixed installation [definition 3.1.5 of IEC 61851-1] Note: If the output cable is a fixed part of the charging system, this point is defined as the connector at the end of the cable. Otherwise, the connection point is defined as the point of the charging system at which the cable is plugged in. 2.2.2 client interface facility of the EVSE that may be local or remote and which provides access to legally relevant transaction data to a user",
+        "definizione": "2.2.3 measuring element part of the EVSE that transforms a current and a voltage into a signal proportional to the power and/or energy. This may include both analogue and digital sensors and signal processing components",
+        "dopo": "2.2.4 current circuit connections of the EVSE and part of the measuring element through which flows the current of the electric vehicle to which the EVSE is connected 2.2.5 voltage circuit connections, components, wiring and cables of the EVSE which provide voltage to the electric vehicle. This includes the power source in DC EVSE (see Figure 2, from the regulated DC output up to and including the connection point) 2.2.6 auxiliary power supply any power source other than the AC mains connection which provides power to any legally relevant functionality of the EVSE 2.2.7 indicating device or display part of the EVSE that implements the client interface either continuously or on demand Note 1:",
+        "posizione_caratteri": [
+          16447,
+          16667
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.3 measuring element part of the EVSE that transforms a current and a voltage into a signal proportional to the power and/or energy. This may include both analogue and digital sensors and signal processing components",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "elemento di misura parte dell'EVSE che trasforma una corrente e una tensione in un segnale proporzionale alla potenza e/o all'energia. Ciò può includere sensori analogici e digitali e componenti di elaborazione del segnale",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r046-1-2",
+      "riferimento": "voce 2.1.9",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ended for use by direct connection to the circuit(s) being measured, without the use of external device(s) such as instrument transformer(s) 2.1.6 transformer operated meter meter intended for use with one or more external instrument transformers 2.1.7 electromechanical meter meter in which currents in fixed coils react with the currents induced in the conducting moving element, generally (a) disk(s), which causes their movement proportional to the energy to be measured [IEC 62052-11:2003, 3.1.1] 2.1.8 static meter meter in which current and voltage act on solid state (electronic) elements to produce an output proportional to the energy to be measured [IEC 62052-11:2003, 3.1.2]",
+        "definizione": "2.1.9 measuring element part of the meter that transforms a current and a voltage into a signal proportional to the power and or energy Note: A measuring element can be based on an electromagnetic, electrical or an electronic principle.",
+        "dopo": "2.1.10 current circuit internal connections of the meter and part of the measuring element through which flows the current of the circuit to which the meter is connected [IEC 62052-11:2003, 3.2.6] 2.1.11 voltage circuit internal connections of the meter, part of the measuring element and, in the case of static meters, part of the power supply, supplied with the voltage of the circuit to which the meter is connected [IEC 62052-11:2003, 3.2.7] 2.1.12 indicating device, display part of the meter that displays the measurement results either continuously or on demand Note: An indicating device may also be used to display other relevant information. 2.1.13 register part of the meter that stores th",
+        "posizione_caratteri": [
+          30729,
+          30966
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1.9 measuring element part of the meter that transforms a current and a voltage into a signal proportional to the power and or energy",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "elemento di misura parte del contatore che trasforma una corrente e una tensione in un segnale proporzionale alla potenza e/o all'energia",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r046-1-2-e12.pdf",
+        "sha256_documento": "0932df7c8abd1dc7fef4c2b51e58321649804982637f96b3d81298c024113e4d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"measuring element\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ght and the actual weight of the vehicle having no cargo load. [5.53] maximum current deliverable (MCD). – The maximum current that the EVSE can deliver as installed under optimum conditions. [3.40] (Added 2024) maximum deliverable amperage (MDA). – The maximum current available from the EVSE at the time of the test as determined by the Control Pilot Pulse Width Modulation signal or via digital communication between the EVSE and EV or test equipment. [3.40] (Added 2024) measurement field. – A region of space or the measurement pattern produced by the measuring instrument in which objects are placed or passed through, either singly or in groups, when being measured by a single device. [5.58]",
+        "definizione": "measuring element. – That portion of a complete multiple dimension measuring device that does not include the indicating element. [5.58]",
+        "dopo": "meter, electricity. – An electric watthour meter. [3.40] (Added 2022) meter register. – An observation index for the cumulative reading of the gas flow through the meter. In addition, there are one or two proving circles in which one revolution of the test hand represents ½, 1, 2, 5, or 10 cubic feet, or 0.025, 0.05, 0.1, 0.2, or 0.25 cubic meter, depending on meter size. If two proving circles are present, the circle representing the smallest volume per revolution is referred to as the “leak-test circle.” [3.33] metrological components. – Elements or features of a measurement device or system that perform the measurement process or that may affect the final quantity determinat",
+        "posizione_caratteri": [
+          75735,
+          75872
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "measuring element. – That portion of a complete multiple dimension measuring device that does not include the indicating element. [5.58]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "elemento di misura. – La parte di uno strumento completo di misura a più dimensioni che non comprende l'elemento indicatore. [5.58]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la parte del contatore di energia che trasforma corrente e tensione in un segnale proporzionale alla potenza o all'energia.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +151,22 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.2.3)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r046-1-2 (voce 2.1.9)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"measuring element\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -59,5 +190,108 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.574,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "analogici",
+          "cio",
+          "componenti",
+          "dell",
+          "digitali",
+          "elaborazione",
+          "evse",
+          "includere",
+          "puo",
+          "sensori"
+        ],
+        "solo_nella_seconda": [
+          "contatore"
+        ],
+        "termine": "measuring-element",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.3",
+        "fonte_2": "oiml-r046-1-2",
+        "riferimento_2": "voce 2.1.9",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.146,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "analogici",
+          "cio",
+          "componenti",
+          "corrente",
+          "dell",
+          "digitali",
+          "elaborazione",
+          "energia",
+          "evse",
+          "includere",
+          "potenza",
+          "proporzionale",
+          "puo",
+          "segnale",
+          "sensori",
+          "tensione",
+          "trasforma"
+        ],
+        "solo_nella_seconda": [
+          "completo",
+          "comprende",
+          "dimensioni",
+          "indicatore",
+          "piu",
+          "strumento"
+        ],
+        "termine": "measuring-element",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.2.3",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"measuring element\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.214,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "all",
+          "contatore",
+          "corrente",
+          "energia",
+          "potenza",
+          "proporzionale",
+          "segnale",
+          "tensione",
+          "trasforma"
+        ],
+        "solo_nella_seconda": [
+          "completo",
+          "comprende",
+          "dimensioni",
+          "indicatore",
+          "piu",
+          "strumento"
+        ],
+        "termine": "measuring-element",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.1.9",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"measuring element\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
   }
 }

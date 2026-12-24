@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r135",
+      "riferimento": "voce 2.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "2.2 Incident flux (φ ) O Radiant luminous flux of the radiation striking an external surface of the medium. [ISO 6286, Table 1, No.1] Note: The coherent SI unit is the watt (W). 2.3 Transmitted flux (φ ) tr Radiant luminous flux of the radiation emerging from the medium through an external surface which in the flux direction is opposite to the external surface of the flux incidence. [Adapted from ISO 6286, Table1, No.2] Note: The coherent SI unit is the watt (W). 2.4 Transmittance (τ = φ /φ ) tr O Ratio of the transmitted radiant luminous flux to the incident flux. [ISO 6286, Table 1, No.4] Note: Transmittance has the dimension one and is expressed with the derived coherent SI unit one (1).",
+        "definizione": "2.5 Absorbance (A = lg(1/τ)) Logarithm to base ten of the reciprocal of the transmittance. [ISO 6286, Table 1, No.5] Note: Absorbance has the dimension one and is expressed with the derived coherent SI unit one(1).",
+        "dopo": "2.6 Optical path length (b) Distance covered by the radiation flux between the entry and exit surfaces of a solution contained in an optical cell. [ISO 6286, Table 2, No. 13] Note: The coherent SI unit is the metre (m), but the centimetre (cm) or millimetre (mm) are usually preferred. 2.7 Amount of substance concentration (c) Amount of substance of the compound dissolved, divided by the volume of the solution. [Adapted from ISO 6286, Table 2, No. 21.2] Note: The coherent SI unit is the mole per cubic metre (mol/m3), but the mole per litre (mol/l, mol/L) or its subunits are often preferred. 2.8 Specific molar absorption coefficient (ε = A/bc) Absorbance divided by the optical pat",
+        "posizione_caratteri": [
+          6742,
+          6957
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.5 Absorbance (A = lg(1/τ)) Logarithm to base ten of the reciprocal of the transmittance. [ISO 6286, Table 1, No.5]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Assorbanza (A = lg(1/τ)) Logaritmo in base dieci del reciproco della trasmittanza. [ISO 6286, Tabella 1, n. 5]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:13+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r135-e04.pdf",
+        "sha256_documento": "f3c0cb3b6e767fcfacd833ad3974c40aa67dc8c2be7ed6684be237087eb1aac8"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -14,6 +53,10 @@
     {
       "quando": "2026-12-17T23:37:32+00:00",
       "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r135 (voce 2.5)"
     }
   ],
   "significato_semplice": {
@@ -47,5 +90,12 @@
     "en": [
       "Absorbance (A = lg(1/τ))"
     ]
+  },
+  "termine_tradotto": {
+    "testo": "assorbanza (A = lg(1/τ))",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

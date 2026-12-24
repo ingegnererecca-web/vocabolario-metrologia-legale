@@ -1,69 +1,902 @@
 {
- "id": "dispositivo-di-conversione",
- "termine": "dispositivo di conversione",
- "termini_altre_lingue": {
-  "en": "Conversion device"
- },
- "sigle": [],
- "ambiti": [
-  "Strumenti di misura"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "Per il gas è il dispositivo montato sul contatore che converte il volume misurato nelle condizioni reali in volume alle condizioni di base. Per i liquidi è la parte del calcolatore che fa la stessa conversione. Tiene conto delle caratteristiche del liquido.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "scopo": {
-  "testo": "Serve a fatturare quantità confrontabili, indipendenti da temperatura e pressione al momento della misurazione.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-17",
-   "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+  "id": "dispositivo-di-conversione",
+  "termine": "dispositivo di conversione",
+  "termini_altre_lingue": {
+    "en": "Conversion device"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "nome scritto con l'iniziale minuscola come nei vocabolari («Dispositivo di conversione» nel titolo della fonte)"
-  },
-  {
-   "quando": "2026-12-24T00:02:07+00:00",
-   "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
-  }
- ],
- "importanza": {
-  "testo": "Senza conversione, lo stesso gas pagato d'inverno e d'estate costerebbe cifre diverse: il dispositivo rende il conto equo.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "esempi": {
-  "voci": [
-   "Sul contatore del gas di una fabbrica, un apparecchio trasforma in automatico i metri cubi misurati alla pressione del tubo in metri cubi alle condizioni di base. È un dispositivo di conversione.",
-   "Nel misuratore di un'autocisterna, la parte del calcolatore che con la temperatura misurata converte il volume di gasolio è un dispositivo di conversione."
+  "sigle": [],
+  "ambiti": [
+    "Strumenti di misura"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "Conversion device"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r140",
+      "riferimento": "voce T.1.12",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "hifting of the relative error curve generally parallel to itself, with a view to bringing errors within the maximum permissible errors and to set the weighted mean error (see T.2.20) at minimum. T.1.11.2 Correction device Device connected to or incorporated in the meter/and or a calculator for automatically correcting the volume at metering conditions, by taking into account the flowrate and/or the characteristics of the gas to be measured (temperature, pressure, gas composition, etc.) and by also taking into account pre-established calibration curves. Note: The characteristics of the gas may either be measured using associated measuring instruments, or stored in a memory in the instrument.",
+        "definizione": "T.1.12 Conversion device Notes: 1 In this Recommendation the wording “conversion device” covers conversion devices as such, as well as the conversion function in a calculator. 2 A calculator, a correction device and a conversion device may be combined in a single unit.",
+        "dopo": "T.1.12.1 Volume conversion device Device which automatically converts the volume measured at metering conditions into a volume at base conditions or into a mass by taking into account the gas characteristics (i.e. pressure, temperature, composition, density) measured using associated measuring instruments or stored in a memory. The quotient of the volume at base conditions or of the mass to the volume at metering conditions is referred to as the “conversion factor”. T.1.12.2 Energy conversion device Device which automatically multiplies the volume at base conditions or the mass by the representative calorific value of the gas. T.1.13 Metering conditions Conditions of the gas at which the qua",
+        "posizione_caratteri": [
+          20899,
+          21169
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.1.12 Conversion device Notes: 1 In this Recommendation the wording “conversion device” covers conversion devices as such, as well as the conversion function in a calculator. 2 A calculator, a correction device and a conversion device may be combined in a single unit.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Dispositivo di conversione Note: 1 Nella presente Raccomandazione la dicitura \"dispositivo di conversione\" comprende i dispositivi di conversione veri e propri e anche la funzione di conversione in un calcolatore. 2 Un calcolatore, un dispositivo di correzione e un dispositivo di conversione possono essere riuniti in un'unica unità.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r140-e07.pdf",
+        "sha256_documento": "ca1ce229561613b9e825fbcb11e0c5ef95e86ab1970e2cc7f1f003d55d3bd120"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2004-22",
+      "riferimento": "Allegato MI-002, Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "nto di conformità di cui all'articolo 9 tra cui il fabbricante può scegliere sono le seguenti: B + F o B + D o H1. ALLEGATO MI-002 CONTATORI DEL GAS E DISPOSITIVI DI CONVERSIONE DEL VOLUME Ai contatori del gas e ai dispositivi di conversione del volume descritti qui di seguito, destinati ad essere impiegati ad uso residenziale, commerciale e di industria leggera, si applicano i requisiti pertinenti dell'allegato I, i requisiti specifici del presente allegato e le procedure di accertamento di conformità elencate nel presente allegato. DEFINIZIONI Contatore del gas Strumento inteso a misurare, memorizzare e visualizzare la quantità di gas combustibile (volume o massa) che vi passa attraverso.",
+        "definizione": "Dispositivo di conversione Dispositivo installato su un contatore del gas, che converte automaticamente la quantità misurata in condizioni di conteggio in una quantità in condizioni di base.",
+        "dopo": "Portata minima (Qmin) La portata minima in cui il contatore del gas fornisce indicazioni che soddisfano i requisiti in materia di errore massimo tollerato. Portata massima (Qmax) La portata massima in cui il contatore del gas fornisce indicazioni che soddisfano i requisiti in materia di errore massimo tollerato. Portata di transizione (Qt) La portata di transizione è il valore della portata che si situa tra la portata massima e la portata minima, e in cui il campo di portata è diviso in due zone, la \"zona superiore\" e la \"zona inferiore\". A ciascuna zona corrisponde un errore massimo tollerato caratteristico. Portata di sovraccarico (Qr) La portata di sovraccarico è la portata più elevata i",
+        "posizione_caratteri": [
+          154543,
+          154733
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Dispositivo di conversione Dispositivo installato su un contatore del gas, che converte automaticamente la quantità misurata in condizioni di conteggio in una quantità in condizioni di base.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cd0e3be7-1aad-490a-bec8-704c00c50208.0008.01/DOC_1",
+        "sha256_documento": "9d5907e486244ccf238bb2ae9f860e48ff77e879b941b17121a16c990cdfeda2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2004-22",
+      "riferimento": "Allegato MI-005, Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "rmini \"volume, ed L\" di questo allegato possono essere letti: \"massa e kg\". DEFINIZIONI Misuratore Strumento inteso a misurare in modo continuato, memorizzare e visualizzare, in condizioni di misura, la quantità del liquido che passa attraverso il trasduttore di misurazione in un condotto chiuso e a pieno carico. Calcolatore La parte del misuratore che riceve i segnali di output dal trasduttore (dai) (trasduttori) di misurazione e eventualmente da strumenti di misura associati e indica i risultati della misurazione. Strumento di misura associato Uno strumento collegato al calcolatore per misurare le quantità caratteristiche del liquido, allo scopo di fare una correzione e/o una conversione.",
+        "definizione": "Dispositivo di conversione La parte del calcolatore che, tenendo conto delle caratteristiche del liquido (temperatura, densità ecc.) misurate mediante strumenti di misura associati, ovvero immagazzinate in una memoria, converte automaticamente:",
+        "dopo": "- in un volume in condizioni di base e/o in una massa la quantità del liquido misurato alle condizioni di misura, oppure - in un volume alle condizioni di misura e/o in un volume e alle condizioni di base la massa del liquido misurato alle condizioni di misura. Nota: Un dispositivo di conversione include i relativi strumenti di misura associati. Condizioni di base Le condizioni specifiche in cui è convertita la quantità di liquido misurata alle condizioni di misura. Sistema di misurazione Sistema che include il misuratore stesso e tutti i dispositivi necessari a garantire una corretta misurazione o intesi ad agevolare le operazioni di misurazione. Distributore di carburante Un sistema di mi",
+        "posizione_caratteri": [
+          179591,
+          179835
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Dispositivo di conversione La parte del calcolatore che, tenendo conto delle caratteristiche del liquido (temperatura, densità ecc.) misurate mediante strumenti di misura associati, ovvero immagazzinate in una memoria, converte automaticamente:",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cd0e3be7-1aad-490a-bec8-704c00c50208.0008.01/DOC_1",
+        "sha256_documento": "9d5907e486244ccf238bb2ae9f860e48ff77e879b941b17121a16c990cdfeda2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2014-32",
+      "riferimento": "Allegato IV (MI-002), Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "cante può scegliere sono le seguenti: B + F o B + D o H1. ALLEGATO IV CONTATORI DEL GAS E DISPOSITIVI DI CONVERSIONE DEL VOLUME (MI-002) Ai contatori del gas e ai dispositivi di conversione del volume descritti qui di seguito, destinati ad essere impiegati ad uso residenziale, commerciale e di industria leggera, si applicano i requisiti pertinenti dell’allegato I, i requisiti specifici del presente allegato e le procedure di valutazione della conformità elencate nel presente allegato. DEFINIZIONI Contatore del gas Strumento inteso a misurare, memorizzare e visualizzare la quantità di gas combustibile (volume o massa) che vi passa attraverso.",
+        "definizione": "Dispositivo di conversione Dispositivo installato su un contatore del gas, che converte automaticamente la quantità misurata in condizioni di conteggio in una quantità in condizioni di base.",
+        "dopo": "Portata minima (Q min ) La portata minima in cui il contatore del gas fornisce indicazioni che soddisfano i requisiti in materia di errore massimo tollerato. Portata massima (Q max ) La portata massima in cui il contatore del gas fornisce indicazioni che soddisfano i requisiti in materia di errore massimo tollerato. Portata di transizione (Q t ) La portata di transizione è il valore della portata che si situa tra la portata massima e la portata minima, e in cui il campo di portata è diviso in due zone, la «zona superiore» e la «zona inferiore». A ciascuna zona corrisponde un errore massimo tollerato caratteristico. Portata di sovracc",
+        "posizione_caratteri": [
+          236578,
+          236774
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Dispositivo di conversione Dispositivo installato su un contatore del gas, che converte automaticamente la quantità misurata in condizioni di conteggio in una quantità in condizioni di base.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cb24c6ac-b723-11e3-86f9-01aa75ed71a1.0013.03/DOC_1",
+        "sha256_documento": "7734864d31c366c955f10fce5f964e50d91c4db8b6e5ae6fc557f4797d4601e4"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2014-32",
+      "riferimento": "Allegato VII (MI-005), Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "letti: «massa e kg». DEFINIZIONI Misuratore Strumento inteso a misurare in modo continuato, memorizzare e visualizzare, in condizioni di misura, la quantità del liquido che passa attraverso il trasduttore di misurazione in un condotto chiuso e a pieno carico. Calcolatore La parte del misuratore che riceve i segnali di output da uno o più trasduttori di misurazione ed eventualmente da strumenti di misura associati e indica i risultati della misurazione. Strumento di misura associato Uno strumento collegato al calcolatore per misurare le quantità caratteristiche del liquido, allo scopo di fare una correzione e/o una conversione.",
+        "definizione": "Dispositivo di conversione La parte del calcolatore che, tenendo conto delle caratteristiche del liquido (temperatura, densità ecc.) misurate mediante strumenti di misura associati, o immagazzinate in una memoria, converte automaticamente: — in un volume in condizioni di base e/o in una massa la quantità del liquido misurato alle condizioni di misura, oppure — in un volume alle condizioni di misura e/o in un volume e alle condizioni di base la massa del liquido misurato alle condizioni di misura. Nota: Un dispositivo di conversione include i relativi strumenti di misura associati.",
+        "dopo": "Condizioni di base Le condizioni specifiche in cui è convertita la quantità di liquido misurata alle condizioni di misura. Sistema di misurazione Sistema che include il misuratore stesso e tutti i dispositivi necessari a garantire una corretta misurazione o intesi ad agevolare le operazioni di misurazione. Distributore di carburante Un sistema di misura per il rifornimento di carburante di veicoli a motore, piccole imbarcazioni e piccoli aeromobili. Sistema self-service Il sistema che consente al cliente di fare uso di un sistema di misura per ottenere liquidi per il proprio uso personale. Dispositivo self-service",
+        "posizione_caratteri": [
+          269262,
+          269915
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Dispositivo di conversione La parte del calcolatore che, tenendo conto delle caratteristiche del liquido (temperatura, densità ecc.) misurate mediante strumenti di misura associati, o immagazzinate in una memoria, converte automaticamente: — in un volume in condizioni di base e/o in una massa la quantità del liquido misurato alle condizioni di misura, oppure — in un volume alle condizioni di misura e/o in un volume e alle condizioni di base la massa del liquido misurato alle condizioni di misura. Nota: Un dispositivo di conversione include i relativi strumenti di misura associati.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cb24c6ac-b723-11e3-86f9-01aa75ed71a1.0013.03/DOC_1",
+        "sha256_documento": "7734864d31c366c955f10fce5f964e50d91c4db8b6e5ae6fc557f4797d4601e4"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-10-4",
+      "riferimento": "2 Definitions, abbreviations and symbols, voce \"Conversion device\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "device A device employing electronic sub-assemblies and performing a specific function. Electronic devices are usually manufactured as separate units and are capable of being tested independently (T.5.1 OIML R117). Note: Electronic devices, as defined above, may be complete measuring systems or part of measuring systems, in particular such as those mentioned in T.1.1 through T.1.5 of OIML R117. Electronic sub-assembly A part of an electronic device, employing electronic components and having a recognizable function of its own. (T.5.2 OIML R117) Electronic component The smallest physical entity which uses electron or hole conduction in semiconductors, gases, or in a vacuum (T.5.3 OIML R117).",
+        "definizione": "Conversion device A device which automatically converts: ▪ the volume measured at metering conditions into a volume at base conditions, or into a mass ▪ and/or the measured mass into volume at metering conditions and/or the volume at base conditions, by taking account of the characteristics of the liquid (temperature, pressure, density, relative density...) measured using associated measuring instruments, or stored i",
+        "dopo": "n a memory. Conversion Factor The quotient of the volume at base conditions, or of the mass, to the volume at metering conditions is referred to as \"conversion factor\" (T.1.12 of OIML R117). Metering conditions / Measuring conditions The conditions of the liquid of which the volume is to be measured, at the point of measurement (example: temperature and pressure of the measured liquid). (OIML R117, T.1.13) Base conditions (OIML R117, T1.14) The specified conditions to which the measured volume of liquid is converted (example: base temperature and base pressure). Notes: 1) Metering and base conditions (which refer only to the volume of liquid to be measured or indicated) should not be confuse",
+        "posizione_caratteri": [
+          13584,
+          14017
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "Conversion device A device which automatically converts: ▪ the volume measured at metering conditions into a volume at base conditions, or into a mass ▪ and/or the measured mass into volume at metering conditions and/or the volume at base conditions, by taking account of the characteristics of the liquid (temperature, pressure, density, relative density...) measured using associated measuring instruments, or stored in a memory.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Dispositivo di conversione Un dispositivo che converte automaticamente: ▪ il volume misurato alle condizioni di misura in un volume alle condizioni di base, o in una massa ▪ e/o la massa misurata in un volume alle condizioni di misura e/o nel volume alle condizioni di base, tenendo conto delle caratteristiche del liquido (temperatura, pressione, densità, densità relativa...) misurate con strumenti di misura associati o conservate in una memoria.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/10.4/Withdrawn_10.4_Testing_of_Electronic_Calculators_with_Conversion_Function_and_Devices.pdf",
+        "sha256_documento": "ee9d9e4e6c2a0e0848cf008cf7787cb44cc9febdf8a7d0aa33ca69e9fea2fb95"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "Per il gas è il dispositivo montato sul contatore che converte il volume misurato nelle condizioni reali in volume alle condizioni di base. Per i liquidi è la parte del calcolatore che fa la stessa conversione. Tiene conto delle caratteristiche del liquido.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "scopo": {
+    "testo": "Serve a fatturare quantità confrontabili, indipendenti da temperatura e pressione al momento della misurazione.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-17",
+      "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "nome scritto con l'iniziale minuscola come nei vocabolari («Dispositivo di conversione» nel titolo della fonte)"
+    },
+    {
+      "quando": "2026-12-24T00:02:07+00:00",
+      "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r140 (voce T.1.12)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da ue-2004-22 (Allegato MI-002, Definizioni)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da ue-2004-22 (Allegato MI-005, Definizioni)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da ue-2014-32 (Allegato IV (MI-002), Definizioni)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da ue-2014-32 (Allegato VII (MI-005), Definizioni)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-10-4 (2 Definitions, abbreviations and symbols, voce \"Conversion device\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "importanza": {
+    "testo": "Senza conversione, lo stesso gas pagato d'inverno e d'estate costerebbe cifre diverse: il dispositivo rende il conto equo.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "esempi": {
+    "voci": [
+      "Sul contatore del gas di una fabbrica, un apparecchio trasforma in automatico i metri cubi misurati alla pressione del tubo in metri cubi alle condizioni di base. È un dispositivo di conversione.",
+      "Nel misuratore di un'autocisterna, la parte del calcolatore che con la temperatura misurata converte il volume di gasolio è un dispositivo di conversione."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "Conversion device"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.109,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "calcolatore",
+          "comprende",
+          "correzione",
+          "dicitura",
+          "dispositivi",
+          "essere",
+          "funzione",
+          "note",
+          "possono",
+          "presente",
+          "propri",
+          "raccomandazione",
+          "riuniti",
+          "unica",
+          "unita",
+          "veri"
+        ],
+        "solo_nella_seconda": [
+          "automaticamente",
+          "base",
+          "condizioni",
+          "contatore",
+          "conteggio",
+          "converte",
+          "gas",
+          "installato",
+          "misurata",
+          "quantita"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.12",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-002, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.105,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "comprende",
+          "correzione",
+          "dicitura",
+          "dispositivi",
+          "essere",
+          "funzione",
+          "note",
+          "possono",
+          "presente",
+          "propri",
+          "raccomandazione",
+          "riuniti",
+          "unica",
+          "unita",
+          "veri"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "automaticamente",
+          "caratteristiche",
+          "conto",
+          "converte",
+          "densita",
+          "ecc",
+          "immagazzinate",
+          "liquido",
+          "mediante",
+          "memoria",
+          "misura",
+          "misurate",
+          "ovvero",
+          "parte",
+          "strumenti",
+          "temperatura",
+          "tenendo"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.12",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-005, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.109,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "calcolatore",
+          "comprende",
+          "correzione",
+          "dicitura",
+          "dispositivi",
+          "essere",
+          "funzione",
+          "note",
+          "possono",
+          "presente",
+          "propri",
+          "raccomandazione",
+          "riuniti",
+          "unica",
+          "unita",
+          "veri"
+        ],
+        "solo_nella_seconda": [
+          "automaticamente",
+          "base",
+          "condizioni",
+          "contatore",
+          "conteggio",
+          "converte",
+          "gas",
+          "installato",
+          "misurata",
+          "quantita"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.12",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato IV (MI-002), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.087,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "comprende",
+          "correzione",
+          "dicitura",
+          "dispositivi",
+          "essere",
+          "funzione",
+          "note",
+          "possono",
+          "presente",
+          "propri",
+          "raccomandazione",
+          "riuniti",
+          "unica",
+          "unita",
+          "veri"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "automaticamente",
+          "base",
+          "caratteristiche",
+          "condizioni",
+          "conto",
+          "converte",
+          "densita",
+          "ecc",
+          "immagazzinate",
+          "include",
+          "liquido",
+          "massa",
+          "mediante",
+          "memoria",
+          "misura",
+          "misurate",
+          "misurato",
+          "nota",
+          "oppure",
+          "parte",
+          "quantita",
+          "relativi",
+          "strumenti",
+          "temperatura"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.12",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.073,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "calcolatore",
+          "comprende",
+          "correzione",
+          "dicitura",
+          "dispositivi",
+          "essere",
+          "funzione",
+          "note",
+          "possono",
+          "presente",
+          "propri",
+          "raccomandazione",
+          "riuniti",
+          "unica",
+          "unita",
+          "veri"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "automaticamente",
+          "base",
+          "caratteristiche",
+          "condizioni",
+          "conservate",
+          "conto",
+          "converte",
+          "densita",
+          "liquido",
+          "massa",
+          "memoria",
+          "misura",
+          "misurata",
+          "misurate",
+          "misurato",
+          "pressione",
+          "relativa",
+          "strumenti",
+          "temperatura",
+          "tenendo",
+          "volume"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.12",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "2 Definitions, abbreviations and symbols, voce \"Conversion device\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.18,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "base",
+          "condizioni",
+          "contatore",
+          "conteggio",
+          "gas",
+          "installato",
+          "misurata",
+          "quantita"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "calcolatore",
+          "caratteristiche",
+          "conto",
+          "densita",
+          "ecc",
+          "immagazzinate",
+          "liquido",
+          "mediante",
+          "memoria",
+          "misura",
+          "misurate",
+          "ovvero",
+          "parte",
+          "strumenti",
+          "temperatura",
+          "tenendo"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-002, Definizioni",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-005, Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-002, Definizioni",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato IV (MI-002), Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.194,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "contatore",
+          "conteggio",
+          "gas",
+          "installato",
+          "misurata"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "calcolatore",
+          "caratteristiche",
+          "conto",
+          "densita",
+          "ecc",
+          "immagazzinate",
+          "include",
+          "liquido",
+          "massa",
+          "mediante",
+          "memoria",
+          "misura",
+          "misurate",
+          "misurato",
+          "nota",
+          "oppure",
+          "parte",
+          "relativi",
+          "strumenti",
+          "temperatura",
+          "tenendo",
+          "volume"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-002, Definizioni",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.278,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "contatore",
+          "conteggio",
+          "gas",
+          "installato",
+          "quantita"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "caratteristiche",
+          "conservate",
+          "conto",
+          "densita",
+          "liquido",
+          "massa",
+          "memoria",
+          "misura",
+          "misurate",
+          "misurato",
+          "pressione",
+          "relativa",
+          "strumenti",
+          "temperatura",
+          "tenendo",
+          "volume"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-002, Definizioni",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "2 Definitions, abbreviations and symbols, voce \"Conversion device\"",
+        "categoria_1": "ue",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.18,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associati",
+          "calcolatore",
+          "caratteristiche",
+          "conto",
+          "densita",
+          "ecc",
+          "immagazzinate",
+          "liquido",
+          "mediante",
+          "memoria",
+          "misura",
+          "misurate",
+          "ovvero",
+          "parte",
+          "strumenti",
+          "temperatura",
+          "tenendo"
+        ],
+        "solo_nella_seconda": [
+          "base",
+          "condizioni",
+          "contatore",
+          "conteggio",
+          "gas",
+          "installato",
+          "misurata",
+          "quantita"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-005, Definizioni",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato IV (MI-002), Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.608,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "ovvero"
+        ],
+        "solo_nella_seconda": [
+          "base",
+          "condizioni",
+          "include",
+          "massa",
+          "misurato",
+          "nota",
+          "oppure",
+          "quantita",
+          "relativi",
+          "volume"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-005, Definizioni",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.478,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "calcolatore",
+          "ecc",
+          "immagazzinate",
+          "mediante",
+          "ovvero",
+          "parte"
+        ],
+        "solo_nella_seconda": [
+          "base",
+          "condizioni",
+          "conservate",
+          "massa",
+          "misurata",
+          "misurato",
+          "pressione",
+          "relativa",
+          "volume"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-005, Definizioni",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "2 Definitions, abbreviations and symbols, voce \"Conversion device\"",
+        "categoria_1": "ue",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.194,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "contatore",
+          "conteggio",
+          "gas",
+          "installato",
+          "misurata"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "calcolatore",
+          "caratteristiche",
+          "conto",
+          "densita",
+          "ecc",
+          "immagazzinate",
+          "include",
+          "liquido",
+          "massa",
+          "mediante",
+          "memoria",
+          "misura",
+          "misurate",
+          "misurato",
+          "nota",
+          "oppure",
+          "parte",
+          "relativi",
+          "strumenti",
+          "temperatura",
+          "tenendo",
+          "volume"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "ue-2014-32",
+        "riferimento_1": "Allegato IV (MI-002), Definizioni",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.278,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "contatore",
+          "conteggio",
+          "gas",
+          "installato",
+          "quantita"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "caratteristiche",
+          "conservate",
+          "conto",
+          "densita",
+          "liquido",
+          "massa",
+          "memoria",
+          "misura",
+          "misurate",
+          "misurato",
+          "pressione",
+          "relativa",
+          "strumenti",
+          "temperatura",
+          "tenendo",
+          "volume"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "ue-2014-32",
+        "riferimento_1": "Allegato IV (MI-002), Definizioni",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "2 Definitions, abbreviations and symbols, voce \"Conversion device\"",
+        "categoria_1": "ue",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.506,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "calcolatore",
+          "ecc",
+          "immagazzinate",
+          "include",
+          "mediante",
+          "nota",
+          "oppure",
+          "parte",
+          "quantita",
+          "relativi"
+        ],
+        "solo_nella_seconda": [
+          "conservate",
+          "misurata",
+          "pressione",
+          "relativa"
+        ],
+        "termine": "dispositivo-di-conversione",
+        "fonte_1": "ue-2014-32",
+        "riferimento_1": "Allegato VII (MI-005), Definizioni",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "2 Definitions, abbreviations and symbols, voce \"Conversion device\"",
+        "categoria_1": "ue",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
+  }
 }

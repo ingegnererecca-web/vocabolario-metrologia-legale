@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.1.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "IM) [3] and OIML V 1:2013 International vocabulary of terms in legal metrology (VIML) [4]. Terminology from OIML International Document D 31:2019 General requirements for software-controlled measuring instruments [2] is also applicable, particularly for 4.4 and the associated validation procedures in 5.3. In addition, for the purposes of this Guide, the definitions in 2.1 to 2.3 below shall apply. 2.1 General terms 2.1.1 Electric Vehicle Supply Equipment (EVSE) device intended to supply or receive electrical energy to or from an electric vehicle and to measure that energy, store and report the measurement result to the customer, and if necessary, transmit the information to a billing system",
+        "definizione": "2.1.2 EVSE with separately type approved meter device such as defined in 2.1.1, but for which the basic metrology is provided by a separately type approved meter which has been tested for compliance with a recognised metering standard with equal or more stringent requirements Note: For EVSE with embedded metrology, the metrology is an integral part of the EVSE. In this case, separate type approval of the embedded metering functionality is not required, since it will be tested as part of the EVSE type approval process.",
+        "dopo": "2.1.3 unitary EVSE EVSE, with either AC or DC output, in which all of the power and control electronics is located in a single enclosure supplied by the AC mains Figure 1 – Unitary EVSE A AC mains supply to the EVSE D Effective metering point is point of connection to the vehicle 2.1.4 complex DC EVSE EVSE with DC output which is composed of multiple enclosures connected by DC power busses Figure 2 – Complex DC EVSE A AC mains supply to the EVSE B DC mains supply feed (generally at a fixed voltage, may be unregulated) C Regulated DC feed to a specific charging port D Effective metering point is point of connection to the vehicle 2.2 Definitions 2.2.1 connection point point at wh",
+        "posizione_caratteri": [
+          14724,
+          15261
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1.2 EVSE with separately type approved meter device such as defined in 2.1.1, but for which the basic metrology is provided by a separately type approved meter which has been tested for compliance with a recognised metering standard with equal or more stringent requirements",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "EVSE con dispositivo misuratore omologato separatamente come definito nel 2.1.1, ma per il quale la metrologia di base è fornita da un metro omologato di tipo separato che è stato testato per il rispetto di un campione di misura riconosciuto con requisiti uguali o più rigorosi",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È una stazione di ricarica in cui la misura dell'energia è affidata a un contatore. Il contatore ha ottenuto da solo l'approvazione del tipo, secondo una norma con requisiti uguali o più severi.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.1.2)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "EVSE con contatore con approvazione del tipo separata",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

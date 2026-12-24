@@ -8,7 +8,84 @@
   "ambiti": [
     "Errori e tolleranze"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.18",
+      "pagina": 42,
+      "estratto_fonte": {
+        "prima": "ake. 2.17 (3.14) systematic measurement error systematic error of measurement systematic error component of measurement error that in replicate measurements remains constant or varies in a predictable manner NOTE 1 A reference quantity value for a systematic measurement error is a true quantity value, or a measured quantity value of a measurement standard of negligible measurement uncertainty, or a conventional quantity value. NOTE 2 Systematic measurement error, and its causes, can be known or unknown. A correction can be applied to compensate for a known systematic measurement error. NOTE 3 Systematic measurement error equals measurement error minus random measurement error.",
+        "definizione": "2.18 measurement bias bias estimate of a systematic measurement error",
+        "dopo": "2.19 (3.13) random measurement error random error of measurement random error component of measurement error that in replicate measurements varies in an unpredictable manner NOTE 1 A reference quantity value for a random measurement error is the average that would ensue from an infinite number of replicate measurements of the same measurand. NOTE 2 Random measurement errors of a set of replicate measurements form a distribution that can be summarized by its expectation, which is generally assumed to be zero, and its variance. NOTE 3 Random measurement error equals measurement error minus systematic measurement error. 2.20 (3.6, Notes 1 and 2) repeatability condition of measurement repeatabil",
+        "posizione_caratteri": [
+          62501,
+          62571
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.18 measurement bias bias estimate of a systematic measurement error",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "errore sistematico stimato scostamento stima di un errore sistematico di misura",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g019",
+      "riferimento": "voce 2.11",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ity value is given, in which case the measurement error is known, and b) if a measurand is supposed to be represented by a unique true quantity value or a set of true quantity values of negligible range, in which case the measurement error is not known. Note 2: Measurement error should not be confused with production error or mistake. Note 3 (not in VIM3): There are two positions on the consideration of ‘error’, whether it should be defined as a ‘value’, as in the above definition, or as a ‘quantity’ that has a value. Both uses of the term ‘error’ can be found in the metrology literature. In this Guide the definition given above will be used. Note that in reference [5] this is not the case.",
+        "definizione": "2.11 measurement bias (VIM3 2.18) estimate of a systematic error",
+        "dopo": "2.12 indication (VIM3 4.1) quantity value provided by a measuring instrument or a measuring system Note 1: An indication may be presented in visual or acoustic form or may be transferred to another device. An indication is often given by the position of a pointer on the display for analog outputs, a displayed or printed number for digital outputs, a code pattern for code outputs, or an assigned quantity value for material measures. Note 2: An indication and a corresponding value of the quantity being measured are not necessarily values of quantities of the same kind. Note 3 (not in VIM3): There are two positions on the consideration of ‘indication’, whether it should be defined as a ‘value’,",
+        "posizione_caratteri": [
+          17171,
+          17236
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.11 measurement bias (VIM3 2.18) estimate of a systematic error",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "misura bias (VIM3 2.18) stima di un errore sistematico",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g019-e17.pdf",
+        "sha256_documento": "1751fbafbd3ca3486c930479dc849659a33b2533e2d2ca95e89f09bd57922a28"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la stima dell'errore sistematico.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +113,18 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.18)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g019 (voce 2.11)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -51,5 +140,30 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.464,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "scostamento",
+          "stimato"
+        ],
+        "solo_nella_seconda": [
+          "bias",
+          "vim3"
+        ],
+        "termine": "errore-sistematico-stimato",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.18",
+        "fonte_2": "oiml-g019",
+        "riferimento_2": "voce 2.11",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

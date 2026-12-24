@@ -6,7 +6,84 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d31",
+      "riferimento": "3 Terms and definitions, voce \"hash function\"",
+      "pagina": 9,
+      "estratto_fonte": {
+        "prima": "ed in the measuring instrument or component (EPROM, hard disk, etc.) Note: This code is interpreted by the central processing unit (CPU) of the measuring instrument and converted into certain logical, arithmetical, decoding or data transporting operations. fault difference between the error of indication and the intrinsic error of a measuring instrument Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic measuring instrument. Note 2: From the definition it follows that a “fault” is a numerical value which is expressed either in a unit of measurement or as a relative value, for instance as a percentage. [OIML V 1:2022, 5.12]",
+        "definizione": "hash function (mathematical) function which maps data of arbitrary size into data of a fixed size called a",
+        "dopo": "digest adapted from [ISO/IEC 9594-8:2017] [3] Note 1: A “good” hash function is such that the results of applying the function to a (large) set of values in the domain will be evenly distributed (and apparently at random) over the range. Note 2: A cryptographic hash function has three additional properties: collisionresistance, preimage resistance, and second preimage resistance, where preimage resistance refers to the inability (computational infeasibility) to reconstruct a preimage or message from a message digest. integrity (of software, measurement data or parameters) assurance that the software, measurement data or parameters have not been subjected to any unintentional, a",
+        "posizione_caratteri": [
+          7577,
+          7684
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "hash function (mathematical) function which maps data of arbitrary size into data of a fixed size called a",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "funzione hash (matematica) che mappa i dati di dimensione arbitraria in dati di una dimensione fissa chiamata",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d031-e23.pdf",
+        "sha256_documento": "c0e1013b2a692d83f88cb5b08e6f18b8338bb8bf1d108330aeb53d83cbf67b14"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r126-1",
+      "riferimento": "voce 3.3.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ation (passed or failed) 3.3.2 authentication (OIML D 31, 3.1.2) [5] checking of the declared or alleged identity of a user, process, or measuring instrument Note: This may be necessary when checking that downloaded software originates from the owner of the certificate. 3.3.3 cryptographic means (OIML D 31, 3.1.8) [5] means such as encryption/decryption with the purpose of hiding information from unauthorised persons, or hashes and signatures to ensure integrity and authenticity 3.3.4 error log (OIML D 31, 3.1.15) [5] continuous data file containing an information record of failures or significant defects that have an influence on the metrological characteristics of the measuring instrument",
+        "definizione": "3.3.5 hash function (OIML D 31, 3.1.20) [5] (mathematical) function which maps values from a large (possibly very large) domain into a smaller range Note: A “good” hash function is such that the results of applying the function to a (large) set of values in the domain will be evenly distributed (and apparently at random) over the range.",
+        "dopo": "3.3.6 integrity (of programs, data, or parameters) (OIML D 31, 3.1.21) [5] assurance that the programs, data, or parameters have not been subjected to any unauthorised or unintended changes while in use, transfer, storage, repair, or maintenance 3.3.7 interface (OIML D 31, 3.1.22) [5] shared boundary between two functional units, defined by various characteristics pertaining to the functions, physical interconnections, signal exchanges, and other characteristics of the units, as appropriate 3.3.8 legally relevant (OIML V 1, 4.08) [1] attribute of a part of a measuring instrument, a device or software subject to legal control 3.3.9 sealing (OIML V 1, 2.20) [1] means intended to",
+        "posizione_caratteri": [
+          23497,
+          23836
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.5 hash function (OIML D 31, 3.1.20) [5] (mathematical) function which maps values from a large (possibly very large) domain into a smaller range",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "funzione di hash (OIML D 31, 3.1.20) [5] funzione (matematica) che fa corrispondere valori di un dominio grande (anche molto grande) a valori di un insieme più piccolo",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r126-1-e21_update26.pdf",
+        "sha256_documento": "559f0278751a0aa342820fb50523775e654eae39e444869e5c3c282841cd5994"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -22,6 +99,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d31 (3 Terms and definitions, voce \"hash function\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r126-1 (voce 3.3.5)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "significato_semplice": {
@@ -54,6 +143,49 @@
   "alias_altre_lingue": {
     "en": [
       "hash function (OIML D 31, 3.1.20) [5]"
+    ]
+  },
+  "termine_tradotto": {
+    "testo": "funzione hash",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.199,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "arbitraria",
+          "chiamata",
+          "dati",
+          "dimensione",
+          "fissa",
+          "mappa"
+        ],
+        "solo_nella_seconda": [
+          "corrispondere",
+          "dominio",
+          "grande",
+          "insieme",
+          "molto",
+          "oiml",
+          "piccolo",
+          "piu",
+          "valori"
+        ],
+        "termine": "hash-function",
+        "fonte_1": "oiml-d31",
+        "riferimento_1": "3 Terms and definitions, voce \"hash function\"",
+        "fonte_2": "oiml-r126-1",
+        "riferimento_2": "voce 3.3.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
     ]
   }
 }

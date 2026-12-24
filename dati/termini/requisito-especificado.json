@@ -1,56 +1,181 @@
 {
- "id": "requisito-especificado",
- "termine": null,
- "termini_altre_lingue": {
-  "es": "Requisito especificado",
-  "en": "specified requirement"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-18T01:49:13+00:00",
-   "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+  "id": "requisito-especificado",
+  "termine": null,
+  "termini_altre_lingue": {
+    "es": "Requisito especificado",
+    "en": "specified requirement"
   },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "significato_semplice": {
-  "testo": "È un bisogno o un'aspettativa che è stato stabilito.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "scopo": {
-  "testo": "Serve a indicare con chiarezza che cosa si deve rispettare.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "importanza": {
-  "testo": "Conta perché si può controllare uno strumento o un prodotto solo rispetto a ciò che è stato stabilito.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "esempi": {
-  "voci": [
-   "Un errore massimo tollerato fissato per una bilancia è un requisito specificato.",
-   "L'indicazione del volume in litri su un distributore di carburante può essere un requisito specificato."
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "co-decreto-1595-2015",
+      "riferimento": "Artículo 2.2.1.7.2.1, voce \"Requisito especificado\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "la conformidad y el periodo de validez de la supervisión metrológica. Asimismo, podrá definir requisitos de equipamiento y competencias laborales para los reparadores de aquellos equipos que puedan ser reparables y los organismos autorizados de verificación, para su actividad. 88. Reparador inscrito de instrumentos de medición. Toda persona natural o jurídica que tenga como parte de su actividad económica la reparación o modificación de un instrumento de medición, que cumpla con los requisitos establecidos en el presente capítulo y en el reglamento técnico metrológico en el que actúe y se inscriba en el registro de reparadores que llevará la Superintendencia de Industria y Comercio .",
+        "definizione": "89. Requisito especificado . Necesidad o expectativa establecida.",
+        "dopo": "90. Sistema de Información de Certificados de Conformidad (Sicerco ). Registro público administrado por la Superintendencia de Industria y Comercio, en el cual los organismos de certificación e inspección acreditados registran los certificados de conformidad e informes de inspección, según corresponda, que emitan respecto de productos sujetos al cumplimiento de reglamentos técnicos vigilados por dicha superintendencia. 91. Sistema de Medición de Metrología Legal (Simel) . Sistema de información creado por la Superintendencia de Industria y Comercio en el cual se integra toda la información sobre metrología legal de los actores que intervienen en el control metrológico de un país, entre e",
+        "posizione_caratteri": [
+          21199,
+          21268
+        ]
+      },
+      "lingua": "es",
+      "testo_verbatim": "89. Requisito especificado . Necesidad o expectativa establecida.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Richiesta specificata. Necessità o aspettativa stabilita.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1595_2015.htm",
+        "sha256_documento": "518dd9e8fe98e655f57a07acc5d308b153d7c31abc74b9232c5ba6dc749cd609"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-106",
+      "riferimento": "voce 3.3.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "as the position of a pointer for an analogue output or the displayed or printed number for a digital output. NOTE 2 An indication is also known as a reading. [Adapted from JCGM 200:2012 4.1] 3.3 Terms related to conformity assessment 3.3.1 conformity assessment activity to determine whether specified requirements relating to a product, process, system, person or body are fulfilled [Adapted from ISO/IEC 17000:2004 2.1] 3.3.2 inspection conformity assessment by observation and judgement accompanied, as appropriate, by measurement, testing or gauging [Adapted from ISO 3534-2:2006 4.1.2] NOTE A measurement performed as part of conformity assessment is sometimes called an inspection measurement.",
+        "definizione": "3.3.3 specified requirement need or expectation that is stated NOTE Specified requirements may be stated in normative documents such as regulations, standards and technical specifications. [ISO/IEC 17000:2004 3.1] NOTE 1 The term ‘expectation’ in the context of a specified requirement is not related to the expectation of a random variable; see definition 3.1.5. NOTE 2 In this document, a typical specified requirement takes the form of a stated interval of permissible values of a measurable property of an item. EXAMPLE 1 A sample of industrial waste water (the item) is required to have a mass concentration of dissolved mercury (the property) of no greater than 10ng/L. EXAMPLE 2 A grocery scale (the item) is required to have an indication R (the property) in the interval [999.5g ≤ R ≤ 1000.5g] when measuring a standard 1kg weight.",
+        "dopo": "3.3.4 tolerance limit specification limit specified upper or lower bound of permissible values of a property [Adapted from ISO 3534-2:2006 3.1.3] 3.3.5 tolerance interval interval of permissible values of a property [Adapted from ISO 10576-1:2003 3.5] NOTE 1 Unless otherwise stated in a specification, the tolerance limits belong to the tolerance interval. NOTE 2 The term ‘tolerance interval’ as used in conformity assessment has a different meaning from the same term as it is used in statistics. NOTE 3 A tolerance interval is called a ‘specification zone’ in ASME B89.7.3.1:2001 [2]. 3.3.6 tolerance specified tolerance difference between upper and lower tolerance limits 3.3.7 con",
+        "posizione_caratteri": [
+          36365,
+          37206
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.3 specified requirement need or expectation that is stated",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "requisito specificato bisogno o aspettativa che è dichiarato",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf",
+        "sha256_documento": "556bf215950884a50eb670fb29e1c4540f8465809841767ef2f51f3163c179dd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.996,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "alias_altre_lingue": {
-  "en": [
-   "specified requirement"
-  ]
- }
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-18T01:49:13+00:00",
+      "cosa": "controllo di qualità: significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-24T00:06:40+00:00",
+      "cosa": "aggiunta definizione da co-decreto-1595-2015 (Artículo 2.2.1.7.2.1, voce \"Requisito especificado\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-106 (voce 3.3.3)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È un bisogno o un'aspettativa che è stato stabilito.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "scopo": {
+    "testo": "Serve a indicare con chiarezza che cosa si deve rispettare.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "importanza": {
+    "testo": "Conta perché si può controllare uno strumento o un prodotto solo rispetto a ciò che è stato stabilito.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "esempi": {
+    "voci": [
+      "Un errore massimo tollerato fissato per una bilancia è un requisito specificato.",
+      "L'indicazione del volume in litri su un distributore di carburante può essere un requisito specificato."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "specified requirement"
+    ]
+  },
+  "termine_tradotto": {
+    "testo": "requisito specificato",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.156,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "necessita",
+          "richiesta",
+          "specificata",
+          "stabilita"
+        ],
+        "solo_nella_seconda": [
+          "bisogno",
+          "dichiarato",
+          "requisito",
+          "specificato"
+        ],
+        "termine": "requisito-especificado",
+        "fonte_1": "co-decreto-1595-2015",
+        "riferimento_1": "Artículo 2.2.1.7.2.1, voce \"Requisito especificado\"",
+        "fonte_2": "oiml-g001-106",
+        "riferimento_2": "voce 3.3.3",
+        "categoria_1": "estero",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
+  }
 }

@@ -1,64 +1,469 @@
 {
- "id": "incertezza-estesa",
- "termine": "incertezza estesa",
- "termini_altre_lingue": {
-  "en": "expanded measurement uncertainty"
- },
- "sigle": [],
- "ambiti": [
-  "Incertezza di misura"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È l'incertezza tipo composta moltiplicata per un fattore (di solito 2), per coprire una grande parte dei valori possibili.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve nei certificati di taratura: è l'incertezza dichiarata, di solito al 95 %.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T10:44:33+00:00",
-   "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+  "id": "incertezza-estesa",
+  "termine": "incertezza estesa",
+  "termini_altre_lingue": {
+    "en": "expanded measurement uncertainty"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-17T21:17:42+00:00",
-   "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "esempi": {
-  "voci": [
-   "Un laboratorio calcola l'incertezza tipo composta della massa di un campione e la moltiplica per 2: il risultato è l'incertezza estesa riportata nel certificato."
+  "sigle": [],
+  "ambiti": [
+    "Incertezza di misura"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "È il valore di incertezza che si legge di solito nei certificati, e dice entro quale intervallo si trova con buona probabilità il valore misurato.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "expanded uncertainty"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.35",
+      "pagina": 46,
+      "estratto_fonte": {
+        "prima": "by the absolute value of the measured quantity value 2.33 uncertainty budget statement of a measurement uncertainty, of the components of that measurement uncertainty, and of their calculation and combination NOTE An uncertainty budget should include the measurement model, estimates, and measurement uncertainties associated with the quantities in the measurement model, covariances, type of applied probability density functions, degrees of freedom, type of evaluation of measurement uncertainty, and any coverage factor. 2.34 target measurement uncertainty target uncertainty measurement uncertainty specified as an upper limit and decided on the basis of the intended use of measurement results",
+        "definizione": "2.35 expanded measurement uncertainty expanded uncertainty product of a combined standard measurement uncertainty and a factor larger than the number one NOTE 1 The factor depends upon the type of probability distribution of the output quantity in a measurement model and on the selected coverage probability. NOTE 2 The term “factor” in this definition refers to a coverage factor. NOTE 3 Expanded measurement uncertainty is termed “overall uncertainty” in paragraph 5 of Recommendation INC-1 (1980) (see the GUM) and simply “uncertainty” in IEC documents.",
+        "dopo": "2.36 coverage interval interval containing the set of true quantity values of a measurand with a stated probability, based on the information available NOTE 1 A coverage interval does not need to be centred on the chosen measured quantity value (see JCGM 101:2008). NOTE 2 A coverage interval should not be termed “confidence interval” to avoid confusion with the statistical concept (see GUM:1995, 6.2.2). NOTE 3 A coverage interval can be derived from an expanded measurement uncertainty (see GUM:1995, 2.3.5). 2.37 coverage probability probability that the set of true quantity values of a measurand is contained within a specified coverage interval NOTE 1 This definition pertains t",
+        "posizione_caratteri": [
+          70131,
+          70689
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.35 expanded measurement uncertainty expanded uncertainty product of a combined standard measurement uncertainty and a factor larger than the number one",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "incertezza estesa incertezza estesa prodotto di un'incertezza tipo composta e di un fattore maggiore di uno",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-d005",
+      "riferimento": "Terms and definitions, voce \"expanded uncertainty\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "on of measurement uncertainty from the statistical distribution of the quantity values from series of measurements and can be characterised by standard deviations. The other components, which may be evaluated by Type B evaluation of measurement uncertainty, can also be characterized by standard deviations, evaluated from probability density functions based on experience or other information. Note 4: In general, for a given set of information, it is understood that the measurement uncertainty is associated with a stated quantity value attributed to the measurand. A modification of this value results in a modification of the associated uncertainty. expanded measurement uncertainty [VIM, 2.35]",
+        "definizione": "expanded uncertainty product of a combined standard measurement uncertainty and a factor larger than the number one",
+        "dopo": "Note 1: The factor depends upon the type of probability distribution of the output quantity in a measurement model and on the selected coverage probability. Note 2: The term “factor” in this definition refers to a coverage factor. Note 3: Expanded measurement uncertainty is termed “overall uncertainty” in paragraph 5 of Recommendation INC-1 (1980) (see the GUM) and simply “uncertainty” in IEC documents. calibration [VIM, 2.39] operation that, under specified conditions, in a first step, establishes a relation between the quantity values with measurement uncertainties provided by measurement standards and corresponding indications with associated measurement uncertainties and, in a second ste",
+        "posizione_caratteri": [
+          2392,
+          2508
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "expanded uncertainty product of a combined standard measurement uncertainty and a factor larger than the number one",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "prodotto di incertezza ampliato di un'incertezza di misura standard combinata e un fattore più grande del numero uno",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d005-e22.pdf",
+        "sha256_documento": "31e6fc6559c4dbf6d279c1d460819bdafbe062d32b54e5af1a815a664a9a244d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.928,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-100",
+      "riferimento": "voce 2.3.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "urement expressed as a standard deviation 2.3.2 Type A evaluation (of uncertainty) method of evaluation of uncertainty by the statistical analysis of series of observations 2.3.3 Type B evaluation (of uncertainty) method of evaluation of uncertainty by means other than the statistical analysis of series of observations 2.3.4 combined standard uncertainty standard uncertainty of the result of a measurement when that result is obtained from the values of a number of other quantities, equal to the positive square root of a sum of terms, the terms being the variances or covariances of these other quantities weighted according to how the measurement result varies with changes in these quantities",
+        "definizione": "2.3.5 expanded uncertainty quantity defining an interval about the result of a measurement that may be expected to encompass a large fraction of the distribution of values that could reasonably be attributed to the measurand NOTE 1 The fraction may be viewed as the coverage probability or level of confidence of the interval. NOTE 2 To associate a specific level of confidence with the interval defined by the expanded uncertainty requires explicit or implicit assumptions regarding the probability distribution characterized by the measurement result and its combined standard uncertainty. The level of confidence that may be attributed to this interval can be known only to the extent to which such assumptions may be justified. NOTE 3 Expanded uncertainty is termed overall uncertainty in paragraph 5 of Recommendation INC-1 (1980).",
+        "dopo": "2.3.6 coverage factor numerical factor used as a multiplier of the combined standard uncertainty in order to obtain an expanded uncertainty NOTE A coverage factor, k, is typically in the range 2 to 3. 3 Basic concepts Additional discussion of basic concepts may be found in Annex D, which focuses on the ideas of “true” value, error and uncertainty and includes graphical illustrations of these concepts; and in Annex E, which explores the motivation and statistical basis for Recommendation INC-1 (1980) upon which this Guide rests. Annex J is a glossary of the principal mathematical symbols used throughout the Guide. 3.1 Measurement 3.1.1 The objective of a measurement (B.2.5) is t",
+        "posizione_caratteri": [
+          41899,
+          42736
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.5 expanded uncertainty quantity defining an interval about the result of a measurement that may be expected to encompass a large fraction of the distribution of values that could reasonably be attributed to the measurand",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "quantità di incertezza ampliata che definisce un intervallo circa il risultato di una misura che può essere prevista per comprendere una grande frazione della distribuzione di valori che potrebbe ragionevolmente essere attribuita al misuratore e",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-100-e08.pdf",
+        "sha256_documento": "d8c6e312057cbf34694c399a7150f4c3b252fa726a88ed62c47200cf87233f06"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r060-1",
+      "riferimento": "Terms and definitions, voce \"expanded uncertainty\"",
+      "pagina": 12,
+      "estratto_fonte": {
+        "prima": "x – E min ) b) E min ≤ D min ≤ (0.1 E max ), and (0.9 E max ) ≤ D max ≤ E max Measurement and error terms creep change in load cell output occurring with time while under constant load and with all environmental conditions and other variables also remaining constant apportioning factor (p LC ) value of a dimensionless fraction expressed as a decimal (for example, 0.7) representing that portion of an error observed in the (weighing) instrument which is attributed to the load cell alone Note: This value is used in determining the MPE (see 3.7.10). durability error [VIML 5.16] difference between the intrinsic error after a period of use and the initial intrinsic error of a measuring instrument",
+        "definizione": "expanded uncertainty quantity defining an interval about the result of a measurement that may be expected to encompass a large fraction of the distribution of values that could reasonably be attributed to the measurand (OIML G 1-100 Guide to the Expression of Uncertainty in Measurement) [7]",
+        "dopo": "fault [VIML 5.12] difference between the error of indication and the intrinsic error of a measuring instrument (For notes, refer to the VIML [3]). fault detection output electrical representation issued by the load cell indicating that a fault condition exists hysteresis error difference in load cell output readings for the same applied force between the reading obtained by increasing the load from minimum load (D min ), and the reading obtained by decreasing the load from maximum load (D max ) initial intrinsic error [VIML 5.11] intrinsic error of a measuring instrument as determined prior to performance tests and durability evaluations load cell intrinsic error error resulting from a load",
+        "posizione_caratteri": [
+          9641,
+          9947
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "expanded uncertainty quantity defining an interval about the result of a measurement that may be expected to encompass a large fraction of the distribution of values that could reasonably be attributed to the measurand (OIML G 1-100 Guide to the Expression of Uncertainty in Measurement) [7]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "quantità di incertezza espansa che definisce un intervallo circa il risultato di una misura che può essere prevista per comprendere una grande frazione della distribuzione di valori che potrebbe ragionevolmente essere attribuita al misurando (OIML G 1-100 Guida all'Espressione dell'incertezza nella misura) [7]",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r060-1-e21.pdf",
+        "sha256_documento": "33027f78c1266e5a969d8165ed2bb2a6e73c19c30b5dba9e8f3882ff63f76b5c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.924,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È l'incertezza tipo composta moltiplicata per un fattore (di solito 2), per coprire una grande parte dei valori possibili.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "scopo": {
+    "testo": "Serve nei certificati di taratura: è l'incertezza dichiarata, di solito al 95 %.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T10:44:33+00:00",
+      "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-17T21:17:42+00:00",
+      "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.35)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d005 (Terms and definitions, voce \"expanded uncertainty\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-100 (voce 2.3.5)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r060-1 (Terms and definitions, voce \"expanded uncertainty\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "esempi": {
+    "voci": [
+      "Un laboratorio calcola l'incertezza tipo composta della massa di un campione e la moltiplica per 2: il risultato è l'incertezza estesa riportata nel certificato."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "importanza": {
+    "testo": "È il valore di incertezza che si legge di solito nei certificati, e dice entro quale intervallo si trova con buona probabilità il valore misurato.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "expanded uncertainty"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.25,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "composta",
+          "estesa",
+          "maggiore",
+          "tipo"
+        ],
+        "solo_nella_seconda": [
+          "ampliato",
+          "combinata",
+          "grande",
+          "misura",
+          "numero",
+          "piu",
+          "standard"
+        ],
+        "termine": "incertezza-estesa",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.35",
+        "fonte_2": "oiml-d005",
+        "riferimento_2": "Terms and definitions, voce \"expanded uncertainty\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.051,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "composta",
+          "estesa",
+          "fattore",
+          "maggiore",
+          "prodotto",
+          "tipo"
+        ],
+        "solo_nella_seconda": [
+          "ampliata",
+          "attribuita",
+          "circa",
+          "comprendere",
+          "definisce",
+          "distribuzione",
+          "essere",
+          "frazione",
+          "grande",
+          "intervallo",
+          "misura",
+          "misuratore",
+          "potrebbe",
+          "prevista",
+          "puo",
+          "quantita",
+          "ragionevolmente",
+          "risultato",
+          "valori"
+        ],
+        "termine": "incertezza-estesa",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.35",
+        "fonte_2": "oiml-g001-100",
+        "riferimento_2": "voce 2.3.5",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.067,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "composta",
+          "estesa",
+          "fattore",
+          "maggiore",
+          "prodotto",
+          "tipo"
+        ],
+        "solo_nella_seconda": [
+          "100",
+          "all",
+          "attribuita",
+          "circa",
+          "comprendere",
+          "definisce",
+          "dell",
+          "distribuzione",
+          "espansa",
+          "espressione",
+          "essere",
+          "frazione",
+          "grande",
+          "guida",
+          "intervallo",
+          "misura",
+          "misurando",
+          "oiml",
+          "potrebbe",
+          "prevista",
+          "puo",
+          "quantita",
+          "ragionevolmente",
+          "risultato",
+          "valori"
+        ],
+        "termine": "incertezza-estesa",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 2.35",
+        "fonte_2": "oiml-r060-1",
+        "riferimento_2": "Terms and definitions, voce \"expanded uncertainty\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.149,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "ampliato",
+          "combinata",
+          "fattore",
+          "numero",
+          "piu",
+          "prodotto",
+          "standard"
+        ],
+        "solo_nella_seconda": [
+          "ampliata",
+          "attribuita",
+          "circa",
+          "comprendere",
+          "definisce",
+          "distribuzione",
+          "essere",
+          "frazione",
+          "intervallo",
+          "misuratore",
+          "potrebbe",
+          "prevista",
+          "puo",
+          "quantita",
+          "ragionevolmente",
+          "risultato",
+          "valori"
+        ],
+        "termine": "incertezza-estesa",
+        "fonte_1": "oiml-d005",
+        "riferimento_1": "Terms and definitions, voce \"expanded uncertainty\"",
+        "fonte_2": "oiml-g001-100",
+        "riferimento_2": "voce 2.3.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.12,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "ampliato",
+          "combinata",
+          "fattore",
+          "numero",
+          "piu",
+          "prodotto",
+          "standard"
+        ],
+        "solo_nella_seconda": [
+          "100",
+          "all",
+          "attribuita",
+          "circa",
+          "comprendere",
+          "definisce",
+          "dell",
+          "distribuzione",
+          "espansa",
+          "espressione",
+          "essere",
+          "frazione",
+          "guida",
+          "intervallo",
+          "misurando",
+          "oiml",
+          "potrebbe",
+          "prevista",
+          "puo",
+          "quantita",
+          "ragionevolmente",
+          "risultato",
+          "valori"
+        ],
+        "termine": "incertezza-estesa",
+        "fonte_1": "oiml-d005",
+        "riferimento_1": "Terms and definitions, voce \"expanded uncertainty\"",
+        "fonte_2": "oiml-r060-1",
+        "riferimento_2": "Terms and definitions, voce \"expanded uncertainty\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.701,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "ampliata",
+          "misuratore"
+        ],
+        "solo_nella_seconda": [
+          "100",
+          "all",
+          "dell",
+          "espansa",
+          "espressione",
+          "guida",
+          "misurando",
+          "oiml"
+        ],
+        "termine": "incertezza-estesa",
+        "fonte_1": "oiml-g001-100",
+        "riferimento_1": "voce 2.3.5",
+        "fonte_2": "oiml-r060-1",
+        "riferimento_2": "Terms and definitions, voce \"expanded uncertainty\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
+  }
 }

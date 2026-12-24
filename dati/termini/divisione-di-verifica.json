@@ -11,7 +11,160 @@
     "Strumenti per pesare",
     "Caratteristiche degli strumenti"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r049-1",
+      "riferimento": "voce 3.2.13",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "(3.2.8) greater than the value specified in this part of ISO 4064|OIML R 49 Note 1: See 5.1.2, which specifies the value of a significant fault. 3.2.10. durability ability of a meter to maintain its performance characteristics over a period of use [SOURCE: OIML D 11:2013, 3.18, [8], modified — \"meter\" replaces \"measuring instrument\"] 3.2.11. metering conditions conditions of the water, the volume of which is to be measured, at the point of measurement EXAMPLE Water temperature, water pressure. 3.2.12. first element of an indicating device element which, in an indicating device (3.1.5) comprising several elements, carries the graduated scale with the verification scale interval",
+        "definizione": "3.2.13. verification scale interval lowest value scale division of the first element of an indicating device (3.2.12)",
+        "dopo": "3.2.14. resolution of a displaying device smallest difference between displayed indications that can be meaningfully distinguished [SOURCE: ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 4.15, [1], modified – “Note 1” added] Note: For a digital indicating device, this is the change in the indication when the least significant digit changes by one step. 3.3. Operating conditions 3.3.1. flow rate Q Q = dV/dt where V is actual volume (3.2.1) and t is the time taken for this volume to pass through the meter Note: ISO 4006:1991 [3], 4.1.2 prefers the use of the symbol q V for this quantity, but Q is used in this Recommendation as it is well established in the industry. 3.3.2. permanent flow rate",
+        "posizione_caratteri": [
+          22286,
+          22404
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.2.13. verification scale interval lowest value scale division of the first element of an indicating device (3.2.12)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "divisione di verifica divisione di valore più basso del primo elemento di un dispositivo indicatore (3.2.12)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r049-1-e24.pdf",
+        "sha256_documento": "9b088e66996e565409c15c33457267855156cd11061e1ded0164c32c1450a0bd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r051-1",
+      "riferimento": "voce T.3.3.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "value that is achieved when the instrument is completely at rest and balanced, with no disturbances affecting the indication. T.3.2.5 Stable equilibrium Condition of the instrument such that the printed or stored weighing values show no more than two adjacent values with one of them being the final weight value. T.3.2.6 Critical points Test load values at which the maximum permissible error changes. T.3.3 Scale divisions T.3.3.1 Actual scale interval, d Value expressed in units of mass of: ▪ the difference between the values corresponding to two consecutive scale marks, for analog indication; or ▪ the difference between two consecutive indicated values, for digital indication.",
+        "definizione": "T.3.3.2 Verification scale interval, e Value, expressed in units of mass, used for the classification and verification of an instrument.",
+        "dopo": "T.3.3.3 Number of verification scale intervals (single-interval instrument) Quotient of the maximum capacity and the verification scale interval: n = Max / e T.3.3.4 Multi-interval instrument Instrument having one weighing range which is divided into partial weighing ranges each with different scale intervals, with the weighing range determined automatically according to the load applied, both on increasing and decreasing loads. T.3.3.5 Multiple range instrument Instrument having two or more weighing ranges with different maximum capacities and different scale intervals for the same load receptor, each range extending from zero to its maximum capacity. T.3.4 Operational characteristics T.3.4",
+        "posizione_caratteri": [
+          28737,
+          28874
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.3.2 Verification scale interval, e Value, expressed in units of mass, used for the classification and verification of an instrument.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Divisione di verifica, e Valore, espresso in unità di massa, usato per la classificazione e la verificazione di uno strumento.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r051-1-e06.pdf",
+        "sha256_documento": "818f0a8d3e89010578b79080f83921cce16f14dce6a88607a791fbc87f47debd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r076-1",
+      "riferimento": "voce T.3.2.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "in the weighing range. T.3.1.6 Maximum tare effect (T = + …, T = – …) Maximum capacity of the additive tare device or the subtractive tare device. T.3.1.7 Maximum safe load (Lim) Maximum static load that can be carried by the instrument without permanently altering its metrological qualities. T.3.2 Scale divisions T.3.2.1 Scale spacing (instrument with analog indication) Distance between any two consecutive scale marks. T.3.2.2 Actual scale interval, d Value, expressed in units of mass of: ▪ the difference between the values corresponding to two consecutive scale marks, for analog indication; or ▪ the difference between two consecutive indicated values, for digital indication.",
+        "definizione": "T.3.2.3 Verification scale interval, e Value, expressed in units of mass, used for the classification and verification of an instrument.",
+        "dopo": "T.3.2.4 Scale interval used for numbering Value of the difference between two consecutive numbered scale marks. T.3.2.5 Number of verification scale intervals, n Quotient of the maximum capacity and the verification scale interval: n = Max / e T.3.2.6 Multi-interval instrument Instrument having one weighing range which is divided into partial weighing ranges each with different scale intervals, with the partial weighing range determined automatically according to the load applied, both on increasing and decreasing loads. T.3.2.7 Multiple range instrument Instrument having two or more weighing ranges with different maximum capacities and different scale intervals for the same load receptor, e",
+        "posizione_caratteri": [
+          42995,
+          43132
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.2.3 Verification scale interval, e Value, expressed in units of mass, used for the classification and verification of an instrument.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Divisione di verifica, e Valore, espresso in unità di massa, usato per la classificazione e la verificazione di uno strumento.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r076-1-e06.pdf",
+        "sha256_documento": "06d9674f4f557ea053482960472db560aaedcc7665e6dabb4b4012333f3e068b"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 5.02",
+      "pagina": 31,
+      "estratto_fonte": {
+        "prima": "ion measuring instrument of an approved type, or one that meets statutory requirements and may be exempt from type approval 4.15 verification equipment equipment that meets the statutory requirements and that is used for verification 4.16 equipment under test sub-assembly, combination of subassemblies or complete measuring instrument subject to a test Note Abbreviated: EUT. 5. Construction and operation of measuring instruments 5.01 scale interval value expressed in units of the measured quantity of the difference between • the values corresponding to two consecutive scale marks, for analog indication, or • two consecutive indicated values, for digital indication",
+        "definizione": "5.02 verification scale interval value, expressed in an appropriate unit, used for the classification and verification of an instrument",
+        "dopo": "5.03 number of verification scale intervals quotient of the maximum capacity of a balance, “Max” and the verification scale interval, “e”: n = Max / e Note 1 This term applies to weighing instruments. Note 2 “Max” and “e” have to be in the same unit. 5.04 indicating device part of the measuring instrument which displays the measurement results either continuously or on demand Note A printing device is not an indicating device, although a printed measurement result is considered to be an indication. 5.05 primary indication indication (displayed, printed or memorized) subject to legal metrological control 5.06 ancillary device device intended to perform a particular function, dir",
+        "posizione_caratteri": [
+          33648,
+          33784
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "5.02 verification scale interval value, expressed in an appropriate unit, used for the classification and verification of an instrument",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "divisione di verifica valore, espresso in un'unità appropriata, usato per la classificazione e la verificazione di uno strumento",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il valore, espresso nell'unità adatta, usato per classificare e verificare uno strumento per pesare.",
     "etichetta": "spiegazione della redazione",
@@ -43,6 +196,26 @@
     {
       "quando": "2026-12-17T21:20:31+00:00",
       "cosa": "controllo di qualità: unite in questa scheda le schede doppie dello stesso termine (verification-scale-interval-e); i loro nomi restano come varianti"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r049-1 (voce 3.2.13)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r051-1 (voce T.3.3.2)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r076-1 (voce T.3.2.3)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 5.02)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -62,6 +235,148 @@
   "alias_altre_lingue": {
     "en": [
       "Verification scale interval, e"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.244,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "basso",
+          "dispositivo",
+          "elemento",
+          "indicatore",
+          "piu",
+          "primo"
+        ],
+        "solo_nella_seconda": [
+          "classificazione",
+          "espresso",
+          "massa",
+          "strumento",
+          "unita",
+          "usato",
+          "verificazione"
+        ],
+        "termine": "divisione-di-verifica",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.2.13",
+        "fonte_2": "oiml-r051-1",
+        "riferimento_2": "voce T.3.3.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.244,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "basso",
+          "dispositivo",
+          "elemento",
+          "indicatore",
+          "piu",
+          "primo"
+        ],
+        "solo_nella_seconda": [
+          "classificazione",
+          "espresso",
+          "massa",
+          "strumento",
+          "unita",
+          "usato",
+          "verificazione"
+        ],
+        "termine": "divisione-di-verifica",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.2.13",
+        "fonte_2": "oiml-r076-1",
+        "riferimento_2": "voce T.3.2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.244,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "basso",
+          "dispositivo",
+          "elemento",
+          "indicatore",
+          "piu",
+          "primo"
+        ],
+        "solo_nella_seconda": [
+          "appropriata",
+          "classificazione",
+          "espresso",
+          "strumento",
+          "unita",
+          "usato",
+          "verificazione"
+        ],
+        "termine": "divisione-di-verifica",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.2.13",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.02",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "divisione-di-verifica",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.3.3.2",
+        "fonte_2": "oiml-r076-1",
+        "riferimento_2": "voce T.3.2.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.859,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "massa"
+        ],
+        "solo_nella_seconda": [
+          "appropriata"
+        ],
+        "termine": "divisione-di-verifica",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.3.3.2",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.02",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.859,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "massa"
+        ],
+        "solo_nella_seconda": [
+          "appropriata"
+        ],
+        "termine": "divisione-di-verifica",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.3.2.3",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.02",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
     ]
   }
 }

@@ -1,0 +1,648 @@
+### LUNGHEZZA 372128 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+GUM 1995 with minor corrections
+Evaluation of measurement
+data — Guide to the expression
+of uncertainty in measurement
+Évaluation des données de mesure —
+Guide pour l’expression de l’incertitude de
+mesure
+First edition September 2008
+[[PAGINA 2]]
+Document produced by Working Group 1 of the Joint
+Committee for Guides in Metrology (JCGM/WG 1).
+Copyright of this document is shared jointly by the
+JCGM member organizations (BIPM, IEC, IFCC,
+ILAC, ISO, IUPAC, IUPAP and OIML).
+Copyrights
+Even if the electronic version of the 2008 edition of
+the GUM is available free of charge on the BIPM’s
+website (www.bipm.org), copyright of this document
+is shared jointly by the JCGM member organizations,
+and all respective logos and emblems are vested in
+them and are internationally protected. Third parties
+cannot rewrite or re-brand, issue or sell copies to the
+public, broadcast or use on-line this edition of the
+GUM. For all commercial use, reproduction or
+translation of this document and/or of the logos,
+emblems, publications or other creations contained
+therein, the prior written permission of the Director of
+the BIPM must be obtained.
+Document produit par le Groupe de travail 1 du
+Comité commun pour les guides en métrologie
+(JCGM/WG 1).
+Les droits d’auteur relatifs à ce document sont la
+propriété conjointe des organisations membres du
+JCGM (BIPM, CEI, IFCC, ILAC, ISO, UICPA, UIPPA
+et OIML).
+Droits d’auteur
+Même si une version électronique de l’édition 2008
+du GUM peut être téléchargée gratuitement sur le
+site internet du BIPM (www.bipm.org), les droits
+d’auteur relatifs à ce document sont la propriété
+conjointe des organisations membres du JCGM et
+l’ensemble de leurs logos et emblèmes respectifs
+leur appartiennent et font l’objet d’une protection
+internationale. Les tiers ne peuvent réécrire ou
+modifier, distribuer ou vendre des copies au public,
+diffuser ou mettre en ligne, l’édition 2008 du GUM.
+Tout usage commercial, reproduction ou traduction
+de ce document et/ou des logos, emblèmes et/ou
+publications qu’il comporte, doit recevoir
+l’autorisation écrite préalable du directeur du BIPM.
+[[PAGINA 3]]
+Evaluation of measurement data — Guide to the expression of
+Évaluation des données de mesure — Guide pour l'expression de l'incertitude de mesure
+GUM 1995 with minor corrections
+uncertainty in measurement
+First edition 2008
+Corrected version 2010
+September 2008
+[[PAGINA 4]]
+Copyright of this JCGM guidance document is shared jointly by the JCGM member organizations (BIPM, IEC,
+IFCC, ILAC, ISO, IUPAC, IUPAP and OIML).
+Copyright
+Even if electronic versions are available free of charge on the website of one or more of the JCGM member
+organizations, economic and moral copyrights related to all JCGM publications are internationally protected.
+The JCGM does not, without its written authorisation, permit third parties to rewrite or re-brand issues, to sell
+copies to the public, or to broadcast or use on-line its publications. Equally, the JCGM also objects to
+distortion, augmentation or mutilation of its publications, including its titles, slogans and logos, and those of its
+member organizations.
+Official versions and translations
+The only official versions of documents are those published by the JCGM, in their original languages.
+The JCGM’s publications may be translated into languages other than those in which the documents were
+originally published by the JCGM. Permission must be obtained from the JCGM before a translation can be
+made. All translations should respect the original and official format of the formulae and units (without any
+conversion to other formulae or units), and contain the following statement (to be translated into the chosen
+language):
+All JCGM’s products are internationally protected by copyright. This translation of the original JCGM
+document has been produced with the permission of the JCGM. The JCGM retains full internationally
+protected copyright on the design and content of this document and on the JCGM’s titles, slogan and
+logos. The member organizations of the JCGM also retain full internationally protected right on their titles,
+slogans and logos included in the JCGM’s publications. The only official version is the document
+published by the JCGM, in the original languages.
+The JCGM does not accept any liability for the relevance, accuracy, completeness or quality of the information
+and materials offered in any translation. A copy of the translation shall be provided to the JCGM at the time of
+publication.
+Reproduction
+The JCGM’s publications may be reproduced, provided written permission has been granted by the JCGM. A
+sample of any reproduced document shall be provided to the JCGM at the time of reproduction and contain
+the following statement:
+This document is reproduced with the permission of the JCGM, which retains full internationally protected
+copyright on the design and content of this document and on the JCGM’s titles, slogans and logos. The
+member organizations of the JCGM also retain full internationally protected right on their titles, slogans
+and logos included in the JCGM’s publications. The only official versions are the original versions of the
+documents published by the JCGM.
+Disclaimer
+The JCGM and its member organizations have published this document to enhance access to information
+about metrology. They endeavor to update it on a regular basis, but cannot guarantee the accuracy at all
+times and shall not be responsible for any direct or indirect damage that may result from its use. Any
+reference to commercial products of any kind (including but not restricted to any software, data or hardware)
+or links to websites, over which the JCGM and its member organizations have no control and for which they
+assume no responsibility, does not imply any approval, endorsement or recommendation by the JCGM and its
+member organizations.
+ii © JCGM 2008 – All rights reserved
+[[PAGINA 5]]
+Contents Page
+Preliminary ..........................................................................................................................................................v
+Foreword ............................................................................................................................................................vi
+0 Introduction.........................................................................................................................................viii
+1 Scope......................................................................................................................................................1
+2 Definitions ..............................................................................................................................................2
+2.1 General metrological terms..................................................................................................................2
+2.2 The term “uncertainty” .........................................................................................................................2
+2.3 Terms specific to this Guide ................................................................................................................3
+3 Basic concepts ......................................................................................................................................4
+3.1 Measurement .........................................................................................................................................4
+3.2 Errors, effects, and corrections ...........................................................................................................5
+3.3 Uncertainty.............................................................................................................................................5
+3.4 Practical considerations.......................................................................................................................7
+4 Evaluating standard uncertainty..........................................................................................................8
+4.1 Modelling the measurement.................................................................................................................8
+4.2 Type A evaluation of standard uncertainty.......................................................................................10
+4.3 Type B evaluation of standard uncertainty.......................................................................................11
+4.4 Graphical illustration of evaluating standard uncertainty ..............................................................15
+5 Determining combined standard uncertainty...................................................................................18
+5.1 Uncorrelated input quantities ............................................................................................................18
+5.2 Correlated input quantities.................................................................................................................21
+6 Determining expanded uncertainty ...................................................................................................23
+6.1 Introduction..........................................................................................................................................23
+6.2 Expanded uncertainty.........................................................................................................................23
+6.3 Choosing a coverage factor ...............................................................................................................24
+7 Reporting uncertainty .........................................................................................................................24
+7.1 General guidance ................................................................................................................................24
+7.2 Specific guidance................................................................................................................................25
+8 Summary of procedure for evaluating and expressing uncertainty ..............................................27
+Annex A Recommendations of Working Group and CIPM ..........................................................................28
+A.1 Recommendation INC-1 (1980) ..........................................................................................................28
+A.2 Recommendation 1 (CI-1981) .............................................................................................................29
+A.3 Recommendation 1 (CI-1986) .............................................................................................................29
+Annex B General metrological terms .............................................................................................................31
+B.1 Source of definitions...........................................................................................................................31
+B.2 Definitions ............................................................................................................................................31
+Annex C Basic statistical terms and concepts..............................................................................................39
+C.1 Source of definitions...........................................................................................................................39
+C.2 Definitions ............................................................................................................................................39
+C.3 Elaboration of terms and concepts ...................................................................................................45
+Annex D “True” value, error, and uncertainty...............................................................................................49
+D.1 The measurand ...................................
+
+### RITAGLIO: 2 inizi trovati: [(11055, 'B.2 Definitions ................................................................'), (131358, 'B.2 Definitions | As in Clause 2, in the definitions that follow, the use of paren')]
+
+### RITAGLIO: 13454 caratteri, 0 articoli 'Definizioni'
+B.2 Definitions
+As in Clause 2, in the definitions that follow, the use of parentheses around certain words of some terms
+means that the words may be omitted if this is unlikely to cause confusion.
+The terms in boldface in some notes are additional metrological terms defined in those notes, either explicitly
+or implicitly (see Reference [6]).
+B.2.1
+(measurable) quantity
+attribute of a phenomenon, body or substance that may be distinguished qualitatively and determined
+quantitatively
+NOTE 1 The term quantity may refer to a quantity in a general sense (see Example 1) or to a particular quantity (see
+Example 2).
+EXAMPLE 1 Quantities in a general sense: length, time, mass, temperature, electrical resistance, amount-of-substance
+concentration.
+EXAMPLE 2 Particular quantities:
+— length of a given rod
+— electrical resistance of a given specimen of wire
+— amount-of-substance concentration of ethanol in a given sample of wine.
+NOTE 2 Quantities that can be placed in order of magnitude relative to one another are called quantities of the same
+kind.
+[[PAGINA 44]]
+NOTE 3 Quantities of the same kind may be grouped together into categories of quantities, for example:
+— work, heat, energy
+— thickness, circumference, wavelength.
+NOTE 4 Symbols for quantities are given in ISO 31*.
+[VIM:1993, definition 1.1]
+B.2.2
+value (of a quantity)
+magnitude of a particular quantity generally expressed as a unit of measurement multiplied by a number
+EXAMPLE 1 Length of a rod: 5,34 m or 534 cm.
+EXAMPLE 2 Mass of a body: 0,152 kg or 152 g.
+EXAMPLE 3 Amount of substance of a sample of water (H 2 O): 0,012 mol or 12 mmol.
+NOTE 1 The value of a quantity may be positive, negative or zero.
+NOTE 2 The value of a quantity may be expressed in more than one way.
+NOTE 3 The values of quantities of dimension one are generally expressed as pure numbers.
+NOTE 4 A quantity that cannot be expressed as a unit of measurement multiplied by a number may be expressed by
+reference to a conventional reference scale or to a measurement procedure or to both.
+[VIM:1993, definition 1.18]
+B.2.3
+true value (of a quantity)
+value consistent with the definition of a given particular quantity
+NOTE 1 This is a value that would be obtained by a perfect measurement.
+NOTE 2 True values are by nature indeterminate.
+NOTE 3 The indefinite article “a”, rather than the definite article “the”, is used in conjunction with “true value” because
+there may be many values consistent with the definition of a given particular quantity.
+[VIM:1993, definition 1.19]
+Guide Comment: See Annex D, in particular D.3.5, for the reasons why the term “true value” is not used in this
+Guide and why the terms “true value of a measurand” (or of a quantity) and “value of a measurand” (or of a
+quantity) are viewed as equivalent.
+B.2.4
+conventional true value (of a quantity)
+value attributed to a particular quantity and accepted, sometimes by convention, as having an uncertainty
+appropriate for a given purpose
+EXAMPLE 1 At a given location, the 
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 181762)
+e C.2.13 and C.2.22) of the probability
+z i
+distributions of z and w. i A probability distribution may be completely characterized by its expectation, variance, and
+higher-order central moments.
+NOTE 2 Equation (13) in 5.2.2 [together with Equation (15)], which is used to calculate combined standard uncertainty,
+is identical to Equation (E.3) except that Equation (13) is expressed in terms of estimates of the variances, standard
+deviations, and correlation coefficients.
+E.3.2 In the traditional terminology, Equation (E.3) is often called the “general law of error propagation”, an
+N
+appellation that is better applied to an expression of the form ∆z i =1 (∂f /∂w i )∆w i , where ∆z is the change
+=∑
+in z due to (small) changes ∆w in the w [see Equation (E.8)]. In fact, it is appropriate to call Equation (E.3) the
+i i
+law of propagation of uncertainty as is done in this Guide because it shows how the uncertainties of the input
+quantities w, taken equal to the standard deviations of the probability distributions of the w, combine to give
+i i
+the uncertainty of the output quantity z if that uncertainty is taken equal to the standard deviation of the
+probability distribution of z.
+[[PAGINA 68]]
+E.3.3 Equation (E.3) also applies to the propagation of multiples of standard deviations, for if each standard
+deviation σ is replaced by a multiple kσ, with the same k for each σ, the standard deviation of the output
+i i i
+quantity z is replaced by kσ. However, it does not apply to the propagation of confidence intervals. If each σ
+z i
+is replaced with a quantity δ that defines an interval corresponding to a given level of confidence p, the
+i
+resulting quantity for z, δ, will not define an interval corresponding to the same value of p unless all of the w
+z i
+are described by normal distributions. No such assumptions regarding the normality of the probability
+distributions of the quantities w are implied in Equation (E.3). More specifically, if in Equation (10) in 5.1.2
+i
+each standard uncertainty u(x) is evaluated from independent repeated observations and multiplied by the
+i
+t-factor appropriate for its degrees of freedom for a particular value of p (say p = 95 percent), the uncertainty of
+the estimate y will not define an interval corresponding to that value of p (see G.3 and G.4).
+NOTE The requirement of normality when propagating confidence intervals using Equation (E.3) may be one of the
+reasons for the historic separation of the components of uncertainty derived from repeated observations, which were
+assumed to be normally distributed, from those that were evaluated simply as upper and lower bounds.
+E.3.4 Consider the following example: z depends on only one input quantity w, z = f(w), where w is
+estimated by averaging n values w of w; these n values are obtained from n independent repeated
+k
+observations q of a random variable q; and w and q are related by
+k k k
+w k =α+βq k (E.4)
+Here α is a constant “systematic” offset or shift common to each observation, and β is a common scale factor.
+The offset and the scale factor, although fixed during the course of the observations, are assumed to be
+characterized by a priori probability distributions, with α and β the best estimates of the expectations of these
+distributions.
+The best estimate of w is the arithmetic mean or average w obtained from
+n n
+1 1
+w= = α+βq ) (E.5)
+∑w k ∑( k
+n n
+k=1 k=1
+The quantity z is then estimated by f(w)= f(α,β,q 1 ,q 2 ,...,q n ) and the estimate u2(z) of its variance σ2(z) is
+obtained from Equation (E.3). If for simplicity it is assumed that z = w so that the best estimate of z is
+z = f(w)= w, then the estimate u2(z) can be readily found. Noting from Equation (E.5) that
+∂f
+=1,
+∂α
+n
+∂f 1
+= =q,
+∑q k
+∂β n
+k=1
+and
+∂f β
+= ,
+∂q k n
+denoting the estimated variances of α and β by u2(α) and u2(β), respectively, and assuming that the
+individual observations are uncorrelated, one finds from Equation (E.3)
+s 2( q )
+2 k
+u 2( z ) =u 2( α ) + q u 2( β ) +β2 (E.6)
+n
+where s2(q ) is the experimental variance of the observations q calculated according to Equation (4) in 4.2.2,
+k k
+and s2(q k ) n =s2(q) is the experimental variance of the mean q [Equation (5) in 4.2.3].
+[[PAGINA 69]]
+E.3.5 In the traditional terminology, the third term on the right-hand side of Equation (E.6) is called a
+“random” contribution to the estimated variance u2(z) because it normally decreases as the number of
+observations n increases, while the first two terms are called “systematic” contributions because they do not
+depend on n.
+Of more significance, in some traditional treatments of measurement uncertainty, Equation (E.6) is questioned
+because no distinction is made between uncertainties arising from systematic effects and those arising from
+random effects. In particular, combining variances obtained from a priori probability distributions with those
+obtained from frequency-based distributions is deprecated because the concept of probability is considered to
+be applicable only to ev
+
+### PRIMA OCCORRENZA DI 'terms and definitions' (pos 146747)
+2.3)]
+NOTE 1 A random variable that may take only isolated values is said to be “discrete”. A random variable which may
+take any value within a finite or infinite interval is said to be “continuous”.
+NOTE 2 The probability of an event A is denoted by Pr(A) or P(A).
+[ISO 3534-1:1993, definition 1.2]
+Guide Comment: The symbol Pr(A) is used in this Guide in place of the symbol P (A) used in
+r
+ISO 3534-1:1993.
+ISO 3534-1:1993 has been cancelled and replaced by ISO 3534-1:2006. Note that some of the terms and definitions have
+been revised. For further information, see the latest edition.
+[[PAGINA 52]]
+C.2.3
+probability distribution (of a random variable)
+a function giving the probability that a random variable takes any given value or belongs to a given set of
+values
+NOTE The probability on the whole set of values of the random variable equals 1.
+[ISO 3534-1:1993, definition 1.3]
+C.2.4
+distribution function
+a function giving, for every value x, the probability that the random variable X be less than or equal to x:
+F ( x ) =Pr ( X )
+u x
+[ISO 3534-1:1993, definition 1.4]
+C.2.5
+probability density function (for a continuous random variable)
+the derivative (when it exists) of the distribution function:
+f ( x ) = dF ( x ) dx
+NOTE f(x)dx is the “probability element”:
+f ( x ) dx=Pr ( x< X <x+dx )
+[ISO 3534-1:1993, definition 1.5]
+C.2.6
+probability mass function
+a function giving, for each value x of a discrete random variable X, the probability p that the random variable
+i i
+equals x:
+i
+p =Pr ( X = x )
+i i
+[ISO 3534-1:1993, definition 1.6]
+C.2.7
+parameter
+a quantity used in describing the probability distribution of a random variable
+[ISO 3534-1:1993, definition 1.12]
+C.2.8
+correlation
+the relationship between two or several random variables within a distribution of two or more random variables
+NOTE Most statistical measures of correlation measure only the degree of linear relationship.
+[ISO 3534-1:1993, definition 1.13]
+[[PAGINA 53]]
+C.2.9
+expectation (of a random variable or of a probability distribution)
+expected value
+mean
+1) For a discrete random variable X taking the values x with the probabilities p, the expectation, if it exists, is
+i i
+µ= E ( X ) x
+=∑p i i
+the sum being extended over all the values x which can be taken by X.
+i
+2) For a continuous random variable X having the probability density function f(x), the expectation, if it exists, is
+µ= E ( X ) = ( x ) dx
+∫xf
+the integral being extended over the interval(s) of variation of X.
+[ISO 3534-1:1993, definition 1.18]
+C.2.10
+centred random variable
+a random variable the expectation of which equals zero
+NOTE If the random variable X has an expectation equal to µ, the corresponding centred random variable is (X − µ).
+[ISO 3534-1:1993, definition 1.21]
+C.2.11
+variance (of a random variable or of a probability distribution)
+the expectation of the square of the centred random variable [ISO 3534-1:1993, definition 1.21 (C.2.10)]:
+2
+σ2 =V ( X ) = E ⎡X −E ( X ) ⎤
+{ }
+⎣ ⎦
+[ISO 3534-1:1993, definition 1.22]
+C.2.12
+standard deviation (of a random variable or of a probability distribution)
+the positive square root of the variance:
+σ= V ( X )
+[ISO 3534-1:1993, definition 1.23]
+C.2.13
+2)
+central moment of order q
+in a univariate distribution, the expectation of the qth power of the centred random variable (X − µ):
+E ⎡( X −µ )q⎤
+⎢⎣ ⎥⎦
+NOTE The central moment of order 2 is the variance [ISO 3534-1:1993, definition 1.22 (C.2.11)] of the random
+variable X.
+[ISO 3534-1:1993, definition 1.28]
+2) If, in the definition of the moments, the quantities X, X − a, Y, Y − b, etc. are replaced by their absolute values, i.e. │X│,
+│X − a│, │Y│, │Y − b│, etc., other moments called “absolute moments” are defined.
+[[PAGINA 54]]
+C.2.14
+normal distribution
+Laplace-Gauss distribution
+the probability distribution of a continuous random variable X, the probability density function of which is
+⎡ 2⎤
+1 1⎛x−µ⎞
+f ( x ) = exp⎢− ⎥
+⎜ ⎟
+σ σ
+2π ⎢ 2⎝ ⎠ ⎥
+⎣ ⎦
+for −∞ < x < +∞ .
+NOTE µ is the expectation and σ is the standard deviation of the normal distribution.
+[ISO 3534-1:1993, definition 1.37]
+C.2.15
+characteristic
+a property which helps to identify or differentiate between items of a given population
+NOTE The characteristic may be either quantitative (by variables) or qualitative (by attributes).
+[ISO 3534-1:1993, definition 2.2]
+C.2.16
+population
+the totality of items under consideration
+NOTE In the case of a random variable, the probability distribution [ISO 3534-1:1993, definition 1.3 (C.2.3)] is
+considered to define the population of that variable.
+[ISO 3534-1:1993, definition 2.3]
+C.2.17
+frequency
+the number of occurrences of a given type of event or the number of observations falling into a specified class
+[ISO 3534-1:1993, definition 2.11]
+C.2.18
+frequency distribution
+the empirical relationship between the values of a characteristic and their frequencies or their relative
+frequencies
+NOTE The distribution may be graphically presented as a histogram (ISO 3534-1:1993, definition 2.17), bar chart
+(ISO
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 241820)
+n σ n as n → ∞, whatever may be the probability distribution of q.
+q
+G.2.3 A practical consequence of the Central Limit Theorem is that when it can be established that its
+requirements are approximately met, in particular, if the combined standard uncertainty u (y) is not dominated
+c
+by a standard uncertainty component obtained from a Type A evaluation based on just a few observations, or
+by a standard uncertainty component obtained from a Type B evaluation based on an assumed rectangular
+[[PAGINA 84]]
+distribution, a reasonable first approximation to calculating an expanded uncertainty U = k u (y) that provides
+p p c
+an interval with level of confidence p is to use for k a value from the normal distribution. The values most
+p
+commonly used for this purpose are given in Table G.1.
+G.3 The t-distribution and degrees of freedom
+G.3.1 To obtain a better approximation than simply using a value of k from the normal distribution as in
+p
+G.2.3, it must be recognized that the calculation of an interval having a specified level of confidence requires,
+not the distribution of the variable [Y − E(Y)] /σ(Y), but the distribution of the variable (y − Y) / u (y). This is
+c
+N
+because in practice, all that is usually available are y, the estimate of Y as obtained from y = Σ c x, where
+i=1 i i
+x i is the estimate of X; and the combined variance associated with y, u2(y), c evaluated
+i
+N
+from u2(y)= Σ c2u2(x ), where u(x) is the standard uncertainty (estimated standard deviation) of the
+c i=1 i i i
+estimate x.
+i
+NOTE Strictly speaking, in the expression (y − Y)/u c (y), Y should read E(Y). For simplicity, such a distinction has only
+been made in a few places in this Guide. In general, the same symbol has been used for the physical quantity, the random
+variable that represents that quantity, and the expectation of that variable (see 4.1.1, notes).
+G.3.2 If z is a normally distributed random variable with expectation µ and standard deviation σ, and z is
+z
+the arithmetic mean of n independent observations z of z with s(z) the experimental standard deviation of z
+k
+[see Equations (3) and (5) in 4.2], then the distribution of the variable t =(z −µ) z s(z) is the t-distribution or
+Student's distribution (C.3.8) with v = n − 1 degrees of freedom.
+Consequently, if the measurand Y is simply a single normally distributed quantity X, Y = X; and if X is estimated
+by the arithmetic mean X of n independent repeated observations X of X, with experimental standard
+k
+deviation of the mean s(X), then the best estimate of Y is y = X and the experimental standard deviation of
+that estimate is u c (y)= s(X). Then t =(z−µ) z s(z)=(X −X) s(X)=(y−Y) u c (y) is distributed according to
+the t-distribution with
+Pr⎡ −t ( v ) t ( v ) ⎤ = p (G.1a)
+p u u t p
+⎣ ⎦
+or
+Pr⎡ −t ( v ) ( y−Y ) u ( y ) t ( v ) ⎤ = p (G.1b)
+p u c u p
+⎣ ⎦
+which can be rewritten as
+Pr⎡ y −t ( v ) u ( y ) y +t ( v ) u ( y ) ⎤ = p (G.1c)
+p c u Y u p c
+⎣ ⎦
+In these expressions, Pr[ ] means “probability of” and the t-factor t (v) is the value of t for a given value of
+p
+the parameter v — the degrees of freedom (see G.3.3) — such that the fraction p of the t distribution is
+encompassed by the interval −t (v) to +t (v). Thus the expanded uncertainty
+p p
+U = k u ( y ) = t ( v ) u ( y ) (G.1d)
+p p c p c
+defines an interval y − U to y + U , conveniently written as Y = y ± U , that may be expected to encompass a
+p p p
+fraction p of the distribution of values that could reasonably be attributed to Y, and p is the coverage probability
+or level of confidence of the interval.
+G.3.3 The degrees of freedom v is equal to n − 1 for a single quantity estimated by the arithmetic mean of
+n independent observations, as in G.3.2. If n independent observations are used to determine both the slope
+and intercept of a straight line by the method of least squares, the degrees of freedom of their respective
+standard uncertainties is v = n − 2. For a least-squares fit of m parameters to n data points, the degrees of
+freedom of the standard uncertainty of each parameter is v = n − m. (See Reference [15] for a further
+discussion of degrees of freedom.)
+[[PAGINA 85]]
+G.3.4 Selected values of t (v) for different values of v and various values of p are given in Table G.2 at the
+end of this annex. As v → ∞p the t-distribution approaches the normal distribution and t (v) ≈ (1 + 2/v)1/2k ,
+p p
+where in this expression k is the coverage factor required to obtain an interval with level of confidence p for a
+p
+normally distributed variable. Thus the value of t ( ∞ ) in Table G.2 for a given p equals the value of k in
+p p
+Table G.1 for the same p.
+NOTE Often, the t-distribution is tabulated in quantiles; that is, values of the quantile t α are given, where 1 − α
+1 −
+denotes the cumulative probability and the relation
+t 1−α
+f ( t,v ) dt
+1−α=∫ −∞
+defines the quantile, where f is the probability density function of t. Thus t and t α are related by p = 1 − 2α. For
+p 1 −
+example, the value of the quantile t , for which 1 − α = 0,9
+
+### PRIMA OCCORRENZA DI 'n. 93' (pos 269612)
+following subclauses are summarized in
+Table H.1.
+Since it is assumed that δα = 0 and δθ = 0, the application of Equation (10) in 5.1.2 to Equation (H.3) yields
+2 2 2
+u2 ( l ) =c 2 u2( l ) +c 2u2( d ) +c u2( α ) 2u2( θ ) δα ) δθ ) (H.4)
+c S S d α S +cθ +cδ αu2( +cδ θu2(
+S
+with
+c =∂f ∂l =1− ( δα⋅θ+α ⋅δθ ) =1
+S S S
+c d =∂f ∂d =1
+=∂f ∂α =−l δθ=0
+cα S S
+S
+cθ =∂f ∂θ=−l S δα=0
+=∂f ∂δα=−l θ
+cδα S
+=∂f ∂δθ=−l α
+cδθ S S
+and thus
+u2( l ) =u2( l ) +u2( d ) +l2θ2u2( δα ) +l2α2 u2( δθ ) (H.5)
+c S S S S
+[[PAGINA 93]]
+H.1.3.1 Uncertainty of the calibration of the standard, u(l )
+S
+The calibration certificate gives as the expanded uncertainty of the standard U = 0,075 µm and states that it
+was obtained using a coverage factor of k = 3. The standard uncertainty is then
+u ( l ) = ( 0,075 µm ) 3=25nm
+S
+H.1.3.2 Uncertainty of the measured difference in lengths, u(d)
+The pooled experimental standard deviation characterizing the comparison of l and l was determined from
+S
+the variability of 25 independent repeated observations of the difference in lengths of two standard end
+gauges and was found to be 13 nm. In the comparison of this example, five repeated observations were taken.
+The standard uncertainty associated with the arithmetic mean of these readings is then (see 4.2.4)
+u ( d ) = s ( d ) = ( 13nm ) 5 =5,8nm
+According to the calibration certificate of the comparator used to compare l with l , its uncertainty “due to
+S
+random errors” is ±0,01 µm at a level of confidence of 95 percent and is based on 6 replicate measurements;
+thus the standard uncertainty, using the t-factor t (5) = 2,57 for v = 6 − 1 = 5 degrees of freedom (see
+95
+Annex G, Table G.2), is
+u ( d ) = ( 0,01µm ) 2,57=3,9nm
+1
+The uncertainty of the comparator “due to systematic errors” is given in the certificate as 0,02 µm at the “three
+sigma level”. The standard uncertainty from this cause may therefore be taken to be
+u ( d ) = ( 0,02 µm ) 3=6,7nm
+2
+The total contribution is obtained from the sum of the estimated variances:
+u2( d ) =u2 ( d ) +u2( d ) +u2( d ) =93nm2
+1 2
+or
+u ( d ) =9,7nm
+H.1.3.3 Uncertainty of the thermal expansion coefficient, u(α)
+S
+The coefficient of thermal expansion of the standard end gauge is given as α = 11,5 × 10−6 °C−1 with an
+S
+uncertainty represented by a rectangular distribution with bounds ±2 × 10−6 °C−1. The standard uncertainty is
+then [see Equation (7) in 4.3.7]
+−6 −1 −6 −1
+u ( α ) = ( 2×10 °C ) 3 =1,2×10 °C
+S
+Since = ∂f/∂α = −l δθ = 0 as indicated in H.1.3, this uncertainty contributes nothing to the uncertainty
+cα S S
+S
+of l in first order. It does, however, have a second-order contribution that is discussed in H.1.7.
+[[PAGINA 94]]
+Table H.1 — Summary of standard uncertainty components
+Standard Value of Degrees of
+uncertainty Source of uncertainty standard c ≡ ∂f/∂x u(l) ≡ |c|u(x) freedom
+i i i i i
+component uncertainty
+u(x) i u(x) i (nm)
+u(l S ) Calibration of standard end 25 nm 1 25 18
+gauge
+u(d) Measured difference 9,7 nm 1 9,7 25,6
+between end gauges
+u(d) repeated observations 5,8 nm 24
+u(d 1 ) random effects of 3,9 nm 5
+comparator
+u(d 2 ) systematic effects of 6,7 nm 8
+comparator
+u(α) Thermal expansion 1,2 × 10−6 °C−1 0 0
+S
+coefficient of standard end
+gauge
+u(θ) Temperature of test bed 0,41 °C 0 0
+u(θ) mean temperature of bed 0,2 °C
+u(∆) cyclic variation of 0,35 °C
+temperature of room
+u(δα) Difference in expansion 0,58 × 10−6 °C−1 −l θ 2,9 50
+S
+coefficients of end gauges
+u(δθ) Difference in temperatures of 0,029 °C −l α 16,6 2
+S S
+end gauges
+u2(l)=∑u2(l)=1002nm2 c i
+u c (l)=32nm
+v eff (l)=16
+H.1.3.4 Uncertainty of the deviation of the temperature of the end gauge, u(θ)
+The temperature of the test bed is reported as (19,9 ± 0,5) °C; the temperature at the time of the individual
+observations was not recorded. The stated maximum offset, ∆ = 0,5 °C, is said to represent the amplitude of
+an approximately cyclical variation of the temperature under a thermostatic system, not the uncertainty of the
+mean temperature. The value of the mean temperature deviation
+θ=19,9°C−20°C=−0,1°C
+is reported as having a standard uncertainty itself due to the uncertainty in the mean temperature of the test
+bed of
+u ( θ ) =0,2°C
+while the cyclic variation in time produces a U-shaped (arcsine) distribution of temperatures resulting in a
+standard uncertainty of
+u ( ∆ ) = ( 0,5°C ) 2=0,35°C
+[[PAGINA 95]]
+The temperature deviation θ may be taken equal to θ, and the standard uncertainty of θ is obtained from
+u2( θ ) = u2 ( θ ) +u2( ∆ ) =0,165°C2
+which gives
+u ( θ ) =0,41°C
+Since = ∂f/∂θ = −l δα = 0 as indicated in H.1.3, this uncertainty also contributes nothing to the uncertainty
+cθ S
+of l in first order; but it does have a second-order contribution that is discussed in H.1.7.
+H.1.3.5 Uncertainty of the difference in expansion coefficients, u(δα)
+The estimated bounds on the variability of δα are ±1 × 10−6 °C−1, with an equal probability of δα having any
+value within those bounds. The standard uncertainty is
+−6 −1 −6 −1
+u ( δα ) = ( 1×10 °C ) 3 =0,58

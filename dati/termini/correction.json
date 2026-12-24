@@ -8,7 +8,46 @@
   "ambiti": [
     "Errori e tolleranze"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008",
+      "riferimento": "Annex B, voce \"correction\"",
+      "pagina": 49,
+      "estratto_fonte": {
+        "prima": "tic error mean that would result from an infinite number of measurements of the same measurand carried out under repeatability conditions minus a true value of the measurand NOTE 1 Systematic error is equal to error minus random error. NOTE 2 Like true value, systematic error and its causes cannot be completely known. NOTE 3 For a measuring instrument, see “bias” (VIM:1993, definition 5.25). [VIM:1993, definition 3.14] Guide Comment: The error of the result of a measurement (see B.2.19) may often be considered as arising from a number of random and systematic effects that contribute individual components of error to the error of the result. Also see the Guide Comment to B.2.19 and to B.2.3.",
+        "definizione": "B.2.23 correction value added algebraically to the uncorrected result of a measurement to compensate for systematic error NOTE 1 The correction is equal to the negative of the estimated systematic error. NOTE 2 Since the systematic error cannot be known perfectly. the compensation cannot be complete. [VIM:1993, definition 3.15] numerical factor by which the uncorrected result of a measurement is multiplied to compensate for systematic NOTE Since the systematic error cannot be known perfectly, the compensation cannot be complete.",
+        "dopo": "B.2.24 correction factor error [VIM:1993, definition 3.16]",
+        "posizione_caratteri": [
+          12832,
+          13381
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "B.2.23 correction value added algebraically to the uncorrected result of a measurement to compensate for systematic error NOTE 1 The correction is equal to the negative of the estimated systematic error. NOTE 2 Since the systematic error cannot be known perfectly. the compensation cannot be complete. [VIM:1993, definition 3.15] numerical factor by which the uncorrected result of a measurement is multiplied to compensate for systematic NOTE Since the systematic error cannot be known perfectly, the compensation cannot be complete.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "B.2.23 valore di correzione aggiunto algebricamente al risultato non corretto di una misura per compensare l'errore sistematico NOTA 1 La correzione è uguale al negativo dell'errore sistematico stimato. NOTA 2 Poiché l'errore sistematico non può essere conosciuto perfettamente. la compensazione non può essere completata. [VIM:1993, definizione 3.15] fattore numerico con cui il risultato non corretto di una misura viene moltiplicato per compensare la NOTA sistematica Poiché l'errore sistematico non può essere conosciuto perfettamente, la compensazione non può essere completata.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il valore che si somma algebricamente al risultato non corretto di una misura per compensare l'errore sistematico.",
     "etichetta": "spiegazione della redazione",
@@ -32,6 +71,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008 (Annex B, voce \"correction\")"
     }
   ],
   "termine_tradotto": {

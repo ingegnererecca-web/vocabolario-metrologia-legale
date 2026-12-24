@@ -1,68 +1,392 @@
 {
- "id": "contatore-del-gas",
- "termine": "contatore del gas",
- "termini_altre_lingue": {
-  "en": "gas meter"
- },
- "sigle": [],
- "ambiti": [
-  "Strumenti di misura"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "Strumento che misura, memorizza e mostra il volume di gas combustibile che lo attraversa.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "scopo": {
-  "testo": "Serve a far pagare il gas consumato in casa, negli uffici e nelle piccole imprese.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-17",
-   "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+  "id": "contatore-del-gas",
+  "termine": "contatore del gas",
+  "termini_altre_lingue": {
+    "en": "gas meter"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "nome scritto con l'iniziale minuscola come nei vocabolari («Contatore del gas» nel titolo della fonte)"
-  },
-  {
-   "quando": "2026-12-24T00:02:07+00:00",
-   "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
-  }
- ],
- "importanza": {
-  "testo": "È uno strumento di misura regolato dalla direttiva europea MID (allegato MI-002): ogni bolletta del gas nasce dalla sua indicazione.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "esempi": {
-  "voci": [
-   "Uno strumento installato fuori casa misura, memorizza e mostra i metri cubi di metano consumati dalla cucina e dalla caldaia. È un contatore del gas."
+  "sigle": [],
+  "ambiti": [
+    "Strumenti di misura"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "gas meter"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r137-1-2",
+      "riferimento": "voce 3.1.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "attached to the gas meter. However, provisions for conversion devices, either as part of the gas meter or as a separate instrument, or provisions for devices for the determination of the superior calorific value and gas metering systems consisting of several components, are laid down in OIML R 140 Measuring systems for gaseous fuel [7]. 3 Terminology The terminology used in this Recommendation conforms to the International Vocabulary of Basic and General Terms in Metrology (VIM) [1] and the International Vocabulary of Terms in Legal Metrology (VIML) [2]. In addition and for the purposes of this Recommendation, the following definitions apply. 3.1 Gas meter and its constituents",
+        "definizione": "3.1.1 gas meter instrument intended to measure, memorize and display the quantity of gas passing the flow sensor",
+        "dopo": "3.1.2 measurand (VIM 2.3) quantity intended to be measured 3.1.3 sensor (VIM 3.8) element of a measuring system that is directly affected by a phenomenon, body, or substance carrying a quantity to be measured 3.1.4 measuring transducer (VIM 3.7) device, used in measurement, that provides an output quantity having a specified relation to the input quantity 3.1.5 calculator part of the gas meter which receives the output signals from the measuring transducer(s) and, possibly, associated measuring instruments, transforms them and, if appropriate, stores the results in memory until they are used. In addition, the calculator may be capable of communicating both ways with ancillary devices 3.1.6 i",
+        "posizione_caratteri": [
+          20284,
+          20397
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.1 gas meter instrument intended to measure, memorize and display the quantity of gas passing the flow sensor",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "contatore di gas strumento destinato a misurare, memorizzare e visualizzare la quantità di gas che passa attraverso il sensore di portata",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r137-1-2-e12.pdf",
+        "sha256_documento": "e33ed254c1abde7aea4dc5647dc20c59794edbc5f4480f1e2ea649d7cc2299f9"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2004-22",
+      "riferimento": "Allegato MI-002, Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "e, di modo che il contatore sia idoneo alla misura accurata del consumo previsto o prevedibile. ACCERTAMENTO DI CONFORMITÀ Le procedure di accertamento di conformità di cui all'articolo 9 tra cui il fabbricante può scegliere sono le seguenti: B + F o B + D o H1. ALLEGATO MI-002 CONTATORI DEL GAS E DISPOSITIVI DI CONVERSIONE DEL VOLUME Ai contatori del gas e ai dispositivi di conversione del volume descritti qui di seguito, destinati ad essere impiegati ad uso residenziale, commerciale e di industria leggera, si applicano i requisiti pertinenti dell'allegato I, i requisiti specifici del presente allegato e le procedure di accertamento di conformità elencate nel presente allegato. DEFINIZIONI",
+        "definizione": "Contatore del gas Strumento inteso a misurare, memorizzare e visualizzare la quantità di gas combustibile (volume o massa) che vi passa attraverso.",
+        "dopo": "Dispositivo di conversione Dispositivo installato su un contatore del gas, che converte automaticamente la quantità misurata in condizioni di conteggio in una quantità in condizioni di base. Portata minima (Qmin) La portata minima in cui il contatore del gas fornisce indicazioni che soddisfano i requisiti in materia di errore massimo tollerato. Portata massima (Qmax) La portata massima in cui il contatore del gas fornisce indicazioni che soddisfano i requisiti in materia di errore massimo tollerato. Portata di transizione (Qt) La portata di transizione è il valore della portata che si situa tra la portata massima e la portata minima, e in cui il campo di portata è diviso in due zone, la \"zo",
+        "posizione_caratteri": [
+          154395,
+          154542
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Contatore del gas Strumento inteso a misurare, memorizzare e visualizzare la quantità di gas combustibile (volume o massa) che vi passa attraverso.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cd0e3be7-1aad-490a-bec8-704c00c50208.0008.01/DOC_1",
+        "sha256_documento": "9d5907e486244ccf238bb2ae9f860e48ff77e879b941b17121a16c990cdfeda2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2014-32",
+      "riferimento": "Allegato IV (MI-002), Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "consumo previsto o prevedibile. VALUTAZIONE DELLA CONFORMITÀ Le procedure di valutazione della conformità di cui all’articolo 17 tra le quali il fabbricante può scegliere sono le seguenti: B + F o B + D o H1. ALLEGATO IV CONTATORI DEL GAS E DISPOSITIVI DI CONVERSIONE DEL VOLUME (MI-002) Ai contatori del gas e ai dispositivi di conversione del volume descritti qui di seguito, destinati ad essere impiegati ad uso residenziale, commerciale e di industria leggera, si applicano i requisiti pertinenti dell’allegato I, i requisiti specifici del presente allegato e le procedure di valutazione della conformità elencate nel presente allegato. DEFINIZIONI",
+        "definizione": "Contatore del gas Strumento inteso a misurare, memorizzare e visualizzare la quantità di gas combustibile (volume o massa) che vi passa attraverso.",
+        "dopo": "Dispositivo di conversione Dispositivo installato su un contatore del gas, che converte automaticamente la quantità misurata in condizioni di conteggio in una quantità in condizioni di base. Portata minima (Q min ) La portata minima in cui il contatore del gas fornisce indicazioni che soddisfano i requisiti in materia di errore massimo tollerato. Portata massima (Q max ) La portata massima in cui il contatore del gas fornisce indicazioni che soddisfano i requisiti in materia di errore massimo tollerato. Portata di transizione (Q t ) La portata di transizione è il valore della portata che si situa tra la portata massima e la por",
+        "posizione_caratteri": [
+          236414,
+          236567
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Contatore del gas Strumento inteso a misurare, memorizzare e visualizzare la quantità di gas combustibile (volume o massa) che vi passa attraverso.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cb24c6ac-b723-11e3-86f9-01aa75ed71a1.0013.03/DOC_1",
+        "sha256_documento": "7734864d31c366c955f10fce5f964e50d91c4db8b6e5ae6fc557f4797d4601e4"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "uk-mir-2016",
+      "riferimento": "regulation 2, voce \"gas meter\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ecretary of State's behalf to enforce these Regulations; “ essential requirements ” means, in relation to a [ F13 regulated ] measuring instrument (or a class of that measuring instrument), the requirements specified as being applicable in relation to that measuring instrument (or that class) in Schedule [ F14 1A and 1C to 1J ] ; F15 ... F16 ... F17 ... “ exhaust gas analyser ” means a [ F18 regulated ] measuring instrument that serves, in relation to a motor vehicle engine with spark ignition, to determine at the moisture level of the sample analysed the volume fractions of the following exhaust gas components— (a) carbon monoxide; (b) carbon dioxide; (c) oxygen; and (d) hydrocarbons;",
+        "definizione": "“ gas meter ” means an instrument designed to measure, memorise and display the quantity of fuel gas (volume or mass) that has passed it which is intended for residential, commercial or light industrial use; F19 ... [ F20",
+        "dopo": "“ importer ” means a person who— (a) is established in the United Kingdom and places a regulated measuring instrument from a country outside of the United Kingdom on the market; or (b) is established in Northern Ireland and places a regulated measuring instrument on the market that has been supplied to them for distribution, consumption or use in the course of a commercial activity, whether in return for payment or free of charge, from an EEA state; ] “ in writing ” includes text that is— (a) transmitted by electronic means; (b) received in legible form; and (c) capable of being used for subsequent reference; “ M marking ” means a marking applied to a [ F21 regulated ] measuring inst",
+        "posizione_caratteri": [
+          9708,
+          9930
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "“ gas meter ” means an instrument designed to measure, memorise and display the quantity of fuel gas (volume or mass) that has passed it which is intended for residential, commercial or light industrial use; F19 ... [ F20",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "\" contatore del gas \" indica uno strumento progettato per misurare, memorizzare e visualizzare la quantità di gas combustibile (volume o massa) che lo ha attraversato, destinato a uso residenziale, commerciale o dell'industria leggera; F19 ... [ F20",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.legislation.gov.uk/uksi/2016/1153/regulation/2/data.htm",
+        "sha256_documento": "ad28f4054ae7f583c2de885e0f2e4f24f17b03a830bdc77a1ac4897c7d9328bf"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "Strumento che misura, memorizza e mostra il volume di gas combustibile che lo attraversa.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "scopo": {
+    "testo": "Serve a far pagare il gas consumato in casa, negli uffici e nelle piccole imprese.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-17",
+      "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "nome scritto con l'iniziale minuscola come nei vocabolari («Contatore del gas» nel titolo della fonte)"
+    },
+    {
+      "quando": "2026-12-24T00:02:07+00:00",
+      "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r137-1-2 (voce 3.1.1)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da ue-2004-22 (Allegato MI-002, Definizioni)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da ue-2014-32 (Allegato IV (MI-002), Definizioni)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da uk-mir-2016 (regulation 2, voce \"gas meter\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "importanza": {
+    "testo": "È uno strumento di misura regolato dalla direttiva europea MID (allegato MI-002): ogni bolletta del gas nasce dalla sua indicazione.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "esempi": {
+    "voci": [
+      "Uno strumento installato fuori casa misura, memorizza e mostra i metri cubi di metano consumati dalla cucina e dalla caldaia. È un contatore del gas."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "gas meter"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.652,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "destinato",
+          "portata",
+          "sensore"
+        ],
+        "solo_nella_seconda": [
+          "combustibile",
+          "inteso",
+          "massa",
+          "volume"
+        ],
+        "termine": "contatore-del-gas",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.1",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-002, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.652,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "destinato",
+          "portata",
+          "sensore"
+        ],
+        "solo_nella_seconda": [
+          "combustibile",
+          "inteso",
+          "massa",
+          "volume"
+        ],
+        "termine": "contatore-del-gas",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.1",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato IV (MI-002), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.376,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "attraverso",
+          "passa",
+          "portata",
+          "sensore"
+        ],
+        "solo_nella_seconda": [
+          "attraversato",
+          "combustibile",
+          "commerciale",
+          "dell",
+          "f19",
+          "f20",
+          "indica",
+          "industria",
+          "leggera",
+          "massa",
+          "progettato",
+          "residenziale",
+          "uso",
+          "volume"
+        ],
+        "termine": "contatore-del-gas",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.1",
+        "fonte_2": "uk-mir-2016",
+        "riferimento_2": "regulation 2, voce \"gas meter\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "contatore-del-gas",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-002, Definizioni",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato IV (MI-002), Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.497,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "attraverso",
+          "inteso",
+          "passa"
+        ],
+        "solo_nella_seconda": [
+          "attraversato",
+          "commerciale",
+          "dell",
+          "destinato",
+          "f19",
+          "f20",
+          "indica",
+          "industria",
+          "leggera",
+          "progettato",
+          "residenziale",
+          "uso"
+        ],
+        "termine": "contatore-del-gas",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-002, Definizioni",
+        "fonte_2": "uk-mir-2016",
+        "riferimento_2": "regulation 2, voce \"gas meter\"",
+        "categoria_1": "ue",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.497,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "attraverso",
+          "inteso",
+          "passa"
+        ],
+        "solo_nella_seconda": [
+          "attraversato",
+          "commerciale",
+          "dell",
+          "destinato",
+          "f19",
+          "f20",
+          "indica",
+          "industria",
+          "leggera",
+          "progettato",
+          "residenziale",
+          "uso"
+        ],
+        "termine": "contatore-del-gas",
+        "fonte_1": "ue-2014-32",
+        "riferimento_1": "Allegato IV (MI-002), Definizioni",
+        "fonte_2": "uk-mir-2016",
+        "riferimento_2": "regulation 2, voce \"gas meter\"",
+        "categoria_1": "ue",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
+  }
 }

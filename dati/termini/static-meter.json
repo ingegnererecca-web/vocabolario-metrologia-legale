@@ -8,7 +8,46 @@
   "ambiti": [
     "Energia e contatori"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r046-1-2",
+      "riferimento": "voce 2.1.8",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "y electrical energy where energy will have more than one tariff rate Note: The tariff rate may be determined by time, load or some other quantity. 2.1.5 direct connected meter meter intended for use by direct connection to the circuit(s) being measured, without the use of external device(s) such as instrument transformer(s) 2.1.6 transformer operated meter meter intended for use with one or more external instrument transformers 2.1.7 electromechanical meter meter in which currents in fixed coils react with the currents induced in the conducting moving element, generally (a) disk(s), which causes their movement proportional to the energy to be measured [IEC 62052-11:2003, 3.1.1]",
+        "definizione": "2.1.8 static meter meter in which current and voltage act on solid state (electronic) elements to produce an output proportional to the energy to be measured [IEC 62052-11:2003, 3.1.2]",
+        "dopo": "2.1.9 measuring element part of the meter that transforms a current and a voltage into a signal proportional to the power and or energy Note: A measuring element can be based on an electromagnetic, electrical or an electronic principle. 2.1.10 current circuit internal connections of the meter and part of the measuring element through which flows the current of the circuit to which the meter is connected [IEC 62052-11:2003, 3.2.6] 2.1.11 voltage circuit internal connections of the meter, part of the measuring element and, in the case of static meters, part of the power supply, supplied with the voltage of the circuit to which the meter is connected [IEC 62052-11:2003, 3.2.7] 2.1.12 indicating",
+        "posizione_caratteri": [
+          30544,
+          30729
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1.8 static meter meter in which current and voltage act on solid state (electronic) elements to produce an output proportional to the energy to be measured",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "contatore statico contatore in cui corrente e tensione agiscono su elementi a stato solido (elettronici) per produrre un'uscita proporzionale all'energia da misurare",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r046-1-2-e12.pdf",
+        "sha256_documento": "0932df7c8abd1dc7fef4c2b51e58321649804982637f96b3d81298c024113e4d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È un contatore in cui corrente e tensione agiscono su elementi elettronici per produrre un'uscita proporzionale all'energia.",
     "etichetta": "spiegazione della redazione",
@@ -32,6 +71,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r046-1-2 (voce 2.1.8)"
     }
   ],
   "termine_tradotto": {

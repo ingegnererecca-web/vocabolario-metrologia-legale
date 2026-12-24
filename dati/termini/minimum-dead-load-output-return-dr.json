@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r060-1",
+      "riferimento": "Terms and definitions, voce \"minimum dead load output return (DR)\"",
+      "pagina": 11,
+      "estratto_fonte": {
+        "prima": "load of the measuring range (D max ) largest value of a quantity expressed in units of mass which can be introduced to a load cell under test maximum measuring range range of values of the quantity expressed in units of mass that may be applied to a load cell Note: maximum measuring range is the range between maximum capacity E max and minimum dead load E min maximum measuring range = (E max – E min ) maximum number of load cell verification intervals (n LC ) maximum number of load cell verification intervals into which the maximum measuring range may be divided minimum dead load (E min ) smallest value of a quantity (expressed in mass units) that may be applied to a load cell",
+        "definizione": "minimum dead load output return (DR) difference of load cell output, expressed in units of mass at the minimum dead load (D min ), measured before and after application of a load of D max",
+        "dopo": "minimum load cell verification interval (vmin) smallest load cell verification interval in units of mass into which the maximum measuring range (E max – E min ) can be divided minimum load of the measuring range (D min ) smallest value of a quantity expressed in units of mass, applied to a load cell under test number of load cell verification intervals (n) total of load cell verification intervals into which the maximum measuring range is divided relative minimum dead load output return (Z) ratio of the maximum measuring range, to two times the minimum dead load output return, DR Note: This ratio is used to describe multi-interval instruments. relative minimum load cell verification interval",
+        "posizione_caratteri": [
+          6812,
+          7000
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "minimum dead load output return (DR) difference of load cell output, expressed in units of mass at the minimum dead load (D min ), measured before and after application of a load of D max",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "minimo di uscita di carico morto (DR) differenza di uscita della cella di carico, espressa in unità di massa al carico minimo morto (D min ), misurata prima e dopo l'applicazione di un carico di D max",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r060-1-e21.pdf",
+        "sha256_documento": "33027f78c1266e5a969d8165ed2bb2a6e73c19c30b5dba9e8f3882ff63f76b5c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -18,6 +57,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r060-1 (Terms and definitions, voce \"minimum dead load output return (DR)\")"
     }
   ],
   "significato_semplice": {
@@ -46,5 +89,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "ritorno dell'uscita al carico morto minimo (DR)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

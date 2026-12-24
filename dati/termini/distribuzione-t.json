@@ -23,7 +23,84 @@
     "Incertezza di misura",
     "Taratura e riferibilità"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008-annex-c",
+      "riferimento": "Annex C, voce \"The t-distribution; Student's distribution\"",
+      "pagina": 59,
+      "estratto_fonte": {
+        "prima": "i i j j then the correlation coefficient associated with x i and x j is estimated approximately by r ( x,x ) ≈u ( x )δ ⎡u ( x ) δ⎤ i j i j j ⎣ i⎦ This relation can serve as a basis for estimating correlation coefficients experimentally. It can also be used to calculate the approximate change in one input estimate due to a change in another if their correlation coefficient is known. C.3.7 Independence Two random variables are statistically independent if their joint probability distribution is the product of their individual probability distributions. NOTE If two random variables are independent, their covariance and correlation coefficient are zero, but the converse is not necessarily true.",
+        "definizione": "C.3.8 The t-distribution; Student's distribution The t-distribution or Student's distribution is the probability distribution of a continuous random variable t whose probability density function is ⎛ v +1⎞ Γ −( v+1 ) 2 ⎜ ⎟ ⎛ ⎞ 1 ⎝ 2 ⎠ t2 p ( t,v ) = ⎜ 1+ ⎟ , −∞< t <+∞ ⎛v⎞ ⎜ v ⎟ πv Γ ⎝ ⎠ ⎜ ⎟ ⎝2⎠ where Γ is the gamma function and v > 0. The expectation of the t-distribution is zero and its variance is v/(v − 2) for v > 2. As v → ∞ , the t-distribution approaches a normal distribution with µ = 0 and σ = 1 (see C.2.14).",
+        "dopo": "The probability distribution of the variable (z −µ) z s(z) is the t-distribution if the random variable z is normally distributed with expectation µ, where z is the arithmetic mean of n independent observations z of z, s(z) is z i i the experimental standard deviation of the n observations, and s(z)=s(z i ) n is the experimental standard deviation of the mean z with v = n − 1 degrees of freedom.",
+        "posizione_caratteri": [
+          16936,
+          17457
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "C.3.8 The t-distribution; Student's distribution The t-distribution or Student's distribution is the probability distribution of a continuous random variable t whose probability density function is ⎛ v +1⎞ Γ −( v+1 ) 2 ⎜ ⎟ ⎛ ⎞ 1 ⎝ 2 ⎠ t2 p ( t,v ) = ⎜ 1+ ⎟ , −∞< t <+∞ ⎛v⎞ ⎜ v ⎟ πv Γ ⎝ ⎠ ⎜ ⎟ ⎝2⎠ where Γ is the gamma function and v > 0. The expectation of the t-distribution is zero and its variance is v/(v − 2) for v > 2. As v → ∞ , the t-distribution approaches a normal distribution with µ = 0 and σ = 1 (see C.2.14).",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "C.3.8 La distribuzione t-distribuzione; Distribuzione degli studenti La distribuzione di t-distribuzione o dello studente è la distribuzione di probabilità di una variabile casuale continua t la cui funzione di densità di probabilità è ⎛ v +1 Γ Γ −( v+1 ) 2 ⎜ ⎛ ⎞ 1 ⎝ 2 ⎠ t2 p ( t,v ) = ⎜ 1+ ⎟  − , −∞ 0. L'aspettativa della distribuzione t è zero e la sua variazione è v/(v − 2) per v > 2. Come v → ∞ , la distribuzione t si avvicina ad una distribuzione normale con μ = 0 e σ = 1 (vedere C.2.14).",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-101",
+      "riferimento": "voce 3.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "le X be less than or equal to ξ: G X (ξ)=Pr(X ≤ξ) [Adapted from ISO 3534-1:1993 1.4; GUM:1995 C.2.4] 3.3 probability density function derivative, when it exists, of the distribution function g X (ξ)=dG X (ξ)/dξ NOTE g X (ξ)dξ is the “probability element” g X (ξ)dξ=Pr(ξ<X <ξ+dξ). [Adapted from ISO 3534-1:1993 1.5; GUM:1995 C.2.5] 3.4 normal distribution probability distribution of a continuous random variable X having the probability density function \" # ( )2 1 1 ξ−µ g X (ξ)= √ exp − , σ 2π 2 σ for −∞<ξ <+∞ NOTE µ is the expectation and σ is the standard deviation of X. [Adapted from ISO 3534-1:1993 1.37; GUM:1995 C.2.14] NOTE The normal distribution is also known as a Gaussian distribution.",
+        "definizione": "3.5 t-distribution probability distribution of a continuous random variable X having the probability density function ( Γ((ν+1)/2) ξ2)−(ν+1)/2 g X (ξ)= √ 1+ , πνΓ(ν/2) ν for −∞<ξ <+∞, with parameter ν, a positive integer, the degrees of freedom of the distribution, where Z ∞ Γ(z)= tz−1e−t dt, z >0, is the gamma function",
+        "dopo": "3.6 expectation property of a random variable, which, for a continuous random variable X characterized by a PDF g X (ξ), is given by Z ∞ E(X)= ξg X (ξ)dξ −∞ NOTE 1 Not all random variables have an expectation. NOTE 2 The expectation of the random variable Z =F(X), for a given function F(X), is Z ∞ E(Z)=E(F(X))= F(ξ)g X (ξ)dξ. −∞ 3.7 variance property of a random variable, which, for a continuous random variable X characterized by a PDF g X (ξ), is given by Z ∞ V(X)= [ξ−E(X)]2g X (ξ)dξ −∞ NOTE Not all random variables have a variance. 3.8 standard deviation positive square root [V(X)]1/2 of the variance 3.9 moment of order r expectation of the rth power of a random variable, nam",
+        "posizione_caratteri": [
+          36362,
+          36684
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.5 t-distribution probability distribution of a continuous random variable X having the probability density function ( Γ((ν+1)/2) ξ2)−(ν+1)/2 g X (ξ)= √ 1+ , πνΓ(ν/2) ν for −∞<ξ <+∞, with parameter ν, a positive integer, the degrees of freedom of the distribution, where Z ∞ Γ(z)= tz−1e−t dt, z >0, is the gamma function",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "distribuzione t distribuzione di probabilità di una variabile casuale continua X che ha la funzione di densità di probabilità ( Γ((ν+1)/2) ξ2)−(ν+1)/2 g X (ξ)= √ 1+ , πνΓ(ν/2) ν per −∞<ξ <+∞, con parametro ν, un numero intero positivo, i gradi di libertà della distribuzione, dove Z ∞ Γ(z)= tz−1e−t dt, z >0, è la funzione gamma",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-101-e08.pdf",
+        "sha256_documento": "f9d994f73441dd560d745407c7dec1635cb348570c3c8e0bba3d87babda45509"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la distribuzione di probabilità che si usa quando la deviazione standard non è nota. In questo caso si stima da poche misure ripetute, con la deviazione standard sperimentale. Ha la forma a campana della distribuzione normale, ma più larga. Quanto più larga dipende dai gradi di libertà, cioè da quante misure si sono fatte. Con molte misure diventa uguale alla distribuzione normale.",
     "etichetta": "spiegazione della redazione",
@@ -62,6 +139,18 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008-annex-c (Annex C, voce \"The t-distribution; Student's distribution\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-101 (voce 3.5)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -71,5 +160,43 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.373,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "aspettativa",
+          "avvicina",
+          "normale",
+          "studente",
+          "studenti",
+          "sua",
+          "variazione",
+          "vedere",
+          "zero"
+        ],
+        "solo_nella_seconda": [
+          "dove",
+          "gamma",
+          "gradi",
+          "intero",
+          "liberta",
+          "numero",
+          "parametro",
+          "positivo"
+        ],
+        "termine": "distribuzione-t",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"The t-distribution; Student's distribution\"",
+        "fonte_2": "oiml-g001-101",
+        "riferimento_2": "voce 3.5",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

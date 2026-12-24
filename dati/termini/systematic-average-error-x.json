@@ -1,45 +1,95 @@
 {
- "id": "systematic-average-error-x",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "systematic (average) error ( X )"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-18T05:30:00+00:00",
-   "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
-  }
- ],
- "significato_semplice": {
-  "testo": "È la media degli errori di indicazione su più pesate automatiche consecutive di uno stesso carico, o di più carichi, passati sulla bilancia.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "scopo": {
-  "testo": "Serve a capire se la bilancia automatica sbaglia sempre nella stessa direzione.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "importanza": {
-  "testo": "Un errore medio diverso da zero vuol dire che la bilancia favorisce sempre una delle parti.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "esempi": {
-  "voci": [
-   "Su 10 pesate dello stesso pacco la bilancia segna in media 2 grammi in più: è l'errore sistematico."
+  "id": "systematic-average-error-x",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "systematic (average) error ( X )"
+  },
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"systematic (average) error ( X )\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "on. (Also see “graduation.”) [1.10] subsequent distance or time intervals. – The intervals corresponding to money drops following the initial money drop. [5.54] substitution test. – A scale testing process used to quantify the weight of material or objects for use as a known test load. [2.20] (Added 2003) substitution test load. – The sum of the combination of field standard test weights and any other applied load used in the conduct of a test using substitution test methods. [2.20] (Added 2003) surface gauge. – A combination of (1) a stationary indicator, and (2) a movable, graduated element designed to be brought into contact with the surface of the liquid from above. [4.42]",
+        "definizione": "systematic (average) error ( X ). – The mean value of the error (of indication) for a number of consecutive automatic weighings of a load, or loads, passed over the load-receiving element (e.g., weigh-table), shall be expressed mathematically as: ∑𝑥 𝑥̅ = 𝑛 where: x = error of a load indication n = the number of loads [2.24] T",
+        "dopo": "tail pulley. – The pulley at the opposite end of the conveyor from the head pulley. [2.21] take-up. – A device to provide sufficient tension in a conveyor belt so that the belt will be positively driven by the drive pulley. – A counter-weighted take-up consists of a pulley free to move in either the vertical or horizontal direction with dead weights applied to the pulley shaft to provide the tension required. [2.21] tare mechanism. – A mechanism (including a tare bar) designed for determining or balancing out the weight of packaging material, containers, vehicles, or other materials that are not intended to be included in net weight determinations. [2.20] tare-weighbeam elements. – The combi",
+        "posizione_caratteri": [
+          111022,
+          111350
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "systematic (average) error ( X ). – The mean value of the error (of indication) for a number of consecutive automatic weighings of a load, or loads, passed over the load-receiving element (e.g., weigh-table), shall be expressed mathematically as: ∑𝑥 𝑥̅ = 𝑛 where: x = error of a load indication n = the number of loads [2.24]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "errore sistematico (media) (X ). – Il valore medio dell'errore (di indicazione) per una serie di pesature automatiche consecutive di un carico, o carichi, passato sopra l'elemento di recupero del carico (ad esempio, pesa-tabile), deve essere espresso matematicamente come: ∑x x̅ = n dove: x = errore di indicazione del carico n = numero di carichi [2.24]",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.0,
+        "dubbio": true,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- }
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-18T05:30:00+00:00",
+      "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"systematic (average) error ( X )\")"
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È la media degli errori di indicazione su più pesate automatiche consecutive di uno stesso carico, o di più carichi, passati sulla bilancia.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "scopo": {
+    "testo": "Serve a capire se la bilancia automatica sbaglia sempre nella stessa direzione.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "importanza": {
+    "testo": "Un errore medio diverso da zero vuol dire che la bilancia favorisce sempre una delle parti.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "esempi": {
+    "voci": [
+      "Su 10 pesate dello stesso pacco la bilancia segna in media 2 grammi in più: è l'errore sistematico."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "termine_tradotto": {
+    "testo": "errore sistematico (media) (X )",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
+  }
 }

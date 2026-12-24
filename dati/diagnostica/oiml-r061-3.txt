@@ -1,0 +1,982 @@
+### LUNGHEZZA 99361 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML R 61-3
+R ECOMMENDATION Edition 2017 (E)
+Automatic gravimetric filling instruments.
+Part 3: Test report format
+Doseuses pondérales à fonctionnement automatique.
+Partie 3: Format du rapport d’essais
+)E(
+7102
+ORGANISATION INTERNATIONALE
+noitidE
+DE MÉTROLOGIE LÉGALE
+3-16
+R
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword........................................................................................................................................................ 3
+Introduction ................................................................................................................................................... 4
+Type evaluation report explanatory notes ..................................................................................................... 5
+Type evaluation report ................................................................................................................................... 6
+General information concerning the type ...................................................................................................... 6
+Identification of the instrument ..................................................................................................................... 9
+Description or other information pertaining to identification of the instrument ......................................... 10
+Information concerning the test equipment used for type evaluation .......................................................... 11
+Configuration for test .................................................................................................................................. 12
+Summary of type evaluation tests ................................................................................................................ 13
+1 Zero-setting (R 61-1, 5.8, R 61-2, 9.2.3) ........................................................................................... 16
+2 Tare setting (R 61-1, 5.8, R 61-2, 9.2.4) ........................................................................................... 17
+3 Influence factors (R 61-1, 4.8) .......................................................................................................... 18
+3.1 Warm-up time (R 61-1, 6.8, R 61-2, 10.2.1) ........................................................................... 18
+3.2 Static temperatures (R 61-1, 4.8.2, R 61-2, 10.2.2) ................................................................ 23
+3.3 Temperature effect on no-load indication (dry heat and cold)
+(R 61-1, 4.8.2.3, R 61-2, 10.2.3) ............................................................................................. 28
+3.4 Damp heat tests (R 61-1, 4.8.1, R 61-2, 10.2.4)...................................................................... 29
+3.5 Voltage variation tests (R 61-1, 4.8.3) .................................................................................... 35
+3.6 Tilting (R 61-1, 4.8.4, R 61-2, 10.2.6) .................................................................................... 38
+4 Disturbance tests (R 61-1, 6.2, R 61-2, 10.3) .................................................................................... 39
+4.1 AC mains voltage dips, short interruptions and reductions (R 61-2, 10.3.1) .......................... 39
+4.2 Burst/fast transients on mains power lines and on signal, data and control lines
+(R 61-2, 10.3.2) ....................................................................................................................... 40
+4.3 Electrostatic discharge test (R 61-2, 10.3.3) ........................................................................... 43
+4.4 Immunity to electromagnetic fields (R 61-2, 10.3.4) .............................................................. 46
+4.5 Surges on AC and DC mains power lines and on signal, data and control lines
+(R 61-2, 10.3.5) ....................................................................................................................... 49
+4.6 Electrical transient conduction for instruments powered from 12 V and 24 V
+road vehicle batteries (R 61-2, 10.3.6) .................................................................................... 52
+4.7 Ripple on DC mains power (R 61-2, 10.3.7) .......................................................................... 54
+4.8 Battery voltage variations during start-up of a vehicle engine
+(R 61-1, 4.8.3, R 61-2, 10.3.8) ................................................................................................ 55
+4.9 Load dump test (R 61-2, 10.3.9) ............................................................................................. 56
+4.10 DC mains voltage dips, short interruptions and (short term) variations (R 61-2, 10.3.10) ..... 57
+5 Span stability (R 61-1, 7.2, R 61-2, 11) ............................................................................................ 58
+6 Material testing (R 61, 8.2.3.1, R 61-2, 9.2 and 12) .......................................................................... 67
+6.1 Separate verification method (R 61-2, 8.2.1) .......................................................................... 67
+6.2 Integral verification method (R 61-2, 8.2.1) ........................................................................... 79
+7 Load indicator performance (R 61-2, 8.5.2) ...................................................................................... 97
+8 Checklist ............................................................................................................................................ 98
+[[PAGINA 4]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national
+metrological services, or related organizations, of its Member States. The main categories of OIML
+publications are:
+▪ International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods and
+equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+▪ International Documents (OIML D), which are informative in nature and which are intended to
+harmonize and improve work in the field of legal metrology;
+▪ International Guides (OIML G), which are also informative in nature and which are intended to give
+guidelines for the application of certain requirements to legal metrology;
+▪ International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems; and
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to Technical
+Committees or Subcommittees which comprise representatives from OIML Member States. Certain
+international and regional institutions also participate on a consultation basis. Cooperative agreements have
+been established between the OIML and certain institutions, such as ISO and the IEC, with the objective of
+avoiding contradictory requirements. Consequently, manufacturers and users of measuring instruments, test
+laboratories, etc. may simultaneously apply OIML publications and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E) and
+translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are
+intended to provide information and advice, and are written solely from the viewpoint of their author, without
+the involvement of a Technical Committee or Subcommittee, nor that of the CIML. Thus, they do not
+necessarily represent the views of the OIML.
+This publication - reference OIML R 61-3, Edition 2017 - was developed by Technical Subcommittee
+TC 9/SC 2 Automatic weighing instruments. It was approved for final publication by the International
+Committee of Legal Metrology in 2017 and will be submitted to the International Conference on Legal
+Metrology in 2020 for formal sanction. It supersedes the previous edition of R 61-2 (2004).
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone:33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 5]]
+Introduction
+This “Test Report Format” presents, in a standardized format, the results of the various tests and examinations to
+which a type of an automatic gravimetric filling instrument (hereafter referred to as “AGFI” shall be submitted
+with a view to its approval.
+The Test Report Format consists of two parts: a “checklist” and the “test report format” itself.
+The checklist is a summary of the examinations carried out on the instrument. It includes the conclusions on the
+results of the test performed, and experimental or visual checks based on the requirements of R 61-1. The words
+or condensed sentences are intended to remind the examiner of the requirements in R 61-1 and R 61-2 without
+reproducing them.
+The test report is a record of the results of the tests carried out on the instrument. The “test report format” forms
+have been produced based on the tests detailed in R 61-2.
+All metrology services or laboratories evaluating types of automatic gravimetric filling instruments according to
+R 61 or to national or regional regulations based on this Recommendation are strongly advised to use this test
+report format, directly, or after translation into a language other than English or French. Its direct use in English
+or in French, or in both languages, is even more strongly recommended whenever test results may be transmitted
+by the country performing these tests to the approving authorities of another country, under bi- or multilateral
+cooperation agreements. In the framework of the OIML Certification System (OIML-CS), use of this test report
+format is mandatory.
+The “information concerning the test equipment used for type evaluation” shall cover all test equipment which
+has been used in determining the test results given in a report. The information may be a short list containing
+only essential data (name, type, reference number for the purpose of traceability). For example:
+• Verification standards (accuracy, or accuracy class, and number),
+• Simulator for testing of modules (name, type, traceability and number),
+• Climatic test and static temperature chamber (name, type and number),
+• Electrical tests, bursts (name of the instrument, type and number),
+• Description of the field calibration procedure for the test for immunity to radiated electromagnetic
+field.
+Note concerning the numbering of the following pages:
+In addition to sequential numbering: “R 61-3 page …..” at the bottom of the pages of this publication, a special
+place is left at the top of each page (starting with the following page) for numbering the pages of reports
+established following this model. In particular, some tests (e.g. metrological performance tests) shall be repeated
+several times, each test being reported individually on a separate page following the relevant format. In the same
+way, a multiple range instrument shall be tested separately for each range and a separate form (including the
+general information form) shall be filled out for each range. For a given report, it is advisable to give also the
+total number of pages in the report.
+[[PAGINA 6]]
+Type evaluation report explanatory notes
+Symbols Meaning
+I Indication
+I n nth indication
+L Load
+∆L Additional load to next changeover poi
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 61021)
+of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 83]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 84]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 85]]
+Results of material test 1 - Load value close to maximum capacity
+Maximum deviation from
+Preset value of fill, F P
+average, md
+Maximum permissible
+Average mass of fill,
+deviation from average for
+class X(1)
+mpd (1)
+∑𝐹𝐹
+𝑛𝑛
+Preset value error,
+md
+∑𝐹𝐹 mpd(1)
+se = −𝐹𝐹P
+𝑛𝑛
+Maximum permissible preset
+value error for class X(1),
+mpse (1)
+se
+mpse(1)
+mpse (1) = maximum permissible preset value error for class X(1)
+mpd (1) = maximum permissible deviation of each fill from the average for class X(1)
+Remarks:
+[[PAGINA 86]]
+6.2.2 Test 2 (load value close to rated minimum fill) (R 61-2, 8.2.1)
+Application no.: Temp.:
+Type designation: Rel. h.:
+Observer: Date:
+Control scale interval, d: Time:
+Resolution during test:
+Bar. pres.:
+(smaller than d)
+Material:
+Condition of material:
+Nominal load:
+Correction devices
+Type
+Number of loads per fill
+Preset value of fill, F P
+At start At end
+°C
+%
+yyyy-mm-dd
+hh:mm:ss
+hPa
+Settings
+[[PAGINA 87]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 88]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 89]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 90]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 91]]
+Results of material test 2 - Load value close to rated minimum fill
+Maximum deviation from
+Preset value of fill, F P
+average, md
+Maximum permissible
+Average mass of fill,
+deviation from average for
+class X(1)
+mpd (1)
+∑𝐹𝐹
+𝑛𝑛
+Preset value error,
+md
+∑𝐹𝐹 mpd(1)
+se = −𝐹𝐹P
+𝑛𝑛
+Maximum permissible preset
+value error for class X(1),
+mpse (1)
+se
+mpse(1)
+mpse (1) = maximum permissible preset value error for class X(1)
+mpd (1) = maximum permissible deviation of each fill from the average for class X(1)
+Remarks:
+[[PAGINA 92]]
+6.2.3 Test 3 (mid-range critical load value) (R 61-2, 8.2.1)
+Application no.: Temp.:
+Type designation: Rel. h.:
+Observer: Date:
+Control scale interval, d: Time:
+Resolution during test:
+Bar. pres.:
+(smaller than d)
+Material:
+Condition of material:
+Nominal load:
+Correction devices
+Type
+Number of loads per fill
+Preset value of fill, F P
+At start At end
+°C
+%
+yyyy-mm-dd
+hh:mm:ss
+hPa
+Settings
+[[PAGINA 93]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 94]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 95]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 96]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 97]]
+Results of material test 3 - Mid-range critical load value
+Maximum deviation from
+Preset value of fill, F P
+average, md
+Maximum permissible
+Average mass of fill,
+deviation from average for
+class X(1)
+mpd (1)
+∑𝐹𝐹
+𝑛𝑛
+Preset value error,
+md
+∑𝐹𝐹 mpd(1)
+se = −𝐹𝐹P
+𝑛𝑛
+Maximum permissible
+
+### PRIMA OCCORRENZA DI 'n. 93' (pos 64184)
+(1) = maximum permissible deviation of each fill from the average for class X(1)
+Remarks:
+[[PAGINA 92]]
+6.2.3 Test 3 (mid-range critical load value) (R 61-2, 8.2.1)
+Application no.: Temp.:
+Type designation: Rel. h.:
+Observer: Date:
+Control scale interval, d: Time:
+Resolution during test:
+Bar. pres.:
+(smaller than d)
+Material:
+Condition of material:
+Nominal load:
+Correction devices
+Type
+Number of loads per fill
+Preset value of fill, F P
+At start At end
+°C
+%
+yyyy-mm-dd
+hh:mm:ss
+hPa
+Settings
+[[PAGINA 93]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 94]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 95]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 96]]
+Add. load, Mass of load, Mass of fill, Deviation from
+instrument,
+ΔL
+I
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+Full
+Empty
+L F average
+[[PAGINA 97]]
+Results of material test 3 - Mid-range critical load value
+Maximum deviation from
+Preset value of fill, F P
+average, md
+Maximum permissible
+Average mass of fill,
+deviation from average for
+class X(1)
+mpd (1)
+∑𝐹𝐹
+𝑛𝑛
+Preset value error,
+md
+∑𝐹𝐹 mpd(1)
+se = −𝐹𝐹P
+𝑛𝑛
+Maximum permissible preset
+value error for class X(1),
+mpse (1)
+se
+mpse(1)
+mpse (1) = maximum permissible preset value error for class X(1)
+mpd (1) = maximum permissible deviation of each fill from the average for class X(1)
+Remarks:
+[[PAGINA 98]]
+7 Load indicator performance (R 61-2, 8.5.2)
+This form may be used to record static weighing performance of the load indicator if necessary for the integral
+verification method for material tests.
+At start At end
+Application no.: Temp.: °C
+Type designation: Rel. h.: %
+Observer Date: yyyy-mm-dd
+Control scale interval, d: Time: hh:mm:ss
+Resolution during test:
+Bar. pres.: hPa
+(smaller than d)
+Material:
+Condition of material:
+Nominal load:
+Automatic zero-setting and zero-tracking device is:
+Non-existent Not in operation Out of working range In operation
+E = I + ½ d – ΔL – L
+Indication, I Additional load, ΔL Error, E
+Load, L
+↓ ↑ ↓ ↑ ↓ ↑
+(*) (*)
+(*) At or near zero
+Remarks:
+[[PAGINA 99]]
+8 Checklist
+Application no.: Type designation:
+Report date: Manufacturer:
+References
+Enter
+Requirement Test Automatic gravimetric filling instruments Remarks
+value
+procedure
+R 61-1 R 61-2
+Static test and reference value for accuracy class
+4.2 12.2.4
+Maximum value of [error/mpe (1) ] for influence factor tests:
+4.8.1 10.2.2 Temperatures test with static load:
+Ref.
+High
+E C
+Maximum value of
+Low
+mpe (1)
++ 5 °C
+Ref.
+Temperature effect on no-load indication
+(mpΔz (1) = mpe (1) for rated minimum fill)
+4.8.2 10.2.3
+Maximum value of
+∆𝑧𝑧
+4.8.1 10.2.4.1 Damp heat, steadym spta∆t𝑧𝑧e(1 )(non-condensing):
+Ref.
+E C
+Maximum value of
+High + 85 % RH
+mpe (1)
+Ref.
+10.2.4.2 Damp heat, cyclic test (condensing):
+Ref.
+E C High + 95 % RH
+Maximum value of
+mpe (1)
+Low + 95 % RH
+High + 93 % RH
+4.8.3 10.2.5.1 AC mains voltage variation:
+E C – 15 %
+Maximum value of
+mpe (1)
++ 10 %
+10.2.5.2 DC power voltage variation:
+E C Lower limit
+Maximum value of
+mpe (1)
+Upper limit
+Low voltage of internal battery, not connected to the
+10.2.5.3
+mains power
+E C Lower limit
+Maximum value of
+mpe (1)
+Upper limit
+[[PAGINA 100]]
+References
+Enter
+Requirement Test Automatic gravimetric filling instruments Remarks
+value
+procedure
+R 61-1 R 61-2
+Power from external 12 V and 24 V road vehicle
+10.2.5.4
+batteries
+E C Lower limit
+Maximum value of
+mpe (1)
+Upper limit
+4.8.4 10.2.6 Tilting:
+E C
+Maximum value of
+mpe (1)
+Note in
+or level indicator enables tilt of 1 % or less
+Remarks
+8.2.4 9.4 Maximum value of error/mpe (1) [Error/mpe (1) ] max
+Reference accuracy class Ref(X)
+3.5.2.7 A.1 Significant fault
+mpe (1) = the maximum permissible error for influence factor tests for class X(1)
+mpΔz(1) = maximum permissible zero change per 5 °C for class X(1)
+Note: The above portion of the checklist enables the reference value for the accuracy class and the value of the
+significant fault to be determined. The results column should indicate the maximum value from the report
+for each test (it is not sufficient just to tick the box).
+[[PAGINA 101]]
+Test
+procedure Automatic gravimetric filling instruments Passed Failed Remarks
+R 61-1
+R 61-2
+4 Metrological requirements
+Units of measurement:
+• milligram (mg)
+Note in
+4.1 Observe • gram (g)
+remarks
+• kilogram (kg)
+• tonne (t)
+Accurac

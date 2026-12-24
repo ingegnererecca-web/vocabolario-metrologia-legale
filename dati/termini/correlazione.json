@@ -16,7 +16,84 @@
   "ambiti": [
     "Errori e incertezza"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008-annex-c",
+      "riferimento": "Annex C, voce \"correlation\"",
+      "pagina": 52,
+      "estratto_fonte": {
+        "prima": "variable X be less than or equal to x: F ( x ) =Pr ( X ) u x [ISO 3534-1:1993, definition 1.4] C.2.5 probability density function (for a continuous random variable) the derivative (when it exists) of the distribution function: f ( x ) = dF ( x ) dx NOTE f(x)dx is the “probability element”: f ( x ) dx=Pr ( x< X <x+dx ) [ISO 3534-1:1993, definition 1.5] C.2.6 probability mass function a function giving, for each value x of a discrete random variable X, the probability p that the random variable i i equals x: i p =Pr ( X = x ) i i [ISO 3534-1:1993, definition 1.6] C.2.7 parameter a quantity used in describing the probability distribution of a random variable [ISO 3534-1:1993, definition 1.12]",
+        "definizione": "C.2.8 correlation the relationship between two or several random variables within a distribution of two or more random variables NOTE Most statistical measures of correlation measure only the degree of linear relationship. [ISO 3534-1:1993, definition 1.13]",
+        "dopo": "C.2.9 expectation (of a random variable or of a probability distribution) expected value mean 1) For a discrete random variable X taking the values x with the probabilities p, the expectation, if it exists, is i i µ= E ( X ) x =∑p i i the sum being extended over all the values x which can be taken by X. i 2) For a continuous random variable X having the probability density function f(x), the expectation, if it exists, is µ= E ( X ) = ( x ) dx ∫xf the integral being extended over the interval(s) of variation of X. [ISO 3534-1:1993, definition 1.18] C.2.10 centred random variable a random variable the expectation of which equals zero NOTE If the random variable X has an expectation equal to µ,",
+        "posizione_caratteri": [
+          2585,
+          2857
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "C.2.8 correlation the relationship between two or several random variables within a distribution of two or more random variables NOTE Most statistical measures of correlation measure only the degree of linear relationship. [ISO 3534-1:1993, definition 1.13]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "C.2.8 correlazione la relazione tra due o più variabili casuali all'interno di una distribuzione di due o più variabili casuali NOTA La maggior parte delle misure statistiche di correlazione misura soltanto il grado di relazione lineare. [ISO 3534-1:1993, definizione 1.13]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.19",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "definition 3.7. 3.18 covariance property of a pair of random variables X i and X j , components of X having probability density function g X (ξ), given by ∫ ∞ ∫ ∞ Cov(X i ,X j )=Cov(X j ,X i )= ··· [ξ i −E(X i )][ξ j −E(X j )]g X (ξ)dξ N ···dξ 1 −∞ −∞ ∫ ∞ ∫ ∞ = [ξ i −E(X i )][ξ j −E(X j )]g Xi,Xj (ξ i ,ξ j )dξ i dξ j , −∞ −∞ where g (ξ i ,ξ j ) is the joint PDF for the two random variables X i and X j Xi,Xj NOTE 1 Generalized from JCGM 101:2008 definition 3.10. NOTE 2 The covariance matrix of the random variable X is V(X), a symmetric positive semi-definite matrix of dimension N × N containing the covariances Cov(X i , X j ). Certain operations involving V (X) require positive definiteness.",
+        "definizione": "3.19 correlation property of a pair of random variables X i and X j , components of X having probability density function g X (ξ), given by Cov(X i ,X j ) Corr(X i ,X j )=Corr(X j ,X i )= √ V(X i )V(X j ) NOTE Corr(X i ,X j ) is a quantity of dimension one.",
+        "dopo": "3.20 measurement covariance matrix covariance matrix symmetric positive semi-definite matrix of dimension N × N associated with an estimate of a real vector quantity of dimension N ×1, containing on its diagonal the squares of the standard uncertainties associated with the respective components of the estimate of the quantity, and, in its off-diagonal positions, the covariances associated with pairs of components of that estimate NOTE 1 Adapted from JCGM 101:2008 definition 3.11. NOTE 2 A covariance matrix U x of dimension N ×N associated with the estimate x of a quantity X has the representation     u(x 1 ,x 1 ) ··· u(x 1 ,x N ) u2(x 1 ) ··· u(x 1 ,x N ) . . . . U x = . .",
+        "posizione_caratteri": [
+          33796,
+          34054
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.19 correlation property of a pair of random variables X i and X j , components of X having probability density function g X (ξ), given by Cov(X i ,X j ) Corr(X i ,X j )=Corr(X j ,X i )= √ V(X i )V(X j )",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "correlazione proprietà di una coppia di variabili casuali X i e X j , componenti di X che ha funzione di densità di probabilità g X (ξ), data da Cov(X i ,X j ) Corr(X i ,X j )=Corr(X j ,X i )= √ V(X i )V(X j )",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Legame tra due o più variabili casuali: quando una cambia, anche l'altra tende a cambiare.",
     "etichetta": "spiegazione della redazione",
@@ -46,6 +123,18 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008-annex-c (Annex C, voce \"correlation\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.19)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "esempi": {
@@ -55,5 +144,54 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.122,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "1993",
+          "3534",
+          "all",
+          "definizione",
+          "distribuzione",
+          "due",
+          "grado",
+          "interno",
+          "iso",
+          "lineare",
+          "maggior",
+          "misura",
+          "misure",
+          "nota",
+          "parte",
+          "piu",
+          "relazione",
+          "soltanto",
+          "statistiche"
+        ],
+        "solo_nella_seconda": [
+          "componenti",
+          "coppia",
+          "corr",
+          "cov",
+          "data",
+          "densita",
+          "funzione",
+          "probabilita",
+          "proprieta"
+        ],
+        "termine": "correlazione",
+        "fonte_1": "jcgm-100-2008-annex-c",
+        "riferimento_1": "Annex C, voce \"correlation\"",
+        "fonte_2": "oiml-g001-102",
+        "riferimento_2": "voce 3.19",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

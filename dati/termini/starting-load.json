@@ -8,7 +8,46 @@
   "ambiti": [
     "Energia e contatori"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"starting load\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "r dynamic measurement devices, such as scales, meters, etc., or a reference material that is demonstrated to be stable (accurate and repeatable) under the limited environmental and operational conditions and time during which the transfer standard is used. A Type 1 transfer standard is a transfer standard that meets the one-third accuracy requirement over a limited range of environmental conditions and/or a limited range of operating conditions and time in which it is used. A Type 2 transfer standard is one that does not meet the one-third requirement and may not be stable or valid over an extended time period or over wide ranges of environmental or operating conditions. [1.10] (Added 2023)",
+        "definizione": "starting load. – The minimum load above which the device will indicate energy flow continuously. [3.40] (Added 2022)",
+        "dopo": "static monorail weighing system. – A weighing system in which the load being applied is stationary during the weighing operation. [2.20] (Added 1999) strain-load test. – The test of a scale beginning with the scale under load and applying known test weights to determine accuracy over a portion of the weighing range. The scale errors for a strain-load test are the errors observed for the known test loads only. The tolerances to be applied are based on the known test load used for each error that is determined. [2.20, 2.22] submeter. – A meter or meter system downstream of the electric master meter. [3.40] (Added 2022) subordinate graduation. – Any graduation other than a main graduation. (Als",
+        "posizione_caratteri": [
+          109513,
+          109630
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "starting load. – The minimum load above which the device will indicate energy flow continuously. [3.40] (Added 2022)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "carico di avviamento. – Il carico minimo al di sopra del quale lo strumento indica in modo continuo il flusso di energia. [3.40] (Aggiunto 2022)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il carico minimo sopra il quale il contatore indica il flusso di energia in modo continuo.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"starting load\")"
     }
   ],
   "termine_tradotto": {

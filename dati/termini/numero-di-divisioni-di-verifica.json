@@ -10,7 +10,84 @@
   "ambiti": [
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r076-1",
+      "riferimento": "voce T.3.2.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "t without permanently altering its metrological qualities. T.3.2 Scale divisions T.3.2.1 Scale spacing (instrument with analog indication) Distance between any two consecutive scale marks. T.3.2.2 Actual scale interval, d Value, expressed in units of mass of: ▪ the difference between the values corresponding to two consecutive scale marks, for analog indication; or ▪ the difference between two consecutive indicated values, for digital indication. T.3.2.3 Verification scale interval, e Value, expressed in units of mass, used for the classification and verification of an instrument. T.3.2.4 Scale interval used for numbering Value of the difference between two consecutive numbered scale marks.",
+        "definizione": "T.3.2.5 Number of verification scale intervals, n Quotient of the maximum capacity and the verification scale interval: n = Max / e",
+        "dopo": "T.3.2.6 Multi-interval instrument Instrument having one weighing range which is divided into partial weighing ranges each with different scale intervals, with the partial weighing range determined automatically according to the load applied, both on increasing and decreasing loads. T.3.2.7 Multiple range instrument Instrument having two or more weighing ranges with different maximum capacities and different scale intervals for the same load receptor, each range extending from zero to its maximum capacity. T.3.3 Reduction ratio, R The reduction ratio of a load transmitting device is: R = F M / F L where: F M = force acting on the load measuring device, F L = force acting on the load receptor.",
+        "posizione_caratteri": [
+          43244,
+          43376
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.2.5 Number of verification scale intervals, n Quotient of the maximum capacity and the verification scale interval: n = Max / e",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Numero di divisioni di verifica, n Quoziente tra la portata massima e la divisione di verifica: n = Max / e",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r076-1-e06.pdf",
+        "sha256_documento": "06d9674f4f557ea053482960472db560aaedcc7665e6dabb4b4012333f3e068b"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-v1-2022",
+      "riferimento": "voce 5.03",
+      "pagina": 31,
+      "estratto_fonte": {
+        "prima": "] 4.15 verification equipment equipment that meets the statutory requirements and that is used for verification 4.16 equipment under test sub-assembly, combination of subassemblies or complete measuring instrument subject to a test Note Abbreviated: EUT. 5. Construction and operation of measuring instruments 5.01 scale interval value expressed in units of the measured quantity of the difference between • the values corresponding to two consecutive scale marks, for analog indication, or • two consecutive indicated values, for digital indication 5.02 verification scale interval value, expressed in an appropriate unit, used for the classification and verification of an instrument",
+        "definizione": "5.03 number of verification scale intervals quotient of the maximum capacity of a balance, “Max” and the verification scale interval, “e”: n = Max / e Note 1 This term applies to weighing instruments. Note 2 “Max” and “e” have to be in the same unit.",
+        "dopo": "5.04 indicating device part of the measuring instrument which displays the measurement results either continuously or on demand Note A printing device is not an indicating device, although a printed measurement result is considered to be an indication. 5.05 primary indication indication (displayed, printed or memorized) subject to legal metrological control 5.06 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results Note 1 An ancillary device may or may not be subject to legal metrological control according to its function in the measuring system or to national regulations. Note 2 Main",
+        "posizione_caratteri": [
+          33784,
+          34035
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "5.03 number of verification scale intervals quotient of the maximum capacity of a balance, “Max” and the verification scale interval, “e”: n = Max / e",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "numero di divisioni di verifica quoziente tra la portata massima di una bilancia, \"Max\", e la divisione di verifica, \"e\": n = Max / e",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf",
+        "sha256_documento": "a22b38b4072ddc75e2c4537b8a4a75888605d0ae2a87a3f48f5020cacbaecd24"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il rapporto tra la portata massima di una bilancia (Max) e la divisione di verifica (e).",
     "etichetta": "spiegazione della redazione",
@@ -46,6 +123,14 @@
     {
       "quando": "2026-12-17T21:20:31+00:00",
       "cosa": "controllo di qualità: unite in questa scheda le schede doppie dello stesso termine (number-of-verification-scale-intervals-n); i loro nomi restano come varianti"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r076-1 (voce T.3.2.5)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-v1-2022 (voce 5.03)"
     }
   ],
   "esempi": {
@@ -65,6 +150,27 @@
   "alias_altre_lingue": {
     "en": [
       "Number of verification scale intervals, n"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.894,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "bilancia"
+        ],
+        "termine": "numero-di-divisioni-di-verifica",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.3.2.5",
+        "fonte_2": "oiml-v1-2022",
+        "riferimento_2": "voce 5.03",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
     ]
   }
 }

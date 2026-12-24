@@ -1,68 +1,1445 @@
 {
- "id": "calcolatore",
- "termine": "calcolatore",
- "termini_altre_lingue": {
-  "en": "calculator"
- },
- "sigle": [],
- "ambiti": [
-  "Strumenti di misura"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È la parte di un sistema di misura di liquidi, per esempio un distributore di carburante. Riceve i segnali dal trasduttore di misura, fa i conti e mostra il risultato.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "scopo": {
-  "testo": "Serve a trasformare gli impulsi del misuratore in litri e in prezzo da pagare.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-17",
-   "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+  "id": "calcolatore",
+  "termine": "calcolatore",
+  "termini_altre_lingue": {
+    "en": "calculator"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "nome scritto con l'iniziale minuscola come nei vocabolari («Calcolatore» nel titolo della fonte)"
-  },
-  {
-   "quando": "2026-12-24T00:02:07+00:00",
-   "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
-  }
- ],
- "importanza": {
-  "testo": "Un errore nel calcolatore falsa ogni erogazione, anche se il misuratore è giusto: per questo è una sottounità regolata.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "esempi": {
-  "voci": [
-   "In un distributore di carburante, la scheda elettronica che riceve i segnali del misuratore e mostra sul display i litri erogati è il calcolatore."
+  "sigle": [],
+  "ambiti": [
+    "Strumenti di misura"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "calculator"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r049-1",
+      "riferimento": "voce 3.1.4",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "n external power source and may be based on a mechanical, electrical or electronic principle. 3.1.3. sensor element of a meter that is directly affected by a phenomenon, body or substance carrying a quantity to be measured [SOURCE: ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 3.8, [1], modified — \"meter\" replaces \"measuring system\"; original note removed; original examples removed, “Note” added.] Note: For a water meter, the sensor may be a disc, piston, wheel or turbine element, the electrodes on an electromagnetic meter, or another element. The element senses the flow rate or volume of water passing through the meter and is referred to as a \"flow sensor\" or \"volume sensor\".",
+        "definizione": "3.1.4. calculator part of the meter that transforms the output signals from the measurement transducer(s) (3.1.2) and, possibly, from associated measuring instruments and stores the results in memory until they are used Note 1: The gearing is considered to be the calculator in a mechanical meter. Note 2: The calculator may be capable of communicating both ways with ancillary devices.",
+        "dopo": "3.1.5. indicating device part of the meter that provides an indication corresponding to the volume of water passing through the meter Note 1: For the definition of the term “indication”, see ISO/IEC Guide 99:2007|OIML V 2-200:2012 (VIM), 4.1, [1] . Note 2: In this Recommendation, the volume of water passing through the meter refers to the accumulated volume. 3.1.6. adjustment device part of the meter that allows an adjustment of the meter such that the error curve of the meter is generally shifted parallel to itself to fit in the envelope of the maximum permissible error(s) (3.2.5) Note: For the definition of the term “adjustment of a measuring system”, see ISO/IEC Guide 99:2007|OIML V 2-200",
+        "posizione_caratteri": [
+          12841,
+          13228
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.4. calculator part of the meter that transforms the output signals from the measurement transducer(s) (3.1.2) and, possibly, from associated measuring instruments and stores the results in memory until they are used",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "calcolatore parte del contatore che trasforma i segnali di uscita del trasduttore o dei trasduttori di misura (3.1.2) ed eventualmente degli strumenti di misura associati, e memorizza i risultati finché non vengono usati",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r049-1-e24.pdf",
+        "sha256_documento": "9b088e66996e565409c15c33457267855156cd11061e1ded0164c32c1450a0bd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r085-1-2",
+      "riferimento": "voce 3.7",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ement results. Examples: ▪ repeating indicating device; ▪ printing device; ▪ memory device; ▪ conversion device. Note: For the purpose of this Recommendation ancillary equipment, in so far as it is subject to metrological control, is considered to be part of the ALG. 3.4 Liquid level sensor Element that senses the presence of the liquid surface and gives information on its level. 3.5 Transducer Device that provides an output quantity, having a determined relationship to the input quantity. 3.6 Correction sensor Sensor that measures a relevant property of the liquid and/or the medium above the liquid level for the purpose of applying a correction to the liquid level measurement.",
+        "definizione": "3.7 Calculator Part of the ALG that receives the output signals from the transducer and, if applicable, from ancillary devices and/or other devices, processes them and, if appropriate, stores the results in memory until they are used. In addition, the calculator may be capable of communicating both ways with other devices.",
+        "dopo": "3.8 Indicating device Part of the ALG that displays or prints the measuring result. Note: For the application of this Recommendation the meaning of “indicating device” is broader than the general meaning in other OIML Recommendations (a printing device is considered as such). 3.9 Repeating indicating device Additional device (ancillary device) repeating the indication of the indicating device. 3.10 Checking facility Facility incorporated in an electronic automatic level gauge that enables: ▪ significant faults; and/or ▪ incorrect functioning of a specific device of the ALG; and/or ▪ disturbed communication between specific devices of the ALG to be detected and acted upon. Note: “Acted upon”",
+        "posizione_caratteri": [
+          10616,
+          10941
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.7 Calculator Part of the ALG that receives the output signals from the transducer and, if applicable, from ancillary devices and/or other devices, processes them and, if appropriate, stores the results in memory until they are used. In addition, the calculator may be capable of communicating both ways with other devices.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Calcolatore Parte dell'ALG che riceve i segnali di uscita dal trasduttore e, se del caso, dai dispositivi ausiliari e/o da altri dispositivi, li elabora e, se opportuno, memorizza i risultati finché non vengono usati. Il calcolatore può inoltre essere in grado di comunicare nei due sensi con altri dispositivi.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r085-1-2-e08.pdf",
+        "sha256_documento": "a1581cc69278e9c43e56a3d37d101e632fa7a60160320887aafa3d7b427d9840"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r137-1-2",
+      "riferimento": "voce 3.1.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "l Terms in Metrology (VIM) [1] and the International Vocabulary of Terms in Legal Metrology (VIML) [2]. In addition and for the purposes of this Recommendation, the following definitions apply. 3.1 Gas meter and its constituents 3.1.1 gas meter instrument intended to measure, memorize and display the quantity of gas passing the flow sensor 3.1.2 measurand (VIM 2.3) quantity intended to be measured 3.1.3 sensor (VIM 3.8) element of a measuring system that is directly affected by a phenomenon, body, or substance carrying a quantity to be measured 3.1.4 measuring transducer (VIM 3.7) device, used in measurement, that provides an output quantity having a specified relation to the input quantity",
+        "definizione": "3.1.5 calculator part of the gas meter which receives the output signals from the measuring transducer(s) and, possibly, associated measuring instruments, transforms them and, if appropriate, stores the results in memory until they are used. In addition, the calculator may be capable of communicating both ways with ancillary devices",
+        "dopo": "3.1.6 indicating or displaying device part of the gas meter which displays the measurement results, either continuously or on demand Note: A printing device, which provides an indication at the end of the measurement, is not an indicating device. 3.1.7 correction device device intended for correction of known errors as a function of e.g. flow rate, Reynolds number (curve linearization), or density, pressure and/or temperature 3.1.8 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results The main ancillary devices are: a) repeating indicating device, b) printing device, c) memory device, and d) communi",
+        "posizione_caratteri": [
+          20755,
+          21090
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1.5 calculator part of the gas meter which receives the output signals from the measuring transducer(s) and, possibly, associated measuring instruments, transforms them and, if appropriate, stores the results in memory until they are used. In addition, the calculator may be capable of communicating both ways with ancillary devices",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "calcolatore parte del contatore di gas che riceve i segnali di uscita del trasduttore o dei trasduttori di misura e, eventualmente, degli strumenti di misura associati, li trasforma e, se opportuno, conserva i risultati in memoria finché non vengono usati. Il calcolatore può inoltre comunicare in entrambe le direzioni con i dispositivi ausiliari",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r137-1-2-e12.pdf",
+        "sha256_documento": "e33ed254c1abde7aea4dc5647dc20c59794edbc5f4480f1e2ea649d7cc2299f9"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r139-1",
+      "riferimento": "Terms and definitions, voce \"calculator\"",
+      "pagina": 10,
+      "estratto_fonte": {
+        "prima": "he measurand into signals representing the measured quantity required as input for the measurement calculator, comprising a sensor and a transducer. measurand quantity sensor sensor part of the measuring device, directly affected by a measurand quantity parameter producing an input signal for the transducer measurement transducer transducer device that provides an output quantity having a specified relation to the input quantity [OIML V 2-200:2012, 3.7] [OIML V 1:2013, 0.11] Note: For the purpose of this Recommendation this transducer is part of the measuring device and its output signal represents the output quantity which is based on the input from the sensor(s), being the input quantity.",
+        "definizione": "calculator association of metering calculator and operational calculator",
+        "dopo": "Note: The metering calculator and the operational calculator may be two separate elements or they may form a single unit. Only where there is a particular need to dissociate the two kinds of calculators is the association of both functions called the calculator in this Recommendation. metering calculator part of the meter that receives the output signals from the transducer(s) and, possibly, from associated measuring instruments, transforms them and, if appropriate, stores the results in memory until they are used operational calculator optional part of the meter that receives the digital output signals from the metering calculator and, possibly, from associated measuring instr",
+        "posizione_caratteri": [
+          4637,
+          4710
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "calculator association of metering calculator and operational calculator",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Associazione calcolatrice del calcolatore di misura e calcolatore operativo",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r139-1-e18.pdf",
+        "sha256_documento": "ea4772a5d73ebcc2d5c2f57b63f5003320c7a95c701381fc897d87a1b1eea3ec"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r140",
+      "riferimento": "voce T.1.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "easuring system and its constituents T.1.1 Meter Instrument intended to measure, memorize and display the volume or mass of gas passing through the flow measuring device at metering conditions. Note: The display may be a remote indicating device. T.1.2 Flow measuring device Part of the meter that converts the volume or mass flow of the gas to be measured into signals for the calculator. It includes the sensor and the measuring transducer. T.1.2.1 Sensor (VIM 3.8) Element of a measuring instrument or measuring chain that is directly affected by the measurand. T.1.2.2 Measuring transducer (VIM 3.7) Device that provides an output quantity having a determined relationship to the input quantity.",
+        "definizione": "T.1.3 Calculator Part of the measuring system that receives the output signals from the flow measuring device(s) or from another calculator and possibly from the associated measuring instruments, transforms them, and, if appropriate, stores the results in memory until they are used. In addition, the calculator may be capable of transmitting and receiving data from peripheral equipment. Note: A measuring system may have one, two or more calculators, for instance a mechanical calculator to produce the volume at metering conditions and which transmits the value to a mechanical indicating device, an electronic calculator which also calculates the volume at metering conditions, associated with an electronic indicating device, and another one to calculate the converted value.",
+        "dopo": "T.1.4 Indicating device Part of a measuring instrument that displays the measurement results. T.1.5 Ancillary device Device, other than the main indicating device, connected to a calculator, intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results. Main ancillary devices are: ▪ repeating indicating device; ▪ printing device; ▪ memory device; ▪ totalizing indicating device; ▪ conversion device. Notes: 1 An ancillary device may or may not be subject to legal metrology control according to its function in the measuring system or to national regulations. 2 An ancillary device may be integrated into the calculator, in",
+        "posizione_caratteri": [
+          17026,
+          17807
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.1.3 Calculator Part of the measuring system that receives the output signals from the flow measuring device(s) or from another calculator and possibly from the associated measuring instruments, transforms them, and, if appropriate, stores the results in memory until they are used. In addition, the calculator may be capable of transmitting and receiving data from peripheral equipment.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Calcolatore Parte del sistema di misura che riceve i segnali di uscita del dispositivo (o dei dispositivi) di misura della portata o di un altro calcolatore ed eventualmente degli strumenti di misura associati, li trasforma e, se opportuno, conserva i risultati in memoria finché non vengono usati. Il calcolatore può inoltre essere in grado di trasmettere e ricevere dati da apparecchiature periferiche.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r140-e07.pdf",
+        "sha256_documento": "ca1ce229561613b9e825fbcb11e0c5ef95e86ab1970e2cc7f1f003d55d3bd120"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2004-22",
+      "riferimento": "Allegato MI-005, Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "NTITÀ DI LIQUIDI DIVERSI DALL'ACQUA Agli strumenti di misura destinati alla misurazione continua e dinamica di quantità (volumi e masse) di liquidi diversi dall'acqua si applicano i requisiti essenziali pertinenti dell'allegato I, i requisiti specifici del presente allegato e le procedure di valutazione di accertamento di conformità elencate nel presente allegato. Se pertinente i termini \"volume, ed L\" di questo allegato possono essere letti: \"massa e kg\". DEFINIZIONI Misuratore Strumento inteso a misurare in modo continuato, memorizzare e visualizzare, in condizioni di misura, la quantità del liquido che passa attraverso il trasduttore di misurazione in un condotto chiuso e a pieno carico.",
+        "definizione": "Calcolatore La parte del misuratore che riceve i segnali di output dal trasduttore (dai) (trasduttori) di misurazione e eventualmente da strumenti di misura associati e indica i risultati della misurazione.",
+        "dopo": "Strumento di misura associato Uno strumento collegato al calcolatore per misurare le quantità caratteristiche del liquido, allo scopo di fare una correzione e/o una conversione. Dispositivo di conversione La parte del calcolatore che, tenendo conto delle caratteristiche del liquido (temperatura, densità ecc.) misurate mediante strumenti di misura associati, ovvero immagazzinate in una memoria, converte automaticamente: - in un volume in condizioni di base e/o in una massa la quantità del liquido misurato alle condizioni di misura, oppure - in un volume alle condizioni di misura e/o in un volume e alle condizioni di base la massa del liquido misurato alle condizioni di misura. Nota: Un dispo",
+        "posizione_caratteri": [
+          179206,
+          179412
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Calcolatore La parte del misuratore che riceve i segnali di output dal trasduttore (dai) (trasduttori) di misurazione e eventualmente da strumenti di misura associati e indica i risultati della misurazione.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cd0e3be7-1aad-490a-bec8-704c00c50208.0008.01/DOC_1",
+        "sha256_documento": "9d5907e486244ccf238bb2ae9f860e48ff77e879b941b17121a16c990cdfeda2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "ue-2014-32",
+      "riferimento": "Allegato VII (MI-005), Definizioni",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ACQUA (MI-005) Agli strumenti di misura destinati alla misurazione continua e dinamica di quantità (volumi e masse) di liquidi diversi dall’acqua si applicano i requisiti essenziali pertinenti dell’allegato I, i requisiti specifici del presente allegato e le procedure di valutazione della conformità elencate nel presente allegato. Se pertinente i termini «volume, ed L» di questo allegato possono essere letti: «massa e kg». DEFINIZIONI Misuratore Strumento inteso a misurare in modo continuato, memorizzare e visualizzare, in condizioni di misura, la quantità del liquido che passa attraverso il trasduttore di misurazione in un condotto chiuso e a pieno carico.",
+        "definizione": "Calcolatore La parte del misuratore che riceve i segnali di output da uno o più trasduttori di misurazione ed eventualmente da strumenti di misura associati e indica i risultati della misurazione.",
+        "dopo": "Strumento di misura associato Uno strumento collegato al calcolatore per misurare le quantità caratteristiche del liquido, allo scopo di fare una correzione e/o una conversione. Dispositivo di conversione La parte del calcolatore che, tenendo conto delle caratteristiche del liquido (temperatura, densità ecc.) misurate mediante strumenti di misura associati, o immagazzinate in una memoria, converte automaticamente: — in un volume in condizioni di base e/o in una massa la quantità del liquido misurato alle condizioni di misura, oppure — in un volume alle condizioni di misura e/o in un volume e alle condizioni di b",
+        "posizione_caratteri": [
+          268855,
+          269057
+        ]
+      },
+      "lingua": "it",
+      "testo_verbatim": "Calcolatore La parte del misuratore che riceve i segnali di output da uno o più trasduttori di misurazione ed eventualmente da strumenti di misura associati e indica i risultati della misurazione.",
+      "testo_ufficiale_italiano": true,
+      "traduzione_italiana": null,
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "http://publications.europa.eu/resource/cellar/cb24c6ac-b723-11e3-86f9-01aa75ed71a1.0013.03/DOC_1",
+        "sha256_documento": "7734864d31c366c955f10fce5f964e50d91c4db8b6e5ae6fc557f4797d4601e4"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "welmec-guida-10-4",
+      "riferimento": "2 Definitions, abbreviations and symbols, voce \"Calculator\"",
+      "pagina": 6,
+      "estratto_fonte": {
+        "prima": "Certification and Initial Verification of these devices within WELMEC Member States. As such two approaches based on OIML R117 and a new third approach are given in this document. 2 Definitions, abbreviations and symbols Meter for quantities of liquids An instrument intended to measure continuously, memorize and display the quantity of liquid passing through the measurement transducer at metering conditions (T.1.1 OIML R117) Note: A meter includes at least a measurement transducer, a calculator (including adjustment or correction devices if present) and an indicating device. Sensor (VIM 4.14) An element of a measuring instrument or measuring chain that is directly affected by the measurand.",
+        "definizione": "Calculator A part of the meter that receives the output signals from the transducer(s) and, possibly, from associated measuring devices, transforms them and, if appropriate, stores in memory the results until they are used. In addition, the calculator may be capable of communicating in both directions with peripheral equipment (T.1.3 OIML R117).",
+        "dopo": "Indicating device A part of the meter which displays continuously the measurement results (T.1.4 OIML R117). Note: A printing device which provides an indication at the end of the measurement is not an indicating device. Electronic device A device employing electronic sub-assemblies and performing a specific function. Electronic devices are usually manufactured as separate units and are capable of being tested independently (T.5.1 OIML R117). Note: Electronic devices, as defined above, may be complete measuring systems or part of measuring systems, in particular such as those mentioned in T.1.1 through T.1.5 of OIML R117. Electronic sub-assembly A part of an electronic device, employing elec",
+        "posizione_caratteri": [
+          12304,
+          12652
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "Calculator A part of the meter that receives the output signals from the transducer(s) and, possibly, from associated measuring devices, transforms them and, if appropriate, stores in memory the results until they are used. In addition, the calculator may be capable of communicating in both directions with peripheral equipment (T.1.3 OIML R117).",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Calcolatore Una parte del contatore che riceve i segnali di uscita dal trasduttore o dai trasduttori ed eventualmente dai dispositivi di misura associati, li trasforma e, se opportuno, conserva in memoria i risultati finché non vengono usati. Inoltre il calcolatore può comunicare in entrambe le direzioni con le apparecchiature periferiche (T.1.3 OIML R117).",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/10.4/Withdrawn_10.4_Testing_of_Electronic_Calculators_with_Conversion_Function_and_Devices.pdf",
+        "sha256_documento": "ee9d9e4e6c2a0e0848cf008cf7787cb44cc9febdf8a7d0aa33ca69e9fea2fb95"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È la parte di un sistema di misura di liquidi, per esempio un distributore di carburante. Riceve i segnali dal trasduttore di misura, fa i conti e mostra il risultato.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "scopo": {
+    "testo": "Serve a trasformare gli impulsi del misuratore in litri e in prezzo da pagare.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-17",
+      "cosa": "significato semplice, scopo e importanza scritti dalla redazione (bozza da approvare), regola 34"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "nome scritto con l'iniziale minuscola come nei vocabolari («Calcolatore» nel titolo della fonte)"
+    },
+    {
+      "quando": "2026-12-24T00:02:07+00:00",
+      "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r049-1 (voce 3.1.4)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r085-1-2 (voce 3.7)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r137-1-2 (voce 3.1.5)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r139-1 (Terms and definitions, voce \"calculator\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r140 (voce T.1.3)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da ue-2004-22 (Allegato MI-005, Definizioni)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da ue-2014-32 (Allegato VII (MI-005), Definizioni)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-10-4 (2 Definitions, abbreviations and symbols, voce \"Calculator\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "importanza": {
+    "testo": "Un errore nel calcolatore falsa ogni erogazione, anche se il misuratore è giusto: per questo è una sottounità regolata.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "esempi": {
+    "voci": [
+      "In un distributore di carburante, la scheda elettronica che riceve i segnali del misuratore e mostra sul display i litri erogati è il calcolatore."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "calculator"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.36,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associati",
+          "contatore",
+          "eventualmente",
+          "misura",
+          "strumenti",
+          "trasduttori",
+          "trasforma"
+        ],
+        "solo_nella_seconda": [
+          "alg",
+          "altri",
+          "ausiliari",
+          "caso",
+          "comunicare",
+          "dell",
+          "dispositivi",
+          "due",
+          "elabora",
+          "essere",
+          "grado",
+          "inoltre",
+          "opportuno",
+          "puo",
+          "riceve",
+          "sensi"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.4",
+        "fonte_2": "oiml-r085-1-2",
+        "riferimento_2": "voce 3.7",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.609,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "memorizza"
+        ],
+        "solo_nella_seconda": [
+          "ausiliari",
+          "comunicare",
+          "conserva",
+          "direzioni",
+          "dispositivi",
+          "entrambe",
+          "gas",
+          "inoltre",
+          "memoria",
+          "opportuno",
+          "puo",
+          "riceve"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.4",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.133,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associati",
+          "contatore",
+          "eventualmente",
+          "finche",
+          "memorizza",
+          "parte",
+          "risultati",
+          "segnali",
+          "strumenti",
+          "trasduttore",
+          "trasduttori",
+          "trasforma",
+          "usati",
+          "uscita",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "associazione",
+          "calcolatrice",
+          "operativo"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.4",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"calculator\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.431,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "contatore",
+          "memorizza",
+          "trasduttore",
+          "trasduttori"
+        ],
+        "solo_nella_seconda": [
+          "altro",
+          "apparecchiature",
+          "conserva",
+          "dati",
+          "dispositivi",
+          "dispositivo",
+          "essere",
+          "grado",
+          "inoltre",
+          "memoria",
+          "opportuno",
+          "periferiche",
+          "portata",
+          "puo",
+          "riceve",
+          "ricevere",
+          "sistema",
+          "trasmettere"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.4",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.521,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "contatore",
+          "finche",
+          "memorizza",
+          "trasforma",
+          "usati",
+          "uscita",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "indica",
+          "misuratore",
+          "misurazione",
+          "output",
+          "riceve"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.4",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-005, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.46,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "contatore",
+          "finche",
+          "memorizza",
+          "trasduttore",
+          "trasforma",
+          "usati",
+          "uscita",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "indica",
+          "misuratore",
+          "misurazione",
+          "output",
+          "piu",
+          "riceve"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.4",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.534,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "memorizza",
+          "strumenti"
+        ],
+        "solo_nella_seconda": [
+          "apparecchiature",
+          "comunicare",
+          "conserva",
+          "direzioni",
+          "dispositivi",
+          "entrambe",
+          "inoltre",
+          "memoria",
+          "oiml",
+          "opportuno",
+          "periferiche",
+          "puo",
+          "r117",
+          "riceve"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r049-1",
+        "riferimento_1": "voce 3.1.4",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "2 Definitions, abbreviations and symbols, voce \"Calculator\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.477,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "alg",
+          "altri",
+          "caso",
+          "dell",
+          "due",
+          "elabora",
+          "essere",
+          "grado",
+          "memorizza",
+          "sensi"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "conserva",
+          "contatore",
+          "direzioni",
+          "entrambe",
+          "eventualmente",
+          "gas",
+          "memoria",
+          "misura",
+          "strumenti",
+          "trasduttori",
+          "trasforma"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "oiml-r137-1-2",
+        "riferimento_2": "voce 3.1.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.072,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "alg",
+          "altri",
+          "ausiliari",
+          "caso",
+          "comunicare",
+          "dell",
+          "dispositivi",
+          "due",
+          "elabora",
+          "essere",
+          "finche",
+          "grado",
+          "inoltre",
+          "memorizza",
+          "opportuno",
+          "parte",
+          "puo",
+          "riceve",
+          "risultati",
+          "segnali",
+          "sensi",
+          "trasduttore",
+          "usati",
+          "uscita",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "associazione",
+          "calcolatrice",
+          "misura",
+          "operativo"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"calculator\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.425,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "alg",
+          "altri",
+          "ausiliari",
+          "caso",
+          "comunicare",
+          "dell",
+          "due",
+          "elabora",
+          "memorizza",
+          "sensi",
+          "trasduttore"
+        ],
+        "solo_nella_seconda": [
+          "altro",
+          "apparecchiature",
+          "associati",
+          "conserva",
+          "dati",
+          "dispositivo",
+          "eventualmente",
+          "memoria",
+          "misura",
+          "periferiche",
+          "portata",
+          "ricevere",
+          "sistema",
+          "strumenti",
+          "trasforma",
+          "trasmettere"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.216,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "alg",
+          "altri",
+          "ausiliari",
+          "caso",
+          "comunicare",
+          "dell",
+          "dispositivi",
+          "due",
+          "elabora",
+          "essere",
+          "finche",
+          "grado",
+          "inoltre",
+          "memorizza",
+          "opportuno",
+          "puo",
+          "sensi",
+          "usati",
+          "uscita",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "eventualmente",
+          "indica",
+          "misura",
+          "misuratore",
+          "misurazione",
+          "output",
+          "strumenti",
+          "trasduttori"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-005, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.178,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "alg",
+          "altri",
+          "ausiliari",
+          "caso",
+          "comunicare",
+          "dell",
+          "dispositivi",
+          "due",
+          "elabora",
+          "essere",
+          "finche",
+          "grado",
+          "inoltre",
+          "memorizza",
+          "opportuno",
+          "puo",
+          "sensi",
+          "trasduttore",
+          "usati",
+          "uscita",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "eventualmente",
+          "indica",
+          "misura",
+          "misuratore",
+          "misurazione",
+          "output",
+          "piu",
+          "strumenti",
+          "trasduttori"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.438,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "alg",
+          "altri",
+          "ausiliari",
+          "caso",
+          "dell",
+          "due",
+          "elabora",
+          "essere",
+          "grado",
+          "memorizza",
+          "sensi"
+        ],
+        "solo_nella_seconda": [
+          "apparecchiature",
+          "associati",
+          "conserva",
+          "contatore",
+          "direzioni",
+          "entrambe",
+          "eventualmente",
+          "memoria",
+          "misura",
+          "oiml",
+          "periferiche",
+          "r117",
+          "trasduttori",
+          "trasforma"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r085-1-2",
+        "riferimento_1": "voce 3.7",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "2 Definitions, abbreviations and symbols, voce \"Calculator\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.116,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associati",
+          "ausiliari",
+          "comunicare",
+          "conserva",
+          "contatore",
+          "direzioni",
+          "dispositivi",
+          "entrambe",
+          "eventualmente",
+          "finche",
+          "gas",
+          "inoltre",
+          "memoria",
+          "opportuno",
+          "parte",
+          "puo",
+          "riceve",
+          "risultati",
+          "segnali",
+          "strumenti",
+          "trasduttore",
+          "trasduttori",
+          "trasforma",
+          "usati",
+          "uscita"
+        ],
+        "solo_nella_seconda": [
+          "associazione",
+          "calcolatrice",
+          "operativo"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.5",
+        "fonte_2": "oiml-r139-1",
+        "riferimento_2": "Terms and definitions, voce \"calculator\"",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.579,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "ausiliari",
+          "comunicare",
+          "contatore",
+          "direzioni",
+          "entrambe",
+          "gas",
+          "trasduttore",
+          "trasduttori"
+        ],
+        "solo_nella_seconda": [
+          "altro",
+          "apparecchiature",
+          "dati",
+          "dispositivo",
+          "essere",
+          "grado",
+          "periferiche",
+          "portata",
+          "ricevere",
+          "sistema",
+          "trasmettere"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.5",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.411,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "ausiliari",
+          "comunicare",
+          "conserva",
+          "contatore",
+          "direzioni",
+          "dispositivi",
+          "entrambe",
+          "finche",
+          "gas",
+          "inoltre",
+          "memoria",
+          "opportuno",
+          "puo",
+          "trasforma",
+          "usati",
+          "uscita",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "indica",
+          "misuratore",
+          "misurazione",
+          "output"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.5",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-005, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.369,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "ausiliari",
+          "comunicare",
+          "conserva",
+          "contatore",
+          "direzioni",
+          "dispositivi",
+          "entrambe",
+          "finche",
+          "gas",
+          "inoltre",
+          "memoria",
+          "opportuno",
+          "puo",
+          "trasduttore",
+          "trasforma",
+          "usati",
+          "uscita",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "indica",
+          "misuratore",
+          "misurazione",
+          "output",
+          "piu"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.5",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.774,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "ausiliari",
+          "gas",
+          "strumenti"
+        ],
+        "solo_nella_seconda": [
+          "apparecchiature",
+          "oiml",
+          "periferiche",
+          "r117"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r137-1-2",
+        "riferimento_1": "voce 3.1.5",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "2 Definitions, abbreviations and symbols, voce \"Calculator\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.103,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associazione",
+          "calcolatrice",
+          "operativo"
+        ],
+        "solo_nella_seconda": [
+          "altro",
+          "apparecchiature",
+          "associati",
+          "conserva",
+          "dati",
+          "dispositivi",
+          "dispositivo",
+          "essere",
+          "eventualmente",
+          "finche",
+          "grado",
+          "inoltre",
+          "memoria",
+          "opportuno",
+          "parte",
+          "periferiche",
+          "portata",
+          "puo",
+          "riceve",
+          "ricevere",
+          "risultati",
+          "segnali",
+          "sistema",
+          "strumenti",
+          "trasforma"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r139-1",
+        "riferimento_1": "Terms and definitions, voce \"calculator\"",
+        "fonte_2": "oiml-r140",
+        "riferimento_2": "voce T.1.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.146,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associazione",
+          "calcolatrice",
+          "operativo"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "eventualmente",
+          "indica",
+          "misuratore",
+          "misurazione",
+          "output",
+          "parte",
+          "riceve",
+          "risultati",
+          "segnali",
+          "strumenti",
+          "trasduttore",
+          "trasduttori"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r139-1",
+        "riferimento_1": "Terms and definitions, voce \"calculator\"",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-005, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.146,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associazione",
+          "calcolatrice",
+          "operativo"
+        ],
+        "solo_nella_seconda": [
+          "associati",
+          "eventualmente",
+          "indica",
+          "misuratore",
+          "misurazione",
+          "output",
+          "parte",
+          "piu",
+          "riceve",
+          "risultati",
+          "segnali",
+          "strumenti",
+          "trasduttori"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r139-1",
+        "riferimento_1": "Terms and definitions, voce \"calculator\"",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.115,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "associazione",
+          "calcolatrice",
+          "operativo"
+        ],
+        "solo_nella_seconda": [
+          "apparecchiature",
+          "associati",
+          "comunicare",
+          "conserva",
+          "contatore",
+          "direzioni",
+          "dispositivi",
+          "entrambe",
+          "eventualmente",
+          "finche",
+          "inoltre",
+          "memoria",
+          "oiml",
+          "opportuno",
+          "parte",
+          "periferiche",
+          "puo",
+          "r117",
+          "riceve",
+          "risultati",
+          "segnali",
+          "trasduttore",
+          "trasduttori",
+          "trasforma",
+          "usati"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r139-1",
+        "riferimento_1": "Terms and definitions, voce \"calculator\"",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "2 Definitions, abbreviations and symbols, voce \"Calculator\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.298,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altro",
+          "apparecchiature",
+          "conserva",
+          "dati",
+          "dispositivi",
+          "dispositivo",
+          "essere",
+          "finche",
+          "grado",
+          "inoltre",
+          "memoria",
+          "opportuno",
+          "periferiche",
+          "portata",
+          "puo",
+          "ricevere",
+          "sistema",
+          "trasforma",
+          "trasmettere",
+          "usati",
+          "uscita",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "indica",
+          "misuratore",
+          "misurazione",
+          "output",
+          "trasduttore",
+          "trasduttori"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.3",
+        "fonte_2": "ue-2004-22",
+        "riferimento_2": "Allegato MI-005, Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.298,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "altro",
+          "apparecchiature",
+          "conserva",
+          "dati",
+          "dispositivi",
+          "dispositivo",
+          "essere",
+          "finche",
+          "grado",
+          "inoltre",
+          "memoria",
+          "opportuno",
+          "periferiche",
+          "portata",
+          "puo",
+          "ricevere",
+          "sistema",
+          "trasforma",
+          "trasmettere",
+          "usati",
+          "uscita",
+          "vengono"
+        ],
+        "solo_nella_seconda": [
+          "indica",
+          "misuratore",
+          "misurazione",
+          "output",
+          "piu",
+          "trasduttori"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.3",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "oiml",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.562,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "altro",
+          "dati",
+          "dispositivo",
+          "essere",
+          "grado",
+          "portata",
+          "ricevere",
+          "sistema",
+          "strumenti",
+          "trasmettere"
+        ],
+        "solo_nella_seconda": [
+          "comunicare",
+          "contatore",
+          "direzioni",
+          "entrambe",
+          "oiml",
+          "r117",
+          "trasduttore",
+          "trasduttori"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "oiml-r140",
+        "riferimento_1": "voce T.1.3",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "2 Definitions, abbreviations and symbols, voce \"Calculator\"",
+        "categoria_1": "oiml",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.906,
+        "esito": "uguale",
+        "solo_nella_prima": [
+          "trasduttore"
+        ],
+        "solo_nella_seconda": [
+          "piu"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-005, Definizioni",
+        "fonte_2": "ue-2014-32",
+        "riferimento_2": "Allegato VII (MI-005), Definizioni",
+        "categoria_1": "ue",
+        "categoria_2": "ue",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.364,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "indica",
+          "misuratore",
+          "misurazione",
+          "output",
+          "strumenti"
+        ],
+        "solo_nella_seconda": [
+          "apparecchiature",
+          "comunicare",
+          "conserva",
+          "contatore",
+          "direzioni",
+          "dispositivi",
+          "entrambe",
+          "finche",
+          "inoltre",
+          "memoria",
+          "oiml",
+          "opportuno",
+          "periferiche",
+          "puo",
+          "r117",
+          "trasforma",
+          "usati",
+          "uscita",
+          "vengono"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "ue-2004-22",
+        "riferimento_1": "Allegato MI-005, Definizioni",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "2 Definitions, abbreviations and symbols, voce \"Calculator\"",
+        "categoria_1": "ue",
+        "categoria_2": "guida",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.324,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "indica",
+          "misuratore",
+          "misurazione",
+          "output",
+          "piu",
+          "strumenti"
+        ],
+        "solo_nella_seconda": [
+          "apparecchiature",
+          "comunicare",
+          "conserva",
+          "contatore",
+          "direzioni",
+          "dispositivi",
+          "entrambe",
+          "finche",
+          "inoltre",
+          "memoria",
+          "oiml",
+          "opportuno",
+          "periferiche",
+          "puo",
+          "r117",
+          "trasduttore",
+          "trasforma",
+          "usati",
+          "uscita",
+          "vengono"
+        ],
+        "termine": "calcolatore",
+        "fonte_1": "ue-2014-32",
+        "riferimento_1": "Allegato VII (MI-005), Definizioni",
+        "fonte_2": "welmec-guida-10-4",
+        "riferimento_2": "2 Definitions, abbreviations and symbols, voce \"Calculator\"",
+        "categoria_1": "ue",
+        "categoria_2": "guida",
+        "verificate": true
+      }
+    ]
+  }
 }

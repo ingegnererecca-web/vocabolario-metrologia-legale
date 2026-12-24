@@ -8,7 +8,122 @@
   "ambiti": [
     "Grandezze e unità"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.3.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ailable to an end user who has concluded in advance a written agreement, or entered into a longer-lasting commercial relationship with the operator of that recharging point or with a charging network service provider 2.2.16.3 contractual private (single user) transactions transaction for which the use of the EVSE is limited to a single user who has concluded in advance a written agreement, or entered into a longer-lasting commercial relationship with the operator of that recharging point or with a charging network service provider. In this type of transaction, charges may be made based on the total energy consumed over an extended billing period 2.3 Metrological characteristics",
+        "definizione": "2.3.1 current, I value of the electrical current flowing to or from the EVSE through the connection point. For AC EVSE, the value is the RMS value of the current. For DC EVSE, the value is the average value of the current",
+        "dopo": "2.3.2 starting current, I st lowest value of current specified at which the EVSE must register electrical energy at unity power factor and, for poly-phase EVSE, with balanced load 2.3.3 minimum current, I min lowest value of current at which the EVSE is specified to meet the accuracy requirements of this Guide 2.3.4 transitional current, I tr value of current at and above which the EVSE is specified to lie within the smallest maximum permissible error corresponding to the accuracy class of the EVSE 2.3.5 maximum current, I max highest value of current at which the EVSE is specified by the manufacturer to meet the accuracy requirements of this Guide 2.3.6 voltage, U For AC EVSE: RMS value of",
+        "posizione_caratteri": [
+          20987,
+          21209
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3.1 current, I value of the electrical current flowing to or from the EVSE through the connection point. For AC EVSE, the value is the RMS value of the current. For DC EVSE, the value is the average value of the current",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "corrente, Valore della corrente elettrica che scorre a o dall'EVSE attraverso il punto di connessione. Per AC EVSE, il valore è il valore RMS della corrente. Per DC EVSE, il valore è il valore medio della corrente",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r046-1-2",
+      "riferimento": "voce 2.2.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "testing the meter, providing pulses or the means to provide pulses corresponding to the energy measured by the meter 2.1.18 adjustment device device or function incorporated in the meter that allows the error curve to be shifted with a view to bringing errors (of indication) within the maximum permissible errors 2.1.19 ancillary device device intended to perform a particular function, directly involved in elaborating, transmitting or displaying measurement results [OIML V 1:2013, 5.06] Note: An ancillary device is not part of the basic metrology function of a meter. 2.1.20 sub-assembly part of a device having a recognizable function of its own 2.2 Metrological characteristics",
+        "definizione": "2.2.1 current (I) value of the electrical current flowing through the meter Note: The term “current” in this Recommendation indicates r.m.s. (root mean square) values unless otherwise specified.",
+        "dopo": "2.2.2 starting current (I st ) lowest value of current specified by the manufacturer at which the meter should register electrical energy at unity power factor and, for poly-phase meters, with balanced load 2.2.3 minimum current (I min ) lowest value of current at which the meter is specified by the manufacturer to meet the accuracy requirements 2.2.4 transitional current (I tr ) value of current at and above which the meter is specified by the manufacturer to lie within the smallest maximum permissible error corresponding to the accuracy class of the meter 2.2.5 maximum current (I max ) highest value of current at which the meter is specified by the manufacturer to meet the accuracy require",
+        "posizione_caratteri": [
+          33079,
+          33274
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.1 current (I) value of the electrical current flowing through the meter",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "corrente (I) valore della corrente elettrica che scorre attraverso il contatore",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r046-1-2-e12.pdf",
+        "sha256_documento": "0932df7c8abd1dc7fef4c2b51e58321649804982637f96b3d81298c024113e4d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "us-nist-hb44",
+      "riferimento": "Appendix D. Definitions, voce \"current\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "overhead, track-mounted crane. [2.20] creep. – A continuous apparent measurement of energy indicated by a system with operating voltage applied and no power consumed (load terminals open circuited). [3.40] (Added 2022) cryogenic liquid-measuring device. – A system including a liquid-measuring element designed to measure and deliver cryogenic liquids in the liquid state. [3.34] (Amended 1986 and 2003) cryogenic liquids. – Fluids whose normal boiling point is below 120 kelvin (− 243 °F). [3.34] cubic foot, gas. – The amount of a cryogenic liquid in the gaseous state at a temperature of 70 °F and under a pressure of 14.696 lb/in2 absolute that occupies one cubic foot (1 ft3). (See NTP.) [3.34]",
+        "definizione": "current. – The rate of the flow of electrical charge past any one point in a circuit. The unit of measurement is amperes (A) or coulombs (C) per second. [3.40] (Added 2022) D",
+        "dopo": "“d,” dimension division value. – The smallest increment that the device displays for any axis and length of object in that axis. [5.58] d, value scale division. – See “scale division, value of (d).” [2.20, 2.22] D max (maximum load of the measuring range). – Largest value of a quantity (mass) which is applied to a load cell during test or use. This value shall not be greater than E max . [2.20] (Added 2005) D min (minimum load of the measuring range). – Smallest value of a quantity (mass) which is applied to a load cell during test or use. This value shall not be less than E min . [2.20] (Added 2006) data acquisition time (DAT). – The total time an object is completely on a load-receiving el",
+        "posizione_caratteri": [
+          48490,
+          48665
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "current. – The rate of the flow of electrical charge past any one point in a circuit. The unit of measurement is amperes (A) or coulombs (C) per second. [3.40] (Added 2022)",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "corrente. – La velocità del flusso di carica elettrica attraverso un punto qualsiasi di un circuito. L'unità di misura è l'ampere (A), cioè coulomb (C) al secondo. [3.40] (Aggiunto 2022)",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.nist.gov/system/files/documents/2025/12/30/appd-26-HB44-20251210.pdf",
+        "sha256_documento": "b0a66ed448be535809a018b46c896c57c80ebf6f801292046d98de778f17dd15"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la quantità di carica elettrica che passa in un punto del circuito nell'unità di tempo; si misura in ampere.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +151,22 @@
     {
       "quando": "2026-12-17T21:20:31+00:00",
       "cosa": "controllo di qualità: unite in questa scheda le schede doppie dello stesso termine (current-i); i loro nomi restano come varianti"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.3.1)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r046-1-2 (voce 2.2.1)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da us-nist-hb44 (Appendix D. Definitions, voce \"current\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -62,6 +193,103 @@
   "alias_altre_lingue": {
     "en": [
       "current, I"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.431,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "connessione",
+          "dall",
+          "evse",
+          "medio",
+          "punto",
+          "rms"
+        ],
+        "solo_nella_seconda": [
+          "contatore"
+        ],
+        "termine": "current",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.3.1",
+        "fonte_2": "oiml-r046-1-2",
+        "riferimento_2": "voce 2.2.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.191,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "connessione",
+          "dall",
+          "evse",
+          "medio",
+          "rms",
+          "scorre",
+          "valore"
+        ],
+        "solo_nella_seconda": [
+          "2022",
+          "aggiunto",
+          "ampere",
+          "carica",
+          "cioe",
+          "circuito",
+          "coulomb",
+          "flusso",
+          "misura",
+          "qualsiasi",
+          "secondo",
+          "unita",
+          "velocita"
+        ],
+        "termine": "current",
+        "fonte_1": "oiml-g022",
+        "riferimento_1": "voce 2.3.1",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"current\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.2,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "contatore",
+          "scorre",
+          "valore"
+        ],
+        "solo_nella_seconda": [
+          "2022",
+          "aggiunto",
+          "ampere",
+          "carica",
+          "cioe",
+          "circuito",
+          "coulomb",
+          "flusso",
+          "misura",
+          "punto",
+          "qualsiasi",
+          "secondo",
+          "unita",
+          "velocita"
+        ],
+        "termine": "current",
+        "fonte_1": "oiml-r046-1-2",
+        "riferimento_1": "voce 2.2.1",
+        "fonte_2": "us-nist-hb44",
+        "riferimento_2": "Appendix D. Definitions, voce \"current\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      }
     ]
   }
 }

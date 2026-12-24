@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d025",
+      "riferimento": "voce 2.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": ", 1993 edition) and the Vocabulary of legal metrology (VML, 1978 edition). For other terms used in this Document, please refer to ISO/CD12764 Measurement of fluid flow in closed conduits - Flowrate measurement by means of vortex shedding flowmeters inserted in circular cross section conduits running full. 2.1 Vortex meter A vortex meter operates by sensing vortices shed from alternative sides of a bluff body located in the flowing fluid. The frequency of vortex shedding is dependant on the Reynolds number of the fluid. A vortex meter consists of four basic components as shown in Figure 1. Typical arrangement of a measuring system fitted with a vortex meter is shown in Figure 2.",
+        "definizione": "2.2 K-factor The K-factor, in pulses per unit volume, is the ratio of the meter output (in number of pulses) to the corresponding total volume of fluid passing through the meter during the measuring period. The variations in the K-factor may be presented as a function of either the pipe Reynolds number or of the flowrate under a specific set of thermodynamic conditions (see Figure 3). The mean K-factor is commonly used and defined by: K max +K min K mean = where: K max is the maximum K-factor over a designated linear range, and K min is the minimum K-factor over the same linear range. The K-factor may change in line with pressure and thermal effects on the body of the meter (see 4.5). The manufacturer of the meter should be consulted on the difference, if any, of the K-factor between liquid and gas, and between pipe schedules of the adjacent pipe. Note: The K-factor is the function of the Reynolds number. In this Document all the characteristics are given in relation to the Reynolds number. However, in legal metrology the characteristics are normally given in relation to the flowrate, which can be obtained from the Reynolds number.",
+        "dopo": "2.3 Linearity Linearity, L, refers to the constancy of the K-factor over a specific range, either defined by the pipe Reynolds number or by the flowrate (see Figure 3). This linear range is usually specified by a band defined by maximum and minimum K-factors, within which the K-factor is assumed to be equal to K mean . In equation form, linearity is defined as: K max −K L=± min×100% 2×K mean The upper and lower limits of this range can be specified by the manufacturer either as a maximum and minimum Reynolds number range or as a flowrate range of a specified fluid and other meter design limitations such as fluid velocity profile, viscosity, density, pressure, temperature or installation effe",
+        "posizione_caratteri": [
+          5470,
+          6633
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2 K-factor The K-factor, in pulses per unit volume, is the ratio of the meter output (in number of pulses) to the corresponding total volume of fluid passing through the meter during the measuring period. The variations in the K-factor may be presented as a function of either the pipe Reynolds number or of the flowrate under a specific set of thermodynamic conditions (see Figure 3). The mean K-factor is commonly used and defined by: K max +K min K mean = where: K max is the maximum K-factor over a designated linear range, and K min is the minimum K-factor over the same linear range. The K-factor may change in line with pressure and thermal effects on the body of the meter (see 4.5). The manufacturer of the meter should be consulted on the difference, if any, of the K-factor between liquid and gas, and between pipe schedules of the adjacent pipe.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "K-factor Il fattore K, in impulsi per volume unitario, è il rapporto tra l'uscita del metro (in numero di impulsi) al volume totale corrispondente di fluido che passa attraverso il metro durante il periodo di misura. Le variazioni del fattore K possono essere presentate in funzione del numero di tubi Reynolds o della portata in una serie specifica di condizioni termodinamiche (cfr. figura 3). Il media K-factor è comunemente usato e definito da: K max +K min K significa = dove: K max è il massimo K-factor su una gamma lineare designata, e K min è il minimo K-factor sulla stessa gamma lineare. Il fattore K può cambiare in linea con la pressione e gli effetti termici sul corpo del misuratore (vedere 4.5). Il fabbricante del misuratore deve essere consultato sulla differenza, se c'è, del K-fattore tra liquido e gas, e tra gli orari dei tubi del tubo adiacente.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d025-e10.pdf",
+        "sha256_documento": "8a5aa676abe9949cfc5d1222fb49527109c675dfe80a8a1d013cfb7a655b0683"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il rapporto tra il numero di impulsi dati dal misuratore e il volume di fluido che lo attraversa nello stesso periodo. Si esprime in impulsi per unità di volume.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d025 (voce 2.2)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "fattore K",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

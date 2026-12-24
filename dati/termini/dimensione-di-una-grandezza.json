@@ -8,7 +8,46 @@
   "ambiti": [
     "Grandezze e unità"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 1.7",
+      "pagina": 23,
+      "estratto_fonte": {
+        "prima": "s. 1.5 (1.4) derived quantity quantity, in a system of quantities, defined in terms of the base quantities of that system EXAMPLE In a system of quantities having the base quantities length and mass, mass density is a derived quantity defined as the quotient of mass and volume (length to the third power). 1.6 International System of Quantities ISQ system of quantities based on the seven base quantities: length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity NOTE 1 This system of quantities is published in the ISO 80000 and IEC 80000 series Quantities and units. NOTE 2 The International System of Units (SI) (see 1.16) is based on the ISQ.",
+        "definizione": "1.7 (1.5) quantity dimension dimension of a quantity dimension expression of the dependence of a quantity on the base quantities of a system of quantities as a product of powers of factors corresponding to the base quantities, omitting any numerical factor EXAMPLE 1 In the ISQ, the quantity dimension of force is denoted by dim F = LMT–2. EXAMPLE 2 In the same system of quantities, dim ρ = ML–3 is the quantity dimension of mass B concentration of component B, and ML–3 is also the quantity dimension of mass density, ρ, (volumic mass). EXAMPLE 3 The period T of a pendulum of length l at a place with the local acceleration of free fall g is l T =2π or T =C(g) l g 2π where C(g)= g Hence dim C(g) = L–1/2T. NOTE 1 A power of a factor is the factor raised to an exponent. Each factor is the dimension of a base quantity. NOTE 2 The conventional symbolic representation of the dimension of a base quantity is a single upper case letter in roman (upright) sans-serif type. The conventional symbolic representation of the dimension of a derived quantity is the product of powers of the dimensions of the base quantities according to the definition of the derived quantity. The dimension of a quantity Q is denoted by dim Q. NOTE 3 In deriving the dimension of a quantity, no account is taken of its scalar, vector, or tensor character. NOTE 4 In a given system of quantities, — quantities of the same kind have the same quantity dimension, — quantities of different quantity dimensions are always of different kinds, and — quantities having the same quantity dimension are not necessarily of the same kind. NOTE 5 Symbols representing the dimensions of the base quantities in the ISQ are: Base quantity Grandeur de base length longueur mass masse time temps electric current courant électrique thermodynamic temperature température thermodynamique amount of substance quantité de matière luminous intensity intensité lumineuse Thus, the dimension of a quantity Q is denoted by dim Q = Lα Mβ Tγ Iδ Θε Nζ Jη where the exponents, named dimensional exponents, are positive, negative, or zero.",
+        "dopo": "1.8 (1.6) quantity of dimension one dimensionless quantity quantity for which all the exponents of the factors corresponding to the base quantities in its quantity dimension are zero NOTE 1 The term “dimensionless quantity” is commonly used and is kept here for historical reasons. It stems from the fact that all exponents are zero in the symbolic representation of the dimension for such quantities. The term “quantity of dimension one” reflects the convention in which the symbolic representation of the dimension for such quantities is the symbol 1 (see ISO 31-0:1992, 2.2.6). NOTE 2 The measurement units and values of quantities of dimension one are numbers, but such quantities convey more inf",
+        "posizione_caratteri": [
+          31509,
+          33625
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "1.7 (1.5) quantity dimension dimension of a quantity dimension expression of the dependence of a quantity on the base quantities of a system of quantities as a product of powers of factors corresponding to the base quantities, omitting any numerical factor",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "(1.5) dimensione di una grandezza dimensione di una grandezza dimensione espressione della dipendenza di una grandezza dalle grandezze di base di un sistema di grandezze, come prodotto di potenze di fattori corrispondenti alle grandezze di base, omettendo ogni fattore numerico",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È l'espressione della dipendenza di una grandezza dalle grandezze di base, con esponenti (per esempio velocità = L T⁻¹).",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T21:17:42+00:00",
       "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 1.7)"
     }
   ],
   "esempi": {

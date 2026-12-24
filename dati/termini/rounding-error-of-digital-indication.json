@@ -9,7 +9,160 @@
     "Caratteristiche degli strumenti",
     "Errori e tolleranze"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r051-1",
+      "riferimento": "voce T.4.3.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "es that do not permit interpolation to fractions of the scale interval. T.4.2 Reading T.4.2.1 Reading by simple juxtaposition Reading of the weighing result by simple juxtaposition of consecutive figures giving the weighing result, without the need for calculation. T.4.2.2 Overall inaccuracy of reading On an instrument with analog indication, this is equal to the standard deviation of the same indication, the reading of which is carried out under normal conditions of use by several observers. It is customary to make at least ten readings of the result. T.4.3 Errors T.4.3.1 Error (of indication) [VIM:1993, 5.20 [1]] Indication of an instrument minus the (conventional) true value of the mass.",
+        "definizione": "T.4.3.2 Rounding error of digital indication Difference between the indication and the result the instrument would give with analog indication.",
+        "dopo": "T.4.3.3 Intrinsic error [VIM:1993 5.24 [1]] Error of an instrument, determined under reference conditions. T.4.3.4 Initial intrinsic error Intrinsic error of an instrument, as determined prior to the performance and span stability tests. T.4.3.5 Mean (systematic) error, x Mean value of the error (of indication) for a number of consecutive automatic weighings of a load, or similar loads, passed over the load receptor, expressed mathematically as: n ∑x i i=1 x= n where: x = error of a load indication, x = mean of the errors, and n = number of weighings. T.4.3.6 Standard deviation of the error, s Standard deviation of the error (of indication) for a number of consecutive automatic",
+        "posizione_caratteri": [
+          32419,
+          32563
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.4.3.2 Rounding error of digital indication Difference between the indication and the result the instrument would give with analog indication.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Errore di arrotondamento dell'indicazione digitale Differenza tra l'indicazione e il risultato che lo strumento darebbe con un'indicazione analogica.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r051-1-e06.pdf",
+        "sha256_documento": "818f0a8d3e89010578b79080f83921cce16f14dce6a88607a791fbc87f47debd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r076-1",
+      "riferimento": "voce T.5.4.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "etween a measured weight value (gross or net) and a preset tare value. T.5.3.3 Calculated weight value Calculated sum or difference of more than one measured weight value and/or calculated net value. T.5.4 Reading T.5.4.1 Reading by simple juxtaposition Reading of the weighing result by simple juxtaposition of consecutive figures giving the weighing result, without the need of calculation. T.5.4.2 Overall inaccuracy of reading On an instrument with analog indication, this is equal to the standard deviation of the same indication, the reading of which is carried out under normal conditions of use by several observers. It is customary to make at least ten readings of the result.",
+        "definizione": "T.5.4.3 Rounding error of digital indication Difference between the indication and the result the instrument would give with analog indication.",
+        "dopo": "T.5.4.4 Minimum reading distance Shortest distance that an observer is able freely to approach the displaying device to take a reading under normal conditions of use. This approach is considered to be free for the observer if there is a clear space of at least 0.8 m in front of the displaying device (see Figure 2). Figure 2 T.5.5 Errors Figure 3 m = mass to be measured E = error of indication (T.5.5.1) mpe 1 = maximum permissible error on initial verification mpe 2 = maximum permissible error in service C = characteristic under reference conditions C 1 = characteristic due to influence factor or disturbance (For the purposes of this illustration it is supposed that the influenc",
+        "posizione_caratteri": [
+          48246,
+          48390
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.5.4.3 Rounding error of digital indication Difference between the indication and the result the instrument would give with analog indication.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Errore di arrotondamento dell'indicazione digitale Differenza tra l'indicazione e il risultato che lo strumento darebbe con un'indicazione analogica.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r076-1-e06.pdf",
+        "sha256_documento": "06d9674f4f557ea053482960472db560aaedcc7665e6dabb4b4012333f3e068b"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r106-1",
+      "riferimento": "voce 0.4.4.8",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "significant, even when they exceed the value defined in 0.4.4.6: ▪ faults that result from simultaneous and mutually independent causes in the instrument or in its checking facility; ▪ faults that make it impossible to perform any measurement; ▪ transitory faults that are momentary variations in the indications which cannot be interpreted, memorized or transmitted as a measurement result; ▪ faults that are so serious that they will inevitably be noticed by those interested in the measurement. 0.4.4.7 span stability capability of an instrument to maintain the difference between the indication of mass at maximum capacity and the indication at zero within specified limits over a period of use",
+        "definizione": "0.4.4.8 rounding error of digital indication difference between the indication and the result the instrument would give with analogue indication",
+        "dopo": "0.4.4.9 repeatability error difference between the highest and lowest results of successive measurements of the same load carried out under the same (or reasonably constant) conditions of measurement [VIM 3.6] Note: Repeatability conditions include: ▪ the same measurement procedure; ▪ the same operator; ▪ the same measuring instrument, used under the same conditions; ▪ the same location; ▪ repetition over a short period of time. 0.5 influences and reference conditions 0.5.1 influence quantity quantity that is not the measurand but that affects the result of the measurement 0.5.1.1 influence factor influence quantity having a value within the specified rated operating conditions of the instru",
+        "posizione_caratteri": [
+          31566,
+          31711
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "0.4.4.8 rounding error of digital indication difference between the indication and the result the instrument would give with analogue indication",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "errore di arrotondamento dell'indicazione digitale differenza tra l'indicazione e il risultato che lo strumento darebbe con un'indicazione analogica",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r106-1-e11.pdf",
+        "sha256_documento": "8e65cc537ef7f51c25f4bcd5660d5ef7e8cad4f56f01299c9233cc4c4717ee0d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r107-1",
+      "riferimento": "voce T.4.5.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "gh discrete loads for control purposes. T.4.4 Reading T.4.4.1 Reading by simple juxtaposition Reading of the weighing result by simple juxtaposition of consecutive figures giving the result, without the need for calculation. T.4.4.2 Overall inaccuracy of reading On an instrument with analog indication, this is equal to the standard deviation of the same indication, the reading of which is carried out under normal conditions of use by several observers. ____________________________________________________________________________________________________________ T.4.5 Errors T.4.5.1 Error (of indication) Indication of an instrument minus the (conventional) true value of the mass.",
+        "definizione": "T.4.5.2 Rounding error of digital indication Difference between the indication and the result the instrument would give with analog indication.",
+        "dopo": "T.4.5.3 Intrinsic error Error of an instrument, determined under reference conditions. [VIM: 1993, 5.24) T.4.5.4 Initial intrinsic error Intrinsic error of an instrument as determined prior to the performance and span stability tests. T.4.5.5 Fault Difference between the error of indication and the intrinsic error of an instrument. [OIML D 11: 2004, 3.9] Note 1: Principally, a fault is the result of an undesired change of data contained in or flowing through an electronic instrument. Note 2: From the definition it follows that in this Recommendation a “fault” is a numerical value. T.4.5.6 Significant fault Fault greater than 1 d. t The following are not considered to be significant faults: ▪",
+        "posizione_caratteri": [
+          30722,
+          30866
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.4.5.2 Rounding error of digital indication Difference between the indication and the result the instrument would give with analog indication.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Errore di arrotondamento dell'indicazione digitale Differenza tra l'indicazione e il risultato che lo strumento darebbe con un'indicazione analogica.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r107-1-e07.pdf",
+        "sha256_documento": "cb55442a215d06bb37deef009ea78a837b5c08c0567ea555058905d7d154f92d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la differenza tra l'indicazione a cifre e il risultato che lo strumento darebbe con indicazione analogica.",
     "etichetta": "spiegazione della redazione",
@@ -37,6 +190,22 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r051-1 (voce T.4.3.2)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r076-1 (voce T.5.4.3)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r106-1 (voce 0.4.4.8)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r107-1 (voce T.4.5.2)"
     }
   ],
   "termine_tradotto": {
@@ -59,5 +228,94 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "rounding-error-of-digital-indication",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.4.3.2",
+        "fonte_2": "oiml-r076-1",
+        "riferimento_2": "voce T.5.4.3",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "rounding-error-of-digital-indication",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.4.3.2",
+        "fonte_2": "oiml-r106-1",
+        "riferimento_2": "voce 0.4.4.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "rounding-error-of-digital-indication",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.4.3.2",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.4.5.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "rounding-error-of-digital-indication",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.5.4.3",
+        "fonte_2": "oiml-r106-1",
+        "riferimento_2": "voce 0.4.4.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "rounding-error-of-digital-indication",
+        "fonte_1": "oiml-r076-1",
+        "riferimento_1": "voce T.5.4.3",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.4.5.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 1.0,
+        "esito": "uguale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [],
+        "termine": "rounding-error-of-digital-indication",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.4.4.8",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.4.5.2",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

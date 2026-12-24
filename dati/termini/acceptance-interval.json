@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-106",
+      "riferimento": "voce 3.3.9",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "perty [Adapted from ISO 10576-1:2003 3.5] NOTE 1 Unless otherwise stated in a specification, the tolerance limits belong to the tolerance interval. NOTE 2 The term ‘tolerance interval’ as used in conformity assessment has a different meaning from the same term as it is used in statistics. NOTE 3 A tolerance interval is called a ‘specification zone’ in ASME B89.7.3.1:2001 [2]. 3.3.6 tolerance specified tolerance difference between upper and lower tolerance limits 3.3.7 conformance probability probability that an item fulfills a specified requirement 3.3.8 acceptance limit specified upper or lower bound of permissible measured quantity values [Adapted from ISO 3534-2:2006 3.1.6]",
+        "definizione": "3.3.9 acceptance interval interval of permissible measured quantity values NOTE 1 Unless otherwise stated in the specification, the acceptance limits belong to the acceptance interval. NOTE 2 An acceptance interval is called an ‘acceptance zone’ in ASME B89.7.3.1 [2].",
+        "dopo": "3.3.10 rejection interval interval of non-permissible measured quantity values NOTE 1 A rejection interval is called an ‘rejection zone’ in ASME B89.7.3.1 [2]. 3.3.11 guard band interval between a tolerance limit and a corresponding acceptance limit NOTE The guard band includes the limits. 3.3.12 decision rule documented rule that describes how measurement uncertainty will be accounted for with regard to accepting or rejecting an item, given a specified requirement and the result of a measurement [Adapted from ASME B89.7.3.1-2001 [2]] 3.3.13 specific consumer’s risk probability that a particular accepted item is non-conforming 3.3.14 specific producer’s risk probability that a particular rej",
+        "posizione_caratteri": [
+          38116,
+          38385
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.3.9 acceptance interval interval of permissible measured quantity values",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "intervallo di accettazione dei valori di quantità misurati ammissibili",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:13+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf",
+        "sha256_documento": "556bf215950884a50eb670fb29e1c4540f8465809841767ef2f51f3163c179dd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la fascia di valori misurati considerati accettabili: se il risultato cade dentro questa fascia, va bene.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-106 (voce 3.3.9)"
     }
   ],
   "esempi": {
@@ -46,5 +89,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "intervallo di accettazione",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
   }
 }

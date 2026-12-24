@@ -8,7 +8,46 @@
   "ambiti": [
     "Carburanti e liquidi"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "welmec-guida-10-4",
+      "riferimento": "2 Definitions, abbreviations and symbols, voce \"Associated measuring transducer (AMT)\"",
+      "pagina": 8,
+      "estratto_fonte": {
+        "prima": "quantities must be accessible by means of the ECID for the second and third approach. If there is an indication, it must meet the requirements or it is out of the scope of legal metrology. Note 2: The AMD is a part of an associated measuring instrument, as defined by OIML R117 (also see explanatory sketches in Chapter 12 of this document). Associated measuring sensor (AMS) A part of the associated measuring device, directly affected by the measurand, which converts the characteristic quantity (temperature, pressure, density, viscosity, etc.) of the liquid into a measuring signal (resistance, electrical current, frequency, etc.) (also see explanatory sketches in Chapter 12 of this document).",
+        "definizione": "Associated measuring transducer (AMT) A part of the associated measuring device that provides an output quantity for the calculator, the correction device or the conversion device, and having a determined relationship to input quantity, derived from the associated measuring sensor. The associated measuring transducer can be part of the calculator or be combined with the AMS (also see explanatory sketches in Chapter 12 of this document). [",
+        "dopo": "[PAGINA 9]] The proposed approach for associated measuring devices and the introduction of “sensor” and “transducer” fits in more with the common practice and offers the flexibility to approve the sensors separately. The use of the word “instrument” is preferably avoided for reason of potential confusion. Maximum permissible errors (MPE) The extreme values permitted by OIML R117 or this Guide for an error (T.3.4 OIML R117). Intrinsic error The error of a measuring system used under reference conditions (T.3.9 OIML R117). Fault The difference between the error of indication and the intrinsic error of a measuring system (T.3.11 OIML R117). Significant fault (SF) A fault the magnitude of which",
+        "posizione_caratteri": [
+          19201,
+          19643
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "Associated measuring transducer (AMT) A part of the associated measuring device that provides an output quantity for the calculator, the correction device or the conversion device, and having a determined relationship to input quantity, derived from the associated measuring sensor. The associated measuring transducer can be part of the calculator or be combined with the AMS (also see explanatory sketches in Chapter 12 of this document).",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Trasduttore di misura associato (AMT) Una parte del dispositivo di misura associato che fornisce una grandezza di uscita per il calcolatore, il dispositivo di correzione o il dispositivo di conversione e che ha una relazione determinata con la grandezza di ingresso, derivata dal sensore di misura associato. Il trasduttore di misura associato può far parte del calcolatore o essere combinato con l'AMS (vedi anche gli schizzi esplicativi nel capitolo 12 di questo documento).",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/10.4/Withdrawn_10.4_Testing_of_Electronic_Calculators_with_Conversion_Function_and_Devices.pdf",
+        "sha256_documento": "ee9d9e4e6c2a0e0848cf008cf7787cb44cc9febdf8a7d0aa33ca69e9fea2fb95"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 0.106,
+        "dubbio": true,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -20,6 +59,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-10-4 (2 Definitions, abbreviations and symbols, voce \"Associated measuring transducer (AMT)\")"
     }
   ],
   "significato_semplice": {
@@ -48,5 +91,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-22"
+  },
+  "termine_tradotto": {
+    "testo": "trasduttore di misura associato (AMT)",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

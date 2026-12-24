@@ -1,0 +1,175 @@
+### LUNGHEZZA 63197 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+WELMEC guide 10.7
+Issue 1
+WELMEC
+European cooperation in legal metrology
+Guide on evaluating purely digital self-service devices
+for direct sales to the public
+May 2011
+[[PAGINA 2]]
+WELMEC
+European cooperation in Legal metrology
+WELMEC is a co-operation between the legal metrology authorities of the
+Member States of the European Union and EFTA.
+This document is one of a number of Guides published by WELMEC to
+provide guidance to manufacturers of measuring instruments and to
+Notified Bodies responsible for conformity assessment of their products.
+The Guides are purely advisory and do not themselves impose any
+restrictions or additional technical requirements beyond those contained in
+relevant EC Directives.
+Alternative approaches may be acceptable, but the guidance provided in
+this document represents the considered view of WELMEC as to the best
+practice to be followed.
+Published by: WELMEC Secretariat
+Grudnovo nabrezje 17
+SI - 1000 Ljubljana
+SLOVENIA
+e-mail : secretary@welmec.org
+tel : + 386 1 244 27 18
+fax : + 386 1 244 27 14
+Website : www.welmec.org
+[[PAGINA 3]]
+Contents
+1 INTRODUCTION ...................................................................................................... 5
+2 SCOPE .................................................................................................................... 5
+3 DEFINITIONS, ABBREVIATIONS AND SYMBOLS .................................................. 6
+4 EVALUATION OF THE SSD .................................................................................... 6
+4.1 Application ............................................................................................................... 6
+4.2 Test requirements .................................................................................................... 7
+4.2.1 Requirement concerning the technical documentation ...................................... 7
+4.2.2 Technical requirements ..................................................................................... 7
+4.3 Evaluation ................................................................................................................ 9
+4.3.1 Set-up for evaluation ......................................................................................... 9
+5 CERTIFICATES ..................................................................................................... 10
+5.1 EC or PC ............................................................................................................... 10
+5.2 TEC ....................................................................................................................... 10
+5.2.1 Conditions for the general statement .............................................................. 10
+5.2.2 Wording general statement in the TEC of the MI ............................................. 11
+6 Annex A: Evaluation report ..................................................................................... 12
+6.1 General information concerning the evaluation set-up ........................................... 13
+6.1.1 Legally relevant files of the software used at evaluation: ................................. 14
+6.1.2 List of documents used at evaluation: ............................................................. 14
+6.1.3 Identification of the equipment used for evaluation ......................................... 14
+6.1.4 Pictures of the SSD during the functional evaluation ....................................... 14
+6.1.5 List of communication protocols ...................................................................... 14
+6.1.6 Pictures of used peripheral equipment ............................................................ 14
+6.2 Scope .................................................................................................................... 15
+6.2.1 Legend ........................................................................................................... 15
+6.3 Conclusion of the evaluation .................................................................................. 16
+6.4 Abstract from R117-1, Edition 2007 (E) with requirements relevant for SSD .......... 18
+6.5 Software tests ........................................................................................................ 34
+6.5.1 Determination on Instrument Type and Required Extensions.......................... 34
+6.5.2 Decision on Required Extensions ................................................................... 35
+6.5.3 Checklist of basic software ............................................................................. 35
+[[PAGINA 4]]
+7 Annex B: EC or PC................................................................................................. 41
+7.1 General information on the self-service device ....................................................... 42
+7.2 Design of the SSD ................................................................................................. 42
+7.2.1 Hardware ........................................................................................................ 42
+7.2.2 Software ......................................................................................................... 42
+7.3 Interfacing and compatibility issues ........................................................................ 43
+7.4 Markings ................................................................................................................ 43
+7.5 Evaluations carried out for this Evaluation or Part Certificate ................................. 44
+7.5.1 Functional tests............................................................................................... 44
+7.5.2 Software tests ................................................................................................. 44
+8 Informative annex ................................................................................................... 45
+8.1 Technical background ............................................................................................ 45
+8.2 Legal background .................................................................................................. 45
+8.3 Test software / test equipment ............................................................................... 45
+8.4 Disconnecting parts ............................................................................................... 46
+8.5 Summary ............................................................................................................... 46
+[[PAGINA 5]]
+1 INTRODUCTION
+Measuring instruments for liquids other than water (MI) are often constructed from typical parts,
+such as gas separators, measurement transducers, electronic calculating / indicating devices and
+self-service devices, produced by different Original Equipment Manufacturers (OEMs), in this
+document referred to as “producers”.
+This document provides a guide for evaluating purely digital self-service devices (SSD) for direct
+sales to the public. The digital SSD as defined under this guide is not required to ensure correct
+measurement or intended to facilitate the measuring operations, or could not in any way affect the
+measurement.
+Note: The general and administrative aspects of the voluntary system of modular evaluation of
+measuring instrument are given in WELMEC guide 8.8.
+This guide states that for an Evaluation Certificate (EC) or Part Certificate (PC) to be issued a test
+institute only has to perform the functional and software tests on purely digital SSD under the
+following conditions:
+• The hardware of the SSD bears the CE-mark;
+• The purely digital SSD does not include the power supply for the MI;
+• The price calculation is performed by the fuel dispenser.
+If these conditions are not met the SSD cannot be evaluated according to this guide.
+If during evaluation it is also established that not all of the checking facilities are present then an
+EC or PC under this guide cannot be issued.
+2 SCOPE
+This guide is only applicable for purely digital SSD for direct sales to the public which are not
+required to ensure correct measurement or intended to facilitate the measuring operations, or
+could not in any way affect the measurement.
+It should be noted that it is the responsibility of the manufacturer of the complete instrument to be
+able to demonstrate the conformity to all applicable requirements of the MID even in case the
+modular evaluation is used.
+Even if modular evaluation is used, the manufacturer shall apply for a conformity assessment
+procedure for the complete measuring instrument.
+The guide only covers digital self-service devices for direct sales to the public used in a measuring
+instrument for liquids other than water that has to comply with the MID.
+The part should bear the CE marking according to Directives other than the MID and the EC or PC
+number, but it cannot bear the supplementary metrology marking and Notified Body number
+relating to the MID.
+[[PAGINA 6]]
+Only a complete measuring instrument (or sub-assembly if foreseen by the MID) can bear the
+supplementary metrology marking and Notified Body number relating to conformity to the MID.
+3 DEFINITIONS, ABBREVIATIONS AND SYMBOLS
+The definitions of OIML R117-1, edition 2007 apply to this guide together with the definitions given
+in WELMEC guide 8.8.
+Abbreviations:
+SSD self-service device(s)
+TEC Type-examination certificate
+NB Notified Body
+MI Measuring instrument for liquids other than water (under MI-005)
+EC Evaluation Certificate as defined in WELMEC guide 8.8
+PC Part Certificate as defined in WELMEC guide 8.8
+MID MID, directive 2004/22/EC of the European parliament and of the council of 31
+March 2004 on measuring instruments
+4 EVALUATION OF THE SSD
+4.1 Application
+There shall be a written application from the producer of the SSD for an EC or PC. The application
+shall contain the following:
+• Producers name and address;
+• A declaration that the SSD cannot be disturbed or fraudulently manipulated through the
+interface of the SSD;
+• A declaration that the producer is aware of the requirements put on him as specified in
+WELMEC guide 8.8, specifically related to the availability of the technical documentation;
+• Complete technical documentation in accordance with article 10 of the MID, for example but
+not limited to:
+o General description of type, and explanations necessary to understand the
+functioning of the SSD;
+o List of descriptions and characteristic data of all devices incorporated in the SSD,
+such as but not limited to:
+▪ Interfaces;
+▪ Indicating devices;
+▪ Printing devices;
+▪ Data storage devices.
+[[PAGINA 7]]
+o List and description of the checking facilities of the SSD1 (see paragraph 4.2.2 and
+chapter 6, section 4.3 for the required checking facilities);
+o Software description, communication protocols, means for securing the software;
+o Information concerning special cases, such as but not limited to:
+▪ Special operating conditions;
+▪ Reaction of the SSD to significant faults;
+▪ Functioning of the SSD after switch on.
+o A declaration of conformity stating that the hardware of the SSD complies with the
+applicable directives, in particular the EMC directive and a declaration that the SSD
+bears the CE-mark.
+o A declaration that the purely digital SSD does not include the power supply for the
+MI and that the price calculation is performed by the fuel dispenser.
+4.2 Test requirements
+4.2.1 Requirement concerning the technical documentation
+The technical documentation should be in accordance with article 10 of the MID.
+4.2.2 Technical requirements
+The SSD shall comply with
+• the technical requirements, where applicable, according to OIML R117-1, edition 2007
+unless specified otherwise in this guide, see chapter 4.2.2.2 and
+• WELMEC guide 7.2: Software Guide (Measuring Instruments Directive 2004/22/EC).
+For the applicable technical requirements see annex A, chapter 6.4 “abstract from R117-1, edition
+2007 (E) with requirements relevan

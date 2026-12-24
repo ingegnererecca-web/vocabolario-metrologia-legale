@@ -8,7 +8,46 @@
   "ambiti": [
     "Carburanti e liquidi"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "welmec-guida-10-4",
+      "riferimento": "2 Definitions, abbreviations and symbols, voce \"Conversion Factor\"",
+      "pagina": 7,
+      "estratto_fonte": {
+        "prima": "device, employing electronic components and having a recognizable function of its own. (T.5.2 OIML R117) Electronic component The smallest physical entity which uses electron or hole conduction in semiconductors, gases, or in a vacuum (T.5.3 OIML R117). Conversion device A device which automatically converts: ▪ the volume measured at metering conditions into a volume at base conditions, or into a mass ▪ and/or the measured mass into volume at metering conditions and/or the volume at base conditions, by taking account of the characteristics of the liquid (temperature, pressure, density, relative density...) measured using associated measuring instruments, or stored in a memory.",
+        "definizione": "Conversion Factor The quotient of the volume at base conditions, or of the mass, to the volume at metering conditions is referred to as \"conversion factor\" (T.1.12 of OIML R117).",
+        "dopo": "Metering conditions / Measuring conditions The conditions of the liquid of which the volume is to be measured, at the point of measurement (example: temperature and pressure of the measured liquid). (OIML R117, T.1.13) Base conditions (OIML R117, T1.14) The specified conditions to which the measured volume of liquid is converted (example: base temperature and base pressure). Notes: 1) Metering and base conditions (which refer only to the volume of liquid to be measured or indicated) should not be confused with the “rated operating conditions” and “reference conditions” which apply to influence quantities. 2) The values chosen as base conditions should preferably be 15 °C or 20 °C, and 101325",
+        "posizione_caratteri": [
+          14029,
+          14208
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "Conversion Factor The quotient of the volume at base conditions, or of the mass, to the volume at metering conditions is referred to as \"conversion factor\" (T.1.12 of OIML R117).",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Fattore di conversione Il quoziente tra il volume alle condizioni di base, oppure la massa, e il volume alle condizioni di misura è chiamato “fattore di conversione” (T.1.12 della OIML R117).",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.welmec.org/welmec/documents/guides/10.4/Withdrawn_10.4_Testing_of_Electronic_Calculators_with_Conversion_Function_and_Devices.pdf",
+        "sha256_documento": "ee9d9e4e6c2a0e0848cf008cf7787cb44cc9febdf8a7d0aa33ca69e9fea2fb95"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "differenze_tra_fonti": null,
   "termini_collegati": [],
   "approvata_da": null,
@@ -16,6 +55,10 @@
     {
       "quando": "2026-12-22T12:30:00+00:00",
       "cosa": "scheda del verificatore indipendente: termine recuperato dalla fonte; significato_semplice, scopo, importanza, esempi scritti dalla redazione leggendo la definizione ufficiale"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da welmec-guida-10-4 (2 Definitions, abbreviations and symbols, voce \"Conversion Factor\")"
     }
   ],
   "significato_semplice": {
@@ -44,5 +87,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-22"
+  },
+  "termine_tradotto": {
+    "testo": "fattore di conversione",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

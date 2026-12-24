@@ -1,64 +1,286 @@
 {
- "id": "campione-secondario",
- "termine": "campione secondario",
- "termini_altre_lingue": {
-  "en": "secondary measurement standard"
- },
- "sigle": [],
- "ambiti": [
-  "Campioni e materiali di riferimento"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È un campione stabilito per taratura rispetto a un campione primario.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve a diffondere l'unità senza consumare i primari.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T10:44:33+00:00",
-   "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+  "id": "campione-secondario",
+  "termine": "campione secondario",
+  "termini_altre_lingue": {
+    "en": "secondary measurement standard"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-17T21:17:42+00:00",
-   "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  }
- ],
- "esempi": {
-  "voci": [
-   "Un peso da 1 kg tarato per confronto con il campione primario nazionale di massa è un campione secondario."
+  "sigle": [],
+  "ambiti": [
+    "Campioni e materiali di riferimento"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Porta il valore del campione primario fino ai laboratori e agli strumenti di tutti i giorni, così che le misure restino collegate al riferimento.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "secondary standard"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 5.5",
+      "pagina": 67,
+      "estratto_fonte": {
+        "prima": "or created as an artifact, chosen by convention EXAMPLE 1 Primary measurement standard of amount-of-substance concentration prepared by dissolving a known amount of substance of a chemical component to a known volume of solution. EXAMPLE 2 Primary measurement standard for pressure based on separate measurements of force and area. EXAMPLE 3 Primary measurement standard for isotope amount-of-substance ratio measurements, prepared by mixing known amount-of-substances of specified isotopes. EXAMPLE 4 Triple-point-of-water cell as a primary measurement standard of thermodynamic temperature. EXAMPLE 5 The international prototype of the kilogram as an artifact, chosen by convention.",
+        "definizione": "5.5 (6.5) secondary measurement standard secondary standard measurement standard established through calibration with respect to a primary measurement standard for a quantity of the same kind NOTE 1 Calibration may be obtained directly between a primary measurement standard and a secondary measurement standard, or involve an intermediate measuring system calibrated by the primary measurement standard and assigning a measurement result to the secondary measurement standard. NOTE 2 A measurement standard having its quantity value assigned by a ratio primary reference measurement procedure is a secondary measurement standard.",
+        "dopo": "5.6 (6.6) reference measurement standard reference standard measurement standard designated for the calibration of other measurement standards for quantities of a given kind in a given organization or at a given location 5.7 (6.7) working measurement standard working standard measurement standard that is used routinely to calibrate or verify measuring instruments or measuring systems NOTE 1 A working measurement standard is usually calibrated with respect to a reference measurement standard. NOTE 2 In relation to verification, the terms “check standard” or “control standard” are also sometimes used. 5.8 (6.9) travelling measurement standard travelling standard measurement stand",
+        "posizione_caratteri": [
+          106913,
+          107544
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "5.5 (6.5) secondary measurement standard secondary standard measurement standard established through calibration with respect to a primary measurement standard for a quantity of the same kind",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "(6.5) campione di misura secondario campione di misura secondario standard stabilito attraverso la taratura rispetto a un campione di misura primario per una quantità dello stesso tipo",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-d022",
+      "riferimento": "voce 3.15",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "highest metrological qualities in a specific field. 3.12. Procedure The set of written directions necessary to use a method effectively. 3.13. Reference material A material or substance one or more properties of which are sufficiently well established to be used for the calibration of an apparatus, the assessment of a measurement method, or for assigning values to materials. 3.14. Repeatability The closeness of the agreement between the results of successive measurements of the same quantity of a pollutant carried out by the same instrument and under the same conditions of use within a relatively short period of time. Repeatability is synonymous with the term \"precision\" for an instrument.",
+        "definizione": "3.15. Secondary standard A measurement standard whose value is fixed by direct comparison with a primary standard. Note: Most instrument calibrations are performed using secondary standards.",
+        "dopo": "3.16. Statistical control (of measurement) A means for determining whether the results of measurements using a method, instrument or process over a relatively long time interval are within specified limits established by taking into account the uncertainty and error of measurement. 3.17. Traceability The property of a result of a measurement whereby it can be related to appropriate standards through an unbroken chain of comparisons. 4. Compound specific instruments 4.1. General description 4.1.1 A compound specific instrument is designed and calibrated to identify and quantify a specific compound or class of compounds in either gaseous or vapor form in the environment. Toxic gas",
+        "posizione_caratteri": [
+          17858,
+          18049
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.15. Secondary standard A measurement standard whose value is fixed by direct comparison with a primary standard.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Campione secondario A campione di misura il cui valore è fissato dal confronto diretto con un campione primario.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d022-e91.pdf",
+        "sha256_documento": "70f42b294053e84dc653c57e2dff3ba638fef0cb5d7e9259586fad7c726c48a0"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "uk-wma-1985",
+      "riferimento": "section 94(1), voce \"secondary standard\"",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "n 4 above; “ mark ” includes label; “ occupier ”, in relation to any stall, vehicle, ship or aircraft or in relation to the use of any place for any purpose, means the person for the time being in charge of the stall, vehicle, ship or aircraft or, as the case may be, the person for the time being using that place for that purpose; [ F8 “ packaged goods regulations ” means the Weights and Measures (Packaged Goods) Regulations 2006; ] “ premises ”, except in section 45 above, includes any place and any stall, vehicle, ship or aircraft; “ pre-packed ” means made up in advance ready for retail sale in or on a container; “ prescribed ” means prescribed by the Secretary of State by regulations’",
+        "definizione": "“ secondary standard ” means a standard maintained under section 3(2) above;",
+        "dopo": "“ ship ” includes any boat and any other description of vessel used in navigation; “ stamp ” means [ F9 , subject to section 15A(4) above, ] a mark for use as evidence of the passing of weighing or measuring equipment as fit for use for trade, whether applied by impressing, casting, engraving, etching, branding, or otherwise, and cognate expressions shall be construed accordingly; F10 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . F10 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . “ tertiary standard ” means a standard maintained under section 3(3) above; “ testing equipment ” means testing equipment maintained under section 5 above; “ United Kingdom primar",
+        "posizione_caratteri": [
+          7540,
+          7617
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "“ secondary standard ” means a standard maintained under section 3(2) above;",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "\" campione secondario \" indica un campione conservato ai sensi della sezione 3(2) che precede;",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:14+00:00",
+        "esito": "superata",
+        "url": "https://www.legislation.gov.uk/ukpga/1985/72/section/94/data.htm",
+        "sha256_documento": "3692809244c4ac264e20f9e13cef913a6b3c0436bce7278ed7380d65e3d27901"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È un campione stabilito per taratura rispetto a un campione primario.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "scopo": {
+    "testo": "Serve a diffondere l'unità senza consumare i primari.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T10:44:33+00:00",
+      "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-17T21:17:42+00:00",
+      "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 5.5)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d022 (voce 3.15)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da uk-wma-1985 (section 94(1), voce \"secondary standard\")"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "esempi": {
+    "voci": [
+      "Un peso da 1 kg tarato per confronto con il campione primario nazionale di massa è un campione secondario."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "importanza": {
+    "testo": "Porta il valore del campione primario fino ai laboratori e agli strumenti di tutti i giorni, così che le misure restino collegate al riferimento.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "secondary standard"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.347,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "attraverso",
+          "quantita",
+          "rispetto",
+          "stabilito",
+          "standard",
+          "stesso",
+          "taratura",
+          "tipo"
+        ],
+        "solo_nella_seconda": [
+          "confronto",
+          "diretto",
+          "fissato",
+          "valore"
+        ],
+        "termine": "campione-secondario",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 5.5",
+        "fonte_2": "oiml-d022",
+        "riferimento_2": "voce 3.15",
+        "categoria_1": "jcgm",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.179,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "attraverso",
+          "misura",
+          "primario",
+          "quantita",
+          "rispetto",
+          "stabilito",
+          "standard",
+          "stesso",
+          "taratura",
+          "tipo"
+        ],
+        "solo_nella_seconda": [
+          "conservato",
+          "indica",
+          "precede",
+          "sensi",
+          "sezione"
+        ],
+        "termine": "campione-secondario",
+        "fonte_1": "jcgm-200-2012",
+        "riferimento_1": "voce 5.5",
+        "fonte_2": "uk-wma-1985",
+        "riferimento_2": "section 94(1), voce \"secondary standard\"",
+        "categoria_1": "jcgm",
+        "categoria_2": "estero",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.244,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "confronto",
+          "diretto",
+          "fissato",
+          "misura",
+          "primario",
+          "valore"
+        ],
+        "solo_nella_seconda": [
+          "conservato",
+          "indica",
+          "precede",
+          "sensi",
+          "sezione"
+        ],
+        "termine": "campione-secondario",
+        "fonte_1": "oiml-d022",
+        "riferimento_1": "voce 3.15",
+        "fonte_2": "uk-wma-1985",
+        "riferimento_2": "section 94(1), voce \"secondary standard\"",
+        "categoria_1": "oiml",
+        "categoria_2": "estero",
+        "verificate": true
+      }
+    ]
+  }
 }

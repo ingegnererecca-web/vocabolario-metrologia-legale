@@ -8,7 +8,84 @@
   "ambiti": [
     "Errori e tolleranze"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d022",
+      "riferimento": "voce 3.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "nd is expressed as a time-weighted average (TWA) over an eight-hour workday. Several other terms synonymous with MAC, including \"threshold limit value\" (TLV) and \"permissible exposure limit\" (PEL), are frequently used in national regulations and recommendations. It should be noted that EL values may vary significantly because each one may be based on different toxicological, epidemiological, chemical and regulatory considerations [9-11]. 3. Terminology Note: A primary source of definitions of terms used in metrology is reference [12]. A list of abbreviations used in this Document is given in Annex A. These abbreviations are principally associated with measurements, instruments, and devices.",
+        "definizione": "3.1. Accuracy The closeness of the agreement between the result of a measurement and the conventional true value of the measurand.",
+        "dopo": "3.2. Calibration The set of operations which establish, under specified conditions, the relationship between values indicated by a measuring instrument or measuring system and the corresponding known values of a measurand. 3.3. Certified reference material A reference material one or more properties of whose property values are certified by a technically valid procedure, accompanied by or traceable to a certificate or other documentation which is issued by a certifying body [13, 14]. 3.4. Control charts for an instrument Graphical plots of test results from the same or similar samples or processes with respect to time or a sequence of such measurements, together with the limits within which",
+        "posizione_caratteri": [
+          14054,
+          14198
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1. Accuracy The closeness of the agreement between the result of a measurement and the conventional true value of the measurand.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Accuratezza La vicinanza dell'accordo tra il risultato di una misura e il vero valore convenzionale della misura.",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:13+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d022-e91.pdf",
+        "sha256_documento": "70f42b294053e84dc653c57e2dff3ba638fef0cb5d7e9259586fad7c726c48a0"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r123",
+      "riferimento": "voce 3.1",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "es of ambient air at waste and industrial sites. 2.2 For successful applications, complete instructions shall be available for operating and testing an instrument’s performance before and after field measurements. These instruments are expected to be operated by persons having a variety of backgrounds in education, training and skills. 2.3 For qualitative and quantitative analysis, XRF spectrometers should be calibrated with reference standards although generic site samples may be used to check or calibrate them. An instrument’s performance and calibration should be checked periodically especially after maintenance and repair or when used under extreme environmental conditions. 3 Terminology",
+        "definizione": "3.1 Accuracy Closeness of the agreement between the result of a measurement and a true value of the measurand.",
+        "dopo": "3.2 Detection limit Concentration of an element which provides an output signal equivalent to three times the standard deviation of the background. It is the minimum quantity of an element that can be detected. For this Recommendation, it may be derived from the statistical variation in the background using the following equation: D= 3 (B/t)1/2/S where: D = detection limit (unit of concentration); B = background (counts per second); t = measurement time (seconds); S = sensitivity (counts per second per unit of concentration). Note: When applied in a measurement method or for an analysis, the limit of quantitation of the instrument is an important parameter. It is defined as being a value equ",
+        "posizione_caratteri": [
+          7804,
+          7916
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.1 Accuracy Closeness of the agreement between the result of a measurement and a true value of the measurand.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Accuratezza Grado di concordanza tra il risultato di una misurazione e un valore vero del misurando.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:13+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r123-e97.pdf",
+        "sha256_documento": "c14f606b327c6c59ac9c9872b967874a82ab6f1661adf2e17b492a66bba83119"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È il grado di concordanza tra il risultato di una misura e il valore vero della grandezza misurata.",
     "etichetta": "spiegazione della redazione",
@@ -32,6 +109,18 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d022 (voce 3.1)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r123 (voce 3.1)"
+    },
+    {
+      "quando": "2026-12-24T00:08:17+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -55,5 +144,35 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:17+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.321,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "accordo",
+          "convenzionale",
+          "dell",
+          "misura",
+          "vicinanza"
+        ],
+        "solo_nella_seconda": [
+          "concordanza",
+          "grado",
+          "misurando",
+          "misurazione"
+        ],
+        "termine": "accuracy",
+        "fonte_1": "oiml-d022",
+        "riferimento_1": "voce 3.1",
+        "fonte_2": "oiml-r123",
+        "riferimento_2": "voce 3.1",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

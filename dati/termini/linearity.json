@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-d025",
+      "riferimento": "voce 2.3",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ere: K max is the maximum K-factor over a designated linear range, and K min is the minimum K-factor over the same linear range. The K-factor may change in line with pressure and thermal effects on the body of the meter (see 4.5). The manufacturer of the meter should be consulted on the difference, if any, of the K-factor between liquid and gas, and between pipe schedules of the adjacent pipe. Note: The K-factor is the function of the Reynolds number. In this Document all the characteristics are given in relation to the Reynolds number. However, in legal metrology the characteristics are normally given in relation to the flowrate, which can be obtained from the Reynolds number.",
+        "definizione": "2.3 Linearity Linearity, L, refers to the constancy of the K-factor over a specific range, either defined by the pipe Reynolds number or by the flowrate (see Figure 3). This linear range is usually specified by a band defined by maximum and minimum K-factors, within which the K-factor is assumed to be equal to K mean . In equation form, linearity is defined as: K max −K L=± min×100% 2×K mean The upper and lower limits of this range can be specified by the manufacturer either as a maximum and minimum Reynolds number range or as a flowrate range of a specified fluid and other meter design limitations such as fluid velocity profile, viscosity, density, pressure, temperature or installation effects (see clause 5).",
+        "dopo": "2.4 Meter accuracy When a complete meter is tested as one unit the following formula applies: I−V for the complete meter: E meter = ×100% V When the test is divided into separate transducer and calculator/indicator tests, the following formulae apply: N for the transducer: K tran = V N for the calculator/indicator: K calc = I K tran for the meter: E meter = −1 ×100% ( ) K calc where: I is the meter reading in terms of volume, V is the reading of volumetric measure (volume swept through the transducer), N is the number of factored pulses transmitted from the transducer, K tran is the calibration constant for the transducer, K calc is the calibration constant for the calculator/indicator, and",
+        "posizione_caratteri": [
+          6633,
+          7353
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.3 Linearity Linearity, L, refers to the constancy of the K-factor over a specific range, either defined by the pipe Reynolds number or by the flowrate (see Figure 3). This linear range is usually specified by a band defined by maximum and minimum K-factors, within which the K-factor is assumed to be equal to K mean . In equation form, linearity is defined as: K max −K L=± min×100% 2×K mean The upper and lower limits of this range can be specified by the manufacturer either as a maximum and minimum Reynolds number range or as a flowrate range of a specified fluid and other meter design limitations such as fluid velocity profile, viscosity, density, pressure, temperature or installation effects (see clause 5).",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Linearity Linearity, L, si riferisce alla costanza del K-factor su una gamma specifica, sia definita dal numero del tubo Reynolds o dalla portata (vedi Figura 3). Questa gamma lineare è di solito specificata da una banda definita da massimi e minimi K-factors, all'interno del quale si presume che il K-factor sia uguale a K media . In forma di equazione, la linearità è definita come: K max −K L=± min×100% 2×K media I limiti superiori e inferiori di questa gamma possono essere specificati dal fabbricante sia come range di numero massimo che minimo di Reynolds o come gamma di portate di un determinato fluido e di altri limiti di progettazione di misura come profilo di velocità del fluido, viscosità, densità, pressione, temperatura o effetti di installazione (vedere clausola 5).",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma) con correzione automatica delle parole di metrologia",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_d/d025-e10.pdf",
+        "sha256_documento": "8a5aa676abe9949cfc5d1222fb49527109c675dfe80a8a1d013cfb7a655b0683"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Indica quanto il fattore K del misuratore resta costante in un certo campo, definito dal numero di Reynolds nella tubazione o dalla portata.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-d025 (voce 2.3)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "linearità",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

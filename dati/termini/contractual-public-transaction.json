@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g022",
+      "riferimento": "voce 2.2.16.2",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ng energy, terminating the delivery/reception, presenting the information relevant to the process to the customer, transmitting and receiving acknowledgement of receipt of any relevant information 2.2.16 transaction types Three types of transaction are recognised. A single EVSE may participate in more than one type of transaction: 2.2.16.1 ad hoc public transaction transaction for which a recharging service is available to an end user without the need for that end user to register, conclude a written agreement, or enter into a longer-lasting commercial relationship with the operator of that recharging point or with a charging network service provider, beyond the mere purchase of the service",
+        "definizione": "2.2.16.2 contractual public transaction transaction for which a recharging service is only available to an end user who has concluded in advance a written agreement, or entered into a longer-lasting commercial relationship with the operator of that recharging point or with a charging network service provider",
+        "dopo": "2.2.16.3 contractual private (single user) transactions transaction for which the use of the EVSE is limited to a single user who has concluded in advance a written agreement, or entered into a longer-lasting commercial relationship with the operator of that recharging point or with a charging network service provider. In this type of transaction, charges may be made based on the total energy consumed over an extended billing period 2.3 Metrological characteristics 2.3.1 current, I value of the electrical current flowing to or from the EVSE through the connection point. For AC EVSE, the value is the RMS value of the current. For DC EVSE, the value is the average value of the cur",
+        "posizione_caratteri": [
+          20194,
+          20504
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.2.16.2 contractual public transaction transaction for which a recharging service is only available to an end user who has concluded in advance a written agreement, or entered into a longer-lasting commercial relationship with the operator of that recharging point or with a charging network service provider",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "transazione pubblica contrattuale per la quale un servizio di ricarica è disponibile solo a un utente finale che ha concluso in anticipo un accordo scritto, o ha stipulato un rapporto commerciale duraturo con l'operatore di quel punto di ricarica o con un fornitore di servizi di rete di ricarica",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g022-e22.pdf",
+        "sha256_documento": "7d2f15b09bd37ba3f155f8db71b85d9ce483cf374ce6af0a8e864be25485b8a2"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È una ricarica di veicolo elettrico disponibile solo per alcuni utenti. Devono aver firmato prima un accordo o avere un rapporto commerciale stabile con chi gestisce il punto di ricarica o la rete.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g022 (voce 2.2.16.2)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "transazione pubblica contrattuale",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

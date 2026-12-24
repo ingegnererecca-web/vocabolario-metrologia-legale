@@ -20,7 +20,46 @@
   "ambiti": [
     "Errori e incertezza"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008-annex-c",
+      "riferimento": "Annex C, voce \"Covariance matrix\"",
+      "pagina": 59,
+      "estratto_fonte": {
+        "prima": "ence. The covariance of random variables y and z is defined by cov ( y,z ) =cov ( z, y ) = E { ⎡y−E ( y ) ⎤⎡z−E ( z ) ⎤ } ⎣ ⎦⎣ ⎦ which leads to cov ( y,z ) =cov ( z, y ) = ( y−µ )( z−µ ) p ( y,z ) dy dz y z ∫∫ = ( y,z ) dy dz−µµ y z ∫∫yzp where p(y, z) is the joint probability density function of the two variables y and z. The covariance cov(y, z) [also denoted by υ(y, z)] may be estimated by s(y, z) obtained from n independent pairs of simultaneous i i observations y and z of y and z, i i n 1 s ( y ,z ) = ( y − y )( z − z ) i i ∑ j j n−1 j=1 where n 1 y = ∑y i n i=1 and n 1 z = ∑z i n i=1 NOTE The estimated covariance of the two means y and z is given by s(y,z)=s(y,z i i ) n.",
+        "definizione": "C.3.5 Covariance matrix For a multivariate probability distribution, the matrix V with elements equal to the variances and covariances of the variables is termed the covariance matrix. The diagonal elements, υ(z, z) ≡ σ2(z) or s(z, z) ≡ s2(z), are i i i the variances, while the off-diagonal elements, υ(y, z) or s(y, z), are the covariances. i i",
+        "dopo": "C.3.6 Correlation coefficient The correlation coefficient is a measure of the relative mutual dependence of two variables, equal to the ratio of their covariances to the positive square root of the product of their variances. Thus υ ( y,z ) υ ( y,z ) ρ ( y,z ) = ρ ( z, y ) = = υ υ σ ( y ) σ ( z ) ( y, y ) ( z,z ) with estimates s ( y ,z ) s ( y ,z ) i i i i r ( y ,z ) =r ( z , y ) = = i i i i ( ) ( ) s ( y ) s ( z ) s y i , y i s z i ,z i i i The correlation coefficient is a pure number such that −1 ρ +1 or −1 r(y , z ) +1. u u u i i u NOTE 1 Because ρ and r are pure numbers in the range −1 to +1 inclusive, while covariances are usually quantities with inconvenient physical dimensions and ma",
+        "posizione_caratteri": [
+          14767,
+          15114
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "C.3.5 Covariance matrix For a multivariate probability distribution, the matrix V with elements equal to the variances and covariances of the variables is termed the covariance matrix. The diagonal elements, υ(z, z) ≡ σ2(z) or s(z, z) ≡ s2(z), are i i i the variances, while the off-diagonal elements, υ(y, z) or s(y, z), are the covariances. i i",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "C.3.5 Matrice di covarianza Per una distribuzione di probabilità multivariata, la matrice V con elementi uguali alle varianze e alle covarianze delle variabili è definita la matrice di covarianza. Gli elementi diagonali, υ(z, z) ≡ σ2(z) o s(z, z) ≡ s2(z), sono i i i i i le variazioni, mentre gli elementi off-diagonali, υ (y, z) o s(y, z), sono le covarianze. I",
+        "etichetta": "traduzione automatica di servizio, non ufficiale",
+        "autore": "Argos Translate (programma, senza revisione umana)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Tabella quadrata che raccoglie le varianze (sulla diagonale) e le covarianze (fuori diagonale) di più variabili.",
     "etichetta": "spiegazione della redazione",
@@ -54,6 +93,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008-annex-c (Annex C, voce \"Covariance matrix\")"
     }
   ],
   "esempi": {

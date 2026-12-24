@@ -1,0 +1,153 @@
+### LUNGHEZZA 102565 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+Continuous totalizing automatic weighing instruments
+Instruments de pesage totalisateurs continus à fonctionnement automatique
+I NTERNATIONAL
+R ECOMMENDATION
+(belt weighers).
+Part 2: Test procedures
+(peseuses sur bande).
+Partie 2: Procédures d’essais
+)E(
+4102
+noitidE
+2-05
+R
+LMIO
+OIML R 50-2
+Edition 2014 (E)
+ORGANISATION INTERNATIONALE
+DE MÉTROLOGIE LÉGALE
+INTERNATIONAL ORGANIZATION
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ............................................................................................................................... 5
+1 Examination for type approval ........................................................................................... 6
+1.1 Documentation ....................................................................................................................... 6
+1.2 Compare construction with documentation ........................................................................... 6
+1.3 Metrological characteristics ................................................................................................... 6
+1.4 Technical requirements .......................................................................................................... 6
+1.5 Functional requirements......................................................................................................... 6
+2 Examination for initial verification .................................................................................... 6
+2.1 Compare construction with documentation ........................................................................... 6
+2.2 Descriptive markings ............................................................................................................. 6
+2.3 Sealing and verification marks ............................................................................................... 6
+3 General requirements for equipment under test (EUT) ................................................... 6
+3.1 Power supply stabilizing time ................................................................................................ 6
+3.2 Zero-setting ............................................................................................................................ 7
+3.3 Temperature ........................................................................................................................... 7
+3.4 Recovery ................................................................................................................................ 7
+3.5 Warm-up time ........................................................................................................................ 7
+3.6 Automatic zero-setting ........................................................................................................... 7
+3.7 Evaluation of error ................................................................................................................. 7
+4 Test program ........................................................................................................................ 8
+4.1 Type evaluation ...................................................................................................................... 8
+4.2 Initial verification................................................................................................................... 8
+5 Metrological performance tests .......................................................................................... 8
+5.1 General conditions ................................................................................................................. 8
+5.2 Warm-up time test.................................................................................................................. 9
+5.3 Product tests control method .................................................................................................. 9
+5.4 Simulation tests with static load ............................................................................................ 9
+6 Additional functionality..................................................................................................... 11
+6.1 Agreement between multiple indicating devices ................................................................. 11
+6.2 Adjustments in automatic operating mode........................................................................... 11
+6.3 Securing of components and pre-set controls ...................................................................... 11
+6.4 Totalization indicating and printing devices ........................................................................ 11
+6.5 Retention of total load value after power supply failure ...................................................... 11
+6.6 DC mains voltage or battery voltage variations ................................................................... 12
+7 Influence factors and disturbance tests during type evaluation .................................... 12
+7.1 General ................................................................................................................................. 12
+7.2 Influence factor tests ............................................................................................................ 13
+7.3 Disturbances ......................................................................................................................... 22
+8 Metrological characteristics .............................................................................................. 31
+8.1 Repeatability ........................................................................................................................ 31
+8.2 Discrimination of the totalization indicating device ............................................................ 31
+8.3 Discrimination of the totalization indicating device used for zero totalization ................... 32
+8.4 Stability of zero .................................................................................................................... 32
+9 In-situ tests .......................................................................................................................... 33
+9.1 Maximum permissible errors on checking of zero ............................................................... 33
+[[PAGINA 4]]
+10 In-situ product tests ........................................................................................................... 34
+10.1 General ................................................................................................................................. 34
+10.2 Control method .................................................................................................................... 34
+10.3 Product tests ......................................................................................................................... 35
+Annex A – Additional examinations and tests for software-controlled
+digital devices and instruments ...................................................................... 37
+Annex B – Equipment under test ..................................................................................... 40
+Annex C – Durability testing requirements ..................................................................... 42
+Annex D – Bibliography .................................................................................................... 43
+[[PAGINA 5]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental
+organization whose primary aim is to harmonize the regulations and metrological controls applied by
+the national metrological services, or related organizations, of its Member States. The main categories
+of OIML publications are:
+▪ International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify
+methods and equipment for checking their conformity. OIML Member States shall implement
+these Recommendations to the greatest possible extent;
+▪ International Documents (OIML D), which are informative in nature and which are
+intended to harmonize and improve work in the field of legal metrology;
+▪ International Guides (OIML G), which are also informative in nature and which are
+intended to give guidelines for the application of certain requirements to legal metrology; and
+▪ International Basic Publications (OIML B), which define the operating rules of the various
+OIML structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Project Groups linked to
+Technical Committees or Subcommittees which comprise representatives from the Member States.
+Certain international and regional institutions also participate on a consultation basis. Cooperative
+agreements have been established between the OIML and certain institutions, such as ISO and the
+IEC, with the objective of avoiding contradictory requirements. Consequently, manufacturers and
+users of measuring instruments, test laboratories, etc. may simultaneously apply OIML publications
+and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English
+(E) and translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and
+periodically commissions legal metrology experts to write Expert Reports (OIML E). Expert
+Reports are intended to provide information and advice, and are written solely from the viewpoint of
+their author, without the involvement of a Technical Committee or Subcommittee, nor that of the
+CIML. Thus, they do not necessarily represent the views of the OIML.
+This publication - reference OIML R 50-2, Edition 2014 - was developed by Project Group 7 of
+OIML TC 9/SC 2 Automatic weighing instruments. It was approved for final publication by the
+International Committee of Legal Metrology in 2014 and will be submitted to the International
+Conference of Legal Metrology in 2016 for formal sanction.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 6]]
+Continuous totalizing automatic weighing instruments (belt weighers)
+Part 2 – Test procedures
+1 Examination for type approval
+1.1 Documentation (R 50-1, 6.1.1)
+Review the documentation that is submitted, including necessary photographs, drawings, relevant
+technical specifications of main components, etc. to determine whether it is adequate and correct.
+Consider the operational manual.
+1.2 Compare construction with documentation
+Examine the various devices of the instrument to ensure compliance with the documentation.
+1.3 Metrological characteristics
+Note the metrological characteristics according to the test report format in R 50-3 [24].
+1.4 Technical requirements
+Check for conformity with the technical requirements using the checklist given in the test report
+format in R 50-3 [24].
+1.5 Functional requirements
+Check for conformity with the functional requirements using the checklist given in the test report
+format in R 50-3 [24].
+2 Examination for initial verification
+2.1 Compare construction with documentation
+Examine the instrument for conformity with the approved type.
+2.2 Descriptive markings (R 50-1, 4.9)
+Check the descriptive markings according to the checklist given in the test report format in R 50-3
+[24].
+2.3 Sealing and verification marks (R 50-1, 4.3 and R 50-1, 4.10)
+Check the arrangements for sealing and verification marks according to the checklist given in the test
+report format in R 50-3 [24].
+3 Genera

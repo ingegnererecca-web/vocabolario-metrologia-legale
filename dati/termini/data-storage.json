@@ -6,7 +6,46 @@
   },
   "sigle": [],
   "ambiti": [],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r134-1",
+      "riferimento": "voce T.2.6.6",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "INA 9]] T.2.6.4 Device-specific parameter Legally relevant parameter with a value that depends on the individual instrument. Such parameters comprise calibration parameters (e.g. span adjustments or corrections) and configuration parameters (e.g. maximum capacity, minimum capacity, units of measurement, etc.). They are adjustable or selectable only in a special operational mode of the instrument. They may be classified as those that should be secured (unalterable) and those that may be accessed (settable parameters) by an authorized person. T.2.6.5 Software identification Sequence of readable characters of software that is inextricably linked to the software (e.g. version number, checksum).",
+        "definizione": "T.2.6.6 Data storage Storage used for keeping data ready after completion of the measurement for later legally relevant purposes.",
+        "dopo": "T.2.7 Communication interface Electronic, optical, radio or other hardware or software interface that enables information to be automatically passed between instruments and modules. T.2.8 User interface Interface that enables information to be passed between a human user and the instrument or its hardware or software components, e.g. switch, keyboard, mouse, display, monitor, printer, touch screen, etc. T.2.9 Protective interface Interface that prevents the introduction of any data into the data processing device of the instrument which may: ▪ display data that are not clearly defined and that could be taken as being a measurement result; ▪ falsify displayed, processed or stored measurement",
+        "posizione_caratteri": [
+          20850,
+          20980
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.2.6.6 Data storage Storage used for keeping data ready after completion of the measurement for later legally relevant purposes.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Memorizzazione dei dati Memoria usata per conservare i dati, dopo la fine della misurazione, per successivi scopi legalmente rilevanti.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:15+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r134-1-e06.pdf",
+        "sha256_documento": "0a5a4457f19edf4a85cc722239f0615c50e788e923604b3628f48b65089958a3"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la memoria in cui si conservano i dati dopo la misura, perché restino disponibili per usi successivi importanti per la legge.",
     "etichetta": "spiegazione della redazione",
@@ -40,6 +79,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r134-1 (voce T.2.6.6)"
     }
   ],
   "esempi": {
@@ -49,5 +92,12 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "termine_tradotto": {
+    "testo": "Memorizzazione dei dati",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
   }
 }

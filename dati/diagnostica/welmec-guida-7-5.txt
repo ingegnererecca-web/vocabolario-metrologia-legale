@@ -1,0 +1,377 @@
+### LUNGHEZZA 21226 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+WELMEC 7.5
+2020
+Software in NAWIs
+(Non-automatic Weighing Instruments Directive
+2014/31/EU)
+For information:
+This guide is available to the Working Group Measuring
+Instruments for future reference on the Europa Website.
+[[PAGINA 2]]
+WELMEC is cooperation between the legal metrology authorities of the
+Member States of the European Union and EFTA.
+This document is one of a number of Guides published by WELMEC to
+provide guidance to manufacturers of measuring instruments and to
+Notified Bodies responsible for conformity assessment of their products.
+The Guides are purely advisory and do not themselves impose any
+restrictions or additional technical requirements beyond those
+contained in relevant EU Directives.
+Alternative approaches may be acceptable, but the guidance provided
+in this document represents the considered view of WELMEC as to the
+best practice to be followed.
+Published by:
+WELMEC Secretariat
+E-mail: secretary@welmec.org
+Website: www.welmec.org
+[[PAGINA 3]]
+Contents
+(Non-automatic Weighing Instruments Directive 2014/31/EU) 1
+Introduction ............................................................................................................................................ 4
+1 Preliminary Remarks ....................................................................................................................... 5
+2 Considerations for converting between NAWI and AWI applications ............................................ 6
+3 Comparison of EN 45501:2015 to WELMEC Guide 7.2 (2019) ....................................................... 9
+3.1 Type P 9
+3.2 Type U 11
+3.3 Extension L: Long term storage of measurement data 13
+3.4 Extension T: Data transmission 15
+3.5 Extension S: Software Separation 16
+3.6 Extension D: Download of Legally Relevant Software 17
+4 Revision History ............................................................................................................................ 18
+[[PAGINA 4]]
+Introduction
+This document is intended to provide guidance on the software requirements in
+accordance with the Non-automatic Weighing Instruments Directive (NAWID)
+2014/31/EU.
+Produced by the WELMEC cross-sectional group WG2-WG7, the guidance provided in
+this document is based on the 17th resolution of the 33rd WELMEC Committee meeting
+2017. There, the WELMEC Committee emphasised the fact that the software-related
+Essential Requirements of NAWIs could be fully covered by a subset of the softwarerelated Essential Requirements of the Measuring Instruments Directive (MID)
+(2014/32/EU).
+The cross-sectional group conducted a comparison between the harmonised standard
+used to assess the NAWID software requirements (EN 45501:2015) and the guide used
+to assess the Measuring Instruments Directive (MID) (2014/32/EU) software
+requirements, WELMEC Guide 7.2 (2019). References to WELMEC Guide 7.2 were
+made when it was deemed that the harmonised standard does not, or only partially covers
+the NAWID software-related Essential Requirements.
+The right-hand column in section 3 specifies whether EN 45501:2015 covers, partially
+covers or does not cover the requirements of WELMEC Guide 7.2. When partially
+covered, the column specifies the requirements in WELMEC Guide 7.2 that are not
+included in EN 45501:2015. Notes have also been added to specify the requirements in
+EN 45501:2015 that are not covered by WELMEC Guide 7.2.
+The Guide can also be used to convert NAWI software evaluations into AWI evaluations,
+and vice-versa. The tables in section 2 identify what additional requirements must be met
+to allow the conversion.
+[[PAGINA 5]]
+1 Preliminary Remarks
+The following main points are not fully addressed in EN 45501:2015:
+- Software separation for embedded systems:
+WELMEC Guide 7.2 (2019) Type P and Extension S requirements apply
+- Download of legally relevant software:
+WELMEC Guide 7.2 (2019) Extension D requirements apply
+- Transmission to external devices:
+WELMEC Guide 7.2 (2019) Extension T requirements apply
+- Operating systems (non-embedded systems):
+WELMEC Guide 7.2 (2019) requirement U6 applies
+In EN 45501:2015, “interface” includes user/software/hardware/communication
+interfaces.
+When references to WELMEC Guide 7.2 (2019) are made, Risk Class B should be
+considered for instruments with embedded software and Risk Class C for other
+instruments.
+The definition of embedded system is more restrictive in EN 45501:2015 than Type P is
+in WELMEC Guide 7.2 (2019):
+WELMEC Guide 7.2
+EN 45501:2015 Software type
+(2019)
+Embedded software (5.5.1) Embedded software
+Programmable or loadable
+software with no access to
+Type P
+the operating system
+and/or programs possible
+Programmable or loadable
+for the user
+software (5.5.2)
+Programmable or loadable
+software with access to the
+Type U
+operating system and/or
+programs for the user
+[[PAGINA 6]]
+2 Considerations for converting between NAWI and AWI
+Software complies with EN 45501:2015; to comply with WELMEC Guide 7.2 (2019):
+U6: Protection against Acceptable solutions: 5.5.2.2 WELMEC Guide 7.2 requires
+L1: Completeness of Acceptable solutions: - In addition to 5.5.3.2, WELMEC
+applications
+WELMEC Guide 7.2 (2019)
+P1: Documentation Requirements:
+P5: Protection against Requirements:
+accidental or
+unintentional changes
+P7: Parameter Requirements:
+protection
+U5: Protection against Requirements:
+accidental or
+unintentional changes
+intentional changes
+U7: Parameter Requirements:
+protection
+measurement data
+stored
+EN 45501:2015 Additional requirements in
+WELMEC Guide 7.2
+5.5.1 Additional documentation is
+required in WELMEC Guide 7.2:
+b. A description of the
+accuracy of the measuring
+algorithms (e.g. price
+calculation and rounding
+algorithms).
+c. A description of the user
+interface, menus and
+dialogues.
+e. An overview of the system
+hardware, e.g. topology
+block diagram, type of
+computer(s), type of
+network, etc.
+f. The operating manual.
+5.5.1 EN 45501 does not cover
+unintentional changes.
+4.1.2.4 WELMEC Guide 7.2 does not
+have the exception “On a class I
+instrument, devices to adjust
+sensitivity (or span) may remain
+unsecured.”
+WELMEC Guide 7.2 requires
+documentation to “describe the
+device-specific parameters,
+whether they may be set and how
+they are set and how they are
+secured.”
+5.5.2.2.a EN 45501 does not cover
+unintentional changes.
+CRC-32 instead of CRC-16 in EN
+45501
+4.1.2.4 WELMEC Guide 7.2 does not
+have the exception “On a class I
+instrument, devices to adjust
+sensitivity (or span) may remain
+unsecured.”
+WELMEC Guide 7.2 requires
+documentation to “describe the
+device-specific parameters,
+whether they may be set and how
+they are set and how they are
+secured.”
+WELMEC Guide 7.2 requires that
+device-specific parameters be
+stored in secured hardware.
+Guide 7.2 also specifies the data
+field “the date and time of the
+measurement (if applicable)”.
+[[PAGINA 7]]
+WELMEC Guide 7.2 (2019)
+L2: Protection against Requirements:
+accidental or
+unintentional changes
+L5: Confidentiality of Requirements:
+keys
+L7: Automatic storing Requirements:
+T: Data transmission Requirement
+D: Download of Legally Requirement
+Relevant Software
+EN 45501:2015 Additional requirements in
+WELMEC Guide 7.2
+5.5.3.3 EN 45501 does not cover
+unintentional changes.
+- See L5 requirements if keys are
+used
+5.5.3.5 WELMEC Guide 7.2 requires all
+accepted measurements to be
+stored even if intermediary.
+- EN 45501 does not cover
+extension T.
+- EN 45501 does not cover
+extension D.
+[[PAGINA 8]]
+Software complies with WELMEC Guide 7.2 (2019); to comply with EN 45501:2015:
+WELMEC Guide 7.2 (2019)
+P7: Parameter protection Requirements:
+P8: Presentation of Requirements:
+measurement data
+U4: Influence via Requirements:
+communication interface
+U8: Presentation of Requirements:
+measurement data
+EN 45501:2015 Additional requirements in
+EN 45501:2015
+4.1.2.4 EN 45501 specifies that the
+counter in case of “software
+sealing” must be non-resettable
+(4.1.2.4.a).
+5.3.6.1 EN 45501 also requires primary
+indications, as well as
+measurement data, are
+protected against falsification.
+5.3.6. EN 45501 also requires a
+5.5.2.2.a declaration of the completeness
+5.5.2.2.b of the set of commands.
+5.5.2.2.d
+4.11.4 EN 45501 also requires primary
+5.3.6.1 indications, as well as
+measurement data, are
+protected against falsification.
+[[PAGINA 9]]
+3 Comparison of EN 45501:2015 to WELMEC Guide 7.2 (2019)
+3.1 Type P
+WELMEC Guide 7.2 (2019)
+P1: Documentation Requirements:
+P2: Software Requirements:
+identification Validation Guidance:
+Acceptable Solutions:
+P3: Influence via user Requirements:
+interface
+Validation Guidance:
+Acceptable Solutions:
+P4: Influence via Requirements:
+communication interface
+Validation Guidance:
+Acceptable Solutions:
+P5: Protection against Requirements:
+accidental or
+unintentional changes
+Validation Guidance:
+Acceptable Solutions:
+P6: Protection against Requirements:
+intentional changes Validation Guidance:
+Acceptable Solutions:
+EN 45501:2015 Content of WELMEC Guide 7.2
+covered by EN 45501:2015
+5.5.1 Partially covered
+Additional documentation is
+required in WELMEC Guide 7.2:
+b. A description of the
+accuracy of the measuring
+algorithms (e.g. price
+calculation and rounding
+algorithms).
+c. A description of the user
+interface, menus and
+dialogues.
+e. An overview of the system
+hardware, e.g. topology
+block diagram, type of
+computer(s), type of
+network, etc.
+f. The operating manual.
+5.5.1 Covered
+G.1 WELMEC Guide 7.2 validation
+guidance may be used.
+5.5.1 WELMEC Guide 7.2 acceptable
+solution may be used.
+5.5.1 Covered
+4.1.2.4
+G.1 WELMEC Guide 7.2 validation
+G.2.2.1 guidance may be used.
+4.1.2.4 WELMEC Guide 7.2 acceptable
+solution may be used.
+5.5.1 Covered
+4.1.2.4
+5.3.6
+G.1 WELMEC Guide 7.2 validation
+G.2.2.1 guidance may be used.
+4.1.2.4 WELMEC Guide 7.2 acceptable
+solution may be used.
+5.5.1 Partially covered
+EN 45501 does not cover
+unintentional changes.
+G.1 WELMEC Guide 7.2 validation
+guidance may be used.
+- WELMEC Guide 7.2 acceptable
+solution may be used.
+5.5.1 Covered
+G.1 WELMEC Guide 7.2 validation
+guidance for risk class B may be
+used.
+- WELMEC Guide 7.2 acceptable
+solution for risk class B may be
+used.
+[[PAGINA 10]]
+WELMEC Guide 7.2 (2019)
+P7: Parameter protection Requirements:
+Validation Guidance:
+Acceptable Solutions:
+P8: Presentation of Requirements:
+measurement data
+Validation Guidance:
+Acceptable solutions:
+EN 45501:2015 Content of WELMEC Guide 7.2
+covered by EN 45501:2015
+4.1.2.4 Partially covered
+WELMEC Guide 7.2 does not
+have the exception: “On a class I
+instrument, devices to adjust
+sensitivity (or span) may remain
+unsecured.”
+WELMEC Guide 7.2 requires
+documentation to “describe the
+device-specific parameters,
+whether they may be set and how
+they are set and how they are
+secured.”
+Note: EN 45501 specifies that the
+counter in case of “software
+sealing” must be non-resettable
+(4.1.2.4.a).
+- WELMEC Guide 7.2 validation
+guidance may be used.
+4.1.2.4 Event logger in WELMEC Guide
+7.2 may also be used.
+4.11.4 Covered
+5.3.6.1
+Note: EN 45501 also requires
+primary indications, as well as
+measurement data, are protected
+against falsification.
+- WELMEC Guide 7.2 validation
+guidance may be used.
+- WELMEC Guide 7.2 acceptable
+solution may be used.
+[[PAGINA 11]]
+3.2 Type U
+WELMEC Guide 7.2 (2019)
+U1: Documentation Requirements:
+U2: Software Requirements:
+identification Validation Guidance:
+Acceptable solutions:
+U3: Influence via user Requirements:
+interface
+Validation Guidance:
+Acceptable solutions:
+U4: Influence via Requirements:
+communication interface
+Validation Guidance:
+Acceptable solutions:
+U5: Protection against Requirements:
+accidental or
+unintentional changes
+Validation Guidance:
+Acceptable solutions:
+EN 45501:2015 Content of WELMEC Guide 7.2
+covered by EN 45501:2015
+5.5.2.2.d Covered
+5.5.2.2.c Covered
+G.2.4 Covered
+5.5.2.2.c Acceptable solutions in WELMEC
+Guide 7.2 may be used, provided
+the requirements in EN 45501
+5.5.2.2 are met
+5.5.2.2.a Covered
+5.5.2.2.b
+T.2.3.6
+G.2.2.2 See guidance from WELMEC
+G.2.3 applies when Guide 7.2 (U3 2nd bullet point):
+relevant Check the protection 

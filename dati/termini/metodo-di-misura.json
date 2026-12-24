@@ -1,68 +1,203 @@
 {
- "id": "metodo-di-misura",
- "termine": "metodo di misura",
- "termini_altre_lingue": {
-  "en": "measurement method"
- },
- "sigle": [],
- "ambiti": [
-  "Misurazione"
- ],
- "definizioni": [],
- "significato_semplice": {
-  "testo": "È la descrizione generale della sequenza logica di operazioni di una misurazione.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "scopo": {
-  "testo": "Serve a classificare le misure (diretto, differenziale, di sostituzione).",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-16"
- },
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-16T10:44:33+00:00",
-   "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+  "id": "metodo-di-misura",
+  "termine": "metodo di misura",
+  "termini_altre_lingue": {
+    "en": "measurement method"
   },
-  {
-   "quando": "2026-12-17T20:08:09+00:00",
-   "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-17T21:17:42+00:00",
-   "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
-  },
-  {
-   "quando": "2026-12-18T20:00:00+00:00",
-   "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
-  },
-  {
-   "quando": "2026-12-24T00:02:07+00:00",
-   "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
-  }
- ],
- "esempi": {
-  "voci": [
-   "Per misurare una massa la si confronta con pesi campione su una bilancia a due piatti. Questa descrizione generale delle operazioni è un metodo di misura."
+  "sigle": [],
+  "ambiti": [
+    "Misurazione"
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "importanza": {
-  "testo": "Sapere quale metodo è stato usato permette di capire e ripetere una misura, anche in caso di contestazione.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-17"
- },
- "alias_altre_lingue": {
-  "en": [
-   "method of measurement"
-  ]
- }
+  "definizioni": [
+    {
+      "fonte_id": "jcgm-100-2008",
+      "riferimento": "Annex B, voce \"method of measurement\"",
+      "pagina": 45,
+      "estratto_fonte": {
+        "prima": "conventional true value. [VIM:1993, definition 1.20] Guide Comment: See the Guide Comment to B.2.3. B.2.5 measurement set of operations having the object of determining a value of a quantity NOTE The operations may be performed automatically. [VIM:1993, definition 2.1] B.2.6 principle of measurement scientific basis of a measurement EXAMPLE 1 The thermoelectric effect applied to the measurement of temperature. EXAMPLE 2 The Josephson effect applied to the measurement of electric potential difference. EXAMPLE 3 The Doppler effect applied to the measurement of velocity. EXAMPLE 4 The Raman effect applied to the measurement of the wave number of molecular vibrations. [VIM:1993, definition 2.3]",
+        "definizione": "B.2.7 method of measurement logical sequence of operations, described generically, used in the performance of measurements NOTE Methods of measurement may be qualified in various ways such as: — substitution method — differential method — null method. [VIM:1993, definition 2.4]",
+        "dopo": "B.2.8 measurement procedure set of operations, described specifically, used in the performance of particular measurements according to a given method NOTE A measurement procedure is usually recorded in a document that is sometimes itself called a “measurement procedure” (or a measurement method) and is usually in sufficient detail to enable an operator to carry out a measurement without additional information. [VIM:1993, definition 2.5] B.2.9 measurand particular quantity subject to measurement EXAMPLE Vapour pressure of a given sample of water at 20 °C. NOTE The specification of a measurand may require statements about quantities such as time, temperature and pressure. [VIM:19",
+        "posizione_caratteri": [
+          4287,
+          4566
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "B.2.7 method of measurement logical sequence of operations, described generically, used in the performance of measurements NOTE Methods of measurement may be qualified in various ways such as: — substitution method — differential method — null method. [VIM:1993, definition 2.4]",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "B.2.7 metodo di misura sequenza logica di operazioni, descritta in modo generico, usata nell'esecuzione delle misurazioni NOTA I metodi di misura possono essere qualificati in vari modi, ad esempio: — metodo di sostituzione — metodo differenziale — metodo di zero. [VIM:1993, definizione 2.4]",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+        "sha256_documento": "41bbf068fbc0d7986c98691b2d1af6680cb3044f6a1a89b3560933ed9ef9626c"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "jcgm-200-2012",
+      "riferimento": "voce 2.5",
+      "pagina": 37,
+      "estratto_fonte": {
+        "prima": "ry. NOTE 4 In chemistry, “analyte”, or the name of a substance or compound, are terms sometimes used for ‘measurand’. This usage is erroneous because these terms do not refer to quantities. 2.4 (2.3) measurement principle principle of measurement phenomenon serving as a basis of a measurement EXAMPLE 1 Thermoelectric effect applied to the measurement of temperature. EXAMPLE 2 Energy absorption applied to the measurement of amount-of-substance concentration. EXAMPLE 3 Lowering of the concentration of glucose in blood in a fasting rabbit applied to the measurement of insulin concentration in a preparation. NOTE The phenomenon can be of a physical, chemical, or biological nature.",
+        "definizione": "2.5 (2.4) measurement method method of measurement generic description of a logical organization of operations used in a measurement NOTE Measurement methods may be qualified in various ways such as: — substitution measurement method, — differential measurement method, and — null measurement method; or — direct measurement method, and — indirect measurement method. See IEC 60050-300:2001.",
+        "dopo": "2.6 (2.5) measurement procedure detailed description of a measurement according to one or more measurement principles and to a given measurement method, based on a measurement model and including any calculation to obtain a measurement result NOTE 1 A measurement procedure is usually documented in sufficient detail to enable an operator to perform a measurement. NOTE 2 A measurement procedure can include a statement concerning a target measurement uncertainty. NOTE 3 A measurement procedure is sometimes called a standard operating procedure, abbreviated SOP. 2.7 reference measurement procedure measurement procedure accepted as providing measurement results fit for their intended use in asses",
+        "posizione_caratteri": [
+          52338,
+          52730
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.5 (2.4) measurement method method of measurement generic description of a logical organization of operations used in a measurement",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "(2.4) metodo di misura metodo di misurazione descrizione generica di un'organizzazione logica di operazioni usata in una misurazione",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_v/v002-200-e12.pdf",
+        "sha256_documento": "8a1b78396c992d5757277ce933ebc213277c9d99abee3c285ce4eee06049ccfc"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": true,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È la descrizione generale della sequenza logica di operazioni di una misurazione.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "scopo": {
+    "testo": "Serve a classificare le misure (diretto, differenziale, di sostituzione).",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-16"
+  },
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-16T10:44:33+00:00",
+      "cosa": "scheda creata da la redazione con termine italiano, termine inglese del VIM, significato e scopo; la definizione ufficiale arriva dal programma"
+    },
+    {
+      "quando": "2026-12-17T20:08:09+00:00",
+      "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-17T21:17:42+00:00",
+      "cosa": "controllo di qualità: importanza scritti dalla redazione leggendo le definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-18T20:00:00+00:00",
+      "cosa": "unite le schede con lo stesso nome italiano e lo stesso concetto (controllo di qualità): le fonti restano tutte citate"
+    },
+    {
+      "quando": "2026-12-24T00:02:07+00:00",
+      "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-100-2008 (Annex B, voce \"method of measurement\")"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da jcgm-200-2012 (voce 2.5)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
+    }
+  ],
+  "esempi": {
+    "voci": [
+      "Per misurare una massa la si confronta con pesi campione su una bilancia a due piatti. Questa descrizione generale delle operazioni è un metodo di misura."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "importanza": {
+    "testo": "Sapere quale metodo è stato usato permette di capire e ripetere una misura, anche in caso di contestazione.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-17"
+  },
+  "alias_altre_lingue": {
+    "en": [
+      "method of measurement"
+    ]
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.205,
+        "esito": "diversa",
+        "solo_nella_prima": [
+          "1993",
+          "definizione",
+          "descritta",
+          "differenziale",
+          "esecuzione",
+          "esempio",
+          "essere",
+          "generico",
+          "metodi",
+          "misurazioni",
+          "modi",
+          "modo",
+          "nell",
+          "nota",
+          "possono",
+          "qualificati",
+          "sequenza",
+          "sostituzione",
+          "vari",
+          "vim",
+          "zero"
+        ],
+        "solo_nella_seconda": [
+          "descrizione",
+          "generica",
+          "misurazione",
+          "organizzazione"
+        ],
+        "termine": "metodo-di-misura",
+        "fonte_1": "jcgm-100-2008",
+        "riferimento_1": "Annex B, voce \"method of measurement\"",
+        "fonte_2": "jcgm-200-2012",
+        "riferimento_2": "voce 2.5",
+        "categoria_1": "jcgm",
+        "categoria_2": "jcgm",
+        "verificate": true
+      }
+    ]
+  }
 }

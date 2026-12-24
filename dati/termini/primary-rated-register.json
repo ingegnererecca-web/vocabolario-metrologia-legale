@@ -8,7 +8,46 @@
   "ambiti": [
     "Energia e contatori"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r046-1-2",
+      "riferimento": "voce 2.1.14",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "ich the meter is connected [IEC 62052-11:2003, 3.2.6] 2.1.11 voltage circuit internal connections of the meter, part of the measuring element and, in the case of static meters, part of the power supply, supplied with the voltage of the circuit to which the meter is connected [IEC 62052-11:2003, 3.2.7] 2.1.12 indicating device, display part of the meter that displays the measurement results either continuously or on demand Note: An indicating device may also be used to display other relevant information. 2.1.13 register part of the meter that stores the measured values. Note: The register may be an electromechanical device or an electronic device and may be integral to the indicating device.",
+        "definizione": "2.1.14 primary rated register (for transformer operated meters) register where the scale factor(s) due to the used instrument transformer(s) is considered such that the measured energy on the primary side of the instrument transformer(s) is indicated",
+        "dopo": "2.1.15 register multiplier constant with which the register reading shall be multiplied to obtain the value of the metered energy 2.1.16 meter constant value expressing the relation between the energy registered by the meter and the corresponding value of the test output 2.1.17 test output device which can be used for testing the meter, providing pulses or the means to provide pulses corresponding to the energy measured by the meter 2.1.18 adjustment device device or function incorporated in the meter that allows the error curve to be shifted with a view to bringing errors (of indication) within the maximum permissible errors 2.1.19 ancillary device device intended to perform a",
+        "posizione_caratteri": [
+          31809,
+          32060
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "2.1.14 primary rated register (for transformer operated meters) register where the scale factor(s) due to the used instrument transformer(s) is considered such that the measured energy on the primary side of the instrument transformer(s) is indicated",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "totalizzatore primario nominale (per contatori inseriti tramite trasformatori) totalizzatore in cui si tiene conto del fattore o dei fattori di scala dovuti al trasformatore o ai trasformatori di misura usati, in modo da indicare l'energia misurata sul lato primario dei trasformatori di misura",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r046-1-2-e12.pdf",
+        "sha256_documento": "0932df7c8abd1dc7fef4c2b51e58321649804982637f96b3d81298c024113e4d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "Per i contatori con trasformatori, è il registro in cui i fattori di scala dei trasformatori sono già applicati.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +75,10 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r046-1-2 (voce 2.1.14)"
     }
   ],
   "termine_tradotto": {

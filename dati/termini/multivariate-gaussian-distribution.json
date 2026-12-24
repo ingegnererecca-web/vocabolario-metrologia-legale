@@ -1,45 +1,95 @@
 {
- "id": "multivariate-gaussian-distribution",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "multivariate Gaussian distribution"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-18T05:30:00+00:00",
-   "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
-  }
- ],
- "significato_semplice": {
-  "testo": "È la distribuzione a campana, quella più usata, estesa a più grandezze incerte considerate insieme.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "scopo": {
-  "testo": "Serve a descrivere più grandezze incerte quando i loro valori si raccolgono intorno a un valore centrale.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "importanza": {
-  "testo": "È il modello più comune per calcolare l'incertezza di misura di più grandezze.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "esempi": {
-  "voci": [
-   "Le misure ripetute di larghezza e altezza di un pezzo si distribuiscono a campana intorno ai valori medi."
+  "id": "multivariate-gaussian-distribution",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "multivariate Gaussian distribution"
+  },
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.27",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "y that the true quantity value is contained within a specified coverage interval or coverage region NOTE 1 Adapted from JCGM 101:2008 definition 3.13. NOTE 2 The coverage probability is sometimes termed “level of confidence” [JCGM 100:2008 6.2.2]. 3.26 smallest coverage region coverage region for a vector quantity with minimum (hyper-)volume among all coverage regions for that quantity having the same coverage probability NOTE For a single scalar quantity, the smallest coverage region is the shortest coverage interval for the quantity. For a bivariate quantity, it is the coverage region with the smallest area among all coverage regions for that quantity having the same coverage probability.",
+        "definizione": "3.27 multivariate Gaussian distribution probability distribution of a random variable X of dimension N ×1 having the joint probability density function ( ) 1 1 g X (ξ)= exp − (ξ−µ)⊤V−1(ξ−µ) (2π)N/2[det(V)]1/2 2 NOTE µ is the expectation and V is the covariance matrix of X, which must be positive definite.",
+        "dopo": "3.28 multivariate t-distribution probability distribution of a random variable X of dimension N ×1 having the joint probability density function [ ]−(ν+N)/2 Γ(ν+N) 1 1 g X (ξ)= × 1+ (ξ−µ)⊤V−1(ξ−µ) , Γ(ν)(πν)N/2 [det(V)]1/2 ν with parameters µ, V and ν, where V is symmetric positive definite and ∫ ∞ Γ(z)= tz−1e−t dt, z >0, is the gamma function NOTE 1 The multivariate t-distribution is based on the observation that if a vector random variable Q of dimension N ×1 and a scalar random variable W are independent and have respectively a Gaussian distribution with zero expectation and positive definite covariance matrix V of dimension N ×N, and a chi-squared distribution with ν degrees of freedom,",
+        "posizione_caratteri": [
+          40690,
+          41011
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.27 multivariate Gaussian distribution probability distribution of a random variable X of dimension N ×1 having the joint probability density function ( ) 1 1 g X (ξ)= exp − (ξ−µ)⊤V−1(ξ−µ) (2π)N/2[det(V)]1/2 2",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "distribuzione gaussiana multivariata distribuzione di probabilità di una variabile casuale X di dimensione N ×1 che ha la funzione di densità di probabilità congiunta ( ) 1 1 g X (ξ)= exp − (ξ−µ)⊤V−1(ξ−µ) (2π)N/2[det(V)]1/2 2",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- }
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-18T05:30:00+00:00",
+      "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.27)"
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È la distribuzione a campana, quella più usata, estesa a più grandezze incerte considerate insieme.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "scopo": {
+    "testo": "Serve a descrivere più grandezze incerte quando i loro valori si raccolgono intorno a un valore centrale.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "importanza": {
+    "testo": "È il modello più comune per calcolare l'incertezza di misura di più grandezze.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "esempi": {
+    "voci": [
+      "Le misure ripetute di larghezza e altezza di un pezzo si distribuiscono a campana intorno ai valori medi."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "termine_tradotto": {
+    "testo": "distribuzione gaussiana multivariata",
+    "lingua_originale": "en",
+    "etichetta": "traduzione automatica di servizio, non ufficiale",
+    "autore": "Argos Translate (programma, senza revisione umana)",
+    "data": "2026-12-24"
+  }
 }

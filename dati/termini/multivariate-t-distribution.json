@@ -1,45 +1,95 @@
 {
- "id": "multivariate-t-distribution",
- "termine": null,
- "termini_altre_lingue": {
-  "en": "multivariate t-distribution"
- },
- "sigle": [],
- "ambiti": [],
- "definizioni": [],
- "differenze_tra_fonti": null,
- "termini_collegati": [],
- "approvata_da": null,
- "storico": [
-  {
-   "quando": "2026-12-18T05:30:00+00:00",
-   "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
-  }
- ],
- "significato_semplice": {
-  "testo": "È una distribuzione simile a quella a campana, ma con code più larghe, per più grandezze incerte insieme; si usa quando i dati sono pochi.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "scopo": {
-  "testo": "Serve a descrivere più grandezze incerte stimate da poche misure ripetute.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "importanza": {
-  "testo": "Con pochi dati dà un'incertezza più prudente della distribuzione a campana.",
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- },
- "esempi": {
-  "voci": [
-   "Con solo cinque misure ripetute di due grandezze si usa questa distribuzione."
+  "id": "multivariate-t-distribution",
+  "termine": null,
+  "termini_altre_lingue": {
+    "en": "multivariate t-distribution"
+  },
+  "sigle": [],
+  "ambiti": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-g001-102",
+      "riferimento": "voce 3.28",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "minimum (hyper-)volume among all coverage regions for that quantity having the same coverage probability NOTE For a single scalar quantity, the smallest coverage region is the shortest coverage interval for the quantity. For a bivariate quantity, it is the coverage region with the smallest area among all coverage regions for that quantity having the same coverage probability. 3.27 multivariate Gaussian distribution probability distribution of a random variable X of dimension N ×1 having the joint probability density function ( ) 1 1 g X (ξ)= exp − (ξ−µ)⊤V−1(ξ−µ) (2π)N/2[det(V)]1/2 2 NOTE µ is the expectation and V is the covariance matrix of X, which must be positive definite.",
+        "definizione": "3.28 multivariate t-distribution probability distribution of a random variable X of dimension N ×1 having the joint probability density function [ ]−(ν+N)/2 Γ(ν+N) 1 1 g X (ξ)= × 1+ (ξ−µ)⊤V−1(ξ−µ) , Γ(ν)(πν)N/2 [det(V)]1/2 ν with parameters µ, V and ν, where V is symmetric positive definite and ∫ ∞ Γ(z)= tz−1e−t dt, z >0, is the gamma function NOTE 1 The multivariate t-distribution is based on the observation that if a vector random variable Q of dimension N ×1 and a scalar random variable W are independent and have respectively a Gaussian distribution with zero expectation and positive definite covariance matrix V of dimension N ×N, and a chi-squared distribution with ν degrees of freedom, and (ν/W)1/2Q=X−µ, then X has the given probability distribution. NOTE 2 g X (ξ) does not factorize into the product of N probability density functions even when V is a diagonal matrix. Generally, the components of X are statistically dependent random variables. EXAMPLE When N = 2, ν = 5, and V is the identity matrix of dimension 2×2, the probability that X 1 > 1 is 18%, while the conditional probability that X 1 >1 given that X 2 >2 is 26%.",
+        "dopo": "4 Conventions and notation For the purposes of this Supplement the following conventions and notation are adopted. 4.1 In the GUM [JCGM 100:2008 4.1.1 note 1], for economy of notation the same (upper case) symbol is used for (i) the (physical) quantity, which is assumed to have an essentially unique true value, and (ii) the corresponding random variable. NOTE The random variable has different roles in Type A and Type B uncertainty evaluations. In a Type A uncertainty evaluation, the random variable represents “...the possible outcome of an observation of the quantity”. In a Type B uncertainty evaluation, the probability distribution for the random variable describes the state of knowledge ab",
+        "posizione_caratteri": [
+          41011,
+          42157
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "3.28 multivariate t-distribution probability distribution of a random variable X of dimension N ×1 having the joint probability density function [ ]−(ν+N)/2 Γ(ν+N) 1 1 g X (ξ)= × 1+ (ξ−µ)⊤V−1(ξ−µ) , Γ(ν)(πν)N/2 [det(V)]1/2 ν with parameters µ, V and ν, where V is symmetric positive definite and ∫ ∞ Γ(z)= tz−1e−t dt, z >0, is the gamma function",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "distribuzione t multivariata distribuzione di probabilità di una variabile casuale X di dimensione N ×1 che ha la funzione di densità di probabilità congiunta [ ]−(ν+N)/2 Γ(ν+N) 1 1 g X (ξ)= × 1+ (ξ−µ)⊤V−1(ξ−µ) , Γ(ν)(πν)N/2 [det(V)]1/2 ν con parametri µ, V e ν, dove V è simmetrica definita positiva e ∫ ∞ Γ(z)= tz−1e−t dt, z >0, è la funzione gamma",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-102-e11.pdf",
+        "sha256_documento": "9dfd00a0141effc3a7002e82e8b6d671b1608a5ac3ef942fcc694077fb73e04d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
   ],
-  "etichetta": "spiegazione della redazione",
-  "autore": "redazione (bozza da approvare)",
-  "data": "2026-12-18"
- }
+  "differenze_tra_fonti": null,
+  "termini_collegati": [],
+  "approvata_da": null,
+  "storico": [
+    {
+      "quando": "2026-12-18T05:30:00+00:00",
+      "cosa": "significato, scopo, importanza ed esempi scritti dalla redazione leggendo le definizioni ufficiali della scheda (controllo di qualità)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-g001-102 (voce 3.28)"
+    }
+  ],
+  "significato_semplice": {
+    "testo": "È una distribuzione simile a quella a campana, ma con code più larghe, per più grandezze incerte insieme; si usa quando i dati sono pochi.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "scopo": {
+    "testo": "Serve a descrivere più grandezze incerte stimate da poche misure ripetute.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "importanza": {
+    "testo": "Con pochi dati dà un'incertezza più prudente della distribuzione a campana.",
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "esempi": {
+    "voci": [
+      "Con solo cinque misure ripetute di due grandezze si usa questa distribuzione."
+    ],
+    "etichetta": "spiegazione della redazione",
+    "autore": "redazione (bozza da approvare)",
+    "data": "2026-12-18"
+  },
+  "termine_tradotto": {
+    "testo": "distribuzione t multivariata",
+    "lingua_originale": "en",
+    "etichetta": "traduzione della redazione, non ufficiale",
+    "autore": "redazione (traduzione rivista sul testo originale)",
+    "data": "2026-12-24"
+  }
 }

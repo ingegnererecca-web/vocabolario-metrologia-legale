@@ -1,0 +1,179 @@
+### LUNGHEZZA 31281 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+WELMEC 2.8
+Issue 2
+May 2012
+WELMEC
+European cooperation in legal metrology
+Guide for conversion of NAWI (Indicator)
+Test results for AWI purposes
+[[PAGINA 2]]
+WELMEC
+European cooperation in legal metrology
+WELMEC is a co-operation between the legal metrology
+authorities of the Member States of the European Union and
+EFTA.
+This document is one of a number of Guides published by
+WELMEC to provide guidance to manufacturers of measuring instruments and to Notified Bodies responsible for conformity assessment of their products.
+The Guides are purely advisory and do not themselves impose any restrictions or additional technical requirements
+beyond those contained in relevant EU Directives.
+Alternative approaches may be acceptable, but the guidance
+provided in this document represents the considered view of
+WELMEC as to the best practice to be followed.
+Published by:
+WELMEC Secretariat
+E-mail: secretary@welmec.org
+Website: www.welmec.org
+[[PAGINA 3]]
+Foreword
+The objective of this guide is to supply the background to simply using results of tests performed
+on NAWIs based on EN 45501 and OIML R76/2006 to issue type examination and design ex-amination certificates according to MID for instruments covered by the following OIML recommendations:
+R51
+R61
+R107
+A main prerequisite is that the AWI that is to be approved on these test results is not working
+dynamically (load in relative motion to the load receptor when being weighed), that is this guide
+does not cover e.g. checkweighers equipped with conveyors that do not stop for weighing.
+However, with instruments filling material e.g. in a weighing hopper this guide is applicable, although the material may not be completely at rest when being weighed.
+Another condition is that the load cells intended to be used have been tested on basis of OIML
+R60 or of OIML R76 as far as applicable.
+Furthermore users shall consider that MID may require additional tests and different test levels.
+Instead of offering detailed schemes for calculation the guide shows the principle and, if useful,
+supplies examples to make necessary calculation more transparent (e.g. for gravimetric filling
+instruments).
+When cited the requirements are taken from the following OIML recommendations:
+• R51/2006
+• R61/2004
+• R76/2006
+• R107/2007
+The guide is divided into three chapters:
+I. Automatic catch weighers
+II. Discontinuous totalizers
+III. Automatic gravimetric filling instruments
+[[PAGINA 4]]
+Contents
+General considerations .................................................................................................... 5
+I Automatic catchweighers (OIML R51, MID MI-006 Chapter II) ...................................... 5
+II Discontinuous totalisers ................................................................................................ 6
+III Automatic gravimetric filling instruments ...................................................................... 6
+[[PAGINA 5]]
+General considerations
+When converting test results from R76 to R51/ R61/ R107 normally
+• A module including the A/D converter (indicator analog data processing unit) has
+been tested, to which neither a verification scale interval “e” nor a scale interval “d” in
+units of mass has been assigned but only a minimum signal voltage in microvolt per
+“e” or “d” and a maximum number of scale intervals.
+• The manufacturer wants to build a wide range of types of instruments with different
+maximum loads (Max), minimum load (Min) and (verification) scale intervals (e, d).
+I Automatic catchweighers (OIML R51, MID MI-006 Chapter II)
+I.A. The catchweigher may amlost be considered as an automatised NAWI. A similar error
+regime applies for catchweighers instruments of accuracy class Y (see R51-1, No.
+2.5.1.2), yet allowing an extra error portion with regard to accuracy of zero setting and
+effects of automatic (dynamic) operation.
+The error of zero plays an important part especially for those instruments that do not per-form a zero setting before each weighing. The error of zero directly adds to the error of
+the weighing. Thus the following zero errors have to be considered:
+a) Zero error due to warm up effects: Error at zero must have been checked during
+warm up time test according to EN 45501 / R76 otherwise this test has to be re-peated for zero.
+b) Zero error due to temperature drift: The results of the “Temperature effect on the
+no-load indication” test (R76, A.5.3.2) have to be taken into account. Since OIML
+R51 (A.3.5), R61 (A.3.3), R76 (A.4.1.2), R107 (A.3.3) and IEC 60068 assume a
+change of temperature of not more than 5 K/h and R76 requires zero drift to be
+checked per 5 K, the zero drift error due to change of temperature can be calculated for a certain period of time. Vice versa the longest time interval between
+zero settings may be calculated on basis of the maximum permissible error of
+zero and the measured drift over temperature difference of 5 K (temperature differences are not expressed in °C but in K = Kelvin, however this does not matter
+for the calculations).
+I.B. Calculation examples for considering zero error
+a) Assumptions: Drift of zero during warm up time of 0.5 h: ∆z = 1 e, linear drift over
+time
+After 15 minutes the drift is supposed to have reached the 0.5 e limit for allowed
+inaccuracy of zero. So at latest after 15 minutes the instrument has be re-set to
+zero.
+If zero drift has not been observed because the NAWI has been set to zero each
+time before applying the load, then the test should be repeated observing zero,
+but applying weights (zero and Max) more often than prescribed by R76. The
+reason is that the tendency of the drift might change and with longer periods of
+time between reading zero the maximum absolute drift may be missed. Thus at
+least zero should be read e.g. every minute.
+b) Assumptions: Drift of zero due to temperature drift: 0.25 e / 5 K
+Provided temperature drift does not exceed 5 K per hour, the maximum drift of
+zero (that is zero errror) of 0.5 e is reached after:
+0.25 e / 5 K at 5 K / h leads to 0.5 e / 2 h, that is the instrument has to reset to
+zero at latest after 2 h.
+[[PAGINA 6]]
+II Discontinuous totalisers
+II.A For totalisers employing the principle of discharge weighing the drift of zero due to warm
+up effects or due to temperature drift does not affect the weighing result since the in-strument is tared before each discharge (weighing).
+For instruments that do not perform tare after each discharge the maximum zero error is
+1 d t (instrument having an automatic zero setting device) or 0.5 d t (instrument having a
+nonautomatic or a semi-automatic zero setting device).The error of zero directly adds to
+the error of the weighing. Thus the following zero errors have to be considered:
+a) Zero error due to warm up effects: Error at zero must have been checked during
+warm up time test otherwise this test has to be repeated for zero.
+b) Zero error due to temperature drift: The results of the “Temperature effect on the
+no-load indication” test (R76, A.5.3.2) have to be taken into account. Since OIML
+/ IEC assumes a change of temperature of not more than 5 K/h and R76 require
+zero drift to be checked per 5 K the zero drift error due to change of temperature
+can be calculated for a certain period of time. Vice versa the longest time interval
+between zero setting may be calculated on basis of the maximum permissible error of zero and the measured drift over temperature difference of 5 K.
+II.B. Calculation examples for considering zero error
+a) Assumptions: Drift of zero during warm up time of 0.5 h: ∆z = 1 e, linear drift over
+time, automatic zero setting device is working.
+After 30 minutes the drift is supposed to have reached the 1 e limit for allowed in-accuracy of zero. So at latest after 30 minutes the instrument has be re-set to
+zero again.
+If zero drift has not been observed since the NAWI has been set to zero each
+time before applying the load, then the test should be repeated observing zero,
+but reading weights (zero and Max) more often than prescribed by R76. The reason is that the tendency of the drift might change and with longer periods of time
+between reading zero the maximum absolute drift may be missed. Thus at least
+zero should be read e.g. every minute.
+b) Assumptions: Drift of zero due to temperature drift: 0.25 e / 5 K, automatic zero
+setting device is working
+Provided temperature drift does not exceed 5 K per hour, the maximum drift of
+zero (that is zero errror) of 1 e is reached after:
+0.25 e / 5 K at 5 K / h leads to 1 e / 4 h that is the instrument has to reset to zero
+at latest after 4 h.
+II.C Special matters to be considered
+According to old OIML R107 (1997) the retained total shall also be checked under disturbances. This requirement has been dropped in the 2007 issue of OIML R107-1.
+However, transient disturbances may have an effect on the totalisation if the totaliser
+does not use the stability of equilibrium criteria of the totaliser. Then the indication has to
+be observed for transient changes under disturbances.
+III Automatic gravimetric filling instruments
+III.A Tests of importance for conversion
+Basic conditions:
+• A module including the A/D converter (indicator analog data processing unit) has
+been tested, to which neither a verification scale interval “e” nor a scale interval “d” in
+[[PAGINA 7]]
+units of mass has been assigned but only a minimum signal voltage in microvolt per
+“e” or “d” and a maximum number of scale intervals.
+• The manufacturer wants to build a wide range of types of instruments with different
+maximum loads (Max), minimum load (Min) and scale intervals (d), as well as different Minfills.
+• Minfill is unknown.
+Influence factors and disturbances having an effect on the result of the fill:
+1. The change of span
+Tests to be considered: temperature and damp heat
+2. The change of zero
+Tests to be considered: accuracy of zero / tare setting, temperature (drift of zero),
+warm up (drift of zero)
+3. Faults due to disturbances
+Tests to be considered: short time power reductions, bursts, surge, electrostatic discharges, radiated electromagnetic fields, conducted radio-frequency fields
+Note:
+Transitory faults can be very critical to filling machines, but these are not considered
+while testing according to R76 since they are regarded as being obvious to the user. Yet,
+with filling machines this is different, since the instrument could consider the set value to
+be reached due to a temporary disturbance increasing the weight indication, and thus
+might open the flaps of the weighing hopper. This would lead to incorrect fillings. Therefore, the results of R76 disturbance tests cannot be generally accepted for conversion to
+R61, unless the transitory faults have been taken into account in the R76 report.
+III.B Conversion of relevant test results
+The error limits according R76 are based on the maximum number of scale intervals
+only, irrespective of the mass value of the scale interval, since they are given as fractions of the scale interval. This is not the case with R61 which introduces a completely
+different error regime based on the concrete mass values of the fill. Therefore the minimum microvolt per e / d or a corresponding number of digits have to be assigned to a
+concrete value of d in gram. The d has to be listed in the type approval certificate since
+the attainable minimum fill (Minfill) depends on this value. The smaller d is, the smaller
+the permissible Minfill will be. The value of d is independent of the minimum microvolt
+per d (e) the indicator is specified for, since it is the load cell of which the Max is crucial,
+provided that its output signal is sufficiently high to fulfill the requirement not to fall below
+the minimum voltage per d.
+Generally the fill is affected by influences on the span and on zero of the instrument. The
+latter is especially critical for gravimetric filling machines because zero setting is normally
+not part of every weighing cycle. Thus any drift of zero directly affects the f

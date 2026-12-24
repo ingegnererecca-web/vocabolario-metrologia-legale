@@ -1,0 +1,403 @@
+### LUNGHEZZA 371035 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+Softwareleitfaden
+(Europäische Messgeräterichtlinie 2014/32/EU)
+Version 2023
+Dieser Leitfaden wird der Arbeitsgruppe Messinstrumente (Sachverständigengruppe
+E01349 der Europäischen Kommission) zur Berücksichtigung für zukünftige
+Referenzierung auf der Europa-Webseite zur Verfügung gestellt.
+Zur Information:
+European Cooperation in
+Legal Metrology (WELMEC) e. V.
+Bundesallee 100
+38116 Braunschweig
+Germany
+[[PAGINA 2]]
+WELMEC
+European cooperation in legal metrology
+Der WELMEC e.V. ist eine Kooperation zwischen den
+Behörden des gesetzlichen Messwesens der
+Mitgliedstaaten der Europäischen Union und der EFTA. Das
+vorliegende Dokument ist einer von zahlreichen Leitfäden,
+die der WELMEC e.V. als Anleitung für
+Messgerätehersteller und Benannte Stellen, die für die
+Konformitätsüberprüfung ihrer Produkte verantwortlich sind,
+herausgegeben hat. Die Leitfäden haben rein empfehlenden
+Charakter und führen ihrerseits keinerlei Beschränkungen
+oder zusätzliche technische Anforderungen ein, die über die
+in den entsprechenden EG-Richtlinien enthaltenen
+Festlegungen hinausgehen. Alternative Ansätze sind
+akzeptabel, jedoch repräsentiert die in diesem Dokument
+bereitgestellte Anleitung die aus Sicht des WELMEC e.V.
+beste Vorgehensweise, die verfolgt werden kann.
+Herausgeber:
+WELMEC Sekretariat
+E-Mail: secretary@welmec.org
+Website: https://www.welmec.org
+[[PAGINA 3]]
+Softwareleitfaden
+(Europäische Messgeräterichtlinie 2014/32/EU)
+Inhaltsverzeichnis
+Vorwort ........................................................................................................................ 6
+Einleitung .................................................................................................................... 7
+1 Begriffe ................................................................................................................. 8
+2 Verwendung des Leitfadens ..............................................................................17
+2.1 Gesamtstruktur des Leitfadens ......................................................................17
+2.2 Auswahl der geeigneten Teile des Leitfadens ...............................................20
+2.3 Arbeit mit einem Anforderungsblock ..............................................................21
+2.4 Arbeiten mit Checklisten ................................................................................22
+3 Definition von Risikoklassen .............................................................................23
+3.1 Allgemeiner Grundsatz ..................................................................................23
+3.2 Beschreibung der Stufen von Gegenmaßnahmen für die Risikofaktoren ......23
+3.3 Ableitung von Risikoklassen ..........................................................................24
+3.4 Interpretation der Risikoklassen ....................................................................24
+4 Basisanforderungen an die eingebettete Software in einem Messgerät mit
+zweckgebundener Hard- und Software (Typ P).......................................................26
+4.1 Technische Beschreibung .............................................................................26
+4.2 Spezifische Anforderungen an Typ P ............................................................26
+5 Basisanforderungen an Software von Messgeräten mit Universalgerät (Typ
+U) 36
+5.1 Technische Beschreibung .............................................................................36
+5.2 Spezifische Softwareanforderungen an Typ U ..............................................37
+6 Anhang O: Universalbetriebssysteme ..............................................................45
+6.1 Technische Beschreibung .............................................................................45
+6.2 Anwendbarkeit der Anforderungen für Komponenten ...................................46
+6.3 Spezifische Anforderungen an die Konfiguration von
+Universalbetriebssystemen ......................................................................................47
+7 Anhang L: Speicherung von Messdaten ..........................................................55
+7.1 Technische Beschreibung .............................................................................55
+7.2 Spezifische Softwareanforderungen an die Speicherung ..............................56
+8 Anhang T: Messdatenübertragung über Kommunikationsnetze ...................67
+[[PAGINA 4]]
+8.1 Technische Beschreibung .............................................................................67
+8.2 Spezifische Softwareanforderungen an die Messdatenübertragung .............68
+9 Anhang S: Softwaretrennung ............................................................................77
+9.1 Technische Beschreibung .............................................................................77
+9.2 Spezifische Softwareanforderungen an die Softwaretrennung ......................78
+10 Anhang D: Download von rechtlich relevanter Software ............................81
+10.1 Technische Beschreibung .............................................................................81
+10.2 Spezifische Softwareanforderungen ..............................................................81
+11 Anhang I: Instrumentenspezifische Softwareanforderungen .....................86
+11.1 Struktur ..........................................................................................................86
+11.2 Wasserzähler ................................................................................................88
+11.3 Gaszähler und Mengenumwerter ..................................................................99
+11.4 Elektrizitätszähler für Wirkverbrauch ...........................................................112
+11.5 Wärmezähler ...............................................................................................122
+11.6 Messsysteme zur kontinuierlichen und dynamischen Mengenmessung von
+Flüssigkeiten außer Wasser ...................................................................................131
+11.7 Waagen .......................................................................................................140
+11.8 Taxameter ...................................................................................................147
+11.9 Maßverkörperungen ....................................................................................151
+11.10 Längenmessgeräte ..................................................................................152
+11.11 Abgasanalysatoren ..................................................................................152
+12 Muster eines Prüfberichts (einschließlich Checklisten) ............................153
+12.1 In die Baumusterprüfbescheinigung einzubeziehende Informationen .........153
+12.2 Muster für den allgemeinen Teil des Prüfberichts .......................................155
+12.3 Anhang 1 des Prüfberichts: Checklisten zur Unterstützung der Wahl der
+geeigneten Anforderungssätze ..............................................................................159
+12.4 Anhang 2 des Prüfberichts: Spezifische Checklisten für die entsprechenden
+technischen Teile ...................................................................................................160
+13 Querverweise zwischen den MID-Softwareanforderungen und MID-Artikeln
+bzw. -Anhängen .......................................................................................................164
+13.1 Softwareanforderungen und ihr Bezug zur MID ..........................................164
+13.2 Auslegung von MID-Artikeln und -Anhängen durch MID-
+Softwareanforderungen ..........................................................................................166
+14 Bemerkungen zur Terminologie von Messungen ......................................171
+15 Rechtlich relevante Eigenschaften ..............................................................173
+[[PAGINA 5]]
+16 Verweise und Literatur .................................................................................174
+17 Revisionshistorie ..........................................................................................175
+[[PAGINA 6]]
+Vorwort
+Der vorliegende Leitfaden basiert auf dem “Software Requirements and Validation
+Guide”, Version 1.00, 29. Oktober 2004, der im Netzwerk „MID-Software” [1] des Europäischen Growth Programms entwickelt und als Ergebnis bereitgestellt worden ist.
+Das Netzwerk wurde von Januar 2002 bis Dezember 2004 von der EU-Kommission
+unter der Vorhabensnummer G7RT-CT-2001-05064 unterstützt.
+Dieser Leitfaden hat rein empfehlenden Charakter und legt keine Beschränkungen
+oder zusätzlichen technischen Anforderungen fest, die über diejenigen in der europäischen Messgeräterichtlinie (MID) hinausgehen. Alternative Ansätze können akzeptabel sein, jedoch stellt die in diesem Dokument bereitgestellte Anleitung nach Ansicht
+des WELMEC e.V. eine gute Praxis dar, der gefolgt werden sollte.
+Obwohl sich dieser Leitfaden auf Messgeräte im Geltungsbereich der MID-
+Bestimmungen bezieht, sind die Ergebnisse allgemeiner Natur und lassen sich darüber hinaus anwenden.
+Hinweis: Die vorliegende Ausgabe des Leitfadens bleibt ebenfalls für die Richtlinie
+2004/22/EC [3] gültig.
+[[PAGINA 7]]
+Einleitung
+Dieses Dokument bietet all jenen eine technische Anleitung, die die
+Messgeräterichtlinie (Measuring Instruments Directive, MID) [2] für mit Software
+ausgestattete Messgeräte anwenden. Es wendet sich an all jene, die am technischen
+Verständnis softwarebezogener Anforderungen der MID interessiert sind,
+insbesondere an den wesentlichen Anforderungen im Anhang I der MID. Der Grad an
+Detailliertheit orientiert sich an den Bedürfnissen der Messgerätehersteller und der
+Benannten Stellen, die Konformitätsbewertungen von Messgeräten gemäß Modul B
+durchführen.
+Wird nach diesem Leitfaden verfahren, ist davon auszugehen, dass die
+softwarebezogenen Anforderungen der MID eingehalten werden. Des Weiteren ist
+davon auszugehen, dass alle Benannten Stellen diesen Leitfaden als MID-konforme
+Auslegung hinsichtlich der Software akzeptieren. Um den Zusammenhang zwischen
+den in diesem Leitfaden aufgestellten Anforderungen und den entsprechenden MID-
+Anforderungen aufzuzeigen, wurde dem Leitfaden eine Querverweisliste als Anhang
+beigefügt (Kapitel 13).
+Aktuelle Informationen zu den Leitfäden und zur Arbeit der WELMEC Arbeitsgruppe 7
+sind auf der Webseite verfügbar.
+[[PAGINA 8]]
+1 Begriffe
+In diesem Abschnitt werden die im Leitfaden benutzten Begriffe erläutert. Verweise auf
+einen Standard oder andere Quellen sind angegeben, wenn die Definition vollständig
+oder in wesentlichen Teilen daraus entnommen ist.
+Akzeptable Lösung (acceptable solution): Gestaltung oder Prinzip eines
+Softwaremoduls, einer Hardwarekomponente oder einer Funktionseinheit, bei der oder
+dem die zutreffende Anforderung als erfüllt angesehen wird.
+Anmerkung: Eine akzeptable Lösung liefert ein Beispiel dafür, wie eine zutreffende
+Anforderung erfüllt werden kann. Sie schließt keine andere Lösungsmöglichkeit aus,
+die ebenfalls die Anforderung erfüllt.
+Audit Trail (audit trail): Zusammenhängende Daten, die zeitgestempelte Nachweise
+von Ereignissen enthalten, z. B. Änderungen von Parameterwerten eines Messgerätes
+oder Softwareupdates oder andere Aktivitäten, die rechtlich relevant und für die
+metrologischen Eigenschaften entscheidend sind.
+Anmerkung: Zu Beispielen von Ereignissen, die in einem Audit Trail protokolliert
+werden, siehe Ereignis.
+Authentifizierung (authentication): Der Prozess der Überprüfung der erklärten oder
+vorgeblichen Identität eines Benutzers, Prozesses, Messgerätes oder einer Software.
+Anmerkung: Dies kann notwendig sein, wenn überprüft werden soll, ob
+heruntergeladene Software vom Eigentümer einer Baumusterprüfbescheinigung
+stammt.
+Authentizität (authenticity): Das Ergebnis einer Authentifizierung (erfolgreich oder
+nicht erfolgreich).
+Basiskonfiguration (basic configuration): Der Aufbau des Messgerätes in Bezug
+auf die grundlegen
+
+### RITAGLIO: 1 inizi trovati: [(21735, 'Messdaten (measurement data): Die Daten, die während des Messprozesses | verwendet')]
+
+### RITAGLIO: 425 caratteri, 0 articoli 'Definizioni'
+Messdaten (measurement data): Die Daten, die während des Messprozesses
+verwendet werden.
+Anmerkung: Messdaten beinhalten den gemessenen Mengenwert,
+messergebnisrelevante Daten und Messprozessdaten, siehe Kapitel 14.
+Anmerkung: Der gemessene Mengenwert und die messergebnisrelevanten Daten sind
+beide Bestandteile des Messergebnisses und bilden zusammen mit den
+Messprozessdaten die Messdaten, siehe Kapitel 14.
+[[PAGINA 12]]
+
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 7755)
+...............160
+13 Querverweise zwischen den MID-Softwareanforderungen und MID-Artikeln
+bzw. -Anhängen .......................................................................................................164
+13.1 Softwareanforderungen und ihr Bezug zur MID ..........................................164
+13.2 Auslegung von MID-Artikeln und -Anhängen durch MID-
+Softwareanforderungen ..........................................................................................166
+14 Bemerkungen zur Terminologie von Messungen ......................................171
+15 Rechtlich relevante Eigenschaften ..............................................................173
+[[PAGINA 5]]
+16 Verweise und Literatur .................................................................................174
+17 Revisionshistorie ..........................................................................................175
+[[PAGINA 6]]
+Vorwort
+Der vorliegende Leitfaden basiert auf dem “Software Requirements and Validation
+Guide”, Version 1.00, 29. Oktober 2004, der im Netzwerk „MID-Software” [1] des Europäischen Growth Programms entwickelt und als Ergebnis bereitgestellt worden ist.
+Das Netzwerk wurde von Januar 2002 bis Dezember 2004 von der EU-Kommission
+unter der Vorhabensnummer G7RT-CT-2001-05064 unterstützt.
+Dieser Leitfaden hat rein empfehlenden Charakter und legt keine Beschränkungen
+oder zusätzlichen technischen Anforderungen fest, die über diejenigen in der europäischen Messgeräterichtlinie (MID) hinausgehen. Alternative Ansätze können akzeptabel sein, jedoch stellt die in diesem Dokument bereitgestellte Anleitung nach Ansicht
+des WELMEC e.V. eine gute Praxis dar, der gefolgt werden sollte.
+Obwohl sich dieser Leitfaden auf Messgeräte im Geltungsbereich der MID-
+Bestimmungen bezieht, sind die Ergebnisse allgemeiner Natur und lassen sich darüber hinaus anwenden.
+Hinweis: Die vorliegende Ausgabe des Leitfadens bleibt ebenfalls für die Richtlinie
+2004/22/EC [3] gültig.
+[[PAGINA 7]]
+Einleitung
+Dieses Dokument bietet all jenen eine technische Anleitung, die die
+Messgeräterichtlinie (Measuring Instruments Directive, MID) [2] für mit Software
+ausgestattete Messgeräte anwenden. Es wendet sich an all jene, die am technischen
+Verständnis softwarebezogener Anforderungen der MID interessiert sind,
+insbesondere an den wesentlichen Anforderungen im Anhang I der MID. Der Grad an
+Detailliertheit orientiert sich an den Bedürfnissen der Messgerätehersteller und der
+Benannten Stellen, die Konformitätsbewertungen von Messgeräten gemäß Modul B
+durchführen.
+Wird nach diesem Leitfaden verfahren, ist davon auszugehen, dass die
+softwarebezogenen Anforderungen der MID eingehalten werden. Des Weiteren ist
+davon auszugehen, dass alle Benannten Stellen diesen Leitfaden als MID-konforme
+Auslegung hinsichtlich der Software akzeptieren. Um den Zusammenhang zwischen
+den in diesem Leitfaden aufgestellten Anforderungen und den entsprechenden MID-
+Anforderungen aufzuzeigen, wurde dem Leitfaden eine Querverweisliste als Anhang
+beigefügt (Kapitel 13).
+Aktuelle Informationen zu den Leitfäden und zur Arbeit der WELMEC Arbeitsgruppe 7
+sind auf der Webseite verfügbar.
+[[PAGINA 8]]
+1 Begriffe
+In diesem Abschnitt werden die im Leitfaden benutzten Begriffe erläutert. Verweise auf
+einen Standard oder andere Quellen sind angegeben, wenn die Definition vollständig
+oder in wesentlichen Teilen daraus entnommen ist.
+Akzeptable Lösung (acceptable solution): Gestaltung oder Prinzip eines
+Softwaremoduls, einer Hardwarekomponente oder einer Funktionseinheit, bei der oder
+dem die zutreffende Anforderung als erfüllt angesehen wird.
+Anmerkung: Eine akzeptable Lösung liefert ein Beispiel dafür, wie eine zutreffende
+Anforderung erfüllt werden kann. Sie schließt keine andere Lösungsmöglichkeit aus,
+die ebenfalls die Anforderung erfüllt.
+Audit Trail (audit trail): Zusammenhängende Daten, die zeitgestempelte Nachweise
+von Ereignissen enthalten, z. B. Änderungen von Parameterwerten eines Messgerätes
+oder Softwareupdates oder andere Aktivitäten, die rechtlich relevant und für die
+metrologischen Eigenschaften entscheidend sind.
+Anmerkung: Zu Beispielen von Ereignissen, die in einem Audit Trail protokolliert
+werden, siehe Ereignis.
+Authentifizierung (authentication): Der Prozess der Überprüfung der erklärten oder
+vorgeblichen Identität eines Benutzers, Prozesses, Messgerätes oder einer Software.
+Anmerkung: Dies kann notwendig sein, wenn überprüft werden soll, ob
+heruntergeladene Software vom Eigentümer einer Baumusterprüfbescheinigung
+stammt.
+Authentizität (authenticity): Das Ergebnis einer Authentifizierung (erfolgreich oder
+nicht erfolgreich).
+Basiskonfiguration (basic configuration): Der Aufbau des Messgerätes in Bezug
+auf die grundlegende Architektur. Es gibt zwei unterschiedliche Basiskonfigurationen:
+Messgeräte mit zweckgebundener Hard- und Software und Messgeräte mit
+Universalgerät. Die Begriffe sind entsprechend auf Teilgeräte anwendbar.
+Gerät mit zweckgebundener Hard- und Software 
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 193111)
+n Software des Gerätes gespeichert)
+mit einer Kompatibilitätsliste (der Software beigefügt).
+Zusätze für Risikoklasse E
+Erforderliche Dokumentation (zusätzlich zur für Risikoklassen B bis D geforderten Dokumentation):
+Quellcode der rechtlich relevanten Software.
+Validierungsanleitung (zusätzlich zur Anleitung für Risikoklassen B bis D):
+Auf Basis des Quellcodes ist zu prüfen:
+ ob Maßnahmen für die Überprüfung der in den detaillierenden Anmerkungen aufgeführten
+Bedingungen genutzt werden.
+[[PAGINA 84]]
+D3: Schutz der heruntergeladenen Software
+Heruntergeladene Software muss gegen absichtliche Änderungen geschützt werden.
+Detaillierende Anmerkungen:
+1. Bevor die übertragene Software installiert wird, ist zu prüfen, ob die Software während der
+Übertragung unverändert blieb.
+2. Ein negatives Prüfergebnis ist als Übertragungsfehler anzusehen und gemäß D1 zu behandeln.
+3. Was Algorithmen und Mindestschlüssellängen
+anbetrifft, so müssen die Anforderungen oder
+Empfehlungen der nationalen und
+internationalen Institutionen, die für die
+Datensicherheit verantwortlich sind,
+berücksichtigt werden.
+Erforderliche Dokumentation:
+Die Dokumentation muss beschreiben, wie die Überprüfungen durchgeführt werden.
+Validierungsanleitung:
+Auf Basis der Dokumentation ist zu prüfen:
+ ob die beschriebene Überprüfung angemessen ist.
+Funktionsprüfungen:
+ Überprüfung, ob die Installation von veränderter Software verhindert wird.
+Beispiel einer akzeptablen Lösung: Beispiel einer akzeptablen Lösung:
+ Integrität wird nachgewiesen, indem eine  SHA mit RSA wird als ein
+Prüfsumme über die rechtlich relevante Signaturalgorithmus verwendet. Der
+Software gebildet und mit der Prüfsumme Schlüssel für die Entschlüsselung wird im
+verglichen wird, die der Software beigefügt ist. rechtlich relevanten Softwareteil gespeichert
+ Akzeptabler Algorithmus: CRC, geheimer und kann nicht ohne Brechen eines Siegels
+Startwert, Länge 32 Bit. Der Startwert ist im ausgetauscht werden.
+rechtlich relevanten Modul gespeichert.
+Zusätze für Risikoklasse E
+Erforderliche Dokumentation (zusätzlich zur für Risikoklassen B bis D geforderten Dokumentation):
+Quellcode der rechtlich relevanten Software.
+Validierungsanleitung (zusätzlich zur Anleitung für Risikoklassen B bis D):
+Auf Basis des Quellcodes ist zu prüfen:
+ ob die Maßnahmen zur Integritätsüberprüfung angemessen sind.
+[[PAGINA 85]]
+D4: Rückführbarkeit des Downloads rechtlich relevanter Software
+Mit Hilfe geeigneter technischer Mittel muss gewährleistet werden, dass Downloads rechtlich relevanter
+Software für spätere Kontrollen im Gerät in geeigneter Form zurückverfolgt werden können.
+Detaillierende Anmerkungen:
+1. Sämtliche relevanten Daten, die einen Download oder einen Downloadversuch nachvollziehbar
+machen, müssen aufgezeichnet und geschützt werden. Relevante Daten umfassen Datum und Zeit
+des Downloads, Identifikator(en) der Software, Herkunft der Übertragung sowie eine Erfolgsnotiz.
+2. Die aufgezeichneten Daten müssen für einen angemessenen Zeitraum zur Verfügung stehen (der
+Zeitraum hängt von Regelungen außerhalb der MID ab).
+3. Die aufgezeichneten Daten müssen auf Abruf dargestellt werden.
+4. Die Mittel und Aufzeichnungen zur Sicherung der Rückführbarkeit sind Teil der rechtlich relevanten
+Software und müssen als solche geschützt werden.
+Erforderliche Dokumentation:
+Die Dokumentation muss beschreiben,
+ wie die Mittel zur Rückführbarkeit umgesetzt und geschützt sind,
+ welche Struktur die Aufzeichnungen haben,
+ wie die aufgezeichneten Daten dargestellt werden können.
+Validierungsanleitung: Validierungsanleitung (zusätzlich zur
+Anleitung für Risikoklassen B und C):
+Auf Basis der Dokumentation ist zu prüfen:
+ ob die umgesetzten Mittel zur Sicherung der Auf Basis der Dokumentation ist zu
+Rückführbarkeit die in den detaillierenden Anmerkungen prüfen:
+aufgeführten Bedingungen erfüllen.
+ ob die genutzten Maßnahmen dem
+Funktionsprüfungen: geforderten hohen Schutzniveau
+ Überprüfung der Funktionalität dieser Mittel während gemäß dem Stand der Technik
+eines Software-Downloads. entsprechen.
+Beispiel einer akzeptablen Lösung:
+ Audit Trail. Das Messgerät ist mit einem Audit Trail ausgestattet, der automatisch zumindest das
+Datum und den Zeitpunkt des Downloads, den Identifikator der heruntergeladenen rechtlich
+relevanten Software, den Identifikator der sendenden Stelle und einen Erfolgseintrag aufzeichnet.
+Für jeden Downloadversuch, unabhängig davon, ob dieser erfolgreich war oder nicht, wird ein
+Eintrag erzeugt.
+ Nachdem die Kapazität des Audit Trails erreicht wurde, wird durch technische Mittel sichergestellt,
+dass weitere Downloads nicht möglich sind. Der Audit Trail kann nur durch Brechen eines Siegels
+gelöscht und nur von den Prüfstellen neu gesiegelt werden.
+Zusätze für Risikoklasse E
+Erforderliche Dokumentation (zusätzlich zur für Risikoklassen B bis D geforderten Dokumentation):
+Quellcode der rechtlich relevanten Software.
+Validierungsanleitung (zusätzlich zur Anleitung für Risikoklasse D):
+Auf Basis des 
+
+### PRIMA OCCORRENZA DI 'n. 93' (pos 212064)
+ B. findet die Installation bei niedrigem Wasserverbrauch statt).
+Detaillierende Anmerkungen:
+ Diese Anforderung gilt zusätzlich zu D1, D2, D3 und D4, wenn ein Software-Download
+durchgeführt wurde.
+ Die zusätzliche Anforderung stellt sicher, dass für Echtzeit-Anwendungen des Zählers
+Messungen nicht zu lange unterbrochen werden.
+Erforderliche Dokumentation:
+Siehe D1, D2, D3 und D4.
+Validierungsanleitung:
+Siehe D1, D2, D3 und D4.
+Beispiel einer akzeptablen Lösung:
+Siehe D1, D2, D3 und D4.
+[[PAGINA 93]]
+I1-6: MID-Anhang I, 8.5 Rücksetzen kumulierter Messdaten verhindern
+Im Falle von Sichtanzeigen von Messgeräten zur Messung von Versorgungsleistungen dürfen sich die
+Sichtanzeige der Gesamtliefermenge oder die Sichtanzeigen, aus denen die Gesamtliefermenge abgeleitet werden kann und die ganz oder teilweise als Grundlage für die Abrechnung dienen, während des
+Betriebs nicht zurücksetzen lassen.
+Detaillierende Anmerkungen:
+ Kumulative Register eines Messgeräts sind vor dem anwendbaren Konformitätsbewertungsverfahren zurückzusetzen. Während eines Konformitätsbewertungsverfahrens nach Anhang D,
+F oder H1 müssen die Wasserzähler mit sämtlichen Sicherungs- und Schutzvorrichtungen gemäß TEC versehen werden, wonach eine Rückstellung der kumulierten Messdaten ohne
+Nachweis eines Eingriffs nicht mehr möglich sein darf.
+ Totalisatoren der kumulativen Register eines Messgeräts müssen zurückgesetzt werden, bevor das betreffende Konformitätsbewertungsverfahren beendet ist. Während des Konformitätsbewertungsverfahrens nach Anhang D, F oder H1 müssen die Wasserzähler mit allen Sicherheitsvorrichtungen gemäß TEC ausgestattet sein, die den Nachweis eines Eingriffs in die Zählerregister nach der Rückstellung der kumulierten Messdaten gewährleisten sollen.
+Kumulative Register dürfen nicht während der Verwendung im Verteilernetz zurückgesetzt werden.
+Hinweis: festgelegt in ISO 4064 unter 6.8.2. - Elektronische Sicherungseinrichtungen
+Erforderliche Dokumentation:
+Dokumentation der Schutzmaßnahmen gegen das Rücksetzen der Mengenregister.
+Validierungsanleitung:
+Auf Basis der Dokumentation ist zu prüfen:
+ ob das Rücksetzen der kumulierten, rechtlich relevanten Messdaten gesichert ist und ob die
+vorgesehenen Schutzmaßnahmen den Nachweis eines Eingriffs ermöglichen.
+Funktionsprüfungen:
+ Bestätigung der korrekten Funktion der vorgesehenen Schutzmaßnahmen, siehe auch P3/U3 und
+P4/U4.
+Beispiel einer akzeptablen Lösung:
+Das Register für die gesamte gemessene Menge muss durch eine Hardware-Versiegelung geschützt
+sein. Andere Register, zum Bespiel Tages- oder Nachttarifregister, dürfen mit denselben Mitteln geschützt werden wie Parameter (siehe P7/U7), vorausgesetzt, dass ein Gesamtregister (insgesamt kumulativ) verfügbar ist, welches durch eine Hardware-Versiegelung geschützt ist. Weitere Einzelheiten
+sind in den WELMEC-Leitfäden 11.1/13 und in der ISO 4064 Abschnitt 6.8.2. – Elektronische Sicherungseinrichtungen enthalten.
+[[PAGINA 94]]
+I1-7: MID Anhang I, Artikel 10.5 Ablesen der Messergebnisse
+Die Messergebnisse, die als Grundlage für den zu zahlenden Preis dienen, können Ergebnisse verschiedener Register sein, die durch eine Fernbedienung, Uhr oder andere Vorrichtungen aktiviert werden. Jedes Register steht für die Gesamtmenge, die mit einem Tarif im Fakturierungsprozess verbunden ist. Die Ergebnisse sollten mit Hilfe der Nutzerschnittstelle auf verschiedenen Anzeigen periodisch
+oder auf Anfrage angezeigt werden können.
+Detaillierende Anmerkungen:
+ Kumulative Register oder totalisierte Register der Wasserzähler können vor dem anwendbaren
+Konformitätsbewertungsverfahren zurückgesetzt werden. Während eines Konformitätsbewertungsverfahrens nach Anhang D, F oder H1 müssen die Verbrauchszähler vom Hersteller mit
+sämtlichen Schutzvorrichtungen gemäß TEC versehen werden, wonach eine Rückstellung der
+kumulierten Messdaten ohne Nachweis eines Eingriffs nicht mehr möglich sein darf, siehe I1-6.
+ Wenn der größte Anzeigebereich der Volumentotalisierung erreicht ist, misst der Anzeigebereich weiter beginnend bei null Kubikmeter, siehe auch I1-9 (Anzahl der Ziffernstellen).
+Erforderliche Dokumentation:
+Dokumentation der Erzielung der Messergebnisse, die als Grundlage für den zu zahlenden Preis dienen.
+Validierungsanleitung:
+Auf Basis der Dokumentation ist zu prüfen:
+ ob die Messergebnisse korrekt gehandhabt werden.
+Funktionsprüfungen:
+ Bestätigen des korrekten Funktionierens der Handhabung der Messergebnisse.
+Beispiel einer akzeptablen Lösung:
+Wenn ein Zähler für die Zählung der Mengen in verschiedenen Registern gemäß MID (MI-001) ausgelegt ist, muss der Zähler die Gesamtmengen jedes Registers auf der Anzeige mit Hilfe der Nutzerschnittstelle (siehe P3/U3, z. B.: Tasten auf Geräten) sowie das derzeit aktive Tarifregister darstellen
+können. Die Ergebnisse dürfen periodisch oder auf Anfrage mit Hilfe der Nutzerschnittstelle auf verschiedenen Anzeigen dargestellt werden. Bei der Anzeige verschiedener Messergebnisse muss jedoch
+klar sein, welche A

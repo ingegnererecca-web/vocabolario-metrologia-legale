@@ -1,0 +1,176 @@
+### LUNGHEZZA 50659 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+WELMEC 2.2
+Issue 3
+WELMEC
+European cooperation in legal metrology
+Guide for Testing Point of Sale (POS) Devices
+(Non-Automatic Weighing Instruments)
+May 2007
+[[PAGINA 2]]
+WELMEC
+European cooperation in legal metrology
+WELMEC is a co-operation between the legal metrology services
+of the Member States of the European Union and EFTA. This
+document is one of a number of Guides published by WELMEC to
+provide guidance to manufacturers of measuring instruments and
+to notified bodies responsible for conformity assessment of their
+products. The Guides are purely advisory and do not themselves
+impose any restrictions or additional technical requirements
+beyond those contained in relevant EC Directives. Alternative
+approaches may be acceptable, but the guidance provided in this
+document represents the considered view of WELMEC as to the
+best practice to be followed.
+Published by:
+WELMEC Secretariat
+Federal Office of Metrology and Surveying (BEV)
+Arltgasse 35
+A-1160 Vienna
+Austria
+Tel: +43 676 8210 3608
+Fax: +43 1 49 20 875 8006
+Email : welmec@bev.gv.at
+Website: www.welmec.org
+[[PAGINA 3]]
+Contents
+1 Introduction ........................................................................................................................ 4
+1.1 Background ................................................................................................................ 4
+1.2 General considerations ............................................................................................... 4
+1.3 Scope .......................................................................................................................... 4
+2 Modular Approach ............................................................................................................. 5
+2.1 Wording in the type approval certificate of the NAWI.............................................. 6
+2.2 Conformity assessment procedure before putting into use ........................................ 6
+3 Certification........................................................................................................................ 7
+3.1 A written declaration including.................................................................................. 7
+3.2 Documentation ........................................................................................................... 7
+4 Examination ....................................................................................................................... 8
+4.1 Procedures for Test Certificates (TC) ........................................................................ 8
+4.2 Technical requirements (according to EN45501) ...................................................... 9
+4.3 Allowed deviations from EN 45501......................................................................... 10
+4.4 Descriptive markings................................................................................................ 11
+4.5 Software ................................................................................................................... 11
+4.6 Evaluation report and checklist................................................................................ 12
+5 Certificates ....................................................................................................................... 13
+5.1 Type approval certificate (TAC) for NAWI ............................................................ 13
+5.2 Test certificate (TC), WELMEC 2.5 section 2.8...................................................... 13
+6 Conformity assessment procedures.................................................................................. 13
+6.1 Application and information needed by the notified body for EC verification ....... 13
+6.2 Examinations............................................................................................................ 14
+6.3 Tests and checks....................................................................................................... 14
+6.4 Declarations and certificates .................................................................................... 14
+Annex 1: Documentation for testing of a POS device connected to a NAWI...................... 15
+Annex 2: Report and Checklist............................................................................................. 17
+Annex 3: Layout of the test certificate (TC) of a point of sale (POS) device ...................... 26
+Annex 4: Examples of connections of POS to a NAWI....................................................... 28
+Annex 5: Certificate of conformity ...................................................................................... 30
+Annex 6: A list of information to be provided to the Notified body for EC verification..... 31
+Annex 7: Form for EC verification in situ for a NAWI connected to a POS....................... 32
+Annex 8: Declaration of conformity..................................................................................... 37
+[[PAGINA 4]]
+1 Introduction
+1.1 Background
+The previous guide WELMEC 2.2 issue 2 has been used for many years, and experience has
+shown that there were practical problems in the use of the guide in the field. That experience,
+and comments from seven different countries involved in the WG 2 work, has been the basis
+for this new version of the guide.
+Reference to preliminary note in Annex I of Directive 90/384/EEC.
+1.2 General considerations
+The European Standard on non-automatic weighing instruments EN45501 contains the
+metrological and technical requirements for non-automatic weighing instruments subject to
+legal metrological control in order to provide presumption of conformity to the essential
+requirements of EC Directive 90/384/EEC. The requirements of this European Standard apply
+to all devices performing the relevant functions, whether integrated in an instrument or
+manufactured as a separate unit (see EN45501 point 2.4). Therefore a POS as a pricecalculating device, is subject to the relevant requirements of EN45501. In this guide, number
+references in brackets refer to corresponding points in the European Standard
+EN45501:1992/AC 1993.
+Subject to agreement with the notified body, the manufacturer may define and submit
+modules to be examined separately. This is particularly relevant in the following cases
+(EN45501 point 8.1):
+• testing of the instrument as a whole is difficult or impossible
+• the module is manufactured and/or placed on the market as a separate unit to be
+incorporated in a complete instrument
+• the applicant wants to have a variety of modules included in the approved pattern.
+(EN45501 point 8.1.)
+A problem with the testing of modules is that the Standard – with the exception of load cells –
+does not describe the relevant requirements and tests to be applied to these modules or
+devices, or how the outcome of the tests is certified.
+This guide fills this gap as far as POS devices are concerned.
+1.3 Scope
+This guide specifies the requirements for electronic Point Of Sale (POS) devices connected to
+a non-automatic weighing instrument (NAWI) intended to be used for direct sales to the
+public via a digital protective interface on the NAWI (Reference to preliminary note in Annex
+I of Directive 90/384/EEC).
+This guide follows the principles established in the modular guide and gives further details
+concerning POS.
+[[PAGINA 5]]
+POS devices, both free programmable and not free programmable, are included.
+This guide does not specify software requirements, which are covered separately by
+WELMEC 2.3.
+The principles of the full requirements for the NAWI and the special conditions that have to
+be included in the type approval certificate (TAC) for the NAWI are specified.
+A POS device is a separate module according to the modular guide (WELMEC 2.5)
+Section 2.1, connected to a NAWI, that receives transaction data and together with data not
+derived from the weighing instrument presents transaction information to the customer.
+The following types of POS device are covered by this guide: (see Annex 6)
+- Price-computing POS devices which receive only the weight data from the NAWI and
+perform the price calculation.
+- Non-price-computing POS devices which receive the weight, unit price and price to pay
+data from the NAWI.
+- Non-price-computing POS devices that transfer PLU values to the price-computing
+NAWI and receive the weight, unit price and price to pay data back from the NAWI.
+Note: POS devices need not repeat all three primary indications on the display, provided that
+these three indications are displayed to both the customer and the vendor (4.14.6 Visibility).
+The guide does not include POS devices
+- which could perform zero setting and tare operations, except preset tare functions
+according to Annex 5. However, preset tare operations and zero setting operations may
+be released by the POS device provided the NAWI is designed to perform in accordance
+with EN45501.
+- which are the only source of display of all the primary indications of a weighing
+instrument. These POS devices may be regarded as an indicator and should be tested
+accordingly.
+This guide does not apply to printers which just repeat the results, as these are considered to
+be peripherals. However the printouts from the POS are a part of the examination.
+2 Modular Approach
+There two ways of handling POS devices:
+1. All references and tests and complete description of a specific type of POS are included
+in the TAC of a weighing instrument, or
+2. The “open” modular approach used to allow the possibility of connecting a POS with a
+TC to a weighing instrument having a TAC with a general statement concerning the
+connection of any POS with a TC.
+[[PAGINA 6]]
+When the “open” modular approach is used, the following requirements are valid for the
+connection of a POS to a NAWI.
+A POS device may be connected to a NAWI which meets the following requirements:
+1 The connection is possible only with NAWIs intended for direct sales to the public.
+2 The connection is possible only through the NAWI’s protected interfaces (5.3.6.1).
+3 The NAWI shall transmit data relating to primary indications only in such a manner that
+the POS can meet the requirements (5.3.6.3).
+4 The connection to the POS shall not allow the metrological functions of the NAWI to
+be inadmissibly influenced by the POS (5.3.6).
+5 The connection of the POS shall not lead to an instrument having other essential
+characteristics (e.g. metrological) than those specified in the TAC for the instrument.
+6 Examination: of NAWI: compatibility of preset tare coming from the POS and preset
+tare coming from the instrument and tare device of the instrument
+Note: - 2 to 5 above to be declared by the manufacturer.
+2.1 Wording in the type approval certificate of the NAWI
+The manufacturer of the NAWI, in the application for type approval, must request the
+possibility of connecting any POS having a Test Certificate.
+A POS may be connected to the instrument under the following conditions which must be
+stated in the TAC:
+• The POS has a Test Certificate issued by a Notified Body appointed to certify
+instruments according to paragraph 1 of Annex II of the Directive (90/384/EEC)
+• If the POS has a preset tare function it shall carry out this function autonomously and
+this function shall be in conformity with the standard (only needed if the instrument has
+no preset tare function).
+• The connection shall be made in such a way that the weight indication, the unit price
+and price-to-pay indications are positioned adjacent to each other.
+Note: The question of the communications protocol is in praxis solved by using standardised
+protocols and is checked at the installation.
+2.2 Conformity assessment procedure before putting into use
+A POS alone cannot be declared in conformity to the NAWI directive, even if it has a test
+certificate.
+The complete instrument (Scale and POS) shall be submitted to a conformity assessment
+procedure.
+There shall be a

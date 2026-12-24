@@ -8,7 +8,160 @@
   "ambiti": [
     "Strumenti per pesare"
   ],
-  "definizioni": [],
+  "definizioni": [
+    {
+      "fonte_id": "oiml-r051-1",
+      "riferimento": "voce T.3.2.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "lue, representing a weight value, that is introduced into the instrument. It is a predetermined tare value that is used for one or several weighings. Note 1: “Introduced” includes procedures such as: keying in, recalling from a data storage, or inserting via an interface. Note 2: “Predetermined” means that a tare value is determined once and is applied to other weighings without determining the individual tare values. T.3.2.4.2 Calculated net value Value of the difference between a gross or net weight value and a preset tare value. T.3.2.4.3 Final weight value Weight value that is achieved when the instrument is completely at rest and balanced, with no disturbances affecting the indication.",
+        "definizione": "T.3.2.5 Stable equilibrium Condition of the instrument such that the printed or stored weighing values show no more than two adjacent values with one of them being the final weight value.",
+        "dopo": "T.3.2.6 Critical points Test load values at which the maximum permissible error changes. T.3.3 Scale divisions T.3.3.1 Actual scale interval, d Value expressed in units of mass of: ▪ the difference between the values corresponding to two consecutive scale marks, for analog indication; or ▪ the difference between two consecutive indicated values, for digital indication. T.3.3.2 Verification scale interval, e Value, expressed in units of mass, used for the classification and verification of an instrument. T.3.3.3 Number of verification scale intervals (single-interval instrument) Quotient of the maximum capacity and the verification scale interval: n = Max / e T.3.3.4 Multi-inter",
+        "posizione_caratteri": [
+          28163,
+          28351
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.2.5 Stable equilibrium Condition of the instrument such that the printed or stored weighing values show no more than two adjacent values with one of them being the final weight value.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Equilibrio stabile Condizione dello strumento in cui i valori di pesatura stampati o memorizzati presentano non più di due valori adiacenti, uno dei quali è il valore di peso finale.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r051-1-e06.pdf",
+        "sha256_documento": "818f0a8d3e89010578b79080f83921cce16f14dce6a88607a791fbc87f47debd"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r106-1",
+      "riferimento": "voce 0.3.9",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "een the moment that power is applied to an instrument and the moment at which the instrument is capable of complying with the requirements 0.3.6 durability ability of an instrument to maintain its performance characteristics over a period of use 0.3.7 repeatability ability of an instrument to provide results that agree one with the other under the same operating conditions of measurement [based on VIM 3.6] 0.3.8 final weight value weight value that is achieved when the instrument is completely at rest and balanced, with no environmental influences or disturbances affecting the indication Note: This definition is only applicable to static weighing and not to weighing-in-motion.",
+        "definizione": "0.3.9 stable equilibrium condition of balance in which an instrument displays a constant value or no more than two adjacent values, one of which is the final weight value, for any given load applied Note: This definition is only applicable to static weighing and not to weighing-in-motion.",
+        "dopo": "0.3.10 discrimination ability of an instrument to react to small variations of load 0.3.11 audit trail electronic count and/or information record of the changes to the values of the legally relevant parameters of a device 0.4 indications and errors 0.4.1 indication quantity value provided by a measuring instrument or a measuring system [VIM 4.1] Note 1: An indication may be presented in visual or acoustic form or may be transferred to another device. An indication is often given by the position of a pointer on the display for analog outputs, a displayed or printed number for digital outputs, a code pattern for code outputs, or an assigned quantity value for material measures. Note 2: An indi",
+        "posizione_caratteri": [
+          27799,
+          28089
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "0.3.9 stable equilibrium condition of balance in which an instrument displays a constant value or no more than two adjacent values, one of which is the final weight value, for any given load applied",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "equilibrio stabile condizione di equilibrio in cui uno strumento visualizza un valore costante, o non più di due valori adiacenti di cui uno è il valore di peso finale, per qualsiasi carico applicato",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r106-1-e11.pdf",
+        "sha256_documento": "8e65cc537ef7f51c25f4bcd5660d5ef7e8cad4f56f01299c9233cc4c4717ee0d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r107-1",
+      "riferimento": "voce T.3.5",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": "nimum capacity, Min Smallest discrete load that can be weighed automatically. T.3.3.3 Maximum safe load, Lim Maximum static load that can be carried by the instrument without altering its metrological qualities. T.3.3.4 Overload Discrete load on the load receptor of more than Max plus 9 d. t ____________________________________________________________________________________________________________ T.3.4 Final weight value Weight value that is achieved when an automatic operation is ended and the instrument is completely at rest and balanced, with no disturbances affecting the indication.. Note: This definition is only applicable to static weighing and not to dynamic weighing.",
+        "definizione": "T.3.5 Stable equilibrium Condition of the instrument such that the printed or stored weight values of each separate weighing test show no more than two adjacent values, with one of them being the final weight value.",
+        "dopo": "T.3.6 Minimum totalized load, Σ min Value of the smallest bulk load that can be totalized without exceeding the maximum permissible error when the automatic operation is comprised of discrete loads, each within the automatic weighing range. T.3.7 Warm-up time Time between the moment that power is applied to an instrument and the moment at which the instrument is capable of complying with the requirements of this Recommendation. T.3.8 Non-automatic (static) operation Static weighing mode for test purposes. T.3.9 Repeatability Closeness of the agreement between the results of successive measurements of the same measurand carried out under the same conditions of measurement. [VIM: 1993, 3.6] No",
+        "posizione_caratteri": [
+          26520,
+          26736
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.5 Stable equilibrium Condition of the instrument such that the printed or stored weight values of each separate weighing test show no more than two adjacent values, with one of them being the final weight value.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Equilibrio stabile Condizione dello strumento in cui i valori di peso stampati o memorizzati di ciascuna prova di pesatura separata presentano non più di due valori adiacenti, uno dei quali è il valore di peso finale.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r107-1-e07.pdf",
+        "sha256_documento": "cb55442a215d06bb37deef009ea78a837b5c08c0567ea555058905d7d154f92d"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    },
+    {
+      "fonte_id": "oiml-r134-1",
+      "riferimento": "voce T.3.8",
+      "pagina": null,
+      "estratto_fonte": {
+        "prima": ".5 Maximum transit speed Maximum speed that a vehicle can travel on the weigh zone without producing a shift in the performance characteristics of a weighing instrument beyond those specified. T.3.5 Warm-up time Time between the moment at which power is applied to an instrument and the moment at which the instrument is capable of complying with the requirements. T.3.6 Durability Ability of an instrument to maintain its performance characteristics over a period of use. T.3.7 Final weight value Weighing value that is achieved when an automatic operation is ended and the instrument is completely at rest. Note: This definition is only applicable to static weighing and not to weighing-in-motion.",
+        "definizione": "T.3.8 Stable equilibrium Condition of the instrument such that the recorded weighing values show no more than two adjacent values of each weighing cycle; with one of them being the final weight value. This condition is only valid for each separate weighing cycle and not for a group of cycles.",
+        "dopo": "T.3.9 Discrimination Ability of an instrument to react to small variations of load. The discrimination threshold, for a given load, is the value of the smallest additional load that, when gently deposited on or removed from the load receptor, causes a perceptible change in the indication. T.4 INDICATIONS AND ERRORS T.4.1 Indications of an instrument Value of a quantity provided by a measuring instrument. Note: “Indication”, “indicate” or “indicating” include both displaying and/or printing. T.4.1.1 Primary indications Indications, signals and symbols that are subject to requirements of this Recommendation. T.4.1.2 Secondary indications Indications, signals and symbols that are",
+        "posizione_caratteri": [
+          27063,
+          27357
+        ]
+      },
+      "lingua": "en",
+      "testo_verbatim": "T.3.8 Stable equilibrium Condition of the instrument such that the recorded weighing values show no more than two adjacent values of each weighing cycle; with one of them being the final weight value. This condition is only valid for each separate weighing cycle and not for a group of cycles.",
+      "testo_ufficiale_italiano": false,
+      "traduzione_italiana": {
+        "testo": "Equilibrio stabile Condizione dello strumento in cui i valori di pesatura registrati presentano non più di due valori adiacenti per ciascun ciclo di pesatura, uno dei quali è il valore di peso finale. Questa condizione vale solo per ciascun ciclo di pesatura separato e non per un gruppo di cicli.",
+        "etichetta": "traduzione della redazione, non ufficiale",
+        "autore": "redazione (traduzione rivista sul testo originale)",
+        "data": "2026-12-24"
+      },
+      "stato": "verificato",
+      "verifica": {
+        "quando": "2026-12-24T00:08:16+00:00",
+        "esito": "superata",
+        "url": "https://www.oiml.org/en/files/pdf_r/r134-1-e06.pdf",
+        "sha256_documento": "0a5a4457f19edf4a85cc722239f0615c50e788e923604b3628f48b65089958a3"
+      },
+      "estratto_automaticamente": true,
+      "da_controllare_a_vista": false,
+      "giudizio_rete": {
+        "fiducia": 1.0,
+        "dubbio": false,
+        "rete_addestrata_il": "2026-12-24T00:07:00+00:00",
+        "versione": "1"
+      }
+    }
+  ],
   "significato_semplice": {
     "testo": "È la condizione in cui i valori stampati o memorizzati dalla bilancia non oscillano oltre due valori adiacenti, uno dei quali è quello finale.",
     "etichetta": "spiegazione della redazione",
@@ -36,6 +189,26 @@
     {
       "quando": "2026-12-24T00:02:07+00:00",
       "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r051-1 (voce T.3.2.5)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r106-1 (voce 0.3.9)"
+    },
+    {
+      "quando": "2026-12-24T00:06:41+00:00",
+      "cosa": "aggiunta definizione da oiml-r107-1 (voce T.3.5)"
+    },
+    {
+      "quando": "2026-12-24T00:06:42+00:00",
+      "cosa": "aggiunta definizione da oiml-r134-1 (voce T.3.8)"
+    },
+    {
+      "quando": "2026-12-24T00:08:18+00:00",
+      "cosa": "incongruenza tra fonti rilevata: scrivere 'differenze_tra_fonti' (regola 12)"
     }
   ],
   "termine_tradotto": {
@@ -58,5 +231,173 @@
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
+  },
+  "incongruenze_rilevate": {
+    "quando": "2026-12-24T00:08:18+00:00",
+    "confronti": [
+      {
+        "somiglianza": 0.576,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "memorizzati",
+          "pesatura",
+          "presentano",
+          "quali",
+          "stampati"
+        ],
+        "solo_nella_seconda": [
+          "applicato",
+          "carico",
+          "costante",
+          "qualsiasi",
+          "visualizza"
+        ],
+        "termine": "stable-equilibrium",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.3.2.5",
+        "fonte_2": "oiml-r106-1",
+        "riferimento_2": "voce 0.3.9",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.842,
+        "esito": "parziale",
+        "solo_nella_prima": [],
+        "solo_nella_seconda": [
+          "ciascuna",
+          "prova",
+          "separata"
+        ],
+        "termine": "stable-equilibrium",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.3.2.5",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.3.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.606,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "memorizzati",
+          "stampati"
+        ],
+        "solo_nella_seconda": [
+          "ciascun",
+          "cicli",
+          "ciclo",
+          "gruppo",
+          "questa",
+          "registrati",
+          "separato",
+          "solo",
+          "vale"
+        ],
+        "termine": "stable-equilibrium",
+        "fonte_1": "oiml-r051-1",
+        "riferimento_1": "voce T.3.2.5",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.3.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.511,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "applicato",
+          "carico",
+          "costante",
+          "qualsiasi",
+          "visualizza"
+        ],
+        "solo_nella_seconda": [
+          "ciascuna",
+          "memorizzati",
+          "pesatura",
+          "presentano",
+          "prova",
+          "quali",
+          "separata",
+          "stampati"
+        ],
+        "termine": "stable-equilibrium",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.3.9",
+        "fonte_2": "oiml-r107-1",
+        "riferimento_2": "voce T.3.5",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.43,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "applicato",
+          "carico",
+          "costante",
+          "qualsiasi",
+          "visualizza"
+        ],
+        "solo_nella_seconda": [
+          "ciascun",
+          "cicli",
+          "ciclo",
+          "gruppo",
+          "pesatura",
+          "presentano",
+          "quali",
+          "questa",
+          "registrati",
+          "separato",
+          "solo",
+          "vale"
+        ],
+        "termine": "stable-equilibrium",
+        "fonte_1": "oiml-r106-1",
+        "riferimento_1": "voce 0.3.9",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.3.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      },
+      {
+        "somiglianza": 0.55,
+        "esito": "parziale",
+        "solo_nella_prima": [
+          "ciascuna",
+          "memorizzati",
+          "prova",
+          "separata",
+          "stampati"
+        ],
+        "solo_nella_seconda": [
+          "ciascun",
+          "cicli",
+          "ciclo",
+          "gruppo",
+          "questa",
+          "registrati",
+          "separato",
+          "solo",
+          "vale"
+        ],
+        "termine": "stable-equilibrium",
+        "fonte_1": "oiml-r107-1",
+        "riferimento_1": "voce T.3.5",
+        "fonte_2": "oiml-r134-1",
+        "riferimento_2": "voce T.3.8",
+        "categoria_1": "oiml",
+        "categoria_2": "oiml",
+        "verificate": true
+      }
+    ]
   }
 }

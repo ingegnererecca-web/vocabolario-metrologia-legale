@@ -1,0 +1,350 @@
+### LUNGHEZZA 246835 caratteri
+### INIZIO
+
+[[PAGINA 1]]
+I NTERNATIONAL
+OIML R 140
+R ECOMMENDATION Edition 2007 (E)
+Measuring systems for gaseous fuel
+Systèmes de mesurage de gaz
+)E(
+7002
+ORGANISATION INTERNATIONALE
+noitidE
+DE MÉTROLOGIE LÉGALE
+041R
+INTERNATIONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ............................................................................................................................................ 5
+1 Introduction....................................................................................................................... 6
+2 Scope of application.......................................................................................................... 7
+3 Terminology ...................................................................................................................... 8
+T.1 The measuring system and its constituents......................................................................... 8
+T.2 Metrological characteristics.............................................................................................. 12
+T.3 Tests and test conditions................................................................................................... 15
+T.4 Electronic or electrical equipment .................................................................................... 16
+4 Description....................................................................................................................... 17
+4.1 Components of a measuring system ................................................................................. 17
+4.2 Concept of a measuring system ........................................................................................ 18
+4.3 Flow measurement............................................................................................................ 18
+5 Units of measurement and abbreviations ..................................................................... 18
+5.1 Units of measurement ....................................................................................................... 18
+5.2 Abbreviations.................................................................................................................... 18
+6 Metrological requirements............................................................................................. 19
+6.1 Accuracy classes............................................................................................................... 19
+6.2 Maximum permissible errors (mpes) for measuring systems ........................................... 19
+6.3 mpes for modules.............................................................................................................. 20
+6.4 Other metrological performances of a CVDD .................................................................. 24
+6.5 mpes for calculators.......................................................................................................... 26
+6.6 Repeatability error of a metering module ......................................................................... 26
+6.7 Endurance of a metering module ...................................................................................... 26
+6.8 Maximum permissible errors for in service instruments or subsequent verifications....... 26
+7 Technical requirements for measuring systems............................................................27
+7.1 General.............................................................................................................................. 27
+7.2 Metering module............................................................................................................... 29
+7.3 Converting into volume at base conditions or mass ......................................................... 30
+7.4 Determination of energy ................................................................................................... 33
+7.5 Marking............................................................................................................................. 37
+7.6 Sealing .............................................................................................................................. 37
+8 Technical requirements for meters, metering modules and ancillary devices .......... 38
+8.1 Meters and metering modules........................................................................................... 38
+8.2 Indicating device............................................................................................................... 39
+8.3 Printing device.................................................................................................................. 40
+8.4 Memory device ................................................................................................................. 41
+8.5 Associated measuring instruments.....................................................................................41
+8.6 Volume conversion device ............................................................................................... 42
+8.7 Calculator.......................................................................................................................... 42
+8.8 Calorific value determining device................................................................................... 42
+8.9 Energy conversion device................................................................................................. 44
+[[PAGINA 4]]
+9 Technical requirements for electronic devices ............................................................. 44
+9.1 General requirements........................................................................................................ 44
+9.2 Power supply device ........................................................................................................ 44
+9.3 Checking facilities ............................................................................................................ 45
+10 Metrological control ....................................................................................................... 49
+10.1 General.............................................................................................................................. 49
+10.2 Type approval ....................................................................................................................49
+10.3 Initial verification ............................................................................................................. 58
+10.4 Subsequent verifications................................................................................................... 60
+10.5 Documented provisions, quality assurance systems and routine controls ........................ 60
+Annex A Performance environmental influence tests for electronic measuring systems (Mandatory) ......... 61
+Annex B Influence tests for type approval of metering modules (Mandatory) ............................................. 74
+Annex C Principles of the modular approach and of error calculation (Mandatory/Informative)................. 78
+Annex D General considerations on gas measuring systems (Informative) .................................................. 88
+Annex E Calibration gases (Mandatory/informative).................................................................................... 96
+Annex F Minimum test quantities for measuring systems and devices (Informative) ................................ 103
+Annex G Conversion of gas mass to volume at base conditions (Informative)........................................... 105
+Annex H Bibliography (Informative) .......................................................................................................... 110
+[[PAGINA 5]]
+Foreword
+The International Organization of Legal Metrology (OIML) is a worldwide, intergovernmental organization
+whose primary aim is to harmonize the regulations and metrological controls applied by the national
+metrological services, or related organizations, of its Member States. The main categories of OIML publications
+are:
+▪ International Recommendations (OIML R), which are model regulations that establish the
+metrological characteristics required of certain measuring instruments and which specify methods and
+equipment for checking their conformity. OIML Member States shall implement these
+Recommendations to the greatest possible extent;
+▪ International Documents (OIML D), which are informative in nature and which are intended to
+harmonize and improve work in the field of legal metrology;
+▪ International Guides (OIML G), which are also informative in nature and which are intended to give
+guidelines for the application of certain requirements to legal metrology; and
+▪ International Basic Publications (OIML B), which define the operating rules of the various OIML
+structures and systems.
+OIML Draft Recommendations, Documents and Guides are developed by Technical Committees or
+Subcommittees which comprise representatives from the Member States. Certain international and regional
+institutions also participate on a consultation basis. Cooperative agreements have been established between the
+OIML and certain institutions, such as ISO and the IEC, with the objective of avoiding contradictory
+requirements. Consequently, manufacturers and users of measuring instruments, test laboratories, etc. may
+simultaneously apply OIML publications and those of other institutions.
+International Recommendations, Documents, Guides and Basic Publications are published in English (E) and
+translated into French (F) and are subject to periodic revision.
+Additionally, the OIML publishes or participates in the publication of Vocabularies (OIML V) and periodically
+commissions legal metrology experts to write Expert Reports (OIML E). Expert Reports are intended to
+provide information and advice, and are written solely from the viewpoint of their author, without the
+involvement of a Technical Committee or Subcommittee, nor that of the CIML. Thus, they do not necessarily
+represent the views of the OIML.
+This publication - reference OIML R 140, edition 2007 (E) - was developed by the OIML Technical
+Subcommittee TC 8/SC 7 Gas metering. Together with OIML R 137-1 Gas meters Part 1: Requirements (2006)
+it supersedes R 6 (1989). It was approved for final publication by the International Committee of Legal
+Metrology in 2007 and will be submitted to the International Conference of Legal Metrology in 2008 for formal
+sanction.
+OIML Publications may be downloaded from the OIML web site in the form of PDF files. Additional
+information on OIML Publications may be obtained from the Organization’s headquarters:
+Bureau International de Métrologie Légale
+11, rue Turgot - 75009 Paris - France
+Telephone: 33 (0)1 48 78 12 82
+Fax: 33 (0)1 42 82 17 27
+E-mail: biml@oiml.org
+Internet: www.oiml.org
+[[PAGINA 6]]
+Measuring systems for gaseous fuel
+1 Introduction
+1.1 Preliminary information on the scope
+Traditionally and until now, in many countries legal metrology was mainly concerned with gas meters
+in the field of gas metering. However, in general the price of the transaction for a quantity of gas not
+only depends on the volume measured using volume meters that are subject to metrological control,
+but also on the metering parameters (installation, gas meter, pressure, temperature) and the nature of
+the gas. For these reasons, this Recommendation introduces the notion of measuring system.
+National authorities may decide whether the legal metrological control is applicable:
+1 Only to meters
+In this case it is sufficient to refer only to OIML R 137-1.
+2 Only to some individual parts of the measuring system
+In this case they should refer only to the corresponding requirements applicable to these parts in this
+Recommendation, with the possibility, as far as the meter is concerned, to refer only to the relevant
+OIML Recommendations withou
+
+### PRIMA OCCORRENZA DI 'terminolog' (pos 715)
+IONAL ORGANIZATION
+LMIO
+OF LEGAL METROLOGY
+[[PAGINA 2]]
+
+[[PAGINA 3]]
+Contents
+Foreword ............................................................................................................................................ 5
+1 Introduction....................................................................................................................... 6
+2 Scope of application.......................................................................................................... 7
+3 Terminology ...................................................................................................................... 8
+T.1 The measuring system and its constituents......................................................................... 8
+T.2 Metrological characteristics.............................................................................................. 12
+T.3 Tests and test conditions................................................................................................... 15
+T.4 Electronic or electrical equipment .................................................................................... 16
+4 Description....................................................................................................................... 17
+4.1 Components of a measuring system ................................................................................. 17
+4.2 Concept of a measuring system ........................................................................................ 18
+4.3 Flow measurement............................................................................................................ 18
+5 Units of measurement and abbreviations ..................................................................... 18
+5.1 Units of measurement ....................................................................................................... 18
+5.2 Abbreviations.................................................................................................................... 18
+6 Metrological requirements............................................................................................. 19
+6.1 Accuracy classes............................................................................................................... 19
+6.2 Maximum permissible errors (mpes) for measuring systems ........................................... 19
+6.3 mpes for modules.............................................................................................................. 20
+6.4 Other metrological performances of a CVDD .................................................................. 24
+6.5 mpes for calculators.......................................................................................................... 26
+6.6 Repeatability error of a metering module ......................................................................... 26
+6.7 Endurance of a metering module ...................................................................................... 26
+6.8 Maximum permissible errors for in service instruments or subsequent verifications....... 26
+7 Technical requirements for measuring systems............................................................27
+7.1 General.............................................................................................................................. 27
+7.2 Metering module............................................................................................................... 29
+7.3 Converting into volume at base conditions or mass ......................................................... 30
+7.4 Determination of energy ................................................................................................... 33
+7.5 Marking............................................................................................................................. 37
+7.6 Sealing .............................................................................................................................. 37
+8 Technical requirements for meters, metering modules and ancillary devices .......... 38
+8.1 Meters and metering modules........................................................................................... 38
+8.2 Indicating device............................................................................................................... 39
+8.3 Printing device.................................................................................................................. 40
+8.4 Memory device ................................................................................................................. 41
+8.5 Associated measuring instruments.....................................................................................41
+8.6 Volume conversion device ............................................................................................... 42
+8.7 Calculator...............................................................
+
+### PRIMA OCCORRENZA DI 'n. 84' (pos 202039)
+e in Table 2.
+C.3.2.2.4 Error of the measuring system
+As each module of the metering system fulfils the applicable mpes, the error of the energy metering
+system is acceptable.
+C.3.3 Third example: daily average CV assignment
+Consider an area in a network supplied from one inlet point. A class A CVDD is used at the inlet
+point. The metering systems considered in this area and in this example are class B ones. The mpe for
+the representative CV determination in this area is therefore 1.25 %.
+[[PAGINA 84]]
+Assume that this area is flushed at least within one day, i.e. that the gas entering this area leaves it at
+least in less than one day, either by being consumed or by flowing to downstream areas. This
+assumption can be demonstrated by taking into account the hydraulic volume of the area and the worst
+operating conditions, T min , P max .
+In this case, only two gas qualities may coexist in this area at any time during one day j, the possible
+residue of the gas G j-1 which entered it on day j–1, that may not have been consumed or have left yet,
+and the arriving gas G j during the day j.
+Assume that the daily average CV on day j is CV, j respectively CV j-1 on day j–1, and
+D cv = |CV j – CV j-1 |.
+Error on the CVDD
+The uncertainty component due to the CVDD that will be used for the calculation of the error on the
+determination of the CV is equal to the applicable mpe class A, 0.5 %:
+u CVDD = 0.5/2 % = 0.25 %
+Uncertainty on time determination
+On this day, u L = 0.
+Uncertainty on location
+Due to possible intricate connections of the pipes into this area, it may not be possible to determine the
+exact location of each gas quality.
+The gas in this area is assigned during this day an average CV = (CV j-1 + CV)/2, j with an uncertainty
+(CV j – CV j-1 )/ 12 = D cv / 12 (rectangular distribution).
+u2 L = D2 cv /12
+Uncertainty on stability of CV
+The CV is determined in the class A CVDD every 5 min, leading to 12 × 24 = 288 analyses a day.
+Assume that the maximal experimental standard deviation is 0.5 %. The relevant uncertainty
+component of the mean value is therefore:
+u c = 0.5 / 288 % = 0.03 %
+Due to the expected range of the CV for the transmitted pipelines gases and to the large number of
+analyses, this almost always leads to a small figure in practice.
+Other uncertainties
+No other components are identified.
+u O = 0
+Error on daily representative CV determination
+E CV = 2× 0.252 +D2 cv /12+0.032
+Meeting the requirement in practice:
+For D cv = 1.98 %, E CV = 1.25 %
+[[PAGINA 85]]
+In this case, the requirement is met (mpe < 1.25 %) as long as the area is flushed within one day, the
+experimental standard deviation of the daily CV is less than 0.5 % and the variation from one day to
+the next of the daily average CV, D cv , is less than or equal to 2 %.
+In practice, as long as the gas company provides information according to documented provisions that
+these three initial assumptions have been met, this gas company is entitled to use this procedure on this
+area during this period of time for this gas.
+According to the general convention used in this Recommendation introducing a coverage factor of 2
+(equivalent to a 95 % confidence level assuming a normal distribution), an allowance may be made for
+a slight mismatching for these criteria, for example by accident one day in a month, corresponding to a
+matching level of 29/30 = 0.966 %.
+C.4 Other examples of management of calorific value and energy
+C.4.1 First example
+Basic definitions:
+"Charging area" is an area for which the gas transporter uses a single calorific value for the calculation
+of energy conveyed to premises or to pipelines operated by other PGTs.
+"Input points" are places at which gas passes from the high pressure national transmission system into
+the distribution system of the charging area.
+An example is a charging area supplied through 4 input points at which gases of different calorific
+values enter the distribution system.
+CV 2
+V 2
+CV 3
+CV Charging area V 3
+V 1
+CV 4
+V 4
+A. FIXED ASSIGNMENT BASED ON LOWEST SOURCE CV
+The regulation requires that on a daily basis the lowest calorific value of any gas entering the charging
+area is used in the calculation of the quantity of energy conveyed to premises in the charging area.
+In the example the gas passing each of the input points will have its calorific value determined either
+at the input point or at a point on the high pressure pipeline feeding the point. The lowest calorific
+value of CV 1-4 determined for these input points is assigned to all the interfaces within the charging
+area (on a daily basis).
+[[PAGINA 86]]
+There is measurement of CV but volume measurement is not required.
+B. VARIABLE ASSIGNMENT BASED ON FLOW WEIGHTED AVERAGE CV
+The regulation requires the calculation of a flow weighted average calorific value (FWACV) for each
+day from:
+FWACV = E/V
+Where:
+E = the sum of all the relevant energy inputs at the input points; and
+V = the sum of all the relevant volume inputs at the input points.
+For the examp
+
+### PRIMA OCCORRENZA DI 'n. 93' (pos 216551)
+ one of them.
+D.3.3 Optional equipment
+The measuring system may transmit metrological information to other equipment such as totalizers,
+recorders or telemetry equipment. The legal status (subject to control or not) of transmitted
+information is subject to considerations of the authorities.
+The variables measured at the metering station may be displayed, recorded or stored as analogical or
+digital data and may be recorded and stored by appropriate devices as a function of time and volume.
+[[PAGINA 93]]
+D.3.4 Ambient temperature
+Some types of equipment, such as calculators and other electronic devices, can only operate correctly
+within a limited temperature range (the rated operating conditions are specified in 7.1.2). Where
+controlled ambient temperature is required to maintain the accuracy of this type of equipment, the
+operator should verify that the ambient temperature is properly monitored and maintained.
+D.4 Provisions concerning the inlet flow profile
+For all types of meter technologies affected by the inlet flow it is essential to have fully developed gas
+flow profiles, pertinent to the fluid and flow conditions.
+D.4.1 Conditions
+Vortex conditions and velocity profiles may be accepted if the effect is smaller than specified by the
+meter’s manufacturer or if it is within the appropriate product standard.
+D.4.2 Piping requirements
+In order to reach acceptable flow profile conditions, the general measures below will be taken. These
+measures can be connected with the specific remarks relating to different types of meters and stated in
+D.2 taking into account that all meters do not have the same sensitivity to flow profile disturbances.
+See D.4.4 for the assessment of other methods.
+a) The necessary upstream and downstream piping as well as the gas meter should all have the same
+nominal bore.
+b) Any valve at the inlet of the straight pipework upstream of the meter should normally be a full bore
+valve having the same diameter as the pipe. This valve should be fully open when the flow meter is
+making measurements.
+c) Additional precautions, regarding flow profile, should be taken if a flow regulating valve or a
+pressure regulator is located upstream of the meter.
+d) The use of pipe fittings or equipment generating markedly asymmetric or swirled flow profiles
+should be avoided over a sufficient length, depending on the meter type, upstream of the gas meter.
+For example single or double elbows, reducers, etc.
+e) Piping configurations that generate swirl. (For example bends that are not coplanar should be
+avoided over sufficient length - depending on the meter type - upstream of the gas meter, as swirling
+can persist over very long straight pipes lengths i.e. more than 100 D depending on the Reynolds
+number, pipe roughness, etc.).
+D.4.3 Flow conditioners
+If the conditions required upstream of a given meter to maintain its accuracy cannot be reached (for
+example because of insufficient space or because the measuring system is combined with a pressure
+regulating station), a flow conditioner should be required. The upstream distance in order to enable the
+flow profile to reach the quality required as far as the velocity profile and the turbulence distribution
+are concerned should be specified at the time of type approval.
+As the flow conditioner influences the meter’s accuracy, the meter and the flow conditioner should be
+calibrated as a single unit. The relative position of the meter and of the flow conditioner shall be
+secured.
+D.4.4 Assessment of an acceptable flow profile
+When the piping and/or the flow conditioner do not provide the quality required for the upstream flow
+profile, there are two possibilities:
+a) either measure the flow profile and check whether the pipe flow profile at the meter’s inlet is
+satisfactory according to the above described characteristics; or
+[[PAGINA 94]]
+b) calibrate the gas meter including its upstream piping and the flow conditioner if any, all being
+transported without disassembling after calibration or with special precautions to make sure that the
+pipework and meter are installed in the same position as during the calibration. (See preceding
+paragraph).
+Note: This provision must be considered as an advice, for instance for gas industry, but must not be
+considered as contradicting Annex B.
+D.4.5 Unstable flow
+In some applications the gas flow may be pulsating, vibrating, intermittent or alternating. The resulting
+effects on the metering indication are dependent on the type of the meter, its design, the gas density
+and the working regime of the whole measuring system. This can lead to significant systematic
+measuring errors. The unstable flow effects should be taken into account at the design phase of the
+measuring system as well as at the time of selecting the meter.
+D.4.5.1 Pulsation effects
+Pulsation effects have to be checked when the meter is installed upstream or downstream of:
+▪ piston-type compressors;
+▪ rotary piston gas meters;
+▪ dead end pipes generating resonances
