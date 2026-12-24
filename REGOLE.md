@@ -242,3 +242,12 @@ le prove archiviate con un altro programma (pdftotext), ricalcola l'impronta di 
 - Campi nuovi di dati/fonti.json: numeri_di_riga (toglie i numeri di riga del margine), tieni_omonimi (stesso termine definito in due
   articoli), estrattore glossario_titoli con inizio, fine, altri_inizi, fine_voce (glossari senza numeri, WELMEC 10.4).
 - Se cambia il lettore si aumenta _VERSIONE_LETTURA in scarica_fonti.py, e per le definizioni cambiate si aggiorna la traduzione.
+
+## Regola 42 - Scrittura semplice e chiara (24/12/2026, Maurizio: "applica al vocabolario la skill del professore ma non cambiare la definizione dei termini")
+Vale solo per i testi della redazione: significato, scopo, importanza, esempi. Definizioni ufficiali, nomi dei termini, traduzioni e fonti non si toccano.
+- Una sola idea per frase; frasi di 20-25 parole, mai oltre 28.
+- Niente «ecc.» e «e/o», niente lineette, niente parole di enfasi. Le virgolette sono quelle basse («»).
+- Una sigla si spiega la prima volta che compare nella scheda.
+- La stessa cosa si chiama sempre con la stessa parola. Il controllo legale dello strumento è la «verificazione»; restano come sono i nomi
+  delle schede (per esempio «divisione di verifica») e il verbo «verificare».
+- Controllo: `python strumenti/scrittura.py --controlla`. Segnala soltanto, non ferma l'aggiornamento.

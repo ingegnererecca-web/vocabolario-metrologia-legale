@@ -25,19 +25,19 @@
   ],
   "definizioni": [],
   "significato_semplice": {
-    "testo": "È la distribuzione di probabilità che si usa quando la deviazione standard non è nota ma viene stimata da poche misure ripetute, con la deviazione standard sperimentale. Ha la forma a campana della distribuzione normale, ma più larga: quanto più larga dipende dai gradi di libertà, cioè da quante misure si sono fatte. Con molte misure diventa uguale alla distribuzione normale.",
+    "testo": "È la distribuzione di probabilità che si usa quando la deviazione standard non è nota. In questo caso si stima da poche misure ripetute, con la deviazione standard sperimentale. Ha la forma a campana della distribuzione normale, ma più larga. Quanto più larga dipende dai gradi di libertà, cioè da quante misure si sono fatte. Con molte misure diventa uguale alla distribuzione normale.",
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
   },
   "scopo": {
-    "testo": "Serve a scegliere il fattore di copertura giusto per l'incertezza estesa quando le misure ripetute sono poche: la tabella G.2 della GUM dà, per ogni numero di gradi di libertà, il valore da usare per una data probabilità di copertura (per esempio 95 %).",
+    "testo": "Serve a scegliere il fattore di copertura giusto per l'incertezza estesa quando le misure ripetute sono poche. La tabella G.2 della guida internazionale all'incertezza di misura (GUM) dà, per ogni numero di gradi di libertà, il valore da usare. Il valore dipende dalla probabilità di copertura scelta (per esempio 95 %).",
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
   },
   "importanza": {
-    "testo": "Senza di essa, con poche misure si userebbe un fattore di copertura troppo piccolo e l'intervallo dichiarato intorno al risultato di misura sarebbe troppo stretto: si prometterebbe una sicurezza che non c'è. In metrologia legale questo conta ogni volta che si giudica se uno strumento rispetta l'errore massimo tollerato a partire da poche misure ripetute.",
+    "testo": "Senza questa distribuzione, con poche misure si userebbe un fattore di copertura troppo piccolo. L'intervallo dichiarato intorno al risultato di misura sarebbe troppo stretto e prometterebbe una sicurezza che non c'è. In metrologia legale conta quando si giudica se uno strumento rispetta l'errore massimo tollerato a partire da poche misure ripetute.",
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
     "data": "2026-12-17"
@@ -58,11 +58,15 @@
     {
       "quando": "2026-12-17T20:08:09+00:00",
       "cosa": "esempi scritti dalla redazione, ricavati dalle definizioni ufficiali della scheda"
+    },
+    {
+      "quando": "2026-12-24T00:02:07+00:00",
+      "cosa": "testi della redazione riscritti in modo più semplice e chiaro (regola 42); definizioni ufficiali, nomi e traduzioni invariati"
     }
   ],
   "esempi": {
     "voci": [
-      "Si fanno solo cinque misure ripetute e la deviazione standard è stimata da queste: per l'intervallo intorno alla media si usa la distribuzione t con quattro gradi di libertà."
+      "Si fanno solo cinque misure ripetute e la deviazione standard è stimata da queste. Per l'intervallo intorno alla media si usa la distribuzione t con quattro gradi di libertà."
     ],
     "etichetta": "spiegazione della redazione",
     "autore": "redazione (bozza da approvare)",
